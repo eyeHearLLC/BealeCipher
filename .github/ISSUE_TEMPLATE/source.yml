@@ -1,0 +1,29 @@
+name: New source
+description: A book, newspaper, letter, scan or article that is not in data/SOURCES.md
+title: "Source: "
+labels: [source]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is it?
+      description: Author, title, year, edition or date, and who holds it.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Where it can be read or ordered. Please do not attach files that are not free to share.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter here?
+      description: "For example: it could be a key text, it names a person in the story, or it is an earlier or clearer copy."
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How would you like to be credited?
+      description: A name or handle, or "no credit".

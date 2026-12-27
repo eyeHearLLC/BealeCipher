@@ -1,0 +1,222 @@
+{
+ "t": "2026-12-07 16:41:30",
+ "passes": {
+  "m836b|B3": {
+   "frozen_threshold": 6.781939101264802,
+   "refit_threshold": 6.781939101264802,
+   "refit_matches": true,
+   "null_max": 4.861051633122909,
+   "gpd_point": 5.920229387139791,
+   "null_candidates": 105971,
+   "K": 593586,
+   "real": {
+    "hs1": {
+     "items": 76,
+     "units": 753,
+     "max": 5.23,
+     "max_where": [
+      "T012",
+      7
+     ],
+     "units_at_or_above": 0,
+     "top5": [
+      5.23,
+      4.989,
+      4.873,
+      4.705,
+      4.65
+     ]
+    },
+    "hs2": {
+     "items": 76,
+     "units": 756,
+     "max": 5.176,
+     "max_where": [
+      "T015",
+      1
+     ],
+     "units_at_or_above": 0,
+     "top5": [
+      5.176,
+      5.143,
+      5.068,
+      5.015,
+      4.959
+     ]
+    }
+   }
+  },
+  "m836b|B1": {
+   "frozen_threshold": 6.045409493327165,
+   "refit_threshold": 6.045409493327165,
+   "refit_matches": true,
+   "null_max": 4.876502530499329,
+   "gpd_point": 5.283740696974812,
+   "null_candidates": 52425,
+   "K": 293491,
+   "real": {
+    "hs1": {
+     "items": 76,
+     "units": 748,
+     "max": 5.757,
+     "max_where": [
+      "T017",
+      2
+     ],
+     "units_at_or_above": 0,
+     "top5": [
+      5.757,
+      5.557,
+      5.51,
+      5.276,
+      5.253
+     ]
+    }
+   }
+  },
+  "m836b|B1_part2": {
+   "frozen_threshold": 7.5219325125897845,
+   "refit_threshold": 7.5219325125897845,
+   "refit_matches": true,
+   "null_max": 4.339461814546191,
+   "gpd_point": 5.936406558793257,
+   "null_candidates": 53564,
+   "K": 293491,
+   "real": {
+    "hs1": {
+     "items": 76,
+     "units": 748,
+     "max": 4.985,
+     "max_where": [
+      "T080",
+      8
+     ],
+     "units_at_or_above": 0,
+     "top5": [
+      4.985,
+      4.891,
+      4.751,
+      4.523,
+      4.476
+     ]
+    }
+   }
+  },
+  "m837|B3": {
+   "frozen_threshold": 7.102765734420803,
+   "refit_threshold": 7.102765734420803,
+   "refit_matches": true,
+   "null_max": 5.7698,
+   "gpd_point": 6.168467700086568,
+   "null_candidates": 197455,
+   "K": 1100416,
+   "real": {
+    "hs1": {
+     "items": 1471,
+     "units": 3281,
+     "max": 5.513,
+     "max_where": [
+      "W021.D_023_040",
+      0
+     ],
+     "units_at_or_above": 0,
+     "top5": [
+      5.513,
+      5.329,
+      5.29,
+      5.268,
+      5.214
+     ]
+    }
+   }
+  },
+  "m837|B1": {
+   "frozen_threshold": 6.9957344492429625,
+   "refit_threshold": 6.9957344492429625,
+   "refit_matches": true,
+   "null_max": 5.3948,
+   "gpd_point": 6.255690227810339,
+   "null_candidates": 287433,
+   "K": 1053041,
+   "real": {
+    "hs1": {
+     "items": 1471,
+     "units": 3270,
+     "max": 5.682,
+     "max_where": [
+      "W021.D_026_064",
+      0
+     ],
+     "units_at_or_above": 0,
+     "top5": [
+      5.682,
+      5.441,
+      5.297,
+      5.256,
+      5.206
+     ]
+    }
+   }
+  },
+  "m837|B1_part2": {
+   "frozen_threshold": 6.279520407788871,
+   "refit_threshold": 6.279520407788871,
+   "refit_matches": true,
+   "null_max": 4.8286,
+   "gpd_point": 5.232744485724398,
+   "null_candidates": 96011,
+   "K": 1053041,
+   "real": {
+    "hs1": {
+     "items": 1471,
+     "units": 3270,
+     "max": 5.554,
+     "max_where": [
+      "W021.D_025_131",
+      0
+     ],
+     "units_at_or_above": 0,
+     "top5": [
+      5.554,
+      5.264,
+      5.205,
+      5.097,
+      4.839
+     ]
+    }
+   }
+  }
+ },
+ "compute_real_pass_seconds": {
+  "m836b|B3|hs1": {
+   "real_pass_seconds_summed": 2678,
+   "units": 753
+  },
+  "m836b|B3|hs2": {
+   "real_pass_seconds_summed": 2399,
+   "units": 756
+  },
+  "m836b|B1|hs1": {
+   "real_pass_seconds_summed": 1905,
+   "units": 748
+  },
+  "m836b|B1_part2|hs1": {
+   "real_pass_seconds_summed": 1091,
+   "units": 748
+  },
+  "m837|B3|hs1": {
+   "real_pass_seconds_summed": 5438,
+   "units": 3281
+  },
+  "m837|B1|hs1": {
+   "real_pass_seconds_summed": 4697,
+   "units": 3270
+  },
+  "m837|B1_part2|hs1": {
+   "real_pass_seconds_summed": 2520,
+   "units": 3270
+  }
+ },
+ "estimate_hours_main": 4.75,
+ "estimate_hours_with_supplement": 5.76
+}

@@ -1,0 +1,116 @@
+// Takes used by both filmed cuts: things that happen on the sets.
+"use strict";
+const RUN = { at: 187, n: 17 }; RUN.nums = D.B1.slice(187, 204); RUN.abc = D.dec1.slice(187, 204).toUpperCase(); RUN.true_ = D.plain1.slice(187, 204).toUpperCase();
+const TAKE = {}, inRun = i => i >= RUN.at && i < RUN.at + RUN.n;
+const say = (html, a, cls = "place", st = "") => TITLES.say(html, cls, a, st);
+const src = (html, a) => TITLES.say(html, "src", a);
+const inoutA = (t, a, b, u = .5, d = .5) => Math.min(smooth((t - a) / u), 1 - smooth((t - b + d) / d));
+
+// pictures of the time (S91; make_prints.py): real and unaltered, lying on the desk as prints, always with their own date on screen.
+// A scene names its prints with photos(...) while it is built, so they are loaded before the first frame.
+const PRINTS = {}, photos = (...k) => k.forEach(q => PRINTS[q] ??= F.picture(`../../data/derived/video/photos/${q}.jpg`));
+function photo(k, x, z, ry, w, o = {}) { const p = PRINTS[k], a = p.h / p.w, b = o.edge ?? .035, y = o.h || 0; F.put(F.box, F.white, aff([x, y + .008, z], [0, ry, 0], [w + 2 * b, .014, w * a + 2 * b]), o.card || [.86, .83, .75, 1], [0, .05, 1, 0]); F.put(F.quad, p.t, aff([x, y + .0165, z], [-90, ry, 0], [w, w * a, 1]), [.80, .93, 1.22, 1], [o.e ?? .05, .08, 1, 0]); } // the tint undoes the lamp's yellow, so the picture keeps its own color
+TAKE.prints = (t, list, keys, o = {}) => { SETS.desk(t, Object.assign({ cone: 92, k: .66, look: { bloom: .3, th: 1.1, ex: 1.05 } }, o.desk)); if (o.props) SETS.props(); if (o.under) o.under(); list.forEach(p => photo(...p)); handcam(t, keys, { fov: o.fov || 36, blur: o.blur ?? .012, shake: .008 }); dust(t, [0, .8, .4], [3, 1.4, 2], 50); };
+const dated = (name, what, a) => { TITLES.say("", "shade", a); say(`${name}<small>${what}</small>`, a); };
+
+// a camera move over the desk: keys of [time, eye, target], a little unsteady, like a hand
+function handcam(t, keys, o = {}) {
+  const p = kf(t, keys.map(k => [k[0], k[1]])), q = kf(t, keys.map(k => [k[0], k[2]])), a = o.shake ?? .012;
+  F.camera(vadd(p, [wob(t * .7, 1) * a, wob(t * .6, 2) * a, wob(t * .8, 3) * a]), vadd(q, [wob(t * .5, 4) * a, wob(t * .55, 5) * a, 0]), Object.assign({ fov: 34, blur: .03, roll: wob(t * .4, 6) * .3 }, o));
+}
+const S1 = 1.6;                                    // width of a page lying on the desk
+
+// gunpowder and earth: b seconds after the charge goes off at p
+function blast(b, p = [0, 0, 0], s = 1) {
+  if (b < 0) return; const k = Math.exp(-b * 3.2), r = rng(91);
+  F.light(vadd(p, [0, 1.6 * s, 0]), vmul([90, 52, 22], k), .1); F.look({ flash: .55 * Math.exp(-b * 13) });
+  F.sprite(T.glow, vadd(p, [0, .8 * s, 0]), 9 * s, 9 * s, [1, .66, .3, 1], { e: 7 * Math.exp(-b * 6) });
+  for (let i = 0; i < 170; i++) { const a = r() * 6.283, u = .12 + r() * .5, v = (4 + r() * 8) * s, q = vadd(p, [Math.cos(a) * u * v * b, .1 + v * .85 * b - 4.9 * b * b, Math.sin(a) * u * v * b]), z = (.03 + r() * .1) * s; r(); if (q[1] > p[1] - .1) F.put(F.box, T.dirt, aff(q, [b * 300 * r(), b * 400 * r(), i * 30], [z, z * .7, z * 1.2]), [1, .9, .8, 1]); }
+  for (let i = 0; i < 46; i++) { const a = r() * 6.283, e = 1 - Math.exp(-b * 2.4), d = r() * 2.2 * s * e, h = (r() * 3.2 * e + b * .55) * s, z = (1.1 + r() * 1.4 + b * .8) * s * (.3 + .7 * e), f = clamp(1 - b / 5); F.sprite(T.smoke, vadd(p, [Math.cos(a) * d + b * .25, h, Math.sin(a) * d]), z, z, [...vmix([.5, .42, .37], [1, .42, .12], clamp(k * 1.6)), .8 * f], { e: .10 + 1.5 * k, rot: r() * 360 + b * 20, blend: "alpha", order: 2 }); }
+}
+
+// the page's numbers from i0 to i1 turning into letters, just above the paper; at(i) is when each one turns
+function turnPage(t, key, m, nums, letters, i0, i1, at, o = {}) { // key: b1, b2 or b3. The paper is drawn bare and its numbers as ink, so each can really leave
+  const pg_ = pg(key), sc = o.sc || S1, R = vnorm(vsub(apply(m, [1, 0, 0]), apply(m, [0, 0, 0]))), U0 = vnorm(vsub(apply(m, [0, 1, 0]), apply(m, [0, 0, 0]))); putPage(pg(key + "x"), m, { c: o.paper || [1, 1, 1, 1], curl: o.curl });
+  for (let i = 0; i < nums.length; i++) { if (o.skip && o.skip(i)) continue; const it = pg_.items[i], b = i >= i0 && i < i1 ? t - at(i) : -1, k = b < 0 && skin(m, it.x, it.y, o.curl); if (b < 0) F.text(it.s_, on(m, it.l + it.s * it.s_.length * .22, it.y - it.s * .32, .002, o.curl), it.s * sc, { f: "serif", r: k[0], u: k[1], c: [.045, .03, .02, .92 * (o.ink ?? 1)], e: 0, lit: 1, order: -3 }); }
+  for (let i = i0; i < i1; i++) { const it = pg_.items[i], b = t - at(i); if (!it || b < 0) continue; const k = clamp(b / (o.d || .7)), up = (o.up ?? .07) * smooth(k) , a = on(m, it.x, it.y, .008 + up / sc, o.curl), s = it.s * sc, hot = Math.exp(-b * 2.2), c = o.col ? o.col(i) : CREAM;
+    const w = smooth(k) * (o.stand || 0), r = R, u = vnorm(vadd(vmul(U0, Math.cos(w)), [0, Math.sin(w), 0]));
+    if (k < .5) F.text(String(nums[i]), a, s, { f: "serif", r, u, c: alpha(GOLD, 1 - k * 1.6), e: 1.4 + 2 * hot }); else F.text(letters[i].toUpperCase(), vadd(a, vmul(u, -s * .35)), s * lerp(1.0, o.big ?? 1.25, smooth(k * 2 - 1)), { f: "type", r, u, c: alpha(c, smooth(k * 2 - .8) * (o.a ? o.a(i, b) : 1)), e: (typeof o.e === "function" ? o.e(i) : o.e ?? 1.1) + 2.4 * hot }); }
+}
+
+// a row of the seventeen in metal type, standing on a table: each number turns round and is a letter.
+// o.at(i): when; o.L: the letters; o.p(i): where; o.s: size; o.col(i): its metal
+const BRASS = [.95, .66, .24, 1], STEEL = [.42, .46, .54, 1];
+function flipRow(t, o) {
+  const n = o.nums.length; for (let i = 0; i < n; i++) { const b = t - o.at(i), p = o.p(i), k = smooth(clamp(b / .36)), an = k * Math.PI, hot = b > .18 ? Math.exp(-(b - .18) * 2.2) : 0, c = Math.cos(an), q = Math.sin(an), up = [0, .10 * o.s * q, 0];
+    if (c > 0) F.solid(String(o.nums[i]), vadd(p, up), o.s * .44, { r: [c, 0, -q], c: o.nc || [.42, .40, .38, 1], depth: .2, layers: 7 }); else { const cc = o.col ? o.col(i) : BRASS; F.solid(o.L[i], vadd(p, up), o.s, { r: [-c, 0, q], c: cc, e: .10 + 1.7 * hot, depth: .2, layers: 10 }); if (hot > .02) F.sprite(T.glow, vadd(p, [0, o.s * .4, o.s * .1]), o.s * 2.8, o.s * 2.8, [1, .7, .3, 1], { e: .7 * hot, order: -1 }); } }
+}
+
+// a dark stage with light behind it, for things that stand up
+SETS.stage = (t, o = {}) => {
+  const c = o.c || [1, .55, .24], k = o.k ?? 1; F.begin({ fog: [.030 * k, .018 * k, .012 * k, o.dens ?? .045], amb: [[.05, .045, .05], [.02, .015, .012]], look: Object.assign({ bloom: .95, th: .9, ex: 1.1, vig: .95 }, o.look) });
+  F.keylight(o.key || [3, 9, -14], o.aim || [0, 0, 0], vmul([5, 2.8, 1.3], k), { fov: 80, soft: .004, bias: .03, near: 1, far: 40 });
+  F.after = () => { F.put(F.quad, T.dirt, aff([0, 0, 0], [-90, 0, 0], [160, 160, 1]), [.5, .45, .42, 1], [0, .15, 1, 0], [0, 0, 60, 60], { bump: .02 }); if (o.glow !== 0) { const p = o.glowAt || [0, 1.5, -26]; F.sprite(T.glow, p, o.gw || 70, o.gh || 26, [...c, 1], { e: .42 * k * (o.glow ?? 1), order: -5, nofog: true }); } dust(t, vadd(F.cam.t, [0, 1, 0]), [8, 4, 8], 90, [1, .75, .5], .25, 2.2); };
+};
+
+
+// the last picture: the real country, the title, where to find the rest
+TAKE.title = (t, u, a, o = {}) => {
+  SETS.land(t, { warm: o.warm ?? .85, top: [12, 20, 50], hor: [240, 132, 62], pow: 13, stars: 1.1 }); const x = lerp(.2, 1.8, u); F.camera([x, lerp(2.6, 3.0, u), 6.6], [x + .9, 1.15, -2.4], { fov: 38, blur: 0 });
+  const k = smooth(a); if (k > 0) { F.look({ ex: lerp(1.1, .55, k) }); say("The Beale ciphers", k, "title1"); say("The Treasure Map<br>That Says ABC", smooth(a - .25), "title2"); }
+};
+const SITE = "bealecipher.com", QR = { t: null };   // the code is made by make_images.sh from the same address
+(() => { const im = new Image(); im.src = "../../data/derived/video/img/qr.png"; QR.p = im.decode().then(() => { QR.t = F.texture(F.canvas(512, 512, x => { x.fillStyle = "#f3ead6"; x.fillRect(0, 0, 512, 512); x.imageSmoothingEnabled = false; x.globalCompositeOperation = "multiply"; const n = 15 * im.width / 12; x.drawImage(im, (512 - n) / 2, (512 - n) / 2, n, n); })); }); })();
+// fixed to the lens: x and y are in screen halves, h is a share of the picture's height
+function lensQuad(tex, x, y, h, asp, a, e = .8) { const c = F.cam, z = vnorm(vsub(c.t, c.p)), [r, u] = F.basisOfCamera(), d = 1, H = 2 * d * Math.tan(c.fov * Math.PI / 360), p = vadd(vadd(vadd(c.p, vmul(z, d)), vmul(r, x * H * 16 / 18)), vmul(u, y * H / 2)); F.put(F.quad, tex, basis(p, vmul(r, h * H * asp), vmul(u, h * H), vmul(z, -1)), [1, 1, 1, a], [e, 0, 0, 1], undefined, { blend: "alpha", cast: false, order: 50 }); }
+// where to find the rest: the code and the address, lower right
+TAKE.site = k => { lensQuad(QR.t, .719, -.578, .2, 1, k, 1.05); say(`<b style="font-size:46px;line-height:1;color:#f0d48c">${SITE}</b><br>Read the full investigation`, k, "src", "right:auto;left:1400px;bottom:36px;width:500px;text-align:center"); };
+const CHR = r => 30 + Math.floor(r() * 26);            // a random capital's place in the type atlas
+
+// the camera over the hollow must stay above its ground
+const hcam = (p, q, o) => F.camera([p[0], Math.max(p[1], hollow(p[0], p[2]) + .55), p[2]], q, o);
+
+// light on the paper itself, w by h in page widths, under or over the ink at (x, y)
+function mark(m, x, y, w, h, c, e, o = {}) { if (e <= .003) return; const p = on(m, x, y, .003, o.curl), sc = vlen(vsub(apply(m, [1, 0, 0]), apply(m, [0, 0, 0]))), [X, Y] = skin(m, x, y, o.curl); F.put(F.quad, T.glow, basis(p, vmul(X, w * sc), vmul(Y, h * sc), vcross(X, Y)), c, [e, 0, 0, 0], undefined, { blend: "add", cast: false, order: -2 }); }
+// ink that catches fire: the printed word redrawn in light, exactly where it stands
+function burn(m, it, str, c, e, o = {}) { if (e <= .003) return; const [X, Y] = skin(m, it.x, it.y, o.curl), sc = vlen(vsub(apply(m, [1, 0, 0]), apply(m, [0, 0, 0]))); F.text(str, on(m, it.x, it.y - it.s * (o.dy ?? .31), .003, o.curl), it.s * sc * (o.k || 1), { f: o.f || "serif", r: X, u: Y, c: alpha(c, clamp(e * 1.5)), e: 2.2 * e }); mark(m, it.x, it.y, (it.w || String(str).length * it.s * .55) * 2.3, it.s * 4, [1, .5, .16, 1], .55 * e, o); }
+
+// the desk with page one on it, and its seventeen letters
+const M0 = onDesk(0, 0, 0, S1);
+const pageRow = (m, i, up = .012) => { const it = pg("b1").items[RUN.at + i]; return on(m, it.x, it.y, up); };
+const runGlow = (m, k, t = 0) => { for (let i = 0; i < 17; i++) burn(m, pg("b1").items[RUN.at + i], String(RUN.nums[i]), FIRE, k * (.8 + .2 * Math.sin(t * 5 - i * .5))); };
+
+// the seventeen letters in the place of their numbers (the page must be drawn with turnPage and skip: inRun)
+const abcOn = (m, e) => { for (let i = 0; i < 17; i++) { const it = pg("b1").items[RUN.at + i], [X, Y] = skin(m, it.x, it.y); F.text(RUN.abc[i], on(m, it.x, it.y - it.s * .5, .004), it.s * S1 * 1.5, { r: X, u: Y, c: GOLD, e: 2.4 * e }); mark(m, it.x, it.y, .09, .075, GOLD, .34 * e); } };
+
+// one line among millions: the seventeen letters shrink into a field of random lines. t0 start, one: the odds are read, mid: end
+TAKE.odds = (t, t0, one, mid) => {
+  const X = i => (i - 8) * .62; SETS.void(t, { bg: [.010, .009, .013], dens: .010 }); const z = kf(t, [[t0, 9], [one, 15], [mid + .2, 62]]), k = smooth((t - one + .6) / 2.2); F.camera([lerp(0, 5, k), lerp(.5, 7, k), z], [0, .4, 0], { fov: 40, roll: lerp(0, -5, k) });
+  const N = once(M, "noise", () => { const r = rng(33), S = new F.Set(9000), f = F.fonts.type; for (let l = 0; l < 520; l++) { let p = [(r() - .5) * 110, (r() - .5) * 62, -44 + r() * 76]; if (Math.abs(p[1]) < 1.7 && Math.abs(p[0]) < 14 && p[2] > -8) p[1] += 5; for (let i = 0; i < 17; i++) { const j = CHR(r); S.put(basis([p[0] + (i - 8) * .62, p[1], p[2]], [1, 0, 0], [0, 1, 0], [0, 0, 1]), [.42, .5, .68, .8], [.55, 0, 0, 0], [(j % f.cols) * f.cell / f.W, Math.floor(j / f.cols) * f.cell / f.H, f.cell / f.W, f.cell / f.H]); } } return S; }); if (k > 0) F.draw(F.quad, N, { tex: F.fonts.type.t, blend: "alpha", order: -2, cast: false });
+  for (let i = 0; i < 17; i++) { F.solid(RUN.abc[i], [X(i), 0, 0], .72, { c: BRASS, e: .8 + .9 * k, depth: .2 }); F.sprite(T.glow, [X(i), .26, 0], 1.9, 1.9, GOLD, { e: .1 + .1 * k, order: -1 }); } say("one in 230,000,000,000,000, at most", inoutA(t, one + .1, mid + .05, .4, .2), "mid", "bottom:110px;font-size:64px");
+};
+// the seventeen, one by one, at the times in at
+TAKE.seventeen = (t, at, t0 = 0) => { const X = i => (i - 8) * .62, f = kf(t, at.map((a, i) => [a - .1, X(i)]).concat([[at[16] + .8, X(16) - .2]])); SETS.desk(t, { lamp: [f - 2.4, 4.4, 1.6], aim: [f + .1, 0, 0], cone: 62, k: 1.9 }); F.light([f + 2.5, 1.2, -2.2], [.35, .5, .95], .2); handcam(t, [[t0, [f - 1.0, .78, 3.3], [f - .12, .34, 0]], [t0 + 6, [f - .5, .66, 2.9], [f - .3, .34, 0]]], { fov: 36, blur: .03, shake: .02 }); F.cam.p[0] = f - lerp(1.1, .3, smooth((t - t0) / 6)); flipRow(t, { nums: RUN.nums, L: RUN.abc, at: i => at[i] - .14, p: i => [X(i), 0, 0], s: .72 }); dust(t, [f, .8, 0], [6, 2, 4], 130, [1, .8, .5], .5, 1.6); };
+// a number leaves page two, finds its word in the Declaration and brings back its first letter. K: [number, leaves, word, letter, brought]
+TAKE.three = (t, K, t0, t1, end) => {
+  const m2 = onDesk(-.95, .05, 3, S1), mD = onDesk(.98, 0, -3, S1); SETS.desk(t, { cone: 92, k: .5 }); putPage(pg("b2"), m2); putPage(pg("doi"), mD); const w = n => pg("doi").items[n - 1], at = (m, it, h = .05) => apply(m, [it.x, it.y, h]);
+  const n0 = at(m2, pg("b2").items[0], 0), dd = K.map(k => at(mD, w(k[0]), 0)), see = (d, h, z) => [[d[0] * .9, h, d[2] + z], d], v = [see([n0[0] + .25, 0, n0[2] + .05], .7, .62), ...dd.map(d => see(d, .72, .66))], cam = [[t0, ...v[0]], [K[0][1] + .35, ...v[0]]];
+  K.forEach((k, i) => { cam.push([k[2] - .05, ...v[i + 1]], [(K[i + 1] ? K[i + 1][1] : t1 - .5) + .1, ...v[i + 1]]); }); cam.push([t1 + .3, ...end]); handcam(t, cam, { fov: 34, blur: .03 });
+  K.forEach(([n, a, b, ch, c], i) => { const pi = pg("b2").items[i], wi = w(n), p = at(m2, pi), d = at(mD, wi, .08), k = clamp((t - a - .15) / Math.max(.5, b - a - .15)); burn(m2, pi, String(n), FIRE, pulse(t, a - .25, .25, .7, .5));
+    if (t > a && k < 1) { const q = smooth(k), pos = vadd(vmix(p, d, q), [0, Math.sin(q * Math.PI) * .32, 0]); F.text(String(n), pos, lerp(.075, .11, Math.sin(q * 3.14)), { r: [1, 0, 0], u: vnorm([0, .7, -.7]), c: GOLD, e: 2.2 }); F.sprite(T.glow, pos, .3, .3, GOLD, { e: .35 }); }
+    const g = smooth((t - b) / .2); if (g > 0) { burn(mD, wi, D.words[n - 1], FIRE, g * (t > c + .6 ? .4 : 1), { dy: .3 }); const q = smooth((t - c + .35) / .7), home = [-.42 + i * .42, .62, .28], ini = at(mD, wi.ini, .09); F.text(ch, vmix(ini, home, q), lerp(.12, .5, q), { r: [1, 0, 0], u: vnorm(vmix([0, .3, -.95], [0, .94, -.34], q)), c: GOLD, e: 1.8, nofog: true }); } });
+};
+// when each letter of str is spoken in line l
+const abcAt = (s, l, str = RUN.abc) => { const x = s.lines[l].say.toLowerCase(), out = []; let k = -1; for (const c of str.toLowerCase()) { k = x.indexOf(c, k + 1); if (k < 0) throw new Error(`${s.id} line ${l}: no letter ${c}`); out.push(spokenAt(s.lines[l], k)); } return out; };
+
+// go down the alphabet: a word that starts with A, one with B, one with C, each number landing on a blank sheet. T0(i): when each word lights
+TAKE.down = (t, { go, T0, looks, end }) => {
+  const mD = onDesk(-.98, 0, 4, S1), mS = onDesk(1.0, .1, -4, 1.3);
+    SETS.desk(t, { cone: 92, k: .55 }); putPage(pg("doiFar"), mD); F.put(sheetMesh(.5), T.sheet, mS, [1, 1, 1, 1], [0, .04, 1, 0]); const it = i => pg("doiFar").items[RUN.nums[i] - 1], home = i => ({ x: -.36 + (i % 5) * .18, y: .42 - Math.floor(i / 5) * .19, s: .085 }), K = [[go - .2, [-1.3, 1.5, 1.7], [-.9, 0, .1]]];
+    for (let i = 0; i < 3; i++) { const p = apply(mD, [it(i).x, it(i).y, 0]); K.push([T0(i) + .15, [p[0] * .85 + .05, .95, p[2] + .8], [p[0] * .8, .05, p[2]]]); } K.push([T0(3) + .5, [-.3, 1.7, 1.6], [-.1, 0, 0]], [T0(9), [.55, 1.35, 1.25], [.55, 0, 0]], [looks + .4, [1.0, .95, .75], [1.0, 0, -.05]], [end, [1.05, .8, .62], [1.0, 0, -.06]]); handcam(t, K, { fov: 36, blur: .03 });
+    for (let i = 0; i < 17; i++) { const b = t - T0(i); if (b < 0) continue; const w = it(i), word = D.words[RUN.nums[i] - 1], p = on(mD, w.x, w.y, .012), up = ease(b / .4), g = 1 - smooth((b - (i < 3 ? 1.3 : .7)) / .5), sz = i < 3 ? .17 : .12, q = vadd(p, [0, .24 * up, .06 * up]), u = vnorm([0, .72, -.7]); burn(mD, w, word, FIRE, g, { dy: .3 });
+      if (g > 0) { const W_ = F.textWidth(word, sz), x0 = q[0] - W_ / 2, w0 = F.textWidth(word[0], sz); F.text(word[0].toUpperCase() === word[0] ? word[0] : word[0], [x0, q[1], q[2]], sz * 1.06, { r: [1, 0, 0], u, align: 0, c: alpha(GOLD, g * up), e: 2.4 }); F.text(word.slice(1), [x0 + w0, q[1], q[2]], sz, { r: [1, 0, 0], u, align: 0, c: [1, .95, .85, g * up * .8], e: 1 }); }
+      const h = home(i), k = clamp((b - (i < 3 ? .75 : .35)) / .8); if (k > 0) { const d = on(mS, h.x, h.y, .003, .5), sk = skin(mS, h.x, h.y, .5), v = smooth(k), pos = vadd(vmix(q, d, v), [0, .3 * Math.sin(v * Math.PI), 0]); if (k < 1) F.text(String(RUN.nums[i]), pos, lerp(.13, h.s * 1.3, v), { r: vnorm(vsub(apply(mS, [1, 0, 0]), apply(mS, [0, 0, 0]))), u: vnorm(vmix(u, [0, .02, -1], v)), c: GOLD, e: 2.0 }); else F.text(String(RUN.nums[i]) + (i < 16 ? "," : ""), d, h.s * 1.3, { f: "ital", r: sk[0], u: sk[1], c: [.09, .06, .05, 1], e: 0, lit: 1 }); } }
+};
+// solid letters on a table that each turn round into another letter
+function flipText(t, o) { const n = Math.max(o.from.length, o.to.length), w = o.w || .62; for (let i = 0; i < n; i++) { const b = t - o.at(i), k = smooth(clamp(b / .34)), c = Math.cos(k * Math.PI), q = Math.sin(k * Math.PI), h = b > .17 ? Math.exp(-(b - .17) * 2.4) : 0, on_ = c <= 0, ch = (on_ ? o.to : o.from)[i], same = o.keep && o.from[i] === o.to[i], x = o.p ? o.p(i) : [(i - (n - 1) / 2) * w, 0, 0]; if (!ch || ch === " ") continue; const kk = same ? 1 : on_ ? -c : c, qq = same ? 0 : on_ ? q : -q, col = on_ || same ? o.c1(i) : o.c0(i); F.solid(ch, vadd(x, [0, same ? 0 : .08 * q, 0]), o.s || .74, { r: [kk, 0, qq], c: col, e: (on_ ? o.e1 ?? .18 : o.e0 ?? .04) + (same ? 0 : (o.hot ?? 2.0) * h) + (o.lit ? o.lit(i) : 0), depth: .2 }); const g = (same ? 0 : h) * (o.hot === 0 ? 0 : 1) + (o.lit ? o.lit(i) * .5 : 0); if (g > .02) F.sprite(T.glow, vadd(x, [0, .3, .1]), 1.9, 1.9, [col[0], col[1] * .9, col[2], 1], { e: .5 * g, order: -1 }); } }

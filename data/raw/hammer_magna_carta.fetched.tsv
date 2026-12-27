@@ -1,0 +1,4 @@
+date_utc	id	url	local_path	bytes	expected_bytes	md5	note
+2026-12-06T05:07:18Z	2	https://archive.org/download/selectchartersot00stubuoft/selectchartersot00stubuoft_djvu.txt	data/raw/hammer_magna_carta/row2/selectchartersot00stubuoft_djvu.txt	1424813	1424813	1066d3ff387d82b84f37064f688b0ac2	verified
+2026-12-06T05:07:24Z	4	https://archive.org/download/stubbs-select-charters-english-constitutional-history/William%20Stubbs_Select%20Charters%20and%20other%20Illustrations%20of%20English%20Constitutional%20History(1913)_djvu.txt	data/raw/hammer_magna_carta/row4/stubbs_select_charters_1913_djvu.txt	1249106	1249106	8e14bbaeefa9dcfae9063f5be537b5c5	verified
+2026-12-06T14:02:12Z	7	https://archive.org/download/statutes-of-the-realm-v-1-1101-1377/Statutes-of-the-Realm-v1-1101-1377_djvu.txt	data/raw/hammer_magna_carta/row7/Statutes-of-the-Realm-v1-1101-1377_djvu.txt	3054329	3054329	cb9f57302b5f6517b8ee04a23cfd6d9f	verified

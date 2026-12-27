@@ -1,0 +1,8 @@
+{
+  "name": "beale-ciphers-site",
+  "private": true,
+  "description": "Pins the tool that uploads the website",
+  "devDependencies": {
+    "wrangler": "4.176.0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+ "t": "2026-12-13 16:33:40",
+ "issues": [
+  "V0661",
+  "V0264",
+  "V0464",
+  "V0707",
+  "V0799",
+  "V1096",
+  "V1143",
+  "V1366",
+  "V1704",
+  "V2027",
+  "V2239",
+  "V1866",
+  "V0663",
+  "V0236",
+  "V0424",
+  "V0709",
+  "V0840",
+  "V1113",
+  "V1141",
+  "V1365"
+ ],
+ "layouts": {
+  "av_cols": {
+   "rate": {
+    "r": 0.04512,
+    "g": 0.04585,
+    "mix": {
+     "split": 0.5451119485701618,
+     "merge": 0.3460430059853691,
+     "drop": 0.049656395477721126,
+     "insert": 0.05918864996674795
+    },
+    "words": 4676,
+    "exact": 0.7365,
+    "ci95_issues": [
+     0.03915,
+     0.06302
+    ],
+    "issues_with_good_windows": 7
+   },
+   "order": {
+    "issues": 20,
+    "stretches": 512,
+    "reference_words_in_stretches": 10737,
+    "share_in_stretches_ge_150": 0.555,
+    "share_in_stretches_ge_975": 0.097,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 1037,
+    "median_longest_stretch_per_issue": 52.5,
+    "issues_with_a_stretch_ge_975": 1,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 11085,
+     "share_in_runs_ge_975": 0.428,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 2903,
+     "median_longest_run_per_issue": 124.5,
+     "issues_with_a_run_ge_975": 2
+    }
+   },
+   "issues_measured": 20
+  },
+  "tess_av": {
+   "rate": {
+    "r": 0.05285,
+    "g": 0.04537,
+    "mix": {
+     "split": 0.5081377744133232,
+     "merge": 0.23164269492808479,
+     "drop": 0.10768357305071916,
+     "insert": 0.1525359576078728
+    },
+    "words": 4655,
+    "exact": 0.7429,
+    "ci95_issues": [
+     0.03606,
+     0.06318
+    ],
+    "issues_with_good_windows": 6
+   },
+   "order": {
+    "issues": 20,
+    "stretches": 551,
+    "reference_words_in_stretches": 12135,
+    "share_in_stretches_ge_150": 0.506,
+    "share_in_stretches_ge_975": 0.0,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 798,
+    "median_longest_stretch_per_issue": 75.0,
+    "issues_with_a_stretch_ge_975": 0,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 13199,
+     "share_in_runs_ge_975": 0.329,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 2877,
+     "median_longest_run_per_issue": 137.0,
+     "issues_with_a_run_ge_975": 2
+    }
+   },
+   "issues_measured": 20
+  }
+ },
+ "tess_cols_m883": {
+  "rate": {
+   "r": 0.078,
+   "g": 0.10539,
+   "mix": {
+    "split": 0.5735350685985382,
+    "merge": 0.37466341838697265,
+    "drop": 0.014360815489165275,
+    "insert": 0.03744069752532376
+   },
+   "words": 4449,
+   "exact": 0.6116,
+   "ci95_issues": [
+    0.06919,
+    0.09001
+   ],
+   "issues_with_good_windows": 5
+  }
+ },
+ "choice": "av_cols",
+ "rule": "av_cols (the brief's default) unless tess_av's pooled event rate is strictly lower than av_cols's; decided on the 22 pilot issues only, written to data/derived/news_reader_p2/layout.json and the report before any reference-text issue outside the pilot is read"
+}

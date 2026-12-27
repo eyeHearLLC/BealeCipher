@@ -1,0 +1,9862 @@
+{
+ "written": "2026-12-09T08:25:31",
+ "module": "beale/m877_all_streams_real.py",
+ "frozen_inputs": {
+  "m873_thresholds_frozen_at": "2026-12-08T14:11:13",
+  "gain_threshold": {
+   "B3": {
+    "3000": 3.776,
+    "all": 4.041
+   },
+   "B1_part2": {
+    "3000": 3.892,
+    "all": 4.26
+   }
+  },
+  "family_size": {
+   "B3": {
+    "3000": 3000,
+    "all": 10750
+   },
+   "B1_part2": {
+    "3000": 3000,
+    "all": 10004
+   }
+  },
+  "k3000_cutoff_stored_z": {
+   "B3": 4.2136,
+   "B1_part2": 4.3875
+  },
+  "m875_variant": "lat_slide|ext",
+  "m875_marks": {
+   "B3": 3.0,
+   "B1_part2": 3.0
+  },
+  "m875_frozen_at": "2026-12-08T21:48:16",
+  "z_hit": 7.0
+ },
+ "tally": {
+  "written": "2026-12-09T08:23:57",
+  "frozen_inputs": {
+   "m873_thresholds_frozen_at": "2026-12-08T14:11:13",
+   "gain_threshold": {
+    "B3": {
+     "3000": 3.776,
+     "all": 4.041
+    },
+    "B1_part2": {
+     "3000": 3.892,
+     "all": 4.26
+    }
+   },
+   "family_size": {
+    "B3": {
+     "3000": 3000,
+     "all": 10750
+    },
+    "B1_part2": {
+     "3000": 3000,
+     "all": 10004
+    }
+   },
+   "k3000_cutoff_stored_z": {
+    "B3": 4.2136,
+    "B1_part2": 4.3875
+   },
+   "m875_variant": "lat_slide|ext",
+   "m875_marks": {
+    "B3": 3.0,
+    "B1_part2": 3.0
+   },
+   "m875_frozen_at": "2026-12-08T21:48:16",
+   "z_hit": 7.0
+  },
+  "n_rows": 10667,
+  "errors": [],
+  "targets": {
+   "B3": {
+    "n_docs_scored": 10667,
+    "n_in_k3000": 2984,
+    "n_streams_dropped_degenerate": 1,
+    "n_without_stored_z": 0,
+    "stored_vs_recomputed_z": {
+     "n": 10667,
+     "max_abs_diff": 0.0005,
+     "n_over_0.01": 0
+    },
+    "thresholds": {
+     "3000": 3.776,
+     "all": 4.041
+    },
+    "n_flag_all": 0,
+    "n_flag_3000": 0,
+    "n_flag_scan": 0,
+    "flagged": [],
+    "undropped_crossings_from_degenerate_streams": [
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__monroe",
+      "n_words": 975,
+      "gain_undropped": 160691361698.678,
+      "degenerate_streams": [
+       "h1"
+      ]
+     }
+    ],
+    "top5_all": [
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__nj08",
+      "n_words": 990,
+      "gain": 2.712,
+      "stream": "hs",
+      "start0": 1,
+      "slips": 6,
+      "z_scan_stream": 1.022,
+      "z_doc_recomputed": 1.18,
+      "z_doc_stored": 1.1803,
+      "in_k3000": false,
+      "stream_len": 991,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.309,
+       "hs": 2.712
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N10956",
+      "n_words": 1093,
+      "gain": 2.659,
+      "stream": "h1",
+      "start0": 2,
+      "slips": 5,
+      "z_scan_stream": 2.357,
+      "z_doc_recomputed": 2.377,
+      "z_doc_stored": 2.3769,
+      "in_k3000": false,
+      "stream_len": 1093,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.659,
+       "hs": 2.554,
+       "eol": 2.016
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N11109",
+      "n_words": 1978,
+      "gain": 2.641,
+      "stream": "h1",
+      "start0": 101,
+      "slips": 4,
+      "z_scan_stream": 2.605,
+      "z_doc_recomputed": 2.936,
+      "z_doc_stored": 2.9356,
+      "in_k3000": false,
+      "stream_len": 1978,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.641,
+       "hs": 1.031,
+       "eol": 1.089
+      },
+      "dropped": []
+     },
+     {
+      "source": "ecco",
+      "id": "K125097",
+      "n_words": 1101,
+      "gain": 2.586,
+      "stream": "hs",
+      "start0": 113,
+      "slips": 5,
+      "z_scan_stream": 2.379,
+      "z_doc_recomputed": 2.73,
+      "z_doc_stored": 2.7301,
+      "in_k3000": false,
+      "stream_len": 1104,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.27,
+       "hs": 2.586,
+       "eol": 0.92
+      },
+      "dropped": []
+     },
+     {
+      "source": "ecco",
+      "id": "K099329",
+      "n_words": 985,
+      "gain": 2.538,
+      "stream": "h1",
+      "start0": 3,
+      "slips": 7,
+      "z_scan_stream": 1.764,
+      "z_doc_recomputed": 1.764,
+      "z_doc_stored": 1.7638,
+      "in_k3000": false,
+      "stream_len": 985,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.538,
+       "eol": 0.308
+      },
+      "dropped": []
+     }
+    ],
+    "top5_k3000": [
+     {
+      "source": "ecco",
+      "id": "K111410",
+      "n_words": 75611,
+      "gain": 1.952,
+      "stream": "h1",
+      "start0": 68182,
+      "slips": 3,
+      "z_scan_stream": 4.112,
+      "z_doc_recomputed": 4.717,
+      "z_doc_stored": 4.717,
+      "in_k3000": true,
+      "stream_len": 75611,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 1.952,
+       "hs": 0.202,
+       "eol": 0.357
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N09390",
+      "n_words": 5953,
+      "gain": 1.931,
+      "stream": "h1",
+      "start0": 2680,
+      "slips": 5,
+      "z_scan_stream": 3.98,
+      "z_doc_recomputed": 4.778,
+      "z_doc_stored": 4.7784,
+      "in_k3000": true,
+      "stream_len": 5953,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 1.931,
+       "hs": 1.029,
+       "eol": 1.059
+      },
+      "dropped": []
+     },
+     {
+      "source": "wright",
+      "id": "VAC8065",
+      "n_words": 99168,
+      "gain": 1.859,
+      "stream": "hs",
+      "start0": 63696,
+      "slips": 4,
+      "z_scan_stream": 4.241,
+      "z_doc_recomputed": 4.309,
+      "z_doc_stored": 4.3093,
+      "in_k3000": true,
+      "stream_len": 100282,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 0.131,
+       "hs": 1.859
+      },
+      "dropped": []
+     },
+     {
+      "source": "ecco",
+      "id": "K093079",
+      "n_words": 52775,
+      "gain": 1.821,
+      "stream": "eol",
+      "start0": 415,
+      "slips": 5,
+      "z_scan_stream": 4.1,
+      "z_doc_recomputed": 4.419,
+      "z_doc_stored": 4.4192,
+      "in_k3000": true,
+      "stream_len": 53202,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 0.266,
+       "hs": 0.659,
+       "eol": 1.821
+      },
+      "dropped": []
+     },
+     {
+      "source": "ecco",
+      "id": "K107078",
+      "n_words": 40107,
+      "gain": 1.821,
+      "stream": "eol",
+      "start0": 39980,
+      "slips": 4,
+      "z_scan_stream": 4.047,
+      "z_doc_recomputed": 4.517,
+      "z_doc_stored": 4.5171,
+      "in_k3000": true,
+      "stream_len": 41068,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 0.337,
+       "hs": 0.796,
+       "eol": 1.821
+      },
+      "dropped": []
+     }
+    ],
+    "top5_four_corpora": [
+     {
+      "source": "evans",
+      "id": "N10956",
+      "n_words": 1093,
+      "gain": 2.659,
+      "stream": "h1",
+      "start0": 2,
+      "slips": 5,
+      "z_scan_stream": 2.357,
+      "z_doc_recomputed": 2.377,
+      "z_doc_stored": 2.3769,
+      "in_k3000": false,
+      "stream_len": 1093,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.659,
+       "hs": 2.554,
+       "eol": 2.016
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N11109",
+      "n_words": 1978,
+      "gain": 2.641,
+      "stream": "h1",
+      "start0": 101,
+      "slips": 4,
+      "z_scan_stream": 2.605,
+      "z_doc_recomputed": 2.936,
+      "z_doc_stored": 2.9356,
+      "in_k3000": false,
+      "stream_len": 1978,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.641,
+       "hs": 1.031,
+       "eol": 1.089
+      },
+      "dropped": []
+     },
+     {
+      "source": "ecco",
+      "id": "K125097",
+      "n_words": 1101,
+      "gain": 2.586,
+      "stream": "hs",
+      "start0": 113,
+      "slips": 5,
+      "z_scan_stream": 2.379,
+      "z_doc_recomputed": 2.73,
+      "z_doc_stored": 2.7301,
+      "in_k3000": false,
+      "stream_len": 1104,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.27,
+       "hs": 2.586,
+       "eol": 0.92
+      },
+      "dropped": []
+     },
+     {
+      "source": "ecco",
+      "id": "K099329",
+      "n_words": 985,
+      "gain": 2.538,
+      "stream": "h1",
+      "start0": 3,
+      "slips": 7,
+      "z_scan_stream": 1.764,
+      "z_doc_recomputed": 1.764,
+      "z_doc_stored": 1.7638,
+      "in_k3000": false,
+      "stream_len": 985,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.538,
+       "eol": 0.308
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N00060",
+      "n_words": 1029,
+      "gain": 2.493,
+      "stream": "h1",
+      "start0": 42,
+      "slips": 6,
+      "z_scan_stream": 1.956,
+      "z_doc_recomputed": 2.469,
+      "z_doc_stored": 2.4693,
+      "in_k3000": false,
+      "stream_len": 1029,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.493,
+       "hs": 1.285,
+       "eol": 0.731
+      },
+      "dropped": []
+     }
+    ],
+    "n_docs_four_corpora": 10372,
+    "gain_quantiles": {
+     "0.5": 0.742,
+     "0.95": 1.419,
+     "0.99": 1.78
+    },
+    "max_gain_by_source": {
+     "docsouth": 2.047,
+     "ecco": 2.586,
+     "evans": 2.659,
+     "h097_avalon": 2.712,
+     "h097_ia": 0.98,
+     "ia_txt": 1.235,
+     "ia_xml": 0.984,
+     "kjv_pg": 0.729,
+     "kjv_vpl": 0.764,
+     "wright": 1.859
+    },
+    "n_by_source": {
+     "docsouth": 612,
+     "ecco": 2280,
+     "evans": 4606,
+     "h097_avalon": 218,
+     "h097_ia": 18,
+     "ia_txt": 42,
+     "ia_xml": 15,
+     "kjv_pg": 1,
+     "kjv_vpl": 1,
+     "wright": 2874
+    }
+   },
+   "B1_part2": {
+    "n_docs_scored": 9920,
+    "n_in_k3000": 2979,
+    "n_streams_dropped_degenerate": 2021,
+    "n_without_stored_z": 0,
+    "stored_vs_recomputed_z": {
+     "n": 9920,
+     "max_abs_diff": 0.0005,
+     "n_over_0.01": 0
+    },
+    "thresholds": {
+     "3000": 3.892,
+     "all": 4.26
+    },
+    "n_flag_all": 0,
+    "n_flag_3000": 0,
+    "n_flag_scan": 0,
+    "flagged": [],
+    "undropped_crossings_from_degenerate_streams": [
+     {
+      "source": "evans",
+      "id": "N00026",
+      "n_words": 1233,
+      "gain_undropped": 424776910585.606,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00068",
+      "n_words": 1258,
+      "gain_undropped": 149227609971.712,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00090",
+      "n_words": 2413,
+      "gain_undropped": 119730141385.192,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00115",
+      "n_words": 2498,
+      "gain_undropped": 127730197078.545,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00122",
+      "n_words": 2643,
+      "gain_undropped": 258534759570.548,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00144",
+      "n_words": 1057,
+      "gain_undropped": 291939542991.172,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00175",
+      "n_words": 2109,
+      "gain_undropped": 198018045670.733,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00181",
+      "n_words": 2805,
+      "gain_undropped": 204034010313.714,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00211",
+      "n_words": 2251,
+      "gain_undropped": 170030064138.185,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00229",
+      "n_words": 1719,
+      "gain_undropped": 225030406111.689,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00241",
+      "n_words": 1916,
+      "gain_undropped": 103230526976.263,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00250",
+      "n_words": 1589,
+      "gain_undropped": 256001756888.877,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00265",
+      "n_words": 2612,
+      "gain_undropped": 304958695384.084,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00327",
+      "n_words": 1539,
+      "gain_undropped": 188268624701.301,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00368",
+      "n_words": 2845,
+      "gain_undropped": 259567604954.22,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00397",
+      "n_words": 2615,
+      "gain_undropped": 325457277021.99,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00410",
+      "n_words": 1942,
+      "gain_undropped": 254696861340.685,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00439",
+      "n_words": 1167,
+      "gain_undropped": 272344788554.397,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00467",
+      "n_words": 1882,
+      "gain_undropped": 312132635300.566,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00485",
+      "n_words": 1024,
+      "gain_undropped": 306584736925.229,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00502",
+      "n_words": 1525,
+      "gain_undropped": 251909017562.866,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00510",
+      "n_words": 1510,
+      "gain_undropped": 228978449892.001,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00519",
+      "n_words": 2401,
+      "gain_undropped": 230714099583.518,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00535",
+      "n_words": 1115,
+      "gain_undropped": 161501240500.3,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00537",
+      "n_words": 1557,
+      "gain_undropped": 298466628770.736,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00541",
+      "n_words": 1029,
+      "gain_undropped": 166126517237.574,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00550",
+      "n_words": 1622,
+      "gain_undropped": 183913361221.264,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00575",
+      "n_words": 1869,
+      "gain_undropped": 243612278696.042,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00577",
+      "n_words": 1922,
+      "gain_undropped": 194010718459.102,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00612",
+      "n_words": 1919,
+      "gain_undropped": 172403475095.988,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00614",
+      "n_words": 1472,
+      "gain_undropped": 160311983329.307,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00656",
+      "n_words": 2364,
+      "gain_undropped": 207802677461.188,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00667",
+      "n_words": 2002,
+      "gain_undropped": 193783188939.478,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00699",
+      "n_words": 1017,
+      "gain_undropped": 168441130034.027,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00740",
+      "n_words": 1770,
+      "gain_undropped": 354630074700.359,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00763",
+      "n_words": 2340,
+      "gain_undropped": 295445544926.683,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00765",
+      "n_words": 2101,
+      "gain_undropped": 165768673948.92,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00790",
+      "n_words": 1720,
+      "gain_undropped": 337915802308.601,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00794",
+      "n_words": 2777,
+      "gain_undropped": 162985101006.805,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00937",
+      "n_words": 2546,
+      "gain_undropped": 211074699542.913,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00963",
+      "n_words": 2405,
+      "gain_undropped": 147443565141.733,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01595",
+      "n_words": 1620,
+      "gain_undropped": 550430436609.642,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01650",
+      "n_words": 2031,
+      "gain_undropped": 319065810016.497,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01743",
+      "n_words": 2500,
+      "gain_undropped": 157126323969.801,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01819",
+      "n_words": 2289,
+      "gain_undropped": 177237602675.46,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01881",
+      "n_words": 1988,
+      "gain_undropped": 226904958774.039,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01910",
+      "n_words": 1748,
+      "gain_undropped": 232029202666.697,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01912",
+      "n_words": 1283,
+      "gain_undropped": 257397903123.469,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01925",
+      "n_words": 1988,
+      "gain_undropped": 175946467942.364,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02166",
+      "n_words": 2171,
+      "gain_undropped": 323393735854.956,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02230",
+      "n_words": 1530,
+      "gain_undropped": 249500710097.923,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02400",
+      "n_words": 1026,
+      "gain_undropped": 151334553286.194,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02433",
+      "n_words": 1469,
+      "gain_undropped": 70786610293.618,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02695",
+      "n_words": 1429,
+      "gain_undropped": 266929724592.105,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03025",
+      "n_words": 1535,
+      "gain_undropped": 315975542620.447,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03174",
+      "n_words": 1746,
+      "gain_undropped": 283875696145.453,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03417",
+      "n_words": 1744,
+      "gain_undropped": 175320419084.604,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03784",
+      "n_words": 2135,
+      "gain_undropped": 323911656137.448,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N04066",
+      "n_words": 1843,
+      "gain_undropped": 155871395129.482,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05002",
+      "n_words": 1005,
+      "gain_undropped": 316251790791.846,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05275",
+      "n_words": 2203,
+      "gain_undropped": 281179071622.646,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05282",
+      "n_words": 2699,
+      "gain_undropped": 189832084815.219,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05550",
+      "n_words": 2141,
+      "gain_undropped": 257443144390.437,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05695",
+      "n_words": 2048,
+      "gain_undropped": 227705972370.995,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06026",
+      "n_words": 1743,
+      "gain_undropped": 266717407864.389,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06432",
+      "n_words": 2078,
+      "gain_undropped": 227616033370.088,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06462",
+      "n_words": 1626,
+      "gain_undropped": 217303170268.559,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06502",
+      "n_words": 2075,
+      "gain_undropped": 174329400445.87,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06788",
+      "n_words": 2847,
+      "gain_undropped": 344273051264.969,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07208",
+      "n_words": 1928,
+      "gain_undropped": 220990209334.149,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07312",
+      "n_words": 1612,
+      "gain_undropped": 256461986008.182,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07430",
+      "n_words": 2842,
+      "gain_undropped": 292486973514.127,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07517",
+      "n_words": 2372,
+      "gain_undropped": 274161965134.059,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07585",
+      "n_words": 1196,
+      "gain_undropped": 315319311197.165,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07594",
+      "n_words": 1134,
+      "gain_undropped": 233373117600.223,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07683",
+      "n_words": 1284,
+      "gain_undropped": 207225600239.549,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07702",
+      "n_words": 1765,
+      "gain_undropped": 99616854137.163,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07783",
+      "n_words": 2730,
+      "gain_undropped": 295547939190.144,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N08070",
+      "n_words": 2569,
+      "gain_undropped": 220360065196.488,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N08341",
+      "n_words": 2047,
+      "gain_undropped": 474538261867.412,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N08721",
+      "n_words": 1513,
+      "gain_undropped": 158740206930.031,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N08744",
+      "n_words": 2781,
+      "gain_undropped": 204497109655.398,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N09498",
+      "n_words": 2665,
+      "gain_undropped": 346270450825.094,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N09502",
+      "n_words": 1543,
+      "gain_undropped": 213924077546.098,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10378",
+      "n_words": 1150,
+      "gain_undropped": 147976442931.933,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10824",
+      "n_words": 2094,
+      "gain_undropped": 344384454837.566,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10880",
+      "n_words": 1964,
+      "gain_undropped": 330054736980.671,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10916",
+      "n_words": 1409,
+      "gain_undropped": 231700602835.015,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10932",
+      "n_words": 1797,
+      "gain_undropped": 330666077481.972,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10956",
+      "n_words": 1093,
+      "gain_undropped": 225866861282.053,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10979",
+      "n_words": 2032,
+      "gain_undropped": 219619114682.605,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10991",
+      "n_words": 1993,
+      "gain_undropped": 228673023426.264,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11001",
+      "n_words": 2159,
+      "gain_undropped": 359322868359.434,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11011",
+      "n_words": 2157,
+      "gain_undropped": 218433403892.149,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11018",
+      "n_words": 2008,
+      "gain_undropped": 242977141567.365,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11023",
+      "n_words": 1725,
+      "gain_undropped": 166359248268.642,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11027",
+      "n_words": 2533,
+      "gain_undropped": 344506052146.004,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11031",
+      "n_words": 1367,
+      "gain_undropped": 311434514269.568,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11034",
+      "n_words": 1924,
+      "gain_undropped": 207772961000.155,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11036",
+      "n_words": 1703,
+      "gain_undropped": 241665830949.495,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11038",
+      "n_words": 1839,
+      "gain_undropped": 244167393810.113,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11040",
+      "n_words": 1203,
+      "gain_undropped": 271674353976.725,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11042",
+      "n_words": 2359,
+      "gain_undropped": 371766673023.678,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11044",
+      "n_words": 2090,
+      "gain_undropped": 116536686274.783,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11076",
+      "n_words": 2586,
+      "gain_undropped": 256991576535.143,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11173",
+      "n_words": 1872,
+      "gain_undropped": 251492892047.6,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11180",
+      "n_words": 1317,
+      "gain_undropped": 158981665920.98,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11190",
+      "n_words": 2662,
+      "gain_undropped": 238568675479.705,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11490",
+      "n_words": 2506,
+      "gain_undropped": 140094905804.208,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11512",
+      "n_words": 2612,
+      "gain_undropped": 181911213988.277,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12009",
+      "n_words": 1360,
+      "gain_undropped": 288705300671.495,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12166",
+      "n_words": 2814,
+      "gain_undropped": 329882246888.336,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12281",
+      "n_words": 1277,
+      "gain_undropped": 269940454476.9,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12734",
+      "n_words": 2355,
+      "gain_undropped": 188500315430.08,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13330",
+      "n_words": 1327,
+      "gain_undropped": 156037142805.731,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13451",
+      "n_words": 1964,
+      "gain_undropped": 278830234644.113,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13535",
+      "n_words": 1633,
+      "gain_undropped": 201364264227.569,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13927",
+      "n_words": 2731,
+      "gain_undropped": 216294689577.109,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N14445",
+      "n_words": 2714,
+      "gain_undropped": 284246734484.215,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N15168",
+      "n_words": 1525,
+      "gain_undropped": 237411054384.287,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N15818",
+      "n_words": 1921,
+      "gain_undropped": 223652739233.526,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N15912",
+      "n_words": 1693,
+      "gain_undropped": 299691423342.542,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N16251",
+      "n_words": 2836,
+      "gain_undropped": 243122838317.773,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N16470",
+      "n_words": 2709,
+      "gain_undropped": 309149377215.713,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N16987",
+      "n_words": 2347,
+      "gain_undropped": 255423440810.568,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17114",
+      "n_words": 2020,
+      "gain_undropped": 409848655535.094,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17220",
+      "n_words": 1549,
+      "gain_undropped": 218821973279.358,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17317",
+      "n_words": 2229,
+      "gain_undropped": 98923773627.573,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17339",
+      "n_words": 2582,
+      "gain_undropped": 370712019622.901,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17719",
+      "n_words": 1770,
+      "gain_undropped": 351193889544.325,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17725",
+      "n_words": 1066,
+      "gain_undropped": 215796232990.13,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17987",
+      "n_words": 2697,
+      "gain_undropped": 342945345728.344,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N18130",
+      "n_words": 1540,
+      "gain_undropped": 130740542887.108,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N18383",
+      "n_words": 1715,
+      "gain_undropped": 139527478785.377,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N18546",
+      "n_words": 1625,
+      "gain_undropped": 54175640609.104,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N18621",
+      "n_words": 2195,
+      "gain_undropped": 97021923187.845,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N18975",
+      "n_words": 2541,
+      "gain_undropped": 342886334446.849,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N19067",
+      "n_words": 1011,
+      "gain_undropped": 192737456686.627,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N19291",
+      "n_words": 2112,
+      "gain_undropped": 204209466455.833,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N19945",
+      "n_words": 1628,
+      "gain_undropped": 165373827483.493,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20212",
+      "n_words": 2263,
+      "gain_undropped": 116058926107.032,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20448",
+      "n_words": 2199,
+      "gain_undropped": 285147570337.13,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N21265",
+      "n_words": 2323,
+      "gain_undropped": 305799847630.443,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N21442",
+      "n_words": 1609,
+      "gain_undropped": 323010400943.818,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N21542",
+      "n_words": 1130,
+      "gain_undropped": 97581016289.077,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N21669",
+      "n_words": 2691,
+      "gain_undropped": 262426646192.741,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N21764",
+      "n_words": 2475,
+      "gain_undropped": 137553467244.58,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N21772",
+      "n_words": 1753,
+      "gain_undropped": 299142813759.218,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N22281",
+      "n_words": 1366,
+      "gain_undropped": 192937441577.482,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N22681",
+      "n_words": 1665,
+      "gain_undropped": 214504712647.563,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N22975",
+      "n_words": 1550,
+      "gain_undropped": 352618333227.765,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N23154",
+      "n_words": 1939,
+      "gain_undropped": 349139576939.525,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N23388",
+      "n_words": 2457,
+      "gain_undropped": 182215985761.195,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N23443",
+      "n_words": 2448,
+      "gain_undropped": 264509097556.21,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N23631",
+      "n_words": 2834,
+      "gain_undropped": 210748452465.634,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N23756",
+      "n_words": 2419,
+      "gain_undropped": 225631329790.955,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24061",
+      "n_words": 2531,
+      "gain_undropped": 255138141932.595,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24086",
+      "n_words": 1836,
+      "gain_undropped": 282162118188.054,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24094",
+      "n_words": 1227,
+      "gain_undropped": 165149522364.331,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24300",
+      "n_words": 2750,
+      "gain_undropped": 269375055932.539,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24378",
+      "n_words": 2230,
+      "gain_undropped": 259950879302.439,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24544",
+      "n_words": 2466,
+      "gain_undropped": 107599924614.958,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24741",
+      "n_words": 2437,
+      "gain_undropped": 138932248020.478,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25488",
+      "n_words": 1950,
+      "gain_undropped": 206222901390.296,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N26488",
+      "n_words": 1691,
+      "gain_undropped": 450265021186.167,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N26517",
+      "n_words": 2222,
+      "gain_undropped": 266126739250.502,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N26630",
+      "n_words": 2000,
+      "gain_undropped": 210783166517.398,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27083",
+      "n_words": 1927,
+      "gain_undropped": 305815395434.953,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27248",
+      "n_words": 2322,
+      "gain_undropped": 256446836079.049,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27259",
+      "n_words": 1310,
+      "gain_undropped": 197180871411.535,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27664",
+      "n_words": 2571,
+      "gain_undropped": 292833325180.594,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27688",
+      "n_words": 2179,
+      "gain_undropped": 238153830985.165,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27760",
+      "n_words": 2676,
+      "gain_undropped": 249155879404.0,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27973",
+      "n_words": 2084,
+      "gain_undropped": 274133221512.822,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28167",
+      "n_words": 2476,
+      "gain_undropped": 228483219238.722,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28220",
+      "n_words": 2875,
+      "gain_undropped": 267089395277.753,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28349",
+      "n_words": 2332,
+      "gain_undropped": 215335507101.568,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28657",
+      "n_words": 2381,
+      "gain_undropped": 140874731579.011,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28935",
+      "n_words": 2899,
+      "gain_undropped": 68792241945.911,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29455",
+      "n_words": 2566,
+      "gain_undropped": 294761483692.28,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29464",
+      "n_words": 2776,
+      "gain_undropped": 161014026384.261,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29531",
+      "n_words": 1026,
+      "gain_undropped": 375638323964.797,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29543",
+      "n_words": 1797,
+      "gain_undropped": 177449365904.094,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29548",
+      "n_words": 1770,
+      "gain_undropped": 263054170025.89,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29556",
+      "n_words": 1268,
+      "gain_undropped": 196395798128.135,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29871",
+      "n_words": 2489,
+      "gain_undropped": 159174972025.144,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29905",
+      "n_words": 2142,
+      "gain_undropped": 205603006185.06,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N30255",
+      "n_words": 2638,
+      "gain_undropped": 133458970060.686,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N30306",
+      "n_words": 1033,
+      "gain_undropped": 253888222948.915,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N30594",
+      "n_words": 1034,
+      "gain_undropped": 232612542400.79,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N30663",
+      "n_words": 1298,
+      "gain_undropped": 238455610643.245,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N30950",
+      "n_words": 2481,
+      "gain_undropped": 383062926136.029,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N31366",
+      "n_words": 1011,
+      "gain_undropped": 174661832607.061,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N32160",
+      "n_words": 1714,
+      "gain_undropped": 299449766563.833,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N32516",
+      "n_words": 1902,
+      "gain_undropped": 133442501546.486,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N33152",
+      "n_words": 1062,
+      "gain_undropped": 191945043024.143,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N34509",
+      "n_words": 2607,
+      "gain_undropped": 353736922671.941,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N36113",
+      "n_words": 2648,
+      "gain_undropped": 173413204610.156,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N36305",
+      "n_words": 1752,
+      "gain_undropped": 218483051686.425,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N36333",
+      "n_words": 2763,
+      "gain_undropped": 177936903533.444,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K000685",
+      "n_words": 2618,
+      "gain_undropped": 178108566443.636,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K000780",
+      "n_words": 1411,
+      "gain_undropped": 475521022483.85,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K001439",
+      "n_words": 2178,
+      "gain_undropped": 194833053269.954,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K002428",
+      "n_words": 2124,
+      "gain_undropped": 122779807093.826,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K004597",
+      "n_words": 1431,
+      "gain_undropped": 269695270483.134,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K004879",
+      "n_words": 2075,
+      "gain_undropped": 214377069013.295,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K004944",
+      "n_words": 2742,
+      "gain_undropped": 177299573873.784,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K006014",
+      "n_words": 2225,
+      "gain_undropped": 11309531723.954,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K006240",
+      "n_words": 2435,
+      "gain_undropped": 292563247527.341,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K007022",
+      "n_words": 1704,
+      "gain_undropped": 291294761792.639,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K008839",
+      "n_words": 2770,
+      "gain_undropped": 212689513178.884,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K011519",
+      "n_words": 1274,
+      "gain_undropped": 217392367948.673,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K011766",
+      "n_words": 2654,
+      "gain_undropped": 306901149811.085,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K012406",
+      "n_words": 1997,
+      "gain_undropped": 368141100720.96,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K013196",
+      "n_words": 2831,
+      "gain_undropped": 269136596722.618,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K014954",
+      "n_words": 1148,
+      "gain_undropped": 268136561108.555,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K015178",
+      "n_words": 1949,
+      "gain_undropped": 246175873317.902,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K015461",
+      "n_words": 2130,
+      "gain_undropped": 168169216327.729,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K019952",
+      "n_words": 2453,
+      "gain_undropped": 198061455484.372,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K020293",
+      "n_words": 1631,
+      "gain_undropped": 223142040504.137,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K022474",
+      "n_words": 1291,
+      "gain_undropped": 270597109840.614,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K022849",
+      "n_words": 2524,
+      "gain_undropped": 461103777410.133,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023138",
+      "n_words": 2378,
+      "gain_undropped": 506996431534.696,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023148",
+      "n_words": 2202,
+      "gain_undropped": 337563050904.841,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023156",
+      "n_words": 1645,
+      "gain_undropped": 280783958373.729,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023163",
+      "n_words": 2036,
+      "gain_undropped": 526913271072.976,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023175",
+      "n_words": 2158,
+      "gain_undropped": 257739666573.872,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023186",
+      "n_words": 2708,
+      "gain_undropped": 420844605497.991,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023191",
+      "n_words": 2078,
+      "gain_undropped": 324977220829.66,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023226",
+      "n_words": 1886,
+      "gain_undropped": 418581333957.684,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023293",
+      "n_words": 2735,
+      "gain_undropped": 250864433705.615,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023997",
+      "n_words": 1081,
+      "gain_undropped": 219327067255.591,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K024142",
+      "n_words": 2764,
+      "gain_undropped": 154621403316.976,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K024307",
+      "n_words": 2354,
+      "gain_undropped": 128538980361.35,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K024393",
+      "n_words": 2788,
+      "gain_undropped": 340400688134.589,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K024661",
+      "n_words": 1789,
+      "gain_undropped": 317661282333.914,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K024720",
+      "n_words": 1511,
+      "gain_undropped": 150131796717.26,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K024870",
+      "n_words": 2399,
+      "gain_undropped": 145742043038.273,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K024903",
+      "n_words": 2514,
+      "gain_undropped": 209077583631.902,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K025748",
+      "n_words": 2329,
+      "gain_undropped": 233624896052.565,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K026247",
+      "n_words": 2005,
+      "gain_undropped": 206629838974.146,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K028766",
+      "n_words": 2020,
+      "gain_undropped": 193375154323.516,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K029653",
+      "n_words": 2086,
+      "gain_undropped": 229572580558.311,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K029870",
+      "n_words": 1155,
+      "gain_undropped": 324792047022.24,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K030743",
+      "n_words": 2333,
+      "gain_undropped": 134821207193.7,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K032515",
+      "n_words": 2769,
+      "gain_undropped": 196367860223.703,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K033670",
+      "n_words": 1352,
+      "gain_undropped": 244307983343.242,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K035592",
+      "n_words": 1376,
+      "gain_undropped": 176657684362.969,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K035739",
+      "n_words": 1594,
+      "gain_undropped": 227447970503.779,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K036801",
+      "n_words": 2771,
+      "gain_undropped": 303528902998.308,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K037587",
+      "n_words": 1029,
+      "gain_undropped": 222698937658.328,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K037709",
+      "n_words": 2229,
+      "gain_undropped": 392041930048.412,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K040829",
+      "n_words": 2429,
+      "gain_undropped": 204115462839.796,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K041189",
+      "n_words": 1710,
+      "gain_undropped": 262782336814.611,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K041283",
+      "n_words": 1029,
+      "gain_undropped": 485551618686.443,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K041393",
+      "n_words": 2722,
+      "gain_undropped": 183544069241.098,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K042178",
+      "n_words": 2216,
+      "gain_undropped": 359499522727.401,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K043977",
+      "n_words": 1456,
+      "gain_undropped": 255146932755.252,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K045163",
+      "n_words": 2321,
+      "gain_undropped": 202068647771.02,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K046500",
+      "n_words": 994,
+      "gain_undropped": 119585158357.283,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K046809",
+      "n_words": 1317,
+      "gain_undropped": 225589824259.472,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K048101",
+      "n_words": 1527,
+      "gain_undropped": 236607254126.448,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K049285",
+      "n_words": 1957,
+      "gain_undropped": 268444216136.381,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K050275",
+      "n_words": 1955,
+      "gain_undropped": 145757366223.351,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K060679",
+      "n_words": 1920,
+      "gain_undropped": 235185331853.639,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K060857",
+      "n_words": 1830,
+      "gain_undropped": 201783004681.014,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K060978",
+      "n_words": 1527,
+      "gain_undropped": 198132948093.475,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K062800",
+      "n_words": 1394,
+      "gain_undropped": 182376689849.558,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K063010",
+      "n_words": 1650,
+      "gain_undropped": 361087490891.337,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K063754",
+      "n_words": 2521,
+      "gain_undropped": 124639918183.208,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K068860",
+      "n_words": 1718,
+      "gain_undropped": 287363054668.022,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K073751",
+      "n_words": 1944,
+      "gain_undropped": 256073155203.816,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K074652",
+      "n_words": 1538,
+      "gain_undropped": 235509637851.04,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K075827",
+      "n_words": 1070,
+      "gain_undropped": 288743643132.053,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K077880",
+      "n_words": 1350,
+      "gain_undropped": 214673831148.546,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K080492",
+      "n_words": 2363,
+      "gain_undropped": 228879969219.687,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K084761",
+      "n_words": 2118,
+      "gain_undropped": 340483587271.148,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K089235",
+      "n_words": 2840,
+      "gain_undropped": 316838630142.702,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K090103",
+      "n_words": 2724,
+      "gain_undropped": 206482190411.19,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K090934",
+      "n_words": 2139,
+      "gain_undropped": 91920266964.044,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K093442",
+      "n_words": 2364,
+      "gain_undropped": 149947329732.767,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K097659",
+      "n_words": 2082,
+      "gain_undropped": 303706290254.255,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K097986",
+      "n_words": 1424,
+      "gain_undropped": 149724649079.743,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K099329",
+      "n_words": 985,
+      "gain_undropped": 328324006684.723,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K100410",
+      "n_words": 1261,
+      "gain_undropped": 238860974357.825,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K100666",
+      "n_words": 1124,
+      "gain_undropped": 207334263915.035,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K101911",
+      "n_words": 1990,
+      "gain_undropped": 254367510988.781,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K103238",
+      "n_words": 2547,
+      "gain_undropped": 278638851220.968,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K104119",
+      "n_words": 1018,
+      "gain_undropped": 185001234532.936,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K105759",
+      "n_words": 1739,
+      "gain_undropped": 236233564051.785,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K106115",
+      "n_words": 1378,
+      "gain_undropped": 174847903358.975,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K108266",
+      "n_words": 2570,
+      "gain_undropped": 205918968298.811,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K108982",
+      "n_words": 2291,
+      "gain_undropped": 139049624323.462,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K113595",
+      "n_words": 1330,
+      "gain_undropped": 140570868249.875,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K114081",
+      "n_words": 2326,
+      "gain_undropped": 234486625892.173,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K114806",
+      "n_words": 978,
+      "gain_undropped": 73779416620.923,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K115236",
+      "n_words": 1734,
+      "gain_undropped": 137898224343.058,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K117112",
+      "n_words": 2832,
+      "gain_undropped": 160088009389.651,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K117731",
+      "n_words": 1719,
+      "gain_undropped": 271395347509.354,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K118948",
+      "n_words": 1820,
+      "gain_undropped": 230738619132.824,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K122987",
+      "n_words": 1475,
+      "gain_undropped": 171497725213.839,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K124613",
+      "n_words": 1054,
+      "gain_undropped": 137599970366.794,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K127472",
+      "n_words": 1012,
+      "gain_undropped": 146838865862.782,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K128984",
+      "n_words": 2741,
+      "gain_undropped": 193131051262.859,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "church-convocation-convocation",
+      "n_words": 2004,
+      "gain_undropped": 356614720783.05,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "fpn-wrightmarcus-wright",
+      "n_words": 2317,
+      "gain_undropped": 429872336494.96,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-bethune-bethune",
+      "n_words": 1477,
+      "gain_undropped": 310679498592.757,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-gallaudet-gallaudet",
+      "n_words": 2656,
+      "gain_undropped": 225953714640.578,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-griswold-griswold",
+      "n_words": 2334,
+      "gain_undropped": 239862599940.161,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-hammon-hammon",
+      "n_words": 2846,
+      "gain_undropped": 352803771518.817,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-jennings-jennings",
+      "n_words": 2777,
+      "gain_undropped": 265274001854.409,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-parkerh-parkerh",
+      "n_words": 2543,
+      "gain_undropped": 170289579311.751,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-twain-twain",
+      "n_words": 2170,
+      "gain_undropped": 142228693824.106,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-upham-upham",
+      "n_words": 2703,
+      "gain_undropped": 170531886183.564,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "wright",
+      "id": "VAC5615",
+      "n_words": 1724,
+      "gain_undropped": 218323483727.753,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "wright",
+      "id": "VAC6791",
+      "n_words": 2258,
+      "gain_undropped": 280887645157.204,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__charter_005",
+      "n_words": 1457,
+      "gain_undropped": 253437823421.319,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__ct02",
+      "n_words": 1476,
+      "gain_undropped": 245486816792.626,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__me04",
+      "n_words": 1872,
+      "gain_undropped": 222620766262.532,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__nc02",
+      "n_words": 1315,
+      "gain_undropped": 323416407851.927,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__nh02",
+      "n_words": 1123,
+      "gain_undropped": 202025473309.483,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__nh04",
+      "n_words": 1270,
+      "gain_undropped": 15312220122.653,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__nj01",
+      "n_words": 1319,
+      "gain_undropped": 122259084051.445,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__nj04",
+      "n_words": 1268,
+      "gain_undropped": 196902874581.684,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__order",
+      "n_words": 1995,
+      "gain_undropped": 170713062838.343,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__pa02",
+      "n_words": 1649,
+      "gain_undropped": 28208567015.228,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__va04",
+      "n_words": 1032,
+      "gain_undropped": 70480153491.642,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__albany",
+      "n_words": 1179,
+      "gain_undropped": 164269070150.001,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__anne_1710",
+      "n_words": 2469,
+      "gain_undropped": 196927658614.622,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__art_of_cap_1781",
+      "n_words": 1228,
+      "gain_undropped": 145084207847.571,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__assoc_of_va_conv_1774",
+      "n_words": 1818,
+      "gain_undropped": 89584290023.019,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__bar1786t",
+      "n_words": 2399,
+      "gain_undropped": 218911341915.56,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__bar1796t",
+      "n_words": 1688,
+      "gain_undropped": 240869420134.369,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__boston_port_act",
+      "n_words": 2627,
+      "gain_undropped": 300193095130.552,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__const05",
+      "n_words": 2197,
+      "gain_undropped": 364636354507.741,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__de01",
+      "n_words": 2246,
+      "gain_undropped": 246972429790.681,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__declare",
+      "n_words": 1562,
+      "gain_undropped": 49489662961.561,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__fr-1783",
+      "n_words": 1347,
+      "gain_undropped": 224424329984.609,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__gwproc03",
+      "n_words": 1313,
+      "gain_undropped": 107852753335.64,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__jeffken",
+      "n_words": 2884,
+      "gain_undropped": 173137630297.056,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__mass_circ_let_1768",
+      "n_words": 1112,
+      "gain_undropped": 176015867680.982,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__nj13",
+      "n_words": 2542,
+      "gain_undropped": 133369482598.504,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__nj15",
+      "n_words": 2681,
+      "gain_undropped": 82607613499.142,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__patexta",
+      "n_words": 1241,
+      "gain_undropped": 227059276924.257,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__patextc",
+      "n_words": 1178,
+      "gain_undropped": 165425343528.821,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__petition_mass_1764",
+      "n_words": 1172,
+      "gain_undropped": 265508097467.698,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__proc1763",
+      "n_words": 1990,
+      "gain_undropped": 377423655948.455,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__ratnc",
+      "n_words": 2625,
+      "gain_undropped": 64910755280.13,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__ratva",
+      "n_words": 2764,
+      "gain_undropped": 99996156631.175,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__resolu02",
+      "n_words": 1121,
+      "gain_undropped": 67749058701.985,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__vatextb",
+      "n_words": 1028,
+      "gain_undropped": 270770304456.019,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__apa1852",
+      "n_words": 994,
+      "gain_undropped": 233928835277.005,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__aust01",
+      "n_words": 1919,
+      "gain_undropped": 187025710317.483,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__aust05",
+      "n_words": 2849,
+      "gain_undropped": 335146047678.024,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bar1805t",
+      "n_words": 2617,
+      "gain_undropped": 296801161536.067,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bar1816t",
+      "n_words": 2669,
+      "gain_undropped": 339018232186.124,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bav02",
+      "n_words": 1370,
+      "gain_undropped": 72359513623.155,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bel002",
+      "n_words": 1859,
+      "gain_undropped": 375450852599.558,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bel008",
+      "n_words": 2137,
+      "gain_undropped": 247005368352.32,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bel011",
+      "n_words": 1837,
+      "gain_undropped": 263657539987.103,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bel013",
+      "n_words": 1692,
+      "gain_undropped": 306248727718.733,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__br1848",
+      "n_words": 2740,
+      "gain_undropped": 140996120367.02,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__br1853",
+      "n_words": 2046,
+      "gain_undropped": 209240763900.365,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__br1864",
+      "n_words": 1373,
+      "gain_undropped": 297710841108.365,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__cokiap53",
+      "n_words": 1425,
+      "gain_undropped": 76044301894.7,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__han1846",
+      "n_words": 2906,
+      "gain_undropped": 240018296471.746,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__kicoap67",
+      "n_words": 1312,
+      "gain_undropped": 11398540049.12,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__mx1853",
+      "n_words": 2068,
+      "gain_undropped": 189728384999.217,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__mx1861b",
+      "n_words": 1943,
+      "gain_undropped": 95518635783.548,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__ordnull",
+      "n_words": 1307,
+      "gain_undropped": 118186328955.402,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__peru1841",
+      "n_words": 1075,
+      "gain_undropped": 360200632040.141,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__texdec",
+      "n_words": 1456,
+      "gain_undropped": 250237957074.328,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__usmu009",
+      "n_words": 1348,
+      "gain_undropped": 78410052793.202,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ia_txt",
+      "id": "tycoonofolddomin00gard",
+      "n_words": 2502,
+      "gain_undropped": 219794286408.992,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00003",
+      "n_words": 2702,
+      "gain_undropped": 343950160446.658,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00034",
+      "n_words": 1925,
+      "gain_undropped": 397078343909.653,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00049",
+      "n_words": 1624,
+      "gain_undropped": 288803352803.662,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00060",
+      "n_words": 1029,
+      "gain_undropped": 19064743802.479,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00063",
+      "n_words": 1105,
+      "gain_undropped": 299861030179.971,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00119",
+      "n_words": 2175,
+      "gain_undropped": 344000311143.145,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00145",
+      "n_words": 1371,
+      "gain_undropped": 254958068442.881,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00160",
+      "n_words": 1601,
+      "gain_undropped": 141537978334.826,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00177",
+      "n_words": 1777,
+      "gain_undropped": 313843523191.103,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00183",
+      "n_words": 1717,
+      "gain_undropped": 284506409114.58,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00194",
+      "n_words": 1221,
+      "gain_undropped": 240019245546.347,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00210",
+      "n_words": 1551,
+      "gain_undropped": 317024960778.533,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00233",
+      "n_words": 1996,
+      "gain_undropped": 248043107066.507,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00262",
+      "n_words": 2721,
+      "gain_undropped": 240178407196.83,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00300",
+      "n_words": 2647,
+      "gain_undropped": 244983637064.6,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00313",
+      "n_words": 1017,
+      "gain_undropped": 274525045965.262,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00380",
+      "n_words": 1773,
+      "gain_undropped": 193343123439.041,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00382",
+      "n_words": 1469,
+      "gain_undropped": 292684847135.636,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00438",
+      "n_words": 2625,
+      "gain_undropped": 411932992781.857,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00466",
+      "n_words": 1342,
+      "gain_undropped": 211453587295.924,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00536",
+      "n_words": 1135,
+      "gain_undropped": 142048736860.514,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00538",
+      "n_words": 2638,
+      "gain_undropped": 316343929223.309,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00545",
+      "n_words": 2050,
+      "gain_undropped": 196514769765.725,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00547",
+      "n_words": 1064,
+      "gain_undropped": 232669975213.299,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00578",
+      "n_words": 1904,
+      "gain_undropped": 262475840915.054,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00598",
+      "n_words": 1870,
+      "gain_undropped": 222149080018.905,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00622",
+      "n_words": 2861,
+      "gain_undropped": 299649592764.508,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00661",
+      "n_words": 2147,
+      "gain_undropped": 222069605370.427,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00689",
+      "n_words": 1930,
+      "gain_undropped": 167520562168.87,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00700",
+      "n_words": 1838,
+      "gain_undropped": 299215839606.773,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00713",
+      "n_words": 996,
+      "gain_undropped": 185072776972.289,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00717",
+      "n_words": 1040,
+      "gain_undropped": 203522012164.738,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00739",
+      "n_words": 1340,
+      "gain_undropped": 257328074844.704,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00741",
+      "n_words": 1541,
+      "gain_undropped": 264531325680.65,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00749",
+      "n_words": 1864,
+      "gain_undropped": 289350153165.615,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00760",
+      "n_words": 1306,
+      "gain_undropped": 203748795763.856,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00764",
+      "n_words": 1503,
+      "gain_undropped": 279732818388.863,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00781",
+      "n_words": 2477,
+      "gain_undropped": 206316698019.145,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N00959",
+      "n_words": 2286,
+      "gain_undropped": 409777967876.177,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01027",
+      "n_words": 2763,
+      "gain_undropped": 248587425115.407,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01880",
+      "n_words": 2053,
+      "gain_undropped": 203165465229.193,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01909",
+      "n_words": 1986,
+      "gain_undropped": 173277716927.974,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01944",
+      "n_words": 1249,
+      "gain_undropped": 222616859570.96,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N01970",
+      "n_words": 1604,
+      "gain_undropped": 298063265165.715,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02136",
+      "n_words": 1140,
+      "gain_undropped": 308525736308.94,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02310",
+      "n_words": 2550,
+      "gain_undropped": 436820765400.24,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02437",
+      "n_words": 2662,
+      "gain_undropped": 347597904910.613,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02767",
+      "n_words": 1752,
+      "gain_undropped": 176866986743.89,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N02955",
+      "n_words": 1282,
+      "gain_undropped": 94826045910.262,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03126",
+      "n_words": 1022,
+      "gain_undropped": 229647810436.138,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03618",
+      "n_words": 2539,
+      "gain_undropped": 327469991334.382,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03638",
+      "n_words": 1492,
+      "gain_undropped": 204192004403.118,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03783",
+      "n_words": 2114,
+      "gain_undropped": 291557269847.661,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03854",
+      "n_words": 2828,
+      "gain_undropped": 266689897733.486,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N03941",
+      "n_words": 2493,
+      "gain_undropped": 60589320406.653,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N04087",
+      "n_words": 1040,
+      "gain_undropped": 191818826834.872,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N04347",
+      "n_words": 1511,
+      "gain_undropped": 356475053492.85,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N04357",
+      "n_words": 2631,
+      "gain_undropped": 266852408743.365,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05040",
+      "n_words": 2759,
+      "gain_undropped": 202088073135.572,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05281",
+      "n_words": 1674,
+      "gain_undropped": 134183491924.568,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05535",
+      "n_words": 2899,
+      "gain_undropped": 398254109348.898,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05613",
+      "n_words": 2505,
+      "gain_undropped": 202329264576.412,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05622",
+      "n_words": 2128,
+      "gain_undropped": 57156934615.5,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05675",
+      "n_words": 1286,
+      "gain_undropped": 155617226358.395,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05740",
+      "n_words": 2854,
+      "gain_undropped": 148237301989.0,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05808",
+      "n_words": 1444,
+      "gain_undropped": 186196823978.73,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N05865",
+      "n_words": 1723,
+      "gain_undropped": 278672275052.577,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06140",
+      "n_words": 2857,
+      "gain_undropped": 274347191838.207,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06204",
+      "n_words": 2108,
+      "gain_undropped": 223064033164.855,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06262",
+      "n_words": 2851,
+      "gain_undropped": 182779156510.087,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06463",
+      "n_words": 1827,
+      "gain_undropped": 317898097145.596,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06755",
+      "n_words": 1074,
+      "gain_undropped": 305322466172.59,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N06972",
+      "n_words": 2060,
+      "gain_undropped": 452716436416.772,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07023",
+      "n_words": 2563,
+      "gain_undropped": 95597854381.206,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07171",
+      "n_words": 1881,
+      "gain_undropped": 254790589740.422,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07484",
+      "n_words": 1564,
+      "gain_undropped": 257750508869.575,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07598",
+      "n_words": 2630,
+      "gain_undropped": 259311023632.429,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07605",
+      "n_words": 979,
+      "gain_undropped": 165231283071.34,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07662",
+      "n_words": 1368,
+      "gain_undropped": 261472162326.433,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07679",
+      "n_words": 1446,
+      "gain_undropped": 218386994297.481,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07682",
+      "n_words": 1449,
+      "gain_undropped": 99455705409.648,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07706",
+      "n_words": 2139,
+      "gain_undropped": 281817643205.453,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N07863",
+      "n_words": 1027,
+      "gain_undropped": 273838952423.292,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N08497",
+      "n_words": 1976,
+      "gain_undropped": 177910168454.578,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N08647",
+      "n_words": 2530,
+      "gain_undropped": 205269358165.778,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N08719",
+      "n_words": 2428,
+      "gain_undropped": 223934307742.349,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N08803",
+      "n_words": 1488,
+      "gain_undropped": 284058537897.19,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N09505",
+      "n_words": 2628,
+      "gain_undropped": 220453345123.977,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N09562",
+      "n_words": 1575,
+      "gain_undropped": 260181634755.763,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N09649",
+      "n_words": 2211,
+      "gain_undropped": 293780247114.863,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N09732",
+      "n_words": 1964,
+      "gain_undropped": 185488628804.491,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N09735",
+      "n_words": 1438,
+      "gain_undropped": 231334339000.788,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N09963",
+      "n_words": 1785,
+      "gain_undropped": 114524096921.326,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N09990",
+      "n_words": 2543,
+      "gain_undropped": 114136417579.037,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10034",
+      "n_words": 2620,
+      "gain_undropped": 188097364266.203,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10287",
+      "n_words": 1133,
+      "gain_undropped": 142871494845.179,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10323",
+      "n_words": 2743,
+      "gain_undropped": 182009769022.656,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10447",
+      "n_words": 1612,
+      "gain_undropped": 224008327895.04,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10822",
+      "n_words": 2061,
+      "gain_undropped": 174201990630.466,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10985",
+      "n_words": 1972,
+      "gain_undropped": 276542908125.752,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N10996",
+      "n_words": 1802,
+      "gain_undropped": 385500492390.329,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11006",
+      "n_words": 2109,
+      "gain_undropped": 230542424407.42,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11015",
+      "n_words": 2045,
+      "gain_undropped": 147392709922.177,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11021",
+      "n_words": 2144,
+      "gain_undropped": 156003614713.907,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11029",
+      "n_words": 1791,
+      "gain_undropped": 194714303951.938,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11033",
+      "n_words": 2797,
+      "gain_undropped": 135761960143.062,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11035",
+      "n_words": 1752,
+      "gain_undropped": 117892626397.48,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11037",
+      "n_words": 2006,
+      "gain_undropped": 206338131926.067,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11039",
+      "n_words": 2295,
+      "gain_undropped": 207064528173.956,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11041",
+      "n_words": 2069,
+      "gain_undropped": 222922700011.079,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11043",
+      "n_words": 1518,
+      "gain_undropped": 197401087383.749,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11109",
+      "n_words": 1978,
+      "gain_undropped": 277528747484.999,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11539",
+      "n_words": 1761,
+      "gain_undropped": 228934810092.595,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11563",
+      "n_words": 2704,
+      "gain_undropped": 249325545271.111,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11792",
+      "n_words": 2454,
+      "gain_undropped": 288646642801.463,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11856",
+      "n_words": 2065,
+      "gain_undropped": 217939228873.544,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N11971",
+      "n_words": 2701,
+      "gain_undropped": 200234028304.122,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12006",
+      "n_words": 1358,
+      "gain_undropped": 288705300671.495,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12110",
+      "n_words": 1179,
+      "gain_undropped": 81290642931.53,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12454",
+      "n_words": 1810,
+      "gain_undropped": 281325495128.08,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12459",
+      "n_words": 2166,
+      "gain_undropped": 231947288635.843,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12814",
+      "n_words": 2446,
+      "gain_undropped": 360198943177.987,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N12963",
+      "n_words": 1899,
+      "gain_undropped": 186768371575.899,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13211",
+      "n_words": 1930,
+      "gain_undropped": 240122782839.072,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13256",
+      "n_words": 1340,
+      "gain_undropped": 177761948760.299,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13536",
+      "n_words": 2188,
+      "gain_undropped": 304520324878.753,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13583",
+      "n_words": 1558,
+      "gain_undropped": 182120461172.613,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13596",
+      "n_words": 2133,
+      "gain_undropped": 219891055987.196,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N13777",
+      "n_words": 1120,
+      "gain_undropped": 380649663244.413,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N14408",
+      "n_words": 2046,
+      "gain_undropped": 240772597659.439,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N14628",
+      "n_words": 2569,
+      "gain_undropped": 335640986249.378,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N15817",
+      "n_words": 1476,
+      "gain_undropped": 185602089216.472,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N16207",
+      "n_words": 2820,
+      "gain_undropped": 179731123700.403,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N16252",
+      "n_words": 2671,
+      "gain_undropped": 171883050268.487,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N16301",
+      "n_words": 1154,
+      "gain_undropped": 274319277698.971,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N16419",
+      "n_words": 2699,
+      "gain_undropped": 36401925746.268,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N16551",
+      "n_words": 2240,
+      "gain_undropped": 320671602844.042,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17109",
+      "n_words": 1350,
+      "gain_undropped": 106857803473.519,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17596",
+      "n_words": 2825,
+      "gain_undropped": 256440695459.053,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N17765",
+      "n_words": 1034,
+      "gain_undropped": 71578836134.393,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N18446",
+      "n_words": 1954,
+      "gain_undropped": 306910254947.625,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N18547",
+      "n_words": 2065,
+      "gain_undropped": 240139830917.407,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N18589",
+      "n_words": 2577,
+      "gain_undropped": 281436705512.633,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N18755",
+      "n_words": 2898,
+      "gain_undropped": 98715919390.369,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N19474",
+      "n_words": 1007,
+      "gain_undropped": 179149950432.24,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N19479",
+      "n_words": 2692,
+      "gain_undropped": 422509940874.155,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N19822",
+      "n_words": 1162,
+      "gain_undropped": 132152821856.68,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20008",
+      "n_words": 2228,
+      "gain_undropped": 408086260032.04,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20222",
+      "n_words": 1259,
+      "gain_undropped": 267127564482.367,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20346",
+      "n_words": 2477,
+      "gain_undropped": 200696200803.161,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20415",
+      "n_words": 2356,
+      "gain_undropped": 180396481725.564,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20494",
+      "n_words": 1994,
+      "gain_undropped": 291419591167.732,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20605",
+      "n_words": 2317,
+      "gain_undropped": 196594696719.547,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20733",
+      "n_words": 2290,
+      "gain_undropped": 99020667398.091,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N20943",
+      "n_words": 1035,
+      "gain_undropped": 356953049012.702,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N21161",
+      "n_words": 2695,
+      "gain_undropped": 204111920292.354,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N21538",
+      "n_words": 2749,
+      "gain_undropped": 306825535090.406,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N21543",
+      "n_words": 1990,
+      "gain_undropped": 205435621776.765,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N22219",
+      "n_words": 2571,
+      "gain_undropped": 219186592715.346,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N23136",
+      "n_words": 1168,
+      "gain_undropped": 405715227893.695,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N23432",
+      "n_words": 2869,
+      "gain_undropped": 269689988476.671,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24209",
+      "n_words": 1599,
+      "gain_undropped": 280106370472.064,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24550",
+      "n_words": 2339,
+      "gain_undropped": 185533604054.589,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N24744",
+      "n_words": 2064,
+      "gain_undropped": 293908007275.253,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25090",
+      "n_words": 2381,
+      "gain_undropped": 142018331208.797,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25227",
+      "n_words": 2460,
+      "gain_undropped": 214282877575.545,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25243",
+      "n_words": 2722,
+      "gain_undropped": 174223141654.895,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25266",
+      "n_words": 1745,
+      "gain_undropped": 221312893931.889,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25362",
+      "n_words": 1400,
+      "gain_undropped": 277389081728.037,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25583",
+      "n_words": 2852,
+      "gain_undropped": 127851744556.733,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25618",
+      "n_words": 1873,
+      "gain_undropped": 317707309385.588,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25688",
+      "n_words": 2276,
+      "gain_undropped": 390102641758.811,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25782",
+      "n_words": 2346,
+      "gain_undropped": 86943064471.917,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N25954",
+      "n_words": 2419,
+      "gain_undropped": 252534214706.667,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N26167",
+      "n_words": 2197,
+      "gain_undropped": 177922725677.49,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N26359",
+      "n_words": 2868,
+      "gain_undropped": 164832329060.103,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N26443",
+      "n_words": 2899,
+      "gain_undropped": 164173756381.706,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N26499",
+      "n_words": 2765,
+      "gain_undropped": 392642960287.75,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N26785",
+      "n_words": 2211,
+      "gain_undropped": 209033286839.819,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27008",
+      "n_words": 2644,
+      "gain_undropped": 343688273353.209,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27612",
+      "n_words": 1842,
+      "gain_undropped": 288558848034.531,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27639",
+      "n_words": 2830,
+      "gain_undropped": 139581414280.981,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27685",
+      "n_words": 2558,
+      "gain_undropped": 133555850032.059,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27689",
+      "n_words": 2698,
+      "gain_undropped": 216175256434.744,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27783",
+      "n_words": 2647,
+      "gain_undropped": 161507739898.093,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N27986",
+      "n_words": 2372,
+      "gain_undropped": 390601095279.313,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28089",
+      "n_words": 2523,
+      "gain_undropped": 113098640533.889,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28302",
+      "n_words": 2779,
+      "gain_undropped": 205719592870.24,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28495",
+      "n_words": 2566,
+      "gain_undropped": 235659857654.878,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28906",
+      "n_words": 2732,
+      "gain_undropped": 191743716549.644,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N28965",
+      "n_words": 2452,
+      "gain_undropped": 206740581720.972,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29012",
+      "n_words": 2819,
+      "gain_undropped": 353263382743.026,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29459",
+      "n_words": 1571,
+      "gain_undropped": 210186634033.056,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29465",
+      "n_words": 1641,
+      "gain_undropped": 209139516499.264,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29480",
+      "n_words": 1216,
+      "gain_undropped": 208103005909.076,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29507",
+      "n_words": 1363,
+      "gain_undropped": 282447652418.131,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29540",
+      "n_words": 1137,
+      "gain_undropped": 206560150220.081,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29547",
+      "n_words": 1556,
+      "gain_undropped": 21189274128.61,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29746",
+      "n_words": 1947,
+      "gain_undropped": 351911265750.407,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29758",
+      "n_words": 1292,
+      "gain_undropped": 405990576820.741,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N29992",
+      "n_words": 1691,
+      "gain_undropped": 413887411068.489,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N30074",
+      "n_words": 2893,
+      "gain_undropped": 209031387157.379,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N30820",
+      "n_words": 1565,
+      "gain_undropped": 338314937241.975,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N31192",
+      "n_words": 1869,
+      "gain_undropped": 177137706824.054,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N31427",
+      "n_words": 1937,
+      "gain_undropped": 244210321420.259,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N32915",
+      "n_words": 1832,
+      "gain_undropped": 194278513886.921,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N33022",
+      "n_words": 1891,
+      "gain_undropped": 446508679742.599,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N33128",
+      "n_words": 1706,
+      "gain_undropped": 272041343799.358,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N34258",
+      "n_words": 1947,
+      "gain_undropped": 77781003387.795,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N36162",
+      "n_words": 1726,
+      "gain_undropped": 192455077094.663,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N36574",
+      "n_words": 1871,
+      "gain_undropped": 356539165858.67,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "evans",
+      "id": "N36800",
+      "n_words": 1700,
+      "gain_undropped": 179300008479.422,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K000268",
+      "n_words": 2324,
+      "gain_undropped": 143515399031.316,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K000415",
+      "n_words": 2183,
+      "gain_undropped": 230598570832.87,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K001204",
+      "n_words": 2861,
+      "gain_undropped": 107109460800.023,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K001461",
+      "n_words": 1178,
+      "gain_undropped": 220036571815.466,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K002765",
+      "n_words": 2347,
+      "gain_undropped": 216154329263.129,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K004194",
+      "n_words": 2806,
+      "gain_undropped": 168547361993.33,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K004390",
+      "n_words": 2688,
+      "gain_undropped": 342740005235.58,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K004466",
+      "n_words": 2553,
+      "gain_undropped": 417695412681.801,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K005846",
+      "n_words": 1830,
+      "gain_undropped": 258195870942.242,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K006075",
+      "n_words": 2216,
+      "gain_undropped": 252371406248.528,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K006151",
+      "n_words": 1860,
+      "gain_undropped": 292820524172.767,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K006305",
+      "n_words": 1711,
+      "gain_undropped": 370868625364.887,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K006500",
+      "n_words": 1159,
+      "gain_undropped": 96707886821.587,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K006521",
+      "n_words": 1428,
+      "gain_undropped": 317393865615.992,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K008178",
+      "n_words": 2572,
+      "gain_undropped": 176894162628.812,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K008503",
+      "n_words": 2230,
+      "gain_undropped": 299814739411.284,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K009637",
+      "n_words": 1477,
+      "gain_undropped": 146091911187.126,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K011684",
+      "n_words": 1311,
+      "gain_undropped": 38656166512.1,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K012429",
+      "n_words": 2614,
+      "gain_undropped": 262492751001.928,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K013036",
+      "n_words": 2048,
+      "gain_undropped": 445180991838.217,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K013509",
+      "n_words": 2035,
+      "gain_undropped": 213184398086.892,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K013794",
+      "n_words": 2622,
+      "gain_undropped": 99700601921.205,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K014996",
+      "n_words": 1685,
+      "gain_undropped": 137396982628.434,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K015145",
+      "n_words": 1957,
+      "gain_undropped": 119526364795.647,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K017652",
+      "n_words": 2218,
+      "gain_undropped": 219428573773.988,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K019588",
+      "n_words": 2656,
+      "gain_undropped": 190189279544.008,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K021475",
+      "n_words": 1404,
+      "gain_undropped": 298380360342.682,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K022415",
+      "n_words": 2261,
+      "gain_undropped": 243953915654.271,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023137",
+      "n_words": 1932,
+      "gain_undropped": 154444022960.601,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023140",
+      "n_words": 2232,
+      "gain_undropped": 214420668181.882,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023160",
+      "n_words": 1819,
+      "gain_undropped": 237023897876.31,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023171",
+      "n_words": 1464,
+      "gain_undropped": 256842009890.885,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023189",
+      "n_words": 2259,
+      "gain_undropped": 60090886051.632,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023227",
+      "n_words": 1937,
+      "gain_undropped": 298117312587.726,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K023951",
+      "n_words": 2078,
+      "gain_undropped": 356391331007.243,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K024207",
+      "n_words": 1843,
+      "gain_undropped": 182720610566.461,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K029169",
+      "n_words": 2593,
+      "gain_undropped": 292173467648.374,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K029243",
+      "n_words": 2468,
+      "gain_undropped": 286954012714.398,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K029625",
+      "n_words": 2431,
+      "gain_undropped": 316972763208.715,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K029857",
+      "n_words": 1820,
+      "gain_undropped": 350405775082.456,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K030365",
+      "n_words": 2238,
+      "gain_undropped": 215579189288.271,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K030667",
+      "n_words": 1558,
+      "gain_undropped": 206174447222.154,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K030992",
+      "n_words": 2448,
+      "gain_undropped": 248695890236.514,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K031144",
+      "n_words": 1223,
+      "gain_undropped": 255318448474.552,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K032282",
+      "n_words": 1975,
+      "gain_undropped": 363740715566.555,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K032313",
+      "n_words": 1165,
+      "gain_undropped": 267796918126.931,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K033177",
+      "n_words": 2460,
+      "gain_undropped": 301101052876.071,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K033911",
+      "n_words": 1723,
+      "gain_undropped": 268036597794.658,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K035921",
+      "n_words": 2548,
+      "gain_undropped": 173292600073.615,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K036643",
+      "n_words": 1452,
+      "gain_undropped": 176316733528.946,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K036706",
+      "n_words": 2251,
+      "gain_undropped": 210122770818.484,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K040190",
+      "n_words": 2041,
+      "gain_undropped": 420177928121.143,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K040240",
+      "n_words": 2756,
+      "gain_undropped": 253414003795.367,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K041151",
+      "n_words": 1126,
+      "gain_undropped": 187006823886.247,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K041500",
+      "n_words": 2332,
+      "gain_undropped": 471380410853.689,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K041555",
+      "n_words": 2160,
+      "gain_undropped": 155796841409.812,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K043092",
+      "n_words": 988,
+      "gain_undropped": 124532375305.029,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K045265",
+      "n_words": 1680,
+      "gain_undropped": 325314542488.27,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K045376",
+      "n_words": 2068,
+      "gain_undropped": 247717152071.153,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K046707",
+      "n_words": 1020,
+      "gain_undropped": 241068599308.419,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K046839",
+      "n_words": 2453,
+      "gain_undropped": 441647573299.346,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K046899",
+      "n_words": 1764,
+      "gain_undropped": 190575549073.542,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K048041",
+      "n_words": 1957,
+      "gain_undropped": 236260592745.815,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K048524",
+      "n_words": 2335,
+      "gain_undropped": 388334861522.319,
+      "degenerate_streams": [
+       "eol",
+       "h1"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K049204",
+      "n_words": 1193,
+      "gain_undropped": 95236442480.057,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K049439",
+      "n_words": 1867,
+      "gain_undropped": 443919882513.702,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K049442",
+      "n_words": 1340,
+      "gain_undropped": 184473055351.969,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K049446",
+      "n_words": 1455,
+      "gain_undropped": 264535955294.152,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K050109",
+      "n_words": 1436,
+      "gain_undropped": 170959688842.872,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K057429",
+      "n_words": 2559,
+      "gain_undropped": 269850691031.796,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K059169",
+      "n_words": 2570,
+      "gain_undropped": 477044790120.754,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K060422",
+      "n_words": 1088,
+      "gain_undropped": 232144832611.084,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K060836",
+      "n_words": 1046,
+      "gain_undropped": 136595791942.437,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K060858",
+      "n_words": 2504,
+      "gain_undropped": 399780394563.337,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K062220",
+      "n_words": 990,
+      "gain_undropped": 294257242196.626,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K062939",
+      "n_words": 1086,
+      "gain_undropped": 448895192222.963,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K063039",
+      "n_words": 2288,
+      "gain_undropped": 148574692643.341,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K063086",
+      "n_words": 2629,
+      "gain_undropped": 222165142991.535,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K066800",
+      "n_words": 2197,
+      "gain_undropped": 379838113232.824,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K067477",
+      "n_words": 1114,
+      "gain_undropped": 145289425681.258,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K068460",
+      "n_words": 1092,
+      "gain_undropped": 220939676861.287,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K069107",
+      "n_words": 1188,
+      "gain_undropped": 188997586823.737,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K080517",
+      "n_words": 1915,
+      "gain_undropped": 239699943272.63,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K086169",
+      "n_words": 1908,
+      "gain_undropped": 339112527117.469,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K093052",
+      "n_words": 2506,
+      "gain_undropped": 213798991353.565,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K100550",
+      "n_words": 2519,
+      "gain_undropped": 351573750903.752,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K100972",
+      "n_words": 1348,
+      "gain_undropped": 180168372641.806,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K102297",
+      "n_words": 2895,
+      "gain_undropped": 201308028107.671,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K111112",
+      "n_words": 1286,
+      "gain_undropped": 207265537268.095,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K112190",
+      "n_words": 2000,
+      "gain_undropped": 565877261269.131,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K112418",
+      "n_words": 1212,
+      "gain_undropped": 346090865671.826,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K113867",
+      "n_words": 1595,
+      "gain_undropped": 171180730463.991,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K114270",
+      "n_words": 2818,
+      "gain_undropped": 145903729932.485,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K114805",
+      "n_words": 1227,
+      "gain_undropped": 221900573497.417,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K116796",
+      "n_words": 1178,
+      "gain_undropped": 340737530656.183,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K117258",
+      "n_words": 2706,
+      "gain_undropped": 193919721523.665,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K118217",
+      "n_words": 1531,
+      "gain_undropped": 151434705188.42,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K118311",
+      "n_words": 2290,
+      "gain_undropped": 160861936029.514,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K118436",
+      "n_words": 2337,
+      "gain_undropped": 251125494383.54,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K119291",
+      "n_words": 1692,
+      "gain_undropped": 260989078754.781,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K120907",
+      "n_words": 1655,
+      "gain_undropped": 433708241514.838,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K122875",
+      "n_words": 2419,
+      "gain_undropped": 202760360631.911,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K123014",
+      "n_words": 1633,
+      "gain_undropped": 202352283851.893,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K124816",
+      "n_words": 2215,
+      "gain_undropped": 231447780247.287,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "ecco",
+      "id": "K125097",
+      "n_words": 1101,
+      "gain_undropped": 282055712972.807,
+      "degenerate_streams": [
+       "eol",
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "nc-chavis-chavis",
+      "n_words": 2509,
+      "gain_undropped": 169412622881.088,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "fpn-ward-ward",
+      "n_words": 2477,
+      "gain_undropped": 351715493432.196,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "southlit-revel-revel",
+      "n_words": 2441,
+      "gain_undropped": 232743990766.274,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-arthur-arthur",
+      "n_words": 2525,
+      "gain_undropped": 279912242552.092,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-capehart-capehart",
+      "n_words": 1755,
+      "gain_undropped": 230610103085.877,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-cugoano-cugoano",
+      "n_words": 2463,
+      "gain_undropped": 234109896938.901,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-fortis-fortis",
+      "n_words": 1757,
+      "gain_undropped": 217815512629.567,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "docsouth",
+      "id": "neh-heth-heth",
+      "n_words": 2279,
+      "gain_undropped": 267697506012.257,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "wright",
+      "id": "VAC5556",
+      "n_words": 1970,
+      "gain_undropped": 184931170135.449,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "wright",
+      "id": "VAC6331",
+      "n_words": 2577,
+      "gain_undropped": 223920036358.848,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "wright",
+      "id": "VAC7900",
+      "n_words": 2629,
+      "gain_undropped": 265915188375.394,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__art1613",
+      "n_words": 2670,
+      "gain_undropped": 66446757393.251,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__charter_004",
+      "n_words": 1213,
+      "gain_undropped": 314104044935.711,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__charter_006",
+      "n_words": 1148,
+      "gain_undropped": 151709201634.888,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__ct01",
+      "n_words": 1953,
+      "gain_undropped": 294515099939.426,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__england",
+      "n_words": 2849,
+      "gain_undropped": 199837235392.481,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__mass02",
+      "n_words": 1562,
+      "gain_undropped": 377941751020.13,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__me01",
+      "n_words": 2355,
+      "gain_undropped": 302474448918.529,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__me03",
+      "n_words": 1876,
+      "gain_undropped": 303315158825.595,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__nh03",
+      "n_words": 1067,
+      "gain_undropped": 305229366400.618,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__nj05",
+      "n_words": 1753,
+      "gain_undropped": 114628450663.527,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__pa03",
+      "n_words": 2835,
+      "gain_undropped": 187668310484.319,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__ri01",
+      "n_words": 1323,
+      "gain_undropped": 172992382018.895,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "17th_century__ri03",
+      "n_words": 982,
+      "gain_undropped": 106554968180.763,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__admin_of_justice_act",
+      "n_words": 2153,
+      "gain_undropped": 59129177565.743,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__annapoli",
+      "n_words": 1455,
+      "gain_undropped": 290664163049.778,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__arms",
+      "n_words": 2630,
+      "gain_undropped": 126780937722.258,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__assoc_sons_ny_1773",
+      "n_words": 1066,
+      "gain_undropped": 108131504518.809,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__bank-tj",
+      "n_words": 2122,
+      "gain_undropped": 55479523453.298,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__bar1795t",
+      "n_words": 2096,
+      "gain_undropped": 93263261187.881,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__charlott",
+      "n_words": 1227,
+      "gain_undropped": 248850751153.143,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__cre1790",
+      "n_words": 1924,
+      "gain_undropped": 416785626549.429,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__fr-1782",
+      "n_words": 1650,
+      "gain_undropped": 219962805413.74,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__fr-1788",
+      "n_words": 2897,
+      "gain_undropped": 153949859441.285,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__jeffrep1",
+      "n_words": 1040,
+      "gain_undropped": 133561995251.769,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__mass08",
+      "n_words": 1316,
+      "gain_undropped": 26505191993.1,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__nh09",
+      "n_words": 1047,
+      "gain_undropped": 269669153299.363,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__nj14",
+      "n_words": 2067,
+      "gain_undropped": 341097337256.674,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__nworder",
+      "n_words": 2870,
+      "gain_undropped": 189330022051.403,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__pa07",
+      "n_words": 2281,
+      "gain_undropped": 186600435968.38,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__patextb",
+      "n_words": 1141,
+      "gain_undropped": 413334018547.818,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__patrick",
+      "n_words": 1236,
+      "gain_undropped": 118550665508.896,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__pennst01",
+      "n_words": 2342,
+      "gain_undropped": 152252836626.059,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__petition_va_1764",
+      "n_words": 1032,
+      "gain_undropped": 207024818064.699,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__prel1782",
+      "n_words": 1790,
+      "gain_undropped": 160618453930.429,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__quebec_act_1774",
+      "n_words": 2789,
+      "gain_undropped": 146124008000.855,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__ratnh",
+      "n_words": 985,
+      "gain_undropped": 242870134556.025,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__ratri",
+      "n_words": 2681,
+      "gain_undropped": 253194894821.313,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__res_boston_1768",
+      "n_words": 1247,
+      "gain_undropped": 165399283074.873,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__resolves",
+      "n_words": 1730,
+      "gain_undropped": 135555156940.816,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__vatexta",
+      "n_words": 1136,
+      "gain_undropped": 225455479606.555,
+      "degenerate_streams": [
+       "h1"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "18th_century__vatextc",
+      "n_words": 1052,
+      "gain_undropped": 132826643358.09,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__argen02",
+      "n_words": 2055,
+      "gain_undropped": 350663073193.222,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__aust02",
+      "n_words": 1311,
+      "gain_undropped": 345839984930.596,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__aust06",
+      "n_words": 995,
+      "gain_undropped": 245398304470.1,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bar1836t",
+      "n_words": 2220,
+      "gain_undropped": 120154155412.288,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bel001",
+      "n_words": 2146,
+      "gain_undropped": 366593683647.573,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bel003",
+      "n_words": 1019,
+      "gain_undropped": 229743576509.776,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bel010",
+      "n_words": 1168,
+      "gain_undropped": 262266737088.513,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__bel012",
+      "n_words": 2370,
+      "gain_undropped": 227099529799.924,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__br1850",
+      "n_words": 1712,
+      "gain_undropped": 41790164935.244,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__char65",
+      "n_words": 2737,
+      "gain_undropped": 61289712163.796,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__chinese_exclusion_act",
+      "n_words": 1360,
+      "gain_undropped": 103723204020.901,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__critten",
+      "n_words": 1364,
+      "gain_undropped": 220760224333.147,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__fugitive",
+      "n_words": 2624,
+      "gain_undropped": 354313690946.033,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__homestead_act",
+      "n_words": 1372,
+      "gain_undropped": 312763007124.137,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__monroe",
+      "n_words": 975,
+      "gain_undropped": 184401256095.175,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__mx1861a",
+      "n_words": 1373,
+      "gain_undropped": 155279685446.687,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__sic1845",
+      "n_words": 2726,
+      "gain_undropped": 101308019981.507,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__switzerland_001",
+      "n_words": 2342,
+      "gain_undropped": 273126007276.333,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__treatywi",
+      "n_words": 1678,
+      "gain_undropped": 140450646256.327,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     },
+     {
+      "source": "h097_avalon",
+      "id": "19th_century__usmu007",
+      "n_words": 1090,
+      "gain_undropped": 142845692741.909,
+      "degenerate_streams": [
+       "h1",
+       "hs"
+      ]
+     }
+    ],
+    "top5_all": [
+     {
+      "source": "evans",
+      "id": "N11581",
+      "n_words": 2978,
+      "gain": 2.333,
+      "stream": "h1",
+      "start0": 53,
+      "slips": 1,
+      "z_scan_stream": 2.025,
+      "z_doc_recomputed": 2.755,
+      "z_doc_stored": 2.7553,
+      "in_k3000": false,
+      "stream_len": 2978,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.333,
+       "hs": 2.221,
+       "eol": 0.0
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N00032",
+      "n_words": 3064,
+      "gain": 2.314,
+      "stream": "h1",
+      "start0": 126,
+      "slips": 5,
+      "z_scan_stream": 2.315,
+      "z_doc_recomputed": 2.672,
+      "z_doc_stored": 2.6717,
+      "in_k3000": false,
+      "stream_len": 3064,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.314,
+       "hs": 0.264,
+       "eol": 0.168
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N00709",
+      "n_words": 5054,
+      "gain": 2.265,
+      "stream": "hs",
+      "start0": 1961,
+      "slips": 2,
+      "z_scan_stream": 3.238,
+      "z_doc_recomputed": 3.81,
+      "z_doc_stored": 3.81,
+      "in_k3000": false,
+      "stream_len": 5062,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.005,
+       "hs": 2.265,
+       "eol": 0.0
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N01113",
+      "n_words": 7838,
+      "gain": 2.03,
+      "stream": "eol",
+      "start0": 4489,
+      "slips": 2,
+      "z_scan_stream": 3.496,
+      "z_doc_recomputed": 4.276,
+      "z_doc_stored": 4.2755,
+      "in_k3000": false,
+      "stream_len": 7981,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 0.582,
+       "hs": 0.0,
+       "eol": 2.03
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N14984",
+      "n_words": 2922,
+      "gain": 2.006,
+      "stream": "h1",
+      "start0": 7,
+      "slips": 1,
+      "z_scan_stream": 2.053,
+      "z_doc_recomputed": 2.62,
+      "z_doc_stored": 2.6205,
+      "in_k3000": false,
+      "stream_len": 2922,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.006,
+       "hs": 0.907,
+       "eol": 0.069
+      },
+      "dropped": []
+     }
+    ],
+    "top5_k3000": [
+     {
+      "source": "ecco",
+      "id": "K033787",
+      "n_words": 11469,
+      "gain": 1.602,
+      "stream": "h1",
+      "start0": 4318,
+      "slips": 2,
+      "z_scan_stream": 3.674,
+      "z_doc_recomputed": 4.95,
+      "z_doc_stored": 4.9495,
+      "in_k3000": true,
+      "stream_len": 11469,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 1.602,
+       "hs": 0.699,
+       "eol": 0.411
+      },
+      "dropped": []
+     },
+     {
+      "source": "docsouth",
+      "id": "church-brooks-brooks",
+      "n_words": 7946,
+      "gain": 1.514,
+      "stream": "hs",
+      "start0": 1846,
+      "slips": 1,
+      "z_scan_stream": 3.353,
+      "z_doc_recomputed": 4.724,
+      "z_doc_stored": 4.7238,
+      "in_k3000": true,
+      "stream_len": 7971,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 0.0,
+       "hs": 1.514
+      },
+      "dropped": []
+     },
+     {
+      "source": "ecco",
+      "id": "K004143",
+      "n_words": 4516,
+      "gain": 1.478,
+      "stream": "hs",
+      "start0": 165,
+      "slips": 3,
+      "z_scan_stream": 3.662,
+      "z_doc_recomputed": 4.735,
+      "z_doc_stored": 4.735,
+      "in_k3000": true,
+      "stream_len": 4523,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 0.0,
+       "hs": 1.478
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N02640",
+      "n_words": 4398,
+      "gain": 1.462,
+      "stream": "h1",
+      "start0": 1096,
+      "slips": 2,
+      "z_scan_stream": 3.045,
+      "z_doc_recomputed": 5.11,
+      "z_doc_stored": 5.1101,
+      "in_k3000": true,
+      "stream_len": 4398,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 1.462,
+       "hs": 0.437,
+       "eol": 0.154
+      },
+      "dropped": []
+     },
+     {
+      "source": "ecco",
+      "id": "K068251",
+      "n_words": 7758,
+      "gain": 1.455,
+      "stream": "eol",
+      "start0": 521,
+      "slips": 4,
+      "z_scan_stream": 3.542,
+      "z_doc_recomputed": 4.422,
+      "z_doc_stored": 4.422,
+      "in_k3000": true,
+      "stream_len": 7919,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 0.429,
+       "hs": 0.817,
+       "eol": 1.455
+      },
+      "dropped": []
+     }
+    ],
+    "top5_four_corpora": [
+     {
+      "source": "evans",
+      "id": "N11581",
+      "n_words": 2978,
+      "gain": 2.333,
+      "stream": "h1",
+      "start0": 53,
+      "slips": 1,
+      "z_scan_stream": 2.025,
+      "z_doc_recomputed": 2.755,
+      "z_doc_stored": 2.7553,
+      "in_k3000": false,
+      "stream_len": 2978,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.333,
+       "hs": 2.221,
+       "eol": 0.0
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N00032",
+      "n_words": 3064,
+      "gain": 2.314,
+      "stream": "h1",
+      "start0": 126,
+      "slips": 5,
+      "z_scan_stream": 2.315,
+      "z_doc_recomputed": 2.672,
+      "z_doc_stored": 2.6717,
+      "in_k3000": false,
+      "stream_len": 3064,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.314,
+       "hs": 0.264,
+       "eol": 0.168
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N00709",
+      "n_words": 5054,
+      "gain": 2.265,
+      "stream": "hs",
+      "start0": 1961,
+      "slips": 2,
+      "z_scan_stream": 3.238,
+      "z_doc_recomputed": 3.81,
+      "z_doc_stored": 3.81,
+      "in_k3000": false,
+      "stream_len": 5062,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.005,
+       "hs": 2.265,
+       "eol": 0.0
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N01113",
+      "n_words": 7838,
+      "gain": 2.03,
+      "stream": "eol",
+      "start0": 4489,
+      "slips": 2,
+      "z_scan_stream": 3.496,
+      "z_doc_recomputed": 4.276,
+      "z_doc_stored": 4.2755,
+      "in_k3000": false,
+      "stream_len": 7981,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 0.582,
+       "hs": 0.0,
+       "eol": 2.03
+      },
+      "dropped": []
+     },
+     {
+      "source": "evans",
+      "id": "N14984",
+      "n_words": 2922,
+      "gain": 2.006,
+      "stream": "h1",
+      "start0": 7,
+      "slips": 1,
+      "z_scan_stream": 2.053,
+      "z_doc_recomputed": 2.62,
+      "z_doc_stored": 2.6205,
+      "in_k3000": false,
+      "stream_len": 2922,
+      "flag_all": false,
+      "flag_3000": false,
+      "flag_scan": false,
+      "gains": {
+       "h1": 2.006,
+       "hs": 0.907,
+       "eol": 0.069
+      },
+      "dropped": []
+     }
+    ],
+    "n_docs_four_corpora": 9746,
+    "gain_quantiles": {
+     "0.5": 0.339,
+     "0.95": 1.003,
+     "0.99": 1.358
+    },
+    "max_gain_by_source": {
+     "docsouth": 1.641,
+     "ecco": 1.893,
+     "evans": 2.333,
+     "h097_avalon": 1.645,
+     "h097_ia": 0.644,
+     "ia_txt": 1.326,
+     "ia_xml": 0.835,
+     "kjv_pg": 0.0,
+     "kjv_vpl": 0.124,
+     "wright": 1.683
+    },
+    "n_by_source": {
+     "docsouth": 593,
+     "ecco": 2076,
+     "evans": 4208,
+     "h097_avalon": 98,
+     "h097_ia": 18,
+     "ia_txt": 41,
+     "ia_xml": 15,
+     "kjv_pg": 1,
+     "kjv_vpl": 1,
+     "wright": 2869
+    }
+   }
+  }
+ },
+ "a2": {
+  "run_at": "2026-12-09T08:24:10",
+  "seed": 2026120877,
+  "targets": {
+   "B3": [
+    {
+     "role": "top5_all",
+     "source": "h097_avalon",
+     "id": "17th_century__nj08",
+     "stream": "hs",
+     "gain": 2.712,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 191,
+       "z_heldout": -1.88
+      },
+      {
+       "start_fit": 8,
+       "z_heldout": -1.54
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 191,
+       "p0_fit": 189,
+       "slips": 3,
+       "how": "scan:lattice",
+       "z_heldout": -2.004,
+       "n_dec": 289
+      },
+      {
+       "start_fit": 5,
+       "p0_fit": 3,
+       "slips": 7,
+       "how": "scan:const",
+       "z_heldout": -1.574,
+       "n_dec": 309
+      }
+     ],
+     "check_min_z": -2.004,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_all",
+     "source": "evans",
+     "id": "N10956",
+     "stream": "h1",
+     "gain": 2.659,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 126,
+       "z_heldout": -1.46
+      },
+      {
+       "start_fit": 4,
+       "z_heldout": -0.3
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 29,
+       "p0_fit": 27,
+       "slips": 4,
+       "how": "peak:const",
+       "z_heldout": -0.666,
+       "n_dec": 309
+      },
+      {
+       "start_fit": 4,
+       "p0_fit": 3,
+       "slips": 2,
+       "how": "slide:const",
+       "z_heldout": -0.177,
+       "n_dec": 309
+      }
+     ],
+     "check_min_z": -0.666,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_all",
+     "source": "evans",
+     "id": "N11109",
+     "stream": "h1",
+     "gain": 2.641,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 1250,
+       "z_heldout": -0.16
+      },
+      {
+       "start_fit": 93,
+       "z_heldout": 0.23
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 1250,
+       "p0_fit": 1249,
+       "slips": 2,
+       "how": "scan:lattice",
+       "z_heldout": -0.052,
+       "n_dec": 289
+      },
+      {
+       "start_fit": 99,
+       "p0_fit": 92,
+       "slips": 2,
+       "how": "peak:const",
+       "z_heldout": 0.293,
+       "n_dec": 309
+      }
+     ],
+     "check_min_z": -0.052,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_all",
+     "source": "ecco",
+     "id": "K125097",
+     "stream": "hs",
+     "gain": 2.586,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 405,
+       "z_heldout": 0.54
+      },
+      {
+       "start_fit": 44,
+       "z_heldout": 1.47
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 405,
+       "p0_fit": 404,
+       "slips": 1,
+       "how": "slide:const",
+       "z_heldout": 0.567,
+       "n_dec": 288
+      },
+      {
+       "start_fit": 43,
+       "p0_fit": 43,
+       "slips": 1,
+       "how": "peak:const",
+       "z_heldout": 1.288,
+       "n_dec": 309
+      }
+     ],
+     "check_min_z": 0.567,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_all",
+     "source": "ecco",
+     "id": "K099329",
+     "stream": "h1",
+     "gain": 2.538,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 17,
+       "z_heldout": -0.09
+      },
+      {
+       "start_fit": 8,
+       "z_heldout": -1.47
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 17,
+       "p0_fit": 16,
+       "slips": 3,
+       "how": "scan:lattice",
+       "z_heldout": -0.131,
+       "n_dec": 309
+      },
+      {
+       "start_fit": 8,
+       "p0_fit": -3,
+       "slips": 2,
+       "how": "scan:const",
+       "z_heldout": -1.346,
+       "n_dec": 306
+      }
+     ],
+     "check_min_z": -1.346,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "ecco",
+     "id": "K111410",
+     "stream": "h1",
+     "gain": 1.952,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 68183,
+       "z_heldout": 3.01
+      },
+      {
+       "start_fit": 14137,
+       "z_heldout": 0.49
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 68183,
+       "p0_fit": 68184,
+       "slips": 2,
+       "how": "slide:const",
+       "z_heldout": 3.148,
+       "n_dec": 309
+      },
+      {
+       "start_fit": 14137,
+       "p0_fit": 14136,
+       "slips": 1,
+       "how": "scan:lattice",
+       "z_heldout": 0.462,
+       "n_dec": 309
+      }
+     ],
+     "check_min_z": 0.462,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "evans",
+     "id": "N09390",
+     "stream": "h1",
+     "gain": 1.931,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 2768,
+       "z_heldout": -0.32
+      },
+      {
+       "start_fit": 2681,
+       "z_heldout": 2.18
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 2768,
+       "p0_fit": 2767,
+       "slips": 3,
+       "how": "slide:const",
+       "z_heldout": -0.29,
+       "n_dec": 309
+      },
+      {
+       "start_fit": 2674,
+       "p0_fit": 2673,
+       "slips": 2,
+       "how": "scan:const",
+       "z_heldout": 2.227,
+       "n_dec": 309
+      }
+     ],
+     "check_min_z": -0.29,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "wright",
+     "id": "VAC8065",
+     "stream": "hs",
+     "gain": 1.859,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 63697,
+       "z_heldout": 2.62
+      },
+      {
+       "start_fit": 88019,
+       "z_heldout": 0.44
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 63697,
+       "p0_fit": 63696,
+       "slips": 4,
+       "how": "slide:const",
+       "z_heldout": 2.536,
+       "n_dec": 309
+      },
+      {
+       "start_fit": 88019,
+       "p0_fit": 88008,
+       "slips": 3,
+       "how": "slide:const",
+       "z_heldout": 0.449,
+       "n_dec": 309
+      }
+     ],
+     "check_min_z": 0.449,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "ecco",
+     "id": "K093079",
+     "stream": "eol",
+     "gain": 1.821,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 24787,
+       "z_heldout": 1.71
+      },
+      {
+       "start_fit": 2645,
+       "z_heldout": 1.59
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 24787,
+       "p0_fit": 24786,
+       "slips": 4,
+       "how": "slide:const",
+       "z_heldout": 1.755,
+       "n_dec": 309
+      },
+      {
+       "start_fit": 2645,
+       "p0_fit": 2643,
+       "slips": 3,
+       "how": "scan:const",
+       "z_heldout": 1.588,
+       "n_dec": 309
+      }
+     ],
+     "check_min_z": 1.588,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "ecco",
+     "id": "K107078",
+     "stream": "eol",
+     "gain": 1.821,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 21451,
+       "z_heldout": -1.15
+      },
+      {
+       "start_fit": 36043,
+       "z_heldout": -0.11
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 21451,
+       "p0_fit": 21450,
+       "slips": 4,
+       "how": "slide:const",
+       "z_heldout": -1.281,
+       "n_dec": 309
+      },
+      {
+       "start_fit": 36043,
+       "p0_fit": 36042,
+       "slips": 2,
+       "how": "slide:const",
+       "z_heldout": -0.151,
+       "n_dec": 309
+      }
+     ],
+     "check_min_z": -1.281,
+     "check_pass": false,
+     "a2_either": false
+    }
+   ],
+   "B1_part2": [
+    {
+     "role": "top5_all",
+     "source": "evans",
+     "id": "N11581",
+     "stream": "h1",
+     "gain": 2.333,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 866,
+       "z_heldout": -0.67
+      },
+      {
+       "start_fit": 72,
+       "z_heldout": 0.86
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 866,
+       "p0_fit": 865,
+       "slips": 0,
+       "how": "scan:lattice",
+       "z_heldout": -0.624,
+       "n_dec": 156
+      },
+      {
+       "start_fit": 72,
+       "p0_fit": 75,
+       "slips": 1,
+       "how": "slide:const",
+       "z_heldout": 0.903,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": -0.624,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_all",
+     "source": "evans",
+     "id": "N00032",
+     "stream": "h1",
+     "gain": 2.314,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 932,
+       "z_heldout": 1.71
+      },
+      {
+       "start_fit": 8,
+       "z_heldout": -1.47
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 932,
+       "p0_fit": 931,
+       "slips": 0,
+       "how": "scan:lattice",
+       "z_heldout": 1.74,
+       "n_dec": 156
+      },
+      {
+       "start_fit": 8,
+       "p0_fit": 8,
+       "slips": 1,
+       "how": "scan:lattice",
+       "z_heldout": -1.405,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": -1.405,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_all",
+     "source": "evans",
+     "id": "N00709",
+     "stream": "hs",
+     "gain": 2.265,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 2285,
+       "z_heldout": 0.36
+      },
+      {
+       "start_fit": 1962,
+       "z_heldout": -0.34
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 2285,
+       "p0_fit": 2284,
+       "slips": 0,
+       "how": "scan:lattice",
+       "z_heldout": 0.41,
+       "n_dec": 156
+      },
+      {
+       "start_fit": 1962,
+       "p0_fit": 1961,
+       "slips": 1,
+       "how": "slide:const",
+       "z_heldout": -0.277,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": -0.277,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_all",
+     "source": "evans",
+     "id": "N01113",
+     "stream": "eol",
+     "gain": 2.03,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 3975,
+       "z_heldout": 0.19
+      },
+      {
+       "start_fit": 2312,
+       "z_heldout": -0.14
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 3975,
+       "p0_fit": 3974,
+       "slips": 1,
+       "how": "slide:const",
+       "z_heldout": 0.23,
+       "n_dec": 157
+      },
+      {
+       "start_fit": 4500,
+       "p0_fit": 4489,
+       "slips": 2,
+       "how": "peak:lattice",
+       "z_heldout": 2.544,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": 0.23,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_all",
+     "source": "evans",
+     "id": "N14984",
+     "stream": "h1",
+     "gain": 2.006,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 1002,
+       "z_heldout": 1.38
+      },
+      {
+       "start_fit": 15,
+       "z_heldout": 0.52
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 1002,
+       "p0_fit": 990,
+       "slips": 2,
+       "how": "slide:const",
+       "z_heldout": 1.434,
+       "n_dec": 156
+      },
+      {
+       "start_fit": 16,
+       "p0_fit": 15,
+       "slips": 1,
+       "how": "peak:lattice",
+       "z_heldout": -0.557,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": -0.557,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "ecco",
+     "id": "K033787",
+     "stream": "h1",
+     "gain": 1.602,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 10252,
+       "z_heldout": 0.5
+      },
+      {
+       "start_fit": 4274,
+       "z_heldout": -0.3
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 10252,
+       "p0_fit": 10251,
+       "slips": 0,
+       "how": "scan:lattice",
+       "z_heldout": 0.331,
+       "n_dec": 151
+      },
+      {
+       "start_fit": 4274,
+       "p0_fit": 4273,
+       "slips": 0,
+       "how": "scan:lattice",
+       "z_heldout": -0.328,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": -0.328,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "docsouth",
+     "id": "church-brooks-brooks",
+     "stream": "hs",
+     "gain": 1.514,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 3517,
+       "z_heldout": 0.77
+      },
+      {
+       "start_fit": 2995,
+       "z_heldout": 0.85
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 3517,
+       "p0_fit": 3516,
+       "slips": 2,
+       "how": "scan:lattice",
+       "z_heldout": 0.871,
+       "n_dec": 157
+      },
+      {
+       "start_fit": 2995,
+       "p0_fit": 2994,
+       "slips": 0,
+       "how": "scan:lattice",
+       "z_heldout": 0.791,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": 0.791,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "ecco",
+     "id": "K004143",
+     "stream": "hs",
+     "gain": 1.478,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 166,
+       "z_heldout": 1.94
+      },
+      {
+       "start_fit": 1270,
+       "z_heldout": 0.17
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 166,
+       "p0_fit": 165,
+       "slips": 1,
+       "how": "slide:const",
+       "z_heldout": 1.862,
+       "n_dec": 157
+      },
+      {
+       "start_fit": 1270,
+       "p0_fit": 1269,
+       "slips": 0,
+       "how": "scan:lattice",
+       "z_heldout": 0.098,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": 0.098,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "evans",
+     "id": "N02640",
+     "stream": "h1",
+     "gain": 1.462,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 2805,
+       "z_heldout": -1.03
+      },
+      {
+       "start_fit": 1189,
+       "z_heldout": -0.9
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 2805,
+       "p0_fit": 2804,
+       "slips": 2,
+       "how": "slide:const",
+       "z_heldout": -0.845,
+       "n_dec": 154
+      },
+      {
+       "start_fit": 1189,
+       "p0_fit": 1188,
+       "slips": 0,
+       "how": "scan:lattice",
+       "z_heldout": -0.891,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": -0.891,
+     "check_pass": false,
+     "a2_either": false
+    },
+    {
+     "role": "top5_k3000",
+     "source": "ecco",
+     "id": "K068251",
+     "stream": "eol",
+     "gain": 1.455,
+     "flag_all": false,
+     "flag_3000": false,
+     "flag_scan": false,
+     "frozen_a2": [
+      {
+       "start_fit": 527,
+       "z_heldout": -0.84
+      },
+      {
+       "start_fit": 198,
+       "z_heldout": -1.3
+      }
+     ],
+     "frozen_a2_pass": false,
+     "check": [
+      {
+       "start_fit": 527,
+       "p0_fit": 526,
+       "slips": 1,
+       "how": "scan:lattice",
+       "z_heldout": -0.769,
+       "n_dec": 157
+      },
+      {
+       "start_fit": 198,
+       "p0_fit": 197,
+       "slips": 0,
+       "how": "scan:lattice",
+       "z_heldout": -1.256,
+       "n_dec": 157
+      }
+     ],
+     "check_min_z": -1.256,
+     "check_pass": false,
+     "a2_either": false
+    }
+   ]
+  }
+ },
+ "planted_power_m876": {
+  "B3": {
+   "claim_doi_K_all_either": 0.65,
+   "band": "evidence against"
+  },
+  "B1_part2": {
+   "claim_doi_K_all_either": 0.166,
+   "band": "too weak to decide"
+  },
+  "source": "results/reband_a2.md (M8.76), M8.73 K = all, A2 by either route"
+ }
+}

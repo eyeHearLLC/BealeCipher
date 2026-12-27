@@ -1,0 +1,42 @@
+{
+ "workstream": "M8.87",
+ "ledger": "H305",
+ "targets": {
+  "B1[:206]": [
+   0,
+   206
+  ],
+  "B1[:207]": [
+   0,
+   207
+  ],
+  "B1 whole": [
+   0,
+   520
+  ]
+ },
+ "numberings": [
+  "beale_printed",
+  "plain_count",
+  "plain_count_hyphen_split"
+ ],
+ "offsets": [
+  -60,
+  60
+ ],
+ "statistic": "alphabet-step rate: share of adjacent decoded pairs (a, b), both letters, with 0 <= b - a <= 1",
+ "point": [
+  "beale_printed",
+  0
+ ],
+ "null": "order shuffles of the target's numbers (multiset kept)",
+ "n_shuffles": 10000,
+ "seed": 887,
+ "standardize": "each combination's rate as z against that combination's own null mean and sd (the same 10,000 shuffles), as M5 section 2b did",
+ "p_point": "(1 + #{null z at beale_printed, offset 0 >= observed z there}) / (N + 1)",
+ "p_familywise": "(1 + #{null max of z over all 363 combinations >= observed z at beale_printed, offset 0}) / (N + 1)",
+ "unique_peak": "the observed maximum of z over the 363 combinations is at beale_printed, offset 0",
+ "label_rule": "Amendment 5, weakest stated variant governs: every target's p_familywise <= 0.001 and a unique peak at beale_printed offset 0 -> 'very strong' stands; <= 0.01 -> 'strong'; <= 0.05 -> 'moderate'; otherwise 'weak'. B1[:206] and B1[:207] are post-selected splits (the split was chosen from this statistic); B1 whole is not, so it is the variant free of that selection.",
+ "known_case": "B2 decodes 759 of 763 under beale_printed at offset 0 (results/M1_report.md section 3); cited, not recomputed",
+ "frozen_at": "2026-12-14T02:31:32Z"
+}

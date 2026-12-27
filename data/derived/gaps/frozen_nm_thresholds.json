@@ -1,0 +1,51 @@
+{
+ "frozen_at": "2026-12-08 00:48:10 EST",
+ "rule": "T99 = smallest t on a 0.005 grid with (1 + #{shuffle maxima >= t})/201 <= 0.01, maxima over all 50 rules (R = 0, no union-bound term); computed from the 200 shuffles of every rule; controls were NOT yet read (stage 2 not started)",
+ "thresholds": {
+  "B3": {
+   "T99_full_R0": 3.9249999999999696,
+   "T99_quantile": 3.8732469939630296,
+   "T95_quantile": 3.3697069073634576,
+   "top5_null_max": [
+    3.957,
+    3.924,
+    3.873,
+    3.815,
+    3.677
+   ],
+   "n_rules": 50,
+   "real_z_max_rule": "mod20",
+   "real_z_max": 3.491
+  },
+  "B1": {
+   "T99_full_R0": 4.194999999999964,
+   "T99_quantile": 4.171832784365332,
+   "T95_quantile": 3.3759361658688984,
+   "top5_null_max": [
+    6.394,
+    4.192,
+    4.172,
+    4.046,
+    3.848
+   ],
+   "n_rules": 50,
+   "real_z_max_rule": "mod20",
+   "real_z_max": 3.772
+  },
+  "B1p2": {
+   "T99_full_R0": 3.8449999999999713,
+   "T99_quantile": 3.6300360181263325,
+   "T95_quantile": 3.3575748278203,
+   "top5_null_max": [
+    3.943,
+    3.844,
+    3.628,
+    3.603,
+    3.564
+   ],
+   "n_rules": 50,
+   "real_z_max_rule": "mod20",
+   "real_z_max": 3.733
+  }
+ }
+}

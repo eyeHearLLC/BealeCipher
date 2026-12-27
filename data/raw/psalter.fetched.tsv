@@ -1,0 +1,7 @@
+date_utc	url	filename	status	bytes	expected_bytes	match
+2026-12-08T15:18:46.001549	https://justus.anglican.org/resources/bcp/1928/Psalms1.htm	psalter/Psalms1.htm	200	178041	178041	True
+2026-12-08T15:18:48.182045	https://justus.anglican.org/resources/bcp/1928/Psalms2.htm	psalter/Psalms2.htm	200	173598	173598	True
+2026-12-08T15:18:50.276266	https://justus.anglican.org/resources/bcp/1928/Psalms3.htm	psalter/Psalms3.htm	200	172950	172950	True
+2026-12-08T15:18:52.228767	https://justus.anglican.org/resources/bcp/1789/Psalter1789&1892.htm	psalter/Psalter1789_1892.htm	200	13148	13148	True
+2026-12-08T17:52:41	https://justus.anglican.org/resources/bcp/1789/1795%20folio/psalms.pdf	psalter/1795_psalms.pdf	200	40018577	40018577	True
+2026-12-08T17:53:08	https://justus.anglican.org/resources/bcp/1789/1845Standard/psalms.pdf	psalter/1845_psalms.pdf	200	63706034	63706034	True

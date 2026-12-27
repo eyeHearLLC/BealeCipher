@@ -1,0 +1,602 @@
+{
+ "report": {
+  "n_words": 1706,
+  "n_letters": 8241,
+  "first_words": "In obedience to the act of the General Assembly of Virginia requiring that the Rector and Visitors of the University of Virginia should make report annually to the President and",
+  "last_words": "lesson that no nation is permitted to live in ignorance with impunity",
+  "words_287_289": [
+   "himself",
+   "assiduously",
+   "to",
+   "the",
+   "completion"
+  ],
+  "source": "IA earlyhistoryofun00cabe, Appendix no. III"
+ },
+ "attachment_iv_alignment": {
+  "n_nelson": 289,
+  "agree": 279,
+  "n_cabell_words_spanned": 282,
+  "nelson_289_ends_at_cabell_word": "Proctor",
+  "differences": [
+   {
+    "kind": "word in Cabell, not in Nelson",
+    "nelson_pos": null,
+    "nelson": null,
+    "cabell_word_pos": 44,
+    "cabell_word": "next",
+    "context": "Legislature at their next succeeding session"
+   },
+   {
+    "kind": "word in Cabell, not in Nelson",
+    "nelson_pos": null,
+    "nelson": null,
+    "cabell_word_pos": 58,
+    "cabell_word": "and",
+    "context": "funds on hand and a general"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 118,
+    "nelson": "S",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "further sum of from such moneys"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 119,
+    "nelson": "T",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "further sum of from such moneys"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 120,
+    "nelson": "D",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "further sum of from such moneys"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 145,
+    "nelson": "C",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "expenses already incuri'ed for the land"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 146,
+    "nelson": "U",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "expenses already incuri'ed for the land"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 147,
+    "nelson": "R",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "expenses already incuri'ed for the land"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 217,
+    "nelson": "D",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "a sum of obtained and the"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 218,
+    "nelson": "W",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "a sum of obtained and the"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 225,
+    "nelson": "D",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "further sum of is expected so"
+   },
+   {
+    "kind": "word in Cabell, not in Nelson",
+    "nelson_pos": null,
+    "nelson": null,
+    "cabell_word_pos": 231,
+    "cabell_word": "them",
+    "context": "Board shall enable them to fiirnish"
+   },
+   {
+    "kind": "unit in Nelson, not in Cabell",
+    "nelson_pos": 244,
+    "nelson": "T",
+    "cabell_word_pos": null,
+    "cabell_word": null,
+    "context": "In the meantime the Board deemed"
+   }
+  ],
+  "note": "U/V share one glyph in Nelson's hand; '?' = illegible (counted as agreeing only if aligned)"
+ },
+ "doi": {
+  "n_beale": 1312,
+  "n_plain": 1321,
+  "n_hart": 1323,
+  "n_letters": 6527,
+  "letter_pos": {
+   "sexes": 4938,
+   "fundamentally": 4053
+  },
+  "plain_pos": {
+   "sexes": 993,
+   "fundamentally": 822
+  },
+  "hart_check": "818 valuable, 822 fundamentally, 994 sexes, 159 foundation, 195 for, 210 disposed, 496 elected, 520 exposed, 549 naturalization, 616 new: all match"
+ },
+ "samples": [
+  {
+   "name": "N1 Jefferson First Inaugural Address",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "Called upon to undertake the duties of the first executive office of",
+   "n_words_available": 63311
+  },
+  {
+   "name": "N1 Jefferson First Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "It is a circumstance of sincere gratification to me that on meeting",
+   "n_words_available": 61096
+  },
+  {
+   "name": "N1 Jefferson Second Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "When we assemble together fellow-citizens to consider the state of our beloved",
+   "n_words_available": 53935
+  },
+  {
+   "name": "N1 Jefferson Third Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "In calling you together fellow-citizens at an earlier day than was contemplated",
+   "n_words_available": 46761
+  },
+  {
+   "name": "N1 Jefferson Fourth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "To a people fellow-citizens who sincerely desire the happiness and prosperity of",
+   "n_words_available": 41883
+  },
+  {
+   "name": "N1 Jefferson Second Inaugural Address",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "Proceeding fellow-citizens to that qualification which the Constitution requires before my entrance",
+   "n_words_available": 37951
+  },
+  {
+   "name": "N1 Jefferson Fifth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "At a moment when the nations of Europe are in commotion and",
+   "n_words_available": 35777
+  },
+  {
+   "name": "N1 Jefferson Sixth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "It would have given me fellow-citizens great satisfaction to announce in the",
+   "n_words_available": 25601
+  },
+  {
+   "name": "N1 Jefferson Seventh Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "Circumstances fellow-citizens which seriously threatened the peace of our country have made",
+   "n_words_available": 16165
+  },
+  {
+   "name": "N1 Jefferson Eighth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10893 (Richardson, Compilation, 1897)",
+   "first_words": "It would have been a source fellow-citizens of much gratification if our",
+   "n_words_available": 4518
+  },
+  {
+   "name": "N1 Madison First Inaugural Address",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "Unwilling to depart from examples of the most revered authority I avail",
+   "n_words_available": 54532
+  },
+  {
+   "name": "N1 Madison First Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "At the period of our last meeting I had the satisfaction of",
+   "n_words_available": 51335
+  },
+  {
+   "name": "N1 Madison Second Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "The embarrassments which have prevailed in our foreign relations and so much",
+   "n_words_available": 47472
+  },
+  {
+   "name": "N1 Madison Third Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "In calling you together sooner than a separation from your homes would",
+   "n_words_available": 43656
+  },
+  {
+   "name": "N1 Madison Fourth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "On our present meeting it is my first duty to invite your",
+   "n_words_available": 32540
+  },
+  {
+   "name": "N1 Madison Second Inaugural Address",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "About to add the solemnity of an oath to the obligations imposed",
+   "n_words_available": 28198
+  },
+  {
+   "name": "N1 Madison Fifth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "In meeting you at the present interesting conjuncture it would have been",
+   "n_words_available": 23309
+  },
+  {
+   "name": "N1 Madison Sixth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "Notwithstanding the early day which had been fixed for your session of",
+   "n_words_available": 17513
+  },
+  {
+   "name": "N1 Madison Seventh Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "I have the satisfaction on our present meeting of being able to",
+   "n_words_available": 10437
+  },
+  {
+   "name": "N1 Madison Eighth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10895 (Richardson, Compilation, 1897)",
+   "first_words": "In reviewing the present state of our country our attention can not",
+   "n_words_available": 5654
+  },
+  {
+   "name": "N1 Monroe First Inaugural Address",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "I should be destitute of feeling if I was not deeply affected",
+   "n_words_available": 145861
+  },
+  {
+   "name": "N1 Monroe First Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "At no period of our political existence had we so much cause",
+   "n_words_available": 142097
+  },
+  {
+   "name": "N1 Monroe Second Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "The auspicious circumstances under which you will commence the duties of the",
+   "n_words_available": 129750
+  },
+  {
+   "name": "N1 Monroe Third Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "The public buildings being advanced to a stage to afford accommodation for",
+   "n_words_available": 122970
+  },
+  {
+   "name": "N1 Monroe Fourth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "In communicating to you a just view of public affairs at the",
+   "n_words_available": 113536
+  },
+  {
+   "name": "N1 Monroe Second Inaugural Address",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "I shall not attempt to describe the grateful emotions which the new",
+   "n_words_available": 108065
+  },
+  {
+   "name": "N1 Monroe Fifth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "The progress of our affairs since the last session has been such",
+   "n_words_available": 102083
+  },
+  {
+   "name": "N1 Monroe Sixth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "Many causes unite to make your present meeting peculiarly interesting to our",
+   "n_words_available": 49668
+  },
+  {
+   "name": "N1 Monroe Seventh Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "Many important subjects will claim your attention during the present session of",
+   "n_words_available": 40156
+  },
+  {
+   "name": "N1 Monroe Eighth Annual Message",
+   "group": "N1",
+   "L": 300,
+   "copy": "PG 10919 (Richardson, Compilation, 1897)",
+   "first_words": "The view which I have now to present to you of our",
+   "n_words_available": 20786
+  },
+  {
+   "name": "N4 British Spy Letter I",
+   "group": "N4",
+   "L": 300,
+   "copy": "IA lettersbritishs00wirtgoog (5th ed., Lucas, Baltimore; Nelson used the 6th, Lucas 1817)",
+   "first_words": "You complain m j dear S that althougU I have been resident",
+   "n_words_available": 32581
+  },
+  {
+   "name": "N4 British Spy Letter II",
+   "group": "N4",
+   "L": 300,
+   "copy": "IA lettersbritishs00wirtgoog (5th ed., Lucas, Baltimore; Nelson used the 6th, Lucas 1817)",
+   "first_words": "Almost every day my dear S tome Bew eyidence presents itself in",
+   "n_words_available": 30810
+  },
+  {
+   "name": "N4 British Spy Letter III",
+   "group": "N4",
+   "L": 300,
+   "copy": "IA lettersbritishs00wirtgoog (5th ed., Lucas, Baltimore; Nelson used the 6th, Lucas 1817)",
+   "first_words": "You inqoire into the state of your favourite in Virginia Eloquence my",
+   "n_words_available": 25011
+  },
+  {
+   "name": "N4 British Spy Letter V",
+   "group": "N4",
+   "L": 300,
+   "copy": "IA lettersbritishs00wirtgoog (5th ed., Lucas, Baltimore; Nelson used the 6th, Lucas 1817)",
+   "first_words": "This town my dear S is the resi nce of several conspicuoas",
+   "n_words_available": 17459
+  },
+  {
+   "name": "N4 British Spy Letter VII",
+   "group": "N4",
+   "L": 300,
+   "copy": "IA lettersbritishs00wirtgoog (5th ed., Lucas, Baltimore; Nelson used the 6th, Lucas 1817)",
+   "first_words": "I have been my dear S on an ex cunion through the",
+   "n_words_available": 12733
+  },
+  {
+   "name": "N4 British Spy Letter X",
+   "group": "N4",
+   "L": 300,
+   "copy": "IA lettersbritishs00wirtgoog (5th ed., Lucas, Baltimore; Nelson used the 6th, Lucas 1817)",
+   "first_words": "In cme ef my late rides into the lurrc eonntry I stopped",
+   "n_words_available": 4079
+  },
+  {
+   "name": "N4 British Spy Letter IX",
+   "group": "N4",
+   "L": 2560,
+   "copy": "IA lettersbritishs00wirtgoog (5th ed., Lucas, Baltimore; Nelson used the 6th, Lucas 1817)",
+   "first_words": "Talents my dew S wherer they hnie had s luitable thekbr h",
+   "n_words_available": 7889
+  },
+  {
+   "name": "N5 Patrick Henry Preface, words 1-300",
+   "group": "N5",
+   "L": 300,
+   "copy": "IA sketchesoflifechara00wirt (1st ed., Webster, Philadelphia 1817)",
+   "first_words": "The reader has a right to know what degree of credit is",
+   "n_words_available": 139942
+  },
+  {
+   "name": "N5 Patrick Henry Preface, words 301-600",
+   "group": "N5",
+   "L": 300,
+   "copy": "IA sketchesoflifechara00wirt (1st ed., Webster, Philadelphia 1817)",
+   "first_words": "of truth and a man of the purest sense of honour The",
+   "n_words_available": 139642
+  },
+  {
+   "name": "N8 Lady of the Lake, Canto First (The Chase)",
+   "group": "N8",
+   "L": 200,
+   "copy": "PG 3011",
+   "first_words": "Harp of the North that mouldering long hast hung On the witch-elm",
+   "n_words_available": 75972
+  },
+  {
+   "name": "N8 Lady of the Lake, Canto Second (The Island)",
+   "group": "N8",
+   "L": 200,
+   "copy": "PG 3011",
+   "first_words": "At morn the black-cock trims his jetty wing T is morning prompts",
+   "n_words_available": 71243
+  },
+  {
+   "name": "N9 Ivanhoe, Chapter I (from the motto)",
+   "group": "N9",
+   "L": 200,
+   "copy": "PG 82",
+   "first_words": "Thus communed these while to their lowly dome The full-fed swine return'd",
+   "n_words_available": 185261
+  },
+  {
+   "name": "N2 Jefferson report, Nelson's 289 initials (Attachment IV)",
+   "group": "N2",
+   "L": 289,
+   "copy": "Nelson 1970 Att. IV p. 19"
+  },
+  {
+   "name": "N2 Jefferson report, first 289 words (Cabell 1856)",
+   "group": "N2",
+   "L": 289,
+   "copy": "IA earlyhistoryofun00cabe"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift -1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +0",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift -1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +0",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift -1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +0",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift -1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +0",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift -1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +0",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift -1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +0",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  },
+  {
+   "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +1",
+   "group": "N11",
+   "L": 300,
+   "copy": "data/sources/wikisource.json (1885 pamphlet text), Hart's numbering"
+  }
+ ]
+}

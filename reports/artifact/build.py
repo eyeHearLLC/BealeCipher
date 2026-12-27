@@ -1,0 +1,165 @@
+"""Build the published Beale page: insert beale_data.json and test_details.json into beale_template.html.
+
+    .venv/bin/python reports/artifact/build.py   -> reports/artifact/beale_ciphers.html (+ copy at reports/beale_ciphers_page.html)
+                                                 -> data/derived/page_preview/index.html, the complete document: preview it, publish it
+
+test_details.json holds what a section VII card shows when it is opened: one object per card (matched to the
+template's TESTS array by title `t`) with `how`, `steps`, `blocks`, `limits`, `src`, `hyp`, and `check`.
+`check` records where every number came from; it stays in the repo and is not published.
+
+test_methods.json names the methods: `registry` (id -> name `n`, who devised it `by`, year `y`, `kind`, what it is `d`,
+an optional `credit` matching a `who` in credits.json, and `basis`, which is not published) and `cards` (card title ->
+list of {id, use}).
+
+Publish (coordinator session): Artifact publish with file_path=reports/artifact/beale_ciphers.html and
+url=https://claude.ai/artifact/WM8c1vJKAANXHdR1cNQ7t6 (read the live artifact first if this session has not published it).
+The page also needs the files in reports/artifact/video/, served as video/<name>: the videos and posters named in videos.json
+(made by reports/video/web_copy_films.sh). Keep them when republishing.
+"""
+import json
+import re
+import shutil
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+tpl = (HERE / "beale_template.html").read_text()
+data = json.loads((HERE / "beale_data.json").read_text())
+assert "/*DATA*/null" in tpl, "template is missing the /*DATA*/null placeholder"
+out = tpl.replace("/*DATA*/null", json.dumps(data, separators=(",", ":")), 1)
+# dig map basemap (beale/digmap_build.py)
+assert "/*DIGMAP*/null" in out, "template is missing the /*DIGMAP*/null placeholder"
+out = out.replace("/*DIGMAP*/null", (HERE / "digmap_layers.json").read_text().strip(), 1)
+
+# ---- card details -------------------------------------------------------------------------------
+ALLOWED = ("em", "strong", "code", "sub", "sup")
+BLOCKS = {"power", "scale", "bars", "table", "sample", "facts"}
+
+
+def clean(s):
+    """Escape text for innerHTML, keeping a few inline tags and existing entities."""
+    s = re.sub(r"&(?!(?:[a-zA-Z]+|#\d+);)", "&amp;", s).replace("<", "&lt;").replace(">", "&gt;")
+    for t in ALLOWED:
+        s = s.replace(f"&lt;{t}&gt;", f"<{t}>").replace(f"&lt;/{t}&gt;", f"</{t}>")
+    return s.replace("—", ", ")  # house style: no em dashes
+
+
+def walk(x):
+    if isinstance(x, str):
+        return clean(x)
+    if isinstance(x, list):
+        return [walk(v) for v in x]
+    if isinstance(x, dict):
+        return {k: walk(v) for k, v in x.items()}
+    return x
+
+
+def check_block(title, b):
+    kind = b.get("type")
+    assert kind in BLOCKS, f"{title}: unknown block type {kind!r}"
+    rows = b.get("rows")
+    assert isinstance(rows, list) and rows, f"{title}: {kind} block has no rows"
+    num = (int, float)
+    if kind == "power":
+        for r in rows:
+            vals = [r["v"]] if "v" in r else [r["lo"], r["hi"]]
+            assert all(isinstance(v, num) and 0 <= v <= 100 for v in vals), f"{title}: power row out of 0-100: {r}"
+    elif kind == "scale":
+        lo, hi = b["min"], b["max"]
+        assert lo < hi, f"{title}: scale min/max"
+        for r in rows:
+            vals = [m["v"] for m in r.get("marks", [])] + list(r.get("null", [])) + ([r["thr"]] if "thr" in r else [])
+            assert vals, f"{title}: scale row with nothing on it: {r.get('label')}"
+            assert all(isinstance(v, num) and lo <= v <= hi for v in vals), f"{title}: scale value outside {lo}..{hi}: {r}"
+    elif kind == "bars":
+        for r in rows:
+            vals = [r["v"]] if "v" in r else [r["lo"], r["hi"]]
+            assert all(isinstance(v, num) and v >= 0 for v in vals), f"{title}: bars row: {r}"
+    elif kind == "table":
+        width = len(b["head"]) if b.get("head") else len(rows[0])
+        assert all(isinstance(r, list) and len(r) == width for r in rows), f"{title}: ragged table {b.get('title')!r}"
+    elif kind == "sample":
+        assert all(r.get("text") for r in rows), f"{title}: empty sample"
+    elif kind == "facts":
+        assert all("v" in r and "k" in r for r in rows), f"{title}: facts rows need v and k"
+
+
+details = {}
+dpath = HERE / "test_details.json"
+if dpath.exists():
+    m = re.search(r"const TESTS = \[\n(.*?)\n\];", tpl, re.S)
+    titles = re.findall(r'^\s*\{ g: "[^"]*", t: "((?:[^"\\]|\\.)*)"', m.group(1), re.M)
+    for card in json.loads(dpath.read_text()):
+        t = card["t"]
+        assert t in titles, f"test_details.json: no card titled {t!r} in the template"
+        assert t not in details, f"test_details.json: {t!r} appears twice"
+        for b in card.get("blocks", []):
+            check_block(t, b)
+        details[t] = walk({k: v for k, v in card.items() if k not in ("t", "check")})
+    missing = [t for t in titles if t not in details]
+    if missing:
+        print(f"note: {len(missing)} card(s) have no details yet: " + "; ".join(missing))
+assert "/*DETAILS*/null" in out, "template is missing the /*DETAILS*/null placeholder"
+out = out.replace("/*DETAILS*/null", json.dumps(details, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"), 1)
+
+# ---- methods: who devised what, and which card uses it -----------------------------------------
+methods = {"registry": {}, "cards": {}}
+mpath = HERE / "test_methods.json"
+if mpath.exists():
+    raw = json.loads(mpath.read_text())
+    reg, cards = raw["registry"], raw["cards"]
+    kinds = {"cipher", "method", "prior", "ours", "data"}
+    for k, v in reg.items():
+        assert v.get("n") and v.get("kind") in kinds, f"test_methods.json: registry entry {k!r} needs n and a known kind"
+    for title, uses in cards.items():
+        assert title in titles, f"test_methods.json: no card titled {title!r}"
+        for u in uses:
+            assert u["id"] in reg, f"test_methods.json: {title!r} uses unknown method {u['id']!r}"
+    used = {u["id"] for uses in cards.values() for u in uses}
+    methods = {"registry": {k: walk({f: x for f, x in v.items() if f != "basis"}) for k, v in reg.items() if k in used}, "cards": walk(cards)}
+    for k, v in methods["registry"].items():   # credit must stay the exact credits.json string
+        if "credit" in reg[k]:
+            v["credit"] = reg[k]["credit"]
+    nom = [t for t in titles if t not in cards]
+    if nom:
+        print(f"note: {len(nom)} card(s) list no methods: " + "; ".join(nom))
+assert "/*METHODS*/null" in out, "template is missing the /*METHODS*/null placeholder"
+out = out.replace("/*METHODS*/null", json.dumps(methods, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"), 1)
+
+# ---- the videos (videos.json) and their captions, [start, end, text] per cue, counted from the start of each part --------
+sec = lambda t: round(sum(float(x) * m for x, m in zip(t.replace(",", ".").split(":"), (3600, 60, 1))), 3)
+
+
+def read_srt(name):
+    cues = []
+    for block in re.split(r"\n\s*\n", (HERE.parent / "video" / name).read_text().strip()):
+        _, when, *text = block.split("\n")
+        cues.append([*map(sec, when.split(" --> ")), "\n".join(text)])
+    return cues
+
+
+videos, ncues = json.loads((HERE / "videos.json").read_text()), 0
+for v in videos:
+    cues = read_srt(v.pop("srt"))
+    ncues += len(cues)
+    ends = [p["at"] for p in v["parts"][1:]] + [1e9]
+    for p, end in zip(v["parts"], ends):
+        p["cues"] = [[round(a - p["at"], 3), round(b - p["at"], 3), t] for a, b, t in cues if p["at"] <= a < end]
+        p.pop("scene", None)
+        if not (HERE / p["src"]).exists():
+            print(f"note: {p['src']} is missing")
+    assert sum(len(p["cues"]) for p in v["parts"]) == len(cues), f"{v['id']}: a caption fell between two parts"
+assert "/*VIDEOS*/null" in out, "template is missing the /*VIDEOS*/null placeholder"
+out = out.replace("/*VIDEOS*/null", json.dumps(videos, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"), 1)
+
+(HERE / "beale_ciphers.html").write_text(out)
+shutil.copy(HERE / "beale_ciphers.html", HERE.parent / "beale_ciphers_page.html")
+
+# The complete document, for the local preview and for publishing from files (the host serves an uploaded index.html as it is).
+SHELL = ('<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">'
+         "<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}"
+         "html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}"
+         "img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>\n")
+full = HERE.parents[1] / "data/derived/page_preview"
+full.mkdir(parents=True, exist_ok=True)
+(full / "index.html").write_text(SHELL + out)
+print(f"built {len(out):,} bytes; details for {len(details)} cards; {len(methods['registry'])} methods; {ncues} captions")

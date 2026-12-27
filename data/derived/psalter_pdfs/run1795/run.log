@@ -1,0 +1,65 @@
+2026-12-08 13:14:06 M8.72 1795 texts: noise {"event_rate": 0.03926, "garble_rate": 0.03081}
+2026-12-08 13:14:06 {"psalms": 140, "verses": 2452, "sidebars": 1799, "words_hs1": 45005, "words_hs2": 45115, "verse_units": 2452, "half_units": 3276, "sidebar_per_word": 0.03997, "targets_by_stream": {"hs1": ["B3", "B1", "B1_part2", "B1_in_key"], "hs2": ["B3", "B1", "B1_part2", "B1_in_key"], "verse": ["B3", "B1_in_key"], "half": ["B3", "B1", "B1_part2", "B1_in_key"]}}
+2026-12-08 13:14:07 M8.72 1795 null: noise {"event_rate": 0.03926, "garble_rate": 0.03081}
+2026-12-08 13:14:12 null hs1|B3: 6,604,650 starts, max z 5.52
+2026-12-08 13:14:16 null hs1|B1: 6,315,000 starts, max z 5.85
+2026-12-08 13:14:19 null hs1|B1_part2: 6,315,000 starts, max z 5.36
+2026-12-08 13:14:23 null hs1|B1_in_key: 6,555,900 starts, max z 5.77
+2026-12-08 13:14:28 null hs2|B3: 6,621,150 starts, max z 5.34
+2026-12-08 13:14:32 null hs2|B1: 6,331,500 starts, max z 5.59
+2026-12-08 13:14:35 null hs2|B1_part2: 6,331,500 starts, max z 5.09
+2026-12-08 13:14:39 null hs2|B1_in_key: 6,572,400 starts, max z 5.57
+2026-12-08 13:14:40 null verse|B3: 1,773,600 starts, max z 4.65
+2026-12-08 13:14:41 null verse|B1_in_key: 1,383,600 starts, max z 4.78
+2026-12-08 13:14:42 null half|B3: 1,151,000 starts, max z 4.03
+2026-12-08 13:14:43 null half|B1: 185,500 starts, max z 3.95
+2026-12-08 13:14:43 null half|B1_part2: 185,500 starts, max z 3.90
+2026-12-08 13:14:43 null half|B1_in_key: 988,500 starts, max z 4.41
+2026-12-08 13:14:44 M8.72 1795 nullfit: noise {"event_rate": 0.03926, "garble_rate": 0.03081}
+2026-12-08 13:14:46 nullfit: {"word": 7.0, "verse": 4.903, "half": 4.794, "restart": 5.201} gain {'B3': 2.231, 'B1_part2': 1.913} N {'word': 344314, 'restart': 1120, 'verse': 2631, 'half': 5021}
+2026-12-08 13:14:46 M8.72 1795 controls: noise {"event_rate": 0.03926, "garble_rate": 0.03081}
+2026-12-08 13:14:48 controls hs1 slip B3: 32/40
+2026-12-08 13:14:50 controls hs1 noisy B3: 4/40
+2026-12-08 13:14:50 controls hs1 exact B3: 8/8
+2026-12-08 13:14:52 controls hs1 restart B3: 1/40
+2026-12-08 13:14:53 controls hs1 slip B1: 12/40
+2026-12-08 13:14:54 controls hs1 noisy B1: 0/40
+2026-12-08 13:14:55 controls hs1 exact B1: 8/8
+2026-12-08 13:14:56 controls hs1 restart B1: 0/40
+2026-12-08 13:14:57 controls hs1 slip B1_part2: 18/40
+2026-12-08 13:14:58 controls hs1 noisy B1_part2: 5/40
+2026-12-08 13:14:58 controls hs1 exact B1_part2: 8/8
+2026-12-08 13:14:59 controls hs1 restart B1_part2: 0/40
+2026-12-08 13:14:59 controls half slip B3: 21/40
+2026-12-08 13:14:59 controls half exact B3: 8/8
+2026-12-08 13:14:59 controls verse slip B3: 25/40
+2026-12-08 13:14:59 controls verse exact B3: 8/8
+2026-12-08 13:15:00 controls verse slip B1_in_key: 19/40
+2026-12-08 13:15:00 controls verse exact B1_in_key: 8/8
+2026-12-08 13:15:00 M8.72 1795 freeze: noise {"event_rate": 0.03926, "garble_rate": 0.03081}
+2026-12-08 13:15:00 freeze: thresholds {'word': 7.0, 'verse': 4.903, 'half': 4.794, 'restart': 5.201} gain {'B3': 2.231, 'B1_part2': 1.913}
+2026-12-08 13:15:00   words, sliding|B3: {'power': 0.05, 'band_if_nothing_crosses': 'too weak to decide'}
+2026-12-08 13:15:00   words, sliding|B1: {'power': 0.0, 'band_if_nothing_crosses': 'too weak to decide'}
+2026-12-08 13:15:00   words, sliding|B1_part2: {'power': 0.025, 'band_if_nothing_crosses': 'too weak to decide'}
+2026-12-08 13:15:00   restart at a psalm|B3: {'power': 0.025, 'band_if_nothing_crosses': 'too weak to decide'}
+2026-12-08 13:15:00   restart at a psalm|B1: {'power': 0.0, 'band_if_nothing_crosses': 'too weak to decide'}
+2026-12-08 13:15:00   restart at a psalm|B1_part2: {'power': 0.0, 'band_if_nothing_crosses': 'too weak to decide'}
+2026-12-08 13:15:00   half-verse initials, sliding|B3: {'power': 0.525, 'band_if_nothing_crosses': 'evidence against'}
+2026-12-08 13:15:00   verse initials, sliding|B3: {'power': 0.625, 'band_if_nothing_crosses': 'evidence against'}
+2026-12-08 13:15:00   verse initials, sliding|B1_in_key: {'power': 0.475, 'band_if_nothing_crosses': 'too weak to decide'}
+2026-12-08 13:17:25 M8.72 1795 scan: noise {"event_rate": 0.03926, "garble_rate": 0.03081}
+2026-12-08 13:17:25 scan hs1 B3: z 4.564 (threshold 7.0)
+2026-12-08 13:17:25 scan hs1 B1: z 4.329 (threshold 7.0)
+2026-12-08 13:17:25 scan hs1 B1_part2: z 4.488 (threshold 7.0)
+2026-12-08 13:17:25 scan hs1 B1_in_key: z 4.411 (threshold 7.0)
+2026-12-08 13:17:25 scan hs2 B3: z 4.814 (threshold 7.0)
+2026-12-08 13:17:25 scan hs2 B1: z 4.71 (threshold 7.0)
+2026-12-08 13:17:25 scan hs2 B1_part2: z 4.14 (threshold 7.0)
+2026-12-08 13:17:25 scan hs2 B1_in_key: z 4.809 (threshold 7.0)
+2026-12-08 13:17:25 scan verse B3: z 3.254 (threshold 4.903)
+2026-12-08 13:17:25 scan verse B1_in_key: z 3.367 (threshold 4.903)
+2026-12-08 13:17:25 scan half B3: z 3.647 (threshold 4.794)
+2026-12-08 13:17:25 scan half B1: z 2.699 (threshold 4.794)
+2026-12-08 13:17:25 scan half B1_part2: z 2.717 (threshold 4.794)
+2026-12-08 13:17:25 scan half B1_in_key: z 3.102 (threshold 4.794)
+2026-12-08 13:17:25 scan done: 0 hits

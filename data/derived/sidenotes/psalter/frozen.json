@@ -1,0 +1,361 @@
+{
+ "frozen_at": "2026-12-08 10:23:37",
+ "thresholds": {
+  "t": "2026-12-08 10:23:15",
+  "alpha_fw": 0.01,
+  "families": [
+   "word",
+   "verse",
+   "half",
+   "restart",
+   "gain"
+  ],
+  "alpha_group": 0.002,
+  "family_starts": {
+   "word": 341262,
+   "restart": 1200,
+   "verse": 2743,
+   "half": 11969
+  },
+  "null_starts": {
+   "hs1|B3": 6547650,
+   "hs1|B1": 6258000,
+   "hs1|B1_part2": 6258000,
+   "hs1|B1_in_key": 6498900,
+   "hs2|B3": 6563700,
+   "hs2|B1": 6274050,
+   "hs2|B1_part2": 6274050,
+   "hs2|B1_in_key": 6514950,
+   "verse|B3": 1840800,
+   "verse|B1_in_key": 1450800,
+   "half|B3": 2019500,
+   "half|B1": 1054000,
+   "half|B1_part2": 1054000,
+   "half|B1_in_key": 1857000
+  },
+  "null_max": {
+   "hs1|B3": 5.494679178380044,
+   "hs1|B1": 5.466346112038312,
+   "hs1|B1_part2": 5.8114093047062285,
+   "hs1|B1_in_key": 5.528690948669122,
+   "hs2|B3": 5.828721159417874,
+   "hs2|B1": 5.838179886191244,
+   "hs2|B1_part2": 5.599966834747208,
+   "hs2|B1_in_key": 5.457790785105403,
+   "verse|B3": 5.38032312621016,
+   "verse|B1_in_key": 4.623988851210842,
+   "half|B3": 4.375385080974828,
+   "half|B1": 4.413699086768585,
+   "half|B1_part2": 4.663905818530659,
+   "half|B1_in_key": 4.598860365649907
+  },
+  "thr": {
+   "word": {
+    "fit": {
+     "hs1|B3": 6.653,
+     "hs1|B1": 6.57,
+     "hs1|B1_part2": 6.15,
+     "hs1|B1_in_key": 6.703,
+     "hs2|B3": 6.639,
+     "hs2|B1": 6.815,
+     "hs2|B1_part2": 6.331,
+     "hs2|B1_in_key": 6.422
+    },
+    "threshold": 7.0,
+    "floor": 7.0
+   },
+   "verse": {
+    "fit": {
+     "verse|B3": 4.943,
+     "verse|B1_in_key": 4.659
+    },
+    "threshold": 4.943,
+    "floor": 4.0
+   },
+   "half": {
+    "fit": {
+     "half|B3": 4.684,
+     "half|B1": 5.275,
+     "half|B1_part2": 5.352,
+     "half|B1_in_key": 4.667
+    },
+    "threshold": 5.352,
+    "floor": 4.0
+   },
+   "restart": {
+    "fit": {
+     "hs1|B3": 5.171,
+     "hs1|B1": 5.08,
+     "hs1|B1_part2": 4.826,
+     "hs1|B1_in_key": 5.154,
+     "hs2|B3": 5.15,
+     "hs2|B1": 5.172,
+     "hs2|B1_part2": 4.884,
+     "hs2|B1_in_key": 5.017
+    },
+    "threshold": 5.172,
+    "floor": 4.0
+   }
+  },
+  "gain": {
+   "B3": 2.231,
+   "B1_part2": 1.913
+  },
+  "refine_candidates": {
+   "B3": 6,
+   "B1_part2": 6
+  }
+ },
+ "power": {
+  "hs1|slip|B3": {
+   "k": 28,
+   "n": 40,
+   "power": 0.7,
+   "wilson": [
+    0.546,
+    0.819
+   ]
+  },
+  "hs1|noisy|B3": {
+   "k": 22,
+   "n": 40,
+   "power": 0.55,
+   "wilson": [
+    0.398,
+    0.693
+   ]
+  },
+  "hs1|exact|B3": {
+   "k": 8,
+   "n": 8,
+   "power": 1.0,
+   "wilson": [
+    0.676,
+    1.0
+   ]
+  },
+  "hs1|restart|B3": {
+   "k": 7,
+   "n": 40,
+   "power": 0.175,
+   "wilson": [
+    0.087,
+    0.32
+   ]
+  },
+  "hs1|slip|B1": {
+   "k": 10,
+   "n": 40,
+   "power": 0.25,
+   "wilson": [
+    0.142,
+    0.402
+   ]
+  },
+  "hs1|noisy|B1": {
+   "k": 2,
+   "n": 40,
+   "power": 0.05,
+   "wilson": [
+    0.014,
+    0.165
+   ]
+  },
+  "hs1|exact|B1": {
+   "k": 8,
+   "n": 8,
+   "power": 1.0,
+   "wilson": [
+    0.676,
+    1.0
+   ]
+  },
+  "hs1|restart|B1": {
+   "k": 4,
+   "n": 40,
+   "power": 0.1,
+   "wilson": [
+    0.04,
+    0.231
+   ]
+  },
+  "hs1|slip|B1_part2": {
+   "k": 15,
+   "n": 40,
+   "power": 0.375,
+   "wilson": [
+    0.242,
+    0.53
+   ]
+  },
+  "hs1|noisy|B1_part2": {
+   "k": 12,
+   "n": 40,
+   "power": 0.3,
+   "wilson": [
+    0.181,
+    0.454
+   ]
+  },
+  "hs1|exact|B1_part2": {
+   "k": 8,
+   "n": 8,
+   "power": 1.0,
+   "wilson": [
+    0.676,
+    1.0
+   ]
+  },
+  "hs1|restart|B1_part2": {
+   "k": 6,
+   "n": 40,
+   "power": 0.15,
+   "wilson": [
+    0.071,
+    0.291
+   ]
+  },
+  "half|slip|B3": {
+   "k": 10,
+   "n": 40,
+   "power": 0.25,
+   "wilson": [
+    0.142,
+    0.402
+   ]
+  },
+  "half|exact|B3": {
+   "k": 8,
+   "n": 8,
+   "power": 1.0,
+   "wilson": [
+    0.676,
+    1.0
+   ]
+  },
+  "half|slip|B1": {
+   "k": 7,
+   "n": 40,
+   "power": 0.175,
+   "wilson": [
+    0.087,
+    0.32
+   ]
+  },
+  "half|exact|B1": {
+   "k": 8,
+   "n": 8,
+   "power": 1.0,
+   "wilson": [
+    0.676,
+    1.0
+   ]
+  },
+  "half|slip|B1_part2": {
+   "k": 4,
+   "n": 40,
+   "power": 0.1,
+   "wilson": [
+    0.04,
+    0.231
+   ]
+  },
+  "half|exact|B1_part2": {
+   "k": 8,
+   "n": 8,
+   "power": 1.0,
+   "wilson": [
+    0.676,
+    1.0
+   ]
+  },
+  "verse|slip|B3": {
+   "k": 17,
+   "n": 40,
+   "power": 0.425,
+   "wilson": [
+    0.285,
+    0.578
+   ]
+  },
+  "verse|exact|B3": {
+   "k": 8,
+   "n": 8,
+   "power": 1.0,
+   "wilson": [
+    0.676,
+    1.0
+   ]
+  },
+  "verse|slip|B1_in_key": {
+   "k": 14,
+   "n": 40,
+   "power": 0.35,
+   "wilson": [
+    0.221,
+    0.505
+   ]
+  },
+  "verse|exact|B1_in_key": {
+   "k": 8,
+   "n": 8,
+   "power": 1.0,
+   "wilson": [
+    0.676,
+    1.0
+   ]
+  }
+ },
+ "bands": {
+  "words, sliding|B3": {
+   "power": 0.55,
+   "band_if_nothing_crosses": "evidence against"
+  },
+  "words, sliding|B1": {
+   "power": 0.05,
+   "band_if_nothing_crosses": "too weak to decide"
+  },
+  "words, sliding|B1_part2": {
+   "power": 0.3,
+   "band_if_nothing_crosses": "too weak to decide"
+  },
+  "restart at a psalm|B3": {
+   "power": 0.175,
+   "band_if_nothing_crosses": "too weak to decide"
+  },
+  "restart at a psalm|B1": {
+   "power": 0.1,
+   "band_if_nothing_crosses": "too weak to decide"
+  },
+  "restart at a psalm|B1_part2": {
+   "power": 0.15,
+   "band_if_nothing_crosses": "too weak to decide"
+  },
+  "half-verse initials, sliding|B3": {
+   "power": 0.25,
+   "band_if_nothing_crosses": "too weak to decide"
+  },
+  "half-verse initials, sliding|B1": {
+   "power": 0.175,
+   "band_if_nothing_crosses": "too weak to decide"
+  },
+  "half-verse initials, sliding|B1_part2": {
+   "power": 0.1,
+   "band_if_nothing_crosses": "too weak to decide"
+  },
+  "verse initials, sliding|B3": {
+   "power": 0.425,
+   "band_if_nothing_crosses": "too weak to decide"
+  },
+  "verse initials, sliding|B1_in_key": {
+   "power": 0.35,
+   "band_if_nothing_crosses": "too weak to decide"
+  }
+ },
+ "noise": {
+  "sidebars": 232,
+  "words": 44625,
+  "rate": 0.0052,
+  "use": "events per word and wrong-initial rate in the noisy arm: every sidebar footnote taken as one event and one wrong initial (an upper bound on the 1928-to-1789 drift)"
+ }
+}

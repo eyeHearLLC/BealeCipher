@@ -1,0 +1,38 @@
+{
+ "B3": {
+  "best_rate": 0.18638573743922204,
+  "best_excess": 0.05814424635332252,
+  "start": 186802,
+  "z": 4.605416217607222,
+  "n_starts": 192364,
+  "excluded_starts": 0,
+  "true_start": 50001
+ },
+ "B1_part2": {
+  "best_rate": 0.237012987012987,
+  "best_excess": 0.10754870129870128,
+  "start": 134540,
+  "z": 5.766068333496428,
+  "n_starts": 192039,
+  "excluded_starts": 0,
+  "true_start": 50001
+ },
+ "B1_part1": {
+  "best_rate": 0.3316582914572864,
+  "best_excess": 0.22047738693467336,
+  "start": 50001,
+  "z": 9.372319428326673,
+  "n_starts": 192219,
+  "excluded_starts": 0,
+  "true_start": 50001
+ },
+ "B1": {
+  "best_rate": 0.20866141732283464,
+  "best_excess": 0.08193897637795275,
+  "start": 50001,
+  "z": 5.697387424455308,
+  "n_starts": 192039,
+  "excluded_starts": 0,
+  "true_start": 50001
+ }
+}

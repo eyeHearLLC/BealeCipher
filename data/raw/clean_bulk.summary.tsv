@@ -1,0 +1,5 @@
+tier	books	exact_bytes	fetch_requests	fetch_hours_1rps
+H1	1167	0	0	0.00
+H2	714	0	0	0.00
+A1	65	36311329	55	0.02
+A2	211	257720588	197	0.05

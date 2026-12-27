@@ -1,0 +1,139 @@
+{
+ "written": "2026-12-06 19:04:26",
+ "plan_hash": "be1f0f864374a33ed1ea8e263ad0421d914a42022b699d19fc51fdd1a9eb2184",
+ "plan": {
+  "workstream": "M8.52",
+  "hypothesis": "H270",
+  "question": "The gain threshold of the slip refinement was calibrated on texts of 20,000 words or more. In short books it misfires. Fit a threshold per book-size stratum at family-wise alpha = 0.01, re-flag the stored K = 0 candidates against it, re-measure planted-key power per stratum, and decide whether the pooled 3.71 / 3.59 should be replaced.",
+  "strata": {
+   "unit": "one candidate (book, stat, target), classified by that candidate's own n_starts and n_words: n_starts is the scan's count of starts for that stat and target (n_words - max cipher number + 1), n_words is the book's word count under that stat's hyphen convention",
+   "untestable": "n_starts < 30: the z of such a book is built from fewer than 30 values, is bounded by sqrt(n_starts - 1) and is numerically unstable; such candidates are set aside, never flagged by refinement, counted and listed",
+   "short": "30 <= n_starts < 1000",
+   "mid": "n_starts >= 1000 and n_words < 20000",
+   "large": "n_words >= 20000 (and n_starts >= 1000)",
+   "checked_in_diagnostics_only": "the short stratum split at 300 starts (30-299, 300-999)"
+  },
+  "families": {
+   "K_s_t": "the number of scan candidates of target t in stratum s: every book's top-3 starts under each of the two hyphen conventions, counted from the snapshot data/derived/scan_final/results_english_baseline.jsonl (latest record per id; this is the K = 0 shortlist, all sources including the mirror books the stored refinement did not reach)",
+   "K_t": "sum over the three strata of K_s_t (untestable candidates excluded)"
+  },
+  "null": {
+   "kind": "shuffled-cipher null: each draw is a random permutation of the real target's number sequence (same multiset, same decades, order destroyed), run through the production candidate procedure on a book that holds no key: scan slide_scores, take the three best raw starts (as gutenberg_scan._stats does), refine each (pen 30, window 12, drift_refine.refine_batch), gain = z_ref - z_const with the book's own mean and sd of slide_scores",
+   "null_candidate": "one refined top-3 start of one shuffled draw on one (book, stat) pair",
+   "short_stratum": "every (book, stat) pair of the stratum, 40 shuffles each",
+   "mid_stratum": "500 books drawn at random (seed fixed) per stat, 12 shuffles each",
+   "large_stratum": "500 books drawn at random (seed fixed) per stat, 12 shuffles each",
+   "books_source": "cached word streams of data/derived/gpu_streams (the scan's own streams); books absent from the cache are counted and skipped",
+   "seed": 20261206,
+   "rng": "numpy default_rng([seed, book id, target code, stat code]) per (book, target, stat), so the draws do not depend on processing order",
+   "pen": 30.0,
+   "window": 12,
+   "top_starts": 3
+  },
+  "threshold": {
+   "tail_models": "two tail models fitted to the stratum's null gains above their 95th percentile u: (a) exponential, P(G > x) = p_u exp(-(x - u) / beta), beta the mean excess (the pooled calibration's model); (b) generalized Pareto, P(G > x) = p_u (1 + xi (x - u) / sigma)^(-1/xi), fitted by probability-weighted moments (Hosking and Wallis 1987; xi = 0 is the exponential; needs at least 20 exceedances, else (a) only). A shape xi above 0.5 means the tail is too heavy to extrapolate: the threshold is still reported and used, and the stratum is marked so",
+   "threshold_rule": "t = max(t_exponential, t_pareto), each solving P(G > t) = q for the per-candidate level q",
+   "primary_level": "q = 0.01 / K_t: family-wise alpha = 0.01 over the whole K = 0 family, the same per-candidate level in every stratum (Bonferroni split across strata in proportion to their candidates); used for every flag and decision",
+   "secondary_level": "q = 0.01 / K_s_t: alpha = 0.01 over the stratum's own family (what 'a threshold per stratum at alpha 0.01' reads as literally); reported beside the primary and used only to list candidates that pass it but not the primary",
+   "intervals": "200 bootstrap resamples of the stratum's null books (all their draws kept together); 2.5th and 97.5th percentile of t",
+   "validity": "a stratum's fit is reported 'fit supported' if it has at least 100 null books and at least 200 candidates above u; the model's predicted exceedance counts at the empirical 99th and 99.9th percentiles are compared with the observed counts",
+   "pooled_comparison": "E_pool_t = sum over strata of K_s_t * P_s(G >= pooled threshold), P from the stratum's tail model (the larger of the two models), pooled thresholds 3.709 (B3) and 3.59 (B1 part 2) as the stored K = 0 summary used them; also reported with the exponential tail alone"
+  },
+  "reflag": {
+   "inputs": "results/drift_refine_candidates_english_k0.json (every refined candidate: id, stat, target, start, z_scan, z_ref, gain; full records for gain >= 1.5)",
+   "rule": "a candidate is flagged if it is testable and its gain >= the primary threshold of its (stratum, target); also tabulated: flagged at the secondary threshold, at the exponential-only primary threshold, at the pooled threshold, gain >= 2.5; candidates that pass the secondary or the exponential-only threshold but not the primary are listed as near misses",
+   "survivors": "a candidate flagged at the primary threshold is a survivor: listed with book, start, gain and decode, reported to the coordinator unscored. It is not a find; it goes through A1-A7 of results/acceptance_rule.md in full before anyone calls it anything.",
+   "coverage": "candidates of the K = 0 shortlist that the stored run did not refine (mirror-source books, not in the stored file) are counted per stratum"
+  },
+  "reproduction": {
+   "audit_figures": "48 B3 gains >= 2.5 among the stored K = 0 candidates; fitted tail expects 11.8; 39 of the 48 in books with under 1,000 starts",
+   "stored_flags": "the stored K = 0 summary: 0 flagged for B3 at 3.709, 5 for B1 part 2 at 3.59",
+   "stored_power": "the edition_drift detection rate of its 2 x 2 x 2 cells (keyed pairs pooled, 460 trials per cell) recomputed from the stored trials at the pooled thresholds (0.75 / 0.36 for same-copy prose slips 0.062; 0.44 / 0.07 for period-edition names slips 0.062)",
+   "tolerance": "counts equal; expected count to 0.1; power to 0.005. If a figure is not reproduced, the report gives my number and the definition that reproduces the audit's, and everything downstream uses my number"
+  },
+  "power": {
+   "stored": "the stored edition_drift trials (756 per target, 460 keyed trials per cell, all hosts 20,000 words or more) re-scored with the stratified threshold of the large stratum in place of the pooled one; the same detection rule (z >= 7, or rank <= 3 and gain >= threshold, under either hyphen convention, and under the encoder's convention only)",
+   "generated": "no stored trial has a host under 20,000 words, so the short and mid strata cannot be measured from stored trials. For those, and for the large stratum as a check, planted keys are generated with the calibration's own functions: 500 trials per (target, stratum, slip rate in {0, 0.062}); host drawn at random from the stratum's books (hyphen-as-one stream), key span at a random start inside the host, plaintext = a random stretch of another large book's letters, numbers by drift_refine.encode with the target's own number weights, slips by drift_refine.slipped_numbering; candidate = best raw start within 12 of the true start (what the scan lists); detected if z >= 7 at that start, or its rank among the host's starts is <= 3 and its refined gain >= the threshold. Scored at the pooled threshold, at the stratified (primary) threshold, at the stratum's exponential-only threshold, and with the scan alone.",
+   "intervals": "Wilson 95%",
+   "seed": 20261206,
+   "limits": "prose plaintext only, one hyphen convention, numbering on the scanned copy (no edition drift): this is the same-copy prose cell. The stored trials give the drift and name-list cells for the large stratum only."
+  },
+  "decisions": {
+   "D1_replace_pooled": "replace the pooled threshold by the stratified ones iff E_pool_t > 0.02 (twice the nominal 0.01 family-wise rate) for either target; otherwise keep it and report the stratified values as a cross-check",
+   "D2_refinement_value": "in a stratum where the refinement adds less than 0.05 to the scan-alone power at the stratified threshold, say that the refinement is not worth its false-flag cost there",
+   "D3_survivor": "any survivor is reported to the coordinator and the work stops at listing it",
+   "D4_reproduction": "per the tolerance above",
+   "bands": "power per stratum is labeled with the acceptance rule's C bands (closed >= 0.80, evidence against 0.50-0.80, too weak < 0.50) as a description only; the verdict's bands are re-assigned by the coordinator"
+  },
+  "budget": "one process, NUMBA_NUM_THREADS=2; null about 1-2 h, planted trials about 10 minutes; stop and report if the null needs more than 4 h",
+  "not_done": [
+   "no download",
+   "no edit of the ledger, the verdict, the page or any shared module",
+   "data/derived/bulk_books/ not touched"
+  ]
+ },
+ "constants": {
+  "seed": 20261206,
+  "n_shuffles": {
+   "short": 40,
+   "mid": 12,
+   "large": 12
+  },
+  "n_books": {
+   "mid": 500,
+   "large": 500
+  },
+  "min_starts": 30,
+  "short_starts": 1000,
+  "large_words": 20000,
+  "pen": 30.0,
+  "window": 12,
+  "alpha": 0.01,
+  "tail_quantile": 0.95,
+  "n_boot": 200,
+  "n_trials_per_power_cell": 500,
+  "power_slips": [
+   0.0,
+   0.06172839506172839
+  ],
+  "z_hit": 7.0,
+  "pooled_flag_thresholds": {
+   "B3": 3.709,
+   "B1_part2": 3.59
+  },
+  "pooled_power_thresholds": {
+   "B3": 3.71,
+   "B1_part2": 3.59
+  }
+ },
+ "inputs": {
+  "data/derived/scan_final/results_english_baseline.jsonl": {
+   "bytes": 146803405,
+   "sha256": "bb560e3101deeba7740b12b084084d56e6defa6a9c51cbb828b01c1939ff6280"
+  },
+  "results/drift_refine_candidates_english_k0.json": {
+   "bytes": 144819507,
+   "sha256": "9b4ce5852f5fc5d412078ecfb3e6cb5ddd0da4f30082ca2bb86573a8d8c801e9"
+  },
+  "results/drift_refine_calibration.json": {
+   "bytes": 22375,
+   "sha256": "0ed95fbb37364ae92b4897285805900052956a0db61e1f16c7c85e19a7081afc"
+  },
+  "data/derived/edition_drift/power/trials_part0of2.jsonl": {
+   "bytes": 1991786,
+   "sha256": "91719bb6278741b7f1426c58797a5e317e55b56d2afbe8451d10ab584858fcbd"
+  },
+  "data/derived/edition_drift/power/trials_part1of2.jsonl": {
+   "bytes": 1928190,
+   "sha256": "eae9618ba143fe50f81cd7486552e835e5ad812ca80b0ed23832e116970154c9"
+  }
+ },
+ "stored_files_read": {
+  "results/drift_refine_candidates_english_k0.json": "689,202 refined K = 0 candidates (B3 and B1 part 2): id, stat, target, start, z_scan, z_ref, gain, slips; decode and profile for gain >= 1.5; summary with the stored thresholds",
+  "results/drift_refine_calibration.json": "the pooled null (226 texts of >= 20,000 words) and its tail fits; the synthetic power rows (summaries only, no trial rows)",
+  "data/derived/scan_final/results_english_baseline.jsonl": "per book: n_words, n_words_hs, n_starts and top-3 per stat and target (strata, family sizes)",
+  "data/derived/edition_drift/power/trials_part*.jsonl": "1,512 planted-key trial units with z, rank and gain per cell (hosts all >= 20,000 words)",
+  "data/derived/blind_challenge/": "not used for power: 10 challenges, hosts >= 20,000 words (its calibration fault is the motivation)"
+ },
+ "seen_before_freeze": "the structure and sizes of the stored files; the counts of books by start-count bin (descriptive); the stored K = 0 summary as printed in results/drift_refine.md and the head of its top-by-gain list; the audit's figures. A smoke test of this code ran in a scratch directory before the freeze (null on 12 shards with 6 shuffles, thresholds, re-flag of 30,000 candidates, power with 300 trials per cell, and the stored-figure reproduction step once); it showed that a Pareto tail with the Hill estimator overshoots a light-tailed null, so the plan uses the generalized Pareto tail. Its numbers are not used; every reported number is rerun after the freeze."
+}

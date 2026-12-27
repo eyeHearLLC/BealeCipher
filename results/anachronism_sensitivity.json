@@ -1,0 +1,58 @@
+{
+ "source": "results/anachronism.json (control scores as stored; margin 0; primary rule)",
+ "dropped": {
+  "grizzlies": "the noun for the bear is in Pike (1810)",
+  "financially": "in Burke (1795) and in Webster (1828)"
+ },
+ "remaining_late_words": [
+  "stampeding",
+  "reliable",
+  "improvised"
+ ],
+ "n_early_controls": 51,
+ "n_late_controls": 49,
+ "max_k_early_controls": 3,
+ "max_S_early_controls": 0.0029940119760479044,
+ "rows": {
+  "as_published": {
+   "k": 5,
+   "n": 797,
+   "S": 0.006273525721455458,
+   "pct_among_early": 100.0,
+   "pct_among_late": 40.816326530612244,
+   "n_early_ge": 0,
+   "n_late_le": 20,
+   "log10_LR_betabinom": 3.3179784333908207,
+   "log10_tail_ratio": 1.493826948222515,
+   "LR_betabinom": 2079.593414108302,
+   "tail_ratio": 31.17647058823529
+  },
+  "dropped_still_counted_as_types": {
+   "k": 3,
+   "n": 797,
+   "S": 0.0037641154328732747,
+   "pct_among_early": 100.0,
+   "pct_among_late": 16.3265306122449,
+   "n_early_ge": 0,
+   "n_late_le": 8,
+   "log10_LR_betabinom": 1.1417795445360421,
+   "log10_tail_ratio": 1.6399549839007532,
+   "LR_betabinom": 13.860520660297592,
+   "tail_ratio": 43.64705882352942
+  },
+  "dropped_removed_from_types": {
+   "k": 3,
+   "n": 795,
+   "S": 0.0037735849056603774,
+   "pct_among_early": 100.0,
+   "pct_among_late": 16.3265306122449,
+   "n_early_ge": 0,
+   "n_late_le": 8,
+   "log10_LR_betabinom": 1.1463394361055173,
+   "log10_tail_ratio": 1.6399549839007532,
+   "LR_betabinom": 14.006816403482237,
+   "tail_ratio": 43.64705882352942
+  }
+ },
+ "note": "Post hoc sensitivity check (2026-12-09). The control passages were not corrected in the same way."
+}

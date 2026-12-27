@@ -1,0 +1,162 @@
+{
+ "thresholds_used": {
+  "B3": {
+   "short": 6.512,
+   "mid": 4.548,
+   "large": 3.873
+  },
+  "B1_part2": {
+   "short": 5.503,
+   "mid": 4.102,
+   "large": 3.549
+  }
+ },
+ "table": {
+  "B3": {
+   "short": {
+    "n_refined": 3405,
+    "ge_2.5": 36,
+    "pooled": 0,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": 2.532,
+    "gain_q999": 2.9568,
+    "max_gain": 3.540793459743311,
+    "K_s_family": 3672,
+    "expected_primary": 9e-05,
+    "expected_pooled_by_null_model": 0.61,
+    "expected_ge_2.5_by_null_model": 27.29
+   },
+   "mid": {
+    "n_refined": 84222,
+    "ge_2.5": 7,
+    "pooled": 0,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": 1.682,
+    "gain_q999": 2.1201,
+    "max_gain": 2.878407552814345,
+    "K_s_family": 91665,
+    "expected_primary": 0.00228,
+    "expected_pooled_by_null_model": 0.099,
+    "expected_ge_2.5_by_null_model": 22.86
+   },
+   "large": {
+    "n_refined": 260691,
+    "ge_2.5": 2,
+    "pooled": 0,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": 1.461,
+    "gain_q999": 1.8474,
+    "max_gain": 3.0309090813849795,
+    "K_s_family": 274368,
+    "expected_primary": 0.00705,
+    "expected_pooled_by_null_model": 0.017,
+    "expected_ge_2.5_by_null_model": 10.29
+   },
+   "untestable": {
+    "n_refined": 65,
+    "ge_2.5": 3,
+    "pooled": 0,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": 2.767,
+    "gain_q999": 2.7674,
+    "max_gain": 2.7674353339970654,
+    "K_s_family": 68
+   },
+   "unknown": {
+    "n_refined": 0,
+    "ge_2.5": 0,
+    "pooled": 0,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": null,
+    "gain_q999": null,
+    "max_gain": null,
+    "K_s_family": null
+   }
+  },
+  "B1_part2": {
+   "short": {
+    "n_refined": 4989,
+    "ge_2.5": 1,
+    "pooled": 0,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": 1.81,
+    "gain_q999": 2.3713,
+    "max_gain": 3.151622164677727,
+    "K_s_family": 5436,
+    "expected_primary": 0.00014,
+    "expected_pooled_by_null_model": 0.103,
+    "expected_ge_2.5_by_null_model": 4.43
+   },
+   "mid": {
+    "n_refined": 74988,
+    "ge_2.5": 1,
+    "pooled": 0,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": 1.267,
+    "gain_q999": 1.7071,
+    "max_gain": 2.5320851975031915,
+    "K_s_family": 81495,
+    "expected_primary": 0.00208,
+    "expected_pooled_by_null_model": 0.021,
+    "expected_ge_2.5_by_null_model": 2.83
+   },
+   "large": {
+    "n_refined": 260691,
+    "ge_2.5": 1,
+    "pooled": 0,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": 1.048,
+    "gain_q999": 1.4441,
+    "max_gain": 2.7545081130080415,
+    "K_s_family": 274368,
+    "expected_primary": 0.00722,
+    "expected_pooled_by_null_model": 0.006,
+    "expected_ge_2.5_by_null_model": 1.49
+   },
+   "untestable": {
+    "n_refined": 151,
+    "ge_2.5": 10,
+    "pooled": 5,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": 125364640518.017,
+    "gain_q999": 162312359940.2004,
+    "max_gain": 166815956305.84402,
+    "K_s_family": 154
+   },
+   "unknown": {
+    "n_refined": 0,
+    "ge_2.5": 0,
+    "pooled": 0,
+    "primary": 0,
+    "primary_exp_only": 0,
+    "secondary": 0,
+    "gain_q99": null,
+    "gain_q999": null,
+    "max_gain": null,
+    "K_s_family": null
+   }
+  }
+ },
+ "n_survivors": 0,
+ "survivors": [],
+ "n_pass_secondary_only": 0,
+ "pass_secondary_only": []
+}

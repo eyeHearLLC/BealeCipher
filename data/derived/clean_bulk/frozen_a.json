@@ -1,0 +1,105 @@
+{
+ "frozen_at": "2026-12-13T20:27:19",
+ "module_sha256_at_freeze": "a09cf2abcf571f65d26a2b47a77ff13eb580fb433d59fe4621b9422a8f8bffd7",
+ "plan": {
+  "workstream": "M8.84 phase 2, part A",
+  "ledger": "H302",
+  "kind": "re-analysis of held texts and stored results; no download; no cipher is scored",
+  "inputs_read": [
+   "data/raw/clean_bulk_meta/local.json (phase 1: candidates per book) and beale/m884_clean_bulk.prioritized() (groups)",
+   "data/raw/clean_bulk.planned_manifest.tsv (H1, H2 rows; read only)",
+   "data/derived/bulk_books/inventory/*.jsonl, strata_cuts.json, match/gut_*.npz, match/checked_*.jsonl, ocr_rates.json, frozen.json",
+   "data/raw/loc_pd_books/data/*.parquet, data/raw/bl_books/data/*.parquet (the OCR texts, via m833_bulk_books.iter_wanted and clean_text)",
+   "data/derived/edition_drift/gut_catalog.json and the Gutenberg copies it points to (m833_bulk_books.iter_gut)",
+   "data/derived/gutenberg_scan/results.jsonl, hits.jsonl; data/derived/scan_triage/a2_untagged.json",
+   "data/derived/wikisource_scan/texts/*.jsonl.gz, inv/*.jsonl, scan/*.jsonl, scan/*.hits.jsonl, triage.json, frozen.json",
+   "results/power_to_claim.json (edition_drift cells), data/derived/stride60/frozen.json (power)"
+  ],
+  "groups": {
+   "H1": "Gutenberg copy confirmed by M8.33's shingle check (containment >= 0.5); 1,167 books",
+   "H2": "Wikisource work with matching title words and year within 1 (phase 1); 714 books",
+   "L": "loose held candidates (metadata match only); 12,132 books",
+   "S": "books of the phase 1 second-scan search that also have loose held candidates; 247 books; reported apart, counted in coverage (a held clean copy is one whatever group found it)"
+  },
+  "candidates": "per book: Gutenberg ids in gut_cands (at most 5) and in gut_checked (M8.33's checked ids); Wikisource ids in ws (at most 3). Every group is checked against all of its candidates.",
+  "confirmation": {
+   "rule": "containment >= 0.50 (H1's rule)",
+   "containment": "m833_bulk_books.containment(shingle_sample(tokenize(clean_text(OCR book))), shingle_sample(tokenize(clean copy)), n=3000, seed=0): share of a sample of the bulk book's kept 5-word sequences found in the clean copy",
+   "clean_text": "Gutenberg: the body as the Gutenberg scan scored it (m833_bulk_books.iter_gut); Wikisource: m835_wikisource.text_of of the stored text record",
+   "confirmed_copy": "the candidate with the highest containment (ties: Gutenberg before Wikisource, then lower id)",
+   "threshold": 0.5,
+   "reproduction_check": "for every H1 book, the recomputed containment of M8.33's confirmed Gutenberg id must equal the stored value to 4 decimals; differences are listed before any other number is used"
+  },
+  "read_check": {
+   "gutenberg": "the id has a status-ok record in gutenberg_scan/results.jsonl with quad z for B3 and B1_part2",
+   "wikisource": "the id has a record without status 'error' in wikisource_scan/scan/*.jsonl (scanned tiers: to 1822, 1823-1885, undated; texts of 975 words or more)",
+   "crossings": "Gutenberg: every row of gutenberg_scan/hits.jsonl for the id (stat, target, z, likely_artifact tag) with its scan_triage A2 entry if any; Wikisource: every row of scan/*.hits.jsonl and triage.json for the id",
+   "not_read": "a confirmed copy its scan did not read gets no clean-route credit (route power 0)"
+  },
+  "edition": {
+   "alignment": "edition_drift.align_pair(clean copy, OCR book): A = clean copy, B = the bulk book's cleaned OCR text",
+   "accepted": "share of the clean body's words inside aligned runs >= 0.70 under both hyphen conventions (M8.33's rule), and an aligned clean body of at least 2,000 words (M8.33 used 20,000; Wikisource works and short books are included here)",
+   "drift_rate": "events per 10 clean words, hyphenated = 2 words (hs), over the aligned body",
+   "imprint": "Gutenberg: edition_drift.gut_stated_year(body) (first imprint-like year in the body's opening); Wikisource: the inventory year",
+   "same_text": "accepted AND imprint year within 1 of the bulk book's year AND drift rate <= the stratum cutoff",
+   "cutoff_rule": "cutoff = M8.33's pooled hs drift rate of its accepted OCR-vs-Gutenberg pairs in the book's stratum (data/derived/bulk_books/ocr_rates.json): the pair drifts no more than the stratum's typical OCR pair",
+   "cutoff_per_10_words": {
+    "loc|t2|q1": 0.0973,
+    "loc|t2|q2": 0.0682,
+    "loc|t2|q3": 0.0577,
+    "bl|t2|q1": 0.0868,
+    "bl|t2|q2": 0.0953,
+    "bl|t2|q3": 0.0897
+   },
+   "different_printing": "every other confirmed book (alignment not accepted, imprint not matching or unknown, or drift above the cutoff)",
+   "why_the_imprint": "against uncorrected OCR the alignment's event rate is mostly the OCR's own (0.06-0.10 per 10 words in M8.33's pairs) and cannot resolve edition drift of 0.01-0.05; edition_drift measured that Gutenberg copies carrying the period edition's own imprint year drift 0.013 per 10 words pooled against 0.051 for a later year. The alignment rules out gross differences; the imprint decides the edition."
+  },
+  "coverage_fraction": "f = (hs) words of the bulk book inside the aligned body / the bulk book's words, at most 1; 0 when there is no alignment summary",
+  "credits": {
+   "rule": "P_book = f * max(P_route, P_ocr) + (1 - f) * P_ocr, per cipher; lower and upper bounds the same with each cell's Wilson 95% bounds. Never above a measured figure: every P is a stored measured cell.",
+   "P_ocr_B3": "data/derived/stride60/frozen.json power[stratum].found_union (M8.63: word routes + stride 60), books of 10,000 words or more (hs); shorter books (secondary table only): found_old_no_rz (word routes alone)",
+   "P_ocr_B1_part2": "data/derived/bulk_books/frozen.json bands_if_null[stratum].B1_part2.power_used (M8.33), with the Wilson interval of the entry it was taken from",
+   "P_route_gutenberg_same": "results/power_to_claim.json edition_drift B3/B1_part2 keyed same/prose/0 claim",
+   "P_route_gutenberg_different": "results/power_to_claim.json keyed_1800-1849 (book dated to 1849) or keyed_1850-1885 period/prose/0 claim (the drift-by-period strata)",
+   "P_route_wikisource_same": "data/derived/wikisource_scan/frozen.json power.word[target]['prose/0/none'] pooled (M8.35's own threshold; the Gutenberg cells were measured at the Gutenberg scan's thresholds)",
+   "P_route_wikisource_different": "M8.35 power.word[target]['prose/0/keyed_all_0.033'] pooled (its only period-drift cell at or below 1850-1885 drift; conservative for later printings)",
+   "not_read": "P_route = 0",
+   "cells_are_no_slip_prose": "matching M8.63's plants (no Beale slips, prose plaintext, 1% off-by-one); Beale-slip cells are a sensitivity row for the clean route only (no slipped OCR power is measured)",
+   "flag_vs_claim": "M8.63's and M8.33's OCR figures are power to flag; the clean-route cells are power to claim (A2 included)"
+  },
+  "aggregation": {
+   "primary_population": "M8.63's family: 1823-1885 books in the scan family with at least 10,000 words (hs), per M8.63 stratum (collection x OCR third)",
+   "secondary_population": "the whole tier (58,426 books of 975 words or more), short books' B3 OCR credit from the word routes",
+   "power": "mean of P_book over the books of the stratum; interval = mean of the per-book bounds",
+   "coverage": "confirmed books / books, Wilson 95% (z = 1.959964); also word-weighted f",
+   "strata": [
+    "loc|t2|q1",
+    "loc|t2|q2",
+    "loc|t2|q3",
+    "bl|t2|q1",
+    "bl|t2|q2",
+    "bl|t2|q3",
+    "loc|t2|all",
+    "bl|t2|all",
+    "all"
+   ],
+   "targets": "B3 (618 numbers) and B1 part 2 = B1[206:] (314 numbers); B1[207:]: coverage reported, power not separately measured (every cell was measured on B1[206:]), so no figure is credited for it",
+   "key_length": "1312 enters only through the stored cells"
+  },
+  "bands": {
+   "rule": "results/acceptance_rule.md C on the point estimate: >= 0.80 closed, 0.50-0.80 evidence against, < 0.50 too weak to decide; 'determined' when the whole interval lies in one band",
+   "m863_rule_also_reported": "M8.63 and M8.33 close an OCR stratum only with measured per-word OCR error <= 1.25% and >= 30 pairs; reported next to the C band for each stratum",
+   "coordinator_rebands": true
+  },
+  "sensitivity": [
+   "every confirmed book as a different printing (lower bound of the edition decision)",
+   "every confirmed book with an accepted alignment as the same text (upper bound)",
+   "clean route at Beale slips (power_to_claim same/prose/doi, period/prose/doi by period; M8.35 has no slip cells for this, so Wikisource books take the Gutenberg cell): mean over confirmed books, clean route alone",
+   "confirmation threshold 0.4 and 0.6 (count of confirmed books only)"
+  ],
+  "seeds": {
+   "containment": 0
+  },
+  "not_done": "no cipher is scored; nothing is fetched; the stored cells are not re-estimated"
+ }
+}

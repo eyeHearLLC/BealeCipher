@@ -1,0 +1,49 @@
+{
+ "source": "https://osf.io/xwzup/",
+ "licence": "CC BY 4.0",
+ "fetched": "2026-12-04",
+ "files": [
+  {
+   "local": "data.csv",
+   "osf_name": "data.csv",
+   "bytes": 1287799,
+   "sha256": "c61323e45317dae4b262e28ed83d922b87b66203650aacd9755dfe95706be257",
+   "verified": true
+  },
+  {
+   "local": "true_random_sequences.csv",
+   "osf_name": "true_random_sequences.csv",
+   "bytes": 333292,
+   "sha256": "10ece1ef5865b5bd8ba3554e94c33265ff1493e8d2e2b1c71cd6232466e05eca",
+   "verified": true
+  },
+  {
+   "local": "codebook.txt",
+   "osf_name": "codebook.txt",
+   "bytes": 4069,
+   "sha256": "877eb466fbaff7d404c551aa18578db476495bd77ba22b10b9cbaaf401856549",
+   "verified": true
+  },
+  {
+   "local": "Readme.txt",
+   "osf_name": "Readme.txt",
+   "bytes": 1193,
+   "sha256": "1fac1986f9505259742362a329024c00b9ec654542a2861ae17a72ef6bfebc79",
+   "verified": true
+  },
+  {
+   "local": "compute_all_rand_measures.R",
+   "osf_name": "compute_all_rand_measures.R",
+   "bytes": 11638,
+   "sha256": "2d86e32c65acd8eb378257968b6b5de713a81d3c4b90646d92b375f9028359c9",
+   "verified": true
+  },
+  {
+   "local": "supplementary_material_corrected.pdf",
+   "osf_name": "2024 09 02 supplementary material randomness measures corrected.pdf",
+   "bytes": 146246,
+   "sha256": "c447c0abd87a623cfdc98994a9e5f77d8f02f64a1683960b7e13e12d1d5a7d1d",
+   "verified": true
+  }
+ ]
+}

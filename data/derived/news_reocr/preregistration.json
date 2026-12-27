@@ -1,0 +1,23 @@
+{
+ "workstream": "M8.83 (H301) phase 2",
+ "written_utc": "2026-12-10",
+ "ocr": {"tesseract": "5.5.5", "leptonica": "1.87.0", "openjp2": "2.5.4",
+         "model": "/opt/homebrew/share/tessdata/eng.traineddata",
+         "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+         "args": ["--oem", "1", "--psm", "3", "-l", "eng", "-c", "hocr_char_boxes=1", "hocr"],
+         "preprocessing": "none", "parallel": 2,
+         "allowed_change": "one change of resolution or psm, decided by eye on the two Petersburg issues only, recorded before any reference measurement"},
+ "reader": "m853_news_columns columns_fix (imported unchanged); baseline tesseract block order",
+ "measure": "m844 _news_index/_news_hits/_news_windows + m853 rate_summary; archive OCR from m853 stored windows (columns_fix, archive); bootstrap over issues 2000, seed 883",
+ "hand_check": {"windows": 10, "max_per_issue": 1, "seed": 883, "second_projection_if_hand_vs_auto_differs_by": 0.25},
+ "projection": {"arm": "m844 cmd_controls m_syn, noise parameters replaced by measured pooled tesseract (r, g, mix)",
+                "conv": "hs1", "pool_shard": -6,
+                "B3": {"trials": 200, "trials_at_interval_ends": 100, "threshold": 7.34, "also": [6.52, 8.385]},
+                "B1_part2": {"trials": 200, "threshold": 7.77},
+                "calibration": {"target": "B3", "trials": 100, "rate": "archive columns_fix measured on the same 20 issues"},
+                "curve": {"target": "B3", "trials": 60, "r": [0.005, 0.01, 0.015, 0.02, 0.03, 0.04, 0.06]},
+                "natural_check": "m853 held-out natural trials with id in {V1096, V1365} (27), same seeds, on tesseract columns_fix text"},
+ "gate": {"statistic": "projected pooled B3 power, point estimate, rz >= 7.34", "value": 0.50,
+          "if_met": "bulk-fetch proposal with exact sizes and a subset option for the coordinator; nothing fetched",
+          "if_not": "no proposal; too weak to decide"}
+}

@@ -1,0 +1,4376 @@
+{
+ "status": "Status: done (2026-12-07 20:33). Post hoc re-count of stored control trials of two frozen passes; floors frozen 2026-12-07 20:33:33 EST (commit adaea87), before any power was tabulated at a floor other than the frozen threshold.",
+ "frozen": {
+  "frozen_at": "2026-12-07 20:33:33 EST",
+  "workstream": "M8.61 (H279)",
+  "post_hoc": true,
+  "cipher": "B1 (whole)",
+  "key_length_note": "B1 part 1 = B1[:206], part 2 = B1[206:]; this check is B1 (whole), 520 numbers, largest 2,906; Beale's Declaration numbering ends at 1312",
+  "alpha": 0.01,
+  "passes": {
+   "m836b": {
+    "frozen_threshold": 6.045409493327165,
+    "stored_null_max": 4.8765,
+    "stored_null_candidates": 52425,
+    "stored_null_units": null,
+    "shuffled_max_M8_60": 6.404,
+    "pooled_null_max": 6.404,
+    "floor_a_frozen": 6.045409493327165,
+    "floor_b_shuffled_max": 6.404,
+    "floor_c_above_pooled_null_max": 6.5,
+    "ladder": [
+     6.5,
+     7.0,
+     7.5,
+     8.0
+    ],
+    "real_B1_units": 748,
+    "real_B1_max_M8_60": 5.757
+   },
+   "m837": {
+    "frozen_threshold": 6.9957344492429625,
+    "stored_null_max": 5.3948,
+    "stored_null_candidates": 287433,
+    "stored_null_units": 981,
+    "shuffled_max_M8_60": 7.223,
+    "pooled_null_max": 7.223,
+    "floor_a_frozen": 6.9957344492429625,
+    "floor_b_shuffled_max": 7.223,
+    "floor_c_above_pooled_null_max": 7.25,
+    "ladder": [
+     6.5,
+     7.0,
+     7.5,
+     8.0
+    ],
+    "real_B1_units": 3270,
+    "real_B1_max_M8_60": 5.682
+   }
+  },
+  "floor_rule": "Floor a: the pass's frozen threshold (reproduction). Floor b: the highest unit score of M8.60's shuffled copy of B1 (whole) in that pass (read from results/shuffle_check.json). Floor c, the decision floor: the pooled null maximum is the larger of (i) the highest rz over every candidate of the pass's stored synthetic null for B1 and (ii) floor b, both draws of the same null (ciphers no key can fit, scanned by the same matcher); floor c is the smallest multiple of 0.25 strictly above it. The shuffled maximum is above the stored null's, so the pooled maximum is floor b and floor c lies above it. Ladder (descriptive only, no decision rests on it): 6.5, 7.0, 7.5, 8.0.",
+  "cells": "Per pass: floors a, b, c and the ladder; M8.36b per group (Staples, Devotional, Niles' Weekly Register, Virginia statutes, Western travel, Southern Historical Society Papers) plus all items pooled; M8.37 per row (W005, W006, W007, W016, W021, W023, W024, W025, W026), the matcher's pooled cell, and the slip-arm band for a key numbered on a hand-keyed copy. Control power = found / trials with Wilson 95% intervals, found = the stored rz of the planted key's best candidate at or above the floor, over the same trials, arms and pooling each pass used.",
+  "band_rule": "Each pass's own rule, unchanged (imported): M8.36b `band` (closed needs power >= 0.80 and the group's measured event rate <= 1.25%; evidence against 0.50-0.80, or >= 0.80 at a higher rate; too weak to decide below 0.50; unmeasured rate: too weak to decide). M8.37 `power_tables` / `final_band` / `copy_band` with its frozen scan plan and statistic rule (the row takes the matcher where its power is higher than the exact count's). This is the C table of results/acceptance_rule.md (closed 0.80 or more, evidence against 0.50-0.80, too weak to decide below 0.50) plus each pass's own closure conditions. A band 'moves' if it differs from the published one; the decision is the band at floor c, floor b is reported beside it. The Wilson interval is reported; the band uses the point estimate, as the passes do.",
+  "real_pass_check": "The real B1 (whole) pass of each is read from its stored scan records (M8.60's `real_stats`); a unit at or above a floor would be a candidate to run through the acceptance rule. No real cipher is rescored.",
+  "decision": "This is a post hoc check on two frozen passes. It changes no band by itself; the coordinator re-bands the ledger. If the stored trials cannot answer, the report says so and stops at what they can.",
+  "module_sha256": "80c93db51929a99f608524dc4fc5d8ac6161fd4b56e2d6a18817f11ef3f8b841"
+ },
+ "inventory": {
+  "t": "2026-12-07 20:33:25 EST",
+  "m836b": {
+   "files": {
+    "controls.part0.jsonl": 174,
+    "controls.part1.jsonl": 94,
+    "controls.part1r.jsonl": 87
+   },
+   "duplicate_records_dropped": 4,
+   "records_B1": 117,
+   "items": 76,
+   "trials_by_arm": {
+    "natural": 132,
+    "synthetic": 304
+   },
+   "records_by_arm_with_trials": {
+    "natural": 33,
+    "synthetic": 76
+   },
+   "per_group": {
+    "staple": {
+     "items": 19,
+     "natural_trials": 44,
+     "synthetic_trials": 76,
+     "items_with_3plus_natural": 11,
+     "measured_rate_group": 0.02118
+    },
+    "devotional": {
+     "items": 8,
+     "natural_trials": 20,
+     "synthetic_trials": 32,
+     "items_with_3plus_natural": 5,
+     "measured_rate_group": 0.02367
+    },
+    "niles": {
+     "items": 11,
+     "natural_trials": 28,
+     "synthetic_trials": 44,
+     "items_with_3plus_natural": 7,
+     "measured_rate_group": 0.01455
+    },
+    "va_law": {
+     "items": 19,
+     "natural_trials": 32,
+     "synthetic_trials": 76,
+     "items_with_3plus_natural": 8,
+     "measured_rate_group": 0.01616
+    },
+    "travel": {
+     "items": 6,
+     "natural_trials": 8,
+     "synthetic_trials": 24,
+     "items_with_3plus_natural": 2,
+     "measured_rate_group": 0.04217
+    },
+    "shsp": {
+     "items": 13,
+     "natural_trials": 0,
+     "synthetic_trials": 52,
+     "items_with_3plus_natural": 0,
+     "measured_rate_group": null
+    }
+   },
+   "trial_fields": [
+    "acc",
+    "ref",
+    "rz_key",
+    "rz_top",
+    "seg_rate",
+    "top_is_key"
+   ],
+   "key_rz_recorded": 387,
+   "key_rz_missing": 49,
+   "slip_rate": "Beale-style slips, 5 in 81 ten-word intervals (DOI_SLIP_RATE = 5/81), as M8.36b's controls"
+  },
+  "m837": {
+   "files": {
+    "ocontrols.keyed.part0.jsonl": 693,
+    "ocontrols.keyed.part1.jsonl": 693,
+    "ocontrols.part0.jsonl": 180,
+    "ocontrols.part1.jsonl": 198
+   },
+   "duplicate_records_dropped": 0,
+   "records_B1": 588,
+   "items": 234,
+   "trials_by_arm": {
+    "natural": 116,
+    "synthetic": 240,
+    "drift": 226,
+    "slip": 226
+   },
+   "trial_fields": [
+    "acc",
+    "ref",
+    "rz_key",
+    "rz_top",
+    "seg_rate",
+    "top_is_key"
+   ],
+   "key_rz_recorded": 774,
+   "key_rz_missing": 34,
+   "slip_rate": "Beale-style slips at DOI_SLIP_RATE = 5/81 in every arm; drift arm adds edition drift at 0.033 events per 10 words (M825_DRIFT10); synthetic arm re-noises at the text's measured OCR rates",
+   "per_row": {
+    "W005": {
+     "kind": "OCR",
+     "items": 38,
+     "trials": {
+      "natural": 18,
+      "synthetic": 114
+     },
+     "texts_in_row": 38,
+     "texts_with_measured_rate": 17,
+     "pooled_rate": 0.01136
+    },
+    "W006": {
+     "kind": "OCR",
+     "items": 5,
+     "trials": {
+      "natural": 6,
+      "synthetic": 15
+     },
+     "texts_in_row": 5,
+     "texts_with_measured_rate": 5,
+     "pooled_rate": 0.02342
+    },
+    "W007": {
+     "kind": "OCR",
+     "items": 34,
+     "trials": {
+      "natural": 9,
+      "synthetic": 102
+     },
+     "texts_in_row": 34,
+     "texts_with_measured_rate": 16,
+     "pooled_rate": 0.01317
+    },
+    "W016": {
+     "kind": "OCR",
+     "items": 3,
+     "trials": {
+      "natural": 3,
+      "synthetic": 9
+     },
+     "texts_in_row": 3,
+     "texts_with_measured_rate": 2,
+     "pooled_rate": 0.01076
+    },
+    "W021": {
+     "kind": "hand-keyed",
+     "items": 138,
+     "trials": {
+      "natural": 0,
+      "drift": 138,
+      "slip": 138
+     },
+     "texts_in_row": 1375,
+     "texts_with_measured_rate": 0,
+     "pooled_rate": null
+    },
+    "W023": {
+     "kind": "hand-keyed",
+     "items": 13,
+     "trials": {
+      "natural": 44,
+      "drift": 52,
+      "slip": 52
+     },
+     "texts_in_row": 13,
+     "texts_with_measured_rate": 12,
+     "pooled_rate": 0.03208
+    },
+    "W024": {
+     "kind": "hand-keyed",
+     "items": 1,
+     "trials": {
+      "natural": 12,
+      "drift": 12,
+      "slip": 12
+     },
+     "texts_in_row": 1,
+     "texts_with_measured_rate": 1,
+     "pooled_rate": 0.00816
+    },
+    "W025": {
+     "kind": "hand-keyed",
+     "items": 1,
+     "trials": {
+      "natural": 12,
+      "drift": 12,
+      "slip": 12
+     },
+     "texts_in_row": 1,
+     "texts_with_measured_rate": 1,
+     "pooled_rate": 0.00816
+    },
+    "W026": {
+     "kind": "hand-keyed",
+     "items": 1,
+     "trials": {
+      "natural": 12,
+      "drift": 12,
+      "slip": 12
+     },
+     "texts_in_row": 1,
+     "texts_with_measured_rate": 1,
+     "pooled_rate": 0.00643
+    }
+   }
+  }
+ },
+ "reproduce": {
+  "t": "2026-12-07 20:33:26 EST",
+  "m836b": {
+   "threshold": 6.045409493327165,
+   "recomputed": {
+    "staple": {
+     "found": 31,
+     "trials": 76,
+     "power": 0.408,
+     "ci95": [
+      0.304,
+      0.52
+     ],
+     "items_natural": 11,
+     "band": "too weak to decide",
+     "rate": {
+      "r": 0.02118,
+      "g": 0.0879,
+      "words": 786264
+     }
+    },
+    "devotional": {
+     "found": 5,
+     "trials": 32,
+     "power": 0.156,
+     "ci95": [
+      0.069,
+      0.318
+     ],
+     "items_natural": 5,
+     "band": "too weak to decide",
+     "rate": {
+      "r": 0.02367,
+      "g": 0.10447,
+      "words": 381963
+     }
+    },
+    "niles": {
+     "found": 30,
+     "trials": 44,
+     "power": 0.682,
+     "ci95": [
+      0.534,
+      0.8
+     ],
+     "items_natural": 7,
+     "band": "evidence against",
+     "rate": {
+      "r": 0.01455,
+      "g": 0.0363,
+      "words": 78290
+     }
+    },
+    "va_law": {
+     "found": 21,
+     "trials": 76,
+     "power": 0.276,
+     "ci95": [
+      0.188,
+      0.386
+     ],
+     "items_natural": 8,
+     "band": "too weak to decide",
+     "rate": {
+      "r": 0.01616,
+      "g": 0.05942,
+      "words": 1623751
+     }
+    },
+    "travel": {
+     "found": 2,
+     "trials": 24,
+     "power": 0.083,
+     "ci95": [
+      0.023,
+      0.258
+     ],
+     "items_natural": 2,
+     "band": "too weak to decide",
+     "rate": {
+      "r": 0.04217,
+      "g": 0.10463,
+      "words": 295602
+     }
+    },
+    "shsp": {
+     "found": 24,
+     "trials": 52,
+     "power": 0.462,
+     "ci95": [
+      0.333,
+      0.595
+     ],
+     "items_natural": 0,
+     "band": "too weak to decide (rate unmeasured)",
+     "rate": null
+    },
+    "all": {
+     "found": 113,
+     "trials": 304,
+     "power": 0.372,
+     "ci95": [
+      0.319,
+      0.427
+     ],
+     "items_natural": 33,
+     "band": "-",
+     "rate": {
+      "r": 0.0207,
+      "g": 0.07557,
+      "words": 3165870
+     }
+    }
+   },
+   "published_source": "results/period_targets_ocr.json",
+   "published": {
+    "staple": {
+     "found": 31,
+     "trials": 76,
+     "band": "too weak to decide"
+    },
+    "devotional": {
+     "found": 5,
+     "trials": 32,
+     "band": "too weak to decide"
+    },
+    "niles": {
+     "found": 30,
+     "trials": 44,
+     "band": "evidence against"
+    },
+    "va_law": {
+     "found": 21,
+     "trials": 76,
+     "band": "too weak to decide"
+    },
+    "travel": {
+     "found": 2,
+     "trials": 24,
+     "band": "too weak to decide"
+    },
+    "shsp": {
+     "found": 24,
+     "trials": 52,
+     "band": "too weak to decide (rate unmeasured)"
+    },
+    "all": {
+     "found": 113,
+     "trials": 304,
+     "band": "-"
+    }
+   },
+   "match": true
+  },
+  "m837": {
+   "threshold": 6.9957344492429625,
+   "recomputed": {
+    "W005": {
+     "band": "evidence against",
+     "power": 0.605,
+     "statistic": "OCR-tolerant matcher",
+     "matcher_found": 69,
+     "matcher_trials": 114,
+     "matcher_power": 0.605,
+     "matcher_ci95": [
+      0.514,
+      0.69
+     ],
+     "exact_power": 0.0,
+     "arms": {
+      "natural": [
+       9,
+       18,
+       0.5,
+       [
+        0.29,
+        0.71
+       ]
+      ],
+      "synthetic": [
+       74,
+       114,
+       0.649,
+       [
+        0.558,
+        0.731
+       ]
+      ]
+     },
+     "copy_band": "-",
+     "closure_rate": 0.01136
+    },
+    "W006": {
+     "band": "too weak to decide",
+     "power": 0.467,
+     "statistic": "OCR-tolerant matcher",
+     "matcher_found": 7,
+     "matcher_trials": 15,
+     "matcher_power": 0.467,
+     "matcher_ci95": [
+      0.248,
+      0.699
+     ],
+     "exact_power": 0.0,
+     "arms": {
+      "natural": [
+       2,
+       6,
+       0.333,
+       [
+        0.097,
+        0.7
+       ]
+      ],
+      "synthetic": [
+       7,
+       15,
+       0.467,
+       [
+        0.248,
+        0.699
+       ]
+      ]
+     },
+     "copy_band": "-",
+     "closure_rate": 0.02342
+    },
+    "W007": {
+     "band": "too weak to decide",
+     "power": 0.471,
+     "statistic": "OCR-tolerant matcher",
+     "matcher_found": 48,
+     "matcher_trials": 102,
+     "matcher_power": 0.471,
+     "matcher_ci95": [
+      0.377,
+      0.567
+     ],
+     "exact_power": 0.0,
+     "arms": {
+      "natural": [
+       4,
+       9,
+       0.444,
+       [
+        0.189,
+        0.733
+       ]
+      ],
+      "synthetic": [
+       48,
+       102,
+       0.471,
+       [
+        0.377,
+        0.567
+       ]
+      ]
+     },
+     "copy_band": "-",
+     "closure_rate": 0.01317
+    },
+    "W016": {
+     "band": "too weak to decide",
+     "power": 0.444,
+     "statistic": "OCR-tolerant matcher",
+     "matcher_found": 4,
+     "matcher_trials": 9,
+     "matcher_power": 0.444,
+     "matcher_ci95": [
+      0.189,
+      0.733
+     ],
+     "exact_power": 0.0,
+     "arms": {
+      "natural": [
+       1,
+       3,
+       0.333,
+       [
+        0.061,
+        0.792
+       ]
+      ],
+      "synthetic": [
+       4,
+       9,
+       0.444,
+       [
+        0.189,
+        0.733
+       ]
+      ]
+     },
+     "copy_band": "-",
+     "closure_rate": 0.01076
+    },
+    "W021": {
+     "band": "evidence against",
+     "power": 0.717,
+     "statistic": "OCR-tolerant matcher",
+     "matcher_found": 99,
+     "matcher_trials": 138,
+     "matcher_power": 0.717,
+     "matcher_ci95": [
+      0.637,
+      0.786
+     ],
+     "exact_power": 0.029,
+     "arms": {
+      "drift": [
+       99,
+       138,
+       0.717,
+       [
+        0.637,
+        0.786
+       ]
+      ],
+      "slip": [
+       129,
+       138,
+       0.935,
+       [
+        0.881,
+        0.965
+       ]
+      ]
+     },
+     "copy_band": "closed",
+     "closure_rate": null
+    },
+    "W023": {
+     "band": "evidence against",
+     "power": 0.635,
+     "statistic": "OCR-tolerant matcher",
+     "matcher_found": 33,
+     "matcher_trials": 52,
+     "matcher_power": 0.635,
+     "matcher_ci95": [
+      0.499,
+      0.752
+     ],
+     "exact_power": 0.0,
+     "arms": {
+      "natural": [
+       1,
+       44,
+       0.023,
+       [
+        0.004,
+        0.118
+       ]
+      ],
+      "drift": [
+       33,
+       52,
+       0.635,
+       [
+        0.499,
+        0.752
+       ]
+      ],
+      "slip": [
+       40,
+       52,
+       0.769,
+       [
+        0.639,
+        0.863
+       ]
+      ]
+     },
+     "copy_band": "evidence against",
+     "closure_rate": 0.03208
+    },
+    "W024": {
+     "band": "evidence against",
+     "power": 0.583,
+     "statistic": "OCR-tolerant matcher",
+     "matcher_found": 7,
+     "matcher_trials": 12,
+     "matcher_power": 0.583,
+     "matcher_ci95": [
+      0.32,
+      0.807
+     ],
+     "exact_power": 0.042,
+     "arms": {
+      "natural": [
+       7,
+       12,
+       0.583,
+       [
+        0.32,
+        0.807
+       ]
+      ],
+      "drift": [
+       10,
+       12,
+       0.833,
+       [
+        0.552,
+        0.953
+       ]
+      ],
+      "slip": [
+       9,
+       12,
+       0.75,
+       [
+        0.468,
+        0.911
+       ]
+      ]
+     },
+     "copy_band": "evidence against",
+     "closure_rate": 0.00816
+    },
+    "W025": {
+     "band": "evidence against",
+     "power": 0.75,
+     "statistic": "OCR-tolerant matcher",
+     "matcher_found": 9,
+     "matcher_trials": 12,
+     "matcher_power": 0.75,
+     "matcher_ci95": [
+      0.468,
+      0.911
+     ],
+     "exact_power": 0.0,
+     "arms": {
+      "natural": [
+       10,
+       12,
+       0.833,
+       [
+        0.552,
+        0.953
+       ]
+      ],
+      "drift": [
+       9,
+       12,
+       0.75,
+       [
+        0.468,
+        0.911
+       ]
+      ],
+      "slip": [
+       10,
+       12,
+       0.833,
+       [
+        0.552,
+        0.953
+       ]
+      ]
+     },
+     "copy_band": "closed",
+     "closure_rate": 0.00816
+    },
+    "W026": {
+     "band": "evidence against",
+     "power": 0.75,
+     "statistic": "OCR-tolerant matcher",
+     "matcher_found": 9,
+     "matcher_trials": 12,
+     "matcher_power": 0.75,
+     "matcher_ci95": [
+      0.468,
+      0.911
+     ],
+     "exact_power": 0.042,
+     "arms": {
+      "natural": [
+       10,
+       12,
+       0.833,
+       [
+        0.552,
+        0.953
+       ]
+      ],
+      "drift": [
+       9,
+       12,
+       0.75,
+       [
+        0.468,
+        0.911
+       ]
+      ],
+      "slip": [
+       11,
+       12,
+       0.917,
+       [
+        0.646,
+        0.985
+       ]
+      ]
+     },
+     "copy_band": "closed",
+     "closure_rate": 0.00643
+    }
+   },
+   "published": {
+    "W005": {
+     "band": "evidence against",
+     "power": 0.605,
+     "statistic": "OCR-tolerant matcher",
+     "copy_band": "-"
+    },
+    "W006": {
+     "band": "too weak to decide",
+     "power": 0.467,
+     "statistic": "OCR-tolerant matcher",
+     "copy_band": "-"
+    },
+    "W007": {
+     "band": "too weak to decide",
+     "power": 0.471,
+     "statistic": "OCR-tolerant matcher",
+     "copy_band": "-"
+    },
+    "W016": {
+     "band": "too weak to decide",
+     "power": 0.444,
+     "statistic": "OCR-tolerant matcher",
+     "copy_band": "-"
+    },
+    "W021": {
+     "band": "evidence against",
+     "power": 0.717,
+     "statistic": "OCR-tolerant matcher",
+     "copy_band": "closed"
+    },
+    "W023": {
+     "band": "evidence against",
+     "power": 0.635,
+     "statistic": "OCR-tolerant matcher",
+     "copy_band": "evidence against"
+    },
+    "W024": {
+     "band": "evidence against",
+     "power": 0.583,
+     "statistic": "OCR-tolerant matcher",
+     "copy_band": "evidence against"
+    },
+    "W025": {
+     "band": "evidence against",
+     "power": 0.75,
+     "statistic": "OCR-tolerant matcher",
+     "copy_band": "closed"
+    },
+    "W026": {
+     "band": "evidence against",
+     "power": 0.75,
+     "statistic": "OCR-tolerant matcher",
+     "copy_band": "closed"
+    }
+   },
+   "pooled_matcher": {
+    "found": 285,
+    "trials": 466,
+    "power": 0.612,
+    "ci95": [
+     0.567,
+     0.655
+    ]
+   },
+   "published_pooled": {
+    "found": 285,
+    "trials": 466,
+    "power": 0.612,
+    "ci95": [
+     0.567,
+     0.655
+    ]
+   },
+   "match": true,
+   "report_band_line_found": {
+    "W005": true,
+    "W006": true,
+    "W007": true,
+    "W016": true,
+    "W021": true,
+    "W023": true,
+    "W024": true,
+    "W025": true,
+    "W026": true
+   }
+  },
+  "real_B1": {
+   "m836b": {
+    "units": 748,
+    "max": 5.757,
+    "max_where": [
+     "T017",
+     2
+    ],
+    "top5": [
+     5.757,
+     5.557,
+     5.51,
+     5.276,
+     5.253
+    ]
+   },
+   "m837": {
+    "units": 3270,
+    "max": 5.682,
+    "max_where": [
+     "W021.D_026_064",
+     0
+    ],
+    "top5": [
+     5.682,
+     5.441,
+     5.297,
+     5.256,
+     5.206
+    ]
+   }
+  }
+ },
+ "tabulate": {
+  "t": "2026-12-07 20:33:37 EST",
+  "freeze_commit": "adaea87c2aae1482a263ab6193d09c275bfe799f M8.61: floors and decision rule frozen before the power tabulation",
+  "passes": {
+   "m836b": {
+    "a": {
+     "floor": 6.045409493327165,
+     "groups": {
+      "staple": {
+       "found": 31,
+       "trials": 76,
+       "power": 0.408,
+       "ci95": [
+        0.304,
+        0.52
+       ],
+       "items_natural": 11,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02118,
+        "g": 0.0879,
+        "words": 786264
+       }
+      },
+      "devotional": {
+       "found": 5,
+       "trials": 32,
+       "power": 0.156,
+       "ci95": [
+        0.069,
+        0.318
+       ],
+       "items_natural": 5,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02367,
+        "g": 0.10447,
+        "words": 381963
+       }
+      },
+      "niles": {
+       "found": 30,
+       "trials": 44,
+       "power": 0.682,
+       "ci95": [
+        0.534,
+        0.8
+       ],
+       "items_natural": 7,
+       "band": "evidence against",
+       "rate": {
+        "r": 0.01455,
+        "g": 0.0363,
+        "words": 78290
+       }
+      },
+      "va_law": {
+       "found": 21,
+       "trials": 76,
+       "power": 0.276,
+       "ci95": [
+        0.188,
+        0.386
+       ],
+       "items_natural": 8,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.01616,
+        "g": 0.05942,
+        "words": 1623751
+       }
+      },
+      "travel": {
+       "found": 2,
+       "trials": 24,
+       "power": 0.083,
+       "ci95": [
+        0.023,
+        0.258
+       ],
+       "items_natural": 2,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.04217,
+        "g": 0.10463,
+        "words": 295602
+       }
+      },
+      "shsp": {
+       "found": 24,
+       "trials": 52,
+       "power": 0.462,
+       "ci95": [
+        0.333,
+        0.595
+       ],
+       "items_natural": 0,
+       "band": "too weak to decide (rate unmeasured)",
+       "rate": null
+      },
+      "all": {
+       "found": 113,
+       "trials": 304,
+       "power": 0.372,
+       "ci95": [
+        0.319,
+        0.427
+       ],
+       "items_natural": 33,
+       "band": "-",
+       "rate": {
+        "r": 0.0207,
+        "g": 0.07557,
+        "words": 3165870
+       }
+      }
+     }
+    },
+    "b": {
+     "floor": 6.404,
+     "groups": {
+      "staple": {
+       "found": 30,
+       "trials": 76,
+       "power": 0.395,
+       "ci95": [
+        0.292,
+        0.507
+       ],
+       "items_natural": 11,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02118,
+        "g": 0.0879,
+        "words": 786264
+       }
+      },
+      "devotional": {
+       "found": 2,
+       "trials": 32,
+       "power": 0.062,
+       "ci95": [
+        0.017,
+        0.201
+       ],
+       "items_natural": 5,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02367,
+        "g": 0.10447,
+        "words": 381963
+       }
+      },
+      "niles": {
+       "found": 29,
+       "trials": 44,
+       "power": 0.659,
+       "ci95": [
+        0.511,
+        0.781
+       ],
+       "items_natural": 7,
+       "band": "evidence against",
+       "rate": {
+        "r": 0.01455,
+        "g": 0.0363,
+        "words": 78290
+       }
+      },
+      "va_law": {
+       "found": 19,
+       "trials": 76,
+       "power": 0.25,
+       "ci95": [
+        0.166,
+        0.358
+       ],
+       "items_natural": 8,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.01616,
+        "g": 0.05942,
+        "words": 1623751
+       }
+      },
+      "travel": {
+       "found": 2,
+       "trials": 24,
+       "power": 0.083,
+       "ci95": [
+        0.023,
+        0.258
+       ],
+       "items_natural": 2,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.04217,
+        "g": 0.10463,
+        "words": 295602
+       }
+      },
+      "shsp": {
+       "found": 22,
+       "trials": 52,
+       "power": 0.423,
+       "ci95": [
+        0.299,
+        0.558
+       ],
+       "items_natural": 0,
+       "band": "too weak to decide (rate unmeasured)",
+       "rate": null
+      },
+      "all": {
+       "found": 104,
+       "trials": 304,
+       "power": 0.342,
+       "ci95": [
+        0.291,
+        0.397
+       ],
+       "items_natural": 33,
+       "band": "-",
+       "rate": {
+        "r": 0.0207,
+        "g": 0.07557,
+        "words": 3165870
+       }
+      }
+     }
+    },
+    "c": {
+     "floor": 6.5,
+     "groups": {
+      "staple": {
+       "found": 26,
+       "trials": 76,
+       "power": 0.342,
+       "ci95": [
+        0.245,
+        0.454
+       ],
+       "items_natural": 11,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02118,
+        "g": 0.0879,
+        "words": 786264
+       }
+      },
+      "devotional": {
+       "found": 2,
+       "trials": 32,
+       "power": 0.062,
+       "ci95": [
+        0.017,
+        0.201
+       ],
+       "items_natural": 5,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02367,
+        "g": 0.10447,
+        "words": 381963
+       }
+      },
+      "niles": {
+       "found": 29,
+       "trials": 44,
+       "power": 0.659,
+       "ci95": [
+        0.511,
+        0.781
+       ],
+       "items_natural": 7,
+       "band": "evidence against",
+       "rate": {
+        "r": 0.01455,
+        "g": 0.0363,
+        "words": 78290
+       }
+      },
+      "va_law": {
+       "found": 19,
+       "trials": 76,
+       "power": 0.25,
+       "ci95": [
+        0.166,
+        0.358
+       ],
+       "items_natural": 8,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.01616,
+        "g": 0.05942,
+        "words": 1623751
+       }
+      },
+      "travel": {
+       "found": 2,
+       "trials": 24,
+       "power": 0.083,
+       "ci95": [
+        0.023,
+        0.258
+       ],
+       "items_natural": 2,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.04217,
+        "g": 0.10463,
+        "words": 295602
+       }
+      },
+      "shsp": {
+       "found": 20,
+       "trials": 52,
+       "power": 0.385,
+       "ci95": [
+        0.265,
+        0.52
+       ],
+       "items_natural": 0,
+       "band": "too weak to decide (rate unmeasured)",
+       "rate": null
+      },
+      "all": {
+       "found": 98,
+       "trials": 304,
+       "power": 0.322,
+       "ci95": [
+        0.272,
+        0.377
+       ],
+       "items_natural": 33,
+       "band": "-",
+       "rate": {
+        "r": 0.0207,
+        "g": 0.07557,
+        "words": 3165870
+       }
+      }
+     }
+    },
+    "L6.5": {
+     "floor": 6.5,
+     "groups": {
+      "staple": {
+       "found": 26,
+       "trials": 76,
+       "power": 0.342,
+       "ci95": [
+        0.245,
+        0.454
+       ],
+       "items_natural": 11,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02118,
+        "g": 0.0879,
+        "words": 786264
+       }
+      },
+      "devotional": {
+       "found": 2,
+       "trials": 32,
+       "power": 0.062,
+       "ci95": [
+        0.017,
+        0.201
+       ],
+       "items_natural": 5,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02367,
+        "g": 0.10447,
+        "words": 381963
+       }
+      },
+      "niles": {
+       "found": 29,
+       "trials": 44,
+       "power": 0.659,
+       "ci95": [
+        0.511,
+        0.781
+       ],
+       "items_natural": 7,
+       "band": "evidence against",
+       "rate": {
+        "r": 0.01455,
+        "g": 0.0363,
+        "words": 78290
+       }
+      },
+      "va_law": {
+       "found": 19,
+       "trials": 76,
+       "power": 0.25,
+       "ci95": [
+        0.166,
+        0.358
+       ],
+       "items_natural": 8,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.01616,
+        "g": 0.05942,
+        "words": 1623751
+       }
+      },
+      "travel": {
+       "found": 2,
+       "trials": 24,
+       "power": 0.083,
+       "ci95": [
+        0.023,
+        0.258
+       ],
+       "items_natural": 2,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.04217,
+        "g": 0.10463,
+        "words": 295602
+       }
+      },
+      "shsp": {
+       "found": 20,
+       "trials": 52,
+       "power": 0.385,
+       "ci95": [
+        0.265,
+        0.52
+       ],
+       "items_natural": 0,
+       "band": "too weak to decide (rate unmeasured)",
+       "rate": null
+      },
+      "all": {
+       "found": 98,
+       "trials": 304,
+       "power": 0.322,
+       "ci95": [
+        0.272,
+        0.377
+       ],
+       "items_natural": 33,
+       "band": "-",
+       "rate": {
+        "r": 0.0207,
+        "g": 0.07557,
+        "words": 3165870
+       }
+      }
+     }
+    },
+    "L7.0": {
+     "floor": 7.0,
+     "groups": {
+      "staple": {
+       "found": 20,
+       "trials": 76,
+       "power": 0.263,
+       "ci95": [
+        0.177,
+        0.372
+       ],
+       "items_natural": 11,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02118,
+        "g": 0.0879,
+        "words": 786264
+       }
+      },
+      "devotional": {
+       "found": 2,
+       "trials": 32,
+       "power": 0.062,
+       "ci95": [
+        0.017,
+        0.201
+       ],
+       "items_natural": 5,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02367,
+        "g": 0.10447,
+        "words": 381963
+       }
+      },
+      "niles": {
+       "found": 28,
+       "trials": 44,
+       "power": 0.636,
+       "ci95": [
+        0.489,
+        0.762
+       ],
+       "items_natural": 7,
+       "band": "evidence against",
+       "rate": {
+        "r": 0.01455,
+        "g": 0.0363,
+        "words": 78290
+       }
+      },
+      "va_law": {
+       "found": 17,
+       "trials": 76,
+       "power": 0.224,
+       "ci95": [
+        0.145,
+        0.329
+       ],
+       "items_natural": 8,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.01616,
+        "g": 0.05942,
+        "words": 1623751
+       }
+      },
+      "travel": {
+       "found": 1,
+       "trials": 24,
+       "power": 0.042,
+       "ci95": [
+        0.007,
+        0.202
+       ],
+       "items_natural": 2,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.04217,
+        "g": 0.10463,
+        "words": 295602
+       }
+      },
+      "shsp": {
+       "found": 14,
+       "trials": 52,
+       "power": 0.269,
+       "ci95": [
+        0.168,
+        0.403
+       ],
+       "items_natural": 0,
+       "band": "too weak to decide (rate unmeasured)",
+       "rate": null
+      },
+      "all": {
+       "found": 82,
+       "trials": 304,
+       "power": 0.27,
+       "ci95": [
+        0.223,
+        0.322
+       ],
+       "items_natural": 33,
+       "band": "-",
+       "rate": {
+        "r": 0.0207,
+        "g": 0.07557,
+        "words": 3165870
+       }
+      }
+     }
+    },
+    "L7.5": {
+     "floor": 7.5,
+     "groups": {
+      "staple": {
+       "found": 14,
+       "trials": 76,
+       "power": 0.184,
+       "ci95": [
+        0.113,
+        0.286
+       ],
+       "items_natural": 11,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02118,
+        "g": 0.0879,
+        "words": 786264
+       }
+      },
+      "devotional": {
+       "found": 2,
+       "trials": 32,
+       "power": 0.062,
+       "ci95": [
+        0.017,
+        0.201
+       ],
+       "items_natural": 5,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02367,
+        "g": 0.10447,
+        "words": 381963
+       }
+      },
+      "niles": {
+       "found": 24,
+       "trials": 44,
+       "power": 0.545,
+       "ci95": [
+        0.401,
+        0.683
+       ],
+       "items_natural": 7,
+       "band": "evidence against",
+       "rate": {
+        "r": 0.01455,
+        "g": 0.0363,
+        "words": 78290
+       }
+      },
+      "va_law": {
+       "found": 11,
+       "trials": 76,
+       "power": 0.145,
+       "ci95": [
+        0.083,
+        0.241
+       ],
+       "items_natural": 8,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.01616,
+        "g": 0.05942,
+        "words": 1623751
+       }
+      },
+      "travel": {
+       "found": 1,
+       "trials": 24,
+       "power": 0.042,
+       "ci95": [
+        0.007,
+        0.202
+       ],
+       "items_natural": 2,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.04217,
+        "g": 0.10463,
+        "words": 295602
+       }
+      },
+      "shsp": {
+       "found": 11,
+       "trials": 52,
+       "power": 0.212,
+       "ci95": [
+        0.122,
+        0.34
+       ],
+       "items_natural": 0,
+       "band": "too weak to decide (rate unmeasured)",
+       "rate": null
+      },
+      "all": {
+       "found": 63,
+       "trials": 304,
+       "power": 0.207,
+       "ci95": [
+        0.165,
+        0.256
+       ],
+       "items_natural": 33,
+       "band": "-",
+       "rate": {
+        "r": 0.0207,
+        "g": 0.07557,
+        "words": 3165870
+       }
+      }
+     }
+    },
+    "L8.0": {
+     "floor": 8.0,
+     "groups": {
+      "staple": {
+       "found": 11,
+       "trials": 76,
+       "power": 0.145,
+       "ci95": [
+        0.083,
+        0.241
+       ],
+       "items_natural": 11,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02118,
+        "g": 0.0879,
+        "words": 786264
+       }
+      },
+      "devotional": {
+       "found": 2,
+       "trials": 32,
+       "power": 0.062,
+       "ci95": [
+        0.017,
+        0.201
+       ],
+       "items_natural": 5,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.02367,
+        "g": 0.10447,
+        "words": 381963
+       }
+      },
+      "niles": {
+       "found": 19,
+       "trials": 44,
+       "power": 0.432,
+       "ci95": [
+        0.297,
+        0.578
+       ],
+       "items_natural": 7,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.01455,
+        "g": 0.0363,
+        "words": 78290
+       }
+      },
+      "va_law": {
+       "found": 8,
+       "trials": 76,
+       "power": 0.105,
+       "ci95": [
+        0.054,
+        0.194
+       ],
+       "items_natural": 8,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.01616,
+        "g": 0.05942,
+        "words": 1623751
+       }
+      },
+      "travel": {
+       "found": 1,
+       "trials": 24,
+       "power": 0.042,
+       "ci95": [
+        0.007,
+        0.202
+       ],
+       "items_natural": 2,
+       "band": "too weak to decide",
+       "rate": {
+        "r": 0.04217,
+        "g": 0.10463,
+        "words": 295602
+       }
+      },
+      "shsp": {
+       "found": 7,
+       "trials": 52,
+       "power": 0.135,
+       "ci95": [
+        0.067,
+        0.253
+       ],
+       "items_natural": 0,
+       "band": "too weak to decide (rate unmeasured)",
+       "rate": null
+      },
+      "all": {
+       "found": 48,
+       "trials": 304,
+       "power": 0.158,
+       "ci95": [
+        0.121,
+        0.203
+       ],
+       "items_natural": 33,
+       "band": "-",
+       "rate": {
+        "r": 0.0207,
+        "g": 0.07557,
+        "words": 3165870
+       }
+      }
+     }
+    }
+   },
+   "m837": {
+    "a": {
+     "floor": 6.9957344492429625,
+     "rows": {
+      "W005": {
+       "band": "evidence against",
+       "power": 0.605,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 69,
+       "matcher_trials": 114,
+       "matcher_power": 0.605,
+       "matcher_ci95": [
+        0.514,
+        0.69
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         9,
+         18,
+         0.5,
+         [
+          0.29,
+          0.71
+         ]
+        ],
+        "synthetic": [
+         74,
+         114,
+         0.649,
+         [
+          0.558,
+          0.731
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01136
+      },
+      "W006": {
+       "band": "too weak to decide",
+       "power": 0.467,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 7,
+       "matcher_trials": 15,
+       "matcher_power": 0.467,
+       "matcher_ci95": [
+        0.248,
+        0.699
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         2,
+         6,
+         0.333,
+         [
+          0.097,
+          0.7
+         ]
+        ],
+        "synthetic": [
+         7,
+         15,
+         0.467,
+         [
+          0.248,
+          0.699
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.02342
+      },
+      "W007": {
+       "band": "too weak to decide",
+       "power": 0.471,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 48,
+       "matcher_trials": 102,
+       "matcher_power": 0.471,
+       "matcher_ci95": [
+        0.377,
+        0.567
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         4,
+         9,
+         0.444,
+         [
+          0.189,
+          0.733
+         ]
+        ],
+        "synthetic": [
+         48,
+         102,
+         0.471,
+         [
+          0.377,
+          0.567
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01317
+      },
+      "W016": {
+       "band": "too weak to decide",
+       "power": 0.444,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 4,
+       "matcher_trials": 9,
+       "matcher_power": 0.444,
+       "matcher_ci95": [
+        0.189,
+        0.733
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         3,
+         0.333,
+         [
+          0.061,
+          0.792
+         ]
+        ],
+        "synthetic": [
+         4,
+         9,
+         0.444,
+         [
+          0.189,
+          0.733
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01076
+      },
+      "W021": {
+       "band": "evidence against",
+       "power": 0.717,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 99,
+       "matcher_trials": 138,
+       "matcher_power": 0.717,
+       "matcher_ci95": [
+        0.637,
+        0.786
+       ],
+       "exact_power": 0.029,
+       "arms": {
+        "drift": [
+         99,
+         138,
+         0.717,
+         [
+          0.637,
+          0.786
+         ]
+        ],
+        "slip": [
+         129,
+         138,
+         0.935,
+         [
+          0.881,
+          0.965
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": null
+      },
+      "W023": {
+       "band": "evidence against",
+       "power": 0.635,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 33,
+       "matcher_trials": 52,
+       "matcher_power": 0.635,
+       "matcher_ci95": [
+        0.499,
+        0.752
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         44,
+         0.023,
+         [
+          0.004,
+          0.118
+         ]
+        ],
+        "drift": [
+         33,
+         52,
+         0.635,
+         [
+          0.499,
+          0.752
+         ]
+        ],
+        "slip": [
+         40,
+         52,
+         0.769,
+         [
+          0.639,
+          0.863
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.03208
+      },
+      "W024": {
+       "band": "evidence against",
+       "power": 0.583,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 7,
+       "matcher_trials": 12,
+       "matcher_power": 0.583,
+       "matcher_ci95": [
+        0.32,
+        0.807
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         7,
+         12,
+         0.583,
+         [
+          0.32,
+          0.807
+         ]
+        ],
+        "drift": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "slip": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.00816
+      },
+      "W025": {
+       "band": "evidence against",
+       "power": 0.75,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 9,
+       "matcher_trials": 12,
+       "matcher_power": 0.75,
+       "matcher_ci95": [
+        0.468,
+        0.911
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "drift": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ],
+        "slip": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00816
+      },
+      "W026": {
+       "band": "evidence against",
+       "power": 0.75,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 9,
+       "matcher_trials": 12,
+       "matcher_power": 0.75,
+       "matcher_ci95": [
+        0.468,
+        0.911
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "drift": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ],
+        "slip": [
+         11,
+         12,
+         0.917,
+         [
+          0.646,
+          0.985
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00643
+      }
+     },
+     "pooled": {
+      "found": 285,
+      "trials": 466,
+      "power": 0.612,
+      "ci95": [
+       0.567,
+       0.655
+      ]
+     }
+    },
+    "b": {
+     "floor": 7.223,
+     "rows": {
+      "W005": {
+       "band": "evidence against",
+       "power": 0.588,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 67,
+       "matcher_trials": 114,
+       "matcher_power": 0.588,
+       "matcher_ci95": [
+        0.496,
+        0.674
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         9,
+         18,
+         0.5,
+         [
+          0.29,
+          0.71
+         ]
+        ],
+        "synthetic": [
+         72,
+         114,
+         0.632,
+         [
+          0.54,
+          0.714
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01136
+      },
+      "W006": {
+       "band": "too weak to decide",
+       "power": 0.467,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 7,
+       "matcher_trials": 15,
+       "matcher_power": 0.467,
+       "matcher_ci95": [
+        0.248,
+        0.699
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         2,
+         6,
+         0.333,
+         [
+          0.097,
+          0.7
+         ]
+        ],
+        "synthetic": [
+         7,
+         15,
+         0.467,
+         [
+          0.248,
+          0.699
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.02342
+      },
+      "W007": {
+       "band": "too weak to decide",
+       "power": 0.441,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 45,
+       "matcher_trials": 102,
+       "matcher_power": 0.441,
+       "matcher_ci95": [
+        0.349,
+        0.538
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         3,
+         9,
+         0.333,
+         [
+          0.121,
+          0.646
+         ]
+        ],
+        "synthetic": [
+         46,
+         102,
+         0.451,
+         [
+          0.358,
+          0.548
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01317
+      },
+      "W016": {
+       "band": "too weak to decide",
+       "power": 0.444,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 4,
+       "matcher_trials": 9,
+       "matcher_power": 0.444,
+       "matcher_ci95": [
+        0.189,
+        0.733
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         3,
+         0.333,
+         [
+          0.061,
+          0.792
+         ]
+        ],
+        "synthetic": [
+         4,
+         9,
+         0.444,
+         [
+          0.189,
+          0.733
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01076
+      },
+      "W021": {
+       "band": "evidence against",
+       "power": 0.71,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 98,
+       "matcher_trials": 138,
+       "matcher_power": 0.71,
+       "matcher_ci95": [
+        0.63,
+        0.779
+       ],
+       "exact_power": 0.029,
+       "arms": {
+        "drift": [
+         98,
+         138,
+         0.71,
+         [
+          0.63,
+          0.779
+         ]
+        ],
+        "slip": [
+         128,
+         138,
+         0.928,
+         [
+          0.872,
+          0.96
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": null
+      },
+      "W023": {
+       "band": "evidence against",
+       "power": 0.596,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 31,
+       "matcher_trials": 52,
+       "matcher_power": 0.596,
+       "matcher_ci95": [
+        0.461,
+        0.718
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         44,
+         0.023,
+         [
+          0.004,
+          0.118
+         ]
+        ],
+        "drift": [
+         31,
+         52,
+         0.596,
+         [
+          0.461,
+          0.718
+         ]
+        ],
+        "slip": [
+         38,
+         52,
+         0.731,
+         [
+          0.597,
+          0.832
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.03208
+      },
+      "W024": {
+       "band": "evidence against",
+       "power": 0.5,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 6,
+       "matcher_trials": 12,
+       "matcher_power": 0.5,
+       "matcher_ci95": [
+        0.254,
+        0.746
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         6,
+         12,
+         0.5,
+         [
+          0.254,
+          0.746
+         ]
+        ],
+        "drift": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "slip": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.00816
+      },
+      "W025": {
+       "band": "evidence against",
+       "power": 0.667,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 8,
+       "matcher_trials": 12,
+       "matcher_power": 0.667,
+       "matcher_ci95": [
+        0.391,
+        0.862
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "drift": [
+         8,
+         12,
+         0.667,
+         [
+          0.391,
+          0.862
+         ]
+        ],
+        "slip": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00816
+      },
+      "W026": {
+       "band": "evidence against",
+       "power": 0.75,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 9,
+       "matcher_trials": 12,
+       "matcher_power": 0.75,
+       "matcher_ci95": [
+        0.468,
+        0.911
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "drift": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ],
+        "slip": [
+         11,
+         12,
+         0.917,
+         [
+          0.646,
+          0.985
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00643
+      }
+     },
+     "pooled": {
+      "found": 275,
+      "trials": 466,
+      "power": 0.59,
+      "ci95": [
+       0.545,
+       0.634
+      ]
+     }
+    },
+    "c": {
+     "floor": 7.25,
+     "rows": {
+      "W005": {
+       "band": "evidence against",
+       "power": 0.588,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 67,
+       "matcher_trials": 114,
+       "matcher_power": 0.588,
+       "matcher_ci95": [
+        0.496,
+        0.674
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         9,
+         18,
+         0.5,
+         [
+          0.29,
+          0.71
+         ]
+        ],
+        "synthetic": [
+         72,
+         114,
+         0.632,
+         [
+          0.54,
+          0.714
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01136
+      },
+      "W006": {
+       "band": "too weak to decide",
+       "power": 0.467,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 7,
+       "matcher_trials": 15,
+       "matcher_power": 0.467,
+       "matcher_ci95": [
+        0.248,
+        0.699
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         2,
+         6,
+         0.333,
+         [
+          0.097,
+          0.7
+         ]
+        ],
+        "synthetic": [
+         7,
+         15,
+         0.467,
+         [
+          0.248,
+          0.699
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.02342
+      },
+      "W007": {
+       "band": "too weak to decide",
+       "power": 0.441,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 45,
+       "matcher_trials": 102,
+       "matcher_power": 0.441,
+       "matcher_ci95": [
+        0.349,
+        0.538
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         3,
+         9,
+         0.333,
+         [
+          0.121,
+          0.646
+         ]
+        ],
+        "synthetic": [
+         46,
+         102,
+         0.451,
+         [
+          0.358,
+          0.548
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01317
+      },
+      "W016": {
+       "band": "too weak to decide",
+       "power": 0.444,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 4,
+       "matcher_trials": 9,
+       "matcher_power": 0.444,
+       "matcher_ci95": [
+        0.189,
+        0.733
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         3,
+         0.333,
+         [
+          0.061,
+          0.792
+         ]
+        ],
+        "synthetic": [
+         4,
+         9,
+         0.444,
+         [
+          0.189,
+          0.733
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01076
+      },
+      "W021": {
+       "band": "evidence against",
+       "power": 0.71,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 98,
+       "matcher_trials": 138,
+       "matcher_power": 0.71,
+       "matcher_ci95": [
+        0.63,
+        0.779
+       ],
+       "exact_power": 0.029,
+       "arms": {
+        "drift": [
+         98,
+         138,
+         0.71,
+         [
+          0.63,
+          0.779
+         ]
+        ],
+        "slip": [
+         128,
+         138,
+         0.928,
+         [
+          0.872,
+          0.96
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": null
+      },
+      "W023": {
+       "band": "evidence against",
+       "power": 0.577,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 30,
+       "matcher_trials": 52,
+       "matcher_power": 0.577,
+       "matcher_ci95": [
+        0.442,
+        0.701
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         44,
+         0.023,
+         [
+          0.004,
+          0.118
+         ]
+        ],
+        "drift": [
+         30,
+         52,
+         0.577,
+         [
+          0.442,
+          0.701
+         ]
+        ],
+        "slip": [
+         37,
+         52,
+         0.712,
+         [
+          0.577,
+          0.817
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.03208
+      },
+      "W024": {
+       "band": "evidence against",
+       "power": 0.5,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 6,
+       "matcher_trials": 12,
+       "matcher_power": 0.5,
+       "matcher_ci95": [
+        0.254,
+        0.746
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         6,
+         12,
+         0.5,
+         [
+          0.254,
+          0.746
+         ]
+        ],
+        "drift": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "slip": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.00816
+      },
+      "W025": {
+       "band": "evidence against",
+       "power": 0.667,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 8,
+       "matcher_trials": 12,
+       "matcher_power": 0.667,
+       "matcher_ci95": [
+        0.391,
+        0.862
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "drift": [
+         8,
+         12,
+         0.667,
+         [
+          0.391,
+          0.862
+         ]
+        ],
+        "slip": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00816
+      },
+      "W026": {
+       "band": "evidence against",
+       "power": 0.75,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 9,
+       "matcher_trials": 12,
+       "matcher_power": 0.75,
+       "matcher_ci95": [
+        0.468,
+        0.911
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ],
+        "drift": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ],
+        "slip": [
+         11,
+         12,
+         0.917,
+         [
+          0.646,
+          0.985
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00643
+      }
+     },
+     "pooled": {
+      "found": 274,
+      "trials": 466,
+      "power": 0.588,
+      "ci95": [
+       0.543,
+       0.632
+      ]
+     }
+    },
+    "L6.5": {
+     "floor": 6.5,
+     "rows": {
+      "W005": {
+       "band": "evidence against",
+       "power": 0.675,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 77,
+       "matcher_trials": 114,
+       "matcher_power": 0.675,
+       "matcher_ci95": [
+        0.585,
+        0.754
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         9,
+         18,
+         0.5,
+         [
+          0.29,
+          0.71
+         ]
+        ],
+        "synthetic": [
+         82,
+         114,
+         0.719,
+         [
+          0.631,
+          0.794
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01136
+      },
+      "W006": {
+       "band": "too weak to decide",
+       "power": 0.467,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 7,
+       "matcher_trials": 15,
+       "matcher_power": 0.467,
+       "matcher_ci95": [
+        0.248,
+        0.699
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         2,
+         6,
+         0.333,
+         [
+          0.097,
+          0.7
+         ]
+        ],
+        "synthetic": [
+         8,
+         15,
+         0.533,
+         [
+          0.301,
+          0.752
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.02342
+      },
+      "W007": {
+       "band": "evidence against",
+       "power": 0.549,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 56,
+       "matcher_trials": 102,
+       "matcher_power": 0.549,
+       "matcher_ci95": [
+        0.452,
+        0.642
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         4,
+         9,
+         0.444,
+         [
+          0.189,
+          0.733
+         ]
+        ],
+        "synthetic": [
+         57,
+         102,
+         0.559,
+         [
+          0.462,
+          0.651
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01317
+      },
+      "W016": {
+       "band": "too weak to decide",
+       "power": 0.444,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 4,
+       "matcher_trials": 9,
+       "matcher_power": 0.444,
+       "matcher_ci95": [
+        0.189,
+        0.733
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         3,
+         0.333,
+         [
+          0.061,
+          0.792
+         ]
+        ],
+        "synthetic": [
+         5,
+         9,
+         0.556,
+         [
+          0.267,
+          0.811
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01076
+      },
+      "W021": {
+       "band": "evidence against",
+       "power": 0.761,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 105,
+       "matcher_trials": 138,
+       "matcher_power": 0.761,
+       "matcher_ci95": [
+        0.683,
+        0.824
+       ],
+       "exact_power": 0.029,
+       "arms": {
+        "drift": [
+         105,
+         138,
+         0.761,
+         [
+          0.683,
+          0.824
+         ]
+        ],
+        "slip": [
+         131,
+         138,
+         0.949,
+         [
+          0.899,
+          0.975
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": null
+      },
+      "W023": {
+       "band": "evidence against",
+       "power": 0.654,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 34,
+       "matcher_trials": 52,
+       "matcher_power": 0.654,
+       "matcher_ci95": [
+        0.518,
+        0.768
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         44,
+         0.023,
+         [
+          0.004,
+          0.118
+         ]
+        ],
+        "drift": [
+         34,
+         52,
+         0.654,
+         [
+          0.518,
+          0.768
+         ]
+        ],
+        "slip": [
+         44,
+         52,
+         0.846,
+         [
+          0.725,
+          0.92
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.03208
+      },
+      "W024": {
+       "band": "evidence against",
+       "power": 0.667,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 8,
+       "matcher_trials": 12,
+       "matcher_power": 0.667,
+       "matcher_ci95": [
+        0.391,
+        0.862
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         8,
+         12,
+         0.667,
+         [
+          0.391,
+          0.862
+         ]
+        ],
+        "drift": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "slip": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00816
+      },
+      "W025": {
+       "band": "closed",
+       "power": 0.833,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 10,
+       "matcher_trials": 12,
+       "matcher_power": 0.833,
+       "matcher_ci95": [
+        0.552,
+        0.953
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         11,
+         12,
+         0.917,
+         [
+          0.646,
+          0.985
+         ]
+        ],
+        "drift": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "slip": [
+         11,
+         12,
+         0.917,
+         [
+          0.646,
+          0.985
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00816
+      },
+      "W026": {
+       "band": "closed",
+       "power": 0.833,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 10,
+       "matcher_trials": 12,
+       "matcher_power": 0.833,
+       "matcher_ci95": [
+        0.552,
+        0.953
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "drift": [
+         11,
+         12,
+         0.917,
+         [
+          0.646,
+          0.985
+         ]
+        ],
+        "slip": [
+         12,
+         12,
+         1.0,
+         [
+          0.757,
+          1.0
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00643
+      }
+     },
+     "pooled": {
+      "found": 311,
+      "trials": 466,
+      "power": 0.667,
+      "ci95": [
+       0.623,
+       0.709
+      ]
+     }
+    },
+    "L7.0": {
+     "floor": 7.0,
+     "rows": {
+      "W005": {
+       "band": "evidence against",
+       "power": 0.605,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 69,
+       "matcher_trials": 114,
+       "matcher_power": 0.605,
+       "matcher_ci95": [
+        0.514,
+        0.69
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         9,
+         18,
+         0.5,
+         [
+          0.29,
+          0.71
+         ]
+        ],
+        "synthetic": [
+         74,
+         114,
+         0.649,
+         [
+          0.558,
+          0.731
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01136
+      },
+      "W006": {
+       "band": "too weak to decide",
+       "power": 0.467,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 7,
+       "matcher_trials": 15,
+       "matcher_power": 0.467,
+       "matcher_ci95": [
+        0.248,
+        0.699
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         2,
+         6,
+         0.333,
+         [
+          0.097,
+          0.7
+         ]
+        ],
+        "synthetic": [
+         7,
+         15,
+         0.467,
+         [
+          0.248,
+          0.699
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.02342
+      },
+      "W007": {
+       "band": "too weak to decide",
+       "power": 0.471,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 48,
+       "matcher_trials": 102,
+       "matcher_power": 0.471,
+       "matcher_ci95": [
+        0.377,
+        0.567
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         4,
+         9,
+         0.444,
+         [
+          0.189,
+          0.733
+         ]
+        ],
+        "synthetic": [
+         48,
+         102,
+         0.471,
+         [
+          0.377,
+          0.567
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01317
+      },
+      "W016": {
+       "band": "too weak to decide",
+       "power": 0.444,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 4,
+       "matcher_trials": 9,
+       "matcher_power": 0.444,
+       "matcher_ci95": [
+        0.189,
+        0.733
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         3,
+         0.333,
+         [
+          0.061,
+          0.792
+         ]
+        ],
+        "synthetic": [
+         4,
+         9,
+         0.444,
+         [
+          0.189,
+          0.733
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01076
+      },
+      "W021": {
+       "band": "evidence against",
+       "power": 0.717,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 99,
+       "matcher_trials": 138,
+       "matcher_power": 0.717,
+       "matcher_ci95": [
+        0.637,
+        0.786
+       ],
+       "exact_power": 0.029,
+       "arms": {
+        "drift": [
+         99,
+         138,
+         0.717,
+         [
+          0.637,
+          0.786
+         ]
+        ],
+        "slip": [
+         129,
+         138,
+         0.935,
+         [
+          0.881,
+          0.965
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": null
+      },
+      "W023": {
+       "band": "evidence against",
+       "power": 0.615,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 32,
+       "matcher_trials": 52,
+       "matcher_power": 0.615,
+       "matcher_ci95": [
+        0.48,
+        0.735
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         44,
+         0.023,
+         [
+          0.004,
+          0.118
+         ]
+        ],
+        "drift": [
+         32,
+         52,
+         0.615,
+         [
+          0.48,
+          0.735
+         ]
+        ],
+        "slip": [
+         40,
+         52,
+         0.769,
+         [
+          0.639,
+          0.863
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.03208
+      },
+      "W024": {
+       "band": "evidence against",
+       "power": 0.583,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 7,
+       "matcher_trials": 12,
+       "matcher_power": 0.583,
+       "matcher_ci95": [
+        0.32,
+        0.807
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         7,
+         12,
+         0.583,
+         [
+          0.32,
+          0.807
+         ]
+        ],
+        "drift": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "slip": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.00816
+      },
+      "W025": {
+       "band": "evidence against",
+       "power": 0.75,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 9,
+       "matcher_trials": 12,
+       "matcher_power": 0.75,
+       "matcher_ci95": [
+        0.468,
+        0.911
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "drift": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ],
+        "slip": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00816
+      },
+      "W026": {
+       "band": "evidence against",
+       "power": 0.75,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 9,
+       "matcher_trials": 12,
+       "matcher_power": 0.75,
+       "matcher_ci95": [
+        0.468,
+        0.911
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "drift": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ],
+        "slip": [
+         11,
+         12,
+         0.917,
+         [
+          0.646,
+          0.985
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00643
+      }
+     },
+     "pooled": {
+      "found": 284,
+      "trials": 466,
+      "power": 0.609,
+      "ci95": [
+       0.564,
+       0.653
+      ]
+     }
+    },
+    "L7.5": {
+     "floor": 7.5,
+     "rows": {
+      "W005": {
+       "band": "evidence against",
+       "power": 0.544,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 62,
+       "matcher_trials": 114,
+       "matcher_power": 0.544,
+       "matcher_ci95": [
+        0.452,
+        0.632
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         7,
+         18,
+         0.389,
+         [
+          0.203,
+          0.614
+         ]
+        ],
+        "synthetic": [
+         67,
+         114,
+         0.588,
+         [
+          0.496,
+          0.674
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01136
+      },
+      "W006": {
+       "band": "too weak to decide",
+       "power": 0.467,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 7,
+       "matcher_trials": 15,
+       "matcher_power": 0.467,
+       "matcher_ci95": [
+        0.248,
+        0.699
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         2,
+         6,
+         0.333,
+         [
+          0.097,
+          0.7
+         ]
+        ],
+        "synthetic": [
+         6,
+         15,
+         0.4,
+         [
+          0.198,
+          0.643
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.02342
+      },
+      "W007": {
+       "band": "too weak to decide",
+       "power": 0.392,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 40,
+       "matcher_trials": 102,
+       "matcher_power": 0.392,
+       "matcher_ci95": [
+        0.303,
+        0.489
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         2,
+         9,
+         0.222,
+         [
+          0.063,
+          0.547
+         ]
+        ],
+        "synthetic": [
+         42,
+         102,
+         0.412,
+         [
+          0.321,
+          0.509
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01317
+      },
+      "W016": {
+       "band": "too weak to decide",
+       "power": 0.222,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 2,
+       "matcher_trials": 9,
+       "matcher_power": 0.222,
+       "matcher_ci95": [
+        0.063,
+        0.547
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         0,
+         3,
+         0.0,
+         [
+          0.0,
+          0.562
+         ]
+        ],
+        "synthetic": [
+         2,
+         9,
+         0.222,
+         [
+          0.063,
+          0.547
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01076
+      },
+      "W021": {
+       "band": "evidence against",
+       "power": 0.703,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 97,
+       "matcher_trials": 138,
+       "matcher_power": 0.703,
+       "matcher_ci95": [
+        0.622,
+        0.773
+       ],
+       "exact_power": 0.029,
+       "arms": {
+        "drift": [
+         97,
+         138,
+         0.703,
+         [
+          0.622,
+          0.773
+         ]
+        ],
+        "slip": [
+         127,
+         138,
+         0.92,
+         [
+          0.863,
+          0.955
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": null
+      },
+      "W023": {
+       "band": "evidence against",
+       "power": 0.519,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 27,
+       "matcher_trials": 52,
+       "matcher_power": 0.519,
+       "matcher_ci95": [
+        0.387,
+        0.649
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         44,
+         0.023,
+         [
+          0.004,
+          0.118
+         ]
+        ],
+        "drift": [
+         27,
+         52,
+         0.519,
+         [
+          0.387,
+          0.649
+         ]
+        ],
+        "slip": [
+         37,
+         52,
+         0.712,
+         [
+          0.577,
+          0.817
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.03208
+      },
+      "W024": {
+       "band": "too weak to decide",
+       "power": 0.417,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 5,
+       "matcher_trials": 12,
+       "matcher_power": 0.417,
+       "matcher_ci95": [
+        0.193,
+        0.68
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         5,
+         12,
+         0.417,
+         [
+          0.193,
+          0.68
+         ]
+        ],
+        "drift": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "slip": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.00816
+      },
+      "W025": {
+       "band": "evidence against",
+       "power": 0.667,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 8,
+       "matcher_trials": 12,
+       "matcher_power": 0.667,
+       "matcher_ci95": [
+        0.391,
+        0.862
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "drift": [
+         8,
+         12,
+         0.667,
+         [
+          0.391,
+          0.862
+         ]
+        ],
+        "slip": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.00816
+      },
+      "W026": {
+       "band": "evidence against",
+       "power": 0.583,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 7,
+       "matcher_trials": 12,
+       "matcher_power": 0.583,
+       "matcher_ci95": [
+        0.32,
+        0.807
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         7,
+         12,
+         0.583,
+         [
+          0.32,
+          0.807
+         ]
+        ],
+        "drift": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ],
+        "slip": [
+         11,
+         12,
+         0.917,
+         [
+          0.646,
+          0.985
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00643
+      }
+     },
+     "pooled": {
+      "found": 255,
+      "trials": 466,
+      "power": 0.547,
+      "ci95": [
+       0.502,
+       0.592
+      ]
+     }
+    },
+    "L8.0": {
+     "floor": 8.0,
+     "rows": {
+      "W005": {
+       "band": "too weak to decide",
+       "power": 0.447,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 51,
+       "matcher_trials": 114,
+       "matcher_power": 0.447,
+       "matcher_ci95": [
+        0.359,
+        0.539
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         6,
+         18,
+         0.333,
+         [
+          0.163,
+          0.563
+         ]
+        ],
+        "synthetic": [
+         56,
+         114,
+         0.491,
+         [
+          0.401,
+          0.582
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01136
+      },
+      "W006": {
+       "band": "too weak to decide",
+       "power": 0.333,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 5,
+       "matcher_trials": 15,
+       "matcher_power": 0.333,
+       "matcher_ci95": [
+        0.152,
+        0.583
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         1,
+         6,
+         0.167,
+         [
+          0.03,
+          0.564
+         ]
+        ],
+        "synthetic": [
+         5,
+         15,
+         0.333,
+         [
+          0.152,
+          0.583
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.02342
+      },
+      "W007": {
+       "band": "too weak to decide",
+       "power": 0.294,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 30,
+       "matcher_trials": 102,
+       "matcher_power": 0.294,
+       "matcher_ci95": [
+        0.214,
+        0.389
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         2,
+         9,
+         0.222,
+         [
+          0.063,
+          0.547
+         ]
+        ],
+        "synthetic": [
+         31,
+         102,
+         0.304,
+         [
+          0.223,
+          0.399
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01317
+      },
+      "W016": {
+       "band": "too weak to decide",
+       "power": 0.222,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 2,
+       "matcher_trials": 9,
+       "matcher_power": 0.222,
+       "matcher_ci95": [
+        0.063,
+        0.547
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         0,
+         3,
+         0.0,
+         [
+          0.0,
+          0.562
+         ]
+        ],
+        "synthetic": [
+         2,
+         9,
+         0.222,
+         [
+          0.063,
+          0.547
+         ]
+        ]
+       },
+       "copy_band": "-",
+       "closure_rate": 0.01076
+      },
+      "W021": {
+       "band": "evidence against",
+       "power": 0.659,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 91,
+       "matcher_trials": 138,
+       "matcher_power": 0.659,
+       "matcher_ci95": [
+        0.577,
+        0.733
+       ],
+       "exact_power": 0.029,
+       "arms": {
+        "drift": [
+         91,
+         138,
+         0.659,
+         [
+          0.577,
+          0.733
+         ]
+        ],
+        "slip": [
+         122,
+         138,
+         0.884,
+         [
+          0.82,
+          0.927
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": null
+      },
+      "W023": {
+       "band": "too weak to decide",
+       "power": 0.462,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 24,
+       "matcher_trials": 52,
+       "matcher_power": 0.462,
+       "matcher_ci95": [
+        0.333,
+        0.595
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         0,
+         44,
+         0.0,
+         [
+          0.0,
+          0.08
+         ]
+        ],
+        "drift": [
+         24,
+         52,
+         0.462,
+         [
+          0.333,
+          0.595
+         ]
+        ],
+        "slip": [
+         34,
+         52,
+         0.654,
+         [
+          0.518,
+          0.768
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.03208
+      },
+      "W024": {
+       "band": "too weak to decide",
+       "power": 0.417,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 5,
+       "matcher_trials": 12,
+       "matcher_power": 0.417,
+       "matcher_ci95": [
+        0.193,
+        0.68
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         5,
+         12,
+         0.417,
+         [
+          0.193,
+          0.68
+         ]
+        ],
+        "drift": [
+         10,
+         12,
+         0.833,
+         [
+          0.552,
+          0.953
+         ]
+        ],
+        "slip": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.00816
+      },
+      "W025": {
+       "band": "evidence against",
+       "power": 0.667,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 8,
+       "matcher_trials": 12,
+       "matcher_power": 0.667,
+       "matcher_ci95": [
+        0.391,
+        0.862
+       ],
+       "exact_power": 0.0,
+       "arms": {
+        "natural": [
+         8,
+         12,
+         0.667,
+         [
+          0.391,
+          0.862
+         ]
+        ],
+        "drift": [
+         8,
+         12,
+         0.667,
+         [
+          0.391,
+          0.862
+         ]
+        ],
+        "slip": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ]
+       },
+       "copy_band": "evidence against",
+       "closure_rate": 0.00816
+      },
+      "W026": {
+       "band": "evidence against",
+       "power": 0.5,
+       "statistic": "OCR-tolerant matcher",
+       "matcher_found": 6,
+       "matcher_trials": 12,
+       "matcher_power": 0.5,
+       "matcher_ci95": [
+        0.254,
+        0.746
+       ],
+       "exact_power": 0.042,
+       "arms": {
+        "natural": [
+         6,
+         12,
+         0.5,
+         [
+          0.254,
+          0.746
+         ]
+        ],
+        "drift": [
+         9,
+         12,
+         0.75,
+         [
+          0.468,
+          0.911
+         ]
+        ],
+        "slip": [
+         11,
+         12,
+         0.917,
+         [
+          0.646,
+          0.985
+         ]
+        ]
+       },
+       "copy_band": "closed",
+       "closure_rate": 0.00643
+      }
+     },
+     "pooled": {
+      "found": 222,
+      "trials": 466,
+      "power": 0.476,
+      "ci95": [
+       0.431,
+       0.522
+      ]
+     }
+    }
+   }
+  },
+  "real_B1": {
+   "m836b": {
+    "units": 748,
+    "max": 5.757,
+    "max_where": [
+     "T017",
+     2
+    ],
+    "units_at_or_above": {
+     "a": 0,
+     "b": 0,
+     "c": 0
+    }
+   },
+   "m837": {
+    "units": 3270,
+    "max": 5.682,
+    "max_where": [
+     "W021.D_026_064",
+     0
+    ],
+    "units_at_or_above": {
+     "a": 0,
+     "b": 0,
+     "c": 0
+    }
+   }
+  }
+ },
+ "moves_at_c": {
+  "m836b": {
+   "staple": false,
+   "devotional": false,
+   "niles": false,
+   "va_law": false,
+   "travel": false,
+   "shsp": false
+  },
+  "m837": {
+   "W005": [
+    false,
+    false
+   ],
+   "W006": [
+    false,
+    false
+   ],
+   "W007": [
+    false,
+    false
+   ],
+   "W016": [
+    false,
+    false
+   ],
+   "W021": [
+    false,
+    false
+   ],
+   "W023": [
+    false,
+    false
+   ],
+   "W024": [
+    false,
+    false
+   ],
+   "W025": [
+    false,
+    false
+   ],
+   "W026": [
+    false,
+    false
+   ]
+  }
+ },
+ "moves_at_b": {
+  "m836b": {
+   "staple": false,
+   "devotional": false,
+   "niles": false,
+   "va_law": false,
+   "travel": false,
+   "shsp": false
+  },
+  "m837": {
+   "W005": [
+    false,
+    false
+   ],
+   "W006": [
+    false,
+    false
+   ],
+   "W007": [
+    false,
+    false
+   ],
+   "W016": [
+    false,
+    false
+   ],
+   "W021": [
+    false,
+    false
+   ],
+   "W023": [
+    false,
+    false
+   ],
+   "W024": [
+    false,
+    false
+   ],
+   "W025": [
+    false,
+    false
+   ],
+   "W026": [
+    false,
+    false
+   ]
+  }
+ }
+}

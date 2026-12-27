@@ -1,0 +1,86 @@
+{
+ "target": "B2",
+ "n": 763,
+ "k": 180,
+ "key_length_for_matching_k": 201,
+ "solver": {
+  "restarts": 6,
+  "iters": 3000000,
+  "lam": 1.0,
+  "beta": 0.15,
+  "t0": 0.03
+ },
+ "genuine_sims": [
+  {
+   "k": 174,
+   "acc": 0.8296199213630406,
+   "score": -4.3322445067302136,
+   "shuffled_score": -4.796361312745033,
+   "text": "foramanhissontionatinstantlieonhisiplearanceabroadandincompinhandtotoncenthemsel"
+  },
+  {
+   "k": 175,
+   "acc": 0.6671035386631717,
+   "score": -4.489378647887444,
+   "shuffled_score": -4.7732231019712685,
+   "text": "wardturnedthassedastshetereaderactiandthessispitioneonthearinttuntooovethelestew"
+  },
+  {
+   "k": 187,
+   "acc": 0.4429882044560944,
+   "score": -4.597462702856471,
+   "shuffled_score": -4.737487307459465,
+   "text": "feplicenditisseanotheprodiherofthetmeaflowersofnotmeaisethreehandredthealandsonw"
+  },
+  {
+   "k": 182,
+   "acc": 0.11009174311926606,
+   "score": -4.717764707341891,
+   "shuffled_score": -4.718000226440163,
+   "text": "githehestosttriamssetleweltthertroemattedeiativemrstthetereasteraitseessehisemom"
+  },
+  {
+   "k": 185,
+   "acc": 0.6880733944954128,
+   "score": -4.489501770806597,
+   "shuffled_score": -4.73972001706598,
+   "text": "eandtehatwarsrisethithedidnotwantsothecamedefallthandesoaddtoofthimetirealemandt"
+  },
+  {
+   "k": 183,
+   "acc": 0.7024901703800787,
+   "score": -4.405725380080569,
+   "shuffled_score": -4.7521701971058254,
+   "text": "lepeofhistholebloosilinyourveindthavenovesheunerioirowngoestialittesandihavetere"
+  },
+  {
+   "k": 171,
+   "acc": 0.6671035386631717,
+   "score": -4.501819418041153,
+   "shuffled_score": -4.794554939827246,
+   "text": "aveeatlowstheofalltatureationstthesideofatreedtottwentoorthortysheistithinthesof"
+  },
+  {
+   "k": 180,
+   "acc": 0.6081258191349934,
+   "score": -4.486825446944136,
+   "shuffled_score": -4.762813510877544,
+   "text": "ndthecoderstastsofriamenteraintthesonessinclaremeatresedandheloaidstantirdandthe"
+  }
+ ],
+ "real": {
+  "score": -4.467864161617598,
+  "quadgram": -4.058901309967041,
+  "text": "ihamedivelatedinthocounthefledfordabountoutwaresttersafortlieanestomationarmoustresteetsitofthesurfaceofthecrosedthetakeofingarticlessecontingtoanithtothesanthesblosterselaretimeninessconthreehereheththatensideresitcontiltcdaftenhundtotandfourtionsouldoorwisdandthintheighthundredandthelmefoundsoflitmitwerelitednomeithteeneineteinthelesandcalladelemeachbeenthenthontandsensitiedoneaneteenhalltedandsemenreandsoftethandthesmelundredandeightheathtofsitmeralsavebeesastainedinsttoaitanesshingetosametronsfortationandmaraeartthirteenthousandtottarltheacomeislepurethractedanironsotofitherontomersthemaketearouchsheinedhathstoneandthemersetotestensosidstenerewarecomerethattotherorasitealletonedesprintothcasastresirithofthemaritlothatnolifficerthhisthehadantindingiw"
+ },
+ "real_shuffled_scores": [
+  -4.737589528859171,
+  -4.767705828922512,
+  -4.74521053411983,
+  -4.779428356972134,
+  -4.778658189574598,
+  -4.793443679016079,
+  -4.7406675457465015,
+  -4.782821158577453
+ ]
+}

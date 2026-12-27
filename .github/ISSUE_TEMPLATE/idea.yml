@@ -1,0 +1,33 @@
+name: Idea or claimed solution
+description: Something to test, or a reading of Cipher 1 or 3 that you want checked
+title: "Idea: "
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would you test, or what do you think the page says?
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: The rule
+      description: For a solution, the key and the steps from the numbers to the text, so that anybody can repeat them, and the whole page of output.
+  - type: textarea
+    id: tried
+    attributes:
+      label: What else did you try?
+      description: How many keys, books or settings before this one? A good line is easy to find by chance if you look long enough.
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Has it been tested already?
+      options:
+        - label: I looked for it in results/hypothesis_ledger.md
+  - type: input
+    id: credit
+    attributes:
+      label: How would you like to be credited?
+      description: A name or handle, or "no credit".

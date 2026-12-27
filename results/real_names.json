@@ -1,0 +1,1908 @@
+{
+ "workstream": "M8.79",
+ "ledger_row": "H297",
+ "status": "phase 2 done: real names lower the name-list tests' power; every band holds",
+ "ciphers_scored": false,
+ "manifest": {
+  "path": "data/raw/real_names.planned_manifest.tsv",
+  "rows": 38,
+  "recommended": [
+   {
+    "id": "RN01",
+    "url": "https://archive.org/download/bedfordcountyvir00unse/bedfordcountyvir00unse_djvu.txt",
+    "bytes": 568468
+   },
+   {
+    "id": "RN02",
+    "url": "https://archive.org/download/payrollsofmiliti00virg/payrollsofmiliti00virg_djvu.txt",
+    "bytes": 868577
+   },
+   {
+    "id": "RN03",
+    "url": "https://www.us-census.org/pub/usgenweb/census/va/amherst/1810/index.txt",
+    "bytes": 31694
+   },
+   {
+    "id": "RN04",
+    "url": "https://archive.org/download/newcomprehensive00mart/newcomprehensive00mart_djvu.txt",
+    "bytes": 2566273
+   },
+   {
+    "id": "RN05",
+    "url": "https://archive.org/download/historicalsketch01lync/historicalsketch01lync_djvu.txt",
+    "bytes": 247617
+   },
+   {
+    "id": "RN06",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+    "bytes": 1244957
+   },
+   {
+    "id": "RN07",
+    "url": "https://usgenwebsites.org/vagenweb/bedford/copyrite.htm",
+    "bytes": 1213
+   }
+  ],
+  "recommended_total_bytes": 5528799,
+  "optional_total_bytes": 1599377,
+  "not_recommended": [
+   "RN09",
+   "RN10",
+   "RN11a",
+   "RN11b",
+   "RN12a",
+   "RN12b"
+  ]
+ },
+ "not_reachable_or_not_free": {
+  "bedford_1810_1820_census_full_names": "no free transcription; Ancestry/MyHeritage subscription, FamilySearch sign-in",
+  "1815_directory_of_virginia_landowners": "modern copyrighted compilation (R. G. Ward, Heritage Books)",
+  "personal_property_and_land_tax_lists": "Library of Virginia microfilm; FamilySearch images behind sign-in",
+  "usgwarchives.net": "timeouts and HTTP 502 on 2026-12-10",
+  "usgwcensus.org": "DNS failure on 2026-12-10",
+  "vagenweb.org/bedford": "parked domain; pages moved to usgenwebsites.org/vagenweb/bedford/"
+ },
+ "generator": {
+  "module": "beale/m879_names.py",
+  "selftest": "pass",
+  "reproduces_originals": "names_list and b3_like_plaintext identical for 60 seeds x 2 lengths",
+  "party_entries_per_618_letters": {
+   "mean": 19.563333333333333,
+   "min": 11,
+   "max": 29
+  },
+  "party_letters_per_entry_mean": 32.43891634009201
+ },
+ "phase2": {
+  "arms": [
+   "A0 original",
+   "A1 real vocabulary, original structures",
+   "A2 real vocabulary, pamphlet template",
+   "A2b A2 with abbreviations"
+  ],
+  "tests": [
+   "H133",
+   "H150",
+   "H153",
+   "H168",
+   "H177",
+   "H178"
+  ],
+  "alpha_familywise": 0.01,
+  "rules": {
+   "H177_H178_leave_evidence_against": "held-out fails <= 1 of 23 and P(R1<=2) >= 0.05",
+   "H133_ppc_moved": "B3 percentile inside [0.5%, 99.5%] under A1 or A2",
+   "bands": "results/acceptance_rule.md"
+  }
+ },
+ "phase2_frozen": {
+  "frozen_at_local": "2026-12-10 20:06:48 EST",
+  "frozen_at_utc": "2026-12-11 01:06:48 UTC",
+  "note": "frozen before any real cipher was scored in M8.79 phase 2",
+  "rules": {
+   "bands": "acceptance_rule.md C on control power at family-wise alpha 0.01: >= 0.8 closed, 0.5-0.8 evidence against, < 0.5 too weak to decide (a band applies only when the real cipher is not significant)",
+   "which_arm": "each rerun row (H133, H150, H168) is banded under A1 (its own structure, real names); H297 is banded under A2 (real names in the pamphlet's layout), the lower of the tests' bands deciding nothing: H297's band is reported per test",
+   "H133_power": "table_B3reuse encoder (H133's hypothesis: a list encoded with a table), LR family-wise p < 0.01, power = the lower of the shuffle and recency_local50 nulls; A1 uses the terse style (H133's 'first last county'), A2/A2b the party template; scan_B3fit and the full style reported",
+   "H133_ppc_moved": "B3's percentile is reported as moved if under A1 or A2 it falls below 99.5% for table_B3reuse or scan_B3fit (any name style), i.e. P(sim LR <= B3 at every kappa) > 0.005 over 1,000 simulated encodings",
+   "H177_H178": "leave 'evidence against' only if the real-name family (G_scan_N for H177, G_table_N for H178) fails at most 1 of the 23 held-out statistics (two-sided predictive p < 0.05) and P(R1 <= 2) >= 0.05 in the 20,000 posterior-predictive replicates; A1 and A2 both reported; A1 decides the rows, A2 the H297 reading",
+   "H168": "B3 (names LM of the arm) is significant if d_Lambda or z_lm exceeds threshold_fw01; also reported against H0's 95th percentile as in the original",
+   "H150": "M8.9 thresholds (thresholds.json, frozen 2026-12-05) unchanged; power = share of the arm's B3-shaped name-list controls (M8.24 encoder) above the threshold, per configuration; B3's score is unchanged (same solver, cipher and seeds) and is not re-run"
+  },
+  "H133": {
+   "A0": {
+    "table_B3reuse/names_full": {
+     "power_a01": {
+      "shuffle": 0.29,
+      "recency_local50": 0.31
+     },
+     "power_a05": {
+      "shuffle": 0.57,
+      "recency_local50": 0.59
+     },
+     "power_a01_min_null": 0.29,
+     "band_a01": "too weak to decide",
+     "n": 100,
+     "null_reps": 200
+    },
+    "table_B3reuse/names_terse": {
+     "power_a01": {
+      "shuffle": 0.19,
+      "recency_local50": 0.13
+     },
+     "power_a05": {
+      "shuffle": 0.37,
+      "recency_local50": 0.37
+     },
+     "power_a01_min_null": 0.13,
+     "band_a01": "too weak to decide",
+     "n": 100,
+     "null_reps": 200
+    },
+    "scan_B3fit/names_full": {
+     "power_a01": {
+      "shuffle": 0.77,
+      "recency_local50": 0.72
+     },
+     "power_a05": {
+      "shuffle": 0.88,
+      "recency_local50": 0.91
+     },
+     "power_a01_min_null": 0.72,
+     "band_a01": "evidence against",
+     "n": 100,
+     "null_reps": 200
+    },
+    "scan_B3fit/names_terse": {
+     "power_a01": {
+      "shuffle": 0.59,
+      "recency_local50": 0.66
+     },
+     "power_a05": {
+      "shuffle": 0.82,
+      "recency_local50": 0.76
+     },
+     "power_a01_min_null": 0.59,
+     "band_a01": "evidence against",
+     "n": 100,
+     "null_reps": 200
+    }
+   },
+   "A1": {
+    "table_B3reuse/names_full": {
+     "power_a01": {
+      "shuffle": 0.24,
+      "recency_local50": 0.27
+     },
+     "power_a05": {
+      "shuffle": 0.5,
+      "recency_local50": 0.51
+     },
+     "power_a01_min_null": 0.24,
+     "band_a01": "too weak to decide",
+     "n": 100,
+     "null_reps": 200
+    },
+    "table_B3reuse/names_terse": {
+     "power_a01": {
+      "shuffle": 0.11,
+      "recency_local50": 0.11
+     },
+     "power_a05": {
+      "shuffle": 0.26,
+      "recency_local50": 0.23
+     },
+     "power_a01_min_null": 0.11,
+     "band_a01": "too weak to decide",
+     "n": 100,
+     "null_reps": 200
+    },
+    "scan_B3fit/names_full": {
+     "power_a01": {
+      "shuffle": 0.67,
+      "recency_local50": 0.71
+     },
+     "power_a05": {
+      "shuffle": 0.9,
+      "recency_local50": 0.88
+     },
+     "power_a01_min_null": 0.67,
+     "band_a01": "evidence against",
+     "n": 100,
+     "null_reps": 200
+    },
+    "scan_B3fit/names_terse": {
+     "power_a01": {
+      "shuffle": 0.45,
+      "recency_local50": 0.35
+     },
+     "power_a05": {
+      "shuffle": 0.61,
+      "recency_local50": 0.6
+     },
+     "power_a01_min_null": 0.35,
+     "band_a01": "too weak to decide",
+     "n": 100,
+     "null_reps": 200
+    }
+   },
+   "A2": {
+    "table_B3reuse/party": {
+     "power_a01": {
+      "shuffle": 0.31,
+      "recency_local50": 0.34
+     },
+     "power_a05": {
+      "shuffle": 0.52,
+      "recency_local50": 0.55
+     },
+     "power_a01_min_null": 0.31,
+     "band_a01": "too weak to decide",
+     "n": 100,
+     "null_reps": 200
+    },
+    "scan_B3fit/party": {
+     "power_a01": {
+      "shuffle": 0.68,
+      "recency_local50": 0.68
+     },
+     "power_a05": {
+      "shuffle": 0.85,
+      "recency_local50": 0.86
+     },
+     "power_a01_min_null": 0.68,
+     "band_a01": "evidence against",
+     "n": 100,
+     "null_reps": 200
+    }
+   },
+   "A2b": {
+    "table_B3reuse/party": {
+     "power_a01": {
+      "shuffle": 0.33,
+      "recency_local50": 0.33
+     },
+     "power_a05": {
+      "shuffle": 0.52,
+      "recency_local50": 0.54
+     },
+     "power_a01_min_null": 0.33,
+     "band_a01": "too weak to decide",
+     "n": 100,
+     "null_reps": 200
+    },
+    "scan_B3fit/party": {
+     "power_a01": {
+      "shuffle": 0.59,
+      "recency_local50": 0.67
+     },
+     "power_a05": {
+      "shuffle": 0.86,
+      "recency_local50": 0.83
+     },
+     "power_a01_min_null": 0.59,
+     "band_a01": "evidence against",
+     "n": 100,
+     "null_reps": 200
+    }
+   }
+  },
+  "H177_H178": {
+   "A0": {
+    "F": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.10735,
+     "prior_R1_q05_q50_q95": [
+      1.0,
+      23.0,
+      192.0
+     ],
+     "prior_coverage_1_99_median": 0.4747474789619446
+    },
+    "G_scan_E": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.03258,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      14.0,
+      42.0
+     ],
+     "prior_coverage_1_99_median": 0.3737373650074005
+    },
+    "G_scan_N": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.022916666666666665,
+     "prior_R1_q05_q50_q95": [
+      4.0,
+      16.0,
+      47.0
+     ],
+     "prior_coverage_1_99_median": 0.3636363744735718
+    },
+    "G_table_E": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.04359,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      30.0,
+      96.0
+     ],
+     "prior_coverage_1_99_median": 0.6464646458625793
+    },
+    "G_table_N": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.035833333333333335,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      34.0,
+      103.0
+     ],
+     "prior_coverage_1_99_median": 0.6161616444587708
+    }
+   },
+   "A1": {
+    "F": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.10735,
+     "prior_R1_q05_q50_q95": [
+      1.0,
+      23.0,
+      192.0
+     ],
+     "prior_coverage_1_99_median": 0.4747474789619446
+    },
+    "G_scan_E": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.03258,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      14.0,
+      42.0
+     ],
+     "prior_coverage_1_99_median": 0.3737373650074005
+    },
+    "G_scan_N": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.02728,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      15.0,
+      45.0
+     ],
+     "prior_coverage_1_99_median": 0.3636363744735718
+    },
+    "G_table_E": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.04359,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      30.0,
+      96.0
+     ],
+     "prior_coverage_1_99_median": 0.6464646458625793
+    },
+    "G_table_N": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.03877666666666667,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      32.0,
+      98.0
+     ],
+     "prior_coverage_1_99_median": 0.6262626051902771
+    }
+   },
+   "A2": {
+    "F": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.10735,
+     "prior_R1_q05_q50_q95": [
+      1.0,
+      23.0,
+      192.0
+     ],
+     "prior_coverage_1_99_median": 0.4747474789619446
+    },
+    "G_scan_E": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.03258,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      14.0,
+      42.0
+     ],
+     "prior_coverage_1_99_median": 0.3737373650074005
+    },
+    "G_scan_N": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.01618,
+     "prior_R1_q05_q50_q95": [
+      4.0,
+      18.0,
+      53.0
+     ],
+     "prior_coverage_1_99_median": 0.3636363744735718
+    },
+    "G_table_E": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.04359,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      30.0,
+      96.0
+     ],
+     "prior_coverage_1_99_median": 0.6464646458625793
+    },
+    "G_table_N": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.029253333333333333,
+     "prior_R1_q05_q50_q95": [
+      4.0,
+      39.0,
+      113.0
+     ],
+     "prior_coverage_1_99_median": 0.6161616444587708
+    }
+   },
+   "A2b": {
+    "F": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.10735,
+     "prior_R1_q05_q50_q95": [
+      1.0,
+      23.0,
+      192.0
+     ],
+     "prior_coverage_1_99_median": 0.4747474789619446
+    },
+    "G_scan_E": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.03258,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      14.0,
+      42.0
+     ],
+     "prior_coverage_1_99_median": 0.3737373650074005
+    },
+    "G_scan_N": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.017033333333333334,
+     "prior_R1_q05_q50_q95": [
+      4.0,
+      18.0,
+      52.0
+     ],
+     "prior_coverage_1_99_median": 0.3636363744735718
+    },
+    "G_table_E": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.04359,
+     "prior_R1_q05_q50_q95": [
+      3.0,
+      30.0,
+      96.0
+     ],
+     "prior_coverage_1_99_median": 0.6464646458625793
+    },
+    "G_table_N": {
+     "N": 300000,
+     "prior_P_R1_le_2": 0.03028,
+     "prior_R1_q05_q50_q95": [
+      4.0,
+      38.0,
+      112.0
+     ],
+     "prior_coverage_1_99_median": 0.6161616444587708
+    }
+   }
+  },
+  "H168": {
+   "A0": {
+    "d_Lambda": {
+     "H0_q95": -22.604245500000005,
+     "power_at_H0_q95": 0.5,
+     "threshold_fw01": -9.55247314914654,
+     "power_fw01": 0.4166666666666667,
+     "AUC": 0.7291666666666666,
+     "n_H1": 12,
+     "n_H0": 12,
+     "band_a01": "too weak to decide"
+    },
+    "z_lm": {
+     "H0_q95": 1.5965362999999997,
+     "power_at_H0_q95": 0.4166666666666667,
+     "threshold_fw01": 3.2951973650120876,
+     "power_fw01": 0.25,
+     "AUC": 0.7222222222222222,
+     "n_H1": 12,
+     "n_H0": 12,
+     "band_a01": "too weak to decide"
+    },
+    "rule": "threshold_fw01 = max(H0 mean + z sd, H0 max), z = 2.576 (alpha 0.01 over the 2 statistics d_Lambda and z_lm, Gaussian fit to H0); power = share of H1 above"
+   },
+   "A1": {
+    "d_Lambda": {
+     "H0_q95": -16.54102620000001,
+     "power_at_H0_q95": 0.5,
+     "threshold_fw01": 7.683750878883714,
+     "power_fw01": 0.20833333333333334,
+     "AUC": 0.8524305555555556,
+     "n_H1": 24,
+     "n_H0": 24,
+     "band_a01": "too weak to decide"
+    },
+    "z_lm": {
+     "H0_q95": 0.9259987999999993,
+     "power_at_H0_q95": 0.4166666666666667,
+     "threshold_fw01": 9.8967997205318,
+     "power_fw01": 0.08333333333333333,
+     "AUC": 0.7881944444444444,
+     "n_H1": 24,
+     "n_H0": 24,
+     "band_a01": "too weak to decide"
+    },
+    "rule": "threshold_fw01 = max(H0 mean + z sd, H0 max), z = 2.576 (alpha 0.01 over the 2 statistics d_Lambda and z_lm, Gaussian fit to H0); power = share of H1 above"
+   },
+   "A2": {
+    "d_Lambda": {
+     "H0_q95": -9.180523500000007,
+     "power_at_H0_q95": 0.5416666666666666,
+     "threshold_fw01": 10.592910463704477,
+     "power_fw01": 0.4166666666666667,
+     "AUC": 0.8732638888888888,
+     "n_H1": 24,
+     "n_H0": 24,
+     "band_a01": "too weak to decide"
+    },
+    "z_lm": {
+     "H0_q95": 5.64659069999999,
+     "power_at_H0_q95": 0.16666666666666666,
+     "threshold_fw01": 8.082314,
+     "power_fw01": 0.125,
+     "AUC": 0.7934027777777778,
+     "n_H1": 24,
+     "n_H0": 24,
+     "band_a01": "too weak to decide"
+    },
+    "rule": "threshold_fw01 = max(H0 mean + z sd, H0 max), z = 2.576 (alpha 0.01 over the 2 statistics d_Lambda and z_lm, Gaussian fit to H0); power = share of H1 above"
+   }
+  },
+  "H150": {
+   "A1": {
+    "base|B1P2": {
+     "n": 8,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.3244156195108769
+     ],
+     "acc_mean": 0.11345541401273886,
+     "acc_max": 0.15286624203821655,
+     "S_max": -1.514545454545455,
+     "threshold": -1.41110284660861,
+     "kind": "names",
+     "band_a01": "too weak to decide"
+    },
+    "base|B3": {
+     "n": 10,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.2775401687666166
+     ],
+     "acc_mean": 0.18171521035598706,
+     "acc_max": 0.3220064724919094,
+     "S_max": -2.065490196078432,
+     "threshold": -1.9736100437192374,
+     "kind": "names",
+     "band_a01": "too weak to decide"
+    },
+    "cribs|B3": {
+     "n": 10,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.2775401687666166
+     ],
+     "acc_mean": 0.1296116504854369,
+     "acc_max": 0.21197411003236247,
+     "S_max": -2.050457516339871,
+     "threshold": -1.978762679535585,
+     "kind": "names_cribs",
+     "band_a01": "too weak to decide"
+    },
+    "gaz|B3": {
+     "n": 10,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.2775401687666166
+     ],
+     "acc_mean": 0.15242718446601938,
+     "acc_max": 0.28640776699029125,
+     "S_max": -2.0610457516339866,
+     "threshold": -1.9696655652905632,
+     "kind": "names",
+     "band_a01": "too weak to decide"
+    }
+   },
+   "A2": {
+    "base|B1P2": {
+     "n": 8,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.3244156195108769
+     ],
+     "acc_mean": 0.06926751592356689,
+     "acc_max": 0.12420382165605096,
+     "S_max": -1.461558441558441,
+     "threshold": -1.41110284660861,
+     "kind": "names",
+     "band_a01": "too weak to decide"
+    },
+    "base|B3": {
+     "n": 10,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.2775401687666166
+     ],
+     "acc_mean": 0.13980582524271845,
+     "acc_max": 0.2588996763754045,
+     "S_max": -2.0641830065359463,
+     "threshold": -1.9736100437192374,
+     "kind": "names",
+     "band_a01": "too weak to decide"
+    },
+    "cribs|B3": {
+     "n": 10,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.2775401687666166
+     ],
+     "acc_mean": 0.1296116504854369,
+     "acc_max": 0.21197411003236247,
+     "S_max": -2.050457516339871,
+     "threshold": -1.978762679535585,
+     "kind": "names_cribs",
+     "band_a01": "too weak to decide"
+    },
+    "gaz|B3": {
+     "n": 10,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.2775401687666166
+     ],
+     "acc_mean": 0.14692556634304205,
+     "acc_max": 0.26375404530744334,
+     "S_max": -2.047843137254899,
+     "threshold": -1.9696655652905632,
+     "kind": "names",
+     "band_a01": "too weak to decide"
+    }
+   }
+  },
+  "H153": {
+   "threshold": {
+    "threshold": -2.1793076978476176,
+    "z_star": 2.576,
+    "nulls": {
+     "shuf": {
+      "n": 30,
+      "mean": -2.3592455003599713,
+      "sd": 0.02833273599710698,
+      "max": -2.3088552915766747,
+      "mean_plus_zstar_sd": -2.286260372431424
+     },
+     "fab": {
+      "n": 30,
+      "mean": -2.35544996400288,
+      "sd": 0.06837820891120427,
+      "max": -2.2120086393088583,
+      "mean_plus_zstar_sd": -2.1793076978476176
+     }
+    }
+   },
+   "power": {
+    "A1": {
+     "n": 10,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.2775401687666166
+     ],
+     "acc_mean": 0.1721030042918455,
+     "acc_max": 0.4281115879828326,
+     "S_max": -2.2473434125269973,
+     "band_a01": "too weak to decide"
+    },
+    "A2": {
+     "n": 10,
+     "n_above": 0,
+     "power": 0.0,
+     "wilson95": [
+      0.0,
+      0.2775401687666166
+     ],
+     "acc_mean": 0.12446351931330471,
+     "acc_max": 0.27253218884120173,
+     "S_max": -2.2168466522678205,
+     "band_a01": "too weak to decide"
+    }
+   },
+   "rule": "pair B1[206:]+B3 (and B1[207:]+B3) solved by the frozen M8.9 solver (base); significant if S > threshold (alpha 0.01 over the 2 variants)"
+  }
+ },
+ "phase2_vocab_build": {
+  "records": {
+   "bond_one_line_bonds": 196,
+   "bond_person_records": 7267,
+   "bond_by_kind": {
+    "groom": 2281,
+    "bride": 2857,
+    "surety": 2129
+   },
+   "militia_men": 15484,
+   "amherst_heads": 922
+  },
+  "distinct_before_rule": {
+   "surnames": 5977,
+   "given_m": 2152,
+   "given_f": 875
+  },
+  "kept": {
+   "surnames": 847,
+   "given_m": 309,
+   "given_f": 196,
+   "counties": 104,
+   "towns": 113,
+   "places": 34
+  },
+  "share_of_name_tokens_dropped": {
+   "surnames": 0.46466438558695555,
+   "given_m": 0.15433537236624917,
+   "given_f": 0.33216660833041656
+  },
+  "counties_not_found_in_RN04": [
+   "king and queen",
+   "spotsylvania"
+  ],
+  "places_rule": "matched in RN04/RN05",
+  "top": {
+   "surnames": [
+    [
+     "smith",
+     0.0136
+    ],
+    [
+     "jones",
+     0.0132
+    ],
+    [
+     "taylor",
+     0.0125
+    ],
+    [
+     "johnson",
+     0.0105
+    ],
+    [
+     "mitchell",
+     0.0104
+    ],
+    [
+     "brown",
+     0.0097
+    ],
+    [
+     "white",
+     0.0093
+    ],
+    [
+     "davis",
+     0.009
+    ],
+    [
+     "leftwich",
+     0.0089
+    ],
+    [
+     "thomas",
+     0.0085
+    ],
+    [
+     "martin",
+     0.0083
+    ],
+    [
+     "wright",
+     0.0079
+    ],
+    [
+     "turner",
+     0.0078
+    ],
+    [
+     "williams",
+     0.0077
+    ],
+    [
+     "wilson",
+     0.0072
+    ],
+    [
+     "anderson",
+     0.0071
+    ],
+    [
+     "carter",
+     0.0069
+    ],
+    [
+     "coleman",
+     0.0069
+    ],
+    [
+     "tinsley",
+     0.0068
+    ],
+    [
+     "rucker",
+     0.006
+    ],
+    [
+     "hall",
+     0.0059
+    ],
+    [
+     "harris",
+     0.0058
+    ],
+    [
+     "saunders",
+     0.0055
+    ],
+    [
+     "wood",
+     0.0053
+    ],
+    [
+     "powell",
+     0.005
+    ]
+   ],
+   "given_m": [
+    [
+     "john",
+     0.1669
+    ],
+    [
+     "william",
+     0.1052
+    ],
+    [
+     "james",
+     0.0689
+    ],
+    [
+     "thomas",
+     0.067
+    ],
+    [
+     "george",
+     0.0319
+    ],
+    [
+     "henry",
+     0.03
+    ],
+    [
+     "joseph",
+     0.0258
+    ],
+    [
+     "robert",
+     0.0246
+    ],
+    [
+     "charles",
+     0.0242
+    ],
+    [
+     "samuel",
+     0.0223
+    ],
+    [
+     "richard",
+     0.0221
+    ],
+    [
+     "david",
+     0.0199
+    ],
+    [
+     "benjamin",
+     0.0165
+    ],
+    [
+     "daniel",
+     0.0159
+    ],
+    [
+     "jesse",
+     0.013
+    ],
+    [
+     "jacob",
+     0.0126
+    ],
+    [
+     "edward",
+     0.0088
+    ],
+    [
+     "peter",
+     0.0087
+    ],
+    [
+     "francis",
+     0.0071
+    ],
+    [
+     "joel",
+     0.0069
+    ],
+    [
+     "stephen",
+     0.0069
+    ],
+    [
+     "lewis",
+     0.0067
+    ],
+    [
+     "alexander",
+     0.006
+    ],
+    [
+     "jeremiah",
+     0.0059
+    ],
+    [
+     "isaac",
+     0.0059
+    ]
+   ],
+   "given_f": [
+    [
+     "mary",
+     0.0791
+    ],
+    [
+     "nancy",
+     0.0702
+    ],
+    [
+     "polly",
+     0.0666
+    ],
+    [
+     "elizabeth",
+     0.0519
+    ],
+    [
+     "sarah",
+     0.0498
+    ],
+    [
+     "sally",
+     0.0372
+    ],
+    [
+     "martha",
+     0.0367
+    ],
+    [
+     "frances",
+     0.0294
+    ],
+    [
+     "lucy",
+     0.0241
+    ],
+    [
+     "jane",
+     0.0194
+    ],
+    [
+     "ann",
+     0.0142
+    ],
+    [
+     "lucinda",
+     0.0142
+    ],
+    [
+     "betsy",
+     0.0136
+    ],
+    [
+     "cathrine",
+     0.0131
+    ],
+    [
+     "susanna",
+     0.0126
+    ],
+    [
+     "margaret",
+     0.0115
+    ],
+    [
+     "susan",
+     0.0115
+    ],
+    [
+     "catherine",
+     0.0094
+    ],
+    [
+     "patsy",
+     0.0094
+    ],
+    [
+     "charlotte",
+     0.0089
+    ],
+    [
+     "judith",
+     0.0089
+    ],
+    [
+     "emily",
+     0.0084
+    ],
+    [
+     "rhoda",
+     0.0084
+    ],
+    [
+     "mildred",
+     0.0079
+    ],
+    [
+     "rebecca",
+     0.0079
+    ]
+   ],
+   "towns": [
+    [
+     "staunton",
+     0.032
+    ],
+    [
+     "lynchburg",
+     0.0311
+    ],
+    [
+     "winchester",
+     0.0287
+    ],
+    [
+     "petersburg",
+     0.0258
+    ],
+    [
+     "fredericksburg",
+     0.0245
+    ],
+    [
+     "alexandria",
+     0.021
+    ],
+    [
+     "charlottesville",
+     0.0189
+    ],
+    [
+     "danville",
+     0.0167
+    ],
+    [
+     "hampton",
+     0.0161
+    ],
+    [
+     "williamsburg",
+     0.0161
+    ],
+    [
+     "warm springs",
+     0.015
+    ],
+    [
+     "georgetown",
+     0.0147
+    ],
+    [
+     "clarksville",
+     0.014
+    ],
+    [
+     "clarksburg",
+     0.0137
+    ],
+    [
+     "lexington",
+     0.0137
+    ],
+    [
+     "new london",
+     0.0137
+    ],
+    [
+     "liberty",
+     0.0127
+    ],
+    [
+     "leesburg",
+     0.012
+    ],
+    [
+     "morgantown",
+     0.012
+    ],
+    [
+     "accomac",
+     0.0116
+    ],
+    [
+     "beverly",
+     0.0116
+    ],
+    [
+     "lebanon",
+     0.0116
+    ],
+    [
+     "portsmouth",
+     0.0116
+    ],
+    [
+     "warrenton",
+     0.0116
+    ],
+    [
+     "fincastle",
+     0.0112
+    ]
+   ],
+   "places": [
+    [
+     "sandy creek",
+     0.0602
+    ],
+    [
+     "stony creek",
+     0.0602
+    ],
+    [
+     "big spring",
+     0.0482
+    ],
+    [
+     "mill creek",
+     0.0482
+    ],
+    [
+     "falling creek",
+     0.0361
+    ],
+    [
+     "hunting creek",
+     0.0361
+    ],
+    [
+     "island creek",
+     0.0361
+    ],
+    [
+     "long branch",
+     0.0361
+    ],
+    [
+     "terrapin mountain",
+     0.0361
+    ],
+    [
+     "battery creek",
+     0.0241
+    ],
+    [
+     "body camp creek",
+     0.0241
+    ],
+    [
+     "bold branch",
+     0.0241
+    ],
+    [
+     "camp creek",
+     0.0241
+    ],
+    [
+     "clover creek",
+     0.0241
+    ],
+    [
+     "cove creek",
+     0.0241
+    ],
+    [
+     "crab orchard creek",
+     0.0241
+    ],
+    [
+     "craddock creek",
+     0.0241
+    ],
+    [
+     "elk creek",
+     0.0241
+    ],
+    [
+     "fleming mountain",
+     0.0241
+    ],
+    [
+     "foster knob",
+     0.0241
+    ],
+    [
+     "green mountain",
+     0.0241
+    ],
+    [
+     "greens knob",
+     0.0241
+    ],
+    [
+     "hales creek",
+     0.0241
+    ],
+    [
+     "headforemost mountain",
+     0.0241
+    ],
+    [
+     "jackson mountain",
+     0.0241
+    ]
+   ]
+  }
+ },
+ "phase2_results": {
+  "freeze_commit": "ca82b885ab35e1c92a4b817b5e7662c81e61aaee",
+  "freeze_commit_time": "2026-12-10 20:07:21 -0500",
+  "first_real_score": "2026-12-10 20:07:26 -0500",
+  "H133_posterior_predictive_P_sim_le_B3_all_kappa": {
+   "A0|table_B3reuse__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.013,
+     0.008,
+     0.012,
+     0.018
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.004,
+    "percentile_of_B3": 99.6
+   },
+   "A0|table_B3reuse__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.039,
+     0.025,
+     0.032,
+     0.044
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.011,
+    "percentile_of_B3": 98.9
+   },
+   "A0|table_avoid10__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.0,
+     0.0,
+     0.001,
+     0.0
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.0,
+    "percentile_of_B3": 100.0
+   },
+   "A0|table_avoid10__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.01,
+     0.008,
+     0.011,
+     0.016
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.006,
+    "percentile_of_B3": 99.4
+   },
+   "A0|table_rot50_avoid10__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.001,
+     0.0,
+     0.001,
+     0.003
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.0,
+    "percentile_of_B3": 100.0
+   },
+   "A0|table_rot50_avoid10__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.001,
+     0.001,
+     0.004,
+     0.005
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.0,
+    "percentile_of_B3": 100.0
+   },
+   "A0|table_rot80_avoid10__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.0,
+     0.0,
+     0.0,
+     0.001
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.0,
+    "percentile_of_B3": 100.0
+   },
+   "A0|table_rot80_avoid10__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.0,
+     0.0,
+     0.004,
+     0.003
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.0,
+    "percentile_of_B3": 100.0
+   },
+   "A0|scan_B3fit__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.016,
+     0.013,
+     0.008,
+     0.005
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.002,
+    "percentile_of_B3": 99.8
+   },
+   "A0|scan_B3fit__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.027,
+     0.027,
+     0.028,
+     0.027
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.014,
+    "percentile_of_B3": 98.6
+   },
+   "A1|table_B3reuse__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.012,
+     0.008,
+     0.02,
+     0.027
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.003,
+    "percentile_of_B3": 99.7
+   },
+   "A1|table_B3reuse__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.095,
+     0.08,
+     0.091,
+     0.116
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.044,
+    "percentile_of_B3": 95.6
+   },
+   "A1|table_avoid10__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.008,
+     0.008,
+     0.011,
+     0.009
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.005,
+    "percentile_of_B3": 99.5
+   },
+   "A1|table_avoid10__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.038,
+     0.03,
+     0.056,
+     0.065
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.007,
+    "percentile_of_B3": 99.3
+   },
+   "A1|table_rot50_avoid10__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.0,
+     0.0,
+     0.001,
+     0.001
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.0,
+    "percentile_of_B3": 100.0
+   },
+   "A1|table_rot50_avoid10__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.017,
+     0.02,
+     0.027,
+     0.038
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.005,
+    "percentile_of_B3": 99.5
+   },
+   "A1|table_rot80_avoid10__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.001,
+     0.001,
+     0.002,
+     0.002
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.001,
+    "percentile_of_B3": 99.9
+   },
+   "A1|table_rot80_avoid10__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.002,
+     0.003,
+     0.007,
+     0.015
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.001,
+    "percentile_of_B3": 99.9
+   },
+   "A1|scan_B3fit__names_full": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.02,
+     0.013,
+     0.011,
+     0.009
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.008,
+    "percentile_of_B3": 99.2
+   },
+   "A1|scan_B3fit__names_terse": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.066,
+     0.053,
+     0.036,
+     0.032
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.021,
+    "percentile_of_B3": 97.89999999999999
+   },
+   "A2|table_B3reuse__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.018,
+     0.017,
+     0.018,
+     0.032
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.009,
+    "percentile_of_B3": 99.1
+   },
+   "A2|table_avoid10__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.003,
+     0.005,
+     0.01,
+     0.011
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.003,
+    "percentile_of_B3": 99.7
+   },
+   "A2|table_rot50_avoid10__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.005,
+     0.004,
+     0.002,
+     0.005
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.001,
+    "percentile_of_B3": 99.9
+   },
+   "A2|table_rot80_avoid10__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.0,
+     0.0,
+     0.001,
+     0.003
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.0,
+    "percentile_of_B3": 100.0
+   },
+   "A2|scan_B3fit__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.012,
+     0.01,
+     0.009,
+     0.01
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.003,
+    "percentile_of_B3": 99.7
+   },
+   "A2b|table_B3reuse__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.025,
+     0.018,
+     0.023,
+     0.029
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.008,
+    "percentile_of_B3": 99.2
+   },
+   "A2b|table_avoid10__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.006,
+     0.004,
+     0.005,
+     0.007
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.002,
+    "percentile_of_B3": 99.8
+   },
+   "A2b|table_rot50_avoid10__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.004,
+     0.001,
+     0.003,
+     0.01
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.001,
+    "percentile_of_B3": 99.9
+   },
+   "A2b|table_rot80_avoid10__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.0,
+     0.0,
+     0.002,
+     0.003
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.0,
+    "percentile_of_B3": 100.0
+   },
+   "A2b|scan_B3fit__party": {
+    "n": 1000,
+    "P_sim_lr_le_B3": [
+     0.024,
+     0.014,
+     0.01,
+     0.007
+    ],
+    "P_sim_lr_le_B3_all_kappas": 0.003,
+    "percentile_of_B3": 99.7
+   }
+  },
+  "H133_B3_lr": [
+   4.967166309804245,
+   6.245326228383583,
+   7.396054518190706,
+   8.00891482064494
+  ],
+  "H133_moved_by_frozen_rule": true,
+  "H177_H178": {
+   "A1": {
+    "F": {
+     "heldout_fails": 2,
+     "n_heldout": 23,
+     "p_sum_z2": 0.001,
+     "P_R1_le_2": 0.08,
+     "R1_q01_q05_q50": [
+      1.0,
+      2.0,
+      6.0
+     ],
+     "prior_P_R1_le_2": 0.10735
+    },
+    "G_scan_N": {
+     "heldout_fails": 5,
+     "n_heldout": 23,
+     "p_sum_z2": 0.0025,
+     "P_R1_le_2": 0.0,
+     "R1_q01_q05_q50": [
+      13.0,
+      18.0,
+      34.0
+     ],
+     "prior_P_R1_le_2": 0.02728
+    },
+    "G_table_N": {
+     "heldout_fails": 7,
+     "n_heldout": 23,
+     "p_sum_z2": 0.0005,
+     "P_R1_le_2": 0.0,
+     "R1_q01_q05_q50": [
+      12.0,
+      16.0,
+      30.0
+     ],
+     "prior_P_R1_le_2": 0.03877666666666667
+    }
+   },
+   "A2": {
+    "F": {
+     "heldout_fails": 1,
+     "n_heldout": 23,
+     "p_sum_z2": 0.0065,
+     "P_R1_le_2": 0.0795,
+     "R1_q01_q05_q50": [
+      1.0,
+      2.0,
+      6.0
+     ],
+     "prior_P_R1_le_2": 0.10735
+    },
+    "G_scan_N": {
+     "heldout_fails": 5,
+     "n_heldout": 23,
+     "p_sum_z2": 0.001,
+     "P_R1_le_2": 0.0,
+     "R1_q01_q05_q50": [
+      17.0,
+      23.0,
+      40.0
+     ],
+     "prior_P_R1_le_2": 0.01618
+    },
+    "G_table_N": {
+     "heldout_fails": 7,
+     "n_heldout": 23,
+     "p_sum_z2": 0.001,
+     "P_R1_le_2": 0.0,
+     "R1_q01_q05_q50": [
+      16.0,
+      21.0,
+      37.0
+     ],
+     "prior_P_R1_le_2": 0.029253333333333333
+    }
+   },
+   "A2b": {
+    "F": {
+     "heldout_fails": 1,
+     "n_heldout": 23,
+     "p_sum_z2": 0.012,
+     "P_R1_le_2": 0.08345,
+     "R1_q01_q05_q50": [
+      1.0,
+      2.0,
+      6.0
+     ],
+     "prior_P_R1_le_2": 0.10735
+    },
+    "G_scan_N": {
+     "heldout_fails": 5,
+     "n_heldout": 23,
+     "p_sum_z2": 0.0015,
+     "P_R1_le_2": 0.0,
+     "R1_q01_q05_q50": [
+      16.0,
+      22.0,
+      41.0
+     ],
+     "prior_P_R1_le_2": 0.017033333333333334
+    },
+    "G_table_N": {
+     "heldout_fails": 7,
+     "n_heldout": 23,
+     "p_sum_z2": 0.0015,
+     "P_R1_le_2": 0.0,
+     "R1_q01_q05_q50": [
+      14.0,
+      19.0,
+      35.0
+     ],
+     "prior_P_R1_le_2": 0.03028
+    }
+   }
+  },
+  "H168": {
+   "A1": {
+    "score": -3756.780858,
+    "lm_mean": -2.29932,
+    "restart_agreement": 0.075512,
+    "emission_fit": {
+     "loglik": -3517.241916,
+     "P_forward_skip": 0.395849,
+     "P_back": 0.069765,
+     "P_restart": 0.534387,
+     "P_skip_le2": 0.035743
+    },
+    "score_uni": -4017.794519,
+    "Lambda": 261.013661,
+    "shuf_lm_mean": [
+     -2.321213,
+     -2.303145,
+     -2.288108,
+     -2.308727,
+     -2.328409,
+     -2.322016,
+     -2.274456,
+     -2.286883,
+     -2.304995,
+     -2.313269
+    ],
+    "shuf_Lambda": [
+     281.276165,
+     280.733481,
+     269.98803,
+     287.484555,
+     287.920593,
+     271.394734,
+     303.899838,
+     295.523786,
+     291.14483,
+     274.530656
+    ],
+    "z_lm": 0.333002,
+    "z_Lambda": -2.145049,
+    "d_Lambda": -23.376005,
+    "d_lm": 0.005802,
+    "vs_frozen": {
+     "d_Lambda": {
+      "value": -23.376005,
+      "threshold_fw01": 7.683751,
+      "H0_q95": -16.541026,
+      "above_fw01": false,
+      "above_q95": false
+     },
+     "z_lm": {
+      "value": 0.333002,
+      "threshold_fw01": 9.8968,
+      "H0_q95": 0.925999,
+      "above_fw01": false,
+      "above_q95": false
+     }
+    }
+   },
+   "A2": {
+    "score": -3766.499957,
+    "lm_mean": -2.293309,
+    "restart_agreement": 0.085761,
+    "emission_fit": {
+     "loglik": -3517.241916,
+     "P_forward_skip": 0.395849,
+     "P_back": 0.069765,
+     "P_restart": 0.534387,
+     "P_skip_le2": 0.035743
+    },
+    "score_uni": -4017.794519,
+    "Lambda": 251.294562,
+    "shuf_lm_mean": [
+     -2.304286,
+     -2.272559,
+     -2.287166,
+     -2.301375,
+     -2.314663,
+     -2.27153,
+     -2.338724,
+     -2.290511,
+     -2.327803,
+     -2.330747
+    ],
+    "shuf_Lambda": [
+     292.722789,
+     306.816211,
+     277.550096,
+     292.706751,
+     270.713697,
+     300.840812,
+     272.79833,
+     295.918677,
+     285.27014,
+     277.807306
+    ],
+    "z_lm": 0.445704,
+    "z_Lambda": -2.917497,
+    "d_Lambda": -36.019919,
+    "d_lm": 0.010627,
+    "vs_frozen": {
+     "d_Lambda": {
+      "value": -36.019919,
+      "threshold_fw01": 10.59291,
+      "H0_q95": -9.180524,
+      "above_fw01": false,
+      "above_q95": false
+     },
+     "z_lm": {
+      "value": 0.445704,
+      "threshold_fw01": 8.082314,
+      "H0_q95": 5.646591,
+      "above_fw01": false,
+      "above_q95": false
+     }
+    }
+   }
+  },
+  "H153_target": {
+   "h153_target_B1_206_B3_0": {
+    "S": -2.4069978401727847,
+    "threshold": -2.1793076978476176,
+    "above": false
+   },
+   "h153_target_B1_206_B3_1": {
+    "S": -2.4012958963282913,
+    "threshold": -2.1793076978476176,
+    "above": false
+   },
+   "h153_target_B1_207_B3_0": {
+    "S": -2.4025945945945946,
+    "threshold": -2.1793076978476176,
+    "above": false
+   },
+   "h153_target_B1_207_B3_1": {
+    "S": -2.3818378378378386,
+    "threshold": -2.1793076978476176,
+    "above": false
+   }
+  },
+  "bands": {
+   "H133": "too weak to decide",
+   "H150": "too weak to decide",
+   "H153": "too weak to decide",
+   "H168": "too weak to decide",
+   "H177": "evidence against",
+   "H178": "evidence against",
+   "H297": "too weak to decide (key-free tests); evidence against a genuine scan or table encoding of a real-name list (fabrication model)"
+  },
+  "left_out": [
+   "A2b for H150, H153, H168 (compute)"
+  ]
+ }
+}

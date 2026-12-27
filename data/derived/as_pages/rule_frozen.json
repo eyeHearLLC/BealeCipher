@@ -1,0 +1,11 @@
+{
+ "rule": {
+  "min_col_words": 15,
+  "narrow": 1.6,
+  "col_gap": 0.5,
+  "full_cut": 0.6,
+  "top_cap": 150
+ },
+ "rule_sha256": "69cfb72d986446e473a64f488d2b0dec2b58851845d06e78757299335f995950",
+ "frozen_at": "2026-12-10 13:11:43 -0500"
+}

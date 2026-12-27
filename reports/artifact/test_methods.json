@@ -1,0 +1,2313 @@
+{
+ "registry": {
+  "book-cipher": {
+   "n": "Book cipher",
+   "kind": "cipher",
+   "d": "Each number points to a word in an agreed text and stands for that word's first letter. Cipher 2 is one, keyed to the Declaration.",
+   "basis": "No single inventor established. research_notes/…/book_and_running_key_ciphers.md; results/M1_report.md",
+   "by": "No single originator"
+  },
+  "homophonic-substitution": {
+   "n": "Homophonic substitution",
+   "kind": "cipher",
+   "d": "A cipher in which each letter has several numbers that can stand for it, which hides how common the letter is. Every book cipher is one.",
+   "basis": "No single inventor established; in use in Europe from the 15th century. research_notes/…/solved_numeric_homophonic_ciphers.md",
+   "by": "No single inventor; in use in Europe from the 15th century"
+  },
+  "simple-substitution": {
+   "n": "Simple substitution",
+   "kind": "cipher",
+   "d": "Each letter is swapped for another, the same way throughout, as in a newspaper cryptogram.",
+   "basis": "Ancient; no inventor. results/M5_report.md §1 names the layer",
+   "by": "No single originator"
+  },
+  "caesar-affine": {
+   "n": "Caesar and affine shifts",
+   "by": "Named for Julius Caesar",
+   "y": "1st century BC",
+   "kind": "cipher",
+   "d": "Every letter is moved a fixed number of places along the alphabet, or moved by a fixed multiply-and-add rule.",
+   "basis": "standard reference: Suetonius; Kahn, The Codebreakers. The affine form has no named inventor. results/M5_report.md §1"
+  },
+  "vigenere": {
+   "n": "Vigenère and Beaufort ciphers",
+   "by": "Giovan Battista Bellaso; later misnamed for Blaise de Vigenère",
+   "y": "1553",
+   "kind": "cipher",
+   "d": "A keyword sets a different alphabet shift for each letter in turn. Beaufort is a mirror-image variant named for Francis Beaufort.",
+   "basis": "standard reference: Kahn, The Codebreakers (Bellaso 1553; Vigenère's own 1586 cipher was an autokey). Web check: Beaufort's form is also credited to Giovanni Sestri, 1710. results/M5_report.md §1"
+  },
+  "autokey": {
+   "n": "Autokey cipher",
+   "by": "Blaise de Vigenère; an earlier, flawed form is Girolamo Cardano's",
+   "y": "1586; Cardano about 1550",
+   "kind": "cipher",
+   "d": "A Vigenère-style cipher whose key, after a short starter, is the message itself or the cipher text already written.",
+   "basis": "standard reference: Kahn, The Codebreakers. Layer named in results/closures_m816.md H031"
+  },
+  "transposition": {
+   "n": "Transposition",
+   "kind": "cipher",
+   "d": "The message's letters or numbers are kept but rearranged: written into a grid and read off by columns, zigzag rails or another route.",
+   "basis": "Ancient family; no single inventor. results/M5_report.md §1; results/closures_m816.md H031, H126; results/transposition_test.md",
+   "by": "No single originator"
+  },
+  "running-key": {
+   "n": "Running-key cipher",
+   "kind": "cipher",
+   "d": "A Vigenère-style cipher whose key is a long passage of ordinary text, so it never repeats.",
+   "basis": "No inventor established. results/doi_closure.md Part 2 (H233)",
+   "by": "No single originator"
+  },
+  "bacon-biliteral": {
+   "n": "Bacon's biliteral cipher",
+   "by": "Francis Bacon",
+   "y": "1605",
+   "kind": "cipher",
+   "d": "Each letter is spelled as five yes-or-no marks, which can be hidden in any two-way feature of a cover text, such as odd and even numbers.",
+   "basis": "standard reference: Bacon, The Advancement of Learning (1605), expanded 1623. Tested as family F3 in results/doi_closure.md"
+  },
+  "nulls": {
+   "n": "Nulls and skips",
+   "kind": "cipher",
+   "d": "Some numbers mean nothing: every n-th one, the first or last few, or any number past the end of the key. Jefferson used the last rule.",
+   "credit": "Ralph E. Weber (Masked Dispatches)",
+   "basis": "credits.json (Weber); research_notes/…/cipher_systems_taxonomy.md (Jefferson); results/doi_closure.md F1, F2, F4; results/closures_m816.md H063",
+   "by": "No single originator"
+  },
+  "additive-numbers": {
+   "n": "Added numbers",
+   "kind": "cipher",
+   "d": "A fixed, repeating or steadily growing number is added to each cipher number before it is written down. John Jay used fixed additions in 1780–81.",
+   "credit": "Ralph E. Weber (Masked Dispatches)",
+   "basis": "credits.json (Weber); cipher_systems_taxonomy.md (Jay, Burr); ledger H028, H029; results/doi_closure.md F5, F6",
+   "by": "No single originator"
+  },
+  "page-line-coordinates": {
+   "n": "Page, line and word coordinates",
+   "kind": "cipher",
+   "d": "A number, or part of one, gives a page or line and the rest gives a place on it. Benedict Arnold and John André wrote page.line.word in 1779–80.",
+   "basis": "research_notes/…/book_and_running_key_ciphers.md (Arnold); ledger H030, H139; results/doi_closure.md F7; results/reading_rules.md (c)",
+   "by": "No single originator"
+  },
+  "relative-addressing": {
+   "n": "Counting on from the last word",
+   "kind": "cipher",
+   "d": "Each number says how far to move from the last word used, not where the word sits in the key.",
+   "basis": "Hypothesized system, no historical inventor claimed. results/doi_closure.md Part 2 (H232)",
+   "by": "A possibility tested here; no historical source"
+  },
+  "cross-keying": {
+   "n": "Papers keying each other",
+   "kind": "cipher",
+   "d": "One paper's numbers are added to another's, or point into another's list, before the letter is looked up.",
+   "basis": "Hypothesized system, no historical inventor claimed. results/doi_closure.md Part 2 (H234)",
+   "by": "A possibility tested here; no historical source"
+  },
+  "polybius-square": {
+   "n": "Polybius square",
+   "by": "Polybius",
+   "y": "2nd century BC",
+   "kind": "cipher",
+   "d": "The alphabet sits in a 5 by 5 or 6 by 6 grid and each letter is written as its row and column.",
+   "basis": "standard reference: Polybius, Histories, book 10. Grid rules in results/M7_report.md §17 and results/number_maps.md"
+  },
+  "one-part-code": {
+   "n": "Alphabetical key (dictionary or one-part code)",
+   "kind": "cipher",
+   "d": "The key is an alphabetical list, so each letter owns one band of numbers. Arnold and the Culper Ring used dictionaries this way.",
+   "basis": "No single inventor. results/M7_report.md §23; research_notes/…/cryptanalytic_methods_checklist.md Q2",
+   "by": "No single originator"
+  },
+  "codebook-nomenclator": {
+   "n": "Codebook and nomenclator",
+   "kind": "cipher",
+   "d": "A table gives numbers to whole words. A nomenclator, the standard diplomatic system of the period, also has numbers for syllables and single letters.",
+   "credit": "Ralph E. Weber (Masked Dispatches)",
+   "basis": "credits.json (Weber); research_notes/…/cipher_systems_taxonomy.md; results/M7_report.md §18; results/closure_extra.md (b)",
+   "by": "No single originator"
+  },
+  "playfair": {
+   "n": "Playfair cipher",
+   "by": "Charles Wheatstone; named for Lord Playfair, who promoted it",
+   "y": "1854",
+   "kind": "cipher",
+   "d": "Letters are enciphered two at a time using a 5 by 5 square built from a keyword.",
+   "basis": "standard reference: Kahn, The Codebreakers. Layer named in results/closures_m816.md H031"
+  },
+  "hill": {
+   "n": "Hill cipher",
+   "by": "Lester S. Hill",
+   "y": "1929",
+   "kind": "cipher",
+   "d": "Letters are turned into numbers and enciphered in blocks by multiplying with a secret grid of numbers.",
+   "basis": "standard reference: Hill, 'Cryptography in an Algebraic Alphabet', 1929. Layer named in results/closures_m816.md H031"
+  },
+  "straddling-checkerboard": {
+   "n": "Straddling checkerboard",
+   "kind": "cipher",
+   "d": "A grid turns common letters into one digit and the rest into two, so the digits must be read one or two at a time.",
+   "basis": "No inventor established (web check: forerunner credited to the Argenti family, 1580s; modern form 20th century). results/closures_m816.md H062",
+   "by": "No single originator"
+  },
+  "acrostic": {
+   "n": "Acrostic",
+   "kind": "cipher",
+   "d": "A message hidden in the first or last letters of lines, sentences or paragraphs.",
+   "basis": "Ancient device; no inventor. results/reading_rules.md H238",
+   "by": "No single originator"
+  },
+  "ngram-scoring": {
+   "n": "Letter-sequence (n-gram) scoring",
+   "by": "Claude Shannon, building on Andrey Markov's chains of 1913",
+   "y": "1948",
+   "kind": "method",
+   "d": "A trial reading is scored by how common its runs of letters, or pairs of words, are in real text. English scores high and noise scores low.",
+   "basis": "standard reference: Shannon 1948, 1951; Markov 1913. beale/ngram.py (quadgrams from 23 million letters of period prose); results/M4_report.md"
+  },
+  "witten-bell": {
+   "n": "Witten–Bell smoothing",
+   "by": "Ian Witten and Timothy Bell",
+   "y": "1991",
+   "kind": "method",
+   "d": "A way to give sensible odds to letter sequences never seen in the training text, which lets a model look back six letters reliably.",
+   "basis": "standard reference: Witten and Bell, 'The zero-frequency problem', 1991 (web-checked). results/keyless_b3.md Design"
+  },
+  "simulated-annealing": {
+   "n": "Simulated annealing",
+   "by": "Kirkpatrick, Gelatt and Vecchi",
+   "y": "1983",
+   "kind": "method",
+   "d": "A search that improves a guess step by step and now and then accepts a worse one, so it does not get stuck.",
+   "basis": "standard reference: Kirkpatrick, Gelatt and Vecchi, Science, 1983. Used in beale/homophonic.py and several other modules"
+  },
+  "azdecrypt-annealing": {
+   "n": "AZdecrypt-style annealing",
+   "by": "Jarl Van Eycke ('Jarlve')",
+   "kind": "method",
+   "d": "The annealing recipe of AZdecrypt, the leading public solver for ciphers with many symbols per letter.",
+   "credit": "Jarlve (AZdecrypt)",
+   "basis": "credits.json; results/keyless_b3.md Search; results/keyless_next_design.md §2.1"
+  },
+  "adjacency-prior": {
+   "n": "Neighboring-numbers rule",
+   "by": "Chu, Valenti and Knight",
+   "y": "2020",
+   "kind": "method",
+   "d": "In a book key, neighboring numbers are neighboring words, whose first letters follow one another in typical ways. The solver scores readings on that too.",
+   "credit": "Chu, Valenti and Knight",
+   "basis": "credits.json; results/keyless_b3.md Objective (ADJ); results/keyless_next_design.md (they proposed it, this project built it)"
+  },
+  "viterbi": {
+   "n": "Viterbi algorithm",
+   "by": "Andrew Viterbi",
+   "y": "1967",
+   "kind": "method",
+   "d": "Finds the single best path through a long chain of choices without trying every path.",
+   "basis": "standard reference: Viterbi 1967. Named in results/b1p2_slip_power.md §2 and results/newspapers.md"
+  },
+  "dynamic-programming": {
+   "n": "Dynamic programming",
+   "by": "Richard Bellman",
+   "y": "1950s",
+   "kind": "method",
+   "d": "Solves a long problem by solving its small pieces once and reusing the answers.",
+   "basis": "standard reference: Bellman, Dynamic Programming, 1957. Named in results/doi_closure.md (H232, F5)"
+  },
+  "hmm-em": {
+   "n": "Hidden Markov model",
+   "by": "Leonard Baum and colleagues",
+   "y": "1966–1970",
+   "kind": "method",
+   "d": "A model of a sequence driven by hidden states, here the unseen letters behind each jump, fitted by repeated re-estimation.",
+   "basis": "standard reference: Baum and Petrie 1966; Baum and others 1970. Named in beale/gap_decode.py ('gap-HMM', EM, forward-backward)"
+  },
+  "smith-waterman": {
+   "n": "Smith–Waterman local alignment",
+   "by": "Temple Smith and Michael Waterman",
+   "y": "1981",
+   "kind": "method",
+   "d": "Finds the best-matching stretch shared by two sequences, allowing a few gaps and mismatches. It comes from DNA comparison.",
+   "basis": "standard reference: Smith and Waterman, 1981. Named in results/M7_report.md §10 and results/reading_rules.md H231"
+  },
+  "needleman-wunsch": {
+   "n": "Needleman–Wunsch alignment",
+   "by": "Saul Needleman and Christian Wunsch",
+   "y": "1970",
+   "kind": "method",
+   "d": "Lines up two whole sequences end to end at the least cost in gaps and mismatches.",
+   "basis": "standard reference: Needleman and Wunsch, 1970. Named in results/page_layout.md §2, results/reading_rules.md (c), results/provenance_m818.md H003"
+  },
+  "ocr": {
+   "n": "Machine reading of page images (Tesseract)",
+   "by": "Ray Smith and colleagues at Hewlett-Packard",
+   "y": "1985–1995",
+   "kind": "method",
+   "d": "Software that turns a picture of a printed page into text, with the position of each word and line.",
+   "basis": "Web-checked: Hewlett-Packard 1985–95, open source since 2005, then sponsored by Google. results/page_layout.md §2; results/reading_rules.md (c); results/provenance_m818.md H003"
+  },
+  "shuffle-test": {
+   "n": "Shuffle (permutation) test",
+   "by": "R. A. Fisher; developed by E. J. G. Pitman",
+   "y": "1935–1937",
+   "kind": "method",
+   "d": "The cipher's numbers are put in random order many times and the test rerun. Shuffling destroys any message and keeps everything else, so it shows what chance scores.",
+   "basis": "standard reference: Fisher, The Design of Experiments, 1935; Pitman 1937. The null in nearly every report"
+  },
+  "family-max": {
+   "n": "Best-of-family pass mark",
+   "by": "Peter Westfall and Stanley Young",
+   "y": "1993",
+   "kind": "method",
+   "d": "When many variants are tried, the best real score is compared with the best the whole search reaches on shuffled copies, so more tries cannot manufacture a hit.",
+   "basis": "standard reference: Westfall and Young, Resampling-Based Multiple Testing, 1993. Named in results/cycles_isomorphs.md (B); same rule in results/doi_closure.md, results/closures_m816.md"
+  },
+  "bonferroni": {
+   "n": "Bonferroni correction",
+   "by": "Carlo Bonferroni; applied to multiple tests by Olive Dunn",
+   "y": "1936; 1961",
+   "kind": "method",
+   "d": "When several tests are run, the pass mark for each is tightened in proportion to their number.",
+   "basis": "standard reference: Bonferroni 1936; Dunn 1961. Named in results/other_languages.md, results/h083_h101.md, results/user_sources_review.md"
+  },
+  "holm": {
+   "n": "Holm correction",
+   "by": "Sture Holm",
+   "y": "1979",
+   "kind": "method",
+   "d": "A step-by-step version of the Bonferroni correction that loses less power.",
+   "basis": "standard reference: Holm, Scandinavian Journal of Statistics, 1979. Named in results/page_layout.md §3"
+  },
+  "clopper-pearson": {
+   "n": "Exact binomial interval",
+   "by": "Clopper and Pearson",
+   "y": "1934",
+   "kind": "method",
+   "d": "The range of true success rates consistent with a count of hits out of a number of tries, with no approximation.",
+   "basis": "standard reference: Clopper and Pearson, Biometrika, 1934. Named in results/b1p2_slip_power.md"
+  },
+  "kruskal-wallis": {
+   "n": "Kruskal–Wallis test",
+   "by": "William Kruskal and Allen Wallis",
+   "y": "1952",
+   "kind": "method",
+   "d": "Asks whether several groups of numbers differ in size, using only their rank order.",
+   "basis": "standard reference: Kruskal and Wallis, 1952. Named in results/doi_closure.md Part 2 (H237)"
+  },
+  "chi-square": {
+   "n": "Chi-square test",
+   "by": "Karl Pearson",
+   "y": "1900",
+   "kind": "method",
+   "d": "Asks whether counts in a set of bins differ from what was expected by more than chance.",
+   "basis": "standard reference: Pearson 1900. Named in results/doi_closure.md Part 2 (H237)"
+  },
+  "wald-wolfowitz": {
+   "n": "Wald–Wolfowitz runs test",
+   "by": "Abraham Wald and Jacob Wolfowitz",
+   "y": "1940",
+   "kind": "method",
+   "d": "Asks whether two kinds of item alternate more, or less, than a random mix would.",
+   "basis": "standard reference: Wald and Wolfowitz, 1940. Named in results/cycles_isomorphs.md (A)"
+  },
+  "extreme-value-tail": {
+   "n": "Extreme-value tail fit",
+   "by": "Fisher and Tippett; Emil Gumbel; James Pickands",
+   "y": "1928–1975",
+   "kind": "method",
+   "d": "A curve fitted to the highest chance scores, used to say how high noise can reach across millions of tries. Gumbel, exponential and generalized Pareto forms are used.",
+   "basis": "standard reference: Fisher and Tippett 1928; Gumbel 1958; Pickands 1975. results/reading_rules.md; results/corpus_passes2.md; results/b1p2_slip_power.md §3; results/newspapers.md"
+  },
+  "bootstrap": {
+   "n": "Bootstrap",
+   "by": "Bradley Efron",
+   "y": "1979",
+   "kind": "method",
+   "d": "Re-draws the same data many times to see how far an estimate could be off.",
+   "basis": "standard reference: Efron, Annals of Statistics, 1979. Named in results/newspapers.md"
+  },
+  "monte-carlo": {
+   "n": "Monte Carlo simulation",
+   "by": "Stanislaw Ulam and John von Neumann, with Nicholas Metropolis",
+   "y": "1940s",
+   "kind": "method",
+   "d": "A process is run thousands of times with random inputs to see what it typically produces.",
+   "basis": "standard reference: Metropolis and Ulam 1949. Simulations in results/M7_report.md §4, §6, §18 and results/closure_extra.md (b)"
+  },
+  "abc": {
+   "n": "Approximate Bayesian computation",
+   "by": "Simon Tavaré and colleagues; Jonathan Pritchard and colleagues",
+   "y": "1997; 1999",
+   "kind": "method",
+   "d": "A model too complicated for formulas is fitted by simulating it many times and keeping the settings whose output comes closest to the real data.",
+   "basis": "Web-checked: Tavaré and others 1997, Pritchard and others 1999; named by Beaumont, Zhang and Balding 2002. results/B3_fabrication_model.md §3; results/gap_decode.md"
+  },
+  "bayes-factor": {
+   "n": "Bayes factor",
+   "by": "Harold Jeffreys",
+   "y": "1935",
+   "kind": "method",
+   "d": "How many times more probable the evidence is under one explanation than under another.",
+   "basis": "standard reference: Jeffreys 1935 and Theory of Probability, 1939. Named in results/B3_fabrication_model.md §5"
+  },
+  "posterior-predictive": {
+   "n": "Predictive check",
+   "by": "Donald Rubin; Gelman, Meng and Stern",
+   "y": "1984; 1996",
+   "kind": "method",
+   "d": "A fitted model is asked to produce fresh data, and features it was not fitted on are compared with the real thing.",
+   "basis": "standard reference: Rubin 1984; Gelman, Meng and Stern 1996. Named in results/B3_fabrication_model.md §6 and results/page_layout.md §3"
+  },
+  "unicity-distance": {
+   "n": "Unicity distance",
+   "by": "Claude Shannon",
+   "y": "1949",
+   "kind": "method",
+   "d": "The least amount of cipher text needed before only one solution can fit. Below it, no solver can succeed.",
+   "credit": "Joachim von zur Gathen",
+   "basis": "standard reference: Shannon, 'Communication Theory of Secrecy Systems', 1949. results/M4_report.md; credits.json (von zur Gathen applied it to the Zodiac 340)"
+  },
+  "index-of-coincidence": {
+   "n": "Index of coincidence",
+   "by": "William F. Friedman",
+   "y": "1922",
+   "kind": "method",
+   "d": "The chance that two letters picked from a text are the same. It survives a letter swap, so it shows whether English could lie underneath.",
+   "basis": "standard reference: Friedman, The Index of Coincidence and Its Applications in Cryptography, 1922. Used in results/M5_report.md §2b"
+  },
+  "roc-auc": {
+   "n": "ROC curve and AUC",
+   "by": "Signal-detection researchers (Peterson, Birdsall and Fox); Hanley and McNeil for the area measure",
+   "y": "1954; 1982",
+   "kind": "method",
+   "d": "AUC is the chance that a true case outscores a false one: 1 is perfect and 0.5 is a coin toss.",
+   "basis": "standard reference: Peterson, Birdsall and Fox 1954; Hanley and McNeil 1982. results/stylometry.md §4; results/provenance_m818.md H205; results/anachronism.md"
+  },
+  "function-words": {
+   "n": "Function-word counts",
+   "by": "Frederick Mosteller and David Wallace",
+   "y": "1964",
+   "kind": "method",
+   "d": "Authors differ, without noticing, in how often they use small words such as the, of and upon. Counting them gives a fingerprint of style.",
+   "basis": "standard reference: Mosteller and Wallace, Inference and Disputed Authorship: The Federalist, 1964. results/stylometry.md §3"
+  },
+  "burrows-delta": {
+   "n": "Burrows's Delta",
+   "by": "John Burrows",
+   "y": "2002",
+   "kind": "method",
+   "d": "A distance between two texts based on how far each common word's frequency sits from the average of a pool of authors.",
+   "credit": "Burrows; Smith and Aldridge; Koppel and Winter",
+   "basis": "credits.json; results/stylometry.md §3"
+  },
+  "cosine-delta": {
+   "n": "Cosine Delta",
+   "by": "Smith and Aldridge",
+   "y": "2011",
+   "kind": "method",
+   "d": "A variant of Burrows's Delta that compares the direction of two word-frequency profiles, not their size. It is the main distance reported here.",
+   "basis": "beale/stylometry.py docstring cites Smith and Aldridge 2011 and Evert and others 2017 (web-checked); results/stylometry.md §3",
+   "credit": "Burrows; Smith and Aldridge; Koppel and Winter"
+  },
+  "general-impostors": {
+   "n": "General Impostors method",
+   "by": "Moshe Koppel and Yaron Winter",
+   "y": "2014",
+   "kind": "method",
+   "d": "Asks whether a text is closer to a candidate author than to many stand-in authors, over many rounds with random subsets of features.",
+   "credit": "Burrows; Smith and Aldridge; Koppel and Winter",
+   "basis": "credits.json; results/stylometry.md §3. Web check: the name 'General Impostors' is Seidman's (2013) for his extension of Koppel and Winter's method"
+  },
+  "iaaft-surrogates": {
+   "n": "Surrogate series (IAAFT)",
+   "by": "Thomas Schreiber and Andreas Schmitz",
+   "y": "1996",
+   "kind": "method",
+   "d": "Makes scrambled copies of a series that keep both its values and how smoothly it drifts.",
+   "basis": "standard reference: Schreiber and Schmitz, Physical Review Letters, 1996. The 'iaaft' null in results/transposition_test.md"
+  },
+  "isomorphs": {
+   "n": "Isomorphs",
+   "kind": "method",
+   "d": "Two stretches of cipher that share numbers in the same places, a sign that the same word was encoded twice. A classical way into a cipher without a key.",
+   "basis": "Classical technique in Friedman's and Callimahos's manuals; originator not established. research_notes/…/cryptanalytic_methods_checklist.md; results/cycles_isomorphs.md (B)",
+   "by": "Classical codebreaking technique; originator not established"
+  },
+  "homophone-cycle-test": {
+   "n": "Homophone cycle test",
+   "by": "Håvard Raddum and Marek Sýs",
+   "y": "2010",
+   "kind": "method",
+   "d": "If an encoder uses a letter's numbers in strict turn, pairs of them alternate through the text. The test measures how cleanly pairs alternate.",
+   "credit": "Raddum and Sýs",
+   "basis": "credits.json; results/cycles_isomorphs.md (A); research_notes/…/computational_decipherment_methods.md"
+  },
+  "z340-solution": {
+   "n": "Zodiac 340 solution and its period test",
+   "by": "Oranchak, Blake and Van Eycke",
+   "y": "solved 2020, published 2024",
+   "kind": "method",
+   "d": "The Zodiac 340 cipher was solved in 2020 once repeated symbol pairs were seen to peak at one fixed spacing, the mark of a scramble. Its hardest part needed long letter statistics.",
+   "credit": "Oranchak, Blake and Van Eycke",
+   "basis": "credits.json; results/transposition_test.md Method; results/keyless_next_design.md §2.2; research_notes/…/solved_numeric_homophonic_ciphers.md"
+  },
+  "alphabet-band-test": {
+   "n": "Blocking out an alphabetical code",
+   "by": "William F. Friedman",
+   "y": "1923",
+   "kind": "method",
+   "d": "An alphabetical code can be attacked by dividing its number range into bands, one per initial letter. The test searches for the 25 cut points directly.",
+   "credit": "William F. Friedman (Elements of Cryptanalysis)",
+   "basis": "credits.json; research_notes/…/cryptanalytic_methods_checklist.md Q2; results/M7_report.md §23 (the automated search is this project's)"
+  },
+  "rng-indices": {
+   "n": "Random-generation indices",
+   "by": "Wagenaar; Evans; Ginsburg and Karpiuk; Towse and Neil",
+   "y": "1972–1998",
+   "kind": "method",
+   "d": "Standard measures of how people fail at being random: avoiding repeats, cycling through all the digits, counting up or down, pairing digits in set ways.",
+   "credit": "Towse and Neil; Evans; Ginsburg and Karpiuk; Wagenaar; Simonsohn (Data Colada)",
+   "basis": "credits.json; results/human_random.md §1.3 (Evans's RNG index, Ginsburg and Karpiuk's repetition gap and coupon score, Wagenaar's local balancing, Towse and Neil's components)"
+  },
+  "beber-scacco": {
+   "n": "Last-two-digits test",
+   "by": "Bernd Beber and Alexandra Scacco",
+   "y": "2012",
+   "kind": "method",
+   "d": "A test for made-up tallies: in invented numbers the last two digits repeat too rarely and sit next to each other too often.",
+   "credit": "Beber and Scacco",
+   "basis": "credits.json; results/human_random.md §1.3 (bs_rep, bs_adj, adjusted for the tens digit)"
+  },
+  "angelike-musch": {
+   "n": "Model and data of human digit choice",
+   "by": "Tim Angelike and Jochen Musch",
+   "y": "2024, 2025",
+   "kind": "method",
+   "d": "A three-part model of how people pick 'random' digits, published with the digit sequences of more than 800 volunteers.",
+   "credit": "Angelike and Musch",
+   "basis": "credits.json; results/human_random.md §1.4, §7, §8"
+  },
+  "gaskell-bowern": {
+   "n": "Compare with what people really produce",
+   "by": "Daniel Gaskell and Claire Bowern",
+   "y": "2022",
+   "kind": "method",
+   "d": "The principle that a suspect text should be compared with meaningless text written by people, not with dice.",
+   "credit": "Gaskell and Bowern",
+   "basis": "credits.json; results/human_random.md"
+  },
+  "held-out-halves": {
+   "n": "Held-out halves check",
+   "by": "Klaus Schmeh (the idea); written into this project's acceptance rule",
+   "y": "2017",
+   "kind": "method",
+   "d": "A candidate key fitted on one half of a cipher must also read the other half.",
+   "credit": "Klaus Schmeh",
+   "basis": "credits.json (Schmeh's reproducibility test for Voynich solutions); results/acceptance_rule.md A2, the project's own rule"
+  },
+  "pre-registration": {
+   "n": "Pass mark fixed in advance",
+   "kind": "method",
+   "d": "The pass mark and the detection rate are written down and saved before the real ciphers are scored, so the result cannot shape the rule.",
+   "basis": "Standard research practice; no single originator. results/acceptance_rule.md; time-stamped thresholds in results/closures_m816.md, results/b1p2_slip_power.md",
+   "by": "Standard research practice"
+  },
+  "gillogly-strings": {
+   "n": "Gillogly's alphabet strings",
+   "by": "James J. Gillogly",
+   "y": "1980",
+   "kind": "prior",
+   "d": "Decoding Cipher 1 with the Declaration gives long runs of letters in near-alphabetical order, far beyond chance.",
+   "credit": "James J. Gillogly",
+   "basis": "credits.json; results/M5_report.md §2"
+  },
+  "hammer-letter-count": {
+   "n": "Hammer's letter-counting idea",
+   "by": "Carl Hammer",
+   "y": "1970",
+   "kind": "prior",
+   "d": "Hammer judged Ciphers 1 and 3 genuine and suggested they were keyed by counting letters, not words.",
+   "credit": "Carl Hammer",
+   "basis": "credits.json; ledger H081; results/letter_scan.md"
+  },
+  "hsieh": {
+   "n": "Hsieh's re-examination",
+   "by": "Ming-Yu Hsieh",
+   "y": "2026",
+   "kind": "prior",
+   "d": "Ruled out classical second layers on the Declaration and named 1820s Lynchburg newspapers as the last untested home for a key to Cipher 3.",
+   "credit": "Ming-Yu Hsieh",
+   "basis": "credits.json; results/M5_report.md §1 Result; results/newspapers.md"
+  },
+  "matyas-collation": {
+   "n": "Matyas's collation of printed Declarations",
+   "by": "Stephen M. Matyas Jr.",
+   "y": "2009–2012",
+   "kind": "prior",
+   "d": "Compared 327 printings of 1776–1825, found 26 consistent with Cipher 2 and reconstructed Beale's worksheet.",
+   "credit": "Stephen M. Matyas Jr.",
+   "basis": "credits.json; results/doi_printings.md"
+  },
+  "friedman-kullback": {
+   "n": "Friedman and Kullback's one-writer judgment",
+   "by": "William F. Friedman and Solomon Kullback",
+   "y": "1940s",
+   "kind": "prior",
+   "d": "From a comparison of style they concluded that one person wrote both Beale's letters and the pamphlet's narrative.",
+   "credit": "William F. Friedman and Solomon Kullback",
+   "basis": "credits.json; results/stylometry.md"
+  },
+  "nickell-anachronisms": {
+   "n": "Nickell's anachronisms",
+   "by": "Joe Nickell",
+   "y": "1982",
+   "kind": "prior",
+   "d": "Argued that words in Beale's letters, such as 'stampeding' and 'improvised', are too late for 1822.",
+   "credit": "Joe Nickell",
+   "basis": "credits.json; results/anachronism.md; results/provenance_m818.md H206"
+  },
+  "ohaver-too-short": {
+   "n": "Ohaver's 'too short' objection",
+   "by": "M. E. Ohaver",
+   "y": "1933",
+   "kind": "prior",
+   "d": "Objected that Cipher 3's 618 numbers are far too few for the names and addresses it is said to hold.",
+   "credit": "M. E. Ohaver",
+   "basis": "credits.json; research_notes/…/history_authorship_hoax.md; ledger H191"
+  },
+  "kruh-hoax": {
+   "n": "Kruh's hoax case",
+   "by": "Louis Kruh",
+   "y": "1982, 1988",
+   "kind": "prior",
+   "d": "Repeated the 'too short' objection in his argument that the story is a hoax.",
+   "credit": "Louis Kruh",
+   "basis": "credits.json; ledger H191"
+  },
+  "nelson-archives": {
+   "n": "Nelson's archive search",
+   "by": "Carl W. Nelson Jr.",
+   "y": "1970–1972",
+   "kind": "prior",
+   "d": "Searched period newspapers and the Spanish Archives of New Mexico and found no trace of a Beale party.",
+   "credit": "Carl W. Nelson Jr.",
+   "basis": "credits.json; results/provenance_m818.md H214"
+  },
+  "ashtonwallen": {
+   "n": "ashtonwallen's key search",
+   "by": "ashtonwallen",
+   "y": "2026",
+   "kind": "prior",
+   "d": "Rebuilt Beale's numbering of the Declaration, counted hyphenated words as two, and searched 7,391 texts for a key under a plan registered in advance.",
+   "credit": "ashtonwallen",
+   "basis": "credits.json; results/M6_report.md v3 'Prior work'"
+  },
+  "holarchic": {
+   "n": "holarchic's forward-scan hoax model",
+   "by": "holarchic",
+   "y": "2026",
+   "kind": "prior",
+   "d": "Modeled a hoaxer scanning forward through the Declaration, and searched about 9,500 Project Gutenberg books for a key.",
+   "credit": "holarchic",
+   "basis": "credits.json; results/M3_report.md (H_doi family; comparison); results/M2_report.md"
+  },
+  "thedecipherist-pairs": {
+   "n": "TheDecipherist's repeated-pair count",
+   "by": "TheDecipherist",
+   "y": "2026",
+   "kind": "prior",
+   "d": "Counted repeated neighboring number pairs: 47 in Cipher 2, but only 1 in Cipher 1 and 2 in Cipher 3.",
+   "credit": "TheDecipherist",
+   "basis": "credits.json; results/B3_fabrication_model.md; ledger H064"
+  },
+  "nuhn-benchmark": {
+   "n": "First key-free reading of Cipher 2",
+   "by": "Nuhn, Schamper and Ney",
+   "y": "2014",
+   "kind": "prior",
+   "d": "A computer read Cipher 2 without the Declaration, but got nothing from Ciphers 1 and 3 and could not say why.",
+   "credit": "Nuhn, Schamper and Ney",
+   "basis": "credits.json; results/keyless_b3.md Gate 1; results/keyless_next_design.md §2.3"
+  },
+  "kambhatla-neural": {
+   "n": "Neural reading of Cipher 2",
+   "by": "Kambhatla, Mansouri Bigvand and Sarkar",
+   "y": "2018",
+   "kind": "prior",
+   "d": "Read Cipher 2 without its key using a neural language model as the scorer.",
+   "credit": "Kambhatla, Mansouri Bigvand and Sarkar",
+   "basis": "credits.json; results/keyless_b3.md H171; results/keyless_next_design.md §2.4"
+  },
+  "grambihler-renumbering": {
+   "n": "Grambihler's renumbering lead",
+   "by": "R. Grambihler",
+   "y": "2002",
+   "kind": "prior",
+   "d": "Noted that a later printing had renumbered Cipher 2, which led to tracing every copy's line of descent.",
+   "credit": "R. Grambihler",
+   "basis": "credits.json; results/provenance_m818.md H003"
+  },
+  "simpson-reading": {
+   "n": "Simpson's 'stacked alphabets' reading",
+   "by": "James W. Simpson",
+   "y": "2015–2024",
+   "kind": "prior",
+   "d": "Reads Cipher 1 by counting each number round the alphabet, then picks vowel-less words out of boxes drawn on the letters.",
+   "basis": "results/user_sources_review.md §3.1 (not in credits.json)"
+  },
+  "site-2009-reading": {
+   "n": "The 2009 'code words' website",
+   "y": "2009",
+   "kind": "prior",
+   "d": "A website that claimed to read Cipher 1 through the Declaration as a chart of English and French code words.",
+   "basis": "results/user_sources_review.md §3.2 (bealetreasurecodes.com, signed 'TJ Beale'; author not established; not in credits.json)",
+   "by": "Author not established"
+  },
+  "pilgrim-claim": {
+   "n": "Pilgrim's claimed opening",
+   "by": "Peter Pilgrim (bealedeciphered.com)",
+   "y": "2025–2026",
+   "kind": "prior",
+   "d": "A website that sells the treasure's location and publishes only the opening, “noe sooner sed than done”, with the key withheld.",
+   "basis": "results/pilgrim_crib.md; bealedeciphered.com and its Internet Archive captures (not in credits.json)"
+  },
+  "planted-messages": {
+   "n": "Planted messages",
+   "by": "Standard practice (a positive control); set up here for every test",
+   "kind": "method",
+   "d": "A known message is encoded the suspected way, at the cipher's own length, and put through the same test to measure how often a real one would be found.",
+   "basis": "Every report's 'Controls' section; rule in results/acceptance_rule.md"
+  },
+  "buried-key-control": {
+   "n": "Key buried in a host book",
+   "by": "this project",
+   "kind": "ours",
+   "d": "A known key, usually the Declaration, is hidden deep inside a long book (the Federalist papers) to check that the search finds it at the right place.",
+   "basis": "results/M6_report.md Calibration; results/M7_report.md §9, §16"
+  },
+  "sliding-key-search": {
+   "n": "Sliding key search",
+   "by": "A standard exhaustive search; this scanner was written for the project",
+   "kind": "method",
+   "d": "A cipher is read against a text from every possible starting word, and the best start is compared with all the others in the same text.",
+   "basis": "beale/m6_keysearch.py; results/M6_report.md. Earlier searchers scanned books too; this scanner was written here"
+  },
+  "slip-refinement": {
+   "n": "Slip-tolerant refinement",
+   "by": "this project",
+   "kind": "ours",
+   "d": "Lets the word count shift at the ten-word marks, at a fixed price per shift, and scores how much the reading gains over the best fixed start.",
+   "basis": "beale/drift_refine.py; results/drift_refine.md Model"
+  },
+  "ocr-tolerant-matcher": {
+   "n": "Matcher for badly scanned text",
+   "by": "this project",
+   "kind": "ours",
+   "d": "A key matcher that lets the word count stretch and slip as it goes, for scanning errors as well as Beale-like miscounts.",
+   "basis": "beale/newspapers.py; results/newspapers.md §2"
+  },
+  "alphabet-walk-detector": {
+   "n": "Alphabet-walk detector",
+   "by": "this project",
+   "kind": "ours",
+   "d": "Looks for decoded letters that keep landing on the same or the next letter of the alphabet, the pattern Gillogly found in Cipher 1.",
+   "basis": "beale/alpha_keysearch.py; results/M6_report.md; results/h083_h101.md"
+  },
+  "alphabet-walk-model": {
+   "n": "Model of Cipher 1's alphabet walk",
+   "by": "this project",
+   "kind": "ours",
+   "d": "A fitted model of how Cipher 1's first part steps through the alphabet, which predicts the letter each place should give.",
+   "basis": "beale/b1_fabrication_model.py; results/doi_closure.md H236"
+  },
+  "simulated-encoders": {
+   "n": "Simulated inventors and genuine encoders",
+   "by": "this project",
+   "kind": "ours",
+   "d": "Software writers: one invents numbers while drifting down a numbered page, the others encode real messages from real key texts with the same habits.",
+   "basis": "beale/b3_fabrication_model.py; results/B3_fabrication_model.md §1–2"
+  },
+  "drift-nulls": {
+   "n": "Habit-preserving shuffles",
+   "by": "this project",
+   "kind": "ours",
+   "d": "Comparison copies that keep a cipher's own habits, such as its slow drift or its dislike of reusing recent numbers, while breaking the pattern under test.",
+   "basis": "Block shuffles, shifted copies, step walks, recency-matched shuffles: results/transposition_test.md, results/cycles_isomorphs.md (A), results/number_maps.md, results/M7_report.md §8"
+  },
+  "pair-excess": {
+   "n": "Pair excess",
+   "by": "this project",
+   "kind": "ours",
+   "d": "How many more neighboring number pairs repeat than in shuffles of the same numbers. It needs no key, so real and suspect ciphers can be measured alike.",
+   "basis": "beale/genuine_benchmarks.py; results/genuine_benchmarks.md §3"
+  },
+  "gap-decoding": {
+   "n": "Gap decoding",
+   "by": "this project",
+   "kind": "ours",
+   "d": "A solver that uses the size of each jump between numbers as a clue to the letter, on the assumption that the encoder read forward through his key.",
+   "basis": "beale/gap_decode.py; results/gap_decode.md"
+  },
+  "word-dating-rule": {
+   "n": "First steady use of a word",
+   "by": "this project",
+   "kind": "ours",
+   "d": "A word is dated to the first year it reaches 2% of its 1880–1900 frequency in dated books and stays there.",
+   "basis": "beale/anachronism.py; results/anachronism.md Method"
+  },
+  "empty-band-test": {
+   "n": "Empty-band test",
+   "by": "this project",
+   "kind": "ours",
+   "d": "If the last two digits were a place on a line or page, a stretch of values would never appear. The test looks for that unused band.",
+   "basis": "beale/m7_quick.py; results/M7_report.md §4"
+  },
+  "project-gutenberg": {
+   "n": "Project Gutenberg",
+   "by": "Founded by Michael Hart; volunteers",
+   "y": "1971 onward",
+   "kind": "data",
+   "d": "The free library of public-domain books, about 63,500 of them in English.",
+   "credit": "Project Gutenberg volunteers; Hugging Face copies by manu, AdhyanshVerma and sedthh",
+   "basis": "credits.json; results/M6_report.md v3. Founder and date: standard reference: Project Gutenberg's own history"
+  },
+  "google-ngram": {
+   "n": "Google Books Ngram",
+   "by": "Jean-Baptiste Michel and colleagues, with Google",
+   "y": "2011",
+   "kind": "data",
+   "d": "Year-by-year word frequencies counted across millions of digitized books.",
+   "credit": "Google Books Ngram",
+   "basis": "credits.json; results/anachronism.md. standard reference: Michel and others, Science, 2011"
+  },
+  "internet-archive": {
+   "n": "Internet Archive",
+   "kind": "data",
+   "d": "A digital library of scanned books with their text.",
+   "credit": "Internet Archive",
+   "basis": "credits.json; results/doi_printings.md; results/provenance_m818.md"
+  },
+  "chronicling-america": {
+   "n": "Chronicling America",
+   "by": "Library of Congress and National Endowment for the Humanities",
+   "kind": "data",
+   "d": "Digitized historic American newspapers with machine-read text.",
+   "credit": "Chronicling America (Library of Congress and National Endowment for the Humanities)",
+   "basis": "credits.json; results/newspapers.md"
+  },
+  "tcp": {
+   "n": "Evans-TCP and ECCO-TCP",
+   "by": "Text Creation Partnership",
+   "kind": "data",
+   "d": "Hand-keyed texts of about 5,000 American imprints from before 1801 and about 2,500 eighteenth-century British books.",
+   "credit": "Text Creation Partnership (Evans-TCP and ECCO-TCP)",
+   "basis": "credits.json; results/period_corpora.md"
+  },
+  "wright": {
+   "n": "Wright American Fiction",
+   "by": "Indiana University Libraries",
+   "kind": "data",
+   "d": "Full texts of almost every American novel published from 1851 to 1875.",
+   "credit": "Wright American Fiction (Indiana University Libraries)",
+   "basis": "credits.json; results/period_corpora.md"
+  },
+  "docsouth": {
+   "n": "Documenting the American South",
+   "by": "University of North Carolina at Chapel Hill",
+   "kind": "data",
+   "d": "Digitized memoirs, narratives and other texts on Southern history.",
+   "credit": "Documenting the American South (University of North Carolina at Chapel Hill)",
+   "basis": "credits.json; results/period_corpora.md"
+  },
+  "avalon": {
+   "n": "The Avalon Project",
+   "by": "Yale Law School",
+   "kind": "data",
+   "d": "Accurate texts of documents in law, history and diplomacy, including American founding documents.",
+   "credit": "The Avalon Project (Yale Law School)",
+   "basis": "credits.json; results/period_corpora.md (H097)"
+  },
+  "murray-dictionaries": {
+   "n": "Dated dictionaries",
+   "by": "James Murray and fellow editors; Webster; Worcester; Bartlett",
+   "y": "1828–1919",
+   "kind": "data",
+   "d": "Murray's New English Dictionary (the first Oxford English Dictionary) and dictionaries by Webster, Worcester and Bartlett, with dated examples or editions.",
+   "credit": "Murray's New English Dictionary (the first OED), and dictionaries by Webster, Worcester and Bartlett",
+   "basis": "credits.json; results/provenance_m818.md H206 (editions of 1828 to 1919)"
+  },
+  "wikisource-scan": {
+   "n": "Scan and proofread text of the 1885 pamphlet",
+   "kind": "data",
+   "d": "Page images of the pamphlet on Wikimedia Commons, with a Wikisource transcription checked by two proofreaders.",
+   "credit": "Wikisource and Wikimedia Commons volunteers",
+   "basis": "credits.json; results/M1_report.md; results/reading_rules.md (c)"
+  },
+  "hart-typescript": {
+   "n": "The Hart typescript",
+   "by": "George L. Hart Sr.",
+   "y": "1952, 1964",
+   "kind": "data",
+   "d": "A typed copy of the ciphers, with corrections by an annotator who checked it against an 1885 copy.",
+   "credit": "George L. Hart Sr. (the Hart typescript)",
+   "basis": "credits.json; results/provenance_m818.md H003"
+  },
+  "nsa-files": {
+   "n": "NSA's released Beale files",
+   "by": "National Security Agency",
+   "y": "released 2001, 2021",
+   "kind": "data",
+   "d": "The outside papers on the Beale ciphers that the agency held, including Hart's typescript and magazine printings of 1970–81.",
+   "credit": "National Security Agency",
+   "basis": "credits.json; results/provenance_m818.md H003"
+  },
+  "viemeister-facsimile": {
+   "n": "Viemeister's facsimile",
+   "by": "Peter Viemeister",
+   "y": "1987, 1997",
+   "kind": "data",
+   "d": "The Beale Treasure reprints the 1885 pamphlet in facsimile. The scan found online was made from it.",
+   "credit": "Peter Viemeister",
+   "basis": "credits.json; results/viemeister_photo_check.md"
+  },
+  "decode-copiale-borg": {
+   "n": "DECODE database, Copiale and Borg ciphers",
+   "by": "Megyesi, Knight and colleagues",
+   "y": "2011–2022",
+   "kind": "data",
+   "d": "A database of historical ciphers and keys, and published transcriptions and solutions of two long solved manuscripts.",
+   "credit": "Megyesi, Knight and colleagues (DECODE, Copiale, Borg)",
+   "basis": "credits.json; results/genuine_benchmarks.md §1"
+  },
+  "wilkinson-letters": {
+   "n": "Wilkinson dictionary-code letter",
+   "by": "Chu, Valenti and Knight",
+   "y": "2020",
+   "kind": "data",
+   "d": "A letter in General Wilkinson's dictionary code, published with its solution.",
+   "credit": "Chu, Valenti and Knight",
+   "basis": "credits.json; results/genuine_benchmarks.md §1"
+  },
+  "zodiac-408": {
+   "n": "Zodiac 408 cipher",
+   "by": "Solved by Donald and Bettye Harden",
+   "y": "1969",
+   "kind": "data",
+   "d": "The Zodiac killer's first cipher: 408 symbols, 54 of them different, available with its plain text lined up symbol by symbol.",
+   "basis": "research_notes/…/solved_numeric_homophonic_ciphers.md Q1 (solved 8 Aug 1969); results/genuine_benchmarks.md §1. Not in credits.json"
+  },
+  "hammer-signatures": {
+   "n": "Hammer's signature statistics",
+   "by": "Carl Hammer",
+   "y": "1970",
+   "kind": "prior",
+   "d": "Runs, sorted-number fit, cycles, repeat spacing and remainders computed on a UNIVAC 1108 and compared with simulated codes, to judge whether the ciphers hold messages.",
+   "credit": "Carl Hammer",
+   "basis": "results/hammer_replication.md §2-§3; NSA DOCID 656733"
+  },
+  "nelson-key-samples": {
+   "n": "Nelson's sampled key tests",
+   "by": "Carl W. Nelson Jr.",
+   "y": "1970",
+   "kind": "prior",
+   "d": "Keys of 200–300 words from period texts, numbered from the first word and judged by eye; the Declaration counted again from two odd words.",
+   "credit": "Carl W. Nelson Jr.",
+   "basis": "Nelson 1970 BCSC report, NSA DOC656725 pp. 7–9, 18–21; results/nelson_replication.md"
+  },
+  "nelson-bookseller-keys": {
+   "n": "Books sold near Beale as keys",
+   "by": "Carl W. Nelson Jr.",
+   "y": "1970",
+   "kind": "prior",
+   "d": "The idea that the key was a book Lynchburg's booksellers advertised, from his reading of the <em>Lynchburg Press</em>.",
+   "credit": "Carl W. Nelson Jr.",
+   "basis": "Nelson 1970 BCSC report, NSA DOC656725 pp. 2, 7–9; results/bookseller_keys.md"
+  }
+ },
+ "cards": {
+  "Shift, Vigenère and column-scramble layers": [
+   {
+    "id": "caesar-affine",
+    "use": "All 312 shift and affine keys are tried on each of the 69 readings of the Declaration."
+   },
+   {
+    "id": "vigenere",
+    "use": "Vigenère and Beaufort keys of period 1 to 25 are solved on each reading."
+   },
+   {
+    "id": "transposition",
+    "use": "Column scrambles 2 to 8 columns wide are undone in every column order."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores every result on how English its four-letter sequences are."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "The whole search is rerun on 10 shuffled copies to see how high noise gets."
+   },
+   {
+    "id": "hsieh",
+    "use": "His published sweep of second layers on the Declaration reached the same answer independently."
+   }
+  ],
+  "A letter-swap layer": [
+   {
+    "id": "simple-substitution",
+    "use": "The layer tested for: a letter swap laid over a Declaration decode. Ruled out for the 69 readings."
+   },
+   {
+    "id": "simulated-annealing",
+    "use": "Searches for the swap that makes each reading look most English."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each trial on four-letter English statistics."
+   },
+   {
+    "id": "index-of-coincidence",
+    "use": "A separate check: decoded, Cipher 1's second part does not show the letter-repeat rate English keeps under a swap."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "The same solve on 100 shuffled copies sets the pass mark; planted English clears it every time and neither real cipher does."
+   },
+   {
+    "id": "planted-messages",
+    "use": "English given a random swap and encoded under a random reading: found 40 of 40 times for each cipher at the pass mark, so the solver can see a real swap."
+   }
+  ],
+  "The Declaration counted with different slips": [
+   {
+    "id": "book-cipher",
+    "use": "The system tested for: the Declaration as key, numbered by hand with slips in unknown places."
+   },
+   {
+    "id": "slip-refinement",
+    "use": "Finds the set of slips that makes each decode most English and scores the gain."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each decode on four-letter English statistics."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "The Declaration is hidden at word 50,001 of the Federalist so the scores have a proper scale."
+   }
+  ],
+  "Whole words instead of first letters": [
+   {
+    "id": "book-cipher",
+    "use": "Tested in its whole-word form: each number stands for a whole word of the Declaration."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "A word-pair model learned from 12 books scores how well the words follow one another."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "300 shuffles of the same words show how much the order itself looks like language."
+   }
+  ],
+  "Other languages on the Declaration": [
+   {
+    "id": "book-cipher",
+    "use": "Each cipher is read off the Declaration in 63 ways."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "One model per language, built from about 25 million letters of books in that language."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "Every reading is scored against 400 shuffled copies of itself."
+   },
+   {
+    "id": "bonferroni",
+    "use": "With 441 tests per cipher, the pass mark is raised to z 3.69."
+   },
+   {
+    "id": "project-gutenberg",
+    "use": "Supplies the books in each language."
+   }
+  ],
+  "Seven more ways to read the Declaration": [
+   {
+    "id": "nulls",
+    "use": "Three of the tricks: numbers past the key's end as blanks, every n-th number as the message, blanks at fixed places."
+   },
+   {
+    "id": "bacon-biliteral",
+    "use": "Odd or even, high or low and similar two-way features are read in groups of five."
+   },
+   {
+    "id": "additive-numbers",
+    "use": "A repeating or steadily growing number is taken off before the lookup."
+   },
+   {
+    "id": "page-line-coordinates",
+    "use": "Numbers are read as places within a page or line of the printed Declaration."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores every decode on four-letter English statistics."
+   },
+   {
+    "id": "family-max",
+    "use": "Each trick's best variant is compared with the best that 2,000 shuffled copies reach."
+   }
+  ],
+  "Counting on, running keys, and the papers keying each other": [
+   {
+    "id": "relative-addressing",
+    "use": "Tested from every starting position, forwards and backwards, on words and on letters."
+   },
+   {
+    "id": "running-key",
+    "use": "Sixteen key streams from the pamphlet's own texts are tried at every offset."
+   },
+   {
+    "id": "cross-keying",
+    "use": "Another paper's numbers are added, subtracted or used as pointers at every alignment."
+   },
+   {
+    "id": "dynamic-programming",
+    "use": "Finds the best reading when the count is allowed the odd slip."
+   },
+   {
+    "id": "family-max",
+    "use": "Each idea's best reading is compared with the same search on 1,000 or 2,000 shuffled copies."
+   }
+  ],
+  "Numbers as page-and-line coordinates": [
+   {
+    "id": "page-line-coordinates",
+    "use": "The system tested for: a number such as 312 read as page or line 3, place 12."
+   },
+   {
+    "id": "empty-band-test",
+    "use": "Finds the longest run of last-two-digit values that a cipher never uses."
+   },
+   {
+    "id": "monte-carlo",
+    "use": "The same count of values is drawn at random many times to see how long that run gets by chance."
+   }
+  ],
+  "50 simple number-to-letter rules": [
+   {
+    "id": "simple-substitution",
+    "use": "After each arithmetic rule the symbols are solved as an ordinary letter-for-symbol cipher."
+   },
+   {
+    "id": "polybius-square",
+    "use": "Among the 50 rules: digit pairs read as rows and columns of a letter grid."
+   },
+   {
+    "id": "simulated-annealing",
+    "use": "Searches for the letter assignment that gives the most English-like text."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each trial on four-letter English statistics."
+   },
+   {
+    "id": "family-max",
+    "use": "The pass mark is the level the best of all 50 rules reaches on shuffled copies only 5% of the time."
+   },
+   {
+    "id": "drift-nulls",
+    "use": "High scorers are rerun against shuffles that keep each cipher's slow drift."
+   }
+  ],
+  "A dictionary as the key": [
+   {
+    "id": "one-part-code",
+    "use": "The key tested for: any dictionary, word list or alphabetical index, in any edition."
+   },
+   {
+    "id": "alphabet-band-test",
+    "use": "His band idea reduces every alphabetical key to 25 cut points, so no dictionary is needed."
+   },
+   {
+    "id": "simulated-annealing",
+    "use": "Slides the 25 cut points until the decode looks as English as it can."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each decode on four-letter sequences and letter frequencies."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "The same search runs on 20 shuffled copies of each cipher."
+   }
+  ],
+  "A codebook of whole words": [
+   {
+    "id": "codebook-nomenclator",
+    "use": "The system tested for: each number standing for a whole word."
+   },
+   {
+    "id": "monte-carlo",
+    "use": "400 codebook messages of Cipher 3's length are simulated for each model and Cipher 3 is set among them."
+   }
+  ],
+  "Keys inside the story": [
+   {
+    "id": "book-cipher",
+    "use": "Seven texts from the pamphlet are tried as the key, each read six ways."
+   },
+   {
+    "id": "sliding-key-search",
+    "use": "Every starting point inside each text is tried."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "Each key is buried at word 50,001 of a stream built from the Federalist, to put all scores on one scale."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each decode on four-letter English statistics."
+   }
+  ],
+  "The pamphlet read by its printed layout": [
+   {
+    "id": "page-line-coordinates",
+    "use": "The 18 rules tested: line-end letters, counts that restart on each page, page number then word number."
+   },
+   {
+    "id": "ocr",
+    "use": "Reads the page images to find where each printed line breaks."
+   },
+   {
+    "id": "needleman-wunsch",
+    "use": "Lines the machine reading up with the proofread text, so every letter comes from the proofread text."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "The pamphlet is buried in a host text laid out the same way, which gives each score a scale."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "1,000 shuffled copies of the cipher give the second yardstick."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "A Gumbel curve fitted to the shuffled copies' best scores gives the p value."
+   }
+  ],
+  "A hidden acrostic in the pamphlet": [
+   {
+    "id": "acrostic",
+    "use": "The hidden message tested for, in line, sentence and paragraph initials."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each stretch on letter sequences, plus a bonus for dictionary words."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "Each stream is shuffled 1,000 times; the name search uses 2,000 shuffled sets."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "A Gumbel curve fitted to the shuffles gives each best stretch its p value."
+   },
+   {
+    "id": "wikisource-scan",
+    "use": "Words come from the proofread text and line breaks from the page images."
+   }
+  ],
+  "Alphabetical keys in sections, and large code tables": [
+   {
+    "id": "one-part-code",
+    "use": "First family: an alphabetical key that runs from A to Z two, three or four times."
+   },
+   {
+    "id": "alphabet-band-test",
+    "use": "His band idea, extended here to keys in sections with 25 cut points each."
+   },
+   {
+    "id": "simulated-annealing",
+    "use": "Fits the section breaks and cut points to each cipher and to 60 shuffled copies."
+   },
+   {
+    "id": "codebook-nomenclator",
+    "use": "Second family: tables of 1,000 to 1,700 numbers for letters, syllables and whole words."
+   },
+   {
+    "id": "monte-carlo",
+    "use": "Nine table designs are simulated, 2,000 fresh runs each, and compared with Cipher 3's fingerprint."
+   },
+   {
+    "id": "simulated-encoders",
+    "use": "The fitted model of an inventor sets how close to Cipher 3's fingerprint a run must come."
+   }
+  ],
+  "Hidden scrambling (transposition)": [
+   {
+    "id": "transposition",
+    "use": "The layer tested for: numbers written into a grid and read off in another order."
+   },
+   {
+    "id": "z340-solution",
+    "use": "Their test is used: count repeated number pairs at every spacing and along grid routes."
+   },
+   {
+    "id": "family-max",
+    "use": "The cipher's best order is compared with the best order shuffled copies reach."
+   },
+   {
+    "id": "drift-nulls",
+    "use": "Block shuffles and step walks keep Cipher 3's drift, so drift is not mistaken for a scramble."
+   },
+   {
+    "id": "iaaft-surrogates",
+    "use": "One of the drift-keeping comparison sets."
+   }
+  ],
+  "Strict rotating homophones": [
+   {
+    "id": "homophonic-substitution",
+    "use": "The habit tested for: using each letter's numbers in strict turn."
+   },
+   {
+    "id": "homophone-cycle-test",
+    "use": "Their test is run on every pair of numbers that each occur at least twice."
+   },
+   {
+    "id": "wald-wolfowitz",
+    "use": "Measures how cleanly each pair of numbers alternates."
+   },
+   {
+    "id": "drift-nulls",
+    "use": "Shuffles that keep the habit of not reusing recent numbers, which otherwise fakes rotation."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "Plain shuffles show the trap: against them genuine Cipher 2 seems to rotate."
+   }
+  ],
+  "Repeated words (Cipher 3)": [
+   {
+    "id": "isomorphs",
+    "use": "Each cipher is slid against itself at every offset to find stretches that share numbers in the same places."
+   },
+   {
+    "id": "family-max",
+    "use": "The best stretch over all offsets and settings is compared with the best that shuffled copies reach."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "Shuffled copies show what chance alone reaches."
+   },
+   {
+    "id": "simulated-encoders",
+    "use": "Simulated name lists encoded at Cipher 3's level of reuse show what a repetitive message would score."
+   }
+  ],
+  "Printed page as the source": [
+   {
+    "id": "ocr",
+    "use": "Reads the scan of the pamphlet's pages 17 to 20 to recover the printed lines."
+   },
+   {
+    "id": "needleman-wunsch",
+    "use": "Matches the machine reading word for word to the known text."
+   },
+   {
+    "id": "drift-nulls",
+    "use": "First comparison: every number nudged by 1 to 20 words, which keeps the shape and breaks any tie to exact spots."
+   },
+   {
+    "id": "simulated-encoders",
+    "use": "Second comparison: 2,000 sequences from the fitted inventor, who drifts without seeing the page."
+   },
+   {
+    "id": "holm",
+    "use": "Corrects for the 18 tests: nine features on two ciphers."
+   },
+   {
+    "id": "pre-registration",
+    "use": "The features and both comparisons were fixed before any number was looked up on the page."
+   }
+  ],
+  "Copying between ciphers": [
+   {
+    "id": "smith-waterman",
+    "use": "Finds the best stretch that lines up between two ciphers."
+   },
+   {
+    "id": "drift-nulls",
+    "use": "One cipher's numbers are shifted by 1 to 20, which keeps its neighborhoods and breaks exact matches."
+   },
+   {
+    "id": "planted-messages",
+    "use": "A made-up cipher that copies 40% of Cipher 3 in order shows what real copying scores."
+   }
+  ],
+  "Numbers as records, not letters": [
+   {
+    "id": "kruskal-wallis",
+    "use": "Asks whether the piles of every 2nd to 12th number differ in overall size."
+   },
+   {
+    "id": "chi-square",
+    "use": "Asks whether the piles differ in their size bands and in their digits."
+   },
+   {
+    "id": "drift-nulls",
+    "use": "Comparison copies are shuffled in blocks of 5 to 25 numbers, which keeps the slow drift."
+   },
+   {
+    "id": "family-max",
+    "use": "The strongest of the 33 checks is the score; the pass mark is what 1% of the copies reach."
+   }
+  ],
+  "Cipher 1's huge numbers as printer's slips": [
+   {
+    "id": "gillogly-strings",
+    "use": "The alphabet walk he found is what makes the test possible: it predicts the letters around each huge number."
+   },
+   {
+    "id": "alphabet-walk-model",
+    "use": "Scores how well each way of splitting a number in two fits the walk."
+   },
+   {
+    "id": "monte-carlo",
+    "use": "Random numbers from 1313 to 2999 are split the same way for comparison, and known pairs are merged 200 times as the planted check."
+   }
+  ],
+  "More cipher-side checks": [
+   {
+    "id": "playfair",
+    "use": "One of the second layers solved for on the Declaration decode. Its solver proved too unreliable to decide."
+   },
+   {
+    "id": "autokey",
+    "use": "Tested with the key running on from the message and from the cipher text."
+   },
+   {
+    "id": "hill",
+    "use": "Tested with 2 by 2 key grids."
+   },
+   {
+    "id": "transposition",
+    "use": "Rail fences of 2 to 10 rails and keyed grids are undone."
+   },
+   {
+    "id": "straddling-checkerboard",
+    "use": "The digits are read one or two at a time for each of the 45 possible grid layouts."
+   },
+   {
+    "id": "nulls",
+    "use": "Candidate blanks or word-break numbers are removed and the rest decoded."
+   }
+  ],
+  "Computer solver, no key": [
+   {
+    "id": "homophonic-substitution",
+    "use": "Every different number is treated as an unknown letter, with several numbers allowed per letter."
+   },
+   {
+    "id": "simulated-annealing",
+    "use": "Searches for the letter each number stands for: 3 million moves, restarted 6 times."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each trial reading on four-letter statistics from 23 million letters of period prose."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "The same solve on shuffled copies shows what a cipher with no language scores."
+   },
+   {
+    "id": "unicity-distance",
+    "use": "Explains the limit: Cipher 1 has barely enough text for any key-free solver to work."
+   },
+   {
+    "id": "planted-messages",
+    "use": "Eight simulated genuine ciphers at each size show what a real message would give."
+   }
+  ],
+  "Ciphers 1 and 3 solved together, as English prose": [
+   {
+    "id": "homophonic-substitution",
+    "use": "The two texts are joined as one cipher on the assumption that a single key made both."
+   },
+   {
+    "id": "simulated-annealing",
+    "use": "The solver from 'Computer solver, no key' is run on the joined text."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each trial reading on four-letter English statistics."
+   },
+   {
+    "id": "drift-nulls",
+    "use": "Shifted copies show how many numbers the two ciphers would share by chance."
+   },
+   {
+    "id": "planted-messages",
+    "use": "Simulated pairs that really share a key show what lift a genuine pair gives."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "Each solve is compared with the same text in shuffled order."
+   }
+  ],
+  "Other languages, no key (Cipher 3)": [
+   {
+    "id": "simulated-annealing",
+    "use": "The same solver, given each language's letter statistics in turn."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Four-letter statistics learned from about 25 million letters of books in each language."
+   },
+   {
+    "id": "planted-messages",
+    "use": "20 genuine ciphers of Cipher 3's size per language show how often a real one would be found."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "Cipher 3 is compared with 20 shuffled copies of itself."
+   },
+   {
+    "id": "project-gutenberg",
+    "use": "Supplies the books in each language."
+   }
+  ],
+  "Gap decoding": [
+   {
+    "id": "gap-decoding",
+    "use": "The solver under test: it reads the size of each jump as a hint to the letter."
+   },
+   {
+    "id": "simulated-annealing",
+    "use": "Searches for the letter each number stands for."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Three-letter statistics from 21 million letters of period prose score how English a reading looks."
+   },
+   {
+    "id": "hmm-em",
+    "use": "Models the jumps and gives the search its starting guess."
+   },
+   {
+    "id": "abc",
+    "use": "Fits simulated forward-scanning encoders to Cipher 3's real step pattern."
+   }
+  ],
+  "A stronger key-free solver": [
+   {
+    "id": "witten-bell",
+    "use": "Lets the language model judge each letter by the six before it, from 5.57 billion letters of books."
+   },
+   {
+    "id": "azdecrypt-annealing",
+    "use": "The search: one number's letter changed at a time, with many restarts."
+   },
+   {
+    "id": "adjacency-prior",
+    "use": "Their idea, built into the score: neighboring numbers are neighboring words of the key."
+   },
+   {
+    "id": "nuhn-benchmark",
+    "use": "Sets the entry test: the solver had to read at least 90% of Cipher 2 with no key."
+   },
+   {
+    "id": "kambhatla-neural",
+    "use": "The same idea was tried on Cipher 3 with a neural scorer trained on period text."
+   },
+   {
+    "id": "z340-solution",
+    "use": "Its lesson that hard ciphers need long letter statistics led to the seven-letter model."
+   }
+  ],
+  "Key search across Project Gutenberg": [
+   {
+    "id": "project-gutenberg",
+    "use": "The library searched: every book, read from every starting word."
+   },
+   {
+    "id": "sliding-key-search",
+    "use": "Each number n is read as the first letter of the n-th word from each start."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each reading on runs of four letters; the alarm is z 7 within a book."
+   },
+   {
+    "id": "held-out-halves",
+    "use": "Every alarm had to show that a start chosen on one half of the cipher also reads the other half."
+   },
+   {
+    "id": "alphabet-walk-detector",
+    "use": "A second detector looks for the pattern of Cipher 1's first part instead of English."
+   },
+   {
+    "id": "ashtonwallen",
+    "use": "Its search already counted hyphenated words as two, as Beale did; every book here is read both ways."
+   }
+  ],
+  "Slip-tolerant follow-up (Cipher 3)": [
+   {
+    "id": "slip-refinement",
+    "use": "Takes each promising start and lets the count shift at the ten-word marks."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each reading on four-letter English statistics."
+   },
+   {
+    "id": "planted-messages",
+    "use": "Made-up keys numbered with Beale's rate of slips show what a real slipped key gains."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "The pass mark comes from the top gains of books that are not keys."
+   },
+   {
+    "id": "project-gutenberg",
+    "use": "The candidates come from the main search of the library."
+   }
+  ],
+  "A slip-proof search for Cipher 1 part 2": [
+   {
+    "id": "viterbi",
+    "use": "Finds the best path of count shifts from one ten-word stretch to the next, for every starting word at once."
+   },
+   {
+    "id": "slip-refinement",
+    "use": "Each book's top candidate is then refined as in the earlier follow-up."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "The whole search is rerun on shuffled copies, a fresh shuffle for every book."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "A curve fitted to the top shuffled scores sets the mark at which the search expects 0.01 false alarms."
+   },
+   {
+    "id": "clopper-pearson",
+    "use": "Gives the range around each measured detection rate."
+   },
+   {
+    "id": "pre-registration",
+    "use": "The mark and the detection rate were fixed before the real cipher was scored."
+   }
+  ],
+  "Letter-count key search": [
+   {
+    "id": "hammer-letter-count",
+    "use": "The idea tested: number n is the n-th letter of the book, not the n-th word."
+   },
+   {
+    "id": "sliding-key-search",
+    "use": "Every book is read from every starting letter, about 22 billion starts per cipher."
+   },
+   {
+    "id": "alphabet-walk-detector",
+    "use": "A second pass looks for an alphabet walk in place of English."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "Curves fitted to chance scores project how high noise tops out over the whole run."
+   },
+   {
+    "id": "project-gutenberg",
+    "use": "The library searched."
+   }
+  ],
+  "A foreign-language message under an English book": [
+   {
+    "id": "sliding-key-search",
+    "use": "The word search is repeated once per language over every mainly English book."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Each language has its own scorer, built from books in that language."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "Shuffled copies of the ciphers are run on 2,000 books to see what chance scores."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "A curve fitted to those chance scores sets a pass mark for each language and cipher."
+   },
+   {
+    "id": "planted-messages",
+    "use": "A passage in each language is encoded on an English book with 10% of its numbers replaced."
+   },
+   {
+    "id": "pre-registration",
+    "use": "Every pass mark was set before the real ciphers were scored."
+   }
+  ],
+  "Numbers counted as words": [
+   {
+    "id": "book-cipher",
+    "use": "Tested with a different count: each run of digits and each '&' in the key counted as a word."
+   },
+   {
+    "id": "sliding-key-search",
+    "use": "Every book with enough numerals is read again from every starting word."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "The Declaration with numerals inserted is buried in the Federalist and a message encoded on it."
+   },
+   {
+    "id": "pre-registration",
+    "use": "The follow-up pass was registered before it scored anything."
+   }
+  ],
+  "Numbers copied from printed numerals": [
+   {
+    "id": "smith-waterman",
+    "use": "Finds the longest stretch of a cipher that turns up, in order, among a book's printed numbers."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "A match had to beat every shuffled copy across the whole search."
+   },
+   {
+    "id": "book-cipher",
+    "use": "Second question: number n read as the first letter of numbered item n, such as hymn n."
+   },
+   {
+    "id": "project-gutenberg",
+    "use": "Supplies the books whose printed numbers and numbered items are searched."
+   }
+  ],
+  "Period printings of the Declaration": [
+   {
+    "id": "matyas-collation",
+    "use": "His collation of period printings shaped the search, which reads on into the rest of each volume."
+   },
+   {
+    "id": "internet-archive",
+    "use": "Supplies the 119 scanned volumes that print the Declaration."
+   },
+   {
+    "id": "sliding-key-search",
+    "use": "Cipher 3 and Cipher 1's second part are slid over every starting word of every volume."
+   },
+   {
+    "id": "slip-refinement",
+    "use": "The 2,000 best starts in each volume are refined with the count allowed to drift as Beale's did."
+   },
+   {
+    "id": "planted-messages",
+    "use": "Planted keys are given each scan's own rate of split, merged and lost words."
+   }
+  ],
+  "Early American books outside Gutenberg": [
+   {
+    "id": "tcp",
+    "use": "American imprints from before 1801 and 18th-century British books."
+   },
+   {
+    "id": "docsouth",
+    "use": "Southern memoirs and narratives."
+   },
+   {
+    "id": "wright",
+    "use": "American fiction of 1851–75."
+   },
+   {
+    "id": "avalon",
+    "use": "The founding documents earlier searchers had named as candidate keys."
+   },
+   {
+    "id": "sliding-key-search",
+    "use": "Every document goes through the same word and letter searches as the main library."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "The Declaration is hidden inside 10 real files from the early American collection."
+   }
+  ],
+  "Virginia newspapers": [
+   {
+    "id": "chronicling-america",
+    "use": "Supplies the 48,069 Virginia newspaper pages."
+   },
+   {
+    "id": "hsieh",
+    "use": "The lead: he left 1820s Lynchburg newspapers as the untested home for a key to Cipher 3."
+   },
+   {
+    "id": "ocr-tolerant-matcher",
+    "use": "Lets the count stretch and slip through badly scanned text."
+   },
+   {
+    "id": "viterbi",
+    "use": "Finds the best path of count shifts inside the matcher."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "A generalized Pareto curve fitted to chance scores on real pages sets the pass mark."
+   },
+   {
+    "id": "bootstrap",
+    "use": "The pass mark is taken at the cautious end of the fitted curve's uncertainty."
+   }
+  ],
+  "Other reading rules across the library": [
+   {
+    "id": "book-cipher",
+    "use": "Tested under other rules: words counted backwards, the second or last letter, and others."
+   },
+   {
+    "id": "sliding-key-search",
+    "use": "Each text is rebuilt as the letters a rule would read, then searched from every start."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "Shuffled copies of the ciphers show what chance scores under each rule."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "A curve fitted to those chance scores sets each rule's alarm so the whole pass expects 0.01 false alarms."
+   },
+   {
+    "id": "planted-messages",
+    "use": "A message keyed under each rule in a real book, with a tenth of its numbers replaced."
+   },
+   {
+    "id": "project-gutenberg",
+    "use": "The library searched, with the period collections."
+   }
+  ],
+  "Could a genuine encoder have made Cipher 3?": [
+   {
+    "id": "simulated-encoders",
+    "use": "The software writers compared: one inventor and four kinds of genuine encoder."
+   },
+   {
+    "id": "abc",
+    "use": "Tunes each writer on ten coarse statistics of Cipher 3, from 300,000 simulated ciphers per model."
+   },
+   {
+    "id": "bayes-factor",
+    "use": "On the ten tuning statistics alone the two sides are tied, at 0.89."
+   },
+   {
+    "id": "posterior-predictive",
+    "use": "Each tuned writer is then judged on 23 other statistics, listed before any simulation ran."
+   },
+   {
+    "id": "thedecipherist-pairs",
+    "use": "The near-absence of repeated pairs first counted there is the statistic every genuine writer fails."
+   },
+   {
+    "id": "holarchic",
+    "use": "Its forward-scan hoax model was one of the model families this work grew from."
+   }
+  ],
+  "A person's random-number habits": [
+   {
+    "id": "rng-indices",
+    "use": "Eleven of these indices are computed on the last digit of every number."
+   },
+   {
+    "id": "beber-scacco",
+    "use": "Their digit-pair measures, adjusted for the tens digit, are part of the set."
+   },
+   {
+    "id": "angelike-musch",
+    "use": "Their model drives the planted check, and their 835 volunteers' sequences are the real-human comparison."
+   },
+   {
+    "id": "gaskell-bowern",
+    "use": "The guiding principle: compare with what people produce, not with dice."
+   },
+   {
+    "id": "simulated-encoders",
+    "use": "Simulated genuine encoders are the yardstick for 'not person-like'."
+   },
+   {
+    "id": "pre-registration",
+    "use": "The rule was written before scoring: beat 99.5% of both yardsticks."
+   }
+  ],
+  "Real historical ciphers as a yardstick": [
+   {
+    "id": "pair-excess",
+    "use": "The measure: repeated number pairs compared with 2,000 shuffles of the same numbers."
+   },
+   {
+    "id": "thedecipherist-pairs",
+    "use": "The repeated-pair count the measure is built on was first reported there."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "Shuffles of each cipher's own numbers set its chance level."
+   },
+   {
+    "id": "decode-copiale-borg",
+    "use": "The main sources of real hand-made ciphers; most records need an account."
+   },
+   {
+    "id": "zodiac-408",
+    "use": "One of the six public specimens."
+   },
+   {
+    "id": "wilkinson-letters",
+    "use": "A word-code specimen, kept as a secondary class."
+   }
+  ],
+  "Is Cipher 3 long enough?": [
+   {
+    "id": "ohaver-too-short",
+    "use": "The objection this test turns into a simulation."
+   },
+   {
+    "id": "kruh-hoax",
+    "use": "Repeated the objection; his article was the route to it."
+   },
+   {
+    "id": "monte-carlo",
+    "use": "20,000 made-up lists of 30 people are written in each of five formats and their letters counted."
+   }
+  ],
+  "Who wrote the letters?": [
+   {
+    "id": "friedman-kullback",
+    "use": "Their one-writer finding is the claim this test was built to check."
+   },
+   {
+    "id": "function-words",
+    "use": "The 100 most frequent function words, personal pronouns left out, are the fingerprint."
+   },
+   {
+    "id": "burrows-delta",
+    "use": "Reported alongside cosine Delta as the distance between texts."
+   },
+   {
+    "id": "cosine-delta",
+    "use": "The main distance: ranks the narrator against the period authors by closeness to the letters."
+   },
+   {
+    "id": "general-impostors",
+    "use": "100 rounds, each with a random half of the words and 20 random rivals."
+   },
+   {
+    "id": "project-gutenberg",
+    "use": "Supplies the 54 American authors used as rivals and for calibration."
+   }
+  ],
+  "When were the letters written?": [
+   {
+    "id": "nickell-anachronisms",
+    "use": "His argument that words in the letters are too late for 1822 is what this test measures."
+   },
+   {
+    "id": "google-ngram",
+    "use": "Gives each word's frequency in dated books, year by year."
+   },
+   {
+    "id": "word-dating-rule",
+    "use": "Dates each of the 797 word types; first checked on 20 words of known date."
+   },
+   {
+    "id": "roc-auc",
+    "use": "Measures how well the score separates genuine 1816–31 passages from 1879–89 ones."
+   },
+   {
+    "id": "murray-dictionaries",
+    "use": "Each late word is checked against dictionaries that date their examples."
+   },
+   {
+    "id": "internet-archive",
+    "use": "Supplies the dictionaries and a year-filtered full-text search."
+   }
+  ],
+  "Named suspects": [
+   {
+    "id": "function-words",
+    "use": "The same function-word contest as in 'Who wrote the letters?'."
+   },
+   {
+    "id": "cosine-delta",
+    "use": "Ranks Sherman's play among the rival authors."
+   },
+   {
+    "id": "general-impostors",
+    "use": "100 draws with a block of the play as the known text."
+   },
+   {
+    "id": "roc-auc",
+    "use": "Measures whether the test can bridge the gap between dialogue and narrative at all."
+   },
+   {
+    "id": "pre-registration",
+    "use": "The rule was fixed before scoring: below AUC 0.7 the result is too weak to decide."
+   },
+   {
+    "id": "internet-archive",
+    "use": "Supplies the text of Sherman's play New Market."
+   }
+  ],
+  "The letters' story against dated sources": [
+   {
+    "id": "nelson-archives",
+    "use": "His report on the Spanish Archives of New Mexico is one of the dated sources."
+   },
+   {
+    "id": "internet-archive",
+    "use": "Supplies the dated travel accounts and histories the claims are checked against."
+   }
+  ],
+  "Independent printings of the ciphers": [
+   {
+    "id": "nsa-files",
+    "use": "Hold the four printings that reached print without passing through the 2011 scan."
+   },
+   {
+    "id": "hart-typescript",
+    "use": "Its annotator's corrections are the one check on the 1885 print that bypasses Viemeister's book."
+   },
+   {
+    "id": "viemeister-facsimile",
+    "use": "Its facsimile, sharper than the scan, was transcribed blind and compared."
+   },
+   {
+    "id": "ocr",
+    "use": "The magazine pages are read by machine three ways."
+   },
+   {
+    "id": "needleman-wunsch",
+    "use": "Lines each machine reading up against my numbers."
+   },
+   {
+    "id": "grambihler-renumbering",
+    "use": "His lead explains why Hart's renumbered Cipher 2 cannot serve as a witness."
+   }
+  ],
+  "Two published solutions of Cipher 1": [
+   {
+    "id": "simpson-reading",
+    "use": "The first solution tested: are his 23 phrases really placed in Cipher 1?"
+   },
+   {
+    "id": "shuffle-test",
+    "use": "The phrases' letters should sit closer together in the real stream than in 2,000 shuffled copies."
+   },
+   {
+    "id": "bonferroni",
+    "use": "Two measures are tested, so each must reach p 0.005."
+   },
+   {
+    "id": "planted-messages",
+    "use": "Planted phrases test the method, and Cipher 2 serves as a check."
+   },
+   {
+    "id": "site-2009-reading",
+    "use": "The second solution tested: its six stated number-to-letter values are looked up."
+   },
+   {
+    "id": "book-cipher",
+    "use": "A book cipher fixes one letter for each number, which is what makes the lookup a fair test."
+   }
+  ],
+  "Carl Hammer's 1970 computer tests": [
+   {
+    "id": "hammer-signatures",
+    "use": "The 12 tests rebuilt from his paper and checked against his printed values."
+   },
+   {
+    "id": "hammer-letter-count",
+    "use": "His letter-counting ratio, given an invented-number range and planted letter-count ciphers."
+   },
+   {
+    "id": "nsa-files",
+    "use": "His paper is read from the NSA's released copy."
+   },
+   {
+    "id": "chi-square",
+    "use": "His remainder and letter-frequency tests."
+   },
+   {
+    "id": "simulated-encoders",
+    "use": "Invented-number sequences set the pass marks; simulated genuine encoders measure power."
+   },
+   {
+    "id": "planted-messages",
+    "use": "Planted genuine ciphers of each cipher's length and range."
+   },
+   {
+    "id": "family-max",
+    "use": "One pass mark across all 12 tests, so trying many cannot manufacture a call."
+   },
+   {
+    "id": "pre-registration",
+    "use": "Pass marks and power saved and committed before Ciphers 1 and 3 were scored."
+   }
+  ],
+  "Carl Nelson's 1970 key tests": [
+   {
+    "id": "nelson-key-samples",
+    "use": "His samples and his Jefferson key, rebuilt from his report and run exactly as he ran them."
+   },
+   {
+    "id": "nsa-files",
+    "use": "His 1970 and 1972 reports are read from the NSA's released copies."
+   },
+   {
+    "id": "sliding-key-search",
+    "use": "Jefferson's report and the Declaration read from every starting word, both ways."
+   },
+   {
+    "id": "ngram-scoring",
+    "use": "Scores each reading on runs of four letters."
+   },
+   {
+    "id": "planted-messages",
+    "use": "Planted keys at each cipher's length show what his method and the full search can see."
+   },
+   {
+    "id": "family-max",
+    "use": "One pass mark across every start and reading in a family."
+   },
+   {
+    "id": "pre-registration",
+    "use": "Pass marks and power saved and committed before Ciphers 1 and 3 were scored."
+   }
+  ],
+  "Books sold in Virginia, 1816–22": [
+   {
+    "id": "nelson-bookseller-keys",
+    "use": "The idea tested: the key was a book on sale near Beale."
+   },
+   {
+    "id": "chronicling-america",
+    "use": "Supplies the 1816–22 Virginia newspaper pages the advertisements come from."
+   },
+   {
+    "id": "internet-archive",
+    "use": "Supplies the 154 period scans of the advertised books and Reviews."
+   },
+   {
+    "id": "sliding-key-search",
+    "use": "Every scan goes through the same word, letter and backwards searches as the main library."
+   },
+   {
+    "id": "slip-refinement",
+    "use": "Promising starts in books of 20,000 words or more are allowed Beale-like slips."
+   },
+   {
+    "id": "planted-messages",
+    "use": "Planted keys at each scan's own error rate measure the power."
+   },
+   {
+    "id": "pre-registration",
+    "use": "Pass marks and power saved and committed before the ciphers were scored."
+   }
+  ],
+  "Named period books the library lacked": [
+   {
+    "id": "internet-archive",
+    "use": "Supplies the 76 scanned volumes."
+   },
+   {
+    "id": "ocr-tolerant-matcher",
+    "use": "Lets the count stretch and slip through scanned text."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "Keys planted at each group's measured scanning error."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "Sets the alarm level from chance scores."
+   }
+  ],
+  "English Wikisource": [
+   {
+    "id": "sliding-key-search",
+    "use": "Every text goes through the same word and letter searches as the main library."
+   },
+   {
+    "id": "slip-refinement",
+    "use": "Allows for Beale's miscounts and edition differences at each text's best starting points."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "Keys planted exactly and with slips and edition differences."
+   }
+  ],
+  "Newspaper articles, a second scan": [
+   {
+    "id": "chronicling-america",
+    "use": "The page images behind the second scan."
+   },
+   {
+    "id": "ocr-tolerant-matcher",
+    "use": "Run inside each article."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "Sets the alarm level from chance scores."
+   }
+  ],
+  "Statutes, state papers and a prayer book": [
+   {
+    "id": "ocr-tolerant-matcher",
+    "use": "Lets the count stretch and slip; every verdict on this card rests on it."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "Keys planted at the drift between real editions, or at each scan's measured error."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "Sets the alarm level from chance scores."
+   }
+  ],
+  "Alexandria newspapers and Virginia imprints, 1801–22": [
+   {
+    "id": "internet-archive",
+    "use": "Supplies the scans and the positions of their words."
+   },
+   {
+    "id": "ocr-tolerant-matcher",
+    "use": "Lets the count stretch and slip through scanned text."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "Keys planted at each group's measured scanning error, and on texts the newspapers reprint."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "Sets the alarm level from chance scores."
+   }
+  ],
+  "Two national libraries' scanned books, to 1885": [
+   {
+    "id": "ocr-tolerant-matcher",
+    "use": "Lets the count stretch and slip through scanned text."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "Keys numbered on a clean copy of a book and looked for in its scan."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "Sets the alarm levels from chance scores."
+   }
+  ],
+  "Peter Pilgrim's claimed opening": [
+   {
+    "id": "pilgrim-claim",
+    "use": "The claim tested: its 20 letters, as the opening of Cipher 1 and of Cipher 3."
+   },
+   {
+    "id": "book-cipher",
+    "use": "Each number gives the same letter every time, so 20 letters fix 20 numbers wherever they recur."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "The Declaration matches are scored against 2,000 shuffles of the phrase's own letters."
+   },
+   {
+    "id": "planted-messages",
+    "use": "The phrase planted in the Declaration and in held books, and true openings locked into simulated ciphers."
+   },
+   {
+    "id": "pre-registration",
+    "use": "All three pass marks and control rates were saved and committed before the real ciphers were scored."
+   },
+   {
+    "id": "project-gutenberg",
+    "use": "Most of the 10,215 books searched for a key."
+   },
+   {
+    "id": "tcp",
+    "use": "56 million words of American print of 1776–1800 for dating the spellings, and the 17th-century check."
+   },
+   {
+    "id": "docsouth",
+    "use": "Southern writing of the 19th century, where “sed” for “said” turns up as dialect."
+   },
+   {
+    "id": "azdecrypt-annealing",
+    "use": "The key-free solve, with the phrase's letters held fixed."
+   },
+   {
+    "id": "witten-bell",
+    "use": "The seven-letter language model that scores how English the rest of the decode reads."
+   }
+  ],
+  "holarchic's forward-scan hoax model": [
+   {
+    "id": "holarchic",
+    "use": "Its forward-scan hoax model is the thing being tested, refitted as they fitted it."
+   },
+   {
+    "id": "posterior-predictive",
+    "use": "The fitted model is asked for fresh ciphers (200 each) and judged on three statistics it was not tuned to."
+   },
+   {
+    "id": "abc",
+    "use": "The odds are recomputed with a genuine side that may use an unknown key and a realistic scanning habit."
+   }
+  ],
+  "American books and pamphlets, 1801–22": [
+   {
+    "id": "internet-archive",
+    "use": "Supplies the scans and their text layers."
+   },
+   {
+    "id": "ocr-tolerant-matcher",
+    "use": "Lets the count stretch and slip through scanned text."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "Keys planted at each scanner group's measured error."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "Sets the alarm level from chance scores."
+   },
+   {
+    "id": "held-out-halves",
+    "use": "Checks each crossing on the two halves of the cipher separately."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "A shuffled cipher over every unit shows how often chance crosses the alarm level."
+   }
+  ],
+  "American magazines, almanacs and government papers, 1801–22": [
+   {
+    "id": "internet-archive",
+    "use": "Supplies the scans and their text layers."
+   },
+   {
+    "id": "ocr-tolerant-matcher",
+    "use": "Lets the count stretch and slip through scanned text."
+   },
+   {
+    "id": "buried-key-control",
+    "use": "Keys planted at each scanner group's measured error."
+   },
+   {
+    "id": "extreme-value-tail",
+    "use": "Sets the alarm level from chance scores."
+   },
+   {
+    "id": "held-out-halves",
+    "use": "Checks each crossing on the two halves of the cipher separately."
+   },
+   {
+    "id": "shuffle-test",
+    "use": "A shuffled cipher over every stretch, run before the real ciphers were scored, sets the alarm level above chance."
+   }
+  ]
+ }
+}

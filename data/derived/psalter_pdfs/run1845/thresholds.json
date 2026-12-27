@@ -1,0 +1,106 @@
+{
+ "t": "2026-12-08 13:16:48",
+ "alpha_fw": 0.01,
+ "families": [
+  "word",
+  "verse",
+  "half",
+  "restart",
+  "gain"
+ ],
+ "alpha_group": 0.002,
+ "family_starts": {
+  "word": 342762,
+  "restart": 1200,
+  "verse": 2585,
+  "half": 6201
+ },
+ "null_starts": {
+  "hs1|B3": 6573450,
+  "hs1|B1": 6283800,
+  "hs1|B1_part2": 6283800,
+  "hs1|B1_in_key": 6524700,
+  "hs2|B3": 6594150,
+  "hs2|B1": 6304500,
+  "hs2|B1_part2": 6304500,
+  "hs2|B1_in_key": 6545400,
+  "verse|B3": 1746000,
+  "verse|B1_in_key": 1356000,
+  "half|B3": 1298500,
+  "half|B1": 333000,
+  "half|B1_part2": 333000,
+  "half|B1_in_key": 1136000
+ },
+ "null_max": {
+  "hs1|B3": 5.5631107179577794,
+  "hs1|B1": 5.484528223976635,
+  "hs1|B1_part2": 5.2076348195219735,
+  "hs1|B1_in_key": 5.758855682402432,
+  "hs2|B3": 5.271263937142084,
+  "hs2|B1": 5.980375419244334,
+  "hs2|B1_part2": 5.679775082662611,
+  "hs2|B1_in_key": 5.709112976864784,
+  "verse|B3": 4.659732398866581,
+  "verse|B1_in_key": 4.594702295741808,
+  "half|B3": 4.602345519351855,
+  "half|B1": 4.660435723653427,
+  "half|B1_part2": 4.341370377326927,
+  "half|B1_in_key": 4.518295010819937
+ },
+ "thr": {
+  "word": {
+   "fit": {
+    "hs1|B3": 6.532,
+    "hs1|B1": 6.664,
+    "hs1|B1_part2": 6.505,
+    "hs1|B1_in_key": 6.691,
+    "hs2|B3": 6.674,
+    "hs2|B1": 6.75,
+    "hs2|B1_part2": 6.195,
+    "hs2|B1_in_key": 6.78
+   },
+   "threshold": 7.0,
+   "floor": 7.0
+  },
+  "verse": {
+   "fit": {
+    "verse|B3": 4.886,
+    "verse|B1_in_key": 4.874
+   },
+   "threshold": 4.886,
+   "floor": 4.0
+  },
+  "half": {
+   "fit": {
+    "half|B3": 4.562,
+    "half|B1": 4.884,
+    "half|B1_part2": 5.091,
+    "half|B1_in_key": 4.507
+   },
+   "threshold": 5.091,
+   "floor": 4.0
+  },
+  "restart": {
+   "fit": {
+    "hs1|B3": 5.089,
+    "hs1|B1": 5.12,
+    "hs1|B1_part2": 4.961,
+    "hs1|B1_in_key": 5.127,
+    "hs2|B3": 5.136,
+    "hs2|B1": 5.109,
+    "hs2|B1_part2": 4.838,
+    "hs2|B1_in_key": 5.14
+   },
+   "threshold": 5.14,
+   "floor": 4.0
+  }
+ },
+ "gain": {
+  "B3": 2.231,
+  "B1_part2": 1.913
+ },
+ "refine_candidates": {
+  "B3": 6,
+  "B1_part2": 6
+ }
+}

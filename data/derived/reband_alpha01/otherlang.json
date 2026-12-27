@@ -1,0 +1,827 @@
+{
+ "created": "2026-12-10 04:33:38 EST",
+ "reproduction_check_at_5pct": [
+  {
+   "row": "H152",
+   "stored_power_at_5pct": 0.816,
+   "recomputed": 0.816,
+   "stored_empirical": 0.8,
+   "recomputed_empirical": 0.8,
+   "match": true
+  },
+  {
+   "row": "H154",
+   "stored_power_at_5pct": 0.564,
+   "recomputed": 0.564,
+   "stored_empirical": 0.5,
+   "recomputed_empirical": 0.5,
+   "match": true
+  },
+  {
+   "row": "H155",
+   "stored_power_at_5pct": 0.757,
+   "recomputed": 0.757,
+   "stored_empirical": 0.7,
+   "recomputed_empirical": 0.7,
+   "match": true
+  },
+  {
+   "row": "H156",
+   "stored_power_at_5pct": 0.968,
+   "recomputed": 0.968,
+   "stored_empirical": 0.9,
+   "recomputed_empirical": 0.9,
+   "match": true
+  },
+  {
+   "row": "H157",
+   "stored_power_at_5pct": 0.399,
+   "recomputed": 0.399,
+   "stored_empirical": 0.4,
+   "recomputed_empirical": 0.4,
+   "match": true
+  },
+  {
+   "row": "H158",
+   "stored_power_at_5pct": 0.563,
+   "recomputed": 0.563,
+   "stored_empirical": 0.55,
+   "recomputed_empirical": 0.55,
+   "match": true
+  },
+  {
+   "row": "H159",
+   "stored_power_at_5pct": 0.812,
+   "recomputed": 0.812,
+   "stored_empirical": 0.7,
+   "recomputed_empirical": 0.7,
+   "match": true
+  },
+  {
+   "row": "H160",
+   "stored_power_at_5pct": 0.975,
+   "recomputed": 0.975,
+   "stored_empirical": 0.9,
+   "recomputed_empirical": 0.9,
+   "match": true
+  },
+  {
+   "row": "H161",
+   "stored_power_at_5pct": 0.803,
+   "recomputed": 0.803,
+   "stored_empirical": 0.8,
+   "recomputed_empirical": 0.8,
+   "match": true
+  },
+  {
+   "row": "H162",
+   "stored_power_at_5pct": 0.986,
+   "recomputed": 0.986,
+   "stored_empirical": 0.95,
+   "recomputed_empirical": 0.95,
+   "match": true
+  },
+  {
+   "row": "H163",
+   "stored_power_at_5pct": 0.641,
+   "recomputed": 0.641,
+   "stored_empirical": 0.55,
+   "recomputed_empirical": 0.55,
+   "match": true
+  },
+  {
+   "row": "H164",
+   "stored_power_at_5pct": 0.855,
+   "recomputed": 0.855,
+   "stored_empirical": 0.8,
+   "recomputed_empirical": 0.8,
+   "match": true
+  },
+  {
+   "row": "H165",
+   "stored_power_at_5pct": 0.973,
+   "recomputed": 0.973,
+   "stored_empirical": 0.9,
+   "recomputed_empirical": 0.9,
+   "match": true
+  }
+ ],
+ "all_checks_match": true,
+ "rows": {
+  "H152": {
+   "label": "English, B1 part 2 + B3 (reference)",
+   "language": "en",
+   "target": "B1p2_B3",
+   "n": 932,
+   "k_symbols": 353,
+   "old": {
+    "status_power_at_5pct": 0.816,
+    "empirical_at_5pct": 0.8,
+    "separation_sigma": 2.54,
+    "real_z": 0.51,
+    "rank_among_genuine": 1
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.5863,
+    "power_parametric_boot95": [
+     0.356,
+     0.903
+    ],
+    "band_parametric": "evidence against",
+    "empirical": {
+     "k": 10,
+     "n": 20,
+     "rate": 0.5,
+     "wilson95": [
+      0.299,
+      0.701
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.348,
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 6,
+     "n": 20,
+     "rate": 0.3,
+     "wilson95": [
+      0.145,
+      0.519
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": 0.512,
+    "p_one_sided": 0.3043,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H154": {
+   "label": "Spanish, B3",
+   "language": "es",
+   "target": "B3",
+   "n": 618,
+   "k_symbols": 263,
+   "old": {
+    "status_power_at_5pct": 0.564,
+    "empirical_at_5pct": 0.5,
+    "separation_sigma": 1.81,
+    "real_z": 0.39,
+    "rank_among_genuine": 3
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.3017,
+    "power_parametric_boot95": [
+     0.148,
+     0.639
+    ],
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 7,
+     "n": 20,
+     "rate": 0.35,
+     "wilson95": [
+      0.181,
+      0.567
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.1296,
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 4,
+     "n": 20,
+     "rate": 0.2,
+     "wilson95": [
+      0.081,
+      0.416
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": 0.394,
+    "p_one_sided": 0.3468,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H155": {
+   "label": "French, B3",
+   "language": "fr",
+   "target": "B3",
+   "n": 618,
+   "k_symbols": 263,
+   "old": {
+    "status_power_at_5pct": 0.757,
+    "empirical_at_5pct": 0.7,
+    "separation_sigma": 2.34,
+    "real_z": -0.8,
+    "rank_among_genuine": 0
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.5063,
+    "power_parametric_boot95": [
+     0.284,
+     0.835
+    ],
+    "band_parametric": "evidence against",
+    "empirical": {
+     "k": 11,
+     "n": 20,
+     "rate": 0.55,
+     "wilson95": [
+      0.342,
+      0.742
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.2766,
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 6,
+     "n": 20,
+     "rate": 0.3,
+     "wilson95": [
+      0.145,
+      0.519
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": -0.799,
+    "p_one_sided": 0.7878,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H156": {
+   "label": "German, B3",
+   "language": "de",
+   "target": "B3",
+   "n": 618,
+   "k_symbols": 263,
+   "old": {
+    "status_power_at_5pct": 0.968,
+    "empirical_at_5pct": 0.9,
+    "separation_sigma": 3.49,
+    "real_z": -0.82,
+    "rank_among_genuine": 0
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.8781,
+    "power_parametric_boot95": [
+     0.719,
+     0.988
+    ],
+    "band_parametric": "closed",
+    "empirical": {
+     "k": 17,
+     "n": 20,
+     "rate": 0.85,
+     "wilson95": [
+      0.64,
+      0.948
+     ],
+     "band": "closed",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.7111,
+    "band_parametric": "evidence against",
+    "empirical": {
+     "k": 13,
+     "n": 20,
+     "rate": 0.65,
+     "wilson95": [
+      0.433,
+      0.819
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": -0.818,
+    "p_one_sided": 0.7934,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H157": {
+   "label": "Latin, B3",
+   "language": "la",
+   "target": "B3",
+   "n": 618,
+   "k_symbols": 263,
+   "old": {
+    "status_power_at_5pct": 0.399,
+    "empirical_at_5pct": 0.4,
+    "separation_sigma": 1.39,
+    "real_z": -0.52,
+    "rank_among_genuine": 0
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.1746,
+    "power_parametric_boot95": [
+     0.078,
+     0.462
+    ],
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 5,
+     "n": 20,
+     "rate": 0.25,
+     "wilson95": [
+      0.112,
+      0.469
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.0612,
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 1,
+     "n": 20,
+     "rate": 0.05,
+     "wilson95": [
+      0.009,
+      0.236
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": -0.521,
+    "p_one_sided": 0.699,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H158": {
+   "label": "Italian, B3",
+   "language": "it",
+   "target": "B3",
+   "n": 618,
+   "k_symbols": 263,
+   "old": {
+    "status_power_at_5pct": 0.563,
+    "empirical_at_5pct": 0.55,
+    "separation_sigma": 1.8,
+    "real_z": -0.25,
+    "rank_among_genuine": 0
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.3009,
+    "power_parametric_boot95": [
+     0.158,
+     0.661
+    ],
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 4,
+     "n": 20,
+     "rate": 0.2,
+     "wilson95": [
+      0.081,
+      0.416
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.1291,
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 1,
+     "n": 20,
+     "rate": 0.05,
+     "wilson95": [
+      0.009,
+      0.236
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": -0.247,
+    "p_one_sided": 0.5977,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H159": {
+   "label": "Dutch, B3",
+   "language": "nl",
+   "target": "B3",
+   "n": 618,
+   "k_symbols": 263,
+   "old": {
+    "status_power_at_5pct": 0.812,
+    "empirical_at_5pct": 0.7,
+    "separation_sigma": 2.53,
+    "real_z": -0.45,
+    "rank_among_genuine": 0
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.5807,
+    "power_parametric_boot95": [
+     0.313,
+     0.907
+    ],
+    "band_parametric": "evidence against",
+    "empirical": {
+     "k": 13,
+     "n": 20,
+     "rate": 0.65,
+     "wilson95": [
+      0.433,
+      0.819
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.3427,
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 9,
+     "n": 20,
+     "rate": 0.45,
+     "wilson95": [
+      0.258,
+      0.658
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": -0.449,
+    "p_one_sided": 0.6731,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H160": {
+   "label": "Spanish, B1 part 2 + B3",
+   "language": "es",
+   "target": "B1p2_B3",
+   "n": 932,
+   "k_symbols": 353,
+   "old": {
+    "status_power_at_5pct": 0.975,
+    "empirical_at_5pct": 0.9,
+    "separation_sigma": 3.69,
+    "real_z": -0.44,
+    "rank_among_genuine": 0
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.9047,
+    "power_parametric_boot95": [
+     0.722,
+     0.984
+    ],
+    "band_parametric": "closed",
+    "empirical": {
+     "k": 18,
+     "n": 20,
+     "rate": 0.9,
+     "wilson95": [
+      0.699,
+      0.972
+     ],
+     "band": "closed",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.7654,
+    "band_parametric": "evidence against",
+    "empirical": {
+     "k": 13,
+     "n": 20,
+     "rate": 0.65,
+     "wilson95": [
+      0.433,
+      0.819
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": -0.441,
+    "p_one_sided": 0.6705,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H161": {
+   "label": "French, B1 part 2 + B3",
+   "language": "fr",
+   "target": "B1p2_B3",
+   "n": 932,
+   "k_symbols": 353,
+   "old": {
+    "status_power_at_5pct": 0.803,
+    "empirical_at_5pct": 0.8,
+    "separation_sigma": 2.5,
+    "real_z": -0.84,
+    "rank_among_genuine": 0
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.5676,
+    "power_parametric_boot95": [
+     0.382,
+     0.88
+    ],
+    "band_parametric": "evidence against",
+    "empirical": {
+     "k": 11,
+     "n": 20,
+     "rate": 0.55,
+     "wilson95": [
+      0.342,
+      0.742
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.3305,
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 5,
+     "n": 20,
+     "rate": 0.25,
+     "wilson95": [
+      0.112,
+      0.469
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": -0.836,
+    "p_one_sided": 0.7985,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H162": {
+   "label": "German, B1 part 2 + B3",
+   "language": "de",
+   "target": "B1p2_B3",
+   "n": 932,
+   "k_symbols": 353,
+   "old": {
+    "status_power_at_5pct": 0.986,
+    "empirical_at_5pct": 0.95,
+    "separation_sigma": 4.31,
+    "real_z": -0.1,
+    "rank_among_genuine": 0
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.9488,
+    "power_parametric_boot95": [
+     0.788,
+     1.0
+    ],
+    "band_parametric": "closed",
+    "empirical": {
+     "k": 17,
+     "n": 20,
+     "rate": 0.85,
+     "wilson95": [
+      0.64,
+      0.948
+     ],
+     "band": "closed",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.8713,
+    "band_parametric": "closed",
+    "empirical": {
+     "k": 17,
+     "n": 20,
+     "rate": 0.85,
+     "wilson95": [
+      0.64,
+      0.948
+     ],
+     "band": "closed",
+     "interval_supports_band": false
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": -0.101,
+    "p_one_sided": 0.5401,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H163": {
+   "label": "Latin, B1 part 2 + B3",
+   "language": "la",
+   "target": "B1p2_B3",
+   "n": 932,
+   "k_symbols": 353,
+   "old": {
+    "status_power_at_5pct": 0.641,
+    "empirical_at_5pct": 0.55,
+    "separation_sigma": 2.01,
+    "real_z": -0.73,
+    "rank_among_genuine": 0
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.3747,
+    "power_parametric_boot95": [
+     0.218,
+     0.677
+    ],
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 10,
+     "n": 20,
+     "rate": 0.5,
+     "wilson95": [
+      0.299,
+      0.701
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.1766,
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 5,
+     "n": 20,
+     "rate": 0.25,
+     "wilson95": [
+      0.112,
+      0.469
+     ],
+     "band": "too weak to decide",
+     "interval_supports_band": true
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": -0.728,
+    "p_one_sided": 0.7666,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H164": {
+   "label": "Italian, B1 part 2 + B3",
+   "language": "it",
+   "target": "B1p2_B3",
+   "n": 932,
+   "k_symbols": 353,
+   "old": {
+    "status_power_at_5pct": 0.855,
+    "empirical_at_5pct": 0.8,
+    "separation_sigma": 2.7,
+    "real_z": 0.5,
+    "rank_among_genuine": 1
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.6468,
+    "power_parametric_boot95": [
+     0.379,
+     0.955
+    ],
+    "band_parametric": "evidence against",
+    "empirical": {
+     "k": 13,
+     "n": 20,
+     "rate": 0.65,
+     "wilson95": [
+      0.433,
+      0.819
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.4082,
+    "band_parametric": "too weak to decide",
+    "empirical": {
+     "k": 10,
+     "n": 20,
+     "rate": 0.5,
+     "wilson95": [
+      0.299,
+      0.701
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": 0.501,
+    "p_one_sided": 0.3082,
+    "exceeds_alpha01_threshold": false
+   }
+  },
+  "H165": {
+   "label": "Dutch, B1 part 2 + B3",
+   "language": "nl",
+   "target": "B1p2_B3",
+   "n": 932,
+   "k_symbols": 353,
+   "old": {
+    "status_power_at_5pct": 0.973,
+    "empirical_at_5pct": 0.9,
+    "separation_sigma": 3.66,
+    "real_z": 1.16,
+    "rank_among_genuine": 1
+   },
+   "alpha01_family1": {
+    "z": 2.3263478740408408,
+    "power_parametric": 0.8995,
+    "power_parametric_boot95": [
+     0.658,
+     0.996
+    ],
+    "band_parametric": "closed",
+    "empirical": {
+     "k": 17,
+     "n": 20,
+     "rate": 0.85,
+     "wilson95": [
+      0.64,
+      0.948
+     ],
+     "band": "closed",
+     "interval_supports_band": false
+    }
+   },
+   "alpha01_bonferroni6": {
+    "z": 2.9351994688666987,
+    "power_parametric": 0.7568,
+    "band_parametric": "evidence against",
+    "empirical": {
+     "k": 14,
+     "n": 20,
+     "rate": 0.7,
+     "wilson95": [
+      0.481,
+      0.855
+     ],
+     "band": "evidence against",
+     "interval_supports_band": false
+    }
+   },
+   "real_cipher_unchanged": {
+    "real_z": 1.155,
+    "p_one_sided": 0.124,
+    "exceeds_alpha01_threshold": false
+   }
+  }
+ }
+}

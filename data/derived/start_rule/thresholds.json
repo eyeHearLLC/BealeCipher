@@ -1,0 +1,225 @@
+{
+ "frozen_at": "2026-12-08T13:26:35",
+ "seed": 2026120801,
+ "alpha": 0.01,
+ "n_null_docs": 9038,
+ "q_tail": 0.95,
+ "targets": {
+  "B3": {
+   "n_docs": 9038,
+   "n_english_docs_pass": 10750,
+   "shortlist_fraction": 0.2791,
+   "null_quantile_cutoff_z": 4.248,
+   "real_cutoff_z_K3000": 4.2136,
+   "null_share_above_real_cutoff": 0.3083,
+   "thr": {
+    "3000|1": {
+     "n_pop": 2522,
+     "tail": {
+      "u": 0.9639499999999998,
+      "beta": 0.19549881889763804,
+      "p_u": 0.050000000000000044,
+      "n": 2522
+     },
+     "family_size": 3000,
+     "threshold": 2.844,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 1.286,
+     "gain_max": 2.174
+    },
+    "3000|3": {
+     "n_pop": 2522,
+     "tail": {
+      "u": 1.32795,
+      "beta": 0.2091444881889764,
+      "p_u": 0.050000000000000044,
+      "n": 2522
+     },
+     "family_size": 3000,
+     "threshold": 3.339,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 1.664,
+     "gain_max": 2.174
+    },
+    "3000|10": {
+     "n_pop": 2522,
+     "tail": {
+      "u": 1.739,
+      "beta": 0.20303968253968246,
+      "p_u": 0.050000000000000044,
+      "n": 2522
+     },
+     "family_size": 3000,
+     "threshold": 3.691,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 2.086,
+     "gain_max": 2.558
+    },
+    "all|1": {
+     "n_pop": 9038,
+     "tail": {
+      "u": 1.053,
+      "beta": 0.20100447427293072,
+      "p_u": 0.050000000000000044,
+      "n": 9038
+     },
+     "family_size": 10750,
+     "threshold": 3.242,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 1.353,
+     "gain_max": 2.34
+    },
+    "all|3": {
+     "n_pop": 9038,
+     "tail": {
+      "u": 1.424,
+      "beta": 0.18216964285714293,
+      "p_u": 0.050000000000000044,
+      "n": 9038
+     },
+     "family_size": 10750,
+     "threshold": 3.408,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 1.696,
+     "gain_max": 3.035
+    },
+    "all|10": {
+     "n_pop": 9038,
+     "tail": {
+      "u": 1.801,
+      "beta": 0.1883861607142858,
+      "p_u": 0.050000000000000044,
+      "n": 9038
+     },
+     "family_size": 10750,
+     "threshold": 3.853,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 2.102,
+     "gain_max": 3.04
+    }
+   },
+   "a2": {
+    "null_docs": 9038,
+    "base_pass_at_3.0": 0,
+    "refit_min_quantiles": {
+     "0.5": 2.65,
+     "0.9": 3.57,
+     "0.99": 4.31,
+     "0.999": 5.01
+    },
+    "refit_pass_at_3.0": 2856,
+    "refit_cutoff": 5.5,
+    "refit_null_max": 5.43,
+    "refit_rule": "smallest cutoff in 3.0, 3.25, ... such that no null document has both halves at or above it"
+   }
+  },
+  "B1_part2": {
+   "n_docs": 9038,
+   "n_english_docs_pass": 10004,
+   "shortlist_fraction": 0.2999,
+   "null_quantile_cutoff_z": 4.385,
+   "real_cutoff_z_K3000": 4.3875,
+   "null_share_above_real_cutoff": 0.2971,
+   "thr": {
+    "3000|1": {
+     "n_pop": 2713,
+     "tail": {
+      "u": 0.5432000000000003,
+      "beta": 0.1867926470588232,
+      "p_u": 0.050000000000000044,
+      "n": 2713
+     },
+     "family_size": 3000,
+     "threshold": 2.339,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 0.835,
+     "gain_max": 1.408
+    },
+    "3000|3": {
+     "n_pop": 2713,
+     "tail": {
+      "u": 0.8974000000000001,
+      "beta": 0.18427647058823518,
+      "p_u": 0.050000000000000044,
+      "n": 2713
+     },
+     "family_size": 3000,
+     "threshold": 2.669,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 1.184,
+     "gain_max": 1.86
+    },
+    "3000|10": {
+     "n_pop": 2713,
+     "tail": {
+      "u": 1.2984,
+      "beta": 0.18815147058823528,
+      "p_u": 0.050000000000000044,
+      "n": 2713
+     },
+     "family_size": 3000,
+     "threshold": 3.108,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 1.594,
+     "gain_max": 2.117
+    },
+    "all|1": {
+     "n_pop": 9038,
+     "tail": {
+      "u": 0.6721499999999997,
+      "beta": 0.21177920353982332,
+      "p_u": 0.050000000000000044,
+      "n": 9038
+     },
+     "family_size": 10004,
+     "threshold": 2.964,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 1.022,
+     "gain_max": 1.899
+    },
+    "all|3": {
+     "n_pop": 9038,
+     "tail": {
+      "u": 1.043,
+      "beta": 0.2077472283813748,
+      "p_u": 0.050000000000000044,
+      "n": 9038
+     },
+     "family_size": 10004,
+     "threshold": 3.291,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 1.387,
+     "gain_max": 2.213
+    },
+    "all|10": {
+     "n_pop": 9038,
+     "tail": {
+      "u": 1.476,
+      "beta": 0.22900000000000004,
+      "p_u": 0.050000000000000044,
+      "n": 9038
+     },
+     "family_size": 10004,
+     "threshold": 3.954,
+     "null_exceed_at_threshold": 0,
+     "gain_q99": 1.82,
+     "gain_max": 3.049
+    }
+   },
+   "a2": {
+    "null_docs": 9038,
+    "base_pass_at_3.0": 0,
+    "refit_min_quantiles": {
+     "0.5": 1.99,
+     "0.9": 2.92,
+     "0.99": 3.62,
+     "0.999": 4.23
+    },
+    "refit_pass_at_3.0": 737,
+    "refit_cutoff": 4.75,
+    "refit_null_max": 4.52,
+    "refit_rule": "smallest cutoff in 3.0, 3.25, ... such that no null document has both halves at or above it"
+   }
+  }
+ }
+}

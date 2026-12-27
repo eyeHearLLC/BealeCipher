@@ -1,0 +1,92 @@
+19:02:00 h121 none 0  elapsed 2s
+19:02:14 h121 none 10  elapsed 15s
+19:02:28 h121 none 20  elapsed 30s
+19:02:42 h121 none 30  elapsed 43s
+19:02:55 h121 none 40  elapsed 56s
+19:03:08 h121 none 50  elapsed 70s
+19:03:22 h121 none 60  elapsed 83s
+19:03:35 h121 none 70  elapsed 97s
+19:03:49 h121 none 80  elapsed 110s
+19:04:02 h121 none 90  elapsed 123s
+19:04:14 h121 period 0  elapsed 136s
+19:04:27 h121 period 10  elapsed 149s
+19:04:41 h121 period 20  elapsed 162s
+19:04:53 h121 period 30  elapsed 175s
+19:05:06 h121 period 40  elapsed 188s
+19:05:20 h121 period 50  elapsed 202s
+19:05:36 h121 period 60  elapsed 218s
+19:05:49 h121 period 70  elapsed 231s
+19:06:02 h121 period 80  elapsed 244s
+19:06:15 h121 period 90  elapsed 257s
+19:06:28 h121 columnar 0  elapsed 270s
+19:06:42 h121 columnar 10  elapsed 283s
+19:06:55 h121 columnar 20  elapsed 297s
+19:07:09 h121 columnar 30  elapsed 310s
+19:07:21 h121 columnar 40  elapsed 323s
+19:07:34 h121 columnar 50  elapsed 336s
+19:07:48 h121 columnar 60  elapsed 349s
+19:08:01 h121 columnar 70  elapsed 363s
+19:08:15 h121 columnar 80  elapsed 377s
+19:08:29 h121 columnar 90  elapsed 391s
+19:08:42 h121 done
+19:08:49 h134 scan_B3fit/names_full 0  elapsed 6s
+19:09:54 h134 scan_B3fit/names_full 10  elapsed 72s
+19:11:00 h134 scan_B3fit/names_full 20  elapsed 137s
+19:12:06 h134 scan_B3fit/names_full 30  elapsed 204s
+19:13:13 h134 scan_B3fit/names_full 40  elapsed 271s
+19:14:21 h134 scan_B3fit/names_full 50  elapsed 338s
+19:15:23 h134 scan_B3fit/names_full 60  elapsed 401s
+19:16:29 h134 scan_B3fit/names_full 70  elapsed 466s
+19:17:37 h134 scan_B3fit/names_full 80  elapsed 535s
+19:18:40 h134 scan_B3fit/names_full 90  elapsed 598s
+19:19:45 h134 scan_B3fit/names_full 100  elapsed 663s
+19:20:53 h134 scan_B3fit/names_full 110  elapsed 731s
+19:21:58 h134 scan_B3fit/iid_letters 0  elapsed 796s
+19:23:02 h134 scan_B3fit/iid_letters 10  elapsed 860s
+19:24:13 h134 scan_B3fit/iid_letters 20  elapsed 930s
+19:25:19 h134 scan_B3fit/iid_letters 30  elapsed 997s
+19:26:29 h134 scan_B3fit/iid_letters 40  elapsed 1067s
+19:27:35 h134 scan_B3fit/iid_letters 50  elapsed 1132s
+19:28:40 h134 scan_B3fit/iid_letters 60  elapsed 1198s
+19:29:48 h134 scan_B3fit/iid_letters 70  elapsed 1266s
+19:30:45 h134 done
+19:30:47 determinism check: True
+19:30:49 numbermaps rule rev_doi done in 2s (est 0s); elapsed 2s
+19:30:50 numbermaps rule affine24 done in 1s (est 1s); elapsed 3s
+19:30:52 numbermaps rule affine25 done in 2s (est 1s); elapsed 4s
+19:30:53 numbermaps rule affine26 done in 1s (est 2s); elapsed 5s
+19:31:08 numbermaps rule poly5 done in 16s (est 28s); elapsed 21s
+19:31:48 numbermaps rule poly6 done in 40s (est 69s); elapsed 61s
+19:33:47 numbermaps rule mod24 done in 119s (est 90s); elapsed 180s
+19:35:09 numbermaps rule progplus26 done in 82s (est 94s); elapsed 261s
+19:36:27 numbermaps rule mod26 done in 78s (est 114s); elapsed 340s
+19:37:51 numbermaps rule mod20 done in 84s (est 115s); elapsed 424s
+19:39:14 numbermaps rule mod21 done in 83s (est 116s); elapsed 507s
+19:40:32 numbermaps rule diff26 done in 78s (est 122s); elapsed 585s
+19:41:50 numbermaps rule progminus26 done in 78s (est 128s); elapsed 663s
+19:43:11 numbermaps rule mod23 done in 81s (est 130s); elapsed 743s
+19:44:32 numbermaps rule mod22 done in 81s (est 131s); elapsed 825s
+19:45:50 numbermaps rule mod25 done in 78s (est 135s); elapsed 902s
+19:47:42 numbermaps rule droot done in 112s (est 144s); elapsed 1015s
+19:49:28 numbermaps rule last1 done in 106s (est 149s); elapsed 1121s
+19:51:30 numbermaps rule mod30 done in 122s (est 164s); elapsed 1243s
+19:53:39 numbermaps rule mod36 done in 128s (est 182s); elapsed 1371s
+19:55:48 numbermaps rule mod37 done in 130s (est 186s); elapsed 1501s
+19:57:04 numbermaps rule dsum done in 76s (est 189s); elapsed 1577s
+19:59:14 numbermaps rule mod38 done in 130s (est 205s); elapsed 1707s
+20:01:21 numbermaps rule mod33 done in 127s (est 205s); elapsed 1834s
+20:03:38 numbermaps rule mod52 done in 136s (est 208s); elapsed 1970s
+20:05:49 numbermaps rule mod40 done in 132s (est 213s); elapsed 2102s
+20:07:57 numbermaps rule mod32 done in 128s (est 226s); elapsed 2229s
+20:10:22 numbermaps rule mod35 done in 145s (est 230s); elapsed 2374s
+20:12:33 numbermaps rule mod31 done in 132s (est 232s); elapsed 2506s
+20:14:42 numbermaps rule mod27 done in 129s (est 237s); elapsed 2635s
+20:17:00 numbermaps rule mod39 done in 138s (est 238s); elapsed 2773s
+20:19:38 numbermaps rule mod34 done in 158s (est 255s); elapsed 2931s
+20:22:25 numbermaps rule mod28 done in 166s (est 300s); elapsed 3097s
+20:26:19 numbermaps rule mod29 done in 235s (est 357s); elapsed 3332s
+20:41:03 numbermaps rule div10 done in 884s (est 860s); elapsed 4215s
+20:52:35 numbermaps rule last2 done in 692s (est 1098s); elapsed 4908s
+21:02:40 numbermaps rule stream3o2 done in 605s (est 1151s); elapsed 5512s
+21:02:40 numbermaps stopped: budget: next rule div9 projected 1204s with 5512s used of 6600s
+21:02:40 wrote results/reband_alpha01.json

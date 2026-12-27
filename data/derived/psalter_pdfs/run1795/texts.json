@@ -1,0 +1,34 @@
+{
+ "psalms": 140,
+ "verses": 2452,
+ "sidebars": 1799,
+ "words_hs1": 45005,
+ "words_hs2": 45115,
+ "verse_units": 2452,
+ "half_units": 3276,
+ "sidebar_per_word": 0.03997,
+ "targets_by_stream": {
+  "hs1": [
+   "B3",
+   "B1",
+   "B1_part2",
+   "B1_in_key"
+  ],
+  "hs2": [
+   "B3",
+   "B1",
+   "B1_part2",
+   "B1_in_key"
+  ],
+  "verse": [
+   "B3",
+   "B1_in_key"
+  ],
+  "half": [
+   "B3",
+   "B1",
+   "B1_part2",
+   "B1_in_key"
+  ]
+ }
+}

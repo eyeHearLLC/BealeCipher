@@ -1,0 +1,12 @@
+tier	new_items	held_or_listed	exact_files	exact_bytes	est_bytes	est_low95	est_high95	fetch_hours_1rps	sizing_hours	note
+T1	8259	1453	8195	5904994301				2.29	2.52	exact (metadata API)
+T2	906	26						0.25	0.28	
+T2s	5429	130						1.51	1.66	
+T3	32934	689						9.15	10.06	
+T3s	7982	37						2.22	2.44	
+T4	21621	255						6.01	6.61	
+T4s	37244	3172						10.35	11.38	
+X	1861	10						0.52	0.57	
+T2_all_ESTIMATE	6335				7481493318	6376339113	8586647522	1.76	1.94	ESTIMATE from sample
+T3_all_ESTIMATE	40916				34733742766	27923421661	41544063872	11.37	12.5	ESTIMATE from sample
+T4_all_ESTIMATE	58865				24377469008	17104120621	31650817395	16.35	17.99	ESTIMATE from sample

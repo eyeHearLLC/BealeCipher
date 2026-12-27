@@ -1,0 +1,602 @@
+{
+ "status": "gate not met; stopped before stage B; no real cipher scored",
+ "date": "2026-12-08",
+ "gate": 0.5,
+ "final_variant": "rep_J20",
+ "matcher": {
+  "w": 12,
+  "pen": 8.0,
+  "pen_marker": 30.0,
+  "escale": 0.5,
+  "pen_us": [
+   6.0,
+   14.0
+  ],
+  "max_iter": 12,
+  "stride": 60,
+  "J": 20.0,
+  "R": 150,
+  "brk_window": 40
+ },
+ "code_sha256": "1c6928e927ed2dff105e5744e0651f49b812633a3255bbdacd4bfc70b0396c55",
+ "frozen_at": "2026-12-08 00:07:19",
+ "null": {
+  "variant": "rep_J20",
+  "issues": 135,
+  "unit_scans": 810,
+  "candidates": 134619,
+  "family": {
+   "issues": 2213,
+   "units": 4426,
+   "K": 744272
+  },
+  "gpd": {
+   "n": 134619,
+   "u": 2.843443703601147,
+   "xi": -0.10869165265359637,
+   "sigma": 0.6118679227320466,
+   "T_point": 7.177969575587571,
+   "T_up95": 8.385134812320848,
+   "K": 744272,
+   "q999": 4.035407232797381,
+   "max": 7.3758901046408045
+  },
+  "null_maximum_rz": 7.3758901046408045,
+  "five_highest_unit_maxima": [
+   7.376,
+   7.052,
+   5.737,
+   5.638,
+   5.486
+  ],
+  "threshold": 8.385,
+  "threshold_rule": "the larger of the GPD upper 95% value at alpha = 0.01 over K and the null's own maximum",
+  "m844_threshold_B3": 6.5195725164551925
+ },
+ "natural_held": {
+  "half": "held",
+  "trials": 200,
+  "threshold": 8.385,
+  "rep_J20": {
+   "found": 13,
+   "trials": 200,
+   "power": 0.065,
+   "ci95": [
+    0.038,
+    0.108
+   ],
+   "at_6.52": {
+    "found": 21,
+    "trials": 200,
+    "power": 0.105,
+    "ci95": [
+     0.07,
+     0.155
+    ]
+   },
+   "at_7.0": {
+    "found": 19,
+    "trials": 200,
+    "power": 0.095,
+    "ci95": [
+     0.062,
+     0.144
+    ]
+   },
+   "at_8.0": {
+    "found": 16,
+    "trials": 200,
+    "power": 0.08,
+    "ci95": [
+     0.05,
+     0.126
+    ]
+   },
+   "key_recovered_at_any_rz": 44,
+   "median_rz_of_recovered_keys": 6.448,
+   "per_issue_found_of_trials": {
+    "V0227": [
+     0,
+     17
+    ],
+    "V0356": [
+     0,
+     17
+    ],
+    "V0410": [
+     7,
+     20
+    ],
+    "V0627": [
+     0,
+     17
+    ],
+    "V0658": [
+     0,
+     27
+    ],
+    "V1096": [
+     2,
+     13
+    ],
+    "V1325": [
+     0,
+     17
+    ],
+    "V1365": [
+     0,
+     14
+    ],
+    "V2179": [
+     0,
+     16
+    ],
+    "V2227": [
+     0,
+     28
+    ],
+    "V2332": [
+     4,
+     14
+    ]
+   }
+  },
+  "raw_J0": {
+   "found": 11,
+   "trials": 200,
+   "power": 0.055,
+   "ci95": [
+    0.031,
+    0.096
+   ],
+   "at_6.52": {
+    "found": 20,
+    "trials": 200,
+    "power": 0.1,
+    "ci95": [
+     0.066,
+     0.149
+    ]
+   },
+   "at_7.0": {
+    "found": 18,
+    "trials": 200,
+    "power": 0.09,
+    "ci95": [
+     0.058,
+     0.138
+    ]
+   },
+   "at_8.0": {
+    "found": 11,
+    "trials": 200,
+    "power": 0.055,
+    "ci95": [
+     0.031,
+     0.096
+    ]
+   },
+   "key_recovered_at_any_rz": 62,
+   "median_rz_of_recovered_keys": 5.249,
+   "per_issue_found_of_trials": {
+    "V0227": [
+     0,
+     17
+    ],
+    "V0356": [
+     0,
+     17
+    ],
+    "V0410": [
+     4,
+     20
+    ],
+    "V0627": [
+     0,
+     17
+    ],
+    "V0658": [
+     1,
+     27
+    ],
+    "V1096": [
+     3,
+     13
+    ],
+    "V1325": [
+     0,
+     17
+    ],
+    "V1365": [
+     0,
+     14
+    ],
+    "V2179": [
+     0,
+     16
+    ],
+    "V2227": [
+     0,
+     28
+    ],
+    "V2332": [
+     3,
+     14
+    ]
+   }
+  },
+  "rep_J0": {
+   "found": 9,
+   "trials": 200,
+   "power": 0.045,
+   "ci95": [
+    0.024,
+    0.083
+   ],
+   "at_6.52": {
+    "found": 20,
+    "trials": 200,
+    "power": 0.1,
+    "ci95": [
+     0.066,
+     0.149
+    ]
+   },
+   "at_7.0": {
+    "found": 17,
+    "trials": 200,
+    "power": 0.085,
+    "ci95": [
+     0.054,
+     0.132
+    ]
+   },
+   "at_8.0": {
+    "found": 11,
+    "trials": 200,
+    "power": 0.055,
+    "ci95": [
+     0.031,
+     0.096
+    ]
+   },
+   "key_recovered_at_any_rz": 67,
+   "median_rz_of_recovered_keys": 4.769,
+   "per_issue_found_of_trials": {
+    "V0227": [
+     0,
+     17
+    ],
+    "V0356": [
+     0,
+     17
+    ],
+    "V0410": [
+     4,
+     20
+    ],
+    "V0627": [
+     0,
+     17
+    ],
+    "V0658": [
+     0,
+     27
+    ],
+    "V1096": [
+     3,
+     13
+    ],
+    "V1325": [
+     0,
+     17
+    ],
+    "V1365": [
+     0,
+     14
+    ],
+    "V2179": [
+     0,
+     16
+    ],
+    "V2227": [
+     0,
+     28
+    ],
+    "V2332": [
+     2,
+     14
+    ]
+   }
+  },
+  "raw_J20": {
+   "found": 9,
+   "trials": 200,
+   "power": 0.045,
+   "ci95": [
+    0.024,
+    0.083
+   ],
+   "at_6.52": {
+    "found": 17,
+    "trials": 200,
+    "power": 0.085,
+    "ci95": [
+     0.054,
+     0.132
+    ]
+   },
+   "at_7.0": {
+    "found": 17,
+    "trials": 200,
+    "power": 0.085,
+    "ci95": [
+     0.054,
+     0.132
+    ]
+   },
+   "at_8.0": {
+    "found": 13,
+    "trials": 200,
+    "power": 0.065,
+    "ci95": [
+     0.038,
+     0.108
+    ]
+   },
+   "key_recovered_at_any_rz": 40,
+   "median_rz_of_recovered_keys": 6.239,
+   "per_issue_found_of_trials": {
+    "V0227": [
+     0,
+     17
+    ],
+    "V0356": [
+     0,
+     17
+    ],
+    "V0410": [
+     5,
+     20
+    ],
+    "V0627": [
+     0,
+     17
+    ],
+    "V0658": [
+     0,
+     27
+    ],
+    "V1096": [
+     1,
+     13
+    ],
+    "V1325": [
+     0,
+     17
+    ],
+    "V1365": [
+     0,
+     14
+    ],
+    "V2179": [
+     0,
+     16
+    ],
+    "V2227": [
+     0,
+     28
+    ],
+    "V2332": [
+     3,
+     14
+    ]
+   }
+  }
+ },
+ "repair_counts_hs1_all_135_issues": {
+  "tokens": 1561318,
+  "repaired_tokens": 1555322,
+  "breaks": 2864,
+  "first_letter": 27877,
+  "merge": 13648,
+  "split": 7652
+ },
+ "events_held": {
+  "raw": {
+   "issues": 67,
+   "stretches": 1013,
+   "reference_words_in_stretches": 27799,
+   "share_in_stretches_ge_150": 0.59,
+   "share_in_stretches_ge_975": 0.104,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 1473,
+   "median_longest_stretch_per_issue": 94.0,
+   "issues_with_a_stretch_ge_975": 2,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 29601,
+    "share_in_runs_ge_975": 0.237,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 2701,
+    "median_longest_run_per_issue": 117.0,
+    "issues_with_a_run_ge_975": 4
+   },
+   "aligned_words": 13609,
+   "aligned_words_all_windows": 15001,
+   "event_rate": 0.07282,
+   "wrong_first_letter": 0.09182,
+   "words_read_exactly": 0.63,
+   "mix": {
+    "split": 0.0377,
+    "merge": 0.02873,
+    "drop": 0.00132,
+    "insert": 0.00338,
+    "drop_run": 0.00044,
+    "insert_run": 0.00125
+   }
+  },
+  "rep": {
+   "issues": 67,
+   "stretches": 1090,
+   "reference_words_in_stretches": 28558,
+   "share_in_stretches_ge_150": 0.587,
+   "share_in_stretches_ge_975": 0.101,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 1485,
+   "median_longest_stretch_per_issue": 94.0,
+   "issues_with_a_stretch_ge_975": 2,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 30419,
+    "share_in_runs_ge_975": 0.231,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 2701,
+    "median_longest_run_per_issue": 117.0,
+    "issues_with_a_run_ge_975": 4
+   },
+   "aligned_words": 13766,
+   "aligned_words_all_windows": 15174,
+   "event_rate": 0.06821,
+   "wrong_first_letter": 0.08835,
+   "words_read_exactly": 0.6395,
+   "mix": {
+    "split": 0.03487,
+    "merge": 0.02717,
+    "drop": 0.00138,
+    "insert": 0.00349,
+    "drop_run": 0.00044,
+    "insert_run": 0.00087
+   }
+  }
+ },
+ "events_dev": {
+  "raw": {
+   "issues": 68,
+   "stretches": 1065,
+   "reference_words_in_stretches": 23877,
+   "share_in_stretches_ge_150": 0.593,
+   "share_in_stretches_ge_975": 0.071,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 1691,
+   "median_longest_stretch_per_issue": 69.0,
+   "issues_with_a_stretch_ge_975": 1,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 24574,
+    "share_in_runs_ge_975": 0.264,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 2226,
+    "median_longest_run_per_issue": 88.0,
+    "issues_with_a_run_ge_975": 4
+   },
+   "aligned_words": 12375,
+   "aligned_words_all_windows": 13138,
+   "event_rate": 0.07459,
+   "wrong_first_letter": 0.07273,
+   "words_read_exactly": 0.6752,
+   "mix": {
+    "split": 0.03984,
+    "merge": 0.02877,
+    "drop": 0.00073,
+    "insert": 0.00347,
+    "drop_run": 0.0,
+    "insert_run": 0.00178
+   }
+  },
+  "rep": {
+   "issues": 68,
+   "stretches": 1130,
+   "reference_words_in_stretches": 24389,
+   "share_in_stretches_ge_150": 0.578,
+   "share_in_stretches_ge_975": 0.07,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 1702,
+   "median_longest_stretch_per_issue": 69.0,
+   "issues_with_a_stretch_ge_975": 1,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 24836,
+    "share_in_runs_ge_975": 0.262,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 2226,
+    "median_longest_run_per_issue": 88.0,
+    "issues_with_a_run_ge_975": 4
+   },
+   "aligned_words": 12563,
+   "aligned_words_all_windows": 13501,
+   "event_rate": 0.06758,
+   "wrong_first_letter": 0.06945,
+   "words_read_exactly": 0.6888,
+   "mix": {
+    "split": 0.03717,
+    "merge": 0.02444,
+    "drop": 0.00103,
+    "insert": 0.00334,
+    "drop_run": 0.0,
+    "insert_run": 0.00159
+   }
+  }
+ },
+ "development_tuning": {
+  "raw_J0": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 51,
+   "rz_ge_6": 25,
+   "rz_ge_7": 19,
+   "rz_ge_8": 7
+  },
+  "rep_J0": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 52,
+   "rz_ge_6": 24,
+   "rz_ge_7": 16,
+   "rz_ge_8": 11,
+   "null_unit_scans": 408,
+   "null_threshold": 11.573,
+   "null_maximum": 6.577988731170857,
+   "natural_found_at_null_threshold": 1
+  },
+  "rep_J20": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 48,
+   "rz_ge_6": 29,
+   "rz_ge_7": 24,
+   "rz_ge_8": 17,
+   "null_unit_scans": 408,
+   "null_threshold": 8.072,
+   "null_maximum": 7.052241326104859,
+   "natural_found_at_null_threshold": 16
+  },
+  "rep_J30": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 46,
+   "rz_ge_6": 30,
+   "rz_ge_7": 20,
+   "rz_ge_8": 16,
+   "null_unit_scans": 408,
+   "null_threshold": 13.151,
+   "null_maximum": 6.923723977384139,
+   "natural_found_at_null_threshold": 0
+  },
+  "rep_J50": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 46,
+   "rz_ge_6": 28,
+   "rz_ge_7": 20,
+   "rz_ge_8": 13
+  },
+  "rep_J30_W120": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 45,
+   "rz_ge_6": 28,
+   "rz_ge_7": 21,
+   "rz_ge_8": 15
+  }
+ },
+ "band": {
+  "B3": "too weak to decide",
+  "B1": "not scored (key longer than B3's; same text)",
+  "B1_part2": "not scored"
+ }
+}

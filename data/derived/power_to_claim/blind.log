@@ -1,0 +1,8 @@
+C01 T4 B3 flagged False claimed False []
+C02 T3 B3 flagged False claimed False []
+C03 T1 B1_part2 flagged True claimed True [('scan', 'wh', [13.02, 11.98], True), ('refine', 'w', [0.36, 3.95], False)]
+C04 T2 B1_part2 flagged False claimed False []
+C05 T2 B3 flagged True claimed True [('scan', 'wh', [8.15, 9.83], True), ('refine', 'wh', [15.35, 17.04], True)]
+C06 T3 B3 flagged True claimed True [('scan', 'wh', [9.14, 10.21], True)]
+C07 T4 B3 flagged False claimed False []
+C08 T1 B3 flagged True claimed True [('scan', 'w', [16.63, 18.22], True), ('scan', 'wh', [16.63, 18.22], True)]

@@ -1,0 +1,4 @@
+# Source: Project Gutenberg catalogue GUTINDEX.ALL, fetched by beale/gutenberg_scan.py from https://mirrors.xmission.com/gutenberg/GUTINDEX.ALL (its MIRROR + 'GUTINDEX.ALL'; file says 'Updated to November 13, 2026'). Re-fetching gives a newer catalogue, so keep this copy: it fixes which ids the M6 scan treated as English.
+# Checksums computed 2026-12-05 from the files on disk. 'modified_utc' is the file's mtime, which for downloads is the retrieval time.
+path	bytes	sha256	modified_utc	source
+GUTINDEX.ALL	9508457	fe2897cd2509b085bcdae49b5d10f13e2da5c8996e7715d7015bf9589d781014	2026-12-04T06:11:36Z	https://mirrors.xmission.com/gutenberg/GUTINDEX.ALL

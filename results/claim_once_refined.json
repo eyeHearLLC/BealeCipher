@@ -1,0 +1,2077 @@
+{
+ "frozen_at": "2026-12-07T10:41:30",
+ "generated": "2026-12-07T11:00:42",
+ "n_trial_rows": 840,
+ "reproduction": {
+  "calibration": [
+   {
+    "target": "B3",
+    "case": "0.000",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B3",
+    "case": "0.030",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B3",
+    "case": "0.062",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B3",
+    "case": "0.090",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B3",
+    "case": "0.120",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B3",
+    "case": "0.180",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B3",
+    "case": "0.062_hyphen_mismatch",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B1_part2",
+    "case": "0.000",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B1_part2",
+    "case": "0.030",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B1_part2",
+    "case": "0.062",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B1_part2",
+    "case": "0.090",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B1_part2",
+    "case": "0.120",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B1_part2",
+    "case": "0.180",
+    "n_values": 6,
+    "differences": {}
+   },
+   {
+    "target": "B1_part2",
+    "case": "0.062_hyphen_mismatch",
+    "n_values": 6,
+    "differences": {}
+   }
+  ],
+  "m850_trials": {
+   "trials_compared": 840,
+   "z_rank_gain_differences": 0,
+   "a2_values_compared": 509,
+   "a2_value_differences": 0,
+   "examples": []
+  },
+  "all_reproduced": true
+ },
+ "primary": {
+  "B3": {
+   "n": 60,
+   "gain_threshold": 2.503,
+   "flag": {
+    "k": 56,
+    "n": 60,
+    "p": 0.9333,
+    "wilson": [
+     0.8407,
+     0.9738
+    ]
+   },
+   "claim": {
+    "k": 34,
+    "n": 60,
+    "p": 0.5667,
+    "wilson": [
+     0.441,
+     0.6843
+    ]
+   },
+   "claim_with_tag": {
+    "k": 34,
+    "n": 60,
+    "p": 0.5667,
+    "wilson": [
+     0.441,
+     0.6843
+    ]
+   },
+   "a2_miss": {
+    "k": 22,
+    "n": 56,
+    "p": 0.3929,
+    "wilson": [
+     0.2758,
+     0.5237
+    ]
+   },
+   "band_flag": "closed",
+   "band_claim": "evidence against",
+   "band_claim_lower_wilson": "too weak to decide",
+   "could_move": false,
+   "scan_flagged": {
+    "k": 22,
+    "n": 60,
+    "p": 0.3667,
+    "wilson": [
+     0.2562,
+     0.4932
+    ]
+   },
+   "scan_flagged_pass": {
+    "k": 22,
+    "n": 22,
+    "p": 1.0,
+    "wilson": [
+     0.8513,
+     1.0
+    ]
+   },
+   "refine_only_flagged": {
+    "k": 34,
+    "n": 60,
+    "p": 0.5667,
+    "wilson": [
+     0.441,
+     0.6843
+    ]
+   },
+   "refine_only_pass": {
+    "k": 12,
+    "n": 34,
+    "p": 0.3529,
+    "wilson": [
+     0.2149,
+     0.5209
+    ]
+   },
+   "flagged_outside_top3": {
+    "k": 14,
+    "n": 56,
+    "p": 0.25,
+    "wilson": [
+     0.1552,
+     0.3769
+    ]
+   },
+   "flagged_outside_top3_claimed": {
+    "k": 0,
+    "n": 14,
+    "p": 0.0,
+    "wilson": [
+     0.0,
+     0.2153
+    ]
+   }
+  },
+  "B1_part2": {
+   "n": 60,
+   "gain_threshold": 2.223,
+   "flag": {
+    "k": 49,
+    "n": 60,
+    "p": 0.8167,
+    "wilson": [
+     0.7008,
+     0.8944
+    ]
+   },
+   "claim": {
+    "k": 12,
+    "n": 60,
+    "p": 0.2,
+    "wilson": [
+     0.1183,
+     0.3178
+    ]
+   },
+   "claim_with_tag": {
+    "k": 12,
+    "n": 60,
+    "p": 0.2,
+    "wilson": [
+     0.1183,
+     0.3178
+    ]
+   },
+   "a2_miss": {
+    "k": 37,
+    "n": 49,
+    "p": 0.7551,
+    "wilson": [
+     0.6191,
+     0.854
+    ]
+   },
+   "band_flag": "closed",
+   "band_claim": "too weak to decide",
+   "band_claim_lower_wilson": "too weak to decide",
+   "could_move": false,
+   "scan_flagged": {
+    "k": 7,
+    "n": 60,
+    "p": 0.1167,
+    "wilson": [
+     0.0577,
+     0.2218
+    ]
+   },
+   "scan_flagged_pass": {
+    "k": 7,
+    "n": 7,
+    "p": 1.0,
+    "wilson": [
+     0.6457,
+     1.0
+    ]
+   },
+   "refine_only_flagged": {
+    "k": 42,
+    "n": 60,
+    "p": 0.7,
+    "wilson": [
+     0.5749,
+     0.801
+    ]
+   },
+   "refine_only_pass": {
+    "k": 5,
+    "n": 42,
+    "p": 0.119,
+    "wilson": [
+     0.0519,
+     0.25
+    ]
+   },
+   "flagged_outside_top3": {
+    "k": 25,
+    "n": 49,
+    "p": 0.5102,
+    "wilson": [
+     0.3747,
+     0.6442
+    ]
+   },
+   "flagged_outside_top3_claimed": {
+    "k": 0,
+    "n": 25,
+    "p": 0.0,
+    "wilson": [
+     0.0,
+     0.1332
+    ]
+   }
+  }
+ },
+ "rows": {
+  "H018": {
+   "B3": {
+    "n": 60,
+    "gain_threshold": 2.81,
+    "flag": {
+     "k": 56,
+     "n": 60,
+     "p": 0.9333,
+     "wilson": [
+      0.8407,
+      0.9738
+     ]
+    },
+    "claim": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "claim_with_tag": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "a2_miss": {
+     "k": 22,
+     "n": 56,
+     "p": 0.3929,
+     "wilson": [
+      0.2758,
+      0.5237
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "evidence against",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 22,
+     "n": 60,
+     "p": 0.3667,
+     "wilson": [
+      0.2562,
+      0.4932
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 22,
+     "n": 22,
+     "p": 1.0,
+     "wilson": [
+      0.8513,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "refine_only_pass": {
+     "k": 12,
+     "n": 34,
+     "p": 0.3529,
+     "wilson": [
+      0.2149,
+      0.5209
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 14,
+     "n": 56,
+     "p": 0.25,
+     "wilson": [
+      0.1552,
+      0.3769
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 14,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.2153
+     ]
+    }
+   }
+  },
+  "H019": {
+   "B1_part2": {
+    "n": 60,
+    "gain_threshold": 2.19,
+    "flag": {
+     "k": 49,
+     "n": 60,
+     "p": 0.8167,
+     "wilson": [
+      0.7008,
+      0.8944
+     ]
+    },
+    "claim": {
+     "k": 12,
+     "n": 60,
+     "p": 0.2,
+     "wilson": [
+      0.1183,
+      0.3178
+     ]
+    },
+    "claim_with_tag": {
+     "k": 12,
+     "n": 60,
+     "p": 0.2,
+     "wilson": [
+      0.1183,
+      0.3178
+     ]
+    },
+    "a2_miss": {
+     "k": 37,
+     "n": 49,
+     "p": 0.7551,
+     "wilson": [
+      0.6191,
+      0.854
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 7,
+     "n": 60,
+     "p": 0.1167,
+     "wilson": [
+      0.0577,
+      0.2218
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 7,
+     "n": 7,
+     "p": 1.0,
+     "wilson": [
+      0.6457,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 42,
+     "n": 60,
+     "p": 0.7,
+     "wilson": [
+      0.5749,
+      0.801
+     ]
+    },
+    "refine_only_pass": {
+     "k": 5,
+     "n": 42,
+     "p": 0.119,
+     "wilson": [
+      0.0519,
+      0.25
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 25,
+     "n": 49,
+     "p": 0.5102,
+     "wilson": [
+      0.3747,
+      0.6442
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 25,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1332
+     ]
+    }
+   }
+  },
+  "H089": {
+   "B3": {
+    "n": 60,
+    "gain_threshold": 2.65,
+    "flag": {
+     "k": 56,
+     "n": 60,
+     "p": 0.9333,
+     "wilson": [
+      0.8407,
+      0.9738
+     ]
+    },
+    "claim": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "claim_with_tag": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "a2_miss": {
+     "k": 22,
+     "n": 56,
+     "p": 0.3929,
+     "wilson": [
+      0.2758,
+      0.5237
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "evidence against",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 22,
+     "n": 60,
+     "p": 0.3667,
+     "wilson": [
+      0.2562,
+      0.4932
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 22,
+     "n": 22,
+     "p": 1.0,
+     "wilson": [
+      0.8513,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "refine_only_pass": {
+     "k": 12,
+     "n": 34,
+     "p": 0.3529,
+     "wilson": [
+      0.2149,
+      0.5209
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 14,
+     "n": 56,
+     "p": 0.25,
+     "wilson": [
+      0.1552,
+      0.3769
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 14,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.2153
+     ]
+    }
+   },
+   "B1_part2": {
+    "n": 60,
+    "gain_threshold": 2.65,
+    "flag": {
+     "k": 49,
+     "n": 60,
+     "p": 0.8167,
+     "wilson": [
+      0.7008,
+      0.8944
+     ]
+    },
+    "claim": {
+     "k": 12,
+     "n": 60,
+     "p": 0.2,
+     "wilson": [
+      0.1183,
+      0.3178
+     ]
+    },
+    "claim_with_tag": {
+     "k": 12,
+     "n": 60,
+     "p": 0.2,
+     "wilson": [
+      0.1183,
+      0.3178
+     ]
+    },
+    "a2_miss": {
+     "k": 37,
+     "n": 49,
+     "p": 0.7551,
+     "wilson": [
+      0.6191,
+      0.854
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 7,
+     "n": 60,
+     "p": 0.1167,
+     "wilson": [
+      0.0577,
+      0.2218
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 7,
+     "n": 7,
+     "p": 1.0,
+     "wilson": [
+      0.6457,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 42,
+     "n": 60,
+     "p": 0.7,
+     "wilson": [
+      0.5749,
+      0.801
+     ]
+    },
+    "refine_only_pass": {
+     "k": 5,
+     "n": 42,
+     "p": 0.119,
+     "wilson": [
+      0.0519,
+      0.25
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 25,
+     "n": 49,
+     "p": 0.5102,
+     "wilson": [
+      0.3747,
+      0.6442
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 25,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1332
+     ]
+    }
+   }
+  }
+ },
+ "all_cases": {
+  "B3": {
+   "0.000": {
+    "n": 60,
+    "gain_threshold": 2.503,
+    "flag": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "claim": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "claim_with_tag": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "a2_miss": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "closed",
+    "band_claim_lower_wilson": "closed",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "refine_only_pass": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "wilson": [
+      null,
+      null
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "wilson": [
+      null,
+      null
+     ]
+    }
+   },
+   "0.030": {
+    "n": 60,
+    "gain_threshold": 2.503,
+    "flag": {
+     "k": 59,
+     "n": 60,
+     "p": 0.9833,
+     "wilson": [
+      0.9114,
+      0.9971
+     ]
+    },
+    "claim": {
+     "k": 45,
+     "n": 60,
+     "p": 0.75,
+     "wilson": [
+      0.6277,
+      0.8422
+     ]
+    },
+    "claim_with_tag": {
+     "k": 45,
+     "n": 60,
+     "p": 0.75,
+     "wilson": [
+      0.6277,
+      0.8422
+     ]
+    },
+    "a2_miss": {
+     "k": 14,
+     "n": 59,
+     "p": 0.2373,
+     "wilson": [
+      0.1469,
+      0.3597
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "evidence against",
+    "band_claim_lower_wilson": "evidence against",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 34,
+     "n": 34,
+     "p": 1.0,
+     "wilson": [
+      0.8985,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 25,
+     "n": 60,
+     "p": 0.4167,
+     "wilson": [
+      0.3006,
+      0.5427
+     ]
+    },
+    "refine_only_pass": {
+     "k": 11,
+     "n": 25,
+     "p": 0.44,
+     "wilson": [
+      0.2667,
+      0.6293
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 8,
+     "n": 59,
+     "p": 0.1356,
+     "wilson": [
+      0.0703,
+      0.2454
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 8,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.3244
+     ]
+    }
+   },
+   "0.062": {
+    "n": 60,
+    "gain_threshold": 2.503,
+    "flag": {
+     "k": 56,
+     "n": 60,
+     "p": 0.9333,
+     "wilson": [
+      0.8407,
+      0.9738
+     ]
+    },
+    "claim": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "claim_with_tag": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "a2_miss": {
+     "k": 22,
+     "n": 56,
+     "p": 0.3929,
+     "wilson": [
+      0.2758,
+      0.5237
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "evidence against",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 22,
+     "n": 60,
+     "p": 0.3667,
+     "wilson": [
+      0.2562,
+      0.4932
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 22,
+     "n": 22,
+     "p": 1.0,
+     "wilson": [
+      0.8513,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "refine_only_pass": {
+     "k": 12,
+     "n": 34,
+     "p": 0.3529,
+     "wilson": [
+      0.2149,
+      0.5209
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 14,
+     "n": 56,
+     "p": 0.25,
+     "wilson": [
+      0.1552,
+      0.3769
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 14,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.2153
+     ]
+    }
+   },
+   "0.090": {
+    "n": 60,
+    "gain_threshold": 2.503,
+    "flag": {
+     "k": 58,
+     "n": 60,
+     "p": 0.9667,
+     "wilson": [
+      0.8864,
+      0.9908
+     ]
+    },
+    "claim": {
+     "k": 26,
+     "n": 60,
+     "p": 0.4333,
+     "wilson": [
+      0.3157,
+      0.559
+     ]
+    },
+    "claim_with_tag": {
+     "k": 26,
+     "n": 60,
+     "p": 0.4333,
+     "wilson": [
+      0.3157,
+      0.559
+     ]
+    },
+    "a2_miss": {
+     "k": 32,
+     "n": 58,
+     "p": 0.5517,
+     "wilson": [
+      0.4245,
+      0.6725
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 13,
+     "n": 60,
+     "p": 0.2167,
+     "wilson": [
+      0.1312,
+      0.3362
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 13,
+     "n": 13,
+     "p": 1.0,
+     "wilson": [
+      0.7719,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 45,
+     "n": 60,
+     "p": 0.75,
+     "wilson": [
+      0.6277,
+      0.8422
+     ]
+    },
+    "refine_only_pass": {
+     "k": 13,
+     "n": 45,
+     "p": 0.2889,
+     "wilson": [
+      0.1773,
+      0.4337
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 22,
+     "n": 58,
+     "p": 0.3793,
+     "wilson": [
+      0.2656,
+      0.508
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 22,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1487
+     ]
+    }
+   },
+   "0.120": {
+    "n": 60,
+    "gain_threshold": 2.503,
+    "flag": {
+     "k": 55,
+     "n": 60,
+     "p": 0.9167,
+     "wilson": [
+      0.8193,
+      0.9639
+     ]
+    },
+    "claim": {
+     "k": 20,
+     "n": 60,
+     "p": 0.3333,
+     "wilson": [
+      0.2273,
+      0.4594
+     ]
+    },
+    "claim_with_tag": {
+     "k": 20,
+     "n": 60,
+     "p": 0.3333,
+     "wilson": [
+      0.2273,
+      0.4594
+     ]
+    },
+    "a2_miss": {
+     "k": 35,
+     "n": 55,
+     "p": 0.6364,
+     "wilson": [
+      0.5042,
+      0.7507
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 5,
+     "n": 60,
+     "p": 0.0833,
+     "wilson": [
+      0.0361,
+      0.1807
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 5,
+     "n": 5,
+     "p": 1.0,
+     "wilson": [
+      0.5655,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 50,
+     "n": 60,
+     "p": 0.8333,
+     "wilson": [
+      0.7197,
+      0.9069
+     ]
+    },
+    "refine_only_pass": {
+     "k": 15,
+     "n": 50,
+     "p": 0.3,
+     "wilson": [
+      0.191,
+      0.4375
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 25,
+     "n": 55,
+     "p": 0.4545,
+     "wilson": [
+      0.3303,
+      0.5848
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 25,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1332
+     ]
+    }
+   },
+   "0.180": {
+    "n": 60,
+    "gain_threshold": 2.503,
+    "flag": {
+     "k": 51,
+     "n": 60,
+     "p": 0.85,
+     "wilson": [
+      0.7389,
+      0.919
+     ]
+    },
+    "claim": {
+     "k": 8,
+     "n": 60,
+     "p": 0.1333,
+     "wilson": [
+      0.0691,
+      0.2417
+     ]
+    },
+    "claim_with_tag": {
+     "k": 8,
+     "n": 60,
+     "p": 0.1333,
+     "wilson": [
+      0.0691,
+      0.2417
+     ]
+    },
+    "a2_miss": {
+     "k": 43,
+     "n": 51,
+     "p": 0.8431,
+     "wilson": [
+      0.7199,
+      0.9183
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 2,
+     "n": 60,
+     "p": 0.0333,
+     "wilson": [
+      0.0092,
+      0.1136
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "wilson": [
+      0.3424,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 49,
+     "n": 60,
+     "p": 0.8167,
+     "wilson": [
+      0.7008,
+      0.8944
+     ]
+    },
+    "refine_only_pass": {
+     "k": 6,
+     "n": 49,
+     "p": 0.1224,
+     "wilson": [
+      0.0573,
+      0.2424
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 31,
+     "n": 51,
+     "p": 0.6078,
+     "wilson": [
+      0.4709,
+      0.7297
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 31,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1103
+     ]
+    }
+   },
+   "0.062_hyphen_mismatch": {
+    "n": 60,
+    "gain_threshold": 2.503,
+    "flag": {
+     "k": 55,
+     "n": 60,
+     "p": 0.9167,
+     "wilson": [
+      0.8193,
+      0.9639
+     ]
+    },
+    "claim": {
+     "k": 28,
+     "n": 60,
+     "p": 0.4667,
+     "wilson": [
+      0.3463,
+      0.5911
+     ]
+    },
+    "claim_with_tag": {
+     "k": 28,
+     "n": 60,
+     "p": 0.4667,
+     "wilson": [
+      0.3463,
+      0.5911
+     ]
+    },
+    "a2_miss": {
+     "k": 27,
+     "n": 55,
+     "p": 0.4909,
+     "wilson": [
+      0.3638,
+      0.6192
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 14,
+     "n": 60,
+     "p": 0.2333,
+     "wilson": [
+      0.1444,
+      0.3544
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 14,
+     "n": 14,
+     "p": 1.0,
+     "wilson": [
+      0.7847,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 41,
+     "n": 60,
+     "p": 0.6833,
+     "wilson": [
+      0.5577,
+      0.7869
+     ]
+    },
+    "refine_only_pass": {
+     "k": 14,
+     "n": 41,
+     "p": 0.3415,
+     "wilson": [
+      0.2156,
+      0.4945
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 18,
+     "n": 55,
+     "p": 0.3273,
+     "wilson": [
+      0.2181,
+      0.459
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 18,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1759
+     ]
+    }
+   }
+  },
+  "B1_part2": {
+   "0.000": {
+    "n": 60,
+    "gain_threshold": 2.223,
+    "flag": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "claim": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "claim_with_tag": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "a2_miss": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "closed",
+    "band_claim_lower_wilson": "closed",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 60,
+     "n": 60,
+     "p": 1.0,
+     "wilson": [
+      0.9398,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "refine_only_pass": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "wilson": [
+      null,
+      null
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "wilson": [
+      null,
+      null
+     ]
+    }
+   },
+   "0.030": {
+    "n": 60,
+    "gain_threshold": 2.223,
+    "flag": {
+     "k": 58,
+     "n": 60,
+     "p": 0.9667,
+     "wilson": [
+      0.8864,
+      0.9908
+     ]
+    },
+    "claim": {
+     "k": 25,
+     "n": 60,
+     "p": 0.4167,
+     "wilson": [
+      0.3006,
+      0.5427
+     ]
+    },
+    "claim_with_tag": {
+     "k": 25,
+     "n": 60,
+     "p": 0.4167,
+     "wilson": [
+      0.3006,
+      0.5427
+     ]
+    },
+    "a2_miss": {
+     "k": 33,
+     "n": 58,
+     "p": 0.569,
+     "wilson": [
+      0.4412,
+      0.6882
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 22,
+     "n": 60,
+     "p": 0.3667,
+     "wilson": [
+      0.2562,
+      0.4932
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 21,
+     "n": 22,
+     "p": 0.9545,
+     "wilson": [
+      0.782,
+      0.9919
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 36,
+     "n": 60,
+     "p": 0.6,
+     "wilson": [
+      0.4737,
+      0.7143
+     ]
+    },
+    "refine_only_pass": {
+     "k": 4,
+     "n": 36,
+     "p": 0.1111,
+     "wilson": [
+      0.0441,
+      0.2531
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 19,
+     "n": 58,
+     "p": 0.3276,
+     "wilson": [
+      0.2208,
+      0.4558
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 19,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1682
+     ]
+    }
+   },
+   "0.062": {
+    "n": 60,
+    "gain_threshold": 2.223,
+    "flag": {
+     "k": 49,
+     "n": 60,
+     "p": 0.8167,
+     "wilson": [
+      0.7008,
+      0.8944
+     ]
+    },
+    "claim": {
+     "k": 12,
+     "n": 60,
+     "p": 0.2,
+     "wilson": [
+      0.1183,
+      0.3178
+     ]
+    },
+    "claim_with_tag": {
+     "k": 12,
+     "n": 60,
+     "p": 0.2,
+     "wilson": [
+      0.1183,
+      0.3178
+     ]
+    },
+    "a2_miss": {
+     "k": 37,
+     "n": 49,
+     "p": 0.7551,
+     "wilson": [
+      0.6191,
+      0.854
+     ]
+    },
+    "band_flag": "closed",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 7,
+     "n": 60,
+     "p": 0.1167,
+     "wilson": [
+      0.0577,
+      0.2218
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 7,
+     "n": 7,
+     "p": 1.0,
+     "wilson": [
+      0.6457,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 42,
+     "n": 60,
+     "p": 0.7,
+     "wilson": [
+      0.5749,
+      0.801
+     ]
+    },
+    "refine_only_pass": {
+     "k": 5,
+     "n": 42,
+     "p": 0.119,
+     "wilson": [
+      0.0519,
+      0.25
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 25,
+     "n": 49,
+     "p": 0.5102,
+     "wilson": [
+      0.3747,
+      0.6442
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 25,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1332
+     ]
+    }
+   },
+   "0.090": {
+    "n": 60,
+    "gain_threshold": 2.223,
+    "flag": {
+     "k": 37,
+     "n": 60,
+     "p": 0.6167,
+     "wilson": [
+      0.4902,
+      0.7291
+     ]
+    },
+    "claim": {
+     "k": 4,
+     "n": 60,
+     "p": 0.0667,
+     "wilson": [
+      0.0262,
+      0.1593
+     ]
+    },
+    "claim_with_tag": {
+     "k": 4,
+     "n": 60,
+     "p": 0.0667,
+     "wilson": [
+      0.0262,
+      0.1593
+     ]
+    },
+    "a2_miss": {
+     "k": 33,
+     "n": 37,
+     "p": 0.8919,
+     "wilson": [
+      0.7529,
+      0.9571
+     ]
+    },
+    "band_flag": "evidence against",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 1,
+     "n": 60,
+     "p": 0.0167,
+     "wilson": [
+      0.0029,
+      0.0886
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "wilson": [
+      0.2065,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 36,
+     "n": 60,
+     "p": 0.6,
+     "wilson": [
+      0.4737,
+      0.7143
+     ]
+    },
+    "refine_only_pass": {
+     "k": 3,
+     "n": 36,
+     "p": 0.0833,
+     "wilson": [
+      0.0287,
+      0.2183
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 26,
+     "n": 37,
+     "p": 0.7027,
+     "wilson": [
+      0.5422,
+      0.8251
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 26,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1287
+     ]
+    }
+   },
+   "0.120": {
+    "n": 60,
+    "gain_threshold": 2.223,
+    "flag": {
+     "k": 33,
+     "n": 60,
+     "p": 0.55,
+     "wilson": [
+      0.4249,
+      0.6691
+     ]
+    },
+    "claim": {
+     "k": 3,
+     "n": 60,
+     "p": 0.05,
+     "wilson": [
+      0.0171,
+      0.137
+     ]
+    },
+    "claim_with_tag": {
+     "k": 3,
+     "n": 60,
+     "p": 0.05,
+     "wilson": [
+      0.0171,
+      0.137
+     ]
+    },
+    "a2_miss": {
+     "k": 30,
+     "n": 33,
+     "p": 0.9091,
+     "wilson": [
+      0.7643,
+      0.9686
+     ]
+    },
+    "band_flag": "evidence against",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "wilson": [
+      null,
+      null
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 33,
+     "n": 60,
+     "p": 0.55,
+     "wilson": [
+      0.4249,
+      0.6691
+     ]
+    },
+    "refine_only_pass": {
+     "k": 3,
+     "n": 33,
+     "p": 0.0909,
+     "wilson": [
+      0.0314,
+      0.2357
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 25,
+     "n": 33,
+     "p": 0.7576,
+     "wilson": [
+      0.5898,
+      0.8717
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 25,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1332
+     ]
+    }
+   },
+   "0.180": {
+    "n": 60,
+    "gain_threshold": 2.223,
+    "flag": {
+     "k": 17,
+     "n": 60,
+     "p": 0.2833,
+     "wilson": [
+      0.1851,
+      0.4077
+     ]
+    },
+    "claim": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "claim_with_tag": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "a2_miss": {
+     "k": 17,
+     "n": 17,
+     "p": 1.0,
+     "wilson": [
+      0.8157,
+      1.0
+     ]
+    },
+    "band_flag": "too weak to decide",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 0,
+     "n": 60,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.0602
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "wilson": [
+      null,
+      null
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 17,
+     "n": 60,
+     "p": 0.2833,
+     "wilson": [
+      0.1851,
+      0.4077
+     ]
+    },
+    "refine_only_pass": {
+     "k": 0,
+     "n": 17,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1843
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 16,
+     "n": 17,
+     "p": 0.9412,
+     "wilson": [
+      0.7302,
+      0.9895
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 16,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1936
+     ]
+    }
+   },
+   "0.062_hyphen_mismatch": {
+    "n": 60,
+    "gain_threshold": 2.223,
+    "flag": {
+     "k": 34,
+     "n": 60,
+     "p": 0.5667,
+     "wilson": [
+      0.441,
+      0.6843
+     ]
+    },
+    "claim": {
+     "k": 6,
+     "n": 60,
+     "p": 0.1,
+     "wilson": [
+      0.0466,
+      0.2015
+     ]
+    },
+    "claim_with_tag": {
+     "k": 6,
+     "n": 60,
+     "p": 0.1,
+     "wilson": [
+      0.0466,
+      0.2015
+     ]
+    },
+    "a2_miss": {
+     "k": 28,
+     "n": 34,
+     "p": 0.8235,
+     "wilson": [
+      0.6649,
+      0.9165
+     ]
+    },
+    "band_flag": "evidence against",
+    "band_claim": "too weak to decide",
+    "band_claim_lower_wilson": "too weak to decide",
+    "could_move": false,
+    "scan_flagged": {
+     "k": 1,
+     "n": 60,
+     "p": 0.0167,
+     "wilson": [
+      0.0029,
+      0.0886
+     ]
+    },
+    "scan_flagged_pass": {
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "wilson": [
+      0.2065,
+      1.0
+     ]
+    },
+    "refine_only_flagged": {
+     "k": 33,
+     "n": 60,
+     "p": 0.55,
+     "wilson": [
+      0.4249,
+      0.6691
+     ]
+    },
+    "refine_only_pass": {
+     "k": 5,
+     "n": 33,
+     "p": 0.1515,
+     "wilson": [
+      0.0665,
+      0.3092
+     ]
+    },
+    "flagged_outside_top3": {
+     "k": 22,
+     "n": 34,
+     "p": 0.6471,
+     "wilson": [
+      0.4791,
+      0.7851
+     ]
+    },
+    "flagged_outside_top3_claimed": {
+     "k": 0,
+     "n": 22,
+     "p": 0.0,
+     "wilson": [
+      0.0,
+      0.1487
+     ]
+    }
+   }
+  }
+ }
+}

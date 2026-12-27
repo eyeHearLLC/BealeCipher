@@ -1,0 +1,229 @@
+2026-12-07T15:58:35 run2 start: 92 candidates, plan 2c5e2344b2a6
+2026-12-07T15:58:35 texts: Gutenberg shard 1/59
+2026-12-07T15:58:35 texts: Gutenberg shard 2/59
+2026-12-07T15:58:35 texts: Gutenberg shard 3/59
+2026-12-07T15:58:35 texts: Gutenberg shard 4/59
+2026-12-07T15:58:36 texts: Gutenberg shard 5/59
+2026-12-07T15:58:36 texts: Gutenberg shard 6/59
+2026-12-07T15:58:36 texts: Gutenberg shard 7/59
+2026-12-07T15:58:36 texts: Gutenberg shard 8/59
+2026-12-07T15:58:36 texts: Gutenberg shard 9/59
+2026-12-07T15:58:36 texts: Gutenberg shard 10/59
+2026-12-07T15:58:37 texts: Gutenberg shard 11/59
+2026-12-07T15:58:37 texts: Gutenberg shard 12/59
+2026-12-07T15:58:37 texts: Gutenberg shard 13/59
+2026-12-07T15:58:37 texts: Gutenberg shard 14/59
+2026-12-07T15:58:37 texts: Gutenberg shard 15/59
+2026-12-07T15:58:37 texts: Gutenberg shard 16/59
+2026-12-07T15:58:38 texts: Gutenberg shard 17/59
+2026-12-07T15:58:38 texts: Gutenberg shard 18/59
+2026-12-07T15:58:38 texts: Gutenberg shard 19/59
+2026-12-07T15:58:38 texts: Gutenberg shard 20/59
+2026-12-07T15:58:39 texts: Gutenberg shard 21/59
+2026-12-07T15:58:39 texts: Gutenberg shard 22/59
+2026-12-07T15:58:39 texts: Gutenberg shard 23/59
+2026-12-07T15:58:40 texts: Gutenberg shard 24/59
+2026-12-07T15:58:40 texts: Gutenberg shard 25/59
+2026-12-07T15:58:41 texts: Gutenberg shard 26/59
+2026-12-07T15:58:41 texts: Gutenberg shard 27/59
+2026-12-07T15:58:42 texts: Gutenberg shard 28/59
+2026-12-07T15:58:42 texts: Gutenberg shard 29/59
+2026-12-07T15:58:42 texts: Gutenberg shard 30/59
+2026-12-07T15:58:42 texts: Gutenberg shard 31/59
+2026-12-07T15:58:43 texts: Gutenberg shard 32/59
+2026-12-07T15:58:43 texts: Gutenberg shard 33/59
+2026-12-07T15:58:44 texts: Gutenberg shard 34/59
+2026-12-07T15:58:44 texts: Gutenberg shard 35/59
+2026-12-07T15:58:45 texts: Gutenberg shard 36/59
+2026-12-07T15:58:45 texts: Gutenberg shard 37/59
+2026-12-07T15:58:45 texts: Gutenberg shard 38/59
+2026-12-07T15:58:46 texts: Gutenberg shard 39/59
+2026-12-07T15:58:46 texts: Gutenberg shard 40/59
+2026-12-07T15:58:47 texts: Gutenberg shard 41/59
+2026-12-07T15:58:47 texts: Gutenberg shard 42/59
+2026-12-07T15:58:47 texts: Gutenberg shard 43/59
+2026-12-07T15:58:48 texts: Gutenberg shard 44/59
+2026-12-07T15:58:48 texts: Gutenberg shard 45/59
+2026-12-07T15:58:49 texts: Gutenberg shard 46/59
+2026-12-07T15:58:50 texts: Gutenberg shard 47/59
+2026-12-07T15:58:51 texts: Gutenberg shard 48/59
+2026-12-07T15:58:51 texts: Gutenberg shard 49/59
+2026-12-07T15:58:51 texts: Gutenberg shard 50/59
+2026-12-07T15:58:52 texts: Gutenberg shard 51/59
+2026-12-07T15:58:52 texts: Gutenberg shard 52/59
+2026-12-07T15:58:52 texts: Gutenberg shard 53/59
+2026-12-07T15:58:53 texts: Gutenberg shard 54/59
+2026-12-07T15:58:53 texts: Gutenberg shard 55/59
+2026-12-07T15:58:54 texts: Gutenberg shard 56/59
+2026-12-07T15:58:54 texts: Gutenberg shard 57/59
+2026-12-07T15:58:55 texts: Gutenberg shard 58/59
+2026-12-07T15:58:55 texts: Gutenberg shard 59/59
+2026-12-07T15:58:55 texts: period 1/92 K1_evans_N27804
+2026-12-07T15:58:56 texts: period 11/92 O_strangerinfrance00carr_djvu_txt
+2026-12-07T15:58:57 texts: period 21/92 O_specimensofrus00bowr_djvu_txt
+2026-12-07T15:58:59 texts: period 31/92 O_travelsininterio00mawe_1_djvu_txt
+2026-12-07T15:59:01 texts: period 41/92 O_tusculandisputat00cice_djvu_txt
+2026-12-07T15:59:03 texts: period 51/92 O_conversationsonn00marc_1_djvu_txt
+2026-12-07T15:59:04 texts: period 61/92 O_tabletalk00hazl_djvu_txt
+2026-12-07T15:59:06 texts: period 71/92 O_tourthroughsomep00bern_djvu_txt
+2026-12-07T15:59:08 texts: period 81/92 O_detailedaccounto00stut_djvu_txt
+2026-12-07T15:59:09 texts: period 91/92 O_poeticalworksofo00gold_djvu_txt
+2026-12-07T15:59:09 align 1/92 K1_evans_N27804 0.3 s body 26306 in_runs 0.988 ev/10w 0.0179
+2026-12-07T15:59:10 align 2/92 K1_ecco_K104624 0.5 s body 94920 in_runs 0.983 ev/10w 0.0168
+2026-12-07T15:59:13 align 3/92 K1_evans_N28090 2.9 s body 420212 in_runs 0.930 ev/10w 0.2276
+2026-12-07T15:59:13 align 4/92 K2_pg41445 0.4 s body 72663 in_runs 0.916 ev/10w 0.0421
+2026-12-07T15:59:14 align 5/92 K2_pg57990 1.2 s body 47115 in_runs 0.769 ev/10w 0.0301
+2026-12-07T15:59:15 align 6/92 K2_pg64127 0.5 s body 88618 in_runs 0.991 ev/10w 0.0181
+2026-12-07T15:59:16 align 7/92 O_domesticmedicine00buch_1_djvu_txt 1.5 s body 250738 in_runs 0.794 ev/10w 0.1775
+2026-12-07T15:59:16 align 8/92 O_conversationsonp00font_0_djvu_txt 0.2 s body 40270 in_runs 0.947 ev/10w 0.0891
+2026-12-07T15:59:17 align 9/92 O_funeralorgriefal00stee_djvu_txt 0.4 s body 21062 in_runs 0.817 ev/10w 0.3732
+2026-12-07T15:59:17 align 10/92 O_poeticalworksofo00gold_djvu_txt 0.2 s body 19732 in_runs 0.644 ev/10w 0.1221
+2026-12-07T15:59:17 align 11/92 O_templeofnatureor00darw_djvu_txt 0.4 s body 76889 in_runs 0.910 ev/10w 0.0844
+2026-12-07T15:59:18 align 12/92 O_tourthroughoutso00barb_djvu_txt 0.4 s body 68754 in_runs 0.891 ev/10w 0.1264
+2026-12-07T15:59:18 align 13/92 O_farmersboyruralp00bloo_djvu_txt 0.1 s body 21181 in_runs 0.854 ev/10w 0.1643
+2026-12-07T15:59:18 align 14/92 O_shipwreckpo00falc_djvu_txt 0.2 s body 48078 in_runs 0.545 ev/10w 0.0940
+2026-12-07T15:59:19 align 15/92 O_V0042 0.5 s body 91702 in_runs 0.957 ev/10w 0.0860
+2026-12-07T15:59:19 align 16/92 O_strangerinfrance00carr_djvu_txt 0.4 s body 70452 in_runs 0.930 ev/10w 0.1245
+2026-12-07T15:59:20 align 17/92 O_truerelationofh00buny_djvu_txt 0.6 s body 107371 in_runs 0.833 ev/10w 0.2966
+2026-12-07T15:59:20 align 18/92 O_V3311 0.7 s body 111353 in_runs 0.979 ev/10w 0.0560
+2026-12-07T15:59:21 align 19/92 O_botanicgardenpoe00darw_djvu_txt 0.8 s body 123032 in_runs 0.845 ev/10w 0.1203
+2026-12-07T15:59:21 align 20/92 O_detailedaccounto00stut_djvu_txt 0.1 s body 21421 in_runs 0.860 ev/10w 0.0401
+2026-12-07T15:59:22 align 21/92 O_nocrossnocrowndi01penn_djvu_txt 0.7 s body 128715 in_runs 0.890 ev/10w 0.1368
+2026-12-07T15:59:23 align 22/92 O_theoryofmoralsen00smit_2_djvu_txt 0.8 s body 176472 in_runs 0.620 ev/10w 0.0408
+2026-12-07T15:59:23 align 23/92 O_boroughpoe00crab_djvu_txt 0.4 s body 70234 in_runs 0.901 ev/10w 0.1889
+2026-12-07T15:59:24 align 24/92 O_microcosmography00ear_djvu_txt 0.4 s body 60009 in_runs 0.862 ev/10w 0.1077
+2026-12-07T15:59:24 align 25/92 O_someremarkablepa01dodd_djvu_txt 0.4 s body 47634 in_runs 0.897 ev/10w 0.1700
+2026-12-07T15:59:24 align 26/92 O_fatherdaughterta00opie_djvu_txt 0.2 s body 34064 in_runs 0.964 ev/10w 0.1782
+2026-12-07T15:59:25 align 27/92 O_hudibrasinthreep00bu_djvu_txt 0.6 s body 88617 in_runs 0.769 ev/10w 0.2042
+2026-12-07T15:59:25 align 28/92 O_isleofpalmsother00wil_djvu_txt 0.3 s body 51738 in_runs 0.964 ev/10w 0.0999
+2026-12-07T15:59:25 align 29/92 O_juvenilelavater00brew_djvu_txt 0.1 s body 22366 in_runs 0.974 ev/10w 0.1243
+2026-12-07T15:59:26 align 30/92 O_essayonprinciple00wood_djvu_txt 0.4 s body 68974 in_runs 0.629 ev/10w 0.1667
+2026-12-07T15:59:27 align 31/92 O_historyofpersecu00cha_djvu_txt 1.0 s body 182255 in_runs 0.962 ev/10w 0.0728
+2026-12-07T15:59:27 align 32/92 O_travelsininterio00park_0_djvu_txt 0.8 s body 139707 in_runs 0.916 ev/10w 0.1090
+2026-12-07T15:59:28 align 33/92 O_journalofvoyagef00kohl_0_djvu_txt 0.2 s body 26261 in_runs 0.964 ev/10w 0.0655
+2026-12-07T15:59:28 align 34/92 O_apparitionsormys00tayl_djvu_txt 0.3 s body 49399 in_runs 0.974 ev/10w 0.0767
+2026-12-07T15:59:28 align 35/92 O_tourthroughsomep00bern_djvu_txt 0.3 s body 60087 in_runs 0.976 ev/10w 0.0509
+2026-12-07T15:59:33 align 36/92 O_classicaldiction02lemp_djvu_txt 5.1 s body 740611 in_runs 0.847 ev/10w 0.2327
+2026-12-07T15:59:34 align 37/92 O_historyofbuccane00burn_djvu_txt 0.6 s body 108994 in_runs 0.920 ev/10w 0.2352
+2026-12-07T15:59:35 align 38/92 O_journalofyoungma00wate_djvu_txt 0.7 s body 100390 in_runs 0.843 ev/10w 0.2357
+2026-12-07T15:59:35 align 39/92 O_nightthoughtsonl00youn4_djvu_txt 0.6 s body 82478 in_runs 0.782 ev/10w 0.1968
+2026-12-07T15:59:36 align 40/92 O_travelsininterio00mawe_1_djvu_txt 0.8 s body 137995 in_runs 0.783 ev/10w 0.0936
+2026-12-07T15:59:37 align 41/92 O_charactersofsh00hazl_djvu_txt 0.5 s body 82343 in_runs 0.967 ev/10w 0.1040
+2026-12-07T15:59:37 align 42/92 O_morningswalkfrom00phil_djvu_txt 0.4 s body 73069 in_runs 0.928 ev/10w 0.1563
+2026-12-07T15:59:37 align 43/92 O_V0055 0.2 s body 35263 in_runs 0.962 ev/10w 0.1262
+2026-12-07T15:59:38 align 44/92 O_worksofmrschapon00chap_djvu_txt 0.3 s body 43390 in_runs 0.967 ev/10w 0.0876
+2026-12-07T15:59:38 align 45/92 O_missionfromcapec00bowd_0_djvu_txt 0.9 s body 165216 in_runs 0.869 ev/10w 0.0657
+2026-12-07T15:59:39 align 46/92 O_novanglusmassach00adams_djvu_txt 0.9 s body 154099 in_runs 0.973 ev/10w 0.0543
+2026-12-07T15:59:40 align 47/92 O_memorabilia00sava_djvu_txt 0.4 s body 76703 in_runs 0.885 ev/10w 0.0859
+2026-12-07T15:59:40 align 48/92 O_narrativeofadven01jewi_djvu_txt 0.3 s body 49647 in_runs 0.933 ev/10w 0.1108
+2026-12-07T15:59:41 align 49/92 O_robinhoodcollect00rit_djvu_txt 0.5 s body 68653 in_runs 0.926 ev/10w 0.1579
+2026-12-07T15:59:41 align 50/92 O_terencesandrianc00tere_djvu_txt 0.4 s body 65010 in_runs 0.952 ev/10w 0.1191
+2026-12-07T15:59:42 align 51/92 O_tabletalk00hazl_djvu_txt 0.6 s body 82333 in_runs 0.911 ev/10w 0.0845
+2026-12-07T15:59:42 align 52/92 O_tenyearsexile00sta_djvu_txt 0.4 s body 74868 in_runs 0.951 ev/10w 0.0950
+2026-12-07T15:59:42 align 53/92 O_commonsensebiddi00metc_djvu_txt 0.3 s body 61562 in_runs 0.950 ev/10w 0.0430
+2026-12-07T15:59:43 align 54/92 O_politicalfragmen00stob_djvu_txt 0.2 s body 28889 in_runs 0.840 ev/10w 0.0353
+2026-12-07T15:59:43 align 55/92 O_poweroffaithexe00grah_djvu_txt 0.7 s body 74051 in_runs 0.701 ev/10w 0.1418
+2026-12-07T15:59:43 align 56/92 O_specimensofrus00bowr_djvu_txt 0.2 s body 28250 in_runs 0.812 ev/10w 0.1257
+2026-12-07T15:59:44 align 57/92 O_confessionsofe00dequ_djvu_txt 0.2 s body 39014 in_runs 0.924 ev/10w 0.0995
+2026-12-07T15:59:44 align 58/92 O_criticalexamina00anne_djvu_txt 0.2 s body 31323 in_runs 0.948 ev/10w 0.0722
+2026-12-07T15:59:44 align 59/92 O_merchantofvenice21shak_djvu_txt 0.1 s body 19248 in_runs 0.750 ev/10w 0.2592
+2026-12-07T15:59:45 align 60/92 O_notpaulbutjesus00bent_djvu_txt 0.8 s body 128097 in_runs 0.875 ev/10w 0.0920
+2026-12-07T15:59:45 align 61/92 O_treatiseonsituat00taci_djvu_txt 0.3 s body 46982 in_runs 0.405 ev/10w 0.1386
+2026-12-07T15:59:46 align 62/92 O_christiansguidet00gaha_djvu_txt 0.6 s body 67730 in_runs 0.857 ev/10w 0.2671
+2026-12-07T15:59:46 align 63/92 O_fivepebblesfromb00engl_0_djvu_txt 0.2 s body 41268 in_runs 0.686 ev/10w 0.0923
+2026-12-07T15:59:46 align 64/92 O_guidetomountsbay00pari_djvu_txt 0.3 s body 63247 in_runs 0.860 ev/10w 0.0700
+2026-12-07T15:59:47 align 65/92 O_memoirsofgeneral00knap_djvu_txt 0.4 s body 73499 in_runs 0.902 ev/10w 0.1940
+2026-12-07T15:59:47 align 66/92 O_tusculandisputat00cice_djvu_txt 0.7 s body 70633 in_runs 0.832 ev/10w 0.4797
+2026-12-07T15:59:48 align 67/92 O_lettersfromspain00whit_djvu_txt 0.6 s body 109335 in_runs 0.961 ev/10w 0.0647
+2026-12-07T15:59:48 align 68/92 O_livesofdrjohndo00walt_djvu_txt 0.6 s body 92382 in_runs 0.759 ev/10w 0.1003
+2026-12-07T15:59:49 align 69/92 O_subalternorsketc00glei_djvu_txt 0.5 s body 84568 in_runs 0.911 ev/10w 0.1646
+2026-12-07T15:59:50 align 70/92 O_twobooksoffranci00bac_djvu_txt 0.5 s body 91178 in_runs 0.881 ev/10w 0.1116
+2026-12-07T15:59:50 align 71/92 O_anecdotesofsamue00pioz_djvu_txt 0.3 s body 49318 in_runs 0.968 ev/10w 0.1000
+2026-12-07T15:59:50 align 72/92 O_rasselasprinceof01john_djvu_txt 0.2 s body 37211 in_runs 0.980 ev/10w 0.0653
+2026-12-07T15:59:50 align 73/92 O_voyagetosouthame00frac_djvu_txt 0.2 s body 31767 in_runs 0.992 ev/10w 0.0201
+2026-12-07T15:59:50 align 74/92 O_wildoats01okee_djvu_txt 0.1 s body 20870 in_runs 0.852 ev/10w 0.2712
+2026-12-07T15:59:52 align 75/92 O_apologyfortruech02barc_djvu_txt 1.3 s body 213767 in_runs 0.906 ev/10w 0.2645
+2026-12-07T15:59:52 align 76/92 O_conversationsonn00marc_1_djvu_txt 0.7 s body 97493 in_runs 0.754 ev/10w 0.1351
+2026-12-07T15:59:53 align 77/92 O_epicureantale00moor_1_djvu_txt 0.3 s body 55059 in_runs 0.973 ev/10w 0.0894
+2026-12-07T15:59:53 align 78/92 O_lifeofcardinal00cave_djvu_txt 0.8 s body 140864 in_runs 0.820 ev/10w 0.0777
+2026-12-07T15:59:54 align 79/92 O_someaccountoflla00simp_djvu_txt 0.1 s body 26340 in_runs 0.941 ev/10w 0.1185
+2026-12-07T15:59:54 align 80/92 O_substanceofjourn00west_djvu_txt 0.3 s body 46458 in_runs 0.968 ev/10w 0.0635
+2026-12-07T15:59:54 align 81/92 O_villageinmountai00wild_djvu_txt 0.1 s body 23611 in_runs 0.968 ev/10w 0.0733
+2026-12-07T15:59:54 align 82/92 O_austria00shob_djvu_txt 0.2 s body 37934 in_runs 0.983 ev/10w 0.0525
+2026-12-07T15:59:56 align 83/92 O_bookofcommonpray00epis_2_djvu_txt 1.5 s body 176950 in_runs 0.714 ev/10w 0.1253
+2026-12-07T15:59:56 align 84/92 O_descentofdanubef00plan_djvu_txt 0.4 s body 61903 in_runs 0.890 ev/10w 0.0804
+2026-12-07T15:59:57 align 85/92 O_advicetoyoungm00cobb_djvu_txt 0.6 s body 99728 in_runs 0.973 ev/10w 0.0873
+2026-12-07T15:59:58 align 86/92 O_aidstoreflection01cole_djvu_txt 1.0 s body 168888 in_runs 0.573 ev/10w 0.0668
+2026-12-07T15:59:58 align 87/92 O_generalhistoryof00peter_djvu_txt 0.5 s body 95915 in_runs 0.683 ev/10w 0.1548
+2026-12-07T15:59:59 align 88/92 O_memoirsofladyfa00fans_djvu_txt 0.4 s body 71859 in_runs 0.930 ev/10w 0.1197
+2026-12-07T15:59:59 align 89/92 O_civilizationofin00jack_djvu_txt 0.3 s body 54485 in_runs 0.988 ev/10w 0.0308
+2026-12-07T16:00:00 align 90/92 O_lettersondemonol00sco_djvu_txt 0.7 s body 108431 in_runs 0.965 ev/10w 0.0623
+2026-12-07T16:00:00 align 91/92 O_lifeoflordbyron00galt_djvu_txt 0.6 s body 96409 in_runs 0.952 ev/10w 0.0771
+2026-12-07T16:00:01 align 92/92 O_vicarofwakefield00gold_6_djvu_txt 0.4 s body 68838 in_runs 0.880 ev/10w 0.1335
+2026-12-07T16:00:01 accepted: K 6 of 6, O 77 of 86
+2026-12-07T16:00:15 power K pair 0/6 K1_evans_N27804 B3 u11 1.2 s ev 0 period/names/doi 1
+2026-12-07T16:00:23 power K pair 0/6 K1_evans_N27804 B1_part2 u11 0.6 s ev 5 period/names/doi 0
+2026-12-07T16:00:38 power K pair 1/6 K1_ecco_K104624 B3 u11 1.2 s ev 2 period/names/doi 1
+2026-12-07T16:00:45 power K pair 1/6 K1_ecco_K104624 B1_part2 u11 0.6 s ev 7 period/names/doi 1
+2026-12-07T16:01:53 power K pair 2/6 K1_evans_N28090 B3 u11 5.6 s ev 15 period/names/doi 0
+2026-12-07T16:02:28 power K pair 2/6 K1_evans_N28090 B1_part2 u11 2.9 s ev 35 period/names/doi 0
+2026-12-07T16:02:40 power K pair 3/6 K2_pg41445 B3 u11 1.0 s ev 1 period/names/doi 1
+2026-12-07T16:02:47 power K pair 3/6 K2_pg41445 B1_part2 u11 0.5 s ev 10 period/names/doi 0
+2026-12-07T16:03:51 power K pair 4/6 K2_pg57990 B3 u11 5.3 s ev 5 period/names/doi 0
+2026-12-07T16:04:23 power K pair 4/6 K2_pg57990 B1_part2 u11 2.7 s ev 12 period/names/doi 0
+2026-12-07T16:04:38 power K pair 5/6 K2_pg64127 B3 u11 1.1 s ev 0 period/names/doi 0
+2026-12-07T16:04:45 power K pair 5/6 K2_pg64127 B1_part2 u11 0.6 s ev 0 period/names/doi 0
+2026-12-07T16:04:45 power K done: 144 new units in 284 s
+2026-12-07T16:05:05 power O pair 1/77 O_conversationsonp00font_0_djvu_txt B3 u3 0.6 s ev 6 period/names/doi 0
+2026-12-07T16:05:17 power O pair 2/77 O_funeralorgriefal00stee_djvu_txt B1_part2 u3 0.9 s ev 99 period/names/doi 0
+2026-12-07T16:05:28 power O pair 4/77 O_tourthroughoutso00barb_djvu_txt B3 u3 1.1 s ev 19 period/names/doi 0
+2026-12-07T16:05:33 power O pair 5/77 O_farmersboyruralp00bloo_djvu_txt B1_part2 u3 0.2 s ev 36 period/names/doi 0
+2026-12-07T16:05:44 power O pair 7/77 O_strangerinfrance00carr_djvu_txt B3 u3 1.0 s ev 10 period/names/doi 0
+2026-12-07T16:05:53 power O pair 8/77 O_truerelationofh00buny_djvu_txt B1_part2 u3 0.6 s ev 92 period/names/doi 0
+2026-12-07T16:06:08 power O pair 10/77 O_botanicgardenpoe00darw_djvu_txt B3 u3 1.5 s ev 5 period/names/doi 0
+2026-12-07T16:06:14 power O pair 11/77 O_detailedaccounto00stut_djvu_txt B1_part2 u3 0.2 s ev 16 period/names/doi 0
+2026-12-07T16:06:27 power O pair 13/77 O_boroughpoe00crab_djvu_txt B3 u3 1.0 s ev 15 period/names/doi 0
+2026-12-07T16:06:35 power O pair 14/77 O_microcosmography00ear_djvu_txt B1_part2 u3 0.7 s ev 36 period/names/doi 0
+2026-12-07T16:06:42 power O pair 16/77 O_fatherdaughterta00opie_djvu_txt B3 u3 0.6 s ev 27 period/names/doi 0
+2026-12-07T16:06:51 power O pair 17/77 O_hudibrasinthreep00bu_djvu_txt B1_part2 u3 0.6 s ev 66 period/names/doi 0
+2026-12-07T16:06:57 power O pair 19/77 O_juvenilelavater00brew_djvu_txt B3 u3 0.4 s ev 9 period/names/doi 1
+2026-12-07T16:07:12 power O pair 20/77 O_historyofpersecu00cha_djvu_txt B1_part2 u3 1.1 s ev 25 period/names/doi 0
+2026-12-07T16:07:24 power O pair 22/77 O_journalofvoyagef00kohl_0_djvu_txt B3 u3 0.5 s ev 5 period/names/doi 0
+2026-12-07T16:07:30 power O pair 23/77 O_apparitionsormys00tayl_djvu_txt B1_part2 u3 0.4 s ev 20 period/names/doi 0
+2026-12-07T16:08:09 power O pair 25/77 O_classicaldiction02lemp_djvu_txt B3 u3 8.3 s ev 31 period/names/doi 0
+2026-12-07T16:08:35 power O pair 26/77 O_historyofbuccane00burn_djvu_txt B1_part2 u3 0.7 s ev 55 period/names/doi 0
+2026-12-07T16:08:47 power O pair 28/77 O_nightthoughtsonl00youn4_djvu_txt B3 u3 1.2 s ev 26 period/names/doi 0
+2026-12-07T16:08:59 power O pair 29/77 O_travelsininterio00mawe_1_djvu_txt B1_part2 u3 0.8 s ev 27 period/names/doi 0
+2026-12-07T16:09:10 power O pair 31/77 O_morningswalkfrom00phil_djvu_txt B3 u3 1.0 s ev 9 period/names/doi 0
+2026-12-07T16:09:16 power O pair 32/77 O_V0055 B1_part2 u3 0.3 s ev 40 period/names/doi 0
+2026-12-07T16:09:29 power O pair 34/77 O_missionfromcapec00bowd_0_djvu_txt B3 u3 1.9 s ev 4 period/names/doi 0
+2026-12-07T16:09:44 power O pair 35/77 O_novanglusmassach00adams_djvu_txt B1_part2 u3 1.0 s ev 15 period/names/doi 0
+2026-12-07T16:09:54 power O pair 37/77 O_narrativeofadven01jewi_djvu_txt B3 u3 0.9 s ev 12 period/names/doi 0
+2026-12-07T16:10:04 power O pair 38/77 O_robinhoodcollect00rit_djvu_txt B1_part2 u3 0.7 s ev 42 period/names/doi 0
+2026-12-07T16:10:17 power O pair 40/77 O_tabletalk00hazl_djvu_txt B3 u3 1.9 s ev 7 period/names/doi 0
+2026-12-07T16:10:27 power O pair 41/77 O_tenyearsexile00sta_djvu_txt B1_part2 u3 0.5 s ev 36 period/names/doi 0
+2026-12-07T16:10:35 power O pair 43/77 O_politicalfragmen00stob_djvu_txt B3 u3 0.5 s ev 3 period/names/doi 0
+2026-12-07T16:10:45 power O pair 44/77 O_poweroffaithexe00grah_djvu_txt B1_part2 u3 0.8 s ev 59 period/names/doi 0
+2026-12-07T16:10:51 power O pair 46/77 O_confessionsofe00dequ_djvu_txt B3 u3 0.6 s ev 12 period/names/doi 0
+2026-12-07T16:10:55 power O pair 47/77 O_criticalexamina00anne_djvu_txt B1_part2 u3 0.3 s ev 22 period/names/doi 0
+2026-12-07T16:11:13 power O pair 49/77 O_christiansguidet00gaha_djvu_txt B3 u3 1.8 s ev 24 period/names/doi 0
+2026-12-07T16:11:22 power O pair 50/77 O_guidetomountsbay00pari_djvu_txt B1_part2 u3 0.5 s ev 25 period/names/doi 0
+2026-12-07T16:11:36 power O pair 52/77 O_tusculandisputat00cice_djvu_txt B3 u3 2.1 s ev 31 period/names/doi 0
+2026-12-07T16:11:49 power O pair 53/77 O_lettersfromspain00whit_djvu_txt B1_part2 u3 0.7 s ev 13 period/names/doi 0
+2026-12-07T16:12:01 power O pair 55/77 O_subalternorsketc00glei_djvu_txt B3 u3 1.2 s ev 17 period/names/doi 0
+2026-12-07T16:12:10 power O pair 56/77 O_twobooksoffranci00bac_djvu_txt B1_part2 u3 0.5 s ev 30 period/names/doi 0
+2026-12-07T16:12:17 power O pair 58/77 O_rasselasprinceof01john_djvu_txt B3 u3 0.6 s ev 8 period/names/doi 1
+2026-12-07T16:12:22 power O pair 59/77 O_voyagetosouthame00frac_djvu_txt B1_part2 u3 0.3 s ev 5 period/names/doi 0
+2026-12-07T16:12:35 power O pair 61/77 O_apologyfortruech02barc_djvu_txt B3 u3 2.5 s ev 34 period/names/doi 0
+2026-12-07T16:12:48 power O pair 62/77 O_conversationsonn00marc_1_djvu_txt B1_part2 u3 0.7 s ev 26 period/names/doi 0
+2026-12-07T16:12:58 power O pair 64/77 O_lifeofcardinal00cave_djvu_txt B3 u3 1.7 s ev 4 period/names/doi 0
+2026-12-07T16:13:04 power O pair 65/77 O_someaccountoflla00simp_djvu_txt B1_part2 u3 0.2 s ev 40 period/names/doi 0
+2026-12-07T16:13:10 power O pair 67/77 O_villageinmountai00wild_djvu_txt B3 u3 0.4 s ev 12 period/names/doi 0
+2026-12-07T16:13:15 power O pair 68/77 O_austria00shob_djvu_txt B1_part2 u3 0.3 s ev 15 period/names/doi 0
+2026-12-07T16:13:33 power O pair 70/77 O_descentofdanubef00plan_djvu_txt B3 u3 0.8 s ev 5 period/names/doi 0
+2026-12-07T16:13:43 power O pair 71/77 O_advicetoyoungm00cobb_djvu_txt B1_part2 u3 0.7 s ev 20 period/names/doi 0
+2026-12-07T16:13:52 power O pair 73/77 O_civilizationofin00jack_djvu_txt B3 u3 0.8 s ev 2 period/names/doi 1
+2026-12-07T16:14:02 power O pair 74/77 O_lettersondemonol00sco_djvu_txt B1_part2 u3 0.7 s ev 19 period/names/doi 0
+2026-12-07T16:14:14 power O pair 76/77 O_vicarofwakefield00gold_6_djvu_txt B3 u3 0.9 s ev 14 period/names/doi 0
+2026-12-07T16:14:15 power O done: 616 new units in 571 s
+2026-12-07T16:14:15 RUN2_DONE

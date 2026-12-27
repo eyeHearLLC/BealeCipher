@@ -1,0 +1,143 @@
+2026-12-11T01:23:18Z FETCH START: 8195 approved T1 files, 5904994301 bytes
+2026-12-11T01:32:23Z 100/8195: 100 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T01:42:36Z 200/8195: 200 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T01:49:29Z R00271 try 1: size 170 vs 1157347 (curl 0, http 500: )
+2026-12-11T01:49:40Z R00271 try 2: SKIPPED: md5 mismatch at full size (bb9340f3f805f7206ae3c6d0ccec61da vs 8e9ad3b7f33c70d84d81a18aaf85ffc7)
+2026-12-11T01:52:24Z 300/8195: 300 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T02:02:15Z 400/8195: 400 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T02:12:08Z 500/8195: 500 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T02:23:35Z 600/8195: 600 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T02:34:56Z 700/8195: 700 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T02:44:06Z 800/8195: 800 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T02:52:46Z 900/8195: 900 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T03:04:54Z 1000/8195: 1000 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T03:07:57Z R01027 try 1: size 170 vs 94526 (curl 0, http 500: )
+2026-12-11T03:08:08Z R01027 try 2: SKIPPED: md5 mismatch at full size (da7cc5269c9059abc84c1a2fa65e6bb5 vs 4ba781a1d9f369595fd3167a91975880)
+2026-12-11T03:17:12Z 1100/8195: 1100 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T03:29:30Z R01186 try 1: size 170 vs 1015126 (curl 0, http 500: )
+2026-12-11T03:29:42Z R01186 try 2: SKIPPED: md5 mismatch at full size (8b8e9aa5d1d09f658d561e85ec637922 vs 5941a97576b04c56c989d3a7952e94f7)
+2026-12-11T03:32:10Z 1200/8195: 1200 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T03:43:19Z 1300/8195: 1300 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T03:53:50Z 1400/8195: 1400 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T04:06:29Z 1500/8195: 1500 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T04:16:55Z 1600/8195: 1600 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T04:27:47Z 1700/8195: 1700 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T04:40:42Z 1800/8195: 1800 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T04:46:05Z R01856 try 1: size 170 vs 3408469 (curl 0, http 500: )
+2026-12-11T04:46:21Z R01856 try 2: SKIPPED: md5 mismatch at full size (fecb89b5799117c8d9ed3eb712e704fe vs 9834225e3540e316e01cfb263162b952)
+2026-12-11T04:50:22Z R01888 try 1: size 170 vs 5044080 (curl 0, http 500: )
+2026-12-11T04:50:36Z R01888 try 2: SKIPPED: md5 mismatch at full size (e2f12be538a3479388f738426be0d8d7 vs 2a4fd0662b6e331ae962be4beb1a2535)
+2026-12-11T04:53:41Z 1900/8195: 1900 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T05:04:05Z 2000/8195: 2000 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T05:06:46Z R02038 try 1: size 170 vs 173871 (curl 0, http 500: )
+2026-12-11T05:07:01Z R02038 try 2: size 170 vs 173871 (curl 0, http 500: )
+2026-12-11T05:07:57Z R02038 try 3: SKIPPED: md5 mismatch at full size (72dcbefc3c353156ddd972035725ef88 vs 4d3676f824c0a4906a59824e7778fb6f)
+2026-12-11T05:11:37Z R02064 try 1: size 170 vs 1534708 (curl 0, http 500: )
+2026-12-11T05:11:54Z R02064 try 2: SKIPPED: md5 mismatch at full size (bd7ff31d8d8a36435d0b08b38ef0e920 vs 7f2df3d2d51f4de8793bd0d5dabedcc5)
+2026-12-11T05:17:05Z R02075 try 1: size 0 vs 3283082 (curl 52, http 000: curl: (52) Empty reply from server)
+2026-12-11T05:21:35Z 2100/8195: 2100 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T05:26:40Z R02162 try 1: SKIPPED: size 146627 larger than manifest 68567 (curl 0, http 503)
+2026-12-11T05:26:51Z R02162 try 2: SKIPPED: size 141454 larger than manifest 68567 (curl 0, http 503)
+2026-12-11T05:28:40Z R02172 try 1: size 170 vs 770255 (curl 0, http 500: )
+2026-12-11T05:28:54Z R02172 try 2: SKIPPED: md5 mismatch at full size (ef7c7cb61ced599785fec8a99cd36aae vs 0941b7c3df2535edca198778c42b5ada)
+2026-12-11T05:33:57Z 2200/8195: 2200 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T05:44:45Z 2300/8195: 2300 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T05:57:21Z 2400/8195: 2400 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T06:09:10Z 2500/8195: 2500 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T06:19:22Z 2600/8195: 2600 fetched, 0 already verified, 0 skipped or failed
+2026-12-11T06:24:59Z R02667 try 1: size 146 vs 1067901 (curl 0, http 404: )
+2026-12-11T06:24:59Z 2652/8195: 2651 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T06:31:32Z 2700/8195: 2699 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T06:42:30Z 2800/8195: 2799 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T06:55:47Z 2900/8195: 2899 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T07:06:34Z 3000/8195: 2999 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T07:19:11Z 3100/8195: 3099 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T07:29:58Z 3200/8195: 3199 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T07:34:48Z R03259 try 1: size 170 vs 971273 (curl 0, http 500: )
+2026-12-11T07:35:00Z R03259 try 2: SKIPPED: md5 mismatch at full size (ac7813d17860edccf3ea2a85cacea47a vs 3a0322a3826a4cc3bdfaa6842f1dedeb)
+2026-12-11T07:41:43Z 3300/8195: 3299 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T07:49:05Z 3400/8195: 3399 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T08:00:15Z 3500/8195: 3499 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T08:09:20Z R03605 try 1: size 170 vs 112162 (curl 0, http 500: )
+2026-12-11T08:09:44Z R03605 try 2: SKIPPED: md5 mismatch at full size (999b73097952e4e699cb84b1f8362429 vs 99299c44b98edebd35d39c328dde8347)
+2026-12-11T08:11:11Z 3600/8195: 3599 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T08:12:02Z R03624 try 1: size 170 vs 704418 (curl 0, http 500: )
+2026-12-11T08:12:14Z R03624 try 2: SKIPPED: md5 mismatch at full size (eaee18d370e70614509c0cd9ceb889ba vs 12af6eafc01c73e786a6cae86524a24f)
+2026-12-11T08:14:08Z R03641 try 1: size 170 vs 277394 (curl 0, http 500: )
+2026-12-11T08:14:25Z R03641 try 2: SKIPPED: md5 mismatch at full size (c82d10604d10899bc88b0bdc932c717c vs ddda36412058aec93a92edf3b30f8e52)
+2026-12-11T08:23:29Z 3700/8195: 3699 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T08:33:55Z 3800/8195: 3799 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T08:43:36Z 3900/8195: 3899 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T08:54:11Z 4000/8195: 3999 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T09:06:54Z 4100/8195: 4099 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T09:16:50Z 4200/8195: 4199 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T09:28:09Z 4300/8195: 4299 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T09:37:59Z 4400/8195: 4399 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T09:47:23Z 4500/8195: 4499 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T09:57:42Z 4600/8195: 4599 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T10:08:11Z 4700/8195: 4699 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T10:17:58Z 4800/8195: 4799 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T10:21:47Z R04888 try 1: size 170 vs 679003 (curl 0, http 500: )
+2026-12-11T10:22:04Z R04888 try 2: SKIPPED: md5 mismatch at full size (47795e8c75a62beabcfb8c0ef035286f vs 7f1e2281abe5eb764cbb59553c6cfbc5)
+2026-12-11T10:30:02Z 4900/8195: 4899 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T10:40:46Z 5000/8195: 4999 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T10:50:58Z 5100/8195: 5099 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T11:00:14Z 5200/8195: 5199 fetched, 0 already verified, 1 skipped or failed
+2026-12-11T11:02:03Z R05270 try 1: size 146 vs 363800 (curl 0, http 404: )
+2026-12-11T11:02:03Z 5225/8195: 5223 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T11:11:25Z 5300/8195: 5298 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T11:22:46Z 5400/8195: 5398 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T11:34:31Z R05532 try 1: size 170 vs 1076537 (curl 0, http 500: )
+2026-12-11T11:34:46Z R05532 try 2: SKIPPED: md5 mismatch at full size (6a483721022fde92c2a59d180dc1fb40 vs f80239dd0d7e9f508b4e08792507cc46)
+2026-12-11T11:36:47Z 5500/8195: 5498 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T11:47:35Z 5600/8195: 5598 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T11:57:02Z 5700/8195: 5698 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T12:07:59Z 5800/8195: 5798 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T12:18:57Z 5900/8195: 5898 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T12:30:47Z 6000/8195: 5998 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T12:43:07Z 6100/8195: 6098 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T12:53:17Z 6200/8195: 6198 fetched, 0 already verified, 2 skipped or failed
+2026-12-11T13:02:16Z R06332 try 1: size 170 vs 549037 (curl 0, http 500: )
+2026-12-11T13:02:43Z R06332 try 2: SKIPPED: md5 mismatch at full size (70707367e08366f2e9406cf8d02be781 vs 855894a0060e6377e02ef38fb05a8f32)
+2026-12-11T13:03:18Z R06332 try 3: size 170 vs 549037 (curl 0, http 500: )
+2026-12-11T13:03:55Z R06332 try 4: SKIPPED: md5 mismatch at full size (70707367e08366f2e9406cf8d02be781 vs 855894a0060e6377e02ef38fb05a8f32)
+2026-12-11T13:04:35Z 6275/8195: 6272 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T13:04:49Z R06333 try 1: size 170 vs 218478 (curl 0, http 500: )
+2026-12-11T13:05:20Z R06333 try 2: SKIPPED: md5 mismatch at full size (9bada0963be99c6d0e0b2cd41305c6c5 vs 5dcfec99a3ac85c7d80014ceb64a74d9)
+2026-12-11T13:09:24Z R06352 try 1: size 170 vs 1356982 (curl 0, http 500: )
+2026-12-11T13:09:36Z R06352 try 2: SKIPPED: md5 mismatch at full size (5419467a5969531eee51c479ccbb23c0 vs b93fb2474ac8ace8685861d0f483a5ca)
+2026-12-11T13:10:26Z 6300/8195: 6297 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T13:13:32Z R06370 try 1: size 0 vs 1115991 (curl 28, http 000: curl: (28) Proxy CONNECT aborted due to timeout)
+2026-12-11T13:23:47Z 6400/8195: 6397 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T13:39:26Z 6500/8195: 6497 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T13:40:14Z R06564 try 1: size 170 vs 3002786 (curl 0, http 500: )
+2026-12-11T13:40:31Z R06564 try 2: SKIPPED: md5 mismatch at full size (27c7bf8f2fde50726abff6a79b5fc93c vs 3c550f07d8cd358a859f538a70dcebfc)
+2026-12-11T13:54:37Z 6600/8195: 6597 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T13:58:24Z R06690 try 1: size 170 vs 94243 (curl 0, http 500: )
+2026-12-11T13:58:36Z R06690 try 2: SKIPPED: md5 mismatch at full size (d729749be7c5631e081400dc48775b85 vs 84bb076a34c2ed67b73e8f5579850955)
+2026-12-11T14:06:19Z 6700/8195: 6697 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T14:17:52Z 6800/8195: 6797 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T14:29:24Z 6900/8195: 6897 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T14:42:14Z 7000/8195: 6997 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T14:43:52Z R07073 try 1: size 170 vs 748198 (curl 0, http 500: )
+2026-12-11T14:44:07Z R07073 try 2: SKIPPED: md5 mismatch at full size (88e0e24366f182f0978197da05fe47a9 vs 1fcbf48711c924f2331db551ed153131)
+2026-12-11T14:55:04Z 7100/8195: 7097 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T15:07:00Z 7200/8195: 7197 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T15:18:35Z 7300/8195: 7297 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T15:30:20Z 7400/8195: 7397 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T15:42:09Z 7500/8195: 7497 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T15:42:35Z R07562 try 1: size 170 vs 315467 (curl 0, http 500: )
+2026-12-11T15:42:49Z R07562 try 2: SKIPPED: md5 mismatch at full size (3cb7385a01f4da20365932c6b148fc84 vs dbceebfcaf8718651e554ea8b7572057)
+2026-12-11T15:54:21Z 7600/8195: 7597 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T16:05:20Z 7700/8195: 7697 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T16:19:59Z 7800/8195: 7797 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T16:29:41Z R07943 try 1: size 170 vs 471720 (curl 0, http 500: )
+2026-12-11T16:30:45Z R07943 try 2: SKIPPED: md5 mismatch at full size (7181d7b928fea3e4463c740b8d0a8816 vs cefffc8ae6e2c9a91262aacf2233822d)
+2026-12-11T16:33:27Z 7900/8195: 7897 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T16:47:54Z 8000/8195: 7997 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T16:58:26Z R08146 try 1: size 170 vs 1477771 (curl 0, http 500: )
+2026-12-11T16:58:39Z R08146 try 2: SKIPPED: md5 mismatch at full size (d4d9028ad00ac41a18cc965283fbde0a vs 5c48c1b15b7e0875caac2f1f19190b24)
+2026-12-11T17:01:16Z 8100/8195: 8097 fetched, 0 already verified, 3 skipped or failed
+2026-12-11T17:12:26Z FETCH COMPLETE: 8192 fetched this run, 0 already verified, 3 skipped or failed
+2026-12-11T17:12:43Z FETCH START: 8195 approved T1 files, 5904994301 bytes
+2026-12-11T17:13:06Z FETCH COMPLETE: 3 fetched this run, 8192 already verified, 0 skipped or failed

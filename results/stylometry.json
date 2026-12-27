@@ -1,0 +1,7742 @@
+{
+ "sizes": {
+  "narrator": 3968,
+  "morriss": 860,
+  "beale_jan4": 2145,
+  "beale_jan5": 97,
+  "beale_may9": 459,
+  "beale_all": 2701,
+  "narrator_no_bio": 3139,
+  "narrator_h1": 1996,
+  "narrator_h2": 1972
+ },
+ "pool": [
+  {
+   "author": "poe",
+   "name": "Edgar Allan Poe",
+   "region": "VA/MD",
+   "life": "1809-1849",
+   "pg_id": 2148,
+   "year": "1830s-40s",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 88477,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:0f0c147a-6feb-47c3-9c16-d9653c1af09e"
+  },
+  {
+   "author": "poe",
+   "name": "Edgar Allan Poe",
+   "region": "VA/MD",
+   "life": "1809-1849",
+   "pg_id": 2149,
+   "year": "1830s-40s",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 90088,
+   "source": "hf:manu/project_gutenberg@164853d21406:2149-0"
+  },
+  {
+   "author": "poe",
+   "name": "Edgar Allan Poe",
+   "region": "VA/MD",
+   "life": "1809-1849",
+   "pg_id": 2150,
+   "year": "1830s-40s",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 75829,
+   "source": "hf:manu/project_gutenberg@164853d21406:2150-0"
+  },
+  {
+   "author": "poe",
+   "name": "Edgar Allan Poe",
+   "region": "VA/MD",
+   "life": "1809-1849",
+   "pg_id": 51060,
+   "year": "1838",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 64980,
+   "source": "hf:manu/project_gutenberg@164853d21406:51060-8"
+  },
+  {
+   "author": "jefferson",
+   "name": "Thomas Jefferson",
+   "region": "VA",
+   "life": "1743-1826",
+   "pg_id": 16781,
+   "year": "1821 memoir; letters 1775-87",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:16781-8"
+  },
+  {
+   "author": "jefferson",
+   "name": "Thomas Jefferson",
+   "region": "VA",
+   "life": "1743-1826",
+   "pg_id": 16784,
+   "year": "letters to 1826",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:16784-0"
+  },
+  {
+   "author": "kennedy",
+   "name": "John Pendleton Kennedy",
+   "region": "MD",
+   "life": "1795-1870",
+   "pg_id": 33478,
+   "year": "1835",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:33478-8"
+  },
+  {
+   "author": "kennedy",
+   "name": "John Pendleton Kennedy",
+   "region": "MD",
+   "life": "1795-1870",
+   "pg_id": 37369,
+   "year": "1838",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 57763,
+   "source": "hf:manu/project_gutenberg@164853d21406:37369-8"
+  },
+  {
+   "author": "kennedy",
+   "name": "John Pendleton Kennedy",
+   "region": "MD",
+   "life": "1795-1870",
+   "pg_id": 39245,
+   "year": "1840",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 61867,
+   "source": "hf:manu/project_gutenberg@164853d21406:39245-8"
+  },
+  {
+   "author": "caruthers",
+   "name": "William A. Caruthers",
+   "region": "VA",
+   "life": "1802-1846",
+   "pg_id": 36613,
+   "year": "1834",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 46935,
+   "source": "hf:manu/project_gutenberg@164853d21406:36613-8"
+  },
+  {
+   "author": "caruthers",
+   "name": "William A. Caruthers",
+   "region": "VA",
+   "life": "1802-1846",
+   "pg_id": 36753,
+   "year": "1834",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 52998,
+   "source": "hf:manu/project_gutenberg@164853d21406:36753-8"
+  },
+  {
+   "author": "stgtucker",
+   "name": "St. George Tucker (1828-63)",
+   "region": "VA",
+   "life": "1828-1863",
+   "pg_id": 31866,
+   "year": "1857",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 93513,
+   "source": "hf:manu/project_gutenberg@164853d21406:31866-8"
+  },
+  {
+   "author": "jecooke",
+   "name": "John Esten Cooke",
+   "region": "VA",
+   "life": "1830-1886",
+   "pg_id": 10560,
+   "year": "1856",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 81906,
+   "source": "hf:manu/project_gutenberg@164853d21406:10560-8"
+  },
+  {
+   "author": "jecooke",
+   "name": "John Esten Cooke",
+   "region": "VA",
+   "life": "1830-1886",
+   "pg_id": 8424,
+   "year": "1869",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 138909,
+   "source": "hf:manu/project_gutenberg@164853d21406:8424-8"
+  },
+  {
+   "author": "jecooke",
+   "name": "John Esten Cooke",
+   "region": "VA",
+   "life": "1830-1886",
+   "pg_id": 10692,
+   "year": "1871",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 147785,
+   "source": "hf:manu/project_gutenberg@164853d21406:10692-8"
+  },
+  {
+   "author": "tnpage",
+   "name": "Thomas Nelson Page",
+   "region": "VA",
+   "life": "1853-1922",
+   "pg_id": 26725,
+   "year": "1888",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 25404,
+   "source": "hf:manu/project_gutenberg@164853d21406:26725-8"
+  },
+  {
+   "author": "tnpage",
+   "name": "Thomas Nelson Page",
+   "region": "VA",
+   "life": "1853-1922",
+   "pg_id": 55910,
+   "year": "1897",
+   "genre": "essay",
+   "topic": "",
+   "tokens_used": 10510,
+   "source": "hf:manu/project_gutenberg@164853d21406:55910-0"
+  },
+  {
+   "author": "mosby",
+   "name": "John S. Mosby",
+   "region": "VA",
+   "life": "1833-1916",
+   "pg_id": 45436,
+   "year": "1887",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 59028,
+   "source": "hf:manu/project_gutenberg@164853d21406:45436-8"
+  },
+  {
+   "author": "mccarthy",
+   "name": "Carlton McCarthy",
+   "region": "VA",
+   "life": "fl. 1860s-1900s",
+   "pg_id": 25603,
+   "year": "1882",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 43320,
+   "source": "hf:manu/project_gutenberg@164853d21406:25603-8"
+  },
+  {
+   "author": "bagby",
+   "name": "George W. Bagby",
+   "region": "VA",
+   "life": "1828-1883",
+   "pg_id": 62708,
+   "year": "1879",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 5772,
+   "source": "hf:manu/project_gutenberg@164853d21406:62708-0"
+  },
+  {
+   "author": "harland",
+   "name": "Marion Harland (M. V. Terhune)",
+   "region": "VA",
+   "life": "1830-1922",
+   "pg_id": 48461,
+   "year": "1863",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 60972,
+   "source": "hf:manu/project_gutenberg@164853d21406:48461-8"
+  },
+  {
+   "author": "harland",
+   "name": "Marion Harland (M. V. Terhune)",
+   "region": "VA",
+   "life": "1830-1922",
+   "pg_id": 5622,
+   "year": "1870",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 69510,
+   "source": "hf:manu/project_gutenberg@164853d21406:5622-8"
+  },
+  {
+   "author": "harland",
+   "name": "Marion Harland (M. V. Terhune)",
+   "region": "VA",
+   "life": "1830-1922",
+   "pg_id": 36414,
+   "year": "1873",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 90430,
+   "source": "hf:manu/project_gutenberg@164853d21406:36414-8"
+  },
+  {
+   "author": "conway",
+   "name": "Moncure D. Conway",
+   "region": "VA",
+   "life": "1832-1907",
+   "pg_id": 40686,
+   "year": "1879",
+   "genre": "essay",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:40686-8"
+  },
+  {
+   "author": "conway",
+   "name": "Moncure D. Conway",
+   "region": "VA",
+   "life": "1832-1907",
+   "pg_id": 42571,
+   "year": "1882",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 64492,
+   "source": "hf:manu/project_gutenberg@164853d21406:42571-8"
+  },
+  {
+   "author": "jbjones",
+   "name": "John Beauchamp Jones",
+   "region": "MD/VA",
+   "life": "1810-1866",
+   "pg_id": 31087,
+   "year": "1861-66",
+   "genre": "diary",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:31087-8"
+  },
+  {
+   "author": "alfriend",
+   "name": "Frank H. Alfriend",
+   "region": "VA",
+   "life": "fl. 1860s",
+   "pg_id": 43329,
+   "year": "1868",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:43329-8"
+  },
+  {
+   "author": "cchharrison",
+   "name": "Constance Cary Harrison",
+   "region": "VA",
+   "life": "1843-1920",
+   "pg_id": 41591,
+   "year": "1895",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 31022,
+   "source": "hf:manu/project_gutenberg@164853d21406:41591-8"
+  },
+  {
+   "author": "geggleston",
+   "name": "George Cary Eggleston",
+   "region": "IN/VA",
+   "life": "1839-1911",
+   "pg_id": 51211,
+   "year": "1874",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 48739,
+   "source": "hf:manu/project_gutenberg@164853d21406:51211-8"
+  },
+  {
+   "author": "simms",
+   "name": "William Gilmore Simms",
+   "region": "SC",
+   "life": "1806-1870",
+   "pg_id": 6059,
+   "year": "1841",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 119577,
+   "source": "hf:manu/project_gutenberg@164853d21406:6059-0"
+  },
+  {
+   "author": "simms",
+   "name": "William Gilmore Simms",
+   "region": "SC",
+   "life": "1806-1870",
+   "pg_id": 6012,
+   "year": "1856",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 120785,
+   "source": "hf:manu/project_gutenberg@164853d21406:6012-0"
+  },
+  {
+   "author": "chesnut",
+   "name": "Mary Boykin Chesnut",
+   "region": "SC",
+   "life": "1823-1886",
+   "pg_id": 60908,
+   "year": "1861-65",
+   "genre": "diary",
+   "topic": "",
+   "tokens_used": 130970,
+   "source": "hf:manu/project_gutenberg@164853d21406:60908-0"
+  },
+  {
+   "author": "jdavis",
+   "name": "Jefferson Davis",
+   "region": "MS",
+   "life": "1808-1889",
+   "pg_id": 19831,
+   "year": "1881",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:19831-8"
+  },
+  {
+   "author": "jlongstreet",
+   "name": "James Longstreet",
+   "region": "SC/GA",
+   "life": "1821-1904",
+   "pg_id": 38418,
+   "year": "1896",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:38418-8"
+  },
+  {
+   "author": "cable",
+   "name": "George W. Cable",
+   "region": "LA",
+   "life": "1844-1925",
+   "pg_id": 12280,
+   "year": "1880",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 93294,
+   "source": "hf:manu/project_gutenberg@164853d21406:12280-8"
+  },
+  {
+   "author": "cable",
+   "name": "George W. Cable",
+   "region": "LA",
+   "life": "1844-1925",
+   "pg_id": 12577,
+   "year": "1889",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 77039,
+   "source": "hf:manu/project_gutenberg@164853d21406:12577-8"
+  },
+  {
+   "author": "jcharris",
+   "name": "Joel Chandler Harris",
+   "region": "GA",
+   "life": "1848-1908",
+   "pg_id": 31160,
+   "year": "1887",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 50168,
+   "source": "hf:manu/project_gutenberg@164853d21406:31160-8"
+  },
+  {
+   "author": "jcharris",
+   "name": "Joel Chandler Harris",
+   "region": "GA",
+   "life": "1848-1908",
+   "pg_id": 24728,
+   "year": "1896",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 68210,
+   "source": "hf:manu/project_gutenberg@164853d21406:24728-8"
+  },
+  {
+   "author": "crockett",
+   "name": "David Crockett",
+   "region": "TN",
+   "life": "1786-1836",
+   "pg_id": 37925,
+   "year": "1834",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 49953,
+   "source": "hf:manu/project_gutenberg@164853d21406:37925-8"
+  },
+  {
+   "author": "lanier",
+   "name": "Sidney Lanier",
+   "region": "GA",
+   "life": "1842-1881",
+   "pg_id": 39200,
+   "year": "1881",
+   "genre": "essay",
+   "topic": "",
+   "tokens_used": 78024,
+   "source": "hf:manu/project_gutenberg@164853d21406:39200-8"
+  },
+  {
+   "author": "irving",
+   "name": "Washington Irving",
+   "region": "NY",
+   "life": "1783-1859",
+   "pg_id": 2048,
+   "year": "1819-20",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 113429,
+   "source": "hf:manu/project_gutenberg@164853d21406:2048-0"
+  },
+  {
+   "author": "irving",
+   "name": "Washington Irving",
+   "region": "NY",
+   "life": "1783-1859",
+   "pg_id": 1371,
+   "year": "1836",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 146116,
+   "source": "hf:manu/project_gutenberg@164853d21406:1371-0"
+  },
+  {
+   "author": "irving",
+   "name": "Washington Irving",
+   "region": "NY",
+   "life": "1783-1859",
+   "pg_id": 1372,
+   "year": "1837",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 106125,
+   "source": "hf:manu/project_gutenberg@164853d21406:1372-0"
+  },
+  {
+   "author": "cooper",
+   "name": "James Fenimore Cooper",
+   "region": "NY",
+   "life": "1789-1851",
+   "pg_id": 9845,
+   "year": "1821",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 125729,
+   "source": "hf:manu/project_gutenberg@164853d21406:9845-0"
+  },
+  {
+   "author": "cooper",
+   "name": "James Fenimore Cooper",
+   "region": "NY",
+   "life": "1789-1851",
+   "pg_id": 6450,
+   "year": "1827",
+   "genre": "fiction",
+   "topic": "west",
+   "tokens_used": 146843,
+   "source": "hf:manu/project_gutenberg@164853d21406:6450-0"
+  },
+  {
+   "author": "cooper",
+   "name": "James Fenimore Cooper",
+   "region": "NY",
+   "life": "1789-1851",
+   "pg_id": 12990,
+   "year": "1836",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 102631,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:ca977358-f0e8-4e6d-8b5f-7c4fc114b61e"
+  },
+  {
+   "author": "cooper",
+   "name": "James Fenimore Cooper",
+   "region": "NY",
+   "life": "1789-1851",
+   "pg_id": 19983,
+   "year": "1837",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 113964,
+   "source": "hf:manu/project_gutenberg@164853d21406:19983-8"
+  },
+  {
+   "author": "hawthorne",
+   "name": "Nathaniel Hawthorne",
+   "region": "MA",
+   "life": "1804-1864",
+   "pg_id": 33,
+   "year": "1850",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 70808,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:09a67821-7a62-4dae-a47e-274737d3289d"
+  },
+  {
+   "author": "hawthorne",
+   "name": "Nathaniel Hawthorne",
+   "region": "MA",
+   "life": "1804-1864",
+   "pg_id": 77,
+   "year": "1851",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 93215,
+   "source": "hf:manu/project_gutenberg@164853d21406:77-0"
+  },
+  {
+   "author": "melville",
+   "name": "Herman Melville",
+   "region": "NY",
+   "life": "1819-1891",
+   "pg_id": 1900,
+   "year": "1846",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 102893,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:42c62a67-c632-436e-a8a6-2d158c059d87"
+  },
+  {
+   "author": "melville",
+   "name": "Herman Melville",
+   "region": "NY",
+   "life": "1819-1891",
+   "pg_id": 8118,
+   "year": "1849",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 108039,
+   "source": "hf:manu/project_gutenberg@164853d21406:8118-0"
+  },
+  {
+   "author": "twain",
+   "name": "Mark Twain",
+   "region": "MO",
+   "life": "1835-1910",
+   "pg_id": 3176,
+   "year": "1869",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:19dcda83-f05f-435f-8d32-21ffd1ab9507"
+  },
+  {
+   "author": "twain",
+   "name": "Mark Twain",
+   "region": "MO",
+   "life": "1835-1910",
+   "pg_id": 3177,
+   "year": "1872",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 150000,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:b9621064-8b06-4fbc-af58-480b7001e8f1"
+  },
+  {
+   "author": "twain",
+   "name": "Mark Twain",
+   "region": "MO",
+   "life": "1835-1910",
+   "pg_id": 245,
+   "year": "1883",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 127796,
+   "source": "hf:manu/project_gutenberg@164853d21406:245-0"
+  },
+  {
+   "author": "harte",
+   "name": "Bret Harte",
+   "region": "CA",
+   "life": "1836-1902",
+   "pg_id": 1312,
+   "year": "1868-90s",
+   "genre": "fiction",
+   "topic": "west",
+   "tokens_used": 101951,
+   "source": "hf:manu/project_gutenberg@164853d21406:1312-0"
+  },
+  {
+   "author": "harte",
+   "name": "Bret Harte",
+   "region": "CA",
+   "life": "1836-1902",
+   "pg_id": 2180,
+   "year": "1895",
+   "genre": "fiction",
+   "topic": "west",
+   "tokens_used": 35922,
+   "source": "hf:sedthh/gutenberg_english@28973b04f28f:{\"language\": \"en\", \"text_id\": 2180, \"title\": \"In a Hollow of the Hills\", \"issued\": \"2000-05-01 00:00:00\", \"authors\": \"Harte, Bret, 1836-1902\", \"subjects\": \"Western stories; American fiction -- 19th century; California -- Fiction\", \"locc\": \"PS\", \"bookshelves\": \"\"}"
+  },
+  {
+   "author": "parkman",
+   "name": "Francis Parkman",
+   "region": "MA",
+   "life": "1823-1893",
+   "pg_id": 1015,
+   "year": "1849",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 115948,
+   "source": "hf:manu/project_gutenberg@164853d21406:1015-0"
+  },
+  {
+   "author": "parkman",
+   "name": "Francis Parkman",
+   "region": "MA",
+   "life": "1823-1893",
+   "pg_id": 39253,
+   "year": "1851",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:39253-0"
+  },
+  {
+   "author": "dana",
+   "name": "Richard Henry Dana Jr.",
+   "region": "MA",
+   "life": "1815-1882",
+   "pg_id": 2055,
+   "year": "1840",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:2055-8"
+  },
+  {
+   "author": "thoreau",
+   "name": "Henry David Thoreau",
+   "region": "MA",
+   "life": "1817-1862",
+   "pg_id": 4232,
+   "year": "1849",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 95217,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:16b1310f-8d38-4913-af47-6e5c896f1782"
+  },
+  {
+   "author": "thoreau",
+   "name": "Henry David Thoreau",
+   "region": "MA",
+   "life": "1817-1862",
+   "pg_id": 205,
+   "year": "1854",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 105319,
+   "source": "hf:manu/project_gutenberg@164853d21406:205-0"
+  },
+  {
+   "author": "thoreau",
+   "name": "Henry David Thoreau",
+   "region": "MA",
+   "life": "1817-1862",
+   "pg_id": 43523,
+   "year": "1830s-62",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 103287,
+   "source": "hf:manu/project_gutenberg@164853d21406:43523-8"
+  },
+  {
+   "author": "stowe",
+   "name": "Harriet Beecher Stowe",
+   "region": "CT/OH",
+   "life": "1811-1896",
+   "pg_id": 203,
+   "year": "1852",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:4a5e6382-ece0-4859-a0e3-51632369be6c"
+  },
+  {
+   "author": "stowe",
+   "name": "Harriet Beecher Stowe",
+   "region": "CT/OH",
+   "life": "1811-1896",
+   "pg_id": 13945,
+   "year": "1854",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 95740,
+   "source": "hf:manu/project_gutenberg@164853d21406:13945-8"
+  },
+  {
+   "author": "holmes",
+   "name": "Oliver Wendell Holmes Sr.",
+   "region": "MA",
+   "life": "1809-1894",
+   "pg_id": 751,
+   "year": "1858",
+   "genre": "essay",
+   "topic": "",
+   "tokens_used": 69295,
+   "source": "hf:manu/project_gutenberg@164853d21406:751-0"
+  },
+  {
+   "author": "holmes",
+   "name": "Oliver Wendell Holmes Sr.",
+   "region": "MA",
+   "life": "1809-1894",
+   "pg_id": 2696,
+   "year": "1861",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 125928,
+   "source": "hf:manu/project_gutenberg@164853d21406:2696-0"
+  },
+  {
+   "author": "douglass",
+   "name": "Frederick Douglass",
+   "region": "MD",
+   "life": "1818-1895",
+   "pg_id": 23,
+   "year": "1845",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 37045,
+   "source": "hf:manu/project_gutenberg@164853d21406:23-0"
+  },
+  {
+   "author": "douglass",
+   "name": "Frederick Douglass",
+   "region": "MD",
+   "life": "1818-1895",
+   "pg_id": 202,
+   "year": "1855",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 120915,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:bc2d426d-5b61-488a-a542-51676b135e9f"
+  },
+  {
+   "author": "grant",
+   "name": "Ulysses S. Grant",
+   "region": "OH",
+   "life": "1822-1885",
+   "pg_id": 13471,
+   "year": "1857-78",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 21560,
+   "source": "hf:manu/project_gutenberg@164853d21406:13471-8"
+  },
+  {
+   "author": "grant",
+   "name": "Ulysses S. Grant",
+   "region": "OH",
+   "life": "1822-1885",
+   "pg_id": 4367,
+   "year": "1885",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:sedthh/gutenberg_english@28973b04f28f:{\"language\": \"en\", \"text_id\": 4367, \"title\": \"Personal Memoirs of U. S. Grant, Complete\", \"issued\": \"2004-06-01 00:00:00\", \"authors\": \"Grant, Ulysses S. (Ulysses Simpson), 1822-1885\", \"subjects\": \"Generals -- United States -- Biography; Grant, Ulysses S. (Ulysses Simpson), 1822-1885; United States -- History -- Civil War, 1861-1865 -- Campaigns; Mexican War, 1846-1848 -- Personal narratives; Presidents -- United States -- Biography; United States. Army -- Biography\", \"locc\": \"E660\", \"bookshelves\": \"Children's History; US Civil War\"}"
+  },
+  {
+   "author": "sherman",
+   "name": "William T. Sherman",
+   "region": "OH",
+   "life": "1820-1891",
+   "pg_id": 4361,
+   "year": "1875",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 150000,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:75d5645e-71aa-4761-b925-9e3f86d67067"
+  },
+  {
+   "author": "lincoln",
+   "name": "Abraham Lincoln",
+   "region": "KY/IL",
+   "life": "1809-1865",
+   "pg_id": 14721,
+   "year": "1832-65",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 80473,
+   "source": "hf:manu/project_gutenberg@164853d21406:14721-8"
+  },
+  {
+   "author": "bryant",
+   "name": "William Cullen Bryant",
+   "region": "MA/NY",
+   "life": "1794-1878",
+   "pg_id": 11013,
+   "year": "1834-50",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 97813,
+   "source": "hf:manu/project_gutenberg@164853d21406:11013-0"
+  },
+  {
+   "author": "willis",
+   "name": "Nathaniel Parker Willis",
+   "region": "ME/NY",
+   "life": "1806-1867",
+   "pg_id": 39179,
+   "year": "1835",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 136263,
+   "source": "hf:manu/project_gutenberg@164853d21406:39179-8"
+  },
+  {
+   "author": "willis",
+   "name": "Nathaniel Parker Willis",
+   "region": "ME/NY",
+   "life": "1806-1867",
+   "pg_id": 48264,
+   "year": "1835",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 103699,
+   "source": "hf:manu/project_gutenberg@164853d21406:48264-0"
+  },
+  {
+   "author": "btaylor",
+   "name": "Bayard Taylor",
+   "region": "PA",
+   "life": "1825-1878",
+   "pg_id": 11535,
+   "year": "1846",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 131426,
+   "source": "hf:manu/project_gutenberg@164853d21406:11535-8"
+  },
+  {
+   "author": "btaylor",
+   "name": "Bayard Taylor",
+   "region": "PA",
+   "life": "1825-1878",
+   "pg_id": 25371,
+   "year": "1857",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 117650,
+   "source": "hf:manu/project_gutenberg@164853d21406:25371-8"
+  },
+  {
+   "author": "fuller",
+   "name": "Margaret Fuller",
+   "region": "MA",
+   "life": "1810-1850",
+   "pg_id": 11526,
+   "year": "1844",
+   "genre": "narrative",
+   "topic": "",
+   "tokens_used": 55616,
+   "source": "hf:manu/project_gutenberg@164853d21406:11526-8"
+  },
+  {
+   "author": "fuller",
+   "name": "Margaret Fuller",
+   "region": "MA",
+   "life": "1810-1850",
+   "pg_id": 16327,
+   "year": "1846-50",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 142200,
+   "source": "hf:manu/project_gutenberg@164853d21406:16327-8"
+  },
+  {
+   "author": "howells",
+   "name": "William Dean Howells",
+   "region": "OH",
+   "life": "1837-1920",
+   "pg_id": 154,
+   "year": "1885",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 104435,
+   "source": "hf:sedthh/gutenberg_english@28973b04f28f:{\"language\": \"en\", \"text_id\": 154, \"title\": \"The Rise of Silas Lapham\", \"issued\": \"1994-08-01 00:00:00\", \"authors\": \"Howells, William Dean, 1837-1920\", \"subjects\": \"Psychological fiction; Domestic fiction; Boston (Mass.) -- Fiction; Rich people -- Fiction; Socialites -- Fiction; Businessmen -- Fiction\", \"locc\": \"PS\", \"bookshelves\": \"Contemporary Reviews\"}"
+  },
+  {
+   "author": "eeggleston",
+   "name": "Edward Eggleston",
+   "region": "IN",
+   "life": "1837-1902",
+   "pg_id": 15099,
+   "year": "1871",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 45801,
+   "source": "hf:manu/project_gutenberg@164853d21406:15099-8"
+  },
+  {
+   "author": "eeggleston",
+   "name": "Edward Eggleston",
+   "region": "IN",
+   "life": "1837-1902",
+   "pg_id": 12195,
+   "year": "1873",
+   "genre": "fiction",
+   "topic": "",
+   "tokens_used": 73700,
+   "source": "hf:manu/project_gutenberg@164853d21406:12195-8"
+  },
+  {
+   "author": "gregg",
+   "name": "Josiah Gregg",
+   "region": "TN/MO",
+   "life": "1806-1850",
+   "pg_id": 44205,
+   "year": "1844",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 93120,
+   "source": "hf:manu/project_gutenberg@164853d21406:44205-0"
+  },
+  {
+   "author": "pattie",
+   "name": "James O. Pattie (ed. Timothy Flint)",
+   "region": "KY/MO",
+   "life": "c. 1804-?",
+   "pg_id": 46110,
+   "year": "1831",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 90856,
+   "source": "hf:manu/project_gutenberg@164853d21406:46110-8"
+  },
+  {
+   "author": "catlin",
+   "name": "George Catlin",
+   "region": "PA",
+   "life": "1796-1872",
+   "pg_id": 68768,
+   "year": "1832-41",
+   "genre": "letters",
+   "topic": "west",
+   "tokens_used": 123639,
+   "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54:b18c95fd-7586-4410-be88-90c831a4d2c4"
+  },
+  {
+   "author": "fremont",
+   "name": "John C. Fremont",
+   "region": "GA/SC",
+   "life": "1813-1890",
+   "pg_id": 9294,
+   "year": "1845",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 150000,
+   "source": "hf:manu/project_gutenberg@164853d21406:9294-8"
+  },
+  {
+   "author": "marcy",
+   "name": "Randolph B. Marcy",
+   "region": "MA",
+   "life": "1812-1887",
+   "pg_id": 23066,
+   "year": "1859",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 63520,
+   "source": "hf:manu/project_gutenberg@164853d21406:23066-8"
+  },
+  {
+   "author": "inman",
+   "name": "Henry Inman",
+   "region": "NY/KS",
+   "life": "1837-1899",
+   "pg_id": 7984,
+   "year": "1897",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 132994,
+   "source": "hf:manu/project_gutenberg@164853d21406:7984-8"
+  },
+  {
+   "author": "peters",
+   "name": "DeWitt C. Peters",
+   "region": "NY",
+   "life": "1829-1876",
+   "pg_id": 16274,
+   "year": "1858",
+   "genre": "narrative",
+   "topic": "west",
+   "tokens_used": 147282,
+   "source": "hf:manu/project_gutenberg@164853d21406:16274-8"
+  },
+  {
+   "author": "ingraham",
+   "name": "Joseph Holt Ingraham",
+   "region": "ME/MS",
+   "life": "1809-1860",
+   "pg_id": 35133,
+   "year": "1835",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 65651,
+   "source": "hf:manu/project_gutenberg@164853d21406:35133-8"
+  },
+  {
+   "author": "ingraham",
+   "name": "Joseph Holt Ingraham",
+   "region": "ME/MS",
+   "life": "1809-1860",
+   "pg_id": 35156,
+   "year": "1835",
+   "genre": "letters",
+   "topic": "",
+   "tokens_used": 74158,
+   "source": "hf:manu/project_gutenberg@164853d21406:35156-8"
+  },
+  {
+   "author": "deforest",
+   "name": "John William De Forest",
+   "region": "CT",
+   "life": "1826-1906",
+   "pg_id": 12335,
+   "year": "1871",
+   "genre": "fiction",
+   "topic": "west",
+   "tokens_used": 107403,
+   "source": "hf:manu/project_gutenberg@164853d21406:12335-8"
+  }
+ ],
+ "real": {
+  "beale_all~narrator": {
+   "fw100": {
+    "d_cos": 0.5493806299896635,
+    "d_burrows": 0.744437737884758,
+    "p_rank1_cos": 0.97,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.03,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0134714667323825,
+    "gi_mean": 0.84315,
+    "gi_sd": 0.03195821490634294,
+    "gi_qk_mean": 0.856,
+    "gi_kq_mean": 0.8302999999999998
+   },
+   "char4": {
+    "d_cos": 0.5634183661505012,
+    "d_burrows": 0.7184106574044745,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0040592258678962,
+    "gi_mean": 0.9997,
+    "gi_sd": 0.001187434208703793,
+    "gi_qk_mean": 0.9998,
+    "gi_kq_mean": 0.9996
+   },
+   "fw50": {
+    "d_cos": 0.5493028539256408,
+    "d_burrows": 0.7956358929648364,
+    "p_rank1_cos": 0.7,
+    "p_rank1_burrows": 0.99,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.36,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0106309812962115
+   },
+   "fw150": {
+    "d_cos": 0.5632805489597594,
+    "d_burrows": 0.7473175429015227,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0011301535361266
+   },
+   "fw100+pron": {
+    "d_cos": 0.6654701858193406,
+    "d_burrows": 0.8695746851622853,
+    "p_rank1_cos": 0.18,
+    "p_rank1_burrows": 0.87,
+    "median_rank_cos": 2.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 2.2,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.007687447385401
+   },
+   "mfw100": {
+    "d_cos": 0.6353200330343438,
+    "d_burrows": 0.8199926960884442,
+    "p_rank1_cos": 0.26,
+    "p_rank1_burrows": 0.88,
+    "median_rank_cos": 2.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.92,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0130564508133437
+   }
+  },
+  "beale_jan4~narrator": {
+   "fw100": {
+    "d_cos": 0.6181686345332873,
+    "d_burrows": 0.7963238175693803,
+    "p_rank1_cos": 0.99,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.01,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0072420008423673,
+    "gi_mean": 0.7042999999999999,
+    "gi_sd": 0.03988119857777598,
+    "gi_qk_mean": 0.7638000000000001,
+    "gi_kq_mean": 0.6447999999999999
+   },
+   "char4": {
+    "d_cos": 0.6095482312239677,
+    "d_burrows": 0.766381175608525,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 0.999924711426586,
+    "gi_mean": 0.9978999999999999,
+    "gi_sd": 0.0038196858509568594,
+    "gi_qk_mean": 0.9972,
+    "gi_kq_mean": 0.9986
+   },
+   "fw50": {
+    "d_cos": 0.5703506805848253,
+    "d_burrows": 0.7996558950924189,
+    "p_rank1_cos": 0.95,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.05,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.007549672538926
+   },
+   "fw150": {
+    "d_cos": 0.6055125534628767,
+    "d_burrows": 0.7730434929891189,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0010591811271206
+   },
+   "fw100+pron": {
+    "d_cos": 0.710903378204784,
+    "d_burrows": 0.911119064338322,
+    "p_rank1_cos": 0.32,
+    "p_rank1_burrows": 0.75,
+    "median_rank_cos": 2.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.96,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0036098807832388
+   },
+   "mfw100": {
+    "d_cos": 0.6837767201474045,
+    "d_burrows": 0.8726486273013907,
+    "p_rank1_cos": 0.52,
+    "p_rank1_burrows": 0.77,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.61,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0090499317664974
+   }
+  },
+  "beale_may9~narrator": {
+   "fw100": {
+    "d_cos": 0.5810262672941746,
+    "d_burrows": 1.3486352005084803,
+    "p_rank1_cos": 0.79,
+    "p_rank1_burrows": 0.76,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.25,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0214160377908943,
+    "gi_mean": 0.7325000000000002,
+    "gi_sd": 0.03729946380311652,
+    "gi_qk_mean": 0.6664,
+    "gi_kq_mean": 0.7985999999999999
+   },
+   "char4": {
+    "d_cos": 0.6723673766415967,
+    "d_burrows": 1.2577952033376205,
+    "p_rank1_cos": 0.92,
+    "p_rank1_burrows": 0.95,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.08,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.006157657679159,
+    "gi_mean": 0.9734999999999999,
+    "gi_sd": 0.02139509289533466,
+    "gi_qk_mean": 0.9541000000000001,
+    "gi_kq_mean": 0.9929000000000001
+   },
+   "fw50": {
+    "d_cos": 0.6570712774511551,
+    "d_burrows": 1.538440228530738,
+    "p_rank1_cos": 0.03,
+    "p_rank1_burrows": 0.03,
+    "median_rank_cos": 5.0,
+    "median_rank_burrows": 4.0,
+    "mean_rank_cos": 4.79,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0265406266372787
+   },
+   "fw150": {
+    "d_cos": 0.6498891926784429,
+    "d_burrows": 1.357274972067611,
+    "p_rank1_cos": 0.74,
+    "p_rank1_burrows": 0.47,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 2.0,
+    "mean_rank_cos": 1.29,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0125301173931796
+   },
+   "fw100+pron": {
+    "d_cos": 0.6777846323489571,
+    "d_burrows": 1.4079400983967145,
+    "p_rank1_cos": 0.04,
+    "p_rank1_burrows": 0.12,
+    "median_rank_cos": 4.0,
+    "median_rank_burrows": 3.0,
+    "mean_rank_cos": 4.05,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0154071296612828
+   },
+   "mfw100": {
+    "d_cos": 0.6400374569776892,
+    "d_burrows": 1.3092307746274872,
+    "p_rank1_cos": 0.13,
+    "p_rank1_burrows": 0.36,
+    "median_rank_cos": 3.0,
+    "median_rank_burrows": 2.0,
+    "mean_rank_cos": 2.93,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0298074701614055
+   }
+  },
+  "morriss~narrator": {
+   "fw100": {
+    "d_cos": 0.6609897457059499,
+    "d_burrows": 1.0459454541023145,
+    "p_rank1_cos": 0.97,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.03,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0051852704778055,
+    "gi_mean": 0.6261,
+    "gi_sd": 0.04058066041848013,
+    "gi_qk_mean": 0.6934,
+    "gi_kq_mean": 0.5588000000000001
+   },
+   "char4": {
+    "d_cos": 0.6896629369836178,
+    "d_burrows": 0.9976782412753379,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0049829449717838,
+    "gi_mean": 0.9860000000000001,
+    "gi_sd": 0.014916433890176297,
+    "gi_qk_mean": 0.9927000000000001,
+    "gi_kq_mean": 0.9793
+   },
+   "fw50": {
+    "d_cos": 0.6607902310316459,
+    "d_burrows": 0.9307682287737985,
+    "p_rank1_cos": 0.84,
+    "p_rank1_burrows": 0.81,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.17,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.003800996707397
+   },
+   "fw150": {
+    "d_cos": 0.6034489314403146,
+    "d_burrows": 1.0403730530933262,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.008667980012576
+   },
+   "fw100+pron": {
+    "d_cos": 0.627404413546534,
+    "d_burrows": 0.961390194599802,
+    "p_rank1_cos": 0.99,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.01,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.007834482667258
+   },
+   "mfw100": {
+    "d_cos": 0.5310308473722193,
+    "d_burrows": 0.8835430251038112,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 0.9958179661980946
+   }
+  },
+  "beale_all~narrator_no_bio": {
+   "fw100": {
+    "d_cos": 0.533727289794268,
+    "d_burrows": 0.7959553740405353,
+    "p_rank1_cos": 0.98,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.02,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0157085041904563,
+    "gi_mean": 0.87005,
+    "gi_sd": 0.032859511560581665,
+    "gi_qk_mean": 0.8918,
+    "gi_kq_mean": 0.8483000000000002
+   },
+   "char4": {
+    "d_cos": 0.548748379617697,
+    "d_burrows": 0.7389343400374659,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0028057974746238,
+    "gi_mean": 1.0,
+    "gi_sd": 0.0,
+    "gi_qk_mean": 1.0,
+    "gi_kq_mean": 1.0
+   },
+   "fw50": {
+    "d_cos": 0.5017475122523589,
+    "d_burrows": 0.828721579026316,
+    "p_rank1_cos": 0.89,
+    "p_rank1_burrows": 0.99,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.11,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0131849850100845
+   },
+   "fw150": {
+    "d_cos": 0.5543527631212709,
+    "d_burrows": 0.7929366308912199,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 0.98,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0022268071762945
+   },
+   "fw100+pron": {
+    "d_cos": 0.6178155865150602,
+    "d_burrows": 0.9091737804473413,
+    "p_rank1_cos": 0.52,
+    "p_rank1_burrows": 0.62,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.59,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0108260517945187
+   },
+   "mfw100": {
+    "d_cos": 0.5863641502169716,
+    "d_burrows": 0.849062993192789,
+    "p_rank1_cos": 0.67,
+    "p_rank1_burrows": 0.84,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.36,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.01717511340504
+   }
+  },
+  "narrator~beale_all": {
+   "fw100": {
+    "d_cos": 0.5493806299896636,
+    "d_burrows": 0.744437737884758,
+    "p_rank1_cos": 0.98,
+    "p_rank1_burrows": 0.85,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.02,
+    "n_cand": 53,
+    "d_cos_competitors_median": 0.9964845773489501,
+    "gi_mean": 0.8464499999999998,
+    "gi_sd": 0.03229779404231812,
+    "gi_qk_mean": 0.8234999999999999,
+    "gi_kq_mean": 0.8694000000000002
+   },
+   "char4": {
+    "d_cos": 0.5634183661505012,
+    "d_burrows": 0.7184106574044745,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 0.99,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 0.9984573059602119,
+    "gi_mean": 0.9997999999999999,
+    "gi_sd": 0.0009797958971132722,
+    "gi_qk_mean": 0.9998,
+    "gi_kq_mean": 0.9998
+   },
+   "fw50": {
+    "d_cos": 0.5493028539256408,
+    "d_burrows": 0.7956358929648364,
+    "p_rank1_cos": 0.59,
+    "p_rank1_burrows": 0.03,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 4.0,
+    "mean_rank_cos": 1.47,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0010571084403352
+   },
+   "fw150": {
+    "d_cos": 0.5632805489597594,
+    "d_burrows": 0.7473175429015227,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.000415785677184
+   },
+   "fw100+pron": {
+    "d_cos": 0.6654701858193406,
+    "d_burrows": 0.8695746851622853,
+    "p_rank1_cos": 0.35,
+    "p_rank1_burrows": 0.0,
+    "median_rank_cos": 2.0,
+    "median_rank_burrows": 9.0,
+    "mean_rank_cos": 1.95,
+    "n_cand": 53,
+    "d_cos_competitors_median": 0.9896925272251409
+   },
+   "mfw100": {
+    "d_cos": 0.6353200330343437,
+    "d_burrows": 0.8199926960884442,
+    "p_rank1_cos": 0.72,
+    "p_rank1_burrows": 0.03,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 4.0,
+    "mean_rank_cos": 1.3,
+    "n_cand": 53,
+    "d_cos_competitors_median": 0.9963482733405653
+   }
+  },
+  "beale_all~morriss": {
+   "fw100": {
+    "d_cos": 0.7668170042314923,
+    "d_burrows": 1.1857690010400062,
+    "p_rank1_cos": 0.09,
+    "p_rank1_burrows": 0.01,
+    "median_rank_cos": 3.0,
+    "median_rank_burrows": 5.0,
+    "mean_rank_cos": 2.73,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0123384370660153,
+    "gi_mean": 0.35620000000000007,
+    "gi_sd": 0.04192922608396201,
+    "gi_qk_mean": 0.3042,
+    "gi_kq_mean": 0.40819999999999995
+   },
+   "char4": {
+    "d_cos": 0.7163145561899412,
+    "d_burrows": 1.063606162972492,
+    "p_rank1_cos": 0.97,
+    "p_rank1_burrows": 0.8,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.03,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.000584984743679,
+    "gi_mean": 0.97595,
+    "gi_sd": 0.01993357720029197,
+    "gi_qk_mean": 0.9694999999999999,
+    "gi_kq_mean": 0.9824
+   },
+   "fw50": {
+    "d_cos": 0.5808177162208639,
+    "d_burrows": 1.032930817265474,
+    "p_rank1_cos": 0.63,
+    "p_rank1_burrows": 0.91,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.44,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.014591156829379
+   },
+   "fw150": {
+    "d_cos": 0.7566028044125634,
+    "d_burrows": 1.175795760596135,
+    "p_rank1_cos": 0.49,
+    "p_rank1_burrows": 0.0,
+    "median_rank_cos": 2.0,
+    "median_rank_burrows": 9.0,
+    "mean_rank_cos": 1.67,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.007403383596281
+   },
+   "fw100+pron": {
+    "d_cos": 0.7827030429866912,
+    "d_burrows": 1.2050434711459816,
+    "p_rank1_cos": 0.04,
+    "p_rank1_burrows": 0.02,
+    "median_rank_cos": 4.5,
+    "median_rank_burrows": 5.0,
+    "mean_rank_cos": 4.42,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.009162737246585
+   },
+   "mfw100": {
+    "d_cos": 0.7343237500061903,
+    "d_burrows": 1.108765508660743,
+    "p_rank1_cos": 0.13,
+    "p_rank1_burrows": 0.37,
+    "median_rank_cos": 3.0,
+    "median_rank_burrows": 2.0,
+    "mean_rank_cos": 2.8,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0149961877938452
+   }
+  },
+  "narrator_h2~narrator_h1": {
+   "fw100": {
+    "d_cos": 0.6543142396901691,
+    "d_burrows": 0.8765081059084749,
+    "p_rank1_cos": 0.69,
+    "p_rank1_burrows": 0.95,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.36,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0025433589208663,
+    "gi_mean": 0.59085,
+    "gi_sd": 0.04420438326682096,
+    "gi_qk_mean": 0.5796,
+    "gi_kq_mean": 0.6021
+   },
+   "char4": {
+    "d_cos": 0.6257962438741995,
+    "d_burrows": 0.8517826432055517,
+    "p_rank1_cos": 1.0,
+    "p_rank1_burrows": 1.0,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.0,
+    "n_cand": 53,
+    "d_cos_competitors_median": 0.9982631445254266,
+    "gi_mean": 0.9964,
+    "gi_sd": 0.0092217135067188,
+    "gi_qk_mean": 0.9996,
+    "gi_kq_mean": 0.9932
+   },
+   "fw50": {
+    "d_cos": 0.775081863843638,
+    "d_burrows": 1.0073230814424827,
+    "p_rank1_cos": 0.0,
+    "p_rank1_burrows": 0.01,
+    "median_rank_cos": 7.0,
+    "median_rank_burrows": 4.0,
+    "mean_rank_cos": 7.07,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.014363501195009
+   },
+   "fw150": {
+    "d_cos": 0.6689476000527483,
+    "d_burrows": 0.8826039942071412,
+    "p_rank1_cos": 0.99,
+    "p_rank1_burrows": 0.99,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 1.0,
+    "mean_rank_cos": 1.01,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.005483941228568
+   },
+   "fw100+pron": {
+    "d_cos": 0.7380256114674996,
+    "d_burrows": 0.9496184070960686,
+    "p_rank1_cos": 0.03,
+    "p_rank1_burrows": 0.16,
+    "median_rank_cos": 3.0,
+    "median_rank_burrows": 2.0,
+    "mean_rank_cos": 3.87,
+    "n_cand": 53,
+    "d_cos_competitors_median": 0.9951992804679308
+   },
+   "mfw100": {
+    "d_cos": 0.6642856864760878,
+    "d_burrows": 0.9197350460327298,
+    "p_rank1_cos": 0.75,
+    "p_rank1_burrows": 0.48,
+    "median_rank_cos": 1.0,
+    "median_rank_burrows": 2.0,
+    "mean_rank_cos": 1.31,
+    "n_cand": 53,
+    "d_cos_competitors_median": 1.0093116933567887
+   }
+  }
+ },
+ "calibration": {
+  "letters_vs_narrator": {
+   "nq": 2701,
+   "nk": 3968,
+   "same_xwork": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.2,
+     "p_rank1_burrows": 0.18,
+     "p_rank_le3_cos": 0.33666666666666667,
+     "median_rank_cos": 8.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.5081917140677036,
+      0.6914274471294171,
+      0.8258793957543613,
+      0.9335950080763662,
+      1.085768614840627
+     ],
+     "gi_mean": 0.23373333333333335,
+     "gi_quantiles": [
+      0.0,
+      0.02,
+      0.11,
+      0.39125,
+      0.8202500000000001
+     ],
+     "p_gi_ge_0.5": 0.18666666666666668,
+     "p_gi_ge_0.8": 0.05333333333333334,
+     "p_gi_ge_0.95": 0.023333333333333334
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.23666666666666666,
+     "p_rank1_burrows": 0.26,
+     "p_rank_le3_cos": 0.4066666666666667,
+     "median_rank_cos": 6.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6233568897933413,
+      0.7643560246582367,
+      0.8650121573081342,
+      0.9515447001174464,
+      1.0648756122850986
+     ],
+     "gi_mean": 0.31796666666666673,
+     "gi_quantiles": [
+      0.0,
+      0.005,
+      0.14500000000000002,
+      0.59,
+      0.995
+     ],
+     "p_gi_ge_0.5": 0.29333333333333333,
+     "p_gi_ge_0.8": 0.17333333333333334,
+     "p_gi_ge_0.95": 0.09
+    },
+    "fw50": {
+     "n": 300,
+     "p_rank1_cos": 0.18,
+     "p_rank1_burrows": 0.17333333333333334,
+     "p_rank_le3_cos": 0.3233333333333333,
+     "median_rank_cos": 8.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.42234994069945,
+      0.6237340033820951,
+      0.7652266793866292,
+      0.9165038172932796,
+      1.111107088970281
+     ]
+    },
+    "fw150": {
+     "n": 300,
+     "p_rank1_cos": 0.22333333333333333,
+     "p_rank1_burrows": 0.22333333333333333,
+     "p_rank_le3_cos": 0.36333333333333334,
+     "median_rank_cos": 7.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.5603037856494385,
+      0.7276365840738406,
+      0.8462934244168665,
+      0.9386209197899884,
+      1.0617916806696583
+     ]
+    },
+    "fw100+pron": {
+     "n": 300,
+     "p_rank1_cos": 0.21,
+     "p_rank1_burrows": 0.19666666666666666,
+     "p_rank_le3_cos": 0.33666666666666667,
+     "median_rank_cos": 7.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.4473165041190083,
+      0.6556951048067051,
+      0.8124249724858782,
+      0.9234740193488895,
+      1.1015405011115316
+     ]
+    },
+    "mfw100": {
+     "n": 300,
+     "p_rank1_cos": 0.20333333333333334,
+     "p_rank1_burrows": 0.20666666666666667,
+     "p_rank_le3_cos": 0.35,
+     "median_rank_cos": 7.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.4312331820607536,
+      0.6559489782805803,
+      0.805821411883748,
+      0.9328223378174128,
+      1.1181739077955088
+     ]
+    }
+   },
+   "same_work": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.5833333333333334,
+     "p_rank1_burrows": 0.55,
+     "p_rank_le3_cos": 0.76,
+     "median_rank_cos": 1.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.36465000438608797,
+      0.5186672412013746,
+      0.6316305149980714,
+      0.7400442045762601,
+      0.9507254440280261
+     ],
+     "gi_mean": 0.5536,
+     "gi_quantiles": [
+      0.01,
+      0.30375,
+      0.5900000000000001,
+      0.835,
+      0.98
+     ],
+     "p_gi_ge_0.5": 0.58,
+     "p_gi_ge_0.8": 0.29,
+     "p_gi_ge_0.95": 0.09
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.6466666666666666,
+     "p_rank1_burrows": 0.6566666666666666,
+     "p_rank_le3_cos": 0.8133333333333334,
+     "median_rank_cos": 1.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.4788607083056951,
+      0.6014360711154457,
+      0.7037359146123983,
+      0.7928507409378108,
+      0.9491879721200754
+     ],
+     "gi_mean": 0.73275,
+     "gi_quantiles": [
+      0.009750000000000005,
+      0.56375,
+      0.8925000000000001,
+      0.99,
+      1.0
+     ],
+     "p_gi_ge_0.5": 0.7766666666666666,
+     "p_gi_ge_0.8": 0.5833333333333334,
+     "p_gi_ge_0.95": 0.41333333333333333
+    },
+    "fw50": {
+     "n": 300,
+     "p_rank1_cos": 0.4866666666666667,
+     "p_rank1_burrows": 0.45666666666666667,
+     "p_rank_le3_cos": 0.6933333333333334,
+     "median_rank_cos": 2.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.29414791030967746,
+      0.4445301391014337,
+      0.5563211808344437,
+      0.718406825527566,
+      0.9988972892499541
+     ]
+    },
+    "fw150": {
+     "n": 300,
+     "p_rank1_cos": 0.6366666666666667,
+     "p_rank1_burrows": 0.57,
+     "p_rank_le3_cos": 0.7766666666666666,
+     "median_rank_cos": 1.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.44401908189528005,
+      0.5834707942506983,
+      0.6597847684983705,
+      0.7658683465646721,
+      0.960976918136335
+     ]
+    },
+    "fw100+pron": {
+     "n": 300,
+     "p_rank1_cos": 0.5733333333333334,
+     "p_rank1_burrows": 0.49,
+     "p_rank_le3_cos": 0.78,
+     "median_rank_cos": 1.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.34652022891057377,
+      0.4714707158763327,
+      0.589824720999395,
+      0.7004122695862899,
+      0.9589863559617603
+     ]
+    },
+    "mfw100": {
+     "n": 300,
+     "p_rank1_cos": 0.5633333333333334,
+     "p_rank1_burrows": 0.5233333333333333,
+     "p_rank_le3_cos": 0.7933333333333333,
+     "median_rank_cos": 1.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.33021626726801884,
+      0.46385785150340086,
+      0.590935923945376,
+      0.70577313273622,
+      0.9087736398386254
+     ]
+    }
+   },
+   "diff": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.006666666666666667,
+     "p_rank1_burrows": 0.016666666666666666,
+     "p_rank_le3_cos": 0.043333333333333335,
+     "median_rank_cos": 29.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7403414134828763,
+      0.9097188323278335,
+      1.0304921055117897,
+      1.1272972280431095,
+      1.265232981628
+     ],
+     "gi_mean": 0.03961666666666667,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.030000000000000002,
+      0.2212500000000003
+     ],
+     "p_gi_ge_0.5": 0.0033333333333333335,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.013333333333333334,
+     "p_rank1_burrows": 0.023333333333333334,
+     "p_rank_le3_cos": 0.06,
+     "median_rank_cos": 28.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8183371398859601,
+      0.9396157647782242,
+      1.021600018744083,
+      1.0958123094407037,
+      1.1817246540943869
+     ],
+     "gi_mean": 0.0444,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.01,
+      0.28175000000000044
+     ],
+     "p_gi_ge_0.5": 0.03333333333333333,
+     "p_gi_ge_0.8": 0.0033333333333333335,
+     "p_gi_ge_0.95": 0.0
+    },
+    "fw50": {
+     "n": 300,
+     "p_rank1_cos": 0.006666666666666667,
+     "p_rank1_burrows": 0.016666666666666666,
+     "p_rank_le3_cos": 0.056666666666666664,
+     "median_rank_cos": 30.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6596858099410327,
+      0.8952030773360415,
+      1.0448823201362214,
+      1.1805149279841807,
+      1.383604006531399
+     ]
+    },
+    "fw150": {
+     "n": 300,
+     "p_rank1_cos": 0.0033333333333333335,
+     "p_rank1_burrows": 0.01,
+     "p_rank_le3_cos": 0.03666666666666667,
+     "median_rank_cos": 30.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7665941935297461,
+      0.9359954339310592,
+      1.028886617902172,
+      1.1077452634995275,
+      1.2327568708563963
+     ]
+    },
+    "fw100+pron": {
+     "n": 300,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.023333333333333334,
+     "p_rank_le3_cos": 0.043333333333333335,
+     "median_rank_cos": 29.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.700605850488427,
+      0.8965959372398165,
+      1.029854385233452,
+      1.1488193721756725,
+      1.273358692675948
+     ]
+    },
+    "mfw100": {
+     "n": 300,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.013333333333333334,
+     "p_rank_le3_cos": 0.05333333333333334,
+     "median_rank_cos": 28.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7067408030488425,
+      0.9047147876701005,
+      1.0365501578783556,
+      1.1448501699109634,
+      1.2913233615953157
+     ]
+    }
+   },
+   "same_xgenre": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.07,
+     "p_rank1_burrows": 0.08333333333333333,
+     "p_rank_le3_cos": 0.15666666666666668,
+     "median_rank_cos": 15.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6482369388794244,
+      0.7900502662855924,
+      0.9154494311778751,
+      1.017485675853382,
+      1.148530687682198
+     ],
+     "gi_mean": 0.13106666666666666,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.03,
+      0.19625,
+      0.5700000000000001
+     ],
+     "p_gi_ge_0.5": 0.07333333333333333,
+     "p_gi_ge_0.8": 0.01,
+     "p_gi_ge_0.95": 0.0033333333333333335
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.08,
+     "p_rank1_burrows": 0.09666666666666666,
+     "p_rank_le3_cos": 0.19333333333333333,
+     "median_rank_cos": 12.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7438883416093869,
+      0.8435110543546855,
+      0.9192242902836021,
+      0.983641157310213,
+      1.0944035417043783
+     ],
+     "gi_mean": 0.16263333333333335,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.025,
+      0.2225,
+      0.7607500000000001
+     ],
+     "p_gi_ge_0.5": 0.12666666666666668,
+     "p_gi_ge_0.8": 0.04666666666666667,
+     "p_gi_ge_0.95": 0.02666666666666667
+    },
+    "fw50": {
+     "n": 300,
+     "p_rank1_cos": 0.04666666666666667,
+     "p_rank1_burrows": 0.10333333333333333,
+     "p_rank_le3_cos": 0.13333333333333333,
+     "median_rank_cos": 16.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.5469433298887451,
+      0.7693286032495125,
+      0.8797010557670384,
+      1.0043407436917193,
+      1.1827250980253918
+     ]
+    },
+    "fw150": {
+     "n": 300,
+     "p_rank1_cos": 0.09,
+     "p_rank1_burrows": 0.08666666666666667,
+     "p_rank_le3_cos": 0.18,
+     "median_rank_cos": 13.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6574459606373059,
+      0.8140287484731148,
+      0.9108246881620115,
+      0.9935789518160048,
+      1.1022424458141222
+     ]
+    },
+    "fw100+pron": {
+     "n": 300,
+     "p_rank1_cos": 0.056666666666666664,
+     "p_rank1_burrows": 0.08333333333333333,
+     "p_rank_le3_cos": 0.13333333333333333,
+     "median_rank_cos": 19.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6256976440427642,
+      0.8059150545913676,
+      0.9359725212412098,
+      1.0377327365580946,
+      1.189230853914334
+     ]
+    },
+    "mfw100": {
+     "n": 300,
+     "p_rank1_cos": 0.05,
+     "p_rank1_burrows": 0.07666666666666666,
+     "p_rank_le3_cos": 0.1,
+     "median_rank_cos": 18.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6737193747284497,
+      0.8162194597983109,
+      0.9250967621870501,
+      1.0311216429425702,
+      1.1580465097842914
+     ]
+    }
+   },
+   "diff_xgenre": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.023333333333333334,
+     "p_rank1_burrows": 0.02666666666666667,
+     "p_rank_le3_cos": 0.04666666666666667,
+     "median_rank_cos": 29.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7614615168937093,
+      0.9081064589052982,
+      1.033193881919409,
+      1.15501694888053,
+      1.3139611111404867
+     ],
+     "gi_mean": 0.04705,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.03,
+      0.2305000000000001
+     ],
+     "p_gi_ge_0.5": 0.02666666666666667,
+     "p_gi_ge_0.8": 0.0033333333333333335,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.013333333333333334,
+     "p_rank1_burrows": 0.006666666666666667,
+     "p_rank_le3_cos": 0.03666666666666667,
+     "median_rank_cos": 29.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8427009762411787,
+      0.9421882583319514,
+      1.0132990902635113,
+      1.0853088463794016,
+      1.1906145379689563
+     ],
+     "gi_mean": 0.0324,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.005,
+      0.185
+     ],
+     "p_gi_ge_0.5": 0.01,
+     "p_gi_ge_0.8": 0.006666666666666667,
+     "p_gi_ge_0.95": 0.0033333333333333335
+    },
+    "fw50": {
+     "n": 300,
+     "p_rank1_cos": 0.023333333333333334,
+     "p_rank1_burrows": 0.016666666666666666,
+     "p_rank_le3_cos": 0.05,
+     "median_rank_cos": 29.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6608537874660685,
+      0.889408140600394,
+      1.0399104018106735,
+      1.2049000465665745,
+      1.3677243580406662
+     ]
+    },
+    "fw150": {
+     "n": 300,
+     "p_rank1_cos": 0.02,
+     "p_rank1_burrows": 0.006666666666666667,
+     "p_rank_le3_cos": 0.03666666666666667,
+     "median_rank_cos": 29.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7927369925318015,
+      0.9253649778855615,
+      1.0287947191125846,
+      1.115888240870707,
+      1.231136414367882
+     ]
+    },
+    "fw100+pron": {
+     "n": 300,
+     "p_rank1_cos": 0.02666666666666667,
+     "p_rank1_burrows": 0.03,
+     "p_rank_le3_cos": 0.05333333333333334,
+     "median_rank_cos": 29.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7155797132769555,
+      0.8867678338836562,
+      1.0310289234144183,
+      1.1650994897110398,
+      1.3195360256504134
+     ]
+    },
+    "mfw100": {
+     "n": 300,
+     "p_rank1_cos": 0.02666666666666667,
+     "p_rank1_burrows": 0.02,
+     "p_rank_le3_cos": 0.043333333333333335,
+     "median_rank_cos": 30.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7579624816852946,
+      0.8888139056194412,
+      1.0510202708085745,
+      1.1691174266997353,
+      1.3060470412410299
+     ]
+    }
+   },
+   "diff_west": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.05,
+     "p_rank1_burrows": 0.05,
+     "p_rank_le3_cos": 0.08333333333333333,
+     "median_rank_cos": 25.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6878409923242415,
+      0.8546052781129536,
+      0.9860492268144241,
+      1.1002273504736322,
+      1.250886233773154
+     ],
+     "gi_mean": 0.0633,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.005,
+      0.065,
+      0.3652500000000001
+     ],
+     "p_gi_ge_0.5": 0.016666666666666666,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.043333333333333335,
+     "p_rank1_burrows": 0.03666666666666667,
+     "p_rank_le3_cos": 0.12,
+     "median_rank_cos": 20.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7670757899401149,
+      0.8881058209458226,
+      0.9797519780426925,
+      1.0598142820737677,
+      1.1494430530759205
+     ],
+     "gi_mean": 0.09031666666666666,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.07,
+      0.5865000000000004
+     ],
+     "p_gi_ge_0.5": 0.06,
+     "p_gi_ge_0.8": 0.016666666666666666,
+     "p_gi_ge_0.95": 0.006666666666666667
+    },
+    "fw50": {
+     "n": 300,
+     "p_rank1_cos": 0.02666666666666667,
+     "p_rank1_burrows": 0.03333333333333333,
+     "p_rank_le3_cos": 0.07666666666666666,
+     "median_rank_cos": 24.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.62868562918198,
+      0.818562700549881,
+      0.9736652980943529,
+      1.126817161383739,
+      1.3019062989327337
+     ]
+    },
+    "fw150": {
+     "n": 300,
+     "p_rank1_cos": 0.043333333333333335,
+     "p_rank1_burrows": 0.03333333333333333,
+     "p_rank_le3_cos": 0.10666666666666667,
+     "median_rank_cos": 24.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7263082732942093,
+      0.8731163188397306,
+      0.9858569374439614,
+      1.0818113220344379,
+      1.2146180641281148
+     ]
+    },
+    "fw100+pron": {
+     "n": 300,
+     "p_rank1_cos": 0.03,
+     "p_rank1_burrows": 0.03,
+     "p_rank_le3_cos": 0.1,
+     "median_rank_cos": 23.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6530166629388953,
+      0.8305344475334153,
+      0.9773847880223245,
+      1.1154095083409485,
+      1.277819720781856
+     ]
+    },
+    "mfw100": {
+     "n": 300,
+     "p_rank1_cos": 0.03,
+     "p_rank1_burrows": 0.02666666666666667,
+     "p_rank_le3_cos": 0.09333333333333334,
+     "median_rank_cos": 24.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6599122171064746,
+      0.8336269936656571,
+      0.9864592214650334,
+      1.1118843620376533,
+      1.27414898715219
+     ]
+    }
+   },
+   "roc_same_xwork_fw100": {
+    "auc": 0.7980555555555555,
+    "eer_threshold": 0.03,
+    "eer_fnr": 0.2633333333333333,
+    "eer_fpr": 0.27,
+    "at_0.5": {
+     "fnr": 0.8133333333333334,
+     "fpr": 0.0033333333333333335
+    }
+   },
+   "roc_same_work_fw100": {
+    "auc": 0.9381388888888889,
+    "eer_threshold": 0.10500000000000001,
+    "eer_fnr": 0.13,
+    "eer_fpr": 0.12666666666666668,
+    "at_0.5": {
+     "fnr": 0.42,
+     "fpr": 0.0033333333333333335
+    }
+   },
+   "roc_same_xwork_char4": {
+    "auc": 0.7871277777777778,
+    "eer_threshold": 0.01,
+    "eer_fnr": 0.26,
+    "eer_fpr": 0.26666666666666666,
+    "at_0.5": {
+     "fnr": 0.7066666666666667,
+     "fpr": 0.03333333333333333
+    }
+   },
+   "roc_same_work_char4": {
+    "auc": 0.9546611111111111,
+    "eer_threshold": 0.12000000000000001,
+    "eer_fnr": 0.09333333333333334,
+    "eer_fpr": 0.09333333333333334,
+    "at_0.5": {
+     "fnr": 0.22333333333333333,
+     "fpr": 0.03333333333333333
+    }
+   }
+  },
+  "morriss_vs_narrator": {
+   "nq": 860,
+   "nk": 3968,
+   "same_xwork": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.08666666666666667,
+     "p_rank1_burrows": 0.11,
+     "p_rank_le3_cos": 0.28,
+     "median_rank_cos": 9.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6438620467224978,
+      0.7813821044543752,
+      0.866645697563716,
+      0.970884063854378,
+      1.097714814759647
+     ],
+     "gi_mean": 0.16274999999999998,
+     "gi_quantiles": [
+      0.0,
+      0.015,
+      0.0825,
+      0.2325,
+      0.5705000000000001
+     ],
+     "p_gi_ge_0.5": 0.09,
+     "p_gi_ge_0.8": 0.016666666666666666,
+     "p_gi_ge_0.95": 0.01
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.14333333333333334,
+     "p_rank1_burrows": 0.16,
+     "p_rank_le3_cos": 0.31,
+     "median_rank_cos": 8.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7292554522526754,
+      0.8383953391782851,
+      0.8964134170006719,
+      0.9758656222183143,
+      1.077583745743621
+     ],
+     "gi_mean": 0.24411666666666662,
+     "gi_quantiles": [
+      0.0,
+      0.005,
+      0.09,
+      0.39375000000000004,
+      0.8952500000000001
+     ],
+     "p_gi_ge_0.5": 0.20666666666666667,
+     "p_gi_ge_0.8": 0.09666666666666666,
+     "p_gi_ge_0.95": 0.02666666666666667
+    }
+   },
+   "same_work": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.35,
+     "p_rank1_burrows": 0.33,
+     "p_rank_le3_cos": 0.58,
+     "median_rank_cos": 3.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.5085135509736793,
+      0.6433057839716554,
+      0.7378079600427935,
+      0.8553221594500171,
+      1.026668866556813
+     ],
+     "gi_mean": 0.3674666666666666,
+     "gi_quantiles": [
+      0.004750000000000005,
+      0.1,
+      0.3175,
+      0.6112500000000001,
+      0.8652500000000001
+     ],
+     "p_gi_ge_0.5": 0.33666666666666667,
+     "p_gi_ge_0.8": 0.10333333333333333,
+     "p_gi_ge_0.95": 0.02
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.47333333333333333,
+     "p_rank1_burrows": 0.39666666666666667,
+     "p_rank_le3_cos": 0.6833333333333333,
+     "median_rank_cos": 2.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.568184830702965,
+      0.7209469994164113,
+      0.7935868577850568,
+      0.8806429949552624,
+      0.9854357418234919
+     ],
+     "gi_mean": 0.5719166666666666,
+     "gi_quantiles": [
+      0.0,
+      0.195,
+      0.6799999999999999,
+      0.9099999999999999,
+      1.0
+     ],
+     "p_gi_ge_0.5": 0.6,
+     "p_gi_ge_0.8": 0.38666666666666666,
+     "p_gi_ge_0.95": 0.19333333333333333
+    }
+   },
+   "diff": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.016666666666666666,
+     "p_rank1_burrows": 0.023333333333333334,
+     "p_rank_le3_cos": 0.05333333333333334,
+     "median_rank_cos": 29.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7741979251121478,
+      0.9181627741162577,
+      1.0236228515313144,
+      1.093877681284547,
+      1.20734064515392
+     ],
+     "gi_mean": 0.048066666666666674,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.005,
+      0.04125,
+      0.2807500000000002
+     ],
+     "p_gi_ge_0.5": 0.013333333333333334,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.016666666666666666,
+     "p_rank1_burrows": 0.01,
+     "p_rank_le3_cos": 0.04666666666666667,
+     "median_rank_cos": 29.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8451826496415623,
+      0.9534498983904404,
+      1.0128841805687392,
+      1.065181321198832,
+      1.1418052847338354
+     ],
+     "gi_mean": 0.040433333333333335,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.01,
+      0.32525000000000004
+     ],
+     "p_gi_ge_0.5": 0.02,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    }
+   },
+   "roc_same_xwork_fw100": {
+    "auc": 0.7423944444444445,
+    "eer_threshold": 0.03,
+    "eer_fnr": 0.30333333333333334,
+    "eer_fpr": 0.31666666666666665,
+    "at_0.5": {
+     "fnr": 0.91,
+     "fpr": 0.013333333333333334
+    }
+   },
+   "roc_same_work_fw100": {
+    "auc": 0.8816277777777778,
+    "eer_threshold": 0.07,
+    "eer_fnr": 0.19333333333333333,
+    "eer_fpr": 0.19333333333333333,
+    "at_0.5": {
+     "fnr": 0.6633333333333333,
+     "fpr": 0.013333333333333334
+    }
+   },
+   "roc_same_xwork_char4": {
+    "auc": 0.7685388888888889,
+    "eer_threshold": 0.01,
+    "eer_fnr": 0.2866666666666667,
+    "eer_fpr": 0.27,
+    "at_0.5": {
+     "fnr": 0.7933333333333333,
+     "fpr": 0.02
+    }
+   },
+   "roc_same_work_char4": {
+    "auc": 0.9177055555555556,
+    "eer_threshold": 0.055,
+    "eer_fnr": 0.13333333333333333,
+    "eer_fpr": 0.13333333333333333,
+    "at_0.5": {
+     "fnr": 0.4,
+     "fpr": 0.02
+    }
+   }
+  },
+  "jan4_vs_narrator": {
+   "nq": 2145,
+   "nk": 3968,
+   "same_xwork": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.22666666666666666,
+     "p_rank1_burrows": 0.23333333333333334,
+     "p_rank_le3_cos": 0.3566666666666667,
+     "median_rank_cos": 7.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.517073038608232,
+      0.6688235839223088,
+      0.8143894750463269,
+      0.9425020156204429,
+      1.0886767704225566
+     ],
+     "gi_mean": 0.25935,
+     "gi_quantiles": [
+      0.0,
+      0.02,
+      0.14250000000000002,
+      0.48,
+      0.8167500000000003
+     ],
+     "p_gi_ge_0.5": 0.23666666666666666,
+     "p_gi_ge_0.8": 0.05333333333333334,
+     "p_gi_ge_0.95": 0.013333333333333334
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.26666666666666666,
+     "p_rank1_burrows": 0.24333333333333335,
+     "p_rank_le3_cos": 0.44,
+     "median_rank_cos": 5.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6337838688169857,
+      0.7650590633763525,
+      0.8546652520272902,
+      0.9478792687810429,
+      1.0520528949099877
+     ],
+     "gi_mean": 0.34645,
+     "gi_quantiles": [
+      0.0,
+      0.01,
+      0.1875,
+      0.6799999999999999,
+      0.9755000000000001
+     ],
+     "p_gi_ge_0.5": 0.32666666666666666,
+     "p_gi_ge_0.8": 0.20333333333333334,
+     "p_gi_ge_0.95": 0.08
+    }
+   },
+   "same_work": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.4666666666666667,
+     "p_rank1_burrows": 0.47,
+     "p_rank_le3_cos": 0.6933333333333334,
+     "median_rank_cos": 2.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.39092881370037813,
+      0.5474873672835702,
+      0.6737847512515757,
+      0.7694856979518641,
+      0.960907096740996
+     ],
+     "gi_mean": 0.49805,
+     "gi_quantiles": [
+      0.009750000000000005,
+      0.22875,
+      0.48,
+      0.7962499999999999,
+      0.975
+     ],
+     "p_gi_ge_0.5": 0.4766666666666667,
+     "p_gi_ge_0.8": 0.25,
+     "p_gi_ge_0.95": 0.08
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.6233333333333333,
+     "p_rank1_burrows": 0.5866666666666667,
+     "p_rank_le3_cos": 0.82,
+     "median_rank_cos": 1.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.47921666430641,
+      0.6179721825452366,
+      0.717136913369199,
+      0.79677276131828,
+      0.9224809504160304
+     ],
+     "gi_mean": 0.7175,
+     "gi_quantiles": [
+      0.019750000000000007,
+      0.51875,
+      0.845,
+      0.98,
+      1.0
+     ],
+     "p_gi_ge_0.5": 0.77,
+     "p_gi_ge_0.8": 0.56,
+     "p_gi_ge_0.95": 0.35
+    }
+   },
+   "diff": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.016666666666666666,
+     "p_rank1_burrows": 0.02666666666666667,
+     "p_rank_le3_cos": 0.06,
+     "median_rank_cos": 28.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7344339195338925,
+      0.8763372080775667,
+      1.0067556502561523,
+      1.105542823769297,
+      1.2361431136519485
+     ],
+     "gi_mean": 0.054933333333333334,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.005,
+      0.05,
+      0.27150000000000035
+     ],
+     "p_gi_ge_0.5": 0.016666666666666666,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.02,
+     "p_rank1_burrows": 0.02,
+     "p_rank_le3_cos": 0.08,
+     "median_rank_cos": 24.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8154018796259712,
+      0.92097398236181,
+      0.9988767993560635,
+      1.0692175752697504,
+      1.177249331489417
+     ],
+     "gi_mean": 0.059116666666666665,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.025,
+      0.3805000000000001
+     ],
+     "p_gi_ge_0.5": 0.03666666666666667,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    }
+   },
+   "roc_same_xwork_fw100": {
+    "auc": 0.7691444444444445,
+    "eer_threshold": 0.035,
+    "eer_fnr": 0.29333333333333333,
+    "eer_fpr": 0.3,
+    "at_0.5": {
+     "fnr": 0.7633333333333333,
+     "fpr": 0.016666666666666666
+    }
+   },
+   "roc_same_work_fw100": {
+    "auc": 0.9157833333333333,
+    "eer_threshold": 0.12,
+    "eer_fnr": 0.15666666666666668,
+    "eer_fpr": 0.15666666666666668,
+    "at_0.5": {
+     "fnr": 0.5233333333333333,
+     "fpr": 0.016666666666666666
+    }
+   },
+   "roc_same_xwork_char4": {
+    "auc": 0.7796444444444445,
+    "eer_threshold": 0.02,
+    "eer_fnr": 0.28,
+    "eer_fpr": 0.27,
+    "at_0.5": {
+     "fnr": 0.6733333333333333,
+     "fpr": 0.03666666666666667
+    }
+   },
+   "roc_same_work_char4": {
+    "auc": 0.9537833333333333,
+    "eer_threshold": 0.195,
+    "eer_fnr": 0.11333333333333333,
+    "eer_fpr": 0.11333333333333333,
+    "at_0.5": {
+     "fnr": 0.23,
+     "fpr": 0.03666666666666667
+    }
+   }
+  },
+  "letters_vs_morriss": {
+   "nq": 2701,
+   "nk": 860,
+   "same_xwork": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.11,
+     "p_rank1_burrows": 0.08666666666666667,
+     "p_rank_le3_cos": 0.25666666666666665,
+     "median_rank_cos": 11.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6349198658564217,
+      0.7882437359186991,
+      0.8808388386875072,
+      0.9887776928262771,
+      1.1389319436333547
+     ],
+     "gi_mean": 0.16038333333333332,
+     "gi_quantiles": [
+      0.0,
+      0.01,
+      0.07,
+      0.22125000000000003,
+      0.6107500000000002
+     ],
+     "p_gi_ge_0.5": 0.10333333333333333,
+     "p_gi_ge_0.8": 0.01,
+     "p_gi_ge_0.95": 0.0033333333333333335
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.18666666666666668,
+     "p_rank1_burrows": 0.1,
+     "p_rank_le3_cos": 0.2966666666666667,
+     "median_rank_cos": 9.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7365559745757371,
+      0.8411437641019034,
+      0.9145623691508724,
+      0.9870945673244895,
+      1.0870309438420465
+     ],
+     "gi_mean": 0.23518333333333336,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.07250000000000001,
+      0.41125,
+      0.9052500000000001
+     ],
+     "p_gi_ge_0.5": 0.21666666666666667,
+     "p_gi_ge_0.8": 0.10333333333333333,
+     "p_gi_ge_0.95": 0.03333333333333333
+    }
+   },
+   "same_work": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.29,
+     "p_rank1_burrows": 0.22,
+     "p_rank_le3_cos": 0.4766666666666667,
+     "median_rank_cos": 4.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.5418883853334361,
+      0.6840792895625527,
+      0.7857049185279812,
+      0.8977222802105881,
+      1.0446022160016097
+     ],
+     "gi_mean": 0.30015,
+     "gi_quantiles": [
+      0.0,
+      0.065,
+      0.22000000000000003,
+      0.48,
+      0.8652500000000001
+     ],
+     "p_gi_ge_0.5": 0.23,
+     "p_gi_ge_0.8": 0.07333333333333333,
+     "p_gi_ge_0.95": 0.0033333333333333335
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.41333333333333333,
+     "p_rank1_burrows": 0.2633333333333333,
+     "p_rank_le3_cos": 0.6233333333333333,
+     "median_rank_cos": 2.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6254032771320847,
+      0.7561491984124786,
+      0.8292611161470689,
+      0.8902007680010238,
+      1.007145070489121
+     ],
+     "gi_mean": 0.5030833333333333,
+     "gi_quantiles": [
+      0.0,
+      0.16875,
+      0.5025,
+      0.855,
+      0.995
+     ],
+     "p_gi_ge_0.5": 0.5033333333333333,
+     "p_gi_ge_0.8": 0.31333333333333335,
+     "p_gi_ge_0.95": 0.14333333333333334
+    }
+   },
+   "diff": {
+    "fw100": {
+     "n": 300,
+     "p_rank1_cos": 0.023333333333333334,
+     "p_rank1_burrows": 0.01,
+     "p_rank_le3_cos": 0.05333333333333334,
+     "median_rank_cos": 26.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7781806196570445,
+      0.9156910377981551,
+      0.9982888550437521,
+      1.0962863334709068,
+      1.2357576285325773
+     ],
+     "gi_mean": 0.04538333333333334,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.005,
+      0.04,
+      0.2265000000000003
+     ],
+     "p_gi_ge_0.5": 0.013333333333333334,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 300,
+     "p_rank1_cos": 0.016666666666666666,
+     "p_rank1_burrows": 0.006666666666666667,
+     "p_rank_le3_cos": 0.056666666666666664,
+     "median_rank_cos": 28.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8737845580142207,
+      0.9468802784992144,
+      1.0109811863357718,
+      1.0615374183794788,
+      1.1478782679984814
+     ],
+     "gi_mean": 0.04131666666666667,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.02,
+      0.28025000000000005
+     ],
+     "p_gi_ge_0.5": 0.02,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    }
+   },
+   "roc_same_xwork_fw100": {
+    "auc": 0.7203166666666667,
+    "eer_threshold": 0.025,
+    "eer_fnr": 0.3333333333333333,
+    "eer_fpr": 0.31666666666666665,
+    "at_0.5": {
+     "fnr": 0.8966666666666666,
+     "fpr": 0.013333333333333334
+    }
+   },
+   "roc_same_work_fw100": {
+    "auc": 0.8532777777777778,
+    "eer_threshold": 0.05,
+    "eer_fnr": 0.21333333333333335,
+    "eer_fpr": 0.21666666666666667,
+    "at_0.5": {
+     "fnr": 0.77,
+     "fpr": 0.013333333333333334
+    }
+   },
+   "roc_same_xwork_char4": {
+    "auc": 0.7271388888888889,
+    "eer_threshold": 0.01,
+    "eer_fnr": 0.3233333333333333,
+    "eer_fpr": 0.32666666666666666,
+    "at_0.5": {
+     "fnr": 0.7833333333333333,
+     "fpr": 0.02
+    }
+   },
+   "roc_same_work_char4": {
+    "auc": 0.8953444444444445,
+    "eer_threshold": 0.055,
+    "eer_fnr": 0.17333333333333334,
+    "eer_fpr": 0.17333333333333334,
+    "at_0.5": {
+     "fnr": 0.49666666666666665,
+     "fpr": 0.02
+    }
+   }
+  },
+  "framed_letters": {
+   "lee": {
+    "letters_writer": "Robert E. Lee, letters 1850s-70",
+    "narrator": "Capt. Robert E. Lee Jr., 1904",
+    "pg_ids": [
+     2323
+    ],
+    "letters_tokens": 80921,
+    "narrative_tokens": 41002,
+    "excluded_impostors": [
+     "jecooke"
+    ],
+    "n_gi_ge_beale": {
+     "fw100": 0,
+     "char4": 0
+    },
+    "fw100": {
+     "n": 100,
+     "p_rank1_cos": 0.02,
+     "p_rank1_burrows": 0.02,
+     "p_rank_le3_cos": 0.03,
+     "median_rank_cos": 24.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7743287707953915,
+      0.9246135946517546,
+      0.989350177826303,
+      1.0549364118986948,
+      1.1663895655663283
+     ],
+     "gi_mean": 0.0441,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.01,
+      0.04125,
+      0.25724999999999987
+     ],
+     "p_gi_ge_0.5": 0.0,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 100,
+     "p_rank1_cos": 0.08,
+     "p_rank1_burrows": 0.07,
+     "p_rank_le3_cos": 0.11,
+     "median_rank_cos": 14.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7598770870861704,
+      0.867132517247629,
+      0.925572441491535,
+      0.9732834742711918,
+      1.0468968916961532
+     ],
+     "gi_mean": 0.12355000000000002,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.02,
+      0.10125,
+      0.7072499999999998
+     ],
+     "p_gi_ge_0.5": 0.08,
+     "p_gi_ge_0.8": 0.04,
+     "p_gi_ge_0.95": 0.0
+    },
+    "fw50": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.01,
+     "p_rank_le3_cos": 0.01,
+     "median_rank_cos": 24.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7595071229367886,
+      0.8830742726616707,
+      0.9929242224838494,
+      1.1135935223044646,
+      1.2441771222417022
+     ]
+    },
+    "fw150": {
+     "n": 100,
+     "p_rank1_cos": 0.04,
+     "p_rank1_burrows": 0.05,
+     "p_rank_le3_cos": 0.07,
+     "median_rank_cos": 23.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7927160687895608,
+      0.9371387959822113,
+      0.9927431051952647,
+      1.0550257559805059,
+      1.161118733115499
+     ]
+    },
+    "fw100+pron": {
+     "n": 100,
+     "p_rank1_cos": 0.0,
+     "p_rank1_burrows": 0.0,
+     "p_rank_le3_cos": 0.02,
+     "median_rank_cos": 26.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8091357447928801,
+      0.9220588487376432,
+      1.0126224123676697,
+      1.0720611125206942,
+      1.16987134405424
+     ]
+    },
+    "mfw100": {
+     "n": 100,
+     "p_rank1_cos": 0.02,
+     "p_rank1_burrows": 0.01,
+     "p_rank_le3_cos": 0.04,
+     "median_rank_cos": 22.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7310669900878118,
+      0.8695875585805897,
+      0.9785511428015684,
+      1.0303491723282634,
+      1.153333986901802
+     ]
+    }
+   },
+   "randolph": {
+    "letters_writer": "Thomas Jefferson and family, letters",
+    "narrator": "Sarah N. Randolph, 1871",
+    "pg_ids": [
+     43331
+    ],
+    "letters_tokens": 105824,
+    "narrative_tokens": 31812,
+    "excluded_impostors": [
+     "jefferson"
+    ],
+    "n_gi_ge_beale": {
+     "fw100": 0,
+     "char4": 0
+    },
+    "fw100": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.03,
+     "p_rank_le3_cos": 0.04,
+     "median_rank_cos": 19.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7443370717776966,
+      0.8517991234217156,
+      0.9488864269528927,
+      1.0315201333917894,
+      1.1603138505804715
+     ],
+     "gi_mean": 0.060950000000000004,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.0125,
+      0.08625,
+      0.2627499999999999
+     ],
+     "p_gi_ge_0.5": 0.0,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 100,
+     "p_rank1_cos": 0.2,
+     "p_rank1_burrows": 0.21,
+     "p_rank_le3_cos": 0.3,
+     "median_rank_cos": 8.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7081589251066196,
+      0.7938874070926183,
+      0.8745868777652428,
+      0.9396265974118735,
+      1.0193011241655208
+     ],
+     "gi_mean": 0.3116,
+     "gi_quantiles": [
+      0.0,
+      0.005,
+      0.155,
+      0.64125,
+      0.9355
+     ],
+     "p_gi_ge_0.5": 0.31,
+     "p_gi_ge_0.8": 0.16,
+     "p_gi_ge_0.95": 0.04
+    },
+    "fw50": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.02,
+     "p_rank_le3_cos": 0.1,
+     "median_rank_cos": 18.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6300809588102232,
+      0.769600842091321,
+      0.903601570933073,
+      1.0195566650837218,
+      1.1632888556157905
+     ]
+    },
+    "fw150": {
+     "n": 100,
+     "p_rank1_cos": 0.0,
+     "p_rank1_burrows": 0.05,
+     "p_rank_le3_cos": 0.04,
+     "median_rank_cos": 18.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7816574608057589,
+      0.861254825455794,
+      0.9435241421763019,
+      1.0272095219417585,
+      1.124681661839156
+     ]
+    },
+    "fw100+pron": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.01,
+     "p_rank_le3_cos": 0.03,
+     "median_rank_cos": 24.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7396315782029728,
+      0.8512111468715083,
+      0.9779042866157416,
+      1.0903417938341027,
+      1.224601916219334
+     ]
+    },
+    "mfw100": {
+     "n": 100,
+     "p_rank1_cos": 0.04,
+     "p_rank1_burrows": 0.09,
+     "p_rank_le3_cos": 0.12,
+     "median_rank_cos": 21.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6822881231495522,
+      0.8068569434960301,
+      0.959474762624998,
+      1.0680793190946238,
+      1.2106555213702206
+     ]
+    }
+   },
+   "lawrence": {
+    "letters_writer": "Amos Lawrence, letters and diary",
+    "narrator": "William R. Lawrence, 1855",
+    "pg_ids": [
+     42522
+    ],
+    "letters_tokens": 67800,
+    "narrative_tokens": 20966,
+    "excluded_impostors": [],
+    "n_gi_ge_beale": {
+     "fw100": 0,
+     "char4": 0
+    },
+    "fw100": {
+     "n": 100,
+     "p_rank1_cos": 0.02,
+     "p_rank1_burrows": 0.0,
+     "p_rank_le3_cos": 0.08,
+     "median_rank_cos": 15.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.742876538027127,
+      0.8386829167769376,
+      0.9056139095780882,
+      0.9654896632613421,
+      1.0729507679909105
+     ],
+     "gi_mean": 0.059099999999999986,
+     "gi_quantiles": [
+      0.0,
+      0.00375,
+      0.0175,
+      0.07625,
+      0.2734999999999998
+     ],
+     "p_gi_ge_0.5": 0.0,
+     "p_gi_ge_0.8": 0.0,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 100,
+     "p_rank1_cos": 0.23,
+     "p_rank1_burrows": 0.06,
+     "p_rank_le3_cos": 0.38,
+     "median_rank_cos": 6.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7278171399573524,
+      0.7842493929748946,
+      0.8447454559396772,
+      0.916400298952569,
+      0.9975857387035266
+     ],
+     "gi_mean": 0.2828,
+     "gi_quantiles": [
+      0.0,
+      0.015,
+      0.14,
+      0.5225,
+      0.84075
+     ],
+     "p_gi_ge_0.5": 0.27,
+     "p_gi_ge_0.8": 0.09,
+     "p_gi_ge_0.95": 0.01
+    },
+    "fw50": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.0,
+     "p_rank_le3_cos": 0.04,
+     "median_rank_cos": 21.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.761012934095354,
+      0.8620604463630676,
+      0.9464799992833415,
+      1.0293651837600082,
+      1.1398865649510517
+     ]
+    },
+    "fw150": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.0,
+     "p_rank_le3_cos": 0.1,
+     "median_rank_cos": 16.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7870696047449144,
+      0.8691417002129144,
+      0.923730095950249,
+      0.965158180217807,
+      1.0451717880742235
+     ]
+    },
+    "fw100+pron": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.0,
+     "p_rank_le3_cos": 0.03,
+     "median_rank_cos": 25.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8054101644465167,
+      0.925561451168784,
+      0.9894121364216854,
+      1.0560067041959225,
+      1.1510466726616777
+     ]
+    },
+    "mfw100": {
+     "n": 100,
+     "p_rank1_cos": 0.02,
+     "p_rank1_burrows": 0.01,
+     "p_rank_le3_cos": 0.05,
+     "median_rank_cos": 29.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.813497620742795,
+      0.9399117427139901,
+      1.0485922928654718,
+      1.108160596334999,
+      1.1989517133130838
+     ]
+    }
+   },
+   "mitchell": {
+    "letters_writer": "Maria Mitchell, letters and journals",
+    "narrator": "Phebe Mitchell Kendall, 1896",
+    "pg_ids": [
+     10202
+    ],
+    "letters_tokens": 62032,
+    "narrative_tokens": 6982,
+    "excluded_impostors": [],
+    "n_gi_ge_beale": {
+     "fw100": 1,
+     "char4": 1
+    },
+    "fw100": {
+     "n": 100,
+     "p_rank1_cos": 0.16,
+     "p_rank1_burrows": 0.25,
+     "p_rank_le3_cos": 0.27,
+     "median_rank_cos": 9.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6286274119866115,
+      0.7744983666416515,
+      0.8579693538875951,
+      0.939985444563888,
+      1.0716661707566753
+     ],
+     "gi_mean": 0.20490000000000003,
+     "gi_quantiles": [
+      0.0,
+      0.01875,
+      0.11,
+      0.28125,
+      0.7064999999999999
+     ],
+     "p_gi_ge_0.5": 0.12,
+     "p_gi_ge_0.8": 0.03,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 100,
+     "p_rank1_cos": 0.18,
+     "p_rank1_burrows": 0.46,
+     "p_rank_le3_cos": 0.42,
+     "median_rank_cos": 4.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7442843115245124,
+      0.8009100736486674,
+      0.8438476493609208,
+      0.9025793720786677,
+      0.9628785002286109
+     ],
+     "gi_mean": 0.40044999999999986,
+     "gi_quantiles": [
+      0.0,
+      0.10625,
+      0.365,
+      0.6799999999999999,
+      0.9207499999999998
+     ],
+     "p_gi_ge_0.5": 0.41,
+     "p_gi_ge_0.8": 0.11,
+     "p_gi_ge_0.95": 0.03
+    },
+    "fw50": {
+     "n": 100,
+     "p_rank1_cos": 0.09,
+     "p_rank1_burrows": 0.08,
+     "p_rank_le3_cos": 0.2,
+     "median_rank_cos": 18.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.566711266208082,
+      0.7569324081035336,
+      0.9076688200517078,
+      0.9935604781152186,
+      1.0748629477752984
+     ]
+    },
+    "fw150": {
+     "n": 100,
+     "p_rank1_cos": 0.15,
+     "p_rank1_burrows": 0.26,
+     "p_rank_le3_cos": 0.26,
+     "median_rank_cos": 7.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.715981219936311,
+      0.795408008549102,
+      0.857341542696095,
+      0.9410292888649384,
+      1.0451438140005922
+     ]
+    },
+    "fw100+pron": {
+     "n": 100,
+     "p_rank1_cos": 0.09,
+     "p_rank1_burrows": 0.04,
+     "p_rank_le3_cos": 0.18,
+     "median_rank_cos": 12.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6008103351944777,
+      0.7941980070746657,
+      0.883747637409374,
+      0.9499431903356215,
+      1.0076594067928526
+     ]
+    },
+    "mfw100": {
+     "n": 100,
+     "p_rank1_cos": 0.08,
+     "p_rank1_burrows": 0.07,
+     "p_rank_le3_cos": 0.15,
+     "median_rank_cos": 13.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.5663623263941546,
+      0.8028886067507358,
+      0.8723588327057608,
+      0.9233775668139764,
+      1.0139923174749843
+     ]
+    }
+   },
+   "paine_twain": {
+    "letters_writer": "Mark Twain, letters 1853-85",
+    "narrator": "Albert Bigelow Paine, 1917",
+    "pg_ids": [
+     3193,
+     3194,
+     3195
+    ],
+    "letters_tokens": 97110,
+    "narrative_tokens": 36002,
+    "excluded_impostors": [
+     "twain"
+    ],
+    "n_gi_ge_beale": {
+     "fw100": 1,
+     "char4": 1
+    },
+    "fw100": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.02,
+     "p_rank_le3_cos": 0.01,
+     "median_rank_cos": 24.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8058249556516031,
+      0.9180908305133012,
+      0.9910051663542281,
+      1.0558657981537385,
+      1.128097053098121
+     ],
+     "gi_mean": 0.03585,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.01,
+      0.026250000000000002,
+      0.16549999999999998
+     ],
+     "p_gi_ge_0.5": 0.01,
+     "p_gi_ge_0.8": 0.01,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 100,
+     "p_rank1_cos": 0.02,
+     "p_rank1_burrows": 0.12,
+     "p_rank_le3_cos": 0.07,
+     "median_rank_cos": 16.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7804112322780947,
+      0.8667031051492474,
+      0.9251370990276977,
+      0.9872675514611611,
+      1.0402163188965659
+     ],
+     "gi_mean": 0.13720000000000002,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.025,
+      0.2275,
+      0.5582499999999998
+     ],
+     "p_gi_ge_0.5": 0.07,
+     "p_gi_ge_0.8": 0.02,
+     "p_gi_ge_0.95": 0.01
+    },
+    "fw50": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.03,
+     "p_rank_le3_cos": 0.01,
+     "median_rank_cos": 24.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6789725767867378,
+      0.8637153596991007,
+      0.9911780910475887,
+      1.061001372495466,
+      1.1850103165082877
+     ]
+    },
+    "fw150": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.02,
+     "p_rank_le3_cos": 0.02,
+     "median_rank_cos": 23.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8386076490328457,
+      0.9265854578852445,
+      0.987458890976828,
+      1.0452297222377513,
+      1.1098914128639232
+     ]
+    },
+    "fw100+pron": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.01,
+     "p_rank_le3_cos": 0.01,
+     "median_rank_cos": 30.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.8240728731973507,
+      0.9611444645463334,
+      1.0546598654154553,
+      1.1144180557836154,
+      1.1982869049207452
+     ]
+    },
+    "mfw100": {
+     "n": 100,
+     "p_rank1_cos": 0.01,
+     "p_rank1_burrows": 0.03,
+     "p_rank_le3_cos": 0.02,
+     "median_rank_cos": 26.5,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7255920414589363,
+      0.923047409565654,
+      1.0114245953006284,
+      1.0920257832659424,
+      1.1741509611448662
+     ]
+    }
+   },
+   "_pooled": {
+    "fw100": {
+     "n": 500,
+     "p_rank1_cos": 0.044,
+     "p_rank1_burrows": 0.064,
+     "p_rank_le3_cos": 0.086,
+     "median_rank_cos": 19.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7192193771545953,
+      0.8522537079769876,
+      0.9391470999251845,
+      1.0238630593357194,
+      1.1468648851388332
+     ],
+     "gi_mean": 0.08098,
+     "gi_quantiles": [
+      0.0,
+      0.0,
+      0.015,
+      0.085,
+      0.3664999999999986
+     ],
+     "p_gi_ge_0.5": 0.026,
+     "p_gi_ge_0.8": 0.008,
+     "p_gi_ge_0.95": 0.0
+    },
+    "char4": {
+     "n": 500,
+     "p_rank1_cos": 0.142,
+     "p_rank1_burrows": 0.184,
+     "p_rank_le3_cos": 0.256,
+     "median_rank_cos": 9.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7309423731355648,
+      0.8173699066233242,
+      0.8831922410473629,
+      0.9474739394398022,
+      1.02818168278398
+     ],
+     "gi_mean": 0.25111999999999995,
+     "gi_quantiles": [
+      0.0,
+      0.005,
+      0.09999999999999999,
+      0.44999999999999996,
+      0.855
+     ],
+     "p_gi_ge_0.5": 0.228,
+     "p_gi_ge_0.8": 0.084,
+     "p_gi_ge_0.95": 0.018
+    },
+    "fw50": {
+     "n": 500,
+     "p_rank1_cos": 0.026,
+     "p_rank1_burrows": 0.028,
+     "p_rank_le3_cos": 0.072,
+     "median_rank_cos": 21.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6255910194630415,
+      0.8334998772653451,
+      0.945230787302185,
+      1.0396273190993341,
+      1.1843623826318364
+     ]
+    },
+    "fw150": {
+     "n": 500,
+     "p_rank1_cos": 0.042,
+     "p_rank1_burrows": 0.076,
+     "p_rank_le3_cos": 0.098,
+     "median_rank_cos": 18.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.755657156613728,
+      0.8675996115963203,
+      0.9433315503659752,
+      1.0122130249791952,
+      1.1207213867100883
+     ]
+    },
+    "fw100+pron": {
+     "n": 500,
+     "p_rank1_cos": 0.024,
+     "p_rank1_burrows": 0.012,
+     "p_rank_le3_cos": 0.054,
+     "median_rank_cos": 24.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.7399414051197633,
+      0.8807149126801741,
+      0.9762321859254444,
+      1.06881975834692,
+      1.1821440001930963
+     ]
+    },
+    "mfw100": {
+     "n": 500,
+     "p_rank1_cos": 0.034,
+     "p_rank1_burrows": 0.042,
+     "p_rank_le3_cos": 0.076,
+     "median_rank_cos": 22.0,
+     "n_cand": 53,
+     "d_cos_quantiles": [
+      0.6912927751846529,
+      0.8611605232372795,
+      0.9610616393022386,
+      1.0631093262067042,
+      1.1718094266570038
+     ]
+    }
+   }
+  }
+ },
+ "nearest": {
+  "beale_all": [
+   [
+    "[narrator]",
+    0.5493806299896635
+   ],
+   [
+    "lincoln",
+    0.7768439831155918
+   ],
+   [
+    "jefferson",
+    0.7773517679627785
+   ],
+   [
+    "jbjones",
+    0.7832288579124254
+   ],
+   [
+    "jdavis",
+    0.84688241948099
+   ],
+   [
+    "conway",
+    0.8739003324305734
+   ],
+   [
+    "catlin",
+    0.8819992360406399
+   ],
+   [
+    "marcy",
+    0.8823139143441295
+   ],
+   [
+    "thoreau",
+    0.8829047037782638
+   ],
+   [
+    "fuller",
+    0.8850309882433249
+   ],
+   [
+    "kennedy",
+    0.895818124062411
+   ],
+   [
+    "pattie",
+    0.8989641502253012
+   ],
+   [
+    "hawthorne",
+    0.9069714387224479
+   ],
+   [
+    "gregg",
+    0.9116720228830971
+   ],
+   [
+    "grant",
+    0.9198115484878564
+   ],
+   [
+    "holmes",
+    0.9249242041816323
+   ],
+   [
+    "geggleston",
+    0.9288029434284674
+   ],
+   [
+    "alfriend",
+    0.9291969632751934
+   ],
+   [
+    "lanier",
+    0.93214527428088
+   ],
+   [
+    "douglass",
+    0.9414964397514083
+   ],
+   [
+    "stgtucker",
+    0.945960392859087
+   ],
+   [
+    "peters",
+    0.9527035766637058
+   ],
+   [
+    "ingraham",
+    0.9674275968823702
+   ],
+   [
+    "sherman",
+    0.9694495407466117
+   ],
+   [
+    "simms",
+    0.973212927907125
+   ],
+   [
+    "cooper",
+    0.9801567912503705
+   ],
+   [
+    "irving",
+    0.9844442315214152
+   ],
+   [
+    "poe",
+    0.9962022974515753
+   ],
+   [
+    "stowe",
+    0.9991560890232266
+   ],
+   [
+    "harland",
+    1.0058832757364082
+   ],
+   [
+    "melville",
+    1.0172411549557552
+   ],
+   [
+    "bryant",
+    1.0265615231876375
+   ],
+   [
+    "caruthers",
+    1.0283243687499704
+   ],
+   [
+    "jecooke",
+    1.0308056596146453
+   ],
+   [
+    "cchharrison",
+    1.0506656704087056
+   ],
+   [
+    "cable",
+    1.0582620051504836
+   ],
+   [
+    "fremont",
+    1.0608465898081323
+   ],
+   [
+    "parkman",
+    1.0666438925428507
+   ],
+   [
+    "deforest",
+    1.0725455542235296
+   ],
+   [
+    "bagby",
+    1.0737437153950977
+   ],
+   [
+    "jlongstreet",
+    1.0827255284030186
+   ],
+   [
+    "crockett",
+    1.0953852361095602
+   ],
+   [
+    "jcharris",
+    1.0991542591660033
+   ],
+   [
+    "chesnut",
+    1.1040982108612964
+   ],
+   [
+    "mccarthy",
+    1.1049238307760874
+   ],
+   [
+    "dana",
+    1.1179712132411859
+   ],
+   [
+    "twain",
+    1.1322447714867199
+   ],
+   [
+    "howells",
+    1.1343252307712237
+   ],
+   [
+    "willis",
+    1.1408041786614822
+   ],
+   [
+    "tnpage",
+    1.1459064090312983
+   ],
+   [
+    "inman",
+    1.1466877023063666
+   ],
+   [
+    "harte",
+    1.1706822722406922
+   ],
+   [
+    "btaylor",
+    1.1816858800191559
+   ],
+   [
+    "eeggleston",
+    1.1894940503315306
+   ],
+   [
+    "mosby",
+    1.196132700955132
+   ]
+  ],
+  "morriss": [
+   [
+    "[narrator]",
+    0.6609897457059499
+   ],
+   [
+    "harland",
+    0.8997650882078834
+   ],
+   [
+    "simms",
+    0.9095542353706362
+   ],
+   [
+    "stgtucker",
+    0.9255346402476728
+   ],
+   [
+    "douglass",
+    0.926785881614847
+   ],
+   [
+    "grant",
+    0.9311347998740069
+   ],
+   [
+    "geggleston",
+    0.939777627782082
+   ],
+   [
+    "pattie",
+    0.9449858762373614
+   ],
+   [
+    "lincoln",
+    0.9510478079994302
+   ],
+   [
+    "mosby",
+    0.9597559839228934
+   ],
+   [
+    "caruthers",
+    0.9609223739013808
+   ],
+   [
+    "marcy",
+    0.9632625122967466
+   ],
+   [
+    "catlin",
+    0.9638411313323244
+   ],
+   [
+    "chesnut",
+    0.9674124566887803
+   ],
+   [
+    "melville",
+    0.9690505206874912
+   ],
+   [
+    "jefferson",
+    0.9697595766431067
+   ],
+   [
+    "sherman",
+    0.9741574900384352
+   ],
+   [
+    "eeggleston",
+    0.9753342712906985
+   ],
+   [
+    "inman",
+    0.9777070854698954
+   ],
+   [
+    "kennedy",
+    0.9783233143040307
+   ],
+   [
+    "howells",
+    0.9783673714735969
+   ],
+   [
+    "fuller",
+    0.9834289185216214
+   ],
+   [
+    "crockett",
+    0.9866473574867326
+   ],
+   [
+    "dana",
+    0.9880527568543961
+   ],
+   [
+    "thoreau",
+    0.9905617196619574
+   ],
+   [
+    "peters",
+    0.9983518715662996
+   ],
+   [
+    "jdavis",
+    0.9992094793807601
+   ],
+   [
+    "poe",
+    1.0028730791675622
+   ],
+   [
+    "harte",
+    1.0041786425433372
+   ],
+   [
+    "twain",
+    1.0042548473925534
+   ],
+   [
+    "lanier",
+    1.005116322575956
+   ],
+   [
+    "gregg",
+    1.0105561187146912
+   ],
+   [
+    "parkman",
+    1.010579546061
+   ],
+   [
+    "jecooke",
+    1.0189051997526555
+   ],
+   [
+    "jcharris",
+    1.024556449145986
+   ],
+   [
+    "tnpage",
+    1.0306261721892038
+   ],
+   [
+    "hawthorne",
+    1.0337937571203502
+   ],
+   [
+    "jbjones",
+    1.0338854851963375
+   ],
+   [
+    "holmes",
+    1.0365361319613038
+   ],
+   [
+    "alfriend",
+    1.0380814585141143
+   ],
+   [
+    "cable",
+    1.0430254924788867
+   ],
+   [
+    "stowe",
+    1.0461287730344653
+   ],
+   [
+    "ingraham",
+    1.0492536653730526
+   ],
+   [
+    "jlongstreet",
+    1.0494210657388356
+   ],
+   [
+    "mccarthy",
+    1.0497218332351665
+   ],
+   [
+    "willis",
+    1.0551179022712582
+   ],
+   [
+    "bagby",
+    1.0572090817381135
+   ],
+   [
+    "btaylor",
+    1.0620455880624768
+   ],
+   [
+    "conway",
+    1.0657017445795325
+   ],
+   [
+    "cooper",
+    1.066979247843022
+   ],
+   [
+    "irving",
+    1.0701752707961165
+   ],
+   [
+    "fremont",
+    1.081555381686177
+   ],
+   [
+    "cchharrison",
+    1.0846305322099226
+   ],
+   [
+    "bryant",
+    1.0848444755560354
+   ],
+   [
+    "deforest",
+    1.087818290042684
+   ]
+  ],
+  "narrator": [
+   [
+    "[beale_all]",
+    0.5493806299896636
+   ],
+   [
+    "lincoln",
+    0.6876306735684918
+   ],
+   [
+    "jefferson",
+    0.7800368881730741
+   ],
+   [
+    "simms",
+    0.7804478611583946
+   ],
+   [
+    "douglass",
+    0.8054555186347475
+   ],
+   [
+    "geggleston",
+    0.8077405576298796
+   ],
+   [
+    "alfriend",
+    0.827374334247948
+   ],
+   [
+    "stgtucker",
+    0.8408241266483868
+   ],
+   [
+    "fuller",
+    0.8534624997240009
+   ],
+   [
+    "jdavis",
+    0.8754532502801661
+   ],
+   [
+    "cooper",
+    0.8809959818091044
+   ],
+   [
+    "lanier",
+    0.8826835339615157
+   ],
+   [
+    "thoreau",
+    0.8881815695906822
+   ],
+   [
+    "jbjones",
+    0.8984881859024574
+   ],
+   [
+    "harland",
+    0.9081292811463495
+   ],
+   [
+    "holmes",
+    0.914441460160595
+   ],
+   [
+    "hawthorne",
+    0.9256433671724116
+   ],
+   [
+    "poe",
+    0.9295616037074236
+   ],
+   [
+    "kennedy",
+    0.9301734648604951
+   ],
+   [
+    "bagby",
+    0.950262298294939
+   ],
+   [
+    "conway",
+    0.9574098470768962
+   ],
+   [
+    "chesnut",
+    0.9661686743170046
+   ],
+   [
+    "catlin",
+    0.977252902660276
+   ],
+   [
+    "caruthers",
+    0.9839037165761498
+   ],
+   [
+    "melville",
+    0.9900783881328085
+   ],
+   [
+    "pattie",
+    1.0013782761620056
+   ],
+   [
+    "marcy",
+    1.0086369546662073
+   ],
+   [
+    "stowe",
+    1.0102840926878647
+   ],
+   [
+    "eeggleston",
+    1.0142622899768208
+   ],
+   [
+    "cchharrison",
+    1.015979412969822
+   ],
+   [
+    "gregg",
+    1.0183787333965475
+   ],
+   [
+    "peters",
+    1.0258998082235369
+   ],
+   [
+    "jcharris",
+    1.0338889723208102
+   ],
+   [
+    "howells",
+    1.0389365612882882
+   ],
+   [
+    "jecooke",
+    1.0488215882458385
+   ],
+   [
+    "grant",
+    1.052890552982002
+   ],
+   [
+    "harte",
+    1.0766272139147093
+   ],
+   [
+    "crockett",
+    1.0890550308065456
+   ],
+   [
+    "ingraham",
+    1.0934922734730854
+   ],
+   [
+    "cable",
+    1.0949257608008378
+   ],
+   [
+    "irving",
+    1.1094321076739242
+   ],
+   [
+    "mccarthy",
+    1.1146461593565138
+   ],
+   [
+    "twain",
+    1.1216370277394057
+   ],
+   [
+    "deforest",
+    1.1281393116363652
+   ],
+   [
+    "parkman",
+    1.1411878531595439
+   ],
+   [
+    "sherman",
+    1.1462300979603441
+   ],
+   [
+    "bryant",
+    1.153892857570654
+   ],
+   [
+    "dana",
+    1.1576901940230375
+   ],
+   [
+    "willis",
+    1.158867831695958
+   ],
+   [
+    "jlongstreet",
+    1.1642832667059282
+   ],
+   [
+    "btaylor",
+    1.18367524111951
+   ],
+   [
+    "inman",
+    1.1861744336275175
+   ],
+   [
+    "mosby",
+    1.1904414688967546
+   ],
+   [
+    "tnpage",
+    1.1975188373313492
+   ],
+   [
+    "fremont",
+    1.2719857869176296
+   ]
+  ]
+ },
+ "profiles": {
+  "segments": {
+   "narrator": {
+    "n_words": 3968,
+    "n_sentences": 112,
+    "sent_len_mean": 35.42857142857143,
+    "sent_len_median": 32.0,
+    "sent_len_sd": 18.04741487508583,
+    "commas_per_100w": 9.50100806451613,
+    "semicolons_per_1000w": 7.056451612903226,
+    "colons_per_1000w": 2.2681451612903225,
+    "dashes_per_1000w": 0.7560483870967742,
+    "parens_per_1000w": 0.0,
+    "word_len_mean": 4.641129032258065,
+    "long_words_pct": 23.588709677419356,
+    "mattr500": 0.5085714285714286,
+    "per1000_upon": 3.276209677419355,
+    "per1000_which": 8.820564516129032,
+    "per1000_that": 15.120967741935484,
+    "per1000_such": 2.7721774193548385,
+    "per1000_however": 2.0161290322580645,
+    "per1000_therefore": 0.25201612903225806,
+    "per1000_thus": 0.25201612903225806,
+    "per1000_doubtless": 0.25201612903225806,
+    "per1000_perhaps": 0.7560483870967742,
+    "per1000_whilst": 0.0,
+    "per1000_while": 0.0,
+    "per1000_among": 0.0,
+    "per1000_amongst": 0.25201612903225806,
+    "per1000_towards": 0.0,
+    "per1000_toward": 0.0,
+    "per1000_shall": 0.5040322580645161,
+    "per1000_will": 4.284274193548387,
+    "per1000_would": 3.276209677419355,
+    "per1000_should": 2.0161290322580645,
+    "per1000_being": 0.5040322580645161,
+    "per1000_having": 1.2600806451612903,
+    "per1000_very": 0.5040322580645161,
+    "per1000_only": 2.2681451612903225,
+    "per1000_all": 5.796370967741935,
+    "per1000_it": 9.324596774193548,
+    "per1000_but": 6.300403225806452,
+    "per1000_this": 9.07258064516129,
+    "per1000_there": 1.5120967741935485,
+    "per1000_so": 3.528225806451613,
+    "per1000_as": 12.852822580645162,
+    "per1000_not": 4.788306451612903
+   },
+   "beale_all": {
+    "n_words": 2701,
+    "n_sentences": 88,
+    "sent_len_mean": 30.693181818181817,
+    "sent_len_median": 28.0,
+    "sent_len_sd": 14.457899660853434,
+    "commas_per_100w": 9.514994446501296,
+    "semicolons_per_1000w": 1.4809329877823028,
+    "colons_per_1000w": 0.7404664938911514,
+    "dashes_per_1000w": 2.2213994816734544,
+    "parens_per_1000w": 0.0,
+    "word_len_mean": 4.4727878563495,
+    "long_words_pct": 20.28878193261755,
+    "mattr500": 0.49742222222222215,
+    "per1000_upon": 2.9618659755646055,
+    "per1000_which": 8.145131432802666,
+    "per1000_that": 8.515364679748242,
+    "per1000_such": 4.072565716401333,
+    "per1000_however": 1.1106997408367272,
+    "per1000_therefore": 0.7404664938911514,
+    "per1000_thus": 1.4809329877823028,
+    "per1000_doubtless": 1.1106997408367272,
+    "per1000_perhaps": 0.7404664938911514,
+    "per1000_whilst": 0.0,
+    "per1000_while": 0.7404664938911514,
+    "per1000_among": 0.3702332469455757,
+    "per1000_amongst": 0.0,
+    "per1000_towards": 0.0,
+    "per1000_toward": 0.0,
+    "per1000_shall": 0.7404664938911514,
+    "per1000_will": 11.847463902258422,
+    "per1000_would": 4.072565716401333,
+    "per1000_should": 2.2213994816734544,
+    "per1000_being": 2.2213994816734544,
+    "per1000_having": 0.0,
+    "per1000_very": 0.3702332469455757,
+    "per1000_only": 1.4809329877823028,
+    "per1000_all": 5.923731951129211,
+    "per1000_it": 12.95816364309515,
+    "per1000_but": 3.702332469455757,
+    "per1000_this": 9.255831173639393,
+    "per1000_there": 1.1106997408367272,
+    "per1000_so": 3.3320992225101813,
+    "per1000_as": 9.626064420584969,
+    "per1000_not": 4.442798963346909
+   },
+   "beale_jan4": {
+    "n_words": 2145,
+    "n_sentences": 69,
+    "sent_len_mean": 31.08695652173913,
+    "sent_len_median": 29.0,
+    "sent_len_sd": 13.136671903806329,
+    "commas_per_100w": 9.557109557109557,
+    "semicolons_per_1000w": 1.8648018648018647,
+    "colons_per_1000w": 0.4662004662004662,
+    "dashes_per_1000w": 1.8648018648018647,
+    "parens_per_1000w": 0.0,
+    "word_len_mean": 4.500699300699301,
+    "long_words_pct": 20.6993006993007,
+    "mattr500": 0.5007272727272727,
+    "per1000_upon": 3.7296037296037294,
+    "per1000_which": 6.993006993006993,
+    "per1000_that": 10.256410256410257,
+    "per1000_such": 4.662004662004662,
+    "per1000_however": 0.9324009324009324,
+    "per1000_therefore": 0.4662004662004662,
+    "per1000_thus": 0.9324009324009324,
+    "per1000_doubtless": 1.3986013986013985,
+    "per1000_perhaps": 0.4662004662004662,
+    "per1000_whilst": 0.0,
+    "per1000_while": 0.9324009324009324,
+    "per1000_among": 0.0,
+    "per1000_amongst": 0.0,
+    "per1000_towards": 0.0,
+    "per1000_toward": 0.0,
+    "per1000_shall": 0.0,
+    "per1000_will": 7.925407925407925,
+    "per1000_would": 5.128205128205129,
+    "per1000_should": 1.8648018648018647,
+    "per1000_being": 2.331002331002331,
+    "per1000_having": 0.0,
+    "per1000_very": 0.4662004662004662,
+    "per1000_only": 1.3986013986013985,
+    "per1000_all": 5.594405594405594,
+    "per1000_it": 12.587412587412587,
+    "per1000_but": 4.195804195804196,
+    "per1000_this": 7.925407925407925,
+    "per1000_there": 0.9324009324009324,
+    "per1000_so": 3.2634032634032635,
+    "per1000_as": 11.188811188811188,
+    "per1000_not": 4.195804195804196
+   },
+   "beale_may9": {
+    "n_words": 459,
+    "n_sentences": 17,
+    "sent_len_mean": 27.0,
+    "sent_len_median": 26.0,
+    "sent_len_sd": 9.474423775742403,
+    "commas_per_100w": 9.803921568627452,
+    "semicolons_per_1000w": 0.0,
+    "colons_per_1000w": 2.178649237472767,
+    "dashes_per_1000w": 2.178649237472767,
+    "parens_per_1000w": 0.0,
+    "word_len_mean": 4.3769063180827885,
+    "long_words_pct": 18.954248366013072,
+    "mattr500": 0.49673202614379086,
+    "per1000_upon": 0.0,
+    "per1000_which": 15.250544662309368,
+    "per1000_that": 2.178649237472767,
+    "per1000_such": 2.178649237472767,
+    "per1000_however": 2.178649237472767,
+    "per1000_therefore": 2.178649237472767,
+    "per1000_thus": 4.357298474945534,
+    "per1000_doubtless": 0.0,
+    "per1000_perhaps": 2.178649237472767,
+    "per1000_whilst": 0.0,
+    "per1000_while": 0.0,
+    "per1000_among": 2.178649237472767,
+    "per1000_amongst": 0.0,
+    "per1000_towards": 0.0,
+    "per1000_toward": 0.0,
+    "per1000_shall": 4.357298474945534,
+    "per1000_will": 23.965141612200437,
+    "per1000_would": 0.0,
+    "per1000_should": 4.357298474945534,
+    "per1000_being": 2.178649237472767,
+    "per1000_having": 0.0,
+    "per1000_very": 0.0,
+    "per1000_only": 2.178649237472767,
+    "per1000_all": 4.357298474945534,
+    "per1000_it": 17.429193899782135,
+    "per1000_but": 2.178649237472767,
+    "per1000_this": 13.071895424836601,
+    "per1000_there": 2.178649237472767,
+    "per1000_so": 4.357298474945534,
+    "per1000_as": 2.178649237472767,
+    "per1000_not": 4.357298474945534
+   },
+   "morriss": {
+    "n_words": 860,
+    "n_sentences": 31,
+    "sent_len_mean": 27.741935483870968,
+    "sent_len_median": 22.0,
+    "sent_len_sd": 12.707548536294844,
+    "commas_per_100w": 10.232558139534884,
+    "semicolons_per_1000w": 6.976744186046512,
+    "colons_per_1000w": 0.0,
+    "dashes_per_1000w": 0.0,
+    "parens_per_1000w": 0.0,
+    "word_len_mean": 4.561627906976744,
+    "long_words_pct": 20.46511627906977,
+    "mattr500": 0.48724999999999996,
+    "per1000_upon": 2.3255813953488373,
+    "per1000_which": 5.813953488372093,
+    "per1000_that": 10.465116279069768,
+    "per1000_such": 3.488372093023256,
+    "per1000_however": 1.1627906976744187,
+    "per1000_therefore": 0.0,
+    "per1000_thus": 0.0,
+    "per1000_doubtless": 0.0,
+    "per1000_perhaps": 0.0,
+    "per1000_whilst": 0.0,
+    "per1000_while": 2.3255813953488373,
+    "per1000_among": 0.0,
+    "per1000_amongst": 0.0,
+    "per1000_towards": 0.0,
+    "per1000_toward": 0.0,
+    "per1000_shall": 0.0,
+    "per1000_will": 4.651162790697675,
+    "per1000_would": 3.488372093023256,
+    "per1000_should": 4.651162790697675,
+    "per1000_being": 1.1627906976744187,
+    "per1000_having": 1.1627906976744187,
+    "per1000_very": 0.0,
+    "per1000_only": 2.3255813953488373,
+    "per1000_all": 5.813953488372093,
+    "per1000_it": 11.627906976744185,
+    "per1000_but": 9.30232558139535,
+    "per1000_this": 5.813953488372093,
+    "per1000_there": 0.0,
+    "per1000_so": 1.1627906976744187,
+    "per1000_as": 10.465116279069768,
+    "per1000_not": 4.651162790697675
+   }
+  },
+  "pool_percentile": {
+   "narrator": {
+    "sent_len_mean": 0.9010238907849829,
+    "sent_len_median": 0.9283276450511946,
+    "sent_len_sd": 0.7030716723549488,
+    "commas_per_100w": 0.8054607508532423,
+    "semicolons_per_1000w": 0.5426621160409556,
+    "colons_per_1000w": 0.8907849829351536,
+    "dashes_per_1000w": 0.11945392491467577,
+    "parens_per_1000w": 0.40273037542662116,
+    "word_len_mean": 0.8771331058020477,
+    "long_words_pct": 0.9146757679180887,
+    "mattr500": 0.28668941979522183,
+    "per1000_upon": 0.7747440273037542,
+    "per1000_which": 0.8293515358361775,
+    "per1000_that": 0.7849829351535836,
+    "per1000_such": 0.9146757679180887,
+    "per1000_however": 0.9761092150170648,
+    "per1000_therefore": 0.5563139931740614,
+    "per1000_thus": 0.44368600682593856,
+    "per1000_doubtless": 0.8361774744027304,
+    "per1000_perhaps": 0.8668941979522184,
+    "per1000_whilst": 0.9556313993174061,
+    "per1000_while": 0.12627986348122866,
+    "per1000_among": 0.3003412969283277,
+    "per1000_amongst": 0.9419795221843004,
+    "per1000_towards": 0.6382252559726962,
+    "per1000_toward": 0.726962457337884,
+    "per1000_shall": 0.6416382252559727,
+    "per1000_will": 0.8703071672354948,
+    "per1000_would": 0.6655290102389079,
+    "per1000_should": 0.825938566552901,
+    "per1000_being": 0.4300341296928328,
+    "per1000_having": 0.9044368600682594,
+    "per1000_very": 0.15358361774744028,
+    "per1000_only": 0.8839590443686007,
+    "per1000_all": 0.9010238907849829,
+    "per1000_it": 0.5119453924914675,
+    "per1000_but": 0.6825938566552902,
+    "per1000_this": 0.9351535836177475,
+    "per1000_there": 0.2150170648464164,
+    "per1000_so": 0.621160409556314,
+    "per1000_as": 0.9453924914675768,
+    "per1000_not": 0.39590443686006827
+   },
+   "beale_all": {
+    "sent_len_mean": 0.7098976109215017,
+    "sent_len_median": 0.8020477815699659,
+    "sent_len_sd": 0.33447098976109213,
+    "commas_per_100w": 0.8054607508532423,
+    "semicolons_per_1000w": 0.040955631399317405,
+    "colons_per_1000w": 0.6143344709897611,
+    "dashes_per_1000w": 0.27303754266211605,
+    "parens_per_1000w": 0.40273037542662116,
+    "word_len_mean": 0.5392491467576792,
+    "long_words_pct": 0.6143344709897611,
+    "mattr500": 0.18088737201365188,
+    "per1000_upon": 0.7406143344709898,
+    "per1000_which": 0.764505119453925,
+    "per1000_that": 0.26621160409556316,
+    "per1000_such": 0.9863481228668942,
+    "per1000_however": 0.8668941979522184,
+    "per1000_therefore": 0.9283276450511946,
+    "per1000_thus": 0.9692832764505119,
+    "per1000_doubtless": 1.0,
+    "per1000_perhaps": 0.8668941979522184,
+    "per1000_whilst": 0.9556313993174061,
+    "per1000_while": 0.5665529010238908,
+    "per1000_among": 0.5665529010238908,
+    "per1000_amongst": 0.9419795221843004,
+    "per1000_towards": 0.6382252559726962,
+    "per1000_toward": 0.726962457337884,
+    "per1000_shall": 0.7713310580204779,
+    "per1000_will": 1.0,
+    "per1000_would": 0.8054607508532423,
+    "per1000_should": 0.8873720136518771,
+    "per1000_being": 0.9385665529010239,
+    "per1000_having": 0.24573378839590443,
+    "per1000_very": 0.15017064846416384,
+    "per1000_only": 0.7064846416382252,
+    "per1000_all": 0.9180887372013652,
+    "per1000_it": 0.8088737201365188,
+    "per1000_but": 0.22525597269624573,
+    "per1000_this": 0.9453924914675768,
+    "per1000_there": 0.13651877133105803,
+    "per1000_so": 0.6040955631399317,
+    "per1000_as": 0.7133105802047781,
+    "per1000_not": 0.35494880546075086
+   },
+   "beale_jan4": {
+    "sent_len_mean": 0.7406143344709898,
+    "sent_len_median": 0.8361774744027304,
+    "sent_len_sd": 0.21160409556313994,
+    "commas_per_100w": 0.8225255972696246,
+    "semicolons_per_1000w": 0.051194539249146756,
+    "colons_per_1000w": 0.4334470989761092,
+    "dashes_per_1000w": 0.24232081911262798,
+    "parens_per_1000w": 0.40273037542662116,
+    "word_len_mean": 0.6143344709897611,
+    "long_words_pct": 0.6791808873720137,
+    "mattr500": 0.2150170648464164,
+    "per1000_upon": 0.8122866894197952,
+    "per1000_which": 0.6518771331058021,
+    "per1000_that": 0.40273037542662116,
+    "per1000_such": 0.9863481228668942,
+    "per1000_however": 0.7713310580204779,
+    "per1000_therefore": 0.8327645051194539,
+    "per1000_thus": 0.8805460750853242,
+    "per1000_doubtless": 1.0,
+    "per1000_perhaps": 0.7235494880546075,
+    "per1000_whilst": 0.9556313993174061,
+    "per1000_while": 0.5733788395904437,
+    "per1000_among": 0.3003412969283277,
+    "per1000_amongst": 0.9419795221843004,
+    "per1000_towards": 0.6382252559726962,
+    "per1000_toward": 0.726962457337884,
+    "per1000_shall": 0.42662116040955633,
+    "per1000_will": 0.9863481228668942,
+    "per1000_would": 0.9215017064846417,
+    "per1000_should": 0.8156996587030717,
+    "per1000_being": 0.9419795221843004,
+    "per1000_having": 0.24573378839590443,
+    "per1000_very": 0.15358361774744028,
+    "per1000_only": 0.6177474402730375,
+    "per1000_all": 0.8668941979522184,
+    "per1000_it": 0.78839590443686,
+    "per1000_but": 0.32081911262798635,
+    "per1000_this": 0.8839590443686007,
+    "per1000_there": 0.07849829351535836,
+    "per1000_so": 0.5767918088737202,
+    "per1000_as": 0.8430034129692833,
+    "per1000_not": 0.3174061433447099
+   },
+   "beale_may9": {
+    "sent_len_mean": 0.5221843003412969,
+    "sent_len_median": 0.7064846416382252,
+    "sent_len_sd": 0.027303754266211604,
+    "commas_per_100w": 0.856655290102389,
+    "semicolons_per_1000w": 0.0034129692832764505,
+    "colons_per_1000w": 0.8805460750853242,
+    "dashes_per_1000w": 0.2627986348122867,
+    "parens_per_1000w": 0.40273037542662116,
+    "word_len_mean": 0.36177474402730375,
+    "long_words_pct": 0.447098976109215,
+    "mattr500": 0.17064846416382254,
+    "per1000_upon": 0.07508532423208192,
+    "per1000_which": 0.9863481228668942,
+    "per1000_that": 0.017064846416382253,
+    "per1000_such": 0.8600682593856656,
+    "per1000_however": 0.9897610921501706,
+    "per1000_therefore": 1.0,
+    "per1000_thus": 1.0,
+    "per1000_doubtless": 0.8361774744027304,
+    "per1000_perhaps": 0.9863481228668942,
+    "per1000_whilst": 0.9556313993174061,
+    "per1000_while": 0.12627986348122866,
+    "per1000_among": 0.962457337883959,
+    "per1000_amongst": 0.9419795221843004,
+    "per1000_towards": 0.6382252559726962,
+    "per1000_toward": 0.726962457337884,
+    "per1000_shall": 0.9897610921501706,
+    "per1000_will": 1.0,
+    "per1000_would": 0.023890784982935155,
+    "per1000_should": 0.9795221843003413,
+    "per1000_being": 0.931740614334471,
+    "per1000_having": 0.24573378839590443,
+    "per1000_very": 0.06825938566552901,
+    "per1000_only": 0.8737201365187713,
+    "per1000_all": 0.6928327645051194,
+    "per1000_it": 0.962457337883959,
+    "per1000_but": 0.04778156996587031,
+    "per1000_this": 0.9931740614334471,
+    "per1000_there": 0.3890784982935154,
+    "per1000_so": 0.8293515358361775,
+    "per1000_as": 0.0034129692832764505,
+    "per1000_not": 0.3412969283276451
+   },
+   "morriss": {
+    "sent_len_mean": 0.5699658703071673,
+    "sent_len_median": 0.4709897610921502,
+    "sent_len_sd": 0.20136518771331058,
+    "commas_per_100w": 0.9044368600682594,
+    "semicolons_per_1000w": 0.5324232081911263,
+    "colons_per_1000w": 0.22866894197952217,
+    "dashes_per_1000w": 0.04778156996587031,
+    "parens_per_1000w": 0.40273037542662116,
+    "word_len_mean": 0.7542662116040956,
+    "long_words_pct": 0.6279863481228669,
+    "mattr500": 0.10921501706484642,
+    "per1000_upon": 0.6109215017064846,
+    "per1000_which": 0.5085324232081911,
+    "per1000_that": 0.4197952218430034,
+    "per1000_such": 0.9556313993174061,
+    "per1000_however": 0.8668941979522184,
+    "per1000_therefore": 0.5563139931740614,
+    "per1000_thus": 0.44368600682593856,
+    "per1000_doubtless": 0.8361774744027304,
+    "per1000_perhaps": 0.4300341296928328,
+    "per1000_whilst": 0.9556313993174061,
+    "per1000_while": 0.9658703071672355,
+    "per1000_among": 0.3003412969283277,
+    "per1000_amongst": 0.9419795221843004,
+    "per1000_towards": 0.6382252559726962,
+    "per1000_toward": 0.726962457337884,
+    "per1000_shall": 0.42662116040955633,
+    "per1000_will": 0.9010238907849829,
+    "per1000_would": 0.6928327645051194,
+    "per1000_should": 0.9931740614334471,
+    "per1000_being": 0.757679180887372,
+    "per1000_having": 0.8976109215017065,
+    "per1000_very": 0.06825938566552901,
+    "per1000_only": 0.8907849829351536,
+    "per1000_all": 0.9078498293515358,
+    "per1000_it": 0.7133105802047781,
+    "per1000_but": 0.931740614334471,
+    "per1000_this": 0.6962457337883959,
+    "per1000_there": 0.006825938566552901,
+    "per1000_so": 0.07167235494880546,
+    "per1000_as": 0.7849829351535836,
+    "per1000_not": 0.378839590443686
+   }
+  },
+  "pool_quantiles": {
+   "sent_len_mean": [
+    16.83716897432451,
+    26.650943396226417,
+    38.622535211267596
+   ],
+   "sent_len_median": [
+    13.600000000000001,
+    23.0,
+    34.0
+   ],
+   "sent_len_sd": [
+    10.133486177558911,
+    15.763321632330463,
+    29.207906938061086
+   ],
+   "commas_per_100w": [
+    6.020658662032779,
+    8.281301347354585,
+    10.692650321793145
+   ],
+   "semicolons_per_1000w": [
+    1.931054296427242,
+    6.802721088435374,
+    16.081215254541238
+   ],
+   "colons_per_1000w": [
+    0.0,
+    0.6997900629811057,
+    3.1250022613481687
+   ],
+   "dashes_per_1000w": [
+    0.35373293276110873,
+    4.6164772727272725,
+    14.920562790021659
+   ],
+   "parens_per_1000w": [
+    0.0,
+    0.35398230088495575,
+    3.0892497333175277
+   ],
+   "word_len_mean": [
+    4.147077445214598,
+    4.44271911663216,
+    4.7564023017533446
+   ],
+   "long_words_pct": [
+    13.591379638198344,
+    19.45146156622158,
+    25.012953476032823
+   ],
+   "mattr500": [
+    0.4719223188405796,
+    0.5237083333333333,
+    0.5644434782608695
+   ],
+   "per1000_upon": [
+    0.0,
+    1.7642907551164433,
+    6.146064113104839
+   ],
+   "per1000_which": [
+    1.7886594286570656,
+    5.772005772005772,
+    12.626184688394284
+   ],
+   "per1000_that": [
+    4.156574514880704,
+    11.196641007697691,
+    19.227168370678072
+   ],
+   "per1000_such": [
+    0.0,
+    1.1037527593818985,
+    3.2254013997529842
+   ],
+   "per1000_however": [
+    0.0,
+    0.35803795202291444,
+    1.733036613534523
+   ],
+   "per1000_therefore": [
+    0.0,
+    0.0,
+    1.0813976942302956
+   ],
+   "per1000_thus": [
+    0.0,
+    0.3450655624568668,
+    1.4130567951120254
+   ],
+   "per1000_doubtless": [
+    0.0,
+    0.0,
+    0.3633723810044611
+   ],
+   "per1000_perhaps": [
+    0.0,
+    0.3402517863218782,
+    1.0964112216701323
+   ],
+   "per1000_whilst": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "per1000_while": [
+    0.0,
+    0.7222824124232575,
+    2.177392569630063
+   ],
+   "per1000_among": [
+    0.0,
+    0.36231884057971014,
+    1.8158194955000633
+   ],
+   "per1000_amongst": [
+    0.0,
+    0.0,
+    0.33916715569516837
+   ],
+   "per1000_towards": [
+    0.0,
+    0.0,
+    1.0980163918678136
+   ],
+   "per1000_toward": [
+    0.0,
+    0.0,
+    1.0765954757504193
+   ],
+   "per1000_shall": [
+    0.0,
+    0.34928396786587496,
+    2.1654401936092076
+   ],
+   "per1000_will": [
+    0.0,
+    1.4419610670511895,
+    5.896705141074827
+   ],
+   "per1000_would": [
+    0.3601033470699375,
+    2.492877492877493,
+    5.864651906410678
+   ],
+   "per1000_should": [
+    0.0,
+    0.7358351729212657,
+    3.2036669762181478
+   ],
+   "per1000_being": [
+    0.0,
+    0.6958942240779401,
+    2.394179769564847
+   ],
+   "per1000_having": [
+    0.0,
+    0.36258158085569253,
+    1.748868377484761
+   ],
+   "per1000_very": [
+    0.0,
+    1.4306151645207439,
+    4.248512239370239
+   ],
+   "per1000_only": [
+    0.0,
+    1.0634526763559022,
+    2.8939700570648625
+   ],
+   "per1000_all": [
+    1.0862239613424527,
+    3.264417845484222,
+    6.555853611803025
+   ],
+   "per1000_it": [
+    4.662255449762591,
+    9.25925925925926,
+    16.666666666666668
+   ],
+   "per1000_but": [
+    2.2779098752287896,
+    5.244755244755245,
+    9.765644634330233
+   ],
+   "per1000_this": [
+    1.785973851108918,
+    4.632929436920884,
+    9.354593970508867
+   ],
+   "per1000_there": [
+    0.7099283727136545,
+    2.538991657598839,
+    6.292441921580992
+   ],
+   "per1000_so": [
+    0.9099070730016657,
+    2.93733681462141,
+    6.359124632630266
+   ],
+   "per1000_as": [
+    4.37426803209642,
+    8.318264014466546,
+    12.95730607942668
+   ],
+   "per1000_not": [
+    1.7760818291033365,
+    5.57194362504097,
+    10.543166266247457
+   ]
+  },
+  "letters_vs_narrator_absdiff": {
+   "sent_len_mean": {
+    "observed": 4.735389610389614,
+    "P(absdiff<=obs|same)": 0.6190476190476191,
+    "P(absdiff<=obs|diff)": 0.3897058823529412
+   },
+   "sent_len_median": {
+    "observed": 4.0,
+    "P(absdiff<=obs|same)": 0.5897435897435898,
+    "P(absdiff<=obs|diff)": 0.39705882352941174
+   },
+   "sent_len_sd": {
+    "observed": 3.5895152142323976,
+    "P(absdiff<=obs|same)": 0.652014652014652,
+    "P(absdiff<=obs|diff)": 0.4411764705882353
+   },
+   "commas_per_100w": {
+    "observed": 0.013986381985166219,
+    "P(absdiff<=obs|same)": 0.0,
+    "P(absdiff<=obs|diff)": 0.007352941176470588
+   },
+   "semicolons_per_1000w": {
+    "observed": 5.575518625120923,
+    "P(absdiff<=obs|same)": 0.8791208791208791,
+    "P(absdiff<=obs|diff)": 0.6580882352941176
+   },
+   "colons_per_1000w": {
+    "observed": 1.5276786673991711,
+    "P(absdiff<=obs|same)": 0.8351648351648352,
+    "P(absdiff<=obs|diff)": 0.7720588235294118
+   },
+   "dashes_per_1000w": {
+    "observed": 1.4653510945766801,
+    "P(absdiff<=obs|same)": 0.42857142857142855,
+    "P(absdiff<=obs|diff)": 0.16544117647058823
+   },
+   "parens_per_1000w": {
+    "observed": 0.0,
+    "P(absdiff<=obs|same)": 0.20146520146520147,
+    "P(absdiff<=obs|diff)": 0.13602941176470587
+   },
+   "word_len_mean": {
+    "observed": 0.1683411759085649,
+    "P(absdiff<=obs|same)": 0.7252747252747253,
+    "P(absdiff<=obs|diff)": 0.5330882352941176
+   },
+   "long_words_pct": {
+    "observed": 3.2999277448018063,
+    "P(absdiff<=obs|same)": 0.7875457875457875,
+    "P(absdiff<=obs|diff)": 0.5588235294117647
+   },
+   "mattr500": {
+    "observed": 0.011149206349206409,
+    "P(absdiff<=obs|same)": 0.3992673992673993,
+    "P(absdiff<=obs|diff)": 0.21323529411764705
+   },
+   "per1000_upon": {
+    "observed": 0.31434370185474947,
+    "P(absdiff<=obs|same)": 0.29304029304029305,
+    "P(absdiff<=obs|diff)": 0.125
+   },
+   "per1000_which": {
+    "observed": 0.6754330833263662,
+    "P(absdiff<=obs|same)": 0.21978021978021978,
+    "P(absdiff<=obs|diff)": 0.11397058823529412
+   },
+   "per1000_that": {
+    "observed": 6.605603062187242,
+    "P(absdiff<=obs|same)": 0.9120879120879121,
+    "P(absdiff<=obs|diff)": 0.7205882352941176
+   },
+   "per1000_such": {
+    "observed": 1.3003882970464944,
+    "P(absdiff<=obs|same)": 0.7875457875457875,
+    "P(absdiff<=obs|diff)": 0.75
+   },
+   "per1000_however": {
+    "observed": 0.9054292914213373,
+    "P(absdiff<=obs|same)": 0.8644688644688645,
+    "P(absdiff<=obs|diff)": 0.7904411764705882
+   },
+   "per1000_therefore": {
+    "observed": 0.4884503648588933,
+    "P(absdiff<=obs|same)": 0.8058608058608059,
+    "P(absdiff<=obs|diff)": 0.7536764705882353
+   },
+   "per1000_thus": {
+    "observed": 1.2289168587500447,
+    "P(absdiff<=obs|same)": 0.9633699633699634,
+    "P(absdiff<=obs|diff)": 0.9264705882352942
+   },
+   "per1000_doubtless": {
+    "observed": 0.8586836118044692,
+    "P(absdiff<=obs|same)": 1.0,
+    "P(absdiff<=obs|diff)": 0.9926470588235294
+   },
+   "per1000_perhaps": {
+    "observed": 0.015581893205622865,
+    "P(absdiff<=obs|same)": 0.25274725274725274,
+    "P(absdiff<=obs|diff)": 0.20588235294117646
+   },
+   "per1000_whilst": {
+    "observed": 0.0,
+    "P(absdiff<=obs|same)": 0.8827838827838828,
+    "P(absdiff<=obs|diff)": 0.8382352941176471
+   },
+   "per1000_while": {
+    "observed": 0.7404664938911514,
+    "P(absdiff<=obs|same)": 0.6410256410256411,
+    "P(absdiff<=obs|diff)": 0.5882352941176471
+   },
+   "per1000_among": {
+    "observed": 0.3702332469455757,
+    "P(absdiff<=obs|same)": 0.4981684981684982,
+    "P(absdiff<=obs|diff)": 0.3897058823529412
+   },
+   "per1000_amongst": {
+    "observed": 0.25201612903225806,
+    "P(absdiff<=obs|same)": 0.945054945054945,
+    "P(absdiff<=obs|diff)": 0.9117647058823529
+   },
+   "per1000_towards": {
+    "observed": 0.0,
+    "P(absdiff<=obs|same)": 0.5238095238095238,
+    "P(absdiff<=obs|diff)": 0.3860294117647059
+   },
+   "per1000_toward": {
+    "observed": 0.0,
+    "P(absdiff<=obs|same)": 0.4358974358974359,
+    "P(absdiff<=obs|diff)": 0.4117647058823529
+   },
+   "per1000_shall": {
+    "observed": 0.23643423582663525,
+    "P(absdiff<=obs|same)": 0.3443223443223443,
+    "P(absdiff<=obs|diff)": 0.27205882352941174
+   },
+   "per1000_will": {
+    "observed": 7.563189708710035,
+    "P(absdiff<=obs|same)": 0.989010989010989,
+    "P(absdiff<=obs|diff)": 0.9485294117647058
+   },
+   "per1000_would": {
+    "observed": 0.7963560389819779,
+    "P(absdiff<=obs|same)": 0.304029304029304,
+    "P(absdiff<=obs|diff)": 0.33088235294117646
+   },
+   "per1000_should": {
+    "observed": 0.20527044941538986,
+    "P(absdiff<=obs|same)": 0.21245421245421245,
+    "P(absdiff<=obs|diff)": 0.12867647058823528
+   },
+   "per1000_being": {
+    "observed": 1.7173672236089383,
+    "P(absdiff<=obs|same)": 0.9413919413919414,
+    "P(absdiff<=obs|diff)": 0.8823529411764706
+   },
+   "per1000_having": {
+    "observed": 1.2600806451612903,
+    "P(absdiff<=obs|same)": 0.8937728937728938,
+    "P(absdiff<=obs|diff)": 0.9007352941176471
+   },
+   "per1000_very": {
+    "observed": 0.13379901111894044,
+    "P(absdiff<=obs|same)": 0.08424908424908426,
+    "P(absdiff<=obs|diff)": 0.0625
+   },
+   "per1000_only": {
+    "observed": 0.7872121735080198,
+    "P(absdiff<=obs|same)": 0.608058608058608,
+    "P(absdiff<=obs|diff)": 0.5808823529411765
+   },
+   "per1000_all": {
+    "observed": 0.12736098338727597,
+    "P(absdiff<=obs|same)": 0.03296703296703297,
+    "P(absdiff<=obs|diff)": 0.058823529411764705
+   },
+   "per1000_it": {
+    "observed": 3.6335668689016014,
+    "P(absdiff<=obs|same)": 0.6703296703296703,
+    "P(absdiff<=obs|diff)": 0.5514705882352942
+   },
+   "per1000_but": {
+    "observed": 2.598070756350695,
+    "P(absdiff<=obs|same)": 0.7802197802197802,
+    "P(absdiff<=obs|diff)": 0.6397058823529411
+   },
+   "per1000_this": {
+    "observed": 0.1832505284781032,
+    "P(absdiff<=obs|same)": 0.0695970695970696,
+    "P(absdiff<=obs|diff)": 0.04779411764705882
+   },
+   "per1000_there": {
+    "observed": 0.4013970333568213,
+    "P(absdiff<=obs|same)": 0.1794871794871795,
+    "P(absdiff<=obs|diff)": 0.14705882352941177
+   },
+   "per1000_so": {
+    "observed": 0.19612658394143168,
+    "P(absdiff<=obs|same)": 0.08424908424908426,
+    "P(absdiff<=obs|diff)": 0.11397058823529412
+   },
+   "per1000_as": {
+    "observed": 3.226758160060193,
+    "P(absdiff<=obs|same)": 0.6996336996336996,
+    "P(absdiff<=obs|diff)": 0.5845588235294118
+   },
+   "per1000_not": {
+    "observed": 0.3455074882659943,
+    "P(absdiff<=obs|same)": 0.12087912087912088,
+    "P(absdiff<=obs|diff)": 0.0625
+   }
+  }
+ },
+ "params": {
+  "R": 100,
+  "T": 300,
+  "TS": 150,
+  "seed": 20261204,
+  "gi_iter": 100,
+  "gi_feature_frac": 0.5,
+  "gi_impostors_per_iter": 20,
+  "impostor_samples_per_author": 4,
+  "zscore_chunk": 2500,
+  "max_work_tokens": 150000
+ },
+ "feature_sets": {
+  "fw100": [
+   "the",
+   "of",
+   "and",
+   "to",
+   "a",
+   "in",
+   "was",
+   "that",
+   "it",
+   "with",
+   "as",
+   "for",
+   "had",
+   "is",
+   "on",
+   "at",
+   "which",
+   "by",
+   "but",
+   "be",
+   "not",
+   "from",
+   "this",
+   "were",
+   "have",
+   "all",
+   "or",
+   "one",
+   "an",
+   "are",
+   "so",
+   "there",
+   "been",
+   "would",
+   "who",
+   "no",
+   "when",
+   "if",
+   "upon",
+   "up",
+   "will",
+   "some",
+   "out",
+   "more",
+   "its",
+   "could",
+   "into",
+   "now",
+   "about",
+   "than",
+   "these",
+   "has",
+   "very",
+   "what",
+   "then",
+   "any",
+   "other",
+   "after",
+   "before",
+   "over",
+   "do",
+   "such",
+   "only",
+   "like",
+   "where",
+   "should",
+   "down",
+   "did",
+   "here",
+   "through",
+   "most",
+   "much",
+   "every",
+   "may",
+   "can",
+   "never",
+   "own",
+   "many",
+   "those",
+   "while",
+   "without",
+   "must",
+   "under",
+   "being",
+   "might",
+   "how",
+   "even",
+   "yet",
+   "off",
+   "still",
+   "too",
+   "again",
+   "same",
+   "few",
+   "just",
+   "among",
+   "another",
+   "away",
+   "ever",
+   "against"
+  ],
+  "fw50": [
+   "the",
+   "of",
+   "and",
+   "to",
+   "a",
+   "in",
+   "was",
+   "that",
+   "it",
+   "with",
+   "as",
+   "for",
+   "had",
+   "is",
+   "on",
+   "at",
+   "which",
+   "by",
+   "but",
+   "be",
+   "not",
+   "from",
+   "this",
+   "were",
+   "have",
+   "all",
+   "or",
+   "one",
+   "an",
+   "are",
+   "so",
+   "there",
+   "been",
+   "would",
+   "who",
+   "no",
+   "when",
+   "if",
+   "upon",
+   "up",
+   "will",
+   "some",
+   "out",
+   "more",
+   "its",
+   "could",
+   "into",
+   "now",
+   "about",
+   "than"
+  ],
+  "fw150": [
+   "the",
+   "of",
+   "and",
+   "to",
+   "a",
+   "in",
+   "was",
+   "that",
+   "it",
+   "with",
+   "as",
+   "for",
+   "had",
+   "is",
+   "on",
+   "at",
+   "which",
+   "by",
+   "but",
+   "be",
+   "not",
+   "from",
+   "this",
+   "were",
+   "have",
+   "all",
+   "or",
+   "one",
+   "an",
+   "are",
+   "so",
+   "there",
+   "been",
+   "would",
+   "who",
+   "no",
+   "when",
+   "if",
+   "upon",
+   "up",
+   "will",
+   "some",
+   "out",
+   "more",
+   "its",
+   "could",
+   "into",
+   "now",
+   "about",
+   "than",
+   "these",
+   "has",
+   "very",
+   "what",
+   "then",
+   "any",
+   "other",
+   "after",
+   "before",
+   "over",
+   "do",
+   "such",
+   "only",
+   "like",
+   "where",
+   "should",
+   "down",
+   "did",
+   "here",
+   "through",
+   "most",
+   "much",
+   "every",
+   "may",
+   "can",
+   "never",
+   "own",
+   "many",
+   "those",
+   "while",
+   "without",
+   "must",
+   "under",
+   "being",
+   "might",
+   "how",
+   "even",
+   "yet",
+   "off",
+   "still",
+   "too",
+   "again",
+   "same",
+   "few",
+   "just",
+   "among",
+   "another",
+   "away",
+   "ever",
+   "against",
+   "between",
+   "soon",
+   "once",
+   "am",
+   "until",
+   "though",
+   "having",
+   "shall",
+   "far",
+   "however",
+   "each",
+   "near",
+   "along",
+   "always",
+   "enough",
+   "also",
+   "almost",
+   "during",
+   "around",
+   "whom",
+   "whose",
+   "both",
+   "several",
+   "thus",
+   "within",
+   "above",
+   "perhaps",
+   "since",
+   "often",
+   "nor",
+   "less",
+   "because",
+   "why",
+   "indeed",
+   "quite",
+   "already",
+   "least",
+   "behind",
+   "rather",
+   "till",
+   "therefore",
+   "sometimes",
+   "whether",
+   "does",
+   "toward",
+   "either",
+   "except",
+   "itself",
+   "across",
+   "towards"
+  ],
+  "fw100+pron": [
+   "the",
+   "of",
+   "and",
+   "to",
+   "a",
+   "in",
+   "was",
+   "i",
+   "that",
+   "it",
+   "he",
+   "with",
+   "his",
+   "as",
+   "for",
+   "had",
+   "is",
+   "on",
+   "at",
+   "which",
+   "by",
+   "but",
+   "be",
+   "not",
+   "they",
+   "from",
+   "this",
+   "we",
+   "were",
+   "have",
+   "their",
+   "you",
+   "her",
+   "all",
+   "my",
+   "or",
+   "one",
+   "him",
+   "an",
+   "are",
+   "them",
+   "so",
+   "there",
+   "me",
+   "been",
+   "would",
+   "who",
+   "she",
+   "our",
+   "no",
+   "when",
+   "if",
+   "upon",
+   "up",
+   "will",
+   "some",
+   "out",
+   "more",
+   "its",
+   "could",
+   "into",
+   "now",
+   "about",
+   "than",
+   "these",
+   "has",
+   "very",
+   "what",
+   "us",
+   "then",
+   "any",
+   "other",
+   "after",
+   "before",
+   "over",
+   "do",
+   "such",
+   "only",
+   "like",
+   "your",
+   "where",
+   "should",
+   "down",
+   "did",
+   "here",
+   "through",
+   "most",
+   "much",
+   "every",
+   "may",
+   "can",
+   "never",
+   "own",
+   "many",
+   "those",
+   "while",
+   "without",
+   "must",
+   "under",
+   "being"
+  ],
+  "mfw100": [
+   "the",
+   "of",
+   "and",
+   "to",
+   "a",
+   "in",
+   "was",
+   "i",
+   "that",
+   "it",
+   "he",
+   "with",
+   "his",
+   "as",
+   "for",
+   "had",
+   "is",
+   "on",
+   "at",
+   "which",
+   "by",
+   "but",
+   "be",
+   "not",
+   "they",
+   "from",
+   "this",
+   "we",
+   "were",
+   "have",
+   "their",
+   "you",
+   "her",
+   "all",
+   "my",
+   "or",
+   "one",
+   "him",
+   "an",
+   "are",
+   "them",
+   "so",
+   "there",
+   "me",
+   "been",
+   "would",
+   "who",
+   "she",
+   "our",
+   "no",
+   "when",
+   "if",
+   "upon",
+   "up",
+   "will",
+   "some",
+   "out",
+   "more",
+   "its",
+   "could",
+   "into",
+   "said",
+   "time",
+   "now",
+   "about",
+   "than",
+   "these",
+   "has",
+   "very",
+   "what",
+   "man",
+   "us",
+   "then",
+   "men",
+   "two",
+   "any",
+   "little",
+   "other",
+   "made",
+   "after",
+   "before",
+   "over",
+   "general",
+   "do",
+   "such",
+   "only",
+   "great",
+   "day",
+   "like",
+   "your",
+   "where",
+   "old",
+   "well",
+   "should",
+   "good",
+   "down",
+   "did",
+   "here",
+   "through",
+   "most"
+  ],
+  "char4_top20": [
+   "****",
+   "*** ",
+   " ***",
+   "** *",
+   "* **",
+   "e **",
+   " the",
+   "the ",
+   "he *",
+   "** a",
+   "** t",
+   "** o",
+   " of ",
+   "and ",
+   " and",
+   "* th",
+   "* of",
+   "** w",
+   "* an",
+   "d **"
+  ]
+ },
+ "markers": {
+  "shared": [
+   [
+    "this",
+    1.7560053459494007,
+    1.6806825565171202,
+    0.3412654797556004
+   ],
+   [
+    "such",
+    2.8568433381909686,
+    1.5367778093598479,
+    2.2638098064867247
+   ],
+   [
+    "may",
+    1.4336307945985485,
+    2.0674773459819282,
+    -0.9659496621582669
+   ],
+   [
+    "to",
+    1.8319035263143473,
+    1.4168114995002932,
+    -0.18231203107493793
+   ],
+   [
+    "all",
+    1.2209433451798923,
+    1.150788142240321,
+    1.1604732535687023
+   ],
+   [
+    "on",
+    -1.141699345206214,
+    -1.626038040750932,
+    -2.1311991232581855
+   ],
+   [
+    "yet",
+    -1.0604983254110216,
+    -1.0604983254110216,
+    -1.0604983254110216
+   ],
+   [
+    "down",
+    -1.0459374890275657,
+    -1.0459374890275657,
+    -1.0459374890275657
+   ],
+   [
+    "will",
+    4.39379821389953,
+    1.0073523472365817,
+    1.1716280590980896
+   ],
+   [
+    "off",
+    -0.9886879959362027,
+    -0.9886879959362027,
+    -0.9886879959362027
+   ],
+   [
+    "a",
+    -1.0096258309012967,
+    -0.9526567922673819,
+    -1.3979664243502334
+   ],
+   [
+    "then",
+    -1.0131905739559859,
+    -0.8951305050293824,
+    -1.3398728288379682
+   ],
+   [
+    "very",
+    -0.9934367441492109,
+    -0.8890235147975024,
+    -1.2823570328992664
+   ],
+   [
+    "up",
+    -1.3631282234600184,
+    -0.8741953034329225,
+    -1.3631282234600184
+   ],
+   [
+    "about",
+    -0.9753237088201777,
+    -0.8700135193215047,
+    1.47889317976137
+   ]
+  ],
+  "divergent": [
+   [
+    "some",
+    3.9327247543260277,
+    -0.03439366910614279,
+    3.2070422972852044
+   ],
+   [
+    "will",
+    4.39379821389953,
+    1.0073523472365817,
+    1.1716280590980896
+   ],
+   [
+    "be",
+    3.675418654637041,
+    0.8016787448201376,
+    0.5302336846202614
+   ],
+   [
+    "no",
+    -1.0031981807253214,
+    1.5817846304691818,
+    -0.14926016028742176
+   ],
+   [
+    "could",
+    -1.128105278727345,
+    1.071201965535774,
+    -0.5282802682407769
+   ],
+   [
+    "being",
+    1.7015248000533485,
+    -0.43633547161685554,
+    0.38371831612805224
+   ],
+   [
+    "one",
+    2.2113767954611787,
+    0.1399205613062453,
+    -0.02689098473986725
+   ],
+   [
+    "under",
+    1.1025878286660002,
+    -0.7110914519443751,
+    -0.9969160471324621
+   ],
+   [
+    "now",
+    -0.13974173743518623,
+    1.6295336430333145,
+    -1.4195675891714021
+   ],
+   [
+    "those",
+    -1.0688572206905087,
+    0.6451479727868588,
+    -1.0688572206905087
+   ]
+  ],
+  "corr_z_letters_narrator": 0.4442942331443983,
+  "corr_z_letters_morriss": 0.22854392088692752,
+  "corr_z_morriss_narrator": 0.3352790707884753
+ },
+ "interpretation": {
+  "beale_all~narrator": {
+   "fw100": {
+    "observed_gi": 0.84315,
+    "observed_d_cos": 0.5493806299896635,
+    "P(GI>=obs|same_xwork)": 0.043333333333333335,
+    "P(dcos<=obs|same_xwork)": 0.07,
+    "P(rank1|same_xwork)": 0.2,
+    "n|same_xwork": 300,
+    "P(GI>=obs|same_work)": 0.24666666666666667,
+    "P(dcos<=obs|same_work)": 0.31,
+    "P(rank1|same_work)": 0.5833333333333334,
+    "n|same_work": 300,
+    "P(GI>=obs|same_xgenre)": 0.0033333333333333335,
+    "P(dcos<=obs|same_xgenre)": 0.01,
+    "P(rank1|same_xgenre)": 0.07,
+    "n|same_xgenre": 300,
+    "P(GI>=obs|diff)": 0.0,
+    "P(dcos<=obs|diff)": 0.0033333333333333335,
+    "P(rank1|diff)": 0.006666666666666667,
+    "n|diff": 300,
+    "P(GI>=obs|diff_xgenre)": 0.0033333333333333335,
+    "P(dcos<=obs|diff_xgenre)": 0.0033333333333333335,
+    "P(rank1|diff_xgenre)": 0.023333333333333334,
+    "n|diff_xgenre": 300,
+    "P(GI>=obs|diff_west)": 0.0,
+    "P(dcos<=obs|diff_west)": 0.0033333333333333335,
+    "P(rank1|diff_west)": 0.05,
+    "n|diff_west": 300,
+    "P(GI>=obs|diff_framed)": 0.004,
+    "P(dcos<=obs|diff_framed)": 0.004,
+    "P(rank1|diff_framed)": 0.044,
+    "n|diff_framed": 500,
+    "LR_GI_same_xwork_vs_diff": 38.104878743457526,
+    "LR_GI_same_work_vs_diff": 147.74000325699498,
+    "LR_GI_same_xwork_vs_diff_framed": 6.912200830949155,
+    "LR_GI_same_work_vs_diff_framed": 26.799942866968696
+   },
+   "char4": {
+    "observed_gi": 0.9997,
+    "observed_d_cos": 0.5634183661505012,
+    "P(GI>=obs|same_xwork)": 0.04,
+    "P(dcos<=obs|same_xwork)": 0.02,
+    "P(rank1|same_xwork)": 0.23666666666666666,
+    "n|same_xwork": 300,
+    "P(GI>=obs|same_work)": 0.18666666666666668,
+    "P(dcos<=obs|same_work)": 0.16333333333333333,
+    "P(rank1|same_work)": 0.6466666666666666,
+    "n|same_work": 300,
+    "P(GI>=obs|same_xgenre)": 0.006666666666666667,
+    "P(dcos<=obs|same_xgenre)": 0.0033333333333333335,
+    "P(rank1|same_xgenre)": 0.08,
+    "n|same_xgenre": 300,
+    "P(GI>=obs|diff)": 0.0,
+    "P(dcos<=obs|diff)": 0.0,
+    "P(rank1|diff)": 0.013333333333333334,
+    "n|diff": 300,
+    "P(GI>=obs|diff_xgenre)": 0.0,
+    "P(dcos<=obs|diff_xgenre)": 0.0,
+    "P(rank1|diff_xgenre)": 0.013333333333333334,
+    "n|diff_xgenre": 300,
+    "P(GI>=obs|diff_west)": 0.0,
+    "P(dcos<=obs|diff_west)": 0.0,
+    "P(rank1|diff_west)": 0.043333333333333335,
+    "n|diff_west": 300,
+    "P(GI>=obs|diff_framed)": 0.004,
+    "P(dcos<=obs|diff_framed)": 0.0,
+    "P(rank1|diff_framed)": 0.142,
+    "n|diff_framed": 500,
+    "LR_GI_same_xwork_vs_diff": 51.394428115956565,
+    "LR_GI_same_work_vs_diff": 194.44490095690176,
+    "LR_GI_same_xwork_vs_diff_framed": 2.6369008492746673,
+    "LR_GI_same_work_vs_diff_framed": 9.976410736851717
+   }
+  },
+  "morriss~narrator": {
+   "fw100": {
+    "observed_gi": 0.6261,
+    "observed_d_cos": 0.6609897457059499,
+    "P(GI>=obs|same_xwork)": 0.03666666666666667,
+    "P(dcos<=obs|same_xwork)": 0.07333333333333333,
+    "P(rank1|same_xwork)": 0.08666666666666667,
+    "n|same_xwork": 300,
+    "P(GI>=obs|same_work)": 0.22666666666666666,
+    "P(dcos<=obs|same_work)": 0.29333333333333333,
+    "P(rank1|same_work)": 0.35,
+    "n|same_work": 300,
+    "P(GI>=obs|diff)": 0.0033333333333333335,
+    "P(dcos<=obs|diff)": 0.013333333333333334,
+    "P(rank1|diff)": 0.016666666666666666,
+    "n|diff": 300,
+    "LR_GI_same_xwork_vs_diff": 3.9683769596180007,
+    "LR_GI_same_work_vs_diff": 12.460416369375757
+   },
+   "char4": {
+    "observed_gi": 0.9860000000000001,
+    "observed_d_cos": 0.6896629369836178,
+    "P(GI>=obs|same_xwork)": 0.01,
+    "P(dcos<=obs|same_xwork)": 0.03,
+    "P(rank1|same_xwork)": 0.14333333333333334,
+    "n|same_xwork": 300,
+    "P(GI>=obs|same_work)": 0.13333333333333333,
+    "P(dcos<=obs|same_work)": 0.2,
+    "P(rank1|same_work)": 0.47333333333333333,
+    "n|same_work": 300,
+    "P(GI>=obs|diff)": 0.0,
+    "P(dcos<=obs|diff)": 0.0,
+    "P(rank1|diff)": 0.016666666666666666,
+    "n|diff": 300,
+    "LR_GI_same_xwork_vs_diff": 41.3656838946783,
+    "LR_GI_same_work_vs_diff": 185.39560754856595
+   }
+  },
+  "beale_jan4~narrator": {
+   "fw100": {
+    "observed_gi": 0.7042999999999999,
+    "observed_d_cos": 0.6181686345332873,
+    "P(GI>=obs|same_xwork)": 0.10333333333333333,
+    "P(dcos<=obs|same_xwork)": 0.15,
+    "P(rank1|same_xwork)": 0.22666666666666666,
+    "n|same_xwork": 300,
+    "P(GI>=obs|same_work)": 0.32666666666666666,
+    "P(dcos<=obs|same_work)": 0.39,
+    "P(rank1|same_work)": 0.4666666666666667,
+    "n|same_work": 300,
+    "P(GI>=obs|diff)": 0.0,
+    "P(dcos<=obs|diff)": 0.0033333333333333335,
+    "P(rank1|diff)": 0.016666666666666666,
+    "n|diff": 300,
+    "LR_GI_same_xwork_vs_diff": 13.80066876096022,
+    "LR_GI_same_work_vs_diff": 24.162217080548977
+   },
+   "char4": {
+    "observed_gi": 0.9978999999999999,
+    "observed_d_cos": 0.6095482312239677,
+    "P(GI>=obs|same_xwork)": 0.02,
+    "P(dcos<=obs|same_xwork)": 0.03,
+    "P(rank1|same_xwork)": 0.26666666666666666,
+    "n|same_xwork": 300,
+    "P(GI>=obs|same_work)": 0.16666666666666666,
+    "P(dcos<=obs|same_work)": 0.23,
+    "P(rank1|same_work)": 0.6233333333333333,
+    "n|same_work": 300,
+    "P(GI>=obs|diff)": 0.0,
+    "P(dcos<=obs|diff)": 0.0,
+    "P(rank1|diff)": 0.02,
+    "n|diff": 300,
+    "LR_GI_same_xwork_vs_diff": 85.1728853751788,
+    "LR_GI_same_work_vs_diff": 275.5271125305482
+   }
+  },
+  "beale_all~morriss": {
+   "fw100": {
+    "observed_gi": 0.35620000000000007,
+    "observed_d_cos": 0.7668170042314923,
+    "P(GI>=obs|same_xwork)": 0.16666666666666666,
+    "P(dcos<=obs|same_xwork)": 0.21333333333333335,
+    "P(rank1|same_xwork)": 0.11,
+    "n|same_xwork": 300,
+    "P(GI>=obs|same_work)": 0.36,
+    "P(dcos<=obs|same_work)": 0.44666666666666666,
+    "P(rank1|same_work)": 0.29,
+    "n|same_work": 300,
+    "P(GI>=obs|diff)": 0.03,
+    "P(dcos<=obs|diff)": 0.043333333333333335,
+    "P(rank1|diff)": 0.023333333333333334,
+    "n|diff": 300,
+    "LR_GI_same_xwork_vs_diff": 3.1553600844803324,
+    "LR_GI_same_work_vs_diff": 5.171019919771918
+   },
+   "char4": {
+    "observed_gi": 0.97595,
+    "observed_d_cos": 0.7163145561899412,
+    "P(GI>=obs|same_xwork)": 0.013333333333333334,
+    "P(dcos<=obs|same_xwork)": 0.02666666666666667,
+    "P(rank1|same_xwork)": 0.18666666666666668,
+    "n|same_xwork": 300,
+    "P(GI>=obs|same_work)": 0.09666666666666666,
+    "P(dcos<=obs|same_work)": 0.17,
+    "P(rank1|same_work)": 0.41333333333333333,
+    "n|same_work": 300,
+    "P(GI>=obs|diff)": 0.0,
+    "P(dcos<=obs|diff)": 0.0,
+    "P(rank1|diff)": 0.016666666666666666,
+    "n|diff": 300,
+    "LR_GI_same_xwork_vs_diff": 43.808153022143074,
+    "LR_GI_same_work_vs_diff": 149.5173145373572
+   }
+  }
+ },
+ "size_curve": [
+  {
+   "nq": 600,
+   "nk": 3968,
+   "same": {
+    "n": 150,
+    "p_rank1_cos": 0.12,
+    "p_rank1_burrows": 0.12666666666666668,
+    "p_rank_le3_cos": 0.22666666666666666,
+    "median_rank_cos": 12.0,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.6455517435538087,
+     0.7993664517486114,
+     0.9062199018061597,
+     1.013661744053222,
+     1.1103469939472985
+    ],
+    "gi_mean": 0.1466,
+    "gi_quantiles": [
+     0.0,
+     0.005,
+     0.05,
+     0.22999999999999998,
+     0.5709999999999997
+    ],
+    "p_gi_ge_0.5": 0.08666666666666667,
+    "p_gi_ge_0.8": 0.02,
+    "p_gi_ge_0.95": 0.0
+   },
+   "diff": {
+    "n": 150,
+    "p_rank1_cos": 0.02666666666666667,
+    "p_rank1_burrows": 0.02666666666666667,
+    "p_rank_le3_cos": 0.05333333333333334,
+    "median_rank_cos": 28.0,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.7718986913970333,
+     0.9243933832338775,
+     1.0125748739620357,
+     1.089635031577716,
+     1.202981483916734
+    ],
+    "gi_mean": 0.0486,
+    "gi_quantiles": [
+     0.0,
+     0.0,
+     0.005,
+     0.04,
+     0.2919999999999993
+    ],
+    "p_gi_ge_0.5": 0.006666666666666667,
+    "p_gi_ge_0.8": 0.0,
+    "p_gi_ge_0.95": 0.0
+   },
+   "roc": {
+    "auc": 0.6827333333333333,
+    "eer_threshold": 0.025,
+    "eer_fnr": 0.36,
+    "eer_fpr": 0.3466666666666667,
+    "at_0.5": {
+     "fnr": 0.9133333333333333,
+     "fpr": 0.006666666666666667
+    }
+   }
+  },
+  {
+   "nq": 1300,
+   "nk": 3968,
+   "same": {
+    "n": 150,
+    "p_rank1_cos": 0.12666666666666668,
+    "p_rank1_burrows": 0.13333333333333333,
+    "p_rank_le3_cos": 0.25333333333333335,
+    "median_rank_cos": 10.0,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.6130711165625535,
+     0.7602020086784765,
+     0.8551134301956973,
+     0.9584193364983747,
+     1.1282930282587418
+    ],
+    "gi_mean": 0.17256666666666665,
+    "gi_quantiles": [
+     0.0,
+     0.015,
+     0.0775,
+     0.2475,
+     0.6309999999999996
+    ],
+    "p_gi_ge_0.5": 0.1,
+    "p_gi_ge_0.8": 0.02,
+    "p_gi_ge_0.95": 0.0
+   },
+   "diff": {
+    "n": 150,
+    "p_rank1_cos": 0.013333333333333334,
+    "p_rank1_burrows": 0.0,
+    "p_rank_le3_cos": 0.04666666666666667,
+    "median_rank_cos": 27.0,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.7581539431019009,
+     0.9164294865859269,
+     1.0143000816381793,
+     1.1109114991306932,
+     1.2490976547288921
+    ],
+    "gi_mean": 0.04220000000000001,
+    "gi_quantiles": [
+     0.0,
+     0.0,
+     0.005,
+     0.04,
+     0.265
+    ],
+    "p_gi_ge_0.5": 0.006666666666666667,
+    "p_gi_ge_0.8": 0.0,
+    "p_gi_ge_0.95": 0.0
+   },
+   "roc": {
+    "auc": 0.7463777777777778,
+    "eer_threshold": 0.03,
+    "eer_fnr": 0.3333333333333333,
+    "eer_fpr": 0.31333333333333335,
+    "at_0.5": {
+     "fnr": 0.9,
+     "fpr": 0.006666666666666667
+    }
+   }
+  },
+  {
+   "nq": 2600,
+   "nk": 3968,
+   "same": {
+    "n": 150,
+    "p_rank1_cos": 0.22666666666666666,
+    "p_rank1_burrows": 0.20666666666666667,
+    "p_rank_le3_cos": 0.36,
+    "median_rank_cos": 7.0,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.5198148397525438,
+     0.68556689323019,
+     0.8070787519836706,
+     0.9315259075138163,
+     1.0677730619357237
+    ],
+    "gi_mean": 0.2519,
+    "gi_quantiles": [
+     0.0,
+     0.0225,
+     0.14500000000000002,
+     0.395,
+     0.8204999999999998
+    ],
+    "p_gi_ge_0.5": 0.21333333333333335,
+    "p_gi_ge_0.8": 0.07333333333333333,
+    "p_gi_ge_0.95": 0.006666666666666667
+   },
+   "diff": {
+    "n": 150,
+    "p_rank1_cos": 0.02,
+    "p_rank1_burrows": 0.013333333333333334,
+    "p_rank_le3_cos": 0.08,
+    "median_rank_cos": 26.0,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.6823785724220741,
+     0.879868153360331,
+     1.0116515004706157,
+     1.1151511178629114,
+     1.2435803740444706
+    ],
+    "gi_mean": 0.058133333333333335,
+    "gi_quantiles": [
+     0.0,
+     0.0,
+     0.005,
+     0.04875,
+     0.3519999999999993
+    ],
+    "p_gi_ge_0.5": 0.02666666666666667,
+    "p_gi_ge_0.8": 0.0,
+    "p_gi_ge_0.95": 0.0
+   },
+   "roc": {
+    "auc": 0.7769333333333333,
+    "eer_threshold": 0.04,
+    "eer_fnr": 0.29333333333333333,
+    "eer_fpr": 0.2866666666666667,
+    "at_0.5": {
+     "fnr": 0.7866666666666666,
+     "fpr": 0.02666666666666667
+    }
+   }
+  },
+  {
+   "nq": 5000,
+   "nk": 3968,
+   "same": {
+    "n": 150,
+    "p_rank1_cos": 0.24666666666666667,
+    "p_rank1_burrows": 0.24,
+    "p_rank_le3_cos": 0.3933333333333333,
+    "median_rank_cos": 6.0,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.45408203233865624,
+     0.6350318317659425,
+     0.7860721867528853,
+     0.907262536099825,
+     1.0731680276833826
+    ],
+    "gi_mean": 0.2927333333333333,
+    "gi_quantiles": [
+     0.0,
+     0.03,
+     0.14,
+     0.49375,
+     0.925
+    ],
+    "p_gi_ge_0.5": 0.24666666666666667,
+    "p_gi_ge_0.8": 0.12,
+    "p_gi_ge_0.95": 0.03333333333333333
+   },
+   "diff": {
+    "n": 150,
+    "p_rank1_cos": 0.02,
+    "p_rank1_burrows": 0.0,
+    "p_rank_le3_cos": 0.07333333333333333,
+    "median_rank_cos": 30.5,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.7154537521596886,
+     0.9147296793659999,
+     1.0341561902837233,
+     1.1411504762803362,
+     1.2714144973334864
+    ],
+    "gi_mean": 0.0429,
+    "gi_quantiles": [
+     0.0,
+     0.0,
+     0.0,
+     0.02375,
+     0.24824999999999975
+    ],
+    "p_gi_ge_0.5": 0.006666666666666667,
+    "p_gi_ge_0.8": 0.0,
+    "p_gi_ge_0.95": 0.0
+   },
+   "roc": {
+    "auc": 0.8242444444444444,
+    "eer_threshold": 0.025,
+    "eer_fnr": 0.23333333333333334,
+    "eer_fpr": 0.25333333333333335,
+    "at_0.5": {
+     "fnr": 0.7533333333333333,
+     "fpr": 0.006666666666666667
+    }
+   }
+  },
+  {
+   "nq": 10000,
+   "nk": 3968,
+   "same": {
+    "n": 150,
+    "p_rank1_cos": 0.30666666666666664,
+    "p_rank1_burrows": 0.32666666666666666,
+    "p_rank_le3_cos": 0.46,
+    "median_rank_cos": 4.0,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.4251307677189177,
+     0.5649823557062724,
+     0.7073158411110065,
+     0.8717501136387266,
+     1.0601633347668693
+    ],
+    "gi_mean": 0.3773666666666667,
+    "gi_quantiles": [
+     0.0,
+     0.04625,
+     0.28,
+     0.6975,
+     0.965
+    ],
+    "p_gi_ge_0.5": 0.37333333333333335,
+    "p_gi_ge_0.8": 0.16666666666666666,
+    "p_gi_ge_0.95": 0.08
+   },
+   "diff": {
+    "n": 150,
+    "p_rank1_cos": 0.02,
+    "p_rank1_burrows": 0.013333333333333334,
+    "p_rank_le3_cos": 0.04,
+    "median_rank_cos": 29.0,
+    "n_cand": 53,
+    "d_cos_quantiles": [
+     0.7343434638357584,
+     0.9281142235944259,
+     1.0301410260164485,
+     1.1341398562370395,
+     1.2937659370985564
+    ],
+    "gi_mean": 0.034899999999999994,
+    "gi_quantiles": [
+     0.0,
+     0.0,
+     0.0,
+     0.01375,
+     0.19474999999999923
+    ],
+    "p_gi_ge_0.5": 0.02,
+    "p_gi_ge_0.8": 0.0,
+    "p_gi_ge_0.95": 0.0
+   },
+   "roc": {
+    "auc": 0.8813555555555556,
+    "eer_threshold": 0.030000000000000002,
+    "eer_fnr": 0.19333333333333333,
+    "eer_fpr": 0.18,
+    "at_0.5": {
+     "fnr": 0.6266666666666667,
+     "fpr": 0.02
+    }
+   }
+  }
+ ],
+ "anachronisms": {
+  "stampede/stampeding": {
+   "in_pamphlet": [
+    {
+     "segment": "beale_jan4",
+     "context": "llowed their trail for two weeks or more, securing many and stampeding the rest.\n\nOne day, while fol"
+    }
+   ],
+   "dated_hits": [
+    {
+     "source": "gregg",
+     "pg_id": 44205,
+     "year": "1844",
+     "n": 2,
+     "example": "ce; making the journey on foot, as their horses had taken a stampede and escaped. The remaining eight, soon "
+    },
+    {
+     "source": "thoreau",
+     "pg_id": 205,
+     "year": "1854",
+     "n": 1,
+     "example": "ir badge of office. But their dogs, where are they? It is a stampede to them; they are quite thrown out; the"
+    },
+    {
+     "source": "holmes",
+     "pg_id": 751,
+     "year": "1858",
+     "n": 1,
+     "example": "ach other and everything in their way, and end in a general stampede for underground retreats from the regio"
+    },
+    {
+     "source": "peters",
+     "pg_id": 16274,
+     "year": "1858",
+     "n": 3,
+     "example": "t to graze, they would have lost them all in this attempted stampede.  This day the party travelled fifty mi"
+    },
+    {
+     "source": "marcy",
+     "pg_id": 23066,
+     "year": "1859",
+     "n": 19,
+     "example": "to resist depredations of the Indians, and to prevent their stampeding and driving off animals; and much more "
+    },
+    {
+     "source": "jbjones",
+     "pg_id": 31087,
+     "year": "1861-66",
+     "n": 4,
+     "example": "my old friend, Gen. Rains, sent to Mississippi, stopped and stampeded Grant's army, after Johnston retreated "
+    },
+    {
+     "source": "harte",
+     "pg_id": 1312,
+     "year": "1868-90s",
+     "n": 1,
+     "example": "; \u201cand it's kinder nat'ril thet she'd get away someday, and stampede that theer colt: but thet she should sh"
+    },
+    {
+     "source": "twain",
+     "pg_id": 3176,
+     "year": "1869",
+     "n": 2,
+     "example": "e started.  It was not a trot, a gallop, or a canter, but a stampede, and made up of all possible or conceiv"
+    },
+    {
+     "source": "jecooke",
+     "pg_id": 10692,
+     "year": "1871",
+     "n": 1,
+     "example": " jumbled and tumbled together in one inextricable mass--the stampede universal, the disgrace general.\"  Afte"
+    },
+    {
+     "source": "deforest",
+     "pg_id": 12335,
+     "year": "1871",
+     "n": 6,
+     "example": "hes must live. And if they should yell at a train or so and stampede the loose mules, he had no objection. B"
+    },
+    {
+     "source": "twain",
+     "pg_id": 3177,
+     "year": "1872",
+     "n": 3,
+     "example": "d saloons and commenced firing at the lamps, causing a wild stampede.  A leading member of the committee met"
+    },
+    {
+     "source": "sherman",
+     "pg_id": 4361,
+     "year": "1875",
+     "n": 5,
+     "example": ", some of whom were wounded.  Of course there was a general stampede.  Charles Ewing threw Willie on the gro"
+    },
+    {
+     "source": "cable",
+     "pg_id": 12280,
+     "year": "1880",
+     "n": 2,
+     "example": " far stood their ground, suddenly rushed from the room like stampeded cattle, and at that moment appeared Pal"
+    },
+    {
+     "source": "mccarthy",
+     "pg_id": 25603,
+     "year": "1882",
+     "n": 2,
+     "example": "his injury. After a short while the enemy appeared, and the stampeded troops came rushing by. Cutshaw's batta"
+    },
+    {
+     "source": "grant",
+     "pg_id": 4367,
+     "year": "1885",
+     "n": 3,
+     "example": "became frightened, and breaking loose from their fastenings stampeded directly towards the enemy. The latter,"
+    },
+    {
+     "source": "mosby",
+     "pg_id": 45436,
+     "year": "1887",
+     "n": 11,
+     "example": "he screech of a night hawk could often arouse and sometimes stampede an outpost or draw the fire of a whole "
+    },
+    {
+     "source": "tnpage",
+     "pg_id": 26725,
+     "year": "1888",
+     "n": 1,
+     "example": "ond the whole party were cutting straight for home, utterly stampeded.  They could readily have found shelter"
+    },
+    {
+     "source": "inman",
+     "pg_id": 7984,
+     "year": "1897",
+     "n": 41,
+     "example": "e. The latter soon learned that it was a very easy thing to stampede a caravan of mules, for, once panic-str"
+    }
+   ],
+   "earliest_local": "1844",
+   "n_local_texts_dated_before": {
+    "1823": 5,
+    "1830": 10,
+    "1840": 55
+   }
+  },
+  "improvised": {
+   "in_pamphlet": [
+    {
+     "segment": "beale_jan4",
+     "context": "ligently at work with such tools and appliances as they had improvised, and quite a little pile had "
+    }
+   ],
+   "dated_hits": [
+    {
+     "source": "poe",
+     "pg_id": 2148,
+     "year": "1830s-40s",
+     "n": 1,
+     "example": "ered ideality threw a sulphureous lustre over all. His long improvised dirges will ring forever in my ears. Am"
+    },
+    {
+     "source": "ingraham",
+     "pg_id": 35133,
+     "year": "1835",
+     "n": 1,
+     "example": " frolic as much as they please; and the cane-song--which is improvised by one of the gang, the rest all joinin"
+    },
+    {
+     "source": "fuller",
+     "pg_id": 11526,
+     "year": "1844",
+     "n": 1,
+     "example": "en a musician, such as Mendelsohn, I felt that I could have improvised a music quite peculiar, from the sound "
+    },
+    {
+     "source": "btaylor",
+     "pg_id": 11535,
+     "year": "1846",
+     "n": 1,
+     "example": " They have now become somewhat boisterous, and appear to be improvising. One young gentleman executes trills wi"
+    },
+    {
+     "source": "fuller",
+     "pg_id": 16327,
+     "year": "1846-50",
+     "n": 2,
+     "example": "n a musician, such as Mendelssohn, I felt that I could have improvised a music quite peculiar, from the sound "
+    },
+    {
+     "source": "stowe",
+     "pg_id": 13945,
+     "year": "1854",
+     "n": 1,
+     "example": "at his feet; whereat he picked it up, and presented it her, improvising these two lines, as if they had been a "
+    },
+    {
+     "source": "douglass",
+     "pg_id": 202,
+     "year": "1855",
+     "n": 1,
+     "example": "m him.  This they would sing, with other words of their own improvising\u2014jargon to others, but full of meaning t"
+    },
+    {
+     "source": "simms",
+     "pg_id": 6012,
+     "year": "1856",
+     "n": 1,
+     "example": "g and sentiment and ambition--a genius, I tell you--who can improvise like Corinne, and, by the way, continua"
+    },
+    {
+     "source": "marcy",
+     "pg_id": 23066,
+     "year": "1859",
+     "n": 1,
+     "example": "n from storms, but with pack trains it becomes necessary to improvise the best substitutes for tents.  A very"
+    },
+    {
+     "source": "chesnut",
+     "pg_id": 60908,
+     "year": "1861-65",
+     "n": 1,
+     "example": "o furniture, except buckets of water and bath-tubs in their improvised chamber. Night and day this landing and"
+    },
+    {
+     "source": "jbjones",
+     "pg_id": 31087,
+     "year": "1861-66",
+     "n": 2,
+     "example": "we have cheering news from Galveston, Texas. Several of our improvised gun-boats attacked the enemy's war vess"
+    },
+    {
+     "source": "harte",
+     "pg_id": 1312,
+     "year": "1868-90s",
+     "n": 1,
+     "example": "t is not quite as romantic as his brother of the Lido might improvise, but my Yankee \u201cGiuseppe\u201d has the advan"
+    },
+    {
+     "source": "twain",
+     "pg_id": 3176,
+     "year": "1869",
+     "n": 1,
+     "example": "ck to his performances.  I said:  \u201cCome, now, George, don't improvise.  It looks too egotistical.  It will pr"
+    },
+    {
+     "source": "harland",
+     "pg_id": 5622,
+     "year": "1870",
+     "n": 1,
+     "example": "ut rustle or incautious mis-step she gained the side of the improvised bed, and leaned over it. The face of th"
+    },
+    {
+     "source": "jecooke",
+     "pg_id": 10692,
+     "year": "1871",
+     "n": 1,
+     "example": "d General Stuart, with his dismounted sharp-shooters behind improvised breastworks, harassed and impeded the F"
+    },
+    {
+     "source": "harland",
+     "pg_id": 36414,
+     "year": "1873",
+     "n": 1,
+     "example": " opening the piano and running over some remembered air, or improvising dreamy, wistful strains, with absent th"
+    },
+    {
+     "source": "geggleston",
+     "pg_id": 51211,
+     "year": "1874",
+     "n": 1,
+     "example": "ed. They kept their spirits up through it all, however, and improvised a new social system in which absolute p"
+    },
+    {
+     "source": "sherman",
+     "pg_id": 4361,
+     "year": "1875",
+     "n": 8,
+     "example": " spread our flies over saplings, or on fence-rails or posts improvised on the spot.  Most of the general offic"
+    },
+    {
+     "source": "mccarthy",
+     "pg_id": 25603,
+     "year": "1882",
+     "n": 3,
+     "example": "ght, when the upper floor was covered with sleeping men, an improvised infantryman who had been relieved from "
+    },
+    {
+     "source": "twain",
+     "pg_id": 245,
+     "year": "1883",
+     "n": 3,
+     "example": "found, and he had the only key. A battering-ram was quickly improvised, and the thunder of its blows upon the "
+    },
+    {
+     "source": "grant",
+     "pg_id": 4367,
+     "year": "1885",
+     "n": 2,
+     "example": "le that the enemy might fit out boats in the Big Black with improvised armament and attempt to destroy these s"
+    },
+    {
+     "source": "jcharris",
+     "pg_id": 31160,
+     "year": "1887",
+     "n": 1,
+     "example": "ly as it was, Little Compton saw two flags floating from an improvised flagstaff on top of the court-house. On"
+    },
+    {
+     "source": "cable",
+     "pg_id": 12577,
+     "year": "1889",
+     "n": 2,
+     "example": "eck of that old flatboat, before an indulgent audience, our improvised instruments waked the sleeping creature"
+    },
+    {
+     "source": "inman",
+     "pg_id": 7984,
+     "year": "1897",
+     "n": 1,
+     "example": " torture. When they had completed their crude surgery, they improvised a litter of poles, and rigged it on a c"
+    }
+   ],
+   "earliest_local": "1830s-40s",
+   "n_local_texts_dated_before": {
+    "1823": 5,
+    "1830": 10,
+    "1840": 55
+   }
+  },
+  "appliances": {
+   "in_pamphlet": [
+    {
+     "segment": "beale_jan4",
+     "context": "tense. Every one was diligently at work with such tools and appliances as they had improvised, and q"
+    }
+   ],
+   "dated_hits": [
+    {
+     "source": "irving",
+     "pg_id": 2048,
+     "year": "1819-20",
+     "n": 1,
+     "example": "w objects. But the sorrows of the poor, who have no outward appliances to soothe--the sorrows of the aged, wit"
+    },
+    {
+     "source": "poe",
+     "pg_id": 2148,
+     "year": "1830s-40s",
+     "n": 2,
+     "example": "lly to grieve, or to think. The prince had provided all the appliances of pleasure. There were buffoons, there"
+    },
+    {
+     "source": "thoreau",
+     "pg_id": 43523,
+     "year": "1830s-62",
+     "n": 1,
+     "example": " farm, and that it is his duty to preserve it by all honest appliances. You might take a lease of it in perpet"
+    },
+    {
+     "source": "lincoln",
+     "pg_id": 14721,
+     "year": "1832-65",
+     "n": 1,
+     "example": " And now I will only say, that when, by all these means and appliances, Judge Douglas shall succeed in bringin"
+    },
+    {
+     "source": "kennedy",
+     "pg_id": 33478,
+     "year": "1835",
+     "n": 1,
+     "example": "their wounds bleeding afresh, or hastily bandaged with such appliances as were at hand. All hurried along amid"
+    },
+    {
+     "source": "willis",
+     "pg_id": 39179,
+     "year": "1835",
+     "n": 2,
+     "example": "et, with the conducteur for a living reference, and all the appliances for comfort, I expect to live very plea"
+    },
+    {
+     "source": "willis",
+     "pg_id": 48264,
+     "year": "1835",
+     "n": 2,
+     "example": "hores of Asia, eating often and sleeping much, are the only appliances to our philosophy. One cannot always be"
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 54451,
+     "year": "1835",
+     "n": 3,
+     "example": "on? By what other term can we characterize the usual school appliances, to the chief of which I beg leave to i"
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 59383,
+     "year": "1835",
+     "n": 1,
+     "example": "at dinner?--no, not for a thousand dinners, \"with all their appliances and means to boot;\"  \"I should do Brutu"
+    },
+    {
+     "source": "irving",
+     "pg_id": 1371,
+     "year": "1836",
+     "n": 1,
+     "example": "he enfeebling refinements of luxury, and the tamperings and appliances of art.  The next morning ushered in th"
+    },
+    {
+     "source": "cooper",
+     "pg_id": 12990,
+     "year": "1836",
+     "n": 5,
+     "example": "hinery of royalty, in her palaces, her parks, and the other appliances of the condition; and she has, moreover"
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 68997,
+     "year": "1836",
+     "n": 2,
+     "example": " which the others hate, as to keep them in almost ceaseless appliance. At such times, neither the members of "
+    },
+    {
+     "source": "cooper",
+     "pg_id": 19983,
+     "year": "1837",
+     "n": 3,
+     "example": "e pronounced excellent. Curiosity induced me to look at the appliances. It was a dark, dirty and crowded room,"
+    },
+    {
+     "source": "EWT XXVII: Flagg II",
+     "pg_id": 42090,
+     "year": "1838",
+     "n": 1,
+     "example": "o little expenditure of sinew and muscle, for stairs are an appliance quite unknown to this primitive buildin"
+    },
+    {
+     "source": "simms",
+     "pg_id": 6059,
+     "year": "1841",
+     "n": 1,
+     "example": "dy to complete the overthrow of the victim, which the other appliances of such a dwelling must already have ac"
+    },
+    {
+     "source": "fremont",
+     "pg_id": 9294,
+     "year": "1845",
+     "n": 1,
+     "example": "e left side of the valley, and who were regarding our usual appliances of civilization with an air of bewilder"
+    },
+    {
+     "source": "parkman",
+     "pg_id": 1015,
+     "year": "1849",
+     "n": 1,
+     "example": "e found him seated at the head of it, surrounded by various appliances of comfort not common on the prairie. H"
+    },
+    {
+     "source": "hawthorne",
+     "pg_id": 33,
+     "year": "1850",
+     "n": 2,
+     "example": "with more than autumnal age, was hardly in keeping with the appliances of worldly enjoyment wherewith he had e"
+    },
+    {
+     "source": "hawthorne",
+     "pg_id": 77,
+     "year": "1851",
+     "n": 1,
+     "example": "ces, and brought the house, moreover, and all its rusty old appliances, into a suitableness for her purposes. "
+    },
+    {
+     "source": "parkman",
+     "pg_id": 39253,
+     "year": "1851",
+     "n": 1,
+     "example": "rom their European neighbors the Iroquois had borrowed many appliances of comfort and subsistence. Horses, swi"
+    },
+    {
+     "source": "thoreau",
+     "pg_id": 205,
+     "year": "1854",
+     "n": 1,
+     "example": " hesitate to lay them aside, without such delay and medical appliances and some such solemnity even as our bod"
+    },
+    {
+     "source": "btaylor",
+     "pg_id": 25371,
+     "year": "1857",
+     "n": 4,
+     "example": "ed room, beds of clean, lavendered linen, and all civilised appliances. In the evening we sat down to a Christ"
+    },
+    {
+     "source": "holmes",
+     "pg_id": 751,
+     "year": "1858",
+     "n": 2,
+     "example": "ing faculty,\u2014such men are too apt to call in the mechanical appliances to help them govern their intellects.  "
+    },
+    {
+     "source": "marcy",
+     "pg_id": 23066,
+     "year": "1859",
+     "n": 1,
+     "example": "he bad effects of the woolen blanket. No horses, after this appliance, were afflicted with sore backs. Such a"
+    },
+    {
+     "source": "holmes",
+     "pg_id": 2696,
+     "year": "1861",
+     "n": 1,
+     "example": "nd backs on its own cool shadow, with gas and water and all appliances to suit all needs? God made the cavern "
+    },
+    {
+     "source": "harland",
+     "pg_id": 48461,
+     "year": "1863",
+     "n": 1,
+     "example": " Mrs. Hunt and a physician were soon on the spot, and every appliance of the healing art that promised relief"
+    },
+    {
+     "source": "alfriend",
+     "pg_id": 43329,
+     "year": "1868",
+     "n": 1,
+     "example": "thy a location as there is in New York, with every remedial appliance in abundance, with no epidemic, and wit"
+    },
+    {
+     "source": "harland",
+     "pg_id": 5622,
+     "year": "1870",
+     "n": 3,
+     "example": "s emissaries were prompt. In less than ten minutes, all the appliances the household could furnish for the res"
+    },
+    {
+     "source": "harland",
+     "pg_id": 36414,
+     "year": "1873",
+     "n": 1,
+     "example": "at in helping him remove it, and Jessie--instructed in such appliances to health and comfort by her watery adv"
+    },
+    {
+     "source": "conway",
+     "pg_id": 40686,
+     "year": "1879",
+     "n": 1,
+     "example": "l, and in such regions we naturally find the most extensive appliances for propitiation. The preponderant numb"
+    },
+    {
+     "source": "jdavis",
+     "pg_id": 19831,
+     "year": "1881",
+     "n": 4,
+     "example": "forest for substitutes, and to add surgical instruments and appliances to the small stock on hand as best they"
+    },
+    {
+     "source": "lanier",
+     "pg_id": 39200,
+     "year": "1881",
+     "n": 1,
+     "example": "a thousand more things all within its little scope, without appliances or external apparatus--such an ego rega"
+    },
+    {
+     "source": "conway",
+     "pg_id": 42571,
+     "year": "1882",
+     "n": 1,
+     "example": "the last touches of his chisel--as, without the intervening appliances of modern sculpture, he carved his idea"
+    },
+    {
+     "source": "cable",
+     "pg_id": 12577,
+     "year": "1889",
+     "n": 1,
+     "example": "es was ingeniously expanded. By learned citation and adroit appliance of the old Spanish laws concerning slav"
+    },
+    {
+     "source": "inman",
+     "pg_id": 7984,
+     "year": "1897",
+     "n": 1,
+     "example": ".  In the camp, if he was a very successful hunter, all the appliances for preparing the skins for market were"
+    }
+   ],
+   "earliest_local": "1819-20",
+   "n_local_texts_dated_before": {
+    "1823": 5,
+    "1830": 10,
+    "1840": 55
+   }
+  },
+  "exhilarating": {
+   "in_pamphlet": [
+    {
+     "segment": "beale_jan4",
+     "context": "ther which would enable us to resume our wanderings and our exhilerating pursuits.\n\nEarly in March som"
+    }
+   ],
+   "dated_hits": [
+    {
+     "source": "irving",
+     "pg_id": 2048,
+     "year": "1819-20",
+     "n": 1,
+     "example": "contrast with that refulgence of light and loveliness, that exhilarating accompaniment of bird and song, and fol"
+    },
+    {
+     "source": "EWT XVI: James III",
+     "pg_id": 46280,
+     "year": "1823",
+     "n": 1,
+     "example": "ere we indulged freely in the use of its highly a\u00ebrated and exhilarating waters. In the bottom of both these spr"
+    },
+    {
+     "source": "EWT XVII: James IV",
+     "pg_id": 48481,
+     "year": "1823",
+     "n": 1,
+     "example": "pear to be less captivated with their taste than with their exhilarating effects. The quality of liquor is not a"
+    },
+    {
+     "source": "thoreau",
+     "pg_id": 43523,
+     "year": "1830s-62",
+     "n": 3,
+     "example": "n any American or modern that I know. I have found his poem exhilarating, encouraging. As for its sensuality,--a"
+    },
+    {
+     "source": "pattie",
+     "pg_id": 46110,
+     "year": "1831",
+     "n": 1,
+     "example": "beavers! This success restored our spirits instantaneously. Exhilarating   prospects now opened before us, and w"
+    },
+    {
+     "source": "catlin",
+     "pg_id": 68768,
+     "year": "1832-41",
+     "n": 1,
+     "example": "s and pores, in the next moment, in the most delectable and exhilarating vapours, as it distils through the mat "
+    },
+    {
+     "source": "kennedy",
+     "pg_id": 33478,
+     "year": "1835",
+     "n": 1,
+     "example": "ds the evening of a day that had been distinguished for the exhilarating freshness of the atmosphere, such as is"
+    },
+    {
+     "source": "willis",
+     "pg_id": 39179,
+     "year": "1835",
+     "n": 2,
+     "example": "n the midst of a lovely landscape, with an air of bland and exhilarating softness, and everything that could del"
+    },
+    {
+     "source": "willis",
+     "pg_id": 48264,
+     "year": "1835",
+     "n": 2,
+     "example": " the boats and reached the ship as the band struck up their exhilarating music for the evening on the quarter-de"
+    },
+    {
+     "source": "ingraham",
+     "pg_id": 35133,
+     "year": "1835",
+     "n": 2,
+     "example": " beautiful. The air was mild, and for the city, elastic and exhilarating. The sun shone down warm and cheerfully"
+    },
+    {
+     "source": "ingraham",
+     "pg_id": 35156,
+     "year": "1835",
+     "n": 1,
+     "example": "omenade. The water at the fountain, is exceedingly cool and exhilarating. A dome supported by neat columns, rise"
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 53943,
+     "year": "1835",
+     "n": 1,
+     "example": " present is more selfish than past ages. There is something exhilarating, spirit-stirring in the smiles and prai"
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 57732,
+     "year": "1835",
+     "n": 1,
+     "example": " copperish color.  All these in themselves present a highly exhilarating picture; but added to the fine prospect"
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 57871,
+     "year": "1835",
+     "n": 1,
+     "example": "tages are not perceived for two or three weeks. Such is the exhilarating effect of confidence and hope, that he "
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 58283,
+     "year": "1835",
+     "n": 3,
+     "example": "Virginia; at this season of the year the cloudless sky, the exhilarating luxury of the noontide sun, the dark ye"
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 69867,
+     "year": "1836",
+     "n": 1,
+     "example": "ings of regret, on leaving my native city, gave place to an exhilarating superiority, as, in clearing her port, "
+    },
+    {
+     "source": "cooper",
+     "pg_id": 19983,
+     "year": "1837",
+     "n": 1,
+     "example": "lorious view presented itself. The day was fine, clear, and exhilarating, and the wind was blowing fresh from th"
+    },
+    {
+     "source": "EWT XXVI: Flagg I",
+     "pg_id": 42322,
+     "year": "1838",
+     "n": 2,
+     "example": "ad refreshed the atmosphere, which danced over the plain in exhilarating gales, and rustled among the boughs of "
+    },
+    {
+     "source": "dana",
+     "pg_id": 2055,
+     "year": "1840",
+     "n": 1,
+     "example": "ion to us, who had been so long confined on shipboard, were exhilarating beyond expression, and we felt willing "
+    },
+    {
+     "source": "EWT XXVIII: Farnham",
+     "pg_id": 48046,
+     "year": "1843",
+     "n": 1,
+     "example": "f our vicinity to the great body of the traders produced an exhilarating effect on our spirits; and we drove mer"
+    },
+    {
+     "source": "gregg",
+     "pg_id": 44205,
+     "year": "1844",
+     "n": 1,
+     "example": "l from home, nevertheless the heart within us thrilled with exhilarating sensations; for we were again in our ow"
+    },
+    {
+     "source": "fremont",
+     "pg_id": 9294,
+     "year": "1845",
+     "n": 1,
+     "example": " which now made us feel as if we had all been drinking some exhilarating gas. The depths of this unexplored fore"
+    },
+    {
+     "source": "btaylor",
+     "pg_id": 11535,
+     "year": "1846",
+     "n": 2,
+     "example": "ir we breathed, seven thousand feet above the sea, was like exhilarating gas. We felt no fatigue, but ran and sh"
+    },
+    {
+     "source": "fuller",
+     "pg_id": 16327,
+     "year": "1846-50",
+     "n": 2,
+     "example": "iles; but you feel as if you could walk sixty in that pure, exhilarating air. At Inversnaid we took boat again t"
+    },
+    {
+     "source": "parkman",
+     "pg_id": 1015,
+     "year": "1849",
+     "n": 1,
+     "example": "in the loud surging of the rapids, wonderfully cheering and exhilarating; for although once as familiar as home "
+    },
+    {
+     "source": "hawthorne",
+     "pg_id": 33,
+     "year": "1850",
+     "n": 2,
+     "example": "ering brightness over the trouble of his breast. It was the exhilarating effect\u2014upon a prisoner just escaped fro"
+    },
+    {
+     "source": "hawthorne",
+     "pg_id": 77,
+     "year": "1851",
+     "n": 2,
+     "example": "ts, Hepzibah searched about the house for the means of more exhilarating pastime. At one time, her eyes chanced "
+    },
+    {
+     "source": "thoreau",
+     "pg_id": 205,
+     "year": "1854",
+     "n": 2,
+     "example": "pleasures are but the shadow of the reality. This is always exhilarating and sublime. By closing the eyes and sl"
+    },
+    {
+     "source": "btaylor",
+     "pg_id": 25371,
+     "year": "1857",
+     "n": 4,
+     "example": "ive as the English--or we Americans, for that matter. It is exhilarating to see such people--whose digestion is "
+    },
+    {
+     "source": "marcy",
+     "pg_id": 23066,
+     "year": "1859",
+     "n": 1,
+     "example": "sonous malaria. The night air of the summer months is soft, exhilarating, and delightful. Persons may therefore "
+    },
+    {
+     "source": "jbjones",
+     "pg_id": 31087,
+     "year": "1861-66",
+     "n": 1,
+     "example": " of the West was forced to surrender. This adventure has an exhilarating effect upon our spirits.  Hon. James Ly"
+    },
+    {
+     "source": "twain",
+     "pg_id": 3176,
+     "year": "1869",
+     "n": 2,
+     "example": "as that rare thing, novelty, about it; it was a fresh, new, exhilarating sensation, this donkey riding, and wort"
+    },
+    {
+     "source": "harland",
+     "pg_id": 5622,
+     "year": "1870",
+     "n": 1,
+     "example": "ersonate some condiment--sweet, ardent, or aromatic--in the exhilarating draught! Which shall Mr. Harrison here "
+    },
+    {
+     "source": "twain",
+     "pg_id": 3177,
+     "year": "1872",
+     "n": 2,
+     "example": "sunshine. There was a freshness and breeziness, too, and an exhilarating sense of emancipation from all sorts of"
+    },
+    {
+     "source": "twain",
+     "pg_id": 245,
+     "year": "1883",
+     "n": 1,
+     "example": " there is music in the rush of the water; it is deliciously exhilarating, in summer, to go speeding over the bre"
+    },
+    {
+     "source": "cable",
+     "pg_id": 12577,
+     "year": "1889",
+     "n": 1,
+     "example": "Thursday was a lovely day, and the sight of the broad river exhilarating. The negroes launched and reloaded the "
+    },
+    {
+     "source": "jcharris",
+     "pg_id": 24728,
+     "year": "1896",
+     "n": 1,
+     "example": "d to deliver a sermon. As these \"laughing-gas\" parties were exhilarating to the young people who inhaled the gas"
+    }
+   ],
+   "earliest_local": "1819-20",
+   "n_local_texts_dated_before": {
+    "1823": 5,
+    "1830": 10,
+    "1840": 55
+   }
+  },
+  "advent (of weather etc.)": {
+   "in_pamphlet": [
+    {
+     "segment": "beale_jan4",
+     "context": "xican town we soon became heartily tired. We longed for the advent of weather which would enable"
+    }
+   ],
+   "dated_hits": [
+    {
+     "source": "irving",
+     "pg_id": 2048,
+     "year": "1819-20",
+     "n": 1,
+     "example": "radually increase in fervor and pathos during the season of Advent, until they break forth in full jubilee"
+    },
+    {
+     "source": "poe",
+     "pg_id": 2148,
+     "year": "1830s-40s",
+     "n": 1,
+     "example": "n we passed only upon rare occasions indeed\u2014such as a first advent to school or final departure thence, or"
+    },
+    {
+     "source": "poe",
+     "pg_id": 2150,
+     "year": "1830s-40s",
+     "n": 3,
+     "example": "tzner von Jung.  I remember the buzz of curiosity which his advent excited within the college precincts on"
+    },
+    {
+     "source": "thoreau",
+     "pg_id": 43523,
+     "year": "1830s-62",
+     "n": 1,
+     "example": " dead spruce stumps. Every bush dripped tears of joy at our advent. Fire did its best, and received our th"
+    },
+    {
+     "source": "irving",
+     "pg_id": 1371,
+     "year": "1836",
+     "n": 1,
+     "example": "ation among the aboriginals of this country long before the advent of the white men, if we may judge from "
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 68653,
+     "year": "1836",
+     "n": 1,
+     "example": "rors of such a government, we almost hail with pleasure the advent of the Goth and the Vandal, whose barba"
+    },
+    {
+     "source": "Southern Literary Messenger",
+     "pg_id": 68997,
+     "year": "1836",
+     "n": 1,
+     "example": "n. With enthusiastic admiration, the world hailed in it the advent of a mighty poet.  That which roused en"
+    },
+    {
+     "source": "EWT XXVI: Flagg I",
+     "pg_id": 42322,
+     "year": "1838",
+     "n": 1,
+     "example": "plied to the Mississippi and Ohio flat-boat, which made its advent on the Western waters later than the ba"
+    },
+    {
+     "source": "simms",
+     "pg_id": 6059,
+     "year": "1841",
+     "n": 2,
+     "example": "ogress of civilization his attributes incline to mercy. The advent of Jesus Christ indicated the advance o"
+    },
+    {
+     "source": "gregg",
+     "pg_id": 44205,
+     "year": "1844",
+     "n": 1,
+     "example": " as much devotional enthusiasm as if it had been the second advent of the Messiah. Magnificent preparation"
+    },
+    {
+     "source": "EWT XXX: Palmer",
+     "pg_id": 46906,
+     "year": "1847",
+     "n": 1,
+     "example": "tted with rocking chairs and cooking stoves, he foresaw the advent of the commonplace upon the plains, and"
+    },
+    {
+     "source": "thoreau",
+     "pg_id": 4232,
+     "year": "1849",
+     "n": 1,
+     "example": "t sympathy from man, as if it looked forward to some second advent of which he has no assurance. One wonde"
+    },
+    {
+     "source": "hawthorne",
+     "pg_id": 33,
+     "year": "1850",
+     "n": 1,
+     "example": "tinguished, all untimely, when Roger Chillingworth made his advent to the town. His first entry on the sce"
+    },
+    {
+     "source": "parkman",
+     "pg_id": 39253,
+     "year": "1851",
+     "n": 2,
+     "example": "ity of the Indians to superstitious impressions renders the advent of a prophet among them no very rare oc"
+    },
+    {
+     "source": "thoreau",
+     "pg_id": 205,
+     "year": "1854",
+     "n": 1,
+     "example": "to fresh, becomes a sweet sea, dead sea, or a marsh. At the advent of each individual into this life, may "
+    },
+    {
+     "source": "douglass",
+     "pg_id": 202,
+     "year": "1855",
+     "n": 1,
+     "example": "ing after or vexing me. He probably thought as little of my advent, as he would have thought of the additi"
+    },
+    {
+     "source": "stgtucker",
+     "pg_id": 31866,
+     "year": "1857",
+     "n": 1,
+     "example": "a burlesque;\" replied Bernard, \"and is designed to hail the advent of the Restoration, a theme worthy of t"
+    },
+    {
+     "source": "holmes",
+     "pg_id": 751,
+     "year": "1858",
+     "n": 1,
+     "example": "e grown into the habit of considering like themselves.  The advent of genius is like what florists style t"
+    },
+    {
+     "source": "peters",
+     "pg_id": 16274,
+     "year": "1858",
+     "n": 1,
+     "example": "eir towns, they keep a watch-fire burning, in order, on his advent, to let him know where his children liv"
+    },
+    {
+     "source": "holmes",
+     "pg_id": 2696,
+     "year": "1861",
+     "n": 2,
+     "example": "rked R. V. which he had sent before him, forerunners of his advent: he was not going to wait for a reply o"
+    },
+    {
+     "source": "chesnut",
+     "pg_id": 60908,
+     "year": "1861-65",
+     "n": 1,
+     "example": "and yells worthy of a Comanche! The small nurse welcomed my advent, no doubt, for in two seconds peace was"
+    },
+    {
+     "source": "harland",
+     "pg_id": 48461,
+     "year": "1863",
+     "n": 1,
+     "example": "ration was adopted.  To a man of Lewis' domestic tastes the advent of this child was a source of the livel"
+    },
+    {
+     "source": "alfriend",
+     "pg_id": 43329,
+     "year": "1868",
+     "n": 1,
+     "example": "em of removing all officials, of whatever degree, upon each advent of a new administration. The Confederat"
+    },
+    {
+     "source": "harte",
+     "pg_id": 1312,
+     "year": "1868-90s",
+     "n": 7,
+     "example": "is probably owing to this sudden twist in the road that the advent of a stranger at Smith's Pocket is usua"
+    },
+    {
+     "source": "deforest",
+     "pg_id": 12335,
+     "year": "1871",
+     "n": 1,
+     "example": "worthy leadership, had become demoralized, and, but for the advent of Thurstane, might have been massacred"
+    },
+    {
+     "source": "harland",
+     "pg_id": 36414,
+     "year": "1873",
+     "n": 1,
+     "example": "he heir\"--a fatherly smile overspreading the dry face. \"The advent is expected towards the last of July, M"
+    },
+    {
+     "source": "conway",
+     "pg_id": 40686,
+     "year": "1879",
+     "n": 5,
+     "example": "t assembly of the principal yakkhos, ... the deity of happy advent, approaching that great congregation, ."
+    },
+    {
+     "source": "cable",
+     "pg_id": 12280,
+     "year": "1880",
+     "n": 2,
+     "example": "e other, was still there, making brave against the possible advent of corsairs, with a few old culverines "
+    },
+    {
+     "source": "conway",
+     "pg_id": 42571,
+     "year": "1882",
+     "n": 1,
+     "example": " English taste received a fresh accession of vigor with the advent of the Georges to England. What it was "
+    },
+    {
+     "source": "grant",
+     "pg_id": 4367,
+     "year": "1885",
+     "n": 1,
+     "example": " goods of uniform quality and at uniform price.  Before the advent of the American, the medium of exchange"
+    },
+    {
+     "source": "mosby",
+     "pg_id": 45436,
+     "year": "1887",
+     "n": 1,
+     "example": "burg that evening; all ascribed to a special providence the advent of the Vermont cavalry just in time to "
+    },
+    {
+     "source": "jcharris",
+     "pg_id": 31160,
+     "year": "1887",
+     "n": 1,
+     "example": "g the part of a spy, and that he was merely waiting for the advent of Sherman's army in order to point out"
+    },
+    {
+     "source": "inman",
+     "pg_id": 7984,
+     "year": "1897",
+     "n": 8,
+     "example": "nd forced them on their reservations, about the time of the advent of the railroad, it would present an ap"
+    }
+   ],
+   "earliest_local": "1819-20",
+   "n_local_texts_dated_before": {
+    "1823": 5,
+    "1830": 10,
+    "1840": 55
+   }
+  },
+  "game is worth the candle": {
+   "in_pamphlet": [
+    {
+     "segment": "beale_may9",
+     "context": "is trouble. Be the result what it may, however, the game is worth the candle, and we will play it to the e"
+    }
+   ],
+   "dated_hits": [
+    {
+     "source": "chesnut",
+     "pg_id": 60908,
+     "year": "1861-65",
+     "n": 1,
+     "example": "rsed by all his gods at such extravagance. The play was not worth the candle, or carriage, in this instance. In Conf"
+    }
+   ],
+   "earliest_local": "1861-65",
+   "n_local_texts_dated_before": {
+    "1823": 5,
+    "1830": 10,
+    "1840": 55
+   }
+  }
+ },
+ "runtime_s": 508.7,
+ "generated": "2026-12-10T05:14:15+00:00"
+}

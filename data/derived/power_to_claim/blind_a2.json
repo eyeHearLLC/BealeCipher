@@ -1,0 +1,185 @@
+[
+ {
+  "challenge": "C01",
+  "tier": "T4",
+  "shape": "B3",
+  "slip_rate": 0.06172839506172839,
+  "plaintext": "names",
+  "numbered_on": "period edition ecco K106011.000.p5 (Engl",
+  "flagged": false,
+  "flags_on_true_book": [],
+  "claimed_on_true_book": false
+ },
+ {
+  "challenge": "C02",
+  "tier": "T3",
+  "shape": "B3",
+  "slip_rate": 0.06172839506172839,
+  "plaintext": "names",
+  "numbered_on": "cache copy",
+  "flagged": false,
+  "flags_on_true_book": [],
+  "claimed_on_true_book": false
+ },
+ {
+  "challenge": "C03",
+  "tier": "T1",
+  "shape": "B1_part2",
+  "slip_rate": 0.0,
+  "plaintext": "prose",
+  "numbered_on": "cache copy",
+  "flagged": true,
+  "flags_on_true_book": [
+   {
+    "route": "scan",
+    "stream": "wh",
+    "z": 14.924,
+    "gain": null,
+    "decode_ioc": 0.0661,
+    "tag_ok": true,
+    "a2": [
+     13.02,
+     11.98
+    ],
+    "a2_pass": true
+   },
+   {
+    "route": "refine",
+    "stream": "w",
+    "z": null,
+    "gain": 5.239,
+    "decode_ioc": 0.0632,
+    "tag_ok": true,
+    "a2": [
+     0.36,
+     3.95
+    ],
+    "a2_pass": false
+   }
+  ],
+  "claimed_on_true_book": true
+ },
+ {
+  "challenge": "C04",
+  "tier": "T2",
+  "shape": "B1_part2",
+  "slip_rate": 0.06172839506172839,
+  "plaintext": "prose",
+  "numbered_on": "cache copy",
+  "flagged": false,
+  "flags_on_true_book": [],
+  "claimed_on_true_book": false
+ },
+ {
+  "challenge": "C05",
+  "tier": "T2",
+  "shape": "B3",
+  "slip_rate": 0.06172839506172839,
+  "plaintext": "prose",
+  "numbered_on": "cache copy",
+  "flagged": true,
+  "flags_on_true_book": [
+   {
+    "route": "scan",
+    "stream": "wh",
+    "z": 8.8867,
+    "gain": null,
+    "decode_ioc": 0.0614,
+    "tag_ok": true,
+    "a2": [
+     8.15,
+     9.83
+    ],
+    "a2_pass": true
+   },
+   {
+    "route": "refine",
+    "stream": "wh",
+    "z": null,
+    "gain": 6.32,
+    "decode_ioc": 0.0607,
+    "tag_ok": true,
+    "a2": [
+     15.35,
+     17.04
+    ],
+    "a2_pass": true
+   }
+  ],
+  "claimed_on_true_book": true
+ },
+ {
+  "challenge": "C06",
+  "tier": "T3",
+  "shape": "B3",
+  "slip_rate": 0.06172839506172839,
+  "plaintext": "names",
+  "numbered_on": "cache copy",
+  "flagged": true,
+  "flags_on_true_book": [
+   {
+    "route": "scan",
+    "stream": "wh",
+    "z": 7.1364,
+    "gain": null,
+    "decode_ioc": 0.0654,
+    "tag_ok": true,
+    "a2": [
+     9.14,
+     10.21
+    ],
+    "a2_pass": true
+   }
+  ],
+  "claimed_on_true_book": true
+ },
+ {
+  "challenge": "C07",
+  "tier": "T4",
+  "shape": "B3",
+  "slip_rate": 0.06172839506172839,
+  "plaintext": "names",
+  "numbered_on": "period edition ecco K008158.001.p5 (The ",
+  "flagged": false,
+  "flags_on_true_book": [],
+  "claimed_on_true_book": false
+ },
+ {
+  "challenge": "C08",
+  "tier": "T1",
+  "shape": "B3",
+  "slip_rate": 0.0,
+  "plaintext": "prose",
+  "numbered_on": "cache copy",
+  "flagged": true,
+  "flags_on_true_book": [
+   {
+    "route": "scan",
+    "stream": "w",
+    "z": 11.8273,
+    "gain": null,
+    "decode_ioc": 0.0728,
+    "tag_ok": true,
+    "a2": [
+     16.63,
+     18.22
+    ],
+    "a2_pass": true
+   },
+   {
+    "route": "scan",
+    "stream": "wh",
+    "z": 11.8519,
+    "gain": null,
+    "decode_ioc": 0.0728,
+    "tag_ok": true,
+    "a2": [
+     16.63,
+     18.22
+    ],
+    "a2_pass": true
+   }
+  ],
+  "claimed_on_true_book": true
+ }
+]

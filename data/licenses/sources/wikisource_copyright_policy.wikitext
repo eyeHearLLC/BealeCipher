@@ -1,0 +1,88 @@
+{{policy}}
+{{process header
+ | title    = Copyright policy
+ | section  =
+ | previous = [[WS:PAG|Policies and guidelines]]
+ | next     =
+ | shortcut = [[WS:COPY]]
+ | notes    = Wikisource, ''The Free Library'', is committed to developing a collection of free content works.  This page outlines the policy used to determine whether or not content is compatible with the [[#definition|free content definition]] below.
+
+This is the official policy (which you should read first). You may also be looking for information on:
+* [[Help:Copyright tags|templates used to designate licensing]]
+* [[Help:Public domain|which works are in the public domain]]
+* [[Help:Licensing compatibility|whether a specific license or condition is allowed]]
+}}
+
+Unless otherwise noted, all user contributions to Wikisource are released under the [https://creativecommons.org/licenses/by-sa/4.0/deed.en Creative Commons Attribution-ShareAlike 4.0 International] (CC BY-SA 4.0) and the [http://www.gnu.org/licenses/fdl.html GNU Free Documentation License], unversioned, with no invariant sections, front-cover texts, or back-cover texts.
+
+The copyright laws applicable to Wikisource are primarily those of the United States of America, where the physical Wikimedia servers are located. The United States extends copyright protection to foreign works through international treaties, and virtually all countries have copyrights that last for the author's life plus some number of years.
+
+=={{anchor+|definition|''Free content'' definition}}==
+[[Image:Definition of Free Cultural Works logo notext.svg|thumb|100px|This definition is derived from the ''[http://freedomdefined.org/Definition Definition of Free Cultural Works]''.]]
+
+''Free content'' is content which can be freely viewed, used, distributed, modified, and exploited by anyone, in any form, and for any purpose (including commercial exploitation) without exception and without limitation (except as explicitly allowed below).
+
+Some requirements and restrictions are permissible on Wikisource:
+* '''simple attribution''' of the authors, excluding requirements such as notification of use;
+* '''transmission of freedoms''' (often called ''copyleft'' or ''share alike''), which requires that derivative works remain free. Such works may be included in a copyrighted work, but may not themselves be restricted in the same way as the larger document.
+
+==Fair use==
+''[[w:Fair use|Fair use]]'' (known as ''[[w:Fair dealing|fair dealing]]'' in Commonwealth countries) is the concept that copyrighted work can be legally used without paying licensing fees or receiving permission of the copyright holder. Fair use is '''explicitly prohibited on Wikisource.'''
+
+As described by the [[w:Fair use#3. Amount and substantiality|Amount and substantiality]] clause, reproducing whole works is not fair use. See the legal precedent set in ''[[Harper & Row v. Nation Enterprises |Harper & Row v. Nation Enterprises]]'' (1985); as stated by [[w:Harper & Row v. Nation Enterprises|Wikipedia's article on the subject]], the US Supreme Court "''determined that fair use is not a defense to the appropriation of work by a famous political figure simply because of the public interest in learning of that political figure's account of an historic event.''" Further, "''the use of less than 400 words from President Ford's memoir by a political opinion magazine was interpreted as infringement because those few words represented "the heart of the book" and were, as such, substantial.''"
+
+==Contributors' rights and obligations==
+All works on Wikisource must be in the public domain or released under a license compatible with the [[#definition|free content definition]]. It is the responsibility of the contributor to assert compatibility with Wikisource's license. A template should be used on the source material page to indicate the license that the source material is posted under (see [[Help:Copyright tags]]).
+
+===Translations or recordings of a source work===
+Translations or recordings of a source work are considered ''derivative works'' of that source material. The contributor thereby warrants that the original material '''and''' the derivative work are either in the public domain or released under a license compatible with the [[#definition|free content definition]]. It is the responsibility of the contributor to assert compatibility with Wikisource's license. A template should be used on the source material page to indicate the license that the source material is posted under (see [[Help:Copyright tags]]).
+
+Failure to conform to this policy will result in the deletion of the text. If a contributor deliberately persists in violating this policy, their editing access may be revoked.
+
+===Original works including translations===
+Original works including translations placed on Wikisource are automatically licensed under the CC BY-SA license unless explicitly licensed otherwise. With this license, the copyright holder retains copyright and can later republish and relicense the works in any way they like. However, the work will remain available under CC BY-SA forever.
+
+Miscellaneous original content (such as on user or discussion pages) is also automatically released under CC BY-SA.
+
+===Linking to copyrighted works===
+Linking to copyrighted works is usually not a problem, as long as you have made a reasonable effort to determine that the page in question is not violating ''someone else's'' copyright. If it is, please do ''not'' link to the page. Linking to material that violates copyright is considered ''contributory copyright infringement'' under US law and is prohibited on Wikisource.
+
+==Copyright violations==
+If you find an article that you believe infringes a copyright, you may request that the page be removed from Wikisource by posting at [[Wikisource:Copyright discussions]]. Alternatively, if your own copyrights have been infringed, you may contact the [[wikimedia:Designated agent|Wikimedia Foundation's designated agent]] and request its removal. The page will be immediately blanked with a copyright violation notice until the issue is resolved. You should provide some evidence to support your claim. One possible piece of information you can provide is a URL or other reference to what you believe may be the source of the text.
+
+Contributors who deliberately and repeatedly add copyrighted texts after being notified of this policy may be blocked from editing the project.
+
+==See also==
+* Wikimedia's [[wikimedia:Designated agent|designated agent]] under the ''[[w:Online Copyright Infringement Liability Limitation Act|Online Copyright Infringement Liability Limitation Act]]''
+* [[Help:Public domain]]
+* [[Help:Licensing compatibility]] (whether a specific license or condition is allowed)
+* [[Help:Copyright tags]] (templates used to designate licensing status)
+<!-- * [[/Incompatible licenses|Incompatible licenses]] -->
+
+{{Copyright help navbox}}
+
+[[Category:Copyrights]]
+
+[[ar:ويكي مصدر:حقوق النسخ]]
+[[ca:Viquitexts:Drets d'autor]]
+[[cs:Wikizdroje:Autorské právo]]
+[[da:Wikisource:Ophavsret]]
+[[de:Wikisource:Urheberrecht]]
+[[et:Vikitekstid:Autoriõigused]]
+[[es:Wikisource:Copyrights]]
+[[fa:ویکی‌نبشته:حق تکثیر]]
+[[fr:Wikisource:Respect du copyright]]
+[[gu:વિકિસ્રોત:પ્રકાશનાધિકાર નીતિ]]
+[[hy:Վիքիդարան:Հեղինակային իրավունքների կանոնակարգ]]
+[[hr:Wikizvor:Autorska prava]]
+[[id:Wikisource:Kebijakan hak cipta]]
+[[it:Wikisource:Rispetto del copyright]]
+[[he:ויקיטקסט:זכויות יוצרים]]
+[[ja:Wikisource:著作権]]
+[[pl:Wikiźródła:Prawa autorskie]]
+[[pt:Wikisource:Direitos de autor]]
+[[ru:Викитека:Авторские права]]
+[[sv:Wikisource:Upphovsrätt]]
+[[tr:Vikikaynak:Telif hakları]]
+[[vi:Wikisource:Quy định về bản quyền]]
+[[zh:Wikisource:版权信息]]

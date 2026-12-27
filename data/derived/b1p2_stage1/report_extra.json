@@ -1,0 +1,32 @@
+{
+ "bottom": [
+  "- Item (a), the stage-1 path as a starting profile, is what helps: at 16 peaks it raises natural power from 0.35 to 0.45 (later books, t2: 0.43 to 0.56). Item (b), 64 peaks, does not help on its own (0.35): the larger family raises the threshold by about as much as the extra candidates gain. Both together reach 193/400 = 0.48 (0.43-0.53), the highest of the four, but the pilot chose a16 and the choice stands.",
+  "- The gate is missed by 19 trials (0.45 against 0.50). B1 part 2 stays **too weak to decide** for scanned books."
+ ],
+ "result": [
+  "",
+  "Per configuration, natural controls (400 trials, M8.62's), each at its own threshold (alpha 0.01 / 4 over its K):",
+  "",
+  "| Configuration | Threshold | B1 part 2 all | older (t1) | later (t2) | B1[207:] all |",
+  "|---|---|---|---|---|---|",
+  "| base16 (M8.62: 16 peaks) | 7.9393 | 139/400 = 0.35 (0.30-0.40) | 53/201 = 0.26 (0.21-0.33) | 86/199 = 0.43 (0.36-0.50) | 142/400 = 0.35 (0.31-0.40) |",
+  "| a16 (16 peaks + stage-1 path) | 8.2865 | 181/400 = 0.45 (0.40-0.50) | 69/201 = 0.34 (0.28-0.41) | 112/199 = 0.56 (0.49-0.63) | 185/400 = 0.46 (0.41-0.51) |",
+  "| b64 (64 peaks) | 8.2348 | 138/400 = 0.34 (0.30-0.39) | 55/201 = 0.27 (0.22-0.34) | 83/199 = 0.42 (0.35-0.49) | 140/400 = 0.35 (0.30-0.40) |",
+  "| ab64 (64 peaks + stage-1 path) | 8.2784 | 193/400 = 0.48 (0.43-0.53) | 77/201 = 0.38 (0.32-0.45) | 116/199 = 0.58 (0.51-0.65) | 196/400 = 0.49 (0.44-0.54) |"
+ ],
+ "Deviations": [
+  "- None to the frozen design. The pilot thresholds (500 null units) were less stable than the full ones (1,500 units): ab64's pilot threshold was 9.46 against 8.28 on the full null, which put it behind a16 on the pilot (75 against 103 of 200). On the full null and controls ab64 scores 0.48 and a16 0.45; neither reaches 0.50, so the choice does not change the outcome.",
+  "- base16 here has threshold 7.94, not M8.62's 7.82, because this family counts four configurations (alpha 0.01 / 4). Its candidates and z values are M8.62's exactly (all 1,500 null units and all 400 natural trials checked: difference 0, same z_key in every trial).",
+  "- M8.62's synthetic-noise sweep was not rerun; the brief asked for the natural controls and the null."
+ ],
+ "What would change the verdict": [
+  "- The later books (t2) already pass 0.50 with the stage-1 chain (0.56 for a16, 0.58 for ab64). A pass restricted to sources of that OCR quality, or a cleaner copy of the older books (M8.84), could clear a gate frozen for that subset (a16 t2 interval 0.49-0.63, so not assured). That would be a new pre-registration (a new family), not a re-read of this one.",
+  "- Combining (a) and (b) on a larger pilot is worth 0.03 on these controls, too little to reach 0.50 on all pairs by itself.",
+  "- Even above 0.50 a null on scanned books would be at most evidence against: closure needs 0.80."
+ ],
+ "Not verified": [
+  "- Plaintext is English prose; a list-like plaintext would be weaker (M8.22: 0.54 against 0.85 on clean text).",
+  "- Natural controls need the key's start to be locatable in the OCR copy by a 25-word exact match, which favors clean passages (as in M8.62).",
+  "- The pass would cover the 658 accepted pairs' OCR copies only."
+ ]
+}

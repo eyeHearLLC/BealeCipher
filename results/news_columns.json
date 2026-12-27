@@ -1,0 +1,932 @@
+{
+ "workstream": "M8.53",
+ "ledger_row": "H271",
+ "stage": "A",
+ "written": "2026-12-06 21:01:03",
+ "no_real_cipher_scored": true,
+ "tier_read": "pilot",
+ "split": {
+  "seed": [
+   853,
+   0
+  ],
+  "rule": "numpy default_rng([853, 0]).permutation of the verified pilot ids in sorted order; the first ceil(n/2) are the development half",
+  "development": [
+   "V0203",
+   "V0221",
+   "V0223",
+   "V0224",
+   "V0234",
+   "V0267",
+   "V0360",
+   "V0382",
+   "V0430",
+   "V0436",
+   "V0452",
+   "V0606",
+   "V0608",
+   "V0639",
+   "V0650",
+   "V0692",
+   "V0699",
+   "V0712",
+   "V0719",
+   "V0725",
+   "V0729",
+   "V0731",
+   "V0773",
+   "V0781",
+   "V0861",
+   "V0907",
+   "V0931",
+   "V0979",
+   "V1135",
+   "V1140",
+   "V1144",
+   "V1186",
+   "V1194",
+   "V1195",
+   "V1227",
+   "V1295",
+   "V1322",
+   "V1328",
+   "V1388",
+   "V1408",
+   "V1463",
+   "V1573",
+   "V1627",
+   "V1636",
+   "V1645",
+   "V1646",
+   "V1663",
+   "V1669",
+   "V1692",
+   "V1693",
+   "V1695",
+   "V1699",
+   "V1710",
+   "V1720",
+   "V1769",
+   "V1848",
+   "V1873",
+   "V1897",
+   "V2020",
+   "V2024",
+   "V2115",
+   "V2177",
+   "V2195",
+   "V2201",
+   "V2209",
+   "V2291",
+   "V2331",
+   "V2347"
+  ],
+  "held_out": [
+   "V0207",
+   "V0227",
+   "V0236",
+   "V0247",
+   "V0256",
+   "V0264",
+   "V0265",
+   "V0345",
+   "V0356",
+   "V0410",
+   "V0424",
+   "V0438",
+   "V0464",
+   "V0508",
+   "V0567",
+   "V0605",
+   "V0627",
+   "V0658",
+   "V0661",
+   "V0663",
+   "V0666",
+   "V0667",
+   "V0698",
+   "V0707",
+   "V0709",
+   "V0799",
+   "V0840",
+   "V0888",
+   "V0911",
+   "V0934",
+   "V1096",
+   "V1113",
+   "V1141",
+   "V1143",
+   "V1161",
+   "V1166",
+   "V1207",
+   "V1325",
+   "V1331",
+   "V1365",
+   "V1366",
+   "V1370",
+   "V1559",
+   "V1613",
+   "V1622",
+   "V1654",
+   "V1672",
+   "V1674",
+   "V1682",
+   "V1689",
+   "V1704",
+   "V1764",
+   "V1866",
+   "V2027",
+   "V2068",
+   "V2071",
+   "V2076",
+   "V2087",
+   "V2090",
+   "V2105",
+   "V2114",
+   "V2151",
+   "V2179",
+   "V2187",
+   "V2227",
+   "V2239",
+   "V2332"
+  ]
+ },
+ "reader": {
+  "final": "columns_fix",
+  "frozen_at": "2026-12-06 20:48:22",
+  "sha256_of_reader_code": "e958c6473255c2b1c9e09b7e188ed0a19337975d114797f93c8bd07e3ebfb17f",
+  "held_out_texts_built_before_freeze": [],
+  "constants": {
+   "BIN": 4,
+   "BAND_WORDS_H": 8.0,
+   "RUN_MIN": 8,
+   "ANCHOR_MAX_H": 3.0,
+   "LINK_TOL": [
+    12.0,
+    0.04
+   ],
+   "LINK_SKIP": 10,
+   "CHAIN_MIN_SHARE": 0.3,
+   "CHAIN_MIN_EXTENT": 0.4,
+   "SPACING_RANGE": [
+    0.12,
+    0.28
+   ],
+   "SPACING_TOL": 0.05,
+   "GUTTER_MIN_SPACING": 0.55,
+   "SEARCH": 0.08,
+   "OFF_GRID": 0.12,
+   "BEYOND_MIN": 5,
+   "CUT_MARGIN": 12,
+   "SAME_LINE": 0.5
+  },
+  "pages": {
+   "pages": 545,
+   "gutters_per_page": {
+    "0": 9,
+    "3": 60,
+    "4": 261,
+    "5": 195,
+    "6": 20
+   },
+   "gutters_from_chains": 1613,
+   "gutters_placed_by_best_cut": 706,
+   "words_cut_at_a_gutter": 692,
+   "pages_leaning_more_than_0.02": 9
+  },
+  "line_end_repairs": {
+   "hyphen_read_as_a_mark": 1502,
+   "hyphen_with_marks": 2959,
+   "hyphen_lost": 603
+  }
+ },
+ "order": {
+  "dev": {
+   "archive": {
+    "issues": 68,
+    "stretches": 1234,
+    "reference_words_in_stretches": 18984,
+    "share_in_stretches_ge_150": 0.389,
+    "share_in_stretches_ge_975": 0.0,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 769,
+    "median_longest_stretch_per_issue": 63.0,
+    "issues_with_a_stretch_ge_975": 0,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 19528,
+     "share_in_runs_ge_975": 0.177,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 1233,
+     "median_longest_run_per_issue": 67.5,
+     "issues_with_a_run_ge_975": 2
+    },
+    "aligned_words": 6239,
+    "aligned_words_all_windows": 6991,
+    "event_rate": 0.09809,
+    "wrong_first_letter": 0.06697,
+    "words_read_exactly": 0.5995,
+    "mix": {
+     "split": 0.0319,
+     "merge": 0.03414,
+     "drop": 0.0125,
+     "insert": 0.00545,
+     "drop_run": 0.01138,
+     "insert_run": 0.00272
+    }
+   },
+   "columns": {
+    "issues": 68,
+    "stretches": 1039,
+    "reference_words_in_stretches": 23737,
+    "share_in_stretches_ge_150": 0.597,
+    "share_in_stretches_ge_975": 0.072,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 1702,
+    "median_longest_stretch_per_issue": 69.0,
+    "issues_with_a_stretch_ge_975": 1,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 24496,
+     "share_in_runs_ge_975": 0.266,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 2226,
+     "median_longest_run_per_issue": 84.0,
+     "issues_with_a_run_ge_975": 4
+    },
+    "aligned_words": 12384,
+    "aligned_words_all_windows": 13149,
+    "event_rate": 0.07922,
+    "wrong_first_letter": 0.07307,
+    "words_read_exactly": 0.6718,
+    "mix": {
+     "split": 0.04474,
+     "merge": 0.02834,
+     "drop": 0.00073,
+     "insert": 0.00339,
+     "drop_run": 0.0,
+     "insert_run": 0.00202
+    }
+   },
+   "columns_fix": {
+    "issues": 68,
+    "stretches": 1065,
+    "reference_words_in_stretches": 23877,
+    "share_in_stretches_ge_150": 0.593,
+    "share_in_stretches_ge_975": 0.071,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 1691,
+    "median_longest_stretch_per_issue": 69.0,
+    "issues_with_a_stretch_ge_975": 1,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 24574,
+     "share_in_runs_ge_975": 0.264,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 2226,
+     "median_longest_run_per_issue": 88.0,
+     "issues_with_a_run_ge_975": 4
+    },
+    "aligned_words": 12375,
+    "aligned_words_all_windows": 13138,
+    "event_rate": 0.07459,
+    "wrong_first_letter": 0.07282,
+    "words_read_exactly": 0.6751,
+    "mix": {
+     "split": 0.03984,
+     "merge": 0.02877,
+     "drop": 0.00073,
+     "insert": 0.00347,
+     "drop_run": 0.0,
+     "insert_run": 0.00178
+    }
+   }
+  },
+  "held": {
+   "archive": {
+    "issues": 67,
+    "stretches": 1143,
+    "reference_words_in_stretches": 22767,
+    "share_in_stretches_ge_150": 0.432,
+    "share_in_stretches_ge_975": 0.0,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 691,
+    "median_longest_stretch_per_issue": 65.0,
+    "issues_with_a_stretch_ge_975": 0,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 27499,
+     "share_in_runs_ge_975": 0.036,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 1003,
+     "median_longest_run_per_issue": 89.0,
+     "issues_with_a_run_ge_975": 1
+    },
+    "aligned_words": 8540,
+    "aligned_words_all_windows": 9969,
+    "event_rate": 0.09707,
+    "wrong_first_letter": 0.08524,
+    "words_read_exactly": 0.5896,
+    "mix": {
+     "split": 0.03454,
+     "merge": 0.0329,
+     "drop": 0.00948,
+     "insert": 0.00621,
+     "drop_run": 0.00902,
+     "insert_run": 0.00492
+    }
+   },
+   "columns": {
+    "issues": 67,
+    "stretches": 1022,
+    "reference_words_in_stretches": 27497,
+    "share_in_stretches_ge_150": 0.596,
+    "share_in_stretches_ge_975": 0.087,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 1405,
+    "median_longest_stretch_per_issue": 91.0,
+    "issues_with_a_stretch_ge_975": 2,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 29210,
+     "share_in_runs_ge_975": 0.223,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 2701,
+     "median_longest_run_per_issue": 117.0,
+     "issues_with_a_run_ge_975": 4
+    },
+    "aligned_words": 13531,
+    "aligned_words_all_windows": 15222,
+    "event_rate": 0.0759,
+    "wrong_first_letter": 0.09079,
+    "words_read_exactly": 0.6313,
+    "mix": {
+     "split": 0.04153,
+     "merge": 0.02816,
+     "drop": 0.00103,
+     "insert": 0.00347,
+     "drop_run": 0.00044,
+     "insert_run": 0.00126
+    }
+   },
+   "columns_fix": {
+    "issues": 67,
+    "stretches": 1013,
+    "reference_words_in_stretches": 27799,
+    "share_in_stretches_ge_150": 0.59,
+    "share_in_stretches_ge_975": 0.104,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 1473,
+    "median_longest_stretch_per_issue": 94.0,
+    "issues_with_a_stretch_ge_975": 2,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 29601,
+     "share_in_runs_ge_975": 0.237,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 2701,
+     "median_longest_run_per_issue": 117.0,
+     "issues_with_a_run_ge_975": 4
+    },
+    "aligned_words": 13609,
+    "aligned_words_all_windows": 15001,
+    "event_rate": 0.07282,
+    "wrong_first_letter": 0.09182,
+    "words_read_exactly": 0.63,
+    "mix": {
+     "split": 0.0377,
+     "merge": 0.02873,
+     "drop": 0.00132,
+     "insert": 0.00338,
+     "drop_run": 0.00044,
+     "insert_run": 0.00125
+    }
+   }
+  }
+ },
+ "m844": {
+  "dev": {
+   "half": "dev",
+   "issues": 68,
+   "stretches": 1234,
+   "reference_words_in_stretches": 18984,
+   "share_in_stretches_ge_150": 0.389,
+   "share_in_stretches_ge_975": 0.0,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 769,
+   "median_longest_stretch_per_issue": 63.0,
+   "issues_with_a_stretch_ge_975": 0,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 19528,
+    "share_in_runs_ge_975": 0.177,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 1233,
+    "median_longest_run_per_issue": 67.5,
+    "issues_with_a_run_ge_975": 2
+   },
+   "aligned_words": 6239,
+   "aligned_words_all_windows": 6991,
+   "event_rate": 0.09809,
+   "wrong_first_letter": 0.06697,
+   "words_read_exactly": 0.5995,
+   "mix": {
+    "split": 0.0319,
+    "merge": 0.03414,
+    "drop": 0.0125,
+    "insert": 0.00545,
+    "drop_run": 0.01138,
+    "insert_run": 0.00272
+   },
+   "natural_B3": {
+    "found": 0,
+    "trials": 99,
+    "power": 0.0,
+    "ci95": [
+     0.0,
+     0.037
+    ],
+    "threshold": 6.5195725164551925,
+    "issues_with_a_trial": 8
+   }
+  },
+  "held": {
+   "half": "held",
+   "issues": 67,
+   "stretches": 1143,
+   "reference_words_in_stretches": 22767,
+   "share_in_stretches_ge_150": 0.432,
+   "share_in_stretches_ge_975": 0.0,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 691,
+   "median_longest_stretch_per_issue": 65.0,
+   "issues_with_a_stretch_ge_975": 0,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 27499,
+    "share_in_runs_ge_975": 0.036,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 1003,
+    "median_longest_run_per_issue": 89.0,
+    "issues_with_a_run_ge_975": 1
+   },
+   "aligned_words": 8540,
+   "aligned_words_all_windows": 9969,
+   "event_rate": 0.09707,
+   "wrong_first_letter": 0.08524,
+   "words_read_exactly": 0.5896,
+   "mix": {
+    "split": 0.03454,
+    "merge": 0.0329,
+    "drop": 0.00948,
+    "insert": 0.00621,
+    "drop_run": 0.00902,
+    "insert_run": 0.00492
+   },
+   "natural_B3": {
+    "found": 1,
+    "trials": 78,
+    "power": 0.013,
+    "ci95": [
+     0.002,
+     0.069
+    ],
+    "threshold": 6.5195725164551925,
+    "issues_with_a_trial": 11
+   }
+  },
+  "all_135": {
+   "half": "all",
+   "issues": 135,
+   "stretches": 2377,
+   "reference_words_in_stretches": 41751,
+   "share_in_stretches_ge_150": 0.412,
+   "share_in_stretches_ge_975": 0.0,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 769,
+   "median_longest_stretch_per_issue": 64.0,
+   "issues_with_a_stretch_ge_975": 0,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 47027,
+    "share_in_runs_ge_975": 0.095,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 1233,
+    "median_longest_run_per_issue": 77.0,
+    "issues_with_a_run_ge_975": 3
+   },
+   "aligned_words": 14779,
+   "aligned_words_all_windows": 16960,
+   "event_rate": 0.0975,
+   "wrong_first_letter": 0.07759,
+   "words_read_exactly": 0.5937,
+   "mix": {
+    "split": 0.03343,
+    "merge": 0.03343,
+    "drop": 0.01076,
+    "insert": 0.00589,
+    "drop_run": 0.01001,
+    "insert_run": 0.00399
+   },
+   "natural_B3": {
+    "found": 1,
+    "trials": 177,
+    "power": 0.006,
+    "ci95": [
+     0.001,
+     0.031
+    ],
+    "threshold": 6.5195725164551925,
+    "issues_with_a_trial": 19
+   }
+  }
+ },
+ "eye_check": {
+  "pages": {
+   "dev": [
+    "V0731:1",
+    "V1408:0",
+    "V2024:2"
+   ],
+   "held": [
+    "V0256:3",
+    "V1866:0",
+    "V2114:2"
+   ]
+  },
+  "basis": "drawings of the word boxes (data/derived/news_columns/eye/*.png) and the first and last lines of every column; the page images are not part of the approved download",
+  "notes": {
+   "V0731:1": "development; five columns and a sliver of the facing page at the left. Three gutters come from chains and two from the best-cut rule; all five red lines run down the white between the columns for the whole height, and the sliver is a column of its own (38 words). The line numbers run down each column in turn.",
+   "V1408:0": "development; a front page, four columns under a masthead, with the facing page's edge at the left (327 words, its own column). Two gutters from chains, three placed by best cut (17, 23 and 3 word boxes straddle them, of about 600 words per column); the cuts follow the gutters, and the few masthead words are cut into the columns they stand over.",
+   "V2024:2": "development; four columns on a page that leans (the gutters move about 25 px to the left from top to bottom of the drawing); one gutter from a chain, two by best cut. The lines follow the lean. Near the top a few wide word boxes of the third column reach over the line into the fourth.",
+   "V0256:3": "held out; four columns and a strip at the right edge; all four gutters from chains, in the white for the whole height; reading order column by column.",
+   "V1866:0": "held out; a front page, and a failure. Two weak chains (six and four pieces) gave a lean of 0.038, about ten times the usual, and the two gutters placed from them at the left lean with it: they cut through the first and second columns over part of the height, so lines of those two columns are mixed. The two gutters at the right are sound. The reader was already frozen and was not changed.",
+   "V2114:2": "held out; four columns and the facing page's edge at the left; four gutters from chains, straight and in the white for the whole height; reading order column by column."
+  },
+  "sound": 5,
+  "failed": 1
+ },
+ "null": {
+  "issues": 135,
+  "unit_scans": 1350,
+  "candidates": 211960,
+  "rounds_per_issue_and_convention": 5,
+  "family": {
+   "issues": 2213,
+   "units": 4426,
+   "K": 744272
+  },
+  "share_of_family_units": 0.305,
+  "gpd": {
+   "n": 211960,
+   "u": 2.6523264272138865,
+   "xi": -0.0776247798174805,
+   "sigma": 0.4596954823094603,
+   "T_point": 6.501001024685211,
+   "T_up95": 7.3395619005111135,
+   "K": 744272,
+   "q999": 3.59919085655913,
+   "max": 5.505289353503638
+  },
+  "null_maximum_rz": 5.505289353503638,
+  "five_highest_unit_maxima": [
+   5.505,
+   5.266,
+   5.046,
+   4.921,
+   4.893
+  ],
+  "threshold": 7.34,
+  "threshold_rule": "the larger of the GPD upper 95% value at alpha = 0.01 over K and the null's own maximum",
+  "m844_threshold_B3": 6.5195725164551925
+ },
+ "natural_B3": {
+  "held": {
+   "half": "held",
+   "trials": 200,
+   "issues_eligible": 11,
+   "starts_eligible": 1281,
+   "issues_with_a_trial": 11,
+   "threshold": 7.34,
+   "columns_fix": {
+    "found": 4,
+    "trials": 200,
+    "power": 0.02,
+    "ci95": [
+     0.008,
+     0.05
+    ],
+    "at_m844_threshold_6.52": {
+     "found": 8,
+     "trials": 200,
+     "power": 0.04,
+     "ci95": [
+      0.02,
+      0.077
+     ]
+    },
+    "at_7.0": {
+     "found": 4,
+     "trials": 200,
+     "power": 0.02,
+     "ci95": [
+      0.008,
+      0.05
+     ]
+    },
+    "key_recovered_at_any_rz": 61,
+    "median_rz_of_recovered_keys": 3.972,
+    "per_issue_found_of_trials": {
+     "V0227": [
+      0,
+      17
+     ],
+     "V0356": [
+      0,
+      17
+     ],
+     "V0410": [
+      1,
+      20
+     ],
+     "V0627": [
+      0,
+      17
+     ],
+     "V0658": [
+      0,
+      27
+     ],
+     "V1096": [
+      2,
+      13
+     ],
+     "V1325": [
+      0,
+      17
+     ],
+     "V1365": [
+      0,
+      14
+     ],
+     "V2179": [
+      0,
+      16
+     ],
+     "V2227": [
+      0,
+      28
+     ],
+     "V2332": [
+      1,
+      14
+     ]
+    }
+   },
+   "archive": {
+    "found": 0,
+    "trials": 200,
+    "power": 0.0,
+    "ci95": [
+     0.0,
+     0.019
+    ],
+    "at_m844_threshold_6.52": {
+     "found": 1,
+     "trials": 200,
+     "power": 0.005,
+     "ci95": [
+      0.001,
+      0.028
+     ]
+    },
+    "at_7.0": {
+     "found": 1,
+     "trials": 200,
+     "power": 0.005,
+     "ci95": [
+      0.001,
+      0.028
+     ]
+    },
+    "key_recovered_at_any_rz": 25,
+    "median_rz_of_recovered_keys": 2.807,
+    "per_issue_found_of_trials": {
+     "V0227": [
+      0,
+      17
+     ],
+     "V0356": [
+      0,
+      17
+     ],
+     "V0410": [
+      0,
+      20
+     ],
+     "V0627": [
+      0,
+      17
+     ],
+     "V0658": [
+      0,
+      27
+     ],
+     "V1096": [
+      0,
+      13
+     ],
+     "V1325": [
+      0,
+      17
+     ],
+     "V1365": [
+      0,
+      14
+     ],
+     "V2179": [
+      0,
+      16
+     ],
+     "V2227": [
+      0,
+      28
+     ],
+     "V2332": [
+      0,
+      14
+     ]
+    }
+   }
+  },
+  "dev": {
+   "half": "dev",
+   "trials": 200,
+   "issues_eligible": 8,
+   "starts_eligible": 1288,
+   "issues_with_a_trial": 8,
+   "threshold": 7.34,
+   "columns_fix": {
+    "found": 6,
+    "trials": 200,
+    "power": 0.03,
+    "ci95": [
+     0.014,
+     0.064
+    ],
+    "at_m844_threshold_6.52": {
+     "found": 11,
+     "trials": 200,
+     "power": 0.055,
+     "ci95": [
+      0.031,
+      0.096
+     ]
+    },
+    "at_7.0": {
+     "found": 7,
+     "trials": 200,
+     "power": 0.035,
+     "ci95": [
+      0.017,
+      0.07
+     ]
+    },
+    "key_recovered_at_any_rz": 104,
+    "median_rz_of_recovered_keys": 4.007,
+    "per_issue_found_of_trials": {
+     "V0203": [
+      5,
+      21
+     ],
+     "V0692": [
+      1,
+      19
+     ],
+     "V0979": [
+      0,
+      24
+     ],
+     "V1135": [
+      0,
+      25
+     ],
+     "V1463": [
+      0,
+      34
+     ],
+     "V1627": [
+      0,
+      29
+     ],
+     "V2020": [
+      0,
+      25
+     ],
+     "V2331": [
+      0,
+      23
+     ]
+    }
+   },
+   "archive": {
+    "found": 0,
+    "trials": 200,
+    "power": 0.0,
+    "ci95": [
+     0.0,
+     0.019
+    ],
+    "at_m844_threshold_6.52": {
+     "found": 3,
+     "trials": 200,
+     "power": 0.015,
+     "ci95": [
+      0.005,
+      0.043
+     ]
+    },
+    "at_7.0": {
+     "found": 1,
+     "trials": 200,
+     "power": 0.005,
+     "ci95": [
+      0.001,
+      0.028
+     ]
+    },
+    "key_recovered_at_any_rz": 39,
+    "median_rz_of_recovered_keys": 3.194,
+    "per_issue_found_of_trials": {
+     "V0203": [
+      0,
+      21
+     ],
+     "V0692": [
+      0,
+      19
+     ],
+     "V0979": [
+      0,
+      24
+     ],
+     "V1135": [
+      0,
+      25
+     ],
+     "V1463": [
+      0,
+      34
+     ],
+     "V1627": [
+      0,
+      29
+     ],
+     "V2020": [
+      0,
+      25
+     ],
+     "V2331": [
+      0,
+      23
+     ]
+    }
+   }
+  }
+ },
+ "deviations": [
+  "gutters from word boxes, not line boxes (the OCR's lines cross columns on many pages)",
+  "line-end repair with the project's lexicon added to the reader (chosen on the development half)",
+  "provisional null without a shuffled real cipher; each pilot issue scanned ten times with different synthetic ciphers",
+  "natural trials placed from M8.44's record of the plain layer; 200 per half; hyphenated = 1",
+  "check by eye on drawings of the word boxes (page images not downloaded)",
+  "a second order measure (runs) beside M8.44's stretches",
+  "stage B's family size from M8.44's word counts, tier rest not read",
+  "box cache built twice from the pilot tier (second time with character positions)"
+ ],
+ "measured_vs_inferred": {
+  "measured": [
+   "order",
+   "m844",
+   "null",
+   "natural_B3",
+   "gate",
+   "reader.pages",
+   "eye_check"
+  ],
+  "inferred": "the section 'What would raise it' of the report beyond its first two points; the cause of the higher split rate"
+ },
+ "gate": {
+  "rule": "held-out natural B3 power >= 0.5 at family-wise alpha = 0.01",
+  "power": 0.02,
+  "found": 4,
+  "trials": 200,
+  "ci95": [
+   0.008,
+   0.05
+  ],
+  "threshold_rz": 7.34,
+  "met": false,
+  "band_if_stopped_here": "too weak to decide"
+ }
+}

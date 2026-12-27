@@ -1,0 +1,604 @@
+{
+ "scored_at": "2026-12-05T23:54:22",
+ "targets": {
+  "B1": {
+   "signatures": {
+    "summary": {
+     "score": -0.5105790328928059,
+     "thr_familywise": 1.1382271418797352,
+     "called_real": false,
+     "p_vs_fabricated": 0.9003049847507625,
+     "pct_of_genuine": 0.11075
+    },
+    "runs": {
+     "score": -0.5946556272130707,
+     "thr_familywise": 2.2343065054223334,
+     "called_real": false,
+     "p_vs_fabricated": 0.784010799460027,
+     "pct_of_genuine": 0.0445
+    },
+    "logsort": {
+     "score": 1.070164038680037,
+     "thr_familywise": 3.846043604861783,
+     "called_real": false,
+     "p_vs_fabricated": 0.26603669816509173,
+     "pct_of_genuine": 0.09475
+    },
+    "autoreg": {
+     "score": 1.7194320113365829,
+     "thr_familywise": 3.014748831891249,
+     "called_real": false,
+     "p_vs_fabricated": 0.07214639268036598,
+     "pct_of_genuine": 0.50275
+    },
+    "kasiski": {
+     "score": 0.19435816889369328,
+     "thr_familywise": 0.8793212679931092,
+     "called_real": false,
+     "p_vs_fabricated": 0.2593370331483426,
+     "pct_of_genuine": 0.508
+    },
+    "modulo": {
+     "score": 4.854934689941609,
+     "thr_familywise": 3.0532828729175043,
+     "called_real": true,
+     "p_vs_fabricated": 4.999750012499375e-05,
+     "pct_of_genuine": 0.8585
+    },
+    "mod26_cross": {
+     "score": 0.32003372511686845,
+     "thr_familywise": 1.830389083236511,
+     "called_real": false,
+     "p_vs_fabricated": 0.2184390780460977,
+     "pct_of_genuine": 0.4895
+    },
+    "all": {
+     "score": 11.520420270946651,
+     "thr_familywise": 9.529326825109653,
+     "called_real": true,
+     "p_vs_fabricated": 4.999750012499375e-05,
+     "pct_of_genuine": 0.1105
+    },
+    "H_autoreg": {
+     "count": 1,
+     "thr_familywise": 10,
+     "called_real": false,
+     "p_vs_fabricated": 0.5112244387780611
+    },
+    "H_kasiski": {
+     "count": 0,
+     "thr_familywise": 9,
+     "called_real": false,
+     "p_vs_fabricated": 1.0
+    },
+    "H_modulo": {
+     "count": 13,
+     "thr_familywise": 11,
+     "called_real": true,
+     "p_vs_fabricated": 9.99950002499875e-05
+    },
+    "H_runs7": {
+     "count": 0,
+     "thr_familywise": 6,
+     "called_real": false,
+     "p_vs_fabricated": 1.0
+    }
+   },
+   "called_by": [
+    "modulo",
+    "all",
+    "H_modulo"
+   ],
+   "ratio": {
+    "value": 6.430340136937935,
+    "thr_familywise": 8.0942852203909,
+    "exceeds": false,
+    "p_vs_fabricated": 0.4023798810059497,
+    "pct_of_book_letter_plants": 0.993,
+    "pct_of_book_word_plants": 0.999
+   },
+   "hammer_counts_vs_own_shuffles": {
+    "H_autoreg": {
+     "count": 1,
+     "shuffle_median": 1.0,
+     "p": 0.5870646766169154
+    },
+    "H_kasiski": {
+     "count": 0,
+     "shuffle_median": 0.0,
+     "p": 1.0
+    },
+    "H_modulo": {
+     "count": 13,
+     "shuffle_median": 13.0,
+     "p": 1.0
+    },
+    "H_runs7": {
+     "count": 0,
+     "shuffle_median": 0.0,
+     "p": 1.0
+    }
+   },
+   "H254_1": "called real by modulo, all, H_modulo",
+   "H254_2": "ratio within the fabricated null; band too weak to decide"
+  },
+  "B1p2": {
+   "signatures": {
+    "summary": {
+     "score": 3.520569893011176,
+     "thr_familywise": 3.101807968284749,
+     "called_real": true,
+     "p_vs_fabricated": 0.000199990000499975,
+     "pct_of_genuine": 0.9465
+    },
+    "runs": {
+     "score": 0.1433751769161285,
+     "thr_familywise": 3.0386220192385367,
+     "called_real": false,
+     "p_vs_fabricated": 0.4439278036098195,
+     "pct_of_genuine": 0.0645
+    },
+    "logsort": {
+     "score": 0.10925738798484959,
+     "thr_familywise": 2.570851974233323,
+     "called_real": false,
+     "p_vs_fabricated": 0.4823758812059397,
+     "pct_of_genuine": 0.10825
+    },
+    "autoreg": {
+     "score": 0.3284149403624662,
+     "thr_familywise": 1.9695156434168537,
+     "called_real": false,
+     "p_vs_fabricated": 0.4020798960051997,
+     "pct_of_genuine": 0.2595
+    },
+    "kasiski": {
+     "score": -0.15062650560467272,
+     "thr_familywise": 1.0653861301630732,
+     "called_real": false,
+     "p_vs_fabricated": 0.688315584220789,
+     "pct_of_genuine": 0.288
+    },
+    "modulo": {
+     "score": 3.012443211802222,
+     "thr_familywise": 2.9085676598801187,
+     "called_real": true,
+     "p_vs_fabricated": 0.0006499675016249188,
+     "pct_of_genuine": 0.712
+    },
+    "mod26_cross": {
+     "score": -0.45919670132354684,
+     "thr_familywise": 1.5304824334171605,
+     "called_real": false,
+     "p_vs_fabricated": 0.8946552672366381,
+     "pct_of_genuine": 0.05925
+    },
+    "all": {
+     "score": 9.555645235513573,
+     "thr_familywise": 10.423906975321657,
+     "called_real": false,
+     "p_vs_fabricated": 0.0015999200039998,
+     "pct_of_genuine": 0.09375
+    },
+    "H_autoreg": {
+     "count": 4,
+     "thr_familywise": 9,
+     "called_real": false,
+     "p_vs_fabricated": 0.04119794010299485
+    },
+    "H_kasiski": {
+     "count": 1,
+     "thr_familywise": 9,
+     "called_real": false,
+     "p_vs_fabricated": 0.48597570121493927
+    },
+    "H_modulo": {
+     "count": 8,
+     "thr_familywise": 13,
+     "called_real": false,
+     "p_vs_fabricated": 0.007149642517874106
+    },
+    "H_runs7": {
+     "count": 0,
+     "thr_familywise": 6,
+     "called_real": false,
+     "p_vs_fabricated": 1.0
+    }
+   },
+   "called_by": [
+    "summary",
+    "modulo"
+   ],
+   "ratio": {
+    "value": 4.851261834993913,
+    "thr_familywise": 6.419253984721956,
+    "exceeds": false,
+    "p_vs_fabricated": 0.3857307134643268,
+    "pct_of_book_letter_plants": 0.984,
+    "pct_of_book_word_plants": 0.996
+   },
+   "hammer_counts_vs_own_shuffles": {
+    "H_autoreg": {
+     "count": 4,
+     "shuffle_median": 1.0,
+     "p": 0.14427860696517414
+    },
+    "H_kasiski": {
+     "count": 1,
+     "shuffle_median": 0.0,
+     "p": 0.40298507462686567
+    },
+    "H_modulo": {
+     "count": 8,
+     "shuffle_median": 8.0,
+     "p": 1.0
+    },
+    "H_runs7": {
+     "count": 0,
+     "shuffle_median": 0.0,
+     "p": 1.0
+    }
+   },
+   "H254_1": "called real by summary, modulo",
+   "H254_2": "ratio within the fabricated null; band too weak to decide"
+  },
+  "B1p2_207": {
+   "signatures": {
+    "summary": {
+     "score": 3.5434835485725866,
+     "thr_familywise": 3.1457210418583683,
+     "called_real": true,
+     "p_vs_fabricated": 0.00024998750062496874,
+     "pct_of_genuine": 0.94575
+    },
+    "runs": {
+     "score": 0.1423823211369612,
+     "thr_familywise": 3.028615110528192,
+     "called_real": false,
+     "p_vs_fabricated": 0.4593770311484426,
+     "pct_of_genuine": 0.0715
+    },
+    "logsort": {
+     "score": 0.11415622329037924,
+     "thr_familywise": 2.579043767270511,
+     "called_real": false,
+     "p_vs_fabricated": 0.4840257987100645,
+     "pct_of_genuine": 0.0955
+    },
+    "autoreg": {
+     "score": -0.30217087575889723,
+     "thr_familywise": 1.7300217623306675,
+     "called_real": false,
+     "p_vs_fabricated": 0.7347132643367832,
+     "pct_of_genuine": 0.04625
+    },
+    "kasiski": {
+     "score": -0.1135060673345015,
+     "thr_familywise": 1.1079021563921958,
+     "called_real": false,
+     "p_vs_fabricated": 0.6389680515974201,
+     "pct_of_genuine": 0.2965
+    },
+    "modulo": {
+     "score": 2.9162379450644247,
+     "thr_familywise": 2.9252473585137424,
+     "called_real": false,
+     "p_vs_fabricated": 0.0009499525023748813,
+     "pct_of_genuine": 0.6965
+    },
+    "mod26_cross": {
+     "score": -0.3834066299333099,
+     "thr_familywise": 1.5900139136503495,
+     "called_real": false,
+     "p_vs_fabricated": 0.8276586170691466,
+     "pct_of_genuine": 0.09875
+    },
+    "all": {
+     "score": 9.614335877533087,
+     "thr_familywise": 10.28267903090422,
+     "called_real": false,
+     "p_vs_fabricated": 0.0014999250037498126,
+     "pct_of_genuine": 0.084
+    },
+    "H_autoreg": {
+     "count": 4,
+     "thr_familywise": 8,
+     "called_real": false,
+     "p_vs_fabricated": 0.03969801509924504
+    },
+    "H_kasiski": {
+     "count": 1,
+     "thr_familywise": 9,
+     "called_real": false,
+     "p_vs_fabricated": 0.48837558122093894
+    },
+    "H_modulo": {
+     "count": 8,
+     "thr_familywise": 12,
+     "called_real": false,
+     "p_vs_fabricated": 0.00759962001899905
+    },
+    "H_runs7": {
+     "count": 0,
+     "thr_familywise": 6,
+     "called_real": false,
+     "p_vs_fabricated": 1.0
+    }
+   },
+   "called_by": [
+    "summary"
+   ],
+   "ratio": {
+    "value": 4.8085925880319325,
+    "thr_familywise": 6.378355745962394,
+    "exceeds": false,
+    "p_vs_fabricated": 0.4127793610319484,
+    "pct_of_book_letter_plants": 0.986,
+    "pct_of_book_word_plants": 0.996
+   },
+   "hammer_counts_vs_own_shuffles": {
+    "H_autoreg": {
+     "count": 4,
+     "shuffle_median": 1.0,
+     "p": 0.13432835820895522
+    },
+    "H_kasiski": {
+     "count": 1,
+     "shuffle_median": 0.0,
+     "p": 0.46766169154228854
+    },
+    "H_modulo": {
+     "count": 8,
+     "shuffle_median": 8.0,
+     "p": 1.0
+    },
+    "H_runs7": {
+     "count": 0,
+     "shuffle_median": 0.0,
+     "p": 1.0
+    }
+   },
+   "H254_1": "called real by summary",
+   "H254_2": "ratio within the fabricated null; band too weak to decide"
+  },
+  "B3": {
+   "signatures": {
+    "summary": {
+     "score": 2.109868154120805,
+     "thr_familywise": 2.3088165434907877,
+     "called_real": false,
+     "p_vs_fabricated": 0.010449477526123694,
+     "pct_of_genuine": 0.8635
+    },
+    "runs": {
+     "score": 0.6708152889725372,
+     "thr_familywise": 5.037827032942945,
+     "called_real": false,
+     "p_vs_fabricated": 0.35973201339933003,
+     "pct_of_genuine": 0.06725
+    },
+    "logsort": {
+     "score": -0.5720733352797033,
+     "thr_familywise": 2.3630133983604438,
+     "called_real": false,
+     "p_vs_fabricated": 0.8542072896355182,
+     "pct_of_genuine": 0.044
+    },
+    "autoreg": {
+     "score": 0.0917754717763045,
+     "thr_familywise": 7.911779850808759,
+     "called_real": false,
+     "p_vs_fabricated": 0.5085745712714365,
+     "pct_of_genuine": 0.0075
+    },
+    "kasiski": {
+     "score": -0.23753350932701794,
+     "thr_familywise": 1.5475729167100438,
+     "called_real": false,
+     "p_vs_fabricated": 0.6789160541972902,
+     "pct_of_genuine": 0.14775
+    },
+    "modulo": {
+     "score": 0.9368869203214927,
+     "thr_familywise": 2.2708695705730584,
+     "called_real": false,
+     "p_vs_fabricated": 0.08359582020898955,
+     "pct_of_genuine": 0.2545
+    },
+    "mod26_cross": {
+     "score": 0.13188429357259712,
+     "thr_familywise": 3.0487345200765303,
+     "called_real": false,
+     "p_vs_fabricated": 0.4048797560121994,
+     "pct_of_genuine": 0.1365
+    },
+    "all": {
+     "score": 7.470399279793705,
+     "thr_familywise": 15.743618012872448,
+     "called_real": false,
+     "p_vs_fabricated": 0.0751962401879906,
+     "pct_of_genuine": 0.0
+    },
+    "H_autoreg": {
+     "count": 2,
+     "thr_familywise": 6,
+     "called_real": false,
+     "p_vs_fabricated": 0.09714514274286286
+    },
+    "H_kasiski": {
+     "count": 1,
+     "thr_familywise": 9,
+     "called_real": false,
+     "p_vs_fabricated": 0.5314734263286836
+    },
+    "H_modulo": {
+     "count": 6,
+     "thr_familywise": 17,
+     "called_real": false,
+     "p_vs_fabricated": 0.09004549772511375
+    },
+    "H_runs7": {
+     "count": 7,
+     "thr_familywise": 17,
+     "called_real": false,
+     "p_vs_fabricated": 0.22908854557272137
+    }
+   },
+   "called_by": [],
+   "ratio": {
+    "value": 6.155544045323629,
+    "thr_familywise": 7.253710021217916,
+    "exceeds": false,
+    "p_vs_fabricated": 0.23398830058497075,
+    "pct_of_book_letter_plants": 0.527,
+    "pct_of_book_word_plants": 0.962
+   },
+   "hammer_counts_vs_own_shuffles": {
+    "H_autoreg": {
+     "count": 2,
+     "shuffle_median": 1.0,
+     "p": 0.3283582089552239
+    },
+    "H_kasiski": {
+     "count": 1,
+     "shuffle_median": 0.0,
+     "p": 0.42786069651741293
+    },
+    "H_modulo": {
+     "count": 6,
+     "shuffle_median": 6.0,
+     "p": 1.0
+    },
+    "H_runs7": {
+     "count": 7,
+     "shuffle_median": 0.0,
+     "p": 0.004975124378109453
+    }
+   },
+   "H254_1": "not called real; band closed (power 0.94)",
+   "H254_2": "ratio within the fabricated null; band too weak to decide"
+  },
+  "B2": {
+   "signatures": {
+    "summary": {
+     "score": 2.1570132007600664,
+     "thr_familywise": 2.375274844378582,
+     "called_real": false,
+     "p_vs_fabricated": 0.015099245037748113,
+     "pct_of_genuine": 0.841
+    },
+    "runs": {
+     "score": 1.022878452637904,
+     "thr_familywise": 5.515575571359061,
+     "called_real": false,
+     "p_vs_fabricated": 0.29073546322683863,
+     "pct_of_genuine": 0.07375
+    },
+    "logsort": {
+     "score": 0.34513400451693765,
+     "thr_familywise": 2.524422230918764,
+     "called_real": false,
+     "p_vs_fabricated": 0.2182890855457227,
+     "pct_of_genuine": 0.3485
+    },
+    "autoreg": {
+     "score": 8.056549040182254,
+     "thr_familywise": 7.648167698901191,
+     "called_real": true,
+     "p_vs_fabricated": 0.00034998250087495624,
+     "pct_of_genuine": 0.57725
+    },
+    "kasiski": {
+     "score": 0.8829956166371545,
+     "thr_familywise": 1.6226177025411963,
+     "called_real": false,
+     "p_vs_fabricated": 0.04444777761111944,
+     "pct_of_genuine": 0.592
+    },
+    "modulo": {
+     "score": 2.871081032376753,
+     "thr_familywise": 2.252448892009372,
+     "called_real": true,
+     "p_vs_fabricated": 9.99950002499875e-05,
+     "pct_of_genuine": 0.5265
+    },
+    "mod26_cross": {
+     "score": 1.9890838715230381,
+     "thr_familywise": 3.642301246192701,
+     "called_real": false,
+     "p_vs_fabricated": 0.02569871506424679,
+     "pct_of_genuine": 0.5065
+    },
+    "all": {
+     "score": 34.61068666402389,
+     "thr_familywise": 15.351736610070017,
+     "called_real": true,
+     "p_vs_fabricated": 4.999750012499375e-05,
+     "pct_of_genuine": 0.315
+    },
+    "H_autoreg": {
+     "count": 1,
+     "thr_familywise": 6,
+     "called_real": false,
+     "p_vs_fabricated": 0.3236838158092095
+    },
+    "H_kasiski": {
+     "count": 1,
+     "thr_familywise": 10,
+     "called_real": false,
+     "p_vs_fabricated": 0.536473176341183
+    },
+    "H_modulo": {
+     "count": 19,
+     "thr_familywise": 17,
+     "called_real": true,
+     "p_vs_fabricated": 9.99950002499875e-05
+    },
+    "H_runs7": {
+     "count": 0,
+     "thr_familywise": 20,
+     "called_real": false,
+     "p_vs_fabricated": 1.0
+    }
+   },
+   "called_by": [
+    "autoreg",
+    "modulo",
+    "all",
+    "H_modulo"
+   ],
+   "ratio": {
+    "value": 3.2909473683692685,
+    "thr_familywise": 7.686406541011335,
+    "exceeds": false,
+    "p_vs_fabricated": 1.0,
+    "pct_of_book_letter_plants": 0.306,
+    "pct_of_book_word_plants": 0.368
+   },
+   "hammer_counts_vs_own_shuffles": {
+    "H_autoreg": {
+     "count": 1,
+     "shuffle_median": 1.0,
+     "p": 0.6368159203980099
+    },
+    "H_kasiski": {
+     "count": 1,
+     "shuffle_median": 0.0,
+     "p": 0.23880597014925373
+    },
+    "H_modulo": {
+     "count": 19,
+     "shuffle_median": 19.0,
+     "p": 1.0
+    },
+    "H_runs7": {
+     "count": 0,
+     "shuffle_median": 0.0,
+     "p": 1.0
+    }
+   },
+   "H254_1": "called real by autoreg, modulo, all, H_modulo",
+   "H254_2": "ratio within the fabricated null; band too weak to decide"
+  }
+ }
+}

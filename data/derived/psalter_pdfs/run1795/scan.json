@@ -1,0 +1,155 @@
+{
+ "cells": {
+  "hs1|B3": {
+   "n": 44031,
+   "z_top": 4.564,
+   "start": 27134,
+   "refine": {
+    "start": 27120,
+    "z_raw": 4.457,
+    "z_const": 4.457,
+    "z_ref": 5.982,
+    "gain": 1.524,
+    "slips": 8,
+    "decoded": "iootmhtwrataltliatshitethatiatittasilhtthorahtsalsoahtstirltsahhtmmsattatwstsersatswathetsistthbatavanhhclatasrreasahett",
+    "above_threshold": false
+   },
+   "restart": {
+    "z_top": 2.646,
+    "psalm_index": 77,
+    "n": 135
+   }
+  },
+  "hs1|B1": {
+   "n": 42100,
+   "z_top": 4.329,
+   "start": 27089,
+   "restart": {
+    "z_top": 3.038,
+    "psalm_index": 91,
+    "n": 129
+   }
+  },
+  "hs1|B1_part2": {
+   "n": 42100,
+   "z_top": 4.488,
+   "start": 27089,
+   "refine": {
+    "start": 27170,
+    "z_raw": 3.982,
+    "z_const": 3.982,
+    "z_ref": 4.394,
+    "gain": 0.412,
+    "slips": 2,
+    "decoded": "tpmeiarotithhaeentotcwhwiwdmiwbatthadiwtwsksthsbaheabstoswiataestowtisnhettatemhhittatasasiiftsmdtmhhowfawsiotlawicmmtah",
+    "above_threshold": false
+   },
+   "restart": {
+    "z_top": 3.524,
+    "psalm_index": 91,
+    "n": 129
+   }
+  },
+  "hs1|B1_in_key": {
+   "n": 43706,
+   "z_top": 4.411,
+   "start": 27155,
+   "restart": {
+    "z_top": 3.064,
+    "psalm_index": 91,
+    "n": 134
+   }
+  },
+  "hs2|B3": {
+   "n": 44141,
+   "z_top": 4.814,
+   "start": 27191,
+   "refine": {
+    "start": 18259,
+    "z_raw": 4.584,
+    "z_const": 4.584,
+    "z_ref": 5.209,
+    "gain": 0.626,
+    "slips": 6,
+    "decoded": "gosasimohtshwsospsittlsfbtttyatitseettitmshtamhutleaisaighttttmwdattyghtwattlthlasmassaafattgpittsttstmihtattehtttthttas",
+    "above_threshold": false
+   },
+   "restart": {
+    "z_top": 3.043,
+    "psalm_index": 60,
+    "n": 135
+   }
+  },
+  "hs2|B1": {
+   "n": 42210,
+   "z_top": 4.71,
+   "start": 27180,
+   "restart": {
+    "z_top": 2.757,
+    "psalm_index": 69,
+    "n": 129
+   }
+  },
+  "hs2|B1_part2": {
+   "n": 42210,
+   "z_top": 4.14,
+   "start": 4794,
+   "refine": {
+    "start": 27171,
+    "z_raw": 4.115,
+    "z_const": 4.115,
+    "z_ref": 4.628,
+    "gain": 0.512,
+    "slips": 1,
+    "decoded": "faalahiasnljowotoablitisittwatbatattwtgtaskwftnmullmsitlisttthootuswoituobtwaohaihafmsaitslhstihteohadtafachslesskrthtti",
+    "above_threshold": false
+   },
+   "restart": {
+    "z_top": 2.824,
+    "psalm_index": 125,
+    "n": 129
+   }
+  },
+  "hs2|B1_in_key": {
+   "n": 43816,
+   "z_top": 4.809,
+   "start": 27180,
+   "restart": {
+    "z_top": 2.824,
+    "psalm_index": 69,
+    "n": 134
+   }
+  },
+  "verse|B3": {
+   "n": 1478,
+   "z_top": 3.254,
+   "start": 964
+  },
+  "verse|B1_in_key": {
+   "n": 1153,
+   "z_top": 3.367,
+   "start": 166
+  },
+  "half|B3": {
+   "n": 2302,
+   "z_top": 3.647,
+   "start": 2034
+  },
+  "half|B1": {
+   "n": 371,
+   "z_top": 2.699,
+   "start": 308
+  },
+  "half|B1_part2": {
+   "n": 371,
+   "z_top": 2.717,
+   "start": 271
+  },
+  "half|B1_in_key": {
+   "n": 1977,
+   "z_top": 3.102,
+   "start": 1418
+  }
+ },
+ "hits": []
+}

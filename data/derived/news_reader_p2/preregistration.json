@@ -1,0 +1,30 @@
+{
+ "workstream": "M8.85 phase 2 (H303)",
+ "written": "2026-12-13, before any page was read by the phase 2 pipeline and before any issue outside M8.83's 22 was fetched",
+ "inputs": {
+  "pilot": "the 22 issues held since M8.83 (88 page images, data/derived/news_reocr/img/), 20 of them with a reference text",
+  "bulk": "data/raw/news_reader_p2.planned_manifest.tsv: the other 2,191 issues' _jp2.zip, 349,637,016,647 bytes (approved 2026-12-13); the 115 tier-pilot issues (reference texts) first"
+ },
+ "reader": "Apple Vision, VNRecognizeTextRequest revision 3, accurate, en-US, language correction off (phase 1's apple_vision); beale/m885p2_vision.swift; images never leave this Mac",
+ "layout": {
+  "candidates": {
+   "av_cols": "Vision on each whole page cut into a grid of tiles (core about 2,600 x 2,900 px, margin 450 px; a word belongs to the tile whose core holds the middle of its box); Vision's word boxes in M8.53's cache shape go into M8.53's frozen columns_fix reader (page_chains, column_spacing, page_columns_text, repair_line_ends) and M8.44's running-text join. Character middles inside a word are spread evenly over its box.",
+   "tess_av": "tesseract's segmentation: M8.83's tess_cols lines (M8.53's reader on tesseract 5.5.5 boxes) grouped into blocks of consecutive lines on one page with overlapping x ranges, at most 20 lines; each block cropped as phase 1 cropped (median line extents, 60 px each side, 12 px above and below) and read by Vision; Vision's lines in block order, then the same line-end repair and join. In bulk this needs tesseract on every page (about 25 s a page)."
+  },
+  "measure": "M8.83's measure on the 20 reference issues of the 22: M8.44's _news_windows, pooled event rate over good windows (M8.53's rate_summary), wrong-first-letter rate, bootstrap over issues (M8.83's, seed 883); in-order stretches reported beside it",
+  "rule": "av_cols (the brief's default) unless tess_av's pooled event rate is strictly lower than av_cols's; decided on the 22 pilot issues only, written to data/derived/news_reader_p2/layout.json and the report before any reference-text issue outside the pilot is read"
+ },
+ "error_rate": "with the chosen layout, M8.83's measure on every reference-text issue held (the 135 of tier pilot: 20 pilot + 115 fetched first): pooled rate, wrong-first-letter rate, event mix, bootstrap interval over issues; per title-year; tesseract (M8.83) and the archive (M8.53) beside it on the same issues where they exist",
+ "projection": "M8.83's synthetic arm (M8.44 m_syn, copied) at the measured rate, wrong-first-letter rate and mix: B3 200 trials, B1 part 2 200, B1 200; seeds default_rng([8852, 3, arm, trial]); found at the frozen thresholds (and at 7.34 / 7.77 for comparison with phase 1)",
+ "natural_check": "M8.53's held-out design, run before any real scoring: M8.53's natural_candidates('held') (its 67 held-out issues, starts from M8.44's own record), 200 trials with M8.53's seeds default_rng([853, 2, 0, trial]) and so M8.53's ciphers, each searched in the new text (hs1) with M8.8's matcher (m836b _key_stats over M8.44's units); found = key candidate rz at or above the frozen B3 threshold; also at 7.34 for comparison with M8.53's 4/200",
+ "null_and_thresholds": {
+  "family": "all 2,213 issues in the new text x 2 hyphen conventions (hs1, hs2) x M8.44's scan units; K counted from the new text's word counts once every issue is read; one family per cipher (B3; B1 part 2 = B1[206:]; B1 whole), key length up to the cipher's largest number (B1 2,906)",
+  "synthetic_null": "newspapers_scan.synth_cipher shaped like each cipher (its length and number distribution, English plaintext, Beale-style slips, keyed on M8.44's pool(-5) book) scanned by NP.issue_scan over a seeded sample of 300 issues (default_rng([8852, 5]) over the issue ids in sorted order), both conventions, 2 ciphers per unit",
+  "shuffle_check": "one seeded shuffle of each real cipher's numbers (default_rng([8852, 9, cipher index])), scanned over every unit of the family exactly as the real pass; pre-registered (M8.82's lesson), run before the real pass",
+  "threshold": "per cipher, the largest of: GPD upper 95% value at alpha = 0.01 family-wise over K (newspapers_scan.gpd_threshold on the synthetic null), the synthetic null's maximum, and the shuffled real cipher's maximum over the family",
+  "freeze": "threshold, natural power, synthetic power and K written into results/news_reader_p2.md and data/derived/news_reader_p2/frozen.json and committed ('M8.85: phase 2 threshold and control power frozen before the real newspaper pass') before any real cipher is scanned"
+ },
+ "real_pass": "each real cipher (B3, B1 part 2, B1) scanned with NP.issue_scan over every unit (both conventions); any unit maximum at or above its frozen threshold goes to A2 (M8.44's cmd_a2 method; Amendment 3's slip-tolerant route is not available for this statistic, so frozen A2 applies) and A4 (triage tags and the key span read by eye), then the rest of the acceptance rule",
+ "bands": "per cipher by results/acceptance_rule.md C: closed at power >= 0.80, evidence against 0.50-0.80, too weak below 0.50; for B3 the band uses the natural power (the lower of natural and synthetic if both exist); B1 and B1 part 2 use the synthetic arm where no natural start exists, said so",
+ "disk_and_politeness": "archive.org: one request open at a time across both workstreams, >= 1 s apart, generic User-Agent, https with TLS verification, md5 and exact size checked, curl -C - resume; no request before data/derived/ia_t2/FETCH_COMPLETE or FETCH_SKIPPED exists; one issue's pages extracted at a time, images deleted after reading, zips kept; stop if free space falls under 60 GB"
+}

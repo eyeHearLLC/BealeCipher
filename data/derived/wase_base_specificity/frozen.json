@@ -1,0 +1,368 @@
+{
+ "written": "2026-12-06T00:57:54",
+ "bases": [
+  10,
+  3,
+  7,
+  13,
+  17,
+  19,
+  21,
+  23,
+  27,
+  29,
+  31
+ ],
+ "other_bases": [
+  3,
+  7,
+  13,
+  17,
+  19,
+  21,
+  23,
+  27,
+  29,
+  31
+ ],
+ "n_ks": 20000,
+ "alpha_familywise": 0.01,
+ "alpha_per_target": 0.0033333333333333335,
+ "family": [
+  "B1",
+  "B1p2",
+  "B3"
+ ],
+ "checks": [
+  "B1p2_207",
+  "B2"
+ ],
+ "targets": {
+  "B1": {
+   "n": 520,
+   "threshold_S": 3.6897075489210285,
+   "quantiles": {
+    "ctrl": 3.6897075489210285,
+    "gpost": 3.0346360872032636
+   },
+   "genuine_S_median": {
+    "ctrl": -0.018444322012586944,
+    "gpost": -0.1918296058105705
+   },
+   "genuine_wase_pattern_rate": {
+    "ctrl": 0.012,
+    "gpost": 0.005
+   },
+   "genuine_base10_p01_rate": {
+    "ctrl": 0.3605,
+    "gpost": 0.1235
+   },
+   "genuine_false_alarm": {
+    "ctrl": 0.0035,
+    "gpost": 0.0
+   },
+   "ctrl_cells": {
+    "book_letter|scan": {
+     "S_q99": 1.6572668837630917,
+     "base10_p01_rate": 0.022
+    },
+    "book_letter|table": {
+     "S_q99": 3.65117789501808,
+     "base10_p01_rate": 0.632
+    },
+    "book_word|scan": {
+     "S_q99": 2.7880721362602965,
+     "base10_p01_rate": 0.042
+    },
+    "book_word|table": {
+     "S_q99": 3.552623821384498,
+     "base10_p01_rate": 0.692
+    },
+    "doi_letter|scan": {
+     "S_q99": 1.6839111486619363,
+     "base10_p01_rate": 0.022
+    },
+    "doi_letter|table": {
+     "S_q99": 3.654021289872048,
+     "base10_p01_rate": 0.634
+    },
+    "doi_word|scan": {
+     "S_q99": 2.3377178935102125,
+     "base10_p01_rate": 0.062
+    },
+    "doi_word|table": {
+     "S_q99": 3.406916072240163,
+     "base10_p01_rate": 0.778
+    }
+   },
+   "power_F_human": 0.0,
+   "F_human_S_median": -0.34873926782568954,
+   "F_human_wase_pattern_rate": 0.0,
+   "F_human_base10_p01_rate": 0.0,
+   "power_F_post": 0.0,
+   "F_post_S_median": -0.18868265987187896,
+   "F_post_wase_pattern_rate": 0.00525,
+   "F_post_base10_p01_rate": 0.02975,
+   "band_if_null": "too weak to decide"
+  },
+  "B1p2": {
+   "n": 314,
+   "threshold_S": 3.7081460135304143,
+   "quantiles": {
+    "ctrl": 3.7081460135304143,
+    "gpost": 3.372485557152147
+   },
+   "genuine_S_median": {
+    "ctrl": -0.12150961669083922,
+    "gpost": -0.16683177403670058
+   },
+   "genuine_wase_pattern_rate": {
+    "ctrl": 0.008,
+    "gpost": 0.01
+   },
+   "genuine_base10_p01_rate": {
+    "ctrl": 0.23375,
+    "gpost": 0.0645
+   },
+   "genuine_false_alarm": {
+    "ctrl": 0.0035,
+    "gpost": 0.0015
+   },
+   "ctrl_cells": {
+    "book_letter|scan": {
+     "S_q99": 1.588711077446156,
+     "base10_p01_rate": 0.01
+    },
+    "book_letter|table": {
+     "S_q99": 3.560512996313184,
+     "base10_p01_rate": 0.408
+    },
+    "book_word|scan": {
+     "S_q99": 1.5346919180833336,
+     "base10_p01_rate": 0.012
+    },
+    "book_word|table": {
+     "S_q99": 3.520442883150106,
+     "base10_p01_rate": 0.478
+    },
+    "doi_letter|scan": {
+     "S_q99": 2.5392368587270475,
+     "base10_p01_rate": 0.024
+    },
+    "doi_letter|table": {
+     "S_q99": 3.5406628099600312,
+     "base10_p01_rate": 0.37
+    },
+    "doi_word|scan": {
+     "S_q99": 2.030863983544501,
+     "base10_p01_rate": 0.032
+    },
+    "doi_word|table": {
+     "S_q99": 3.45212198575993,
+     "base10_p01_rate": 0.536
+    }
+   },
+   "power_F_human": 0.0,
+   "F_human_S_median": -0.3564333444025074,
+   "F_human_wase_pattern_rate": 0.00025,
+   "F_human_base10_p01_rate": 0.00025,
+   "power_F_post": 0.001,
+   "F_post_S_median": -0.12683439706416133,
+   "F_post_wase_pattern_rate": 0.00825,
+   "F_post_base10_p01_rate": 0.03075,
+   "band_if_null": "too weak to decide"
+  },
+  "B3": {
+   "n": 618,
+   "threshold_S": 3.582582857835967,
+   "quantiles": {
+    "ctrl": 3.582582857835967,
+    "gpost": 3.359803906985631
+   },
+   "genuine_S_median": {
+    "ctrl": 0.0582651234726389,
+    "gpost": 0.5624326590047077
+   },
+   "genuine_wase_pattern_rate": {
+    "ctrl": 0.01,
+    "gpost": 0.0015
+   },
+   "genuine_base10_p01_rate": {
+    "ctrl": 0.417,
+    "gpost": 0.5935
+   },
+   "genuine_false_alarm": {
+    "ctrl": 0.0035,
+    "gpost": 0.0
+   },
+   "ctrl_cells": {
+    "book_letter|scan": {
+     "S_q99": 2.6803268846321675,
+     "base10_p01_rate": 0.062
+    },
+    "book_letter|table": {
+     "S_q99": 3.5132388233784084,
+     "base10_p01_rate": 0.69
+    },
+    "book_word|scan": {
+     "S_q99": 3.134663492993291,
+     "base10_p01_rate": 0.174
+    },
+    "book_word|table": {
+     "S_q99": 3.389580287908578,
+     "base10_p01_rate": 0.778
+    },
+    "doi_letter|scan": {
+     "S_q99": 1.7831438826159902,
+     "base10_p01_rate": 0.026
+    },
+    "doi_letter|table": {
+     "S_q99": 3.544596528398368,
+     "base10_p01_rate": 0.688
+    },
+    "doi_word|scan": {
+     "S_q99": 1.9658272270671457,
+     "base10_p01_rate": 0.086
+    },
+    "doi_word|table": {
+     "S_q99": 3.327042431243638,
+     "base10_p01_rate": 0.832
+    }
+   },
+   "power_F_human": 0.0,
+   "F_human_S_median": -0.17682371110118408,
+   "F_human_wase_pattern_rate": 0.0005,
+   "F_human_base10_p01_rate": 0.00225,
+   "power_F_post": 0.02275,
+   "F_post_S_median": 1.0631062973491066,
+   "F_post_wase_pattern_rate": 0.1185,
+   "F_post_base10_p01_rate": 0.41525,
+   "band_if_null": "too weak to decide"
+  },
+  "B1p2_207": {
+   "n": 313,
+   "threshold_S": 3.711632689936595,
+   "quantiles": {
+    "ctrl": 3.711632689936595,
+    "gpost": 3.156016811347463
+   },
+   "genuine_S_median": {
+    "ctrl": -0.12821542208430284,
+    "gpost": -0.13534877512922683
+   },
+   "genuine_wase_pattern_rate": {
+    "ctrl": 0.0105,
+    "gpost": 0.0075
+   },
+   "genuine_base10_p01_rate": {
+    "ctrl": 0.25375,
+    "gpost": 0.074
+   },
+   "genuine_false_alarm": {
+    "ctrl": 0.0035,
+    "gpost": 0.0005
+   },
+   "ctrl_cells": {
+    "book_letter|scan": {
+     "S_q99": 1.985215171081105,
+     "base10_p01_rate": 0.028
+    },
+    "book_letter|table": {
+     "S_q99": 3.704628743966226,
+     "base10_p01_rate": 0.424
+    },
+    "book_word|scan": {
+     "S_q99": 2.0306009887215586,
+     "base10_p01_rate": 0.036
+    },
+    "book_word|table": {
+     "S_q99": 3.690437747113098,
+     "base10_p01_rate": 0.526
+    },
+    "doi_letter|scan": {
+     "S_q99": 1.591164685675612,
+     "base10_p01_rate": 0.006
+    },
+    "doi_letter|table": {
+     "S_q99": 3.5793159156177294,
+     "base10_p01_rate": 0.386
+    },
+    "doi_word|scan": {
+     "S_q99": 2.021771599251089,
+     "base10_p01_rate": 0.028
+    },
+    "doi_word|table": {
+     "S_q99": 3.375242970735436,
+     "base10_p01_rate": 0.596
+    }
+   },
+   "power_F_human": 0.0,
+   "F_human_S_median": -0.3586422047797205,
+   "F_human_wase_pattern_rate": 0.0,
+   "F_human_base10_p01_rate": 0.0,
+   "power_F_post": 0.0005,
+   "F_post_S_median": -0.12829348127580106,
+   "F_post_wase_pattern_rate": 0.0075,
+   "F_post_base10_p01_rate": 0.03225,
+   "band_if_null": "too weak to decide"
+  },
+  "B2": {
+   "n": 763,
+   "threshold_S": 3.6457089371435485,
+   "quantiles": {
+    "ctrl": 3.6457089371435485,
+    "gpost": 3.270032101778922
+   },
+   "genuine_S_median": {
+    "ctrl": 0.11940650711604062,
+    "gpost": 0.5406663890114766
+   },
+   "genuine_wase_pattern_rate": {
+    "ctrl": 0.0095,
+    "gpost": 0.0
+   },
+   "genuine_base10_p01_rate": {
+    "ctrl": 0.46175,
+    "gpost": 0.6585
+   },
+   "genuine_false_alarm": {
+    "ctrl": 0.0035,
+    "gpost": 0.0
+   },
+   "ctrl_cells": {
+    "book_letter|scan": {
+     "S_q99": 2.270241482715453,
+     "base10_p01_rate": 0.066
+    },
+    "book_letter|table": {
+     "S_q99": 3.5750175565445623,
+     "base10_p01_rate": 0.73
+    },
+    "book_word|scan": {
+     "S_q99": 2.732523681099014,
+     "base10_p01_rate": 0.222
+    },
+    "book_word|table": {
+     "S_q99": 3.310725380824796,
+     "base10_p01_rate": 0.824
+    },
+    "doi_letter|scan": {
+     "S_q99": 2.115483450085912,
+     "base10_p01_rate": 0.044
+    },
+    "doi_letter|table": {
+     "S_q99": 3.6594788534644715,
+     "base10_p01_rate": 0.798
+    },
+    "doi_word|scan": {
+     "S_q99": 2.13065265208308,
+     "base10_p01_rate": 0.13
+    },
+    "doi_word|table": {
+     "S_q99": 3.3447010320697745,
+     "base10_p01_rate": 0.88
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "frozen_at": "2026-12-08T18:57:28",
+ "seed": 2026120804,
+ "alpha": 0.01,
+ "q_tail": 0.95,
+ "config": {
+  "pen": 16.0,
+  "m": 3,
+  "stat": "z_ref",
+  "with_scan": true
+ },
+ "n_null_docs": 9038,
+ "targets": {
+  "B3": {
+   "n_docs": 9038,
+   "family_size": 10750,
+   "tail": {
+    "u": 5.4422999999999995,
+    "beta": 0.2224964601769917,
+    "p_u": 0.050000000000000044,
+    "n": 9038
+   },
+   "threshold": 7.866,
+   "null_exceed_at_threshold": 0,
+   "stat_q99": 5.802,
+   "stat_max": 6.566,
+   "mean_distinct_streams": 2.616
+  },
+  "B1_part2": {
+   "n_docs": 9038,
+   "family_size": 10004,
+   "tail": {
+    "u": 5.12815,
+    "beta": 0.20772831858407106,
+    "p_u": 0.050000000000000044,
+    "n": 9038
+   },
+   "threshold": 7.376,
+   "null_exceed_at_threshold": 0,
+   "stat_q99": 5.458,
+   "stat_max": 6.436,
+   "mean_distinct_streams": 2.616
+  }
+ }
+}

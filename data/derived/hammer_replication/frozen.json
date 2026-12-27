@@ -1,0 +1,709 @@
+{
+ "frozen_at": "2026-12-05T23:53:48",
+ "rule": "Thresholds and control power below were computed from nulls and controls only; no null rank, p-value or band of B1, B1 part 2 or B3 had been computed. Step 1 computed B1's and B3's raw statistic values only, to compare with Hammer's printed values (public since 1970).",
+ "alpha": 0.01,
+ "n_tests_per_target": 12,
+ "decision_H254_1": "target T is 'called real' by signature s if its score exceeds s's family-wise threshold (alpha 0.01/12 per test). Band if not called: by the weaker of the two controls' any-signature power (M3 encoders; fitted genuine encoders where they exist).",
+ "decision_H254_2": "the I/III ratio of T on Beale's DoI is 'letter-count-like' if it exceeds the fabricated null's 1 - 0.01/3 quantile; band by book-letter-count power; the inference stands only if T exceeds the threshold and power minus the book-word-count rate >= 0.5.",
+ "decision_H254_3": "see h255 (Latin-minus-English chi-square difference D against its English-key null)",
+ "targets": {
+  "B1": {
+   "signatures": {
+    "summary": {
+     "thr_alpha_0.01": 0.8457436344684754,
+     "thr_familywise": 1.1382271418797352,
+     "power_0.01": 0.34,
+     "power_familywise": 0.28375,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.2535
+    },
+    "runs": {
+     "thr_alpha_0.01": 1.7322276462517032,
+     "thr_familywise": 2.2343065054223334,
+     "power_0.01": 0.481,
+     "power_familywise": 0.4225,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0005
+    },
+    "logsort": {
+     "thr_alpha_0.01": 2.9943869163139425,
+     "thr_familywise": 3.846043604861783,
+     "power_0.01": 0.608,
+     "power_familywise": 0.35825,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.163
+    },
+    "autoreg": {
+     "thr_alpha_0.01": 2.357555575510008,
+     "thr_familywise": 3.014748831891249,
+     "power_0.01": 0.341,
+     "power_familywise": 0.2825,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0035
+    },
+    "kasiski": {
+     "thr_alpha_0.01": 0.668449451745625,
+     "thr_familywise": 0.8793212679931092,
+     "power_0.01": 0.36775,
+     "power_familywise": 0.3305,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.002
+    },
+    "modulo": {
+     "thr_alpha_0.01": 2.36389174789747,
+     "thr_familywise": 3.0532828729175043,
+     "power_0.01": 0.50475,
+     "power_familywise": 0.40225,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.1035
+    },
+    "mod26_cross": {
+     "thr_alpha_0.01": 1.252433090263838,
+     "thr_familywise": 1.830389083236511,
+     "power_0.01": 0.2025,
+     "power_familywise": 0.10675,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0185
+    },
+    "all": {
+     "thr_alpha_0.01": 7.517756232621365,
+     "thr_familywise": 9.529326825109653,
+     "power_0.01": 0.97275,
+     "power_familywise": 0.94,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.4525
+    },
+    "H_autoreg": {
+     "thr_alpha_0.01": 6,
+     "thr_familywise": 10,
+     "power_0.01": 0.01575,
+     "power_familywise": 0.001,
+     "null_rate_familywise": 0.0005,
+     "power_gpost_familywise": 0.0015
+    },
+    "H_kasiski": {
+     "thr_alpha_0.01": 6,
+     "thr_familywise": 9,
+     "power_0.01": 0.014,
+     "power_familywise": 0.00125,
+     "null_rate_familywise": 0.00055,
+     "power_gpost_familywise": 0.002
+    },
+    "H_modulo": {
+     "thr_alpha_0.01": 7,
+     "thr_familywise": 11,
+     "power_0.01": 0.49075,
+     "power_familywise": 0.433,
+     "null_rate_familywise": 0.0005,
+     "power_gpost_familywise": 0.286
+    },
+    "H_runs7": {
+     "thr_alpha_0.01": 4,
+     "thr_familywise": 6,
+     "power_0.01": 0.46975,
+     "power_familywise": 0.46125,
+     "null_rate_familywise": 0.00025,
+     "power_gpost_familywise": 0.002
+    }
+   },
+   "any_signature": {
+    "null_rate": 0.00815,
+    "power_M3": 0.961,
+    "power_M3_by_cell": {
+     "book_letter|scan": 0.984,
+     "book_letter|table": 0.884,
+     "book_word|scan": 0.994,
+     "book_word|table": 0.924,
+     "doi_letter|scan": 0.99,
+     "doi_letter|table": 0.922,
+     "doi_word|scan": 1.0,
+     "doi_word|table": 0.99
+    },
+    "power_gpost": 0.61
+   },
+   "band_if_not_called": "evidence against",
+   "band_power": 0.61,
+   "ratio": {
+    "null_q99": 7.836655058273123,
+    "null_thr_familywise_3targets": 8.0942852203909,
+    "power_book_letter_familywise": 0.0,
+    "false_rate_book_word_familywise": 0.0,
+    "discrimination": 0.0
+   },
+   "ratio_band_if_not_exceeded": "too weak to decide"
+  },
+  "B1p2": {
+   "signatures": {
+    "summary": {
+     "thr_alpha_0.01": 2.299581265104445,
+     "thr_familywise": 3.101807968284749,
+     "power_0.01": 0.2505,
+     "power_familywise": 0.09025,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0085
+    },
+    "runs": {
+     "thr_alpha_0.01": 2.324367284134475,
+     "thr_familywise": 3.0386220192385367,
+     "power_0.01": 0.5375,
+     "power_familywise": 0.408,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.002
+    },
+    "logsort": {
+     "thr_alpha_0.01": 2.0738798493244435,
+     "thr_familywise": 2.570851974233323,
+     "power_0.01": 0.10925,
+     "power_familywise": 0.033,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0285
+    },
+    "autoreg": {
+     "thr_alpha_0.01": 1.460568627788475,
+     "thr_familywise": 1.9695156434168537,
+     "power_0.01": 0.27925,
+     "power_familywise": 0.2075,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.001
+    },
+    "kasiski": {
+     "thr_alpha_0.01": 0.7992101310652006,
+     "thr_familywise": 1.0653861301630732,
+     "power_0.01": 0.33475,
+     "power_familywise": 0.27175,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0005
+    },
+    "modulo": {
+     "thr_alpha_0.01": 2.2280000889740044,
+     "thr_familywise": 2.9085676598801187,
+     "power_0.01": 0.3975,
+     "power_familywise": 0.3,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.017
+    },
+    "mod26_cross": {
+     "thr_alpha_0.01": 1.056578404886323,
+     "thr_familywise": 1.5304824334171605,
+     "power_0.01": 0.1205,
+     "power_familywise": 0.045,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.006
+    },
+    "all": {
+     "thr_alpha_0.01": 7.462413735666712,
+     "thr_familywise": 10.423906975321657,
+     "power_0.01": 0.96875,
+     "power_familywise": 0.876,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.071
+    },
+    "H_autoreg": {
+     "thr_alpha_0.01": 6,
+     "thr_familywise": 9,
+     "power_0.01": 0.0155,
+     "power_familywise": 0.00175,
+     "null_rate_familywise": 0.00055,
+     "power_gpost_familywise": 0.001
+    },
+    "H_kasiski": {
+     "thr_alpha_0.01": 6,
+     "thr_familywise": 9,
+     "power_0.01": 0.00825,
+     "power_familywise": 0.0005,
+     "null_rate_familywise": 0.0003,
+     "power_gpost_familywise": 0.001
+    },
+    "H_modulo": {
+     "thr_alpha_0.01": 8,
+     "thr_familywise": 13,
+     "power_0.01": 0.40675,
+     "power_familywise": 0.3525,
+     "null_rate_familywise": 0.00035,
+     "power_gpost_familywise": 0.0375
+    },
+    "H_runs7": {
+     "thr_alpha_0.01": 5,
+     "thr_familywise": 6,
+     "power_0.01": 0.46375,
+     "power_familywise": 0.456,
+     "null_rate_familywise": 0.0004,
+     "power_gpost_familywise": 0.0
+    }
+   },
+   "any_signature": {
+    "null_rate": 0.0076,
+    "power_M3": 0.9085,
+    "power_M3_by_cell": {
+     "book_letter|scan": 0.946,
+     "book_letter|table": 0.852,
+     "book_word|scan": 0.954,
+     "book_word|table": 0.934,
+     "doi_letter|scan": 0.93,
+     "doi_letter|table": 0.888,
+     "doi_word|scan": 0.912,
+     "doi_word|table": 0.852
+    },
+    "power_gpost": 0.1335
+   },
+   "band_if_not_called": "too weak to decide",
+   "band_power": 0.1335,
+   "ratio": {
+    "null_q99": 6.134014090723069,
+    "null_thr_familywise_3targets": 6.419253984721956,
+    "power_book_letter_familywise": 0.0,
+    "false_rate_book_word_familywise": 0.0,
+    "discrimination": 0.0
+   },
+   "ratio_band_if_not_exceeded": "too weak to decide"
+  },
+  "B1p2_207": {
+   "signatures": {
+    "summary": {
+     "thr_alpha_0.01": 2.2412410377131544,
+     "thr_familywise": 3.1457210418583683,
+     "power_0.01": 0.29175,
+     "power_familywise": 0.09225,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.007
+    },
+    "runs": {
+     "thr_alpha_0.01": 2.35390346289266,
+     "thr_familywise": 3.028615110528192,
+     "power_0.01": 0.544,
+     "power_familywise": 0.4065,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0015
+    },
+    "logsort": {
+     "thr_alpha_0.01": 2.0925475620504264,
+     "thr_familywise": 2.579043767270511,
+     "power_0.01": 0.10125,
+     "power_familywise": 0.02425,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.028
+    },
+    "autoreg": {
+     "thr_alpha_0.01": 1.34336630424446,
+     "thr_familywise": 1.7300217623306675,
+     "power_0.01": 0.27475,
+     "power_familywise": 0.22975,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0015
+    },
+    "kasiski": {
+     "thr_alpha_0.01": 0.7897216790086482,
+     "thr_familywise": 1.1079021563921958,
+     "power_0.01": 0.35125,
+     "power_familywise": 0.277,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0005
+    },
+    "modulo": {
+     "thr_alpha_0.01": 2.2534760553729405,
+     "thr_familywise": 2.9252473585137424,
+     "power_0.01": 0.401,
+     "power_familywise": 0.2995,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.013
+    },
+    "mod26_cross": {
+     "thr_alpha_0.01": 1.11479504515675,
+     "thr_familywise": 1.5900139136503495,
+     "power_0.01": 0.12525,
+     "power_familywise": 0.0535,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0025
+    },
+    "all": {
+     "thr_alpha_0.01": 7.506705287406438,
+     "thr_familywise": 10.28267903090422,
+     "power_0.01": 0.9735,
+     "power_familywise": 0.893,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.104
+    },
+    "H_autoreg": {
+     "thr_alpha_0.01": 6,
+     "thr_familywise": 8,
+     "power_0.01": 0.0175,
+     "power_familywise": 0.003,
+     "null_rate_familywise": 0.00075,
+     "power_gpost_familywise": 0.003
+    },
+    "H_kasiski": {
+     "thr_alpha_0.01": 6,
+     "thr_familywise": 9,
+     "power_0.01": 0.00925,
+     "power_familywise": 0.001,
+     "null_rate_familywise": 0.00075,
+     "power_gpost_familywise": 0.0005
+    },
+    "H_modulo": {
+     "thr_alpha_0.01": 8,
+     "thr_familywise": 12,
+     "power_0.01": 0.41575,
+     "power_familywise": 0.37025,
+     "null_rate_familywise": 0.00075,
+     "power_gpost_familywise": 0.053
+    },
+    "H_runs7": {
+     "thr_alpha_0.01": 4,
+     "thr_familywise": 6,
+     "power_0.01": 0.46275,
+     "power_familywise": 0.44975,
+     "null_rate_familywise": 0.00025,
+     "power_gpost_familywise": 0.0
+    }
+   },
+   "any_signature": {
+    "null_rate": 0.00855,
+    "power_M3": 0.9225,
+    "power_M3_by_cell": {
+     "book_letter|scan": 0.936,
+     "book_letter|table": 0.914,
+     "book_word|scan": 0.954,
+     "book_word|table": 0.934,
+     "doi_letter|scan": 0.954,
+     "doi_letter|table": 0.882,
+     "doi_word|scan": 0.924,
+     "doi_word|table": 0.882
+    },
+    "power_gpost": 0.167
+   },
+   "band_if_not_called": "too weak to decide",
+   "band_power": 0.167,
+   "ratio": {
+    "null_q99": 6.114507099920928,
+    "null_thr_familywise_3targets": 6.378355745962394,
+    "power_book_letter_familywise": 0.0,
+    "false_rate_book_word_familywise": 0.0,
+    "discrimination": 0.0
+   },
+   "ratio_band_if_not_exceeded": "too weak to decide"
+  },
+  "B3": {
+   "signatures": {
+    "summary": {
+     "thr_alpha_0.01": 2.113926669398469,
+     "thr_familywise": 2.3088165434907877,
+     "power_0.01": 0.135,
+     "power_familywise": 0.0915,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0
+    },
+    "runs": {
+     "thr_alpha_0.01": 3.8285180293761574,
+     "thr_familywise": 5.037827032942945,
+     "power_0.01": 0.4775,
+     "power_familywise": 0.28575,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0015
+    },
+    "logsort": {
+     "thr_alpha_0.01": 2.0602966574399337,
+     "thr_familywise": 2.3630133983604438,
+     "power_0.01": 0.00325,
+     "power_familywise": 0.0005,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.021
+    },
+    "autoreg": {
+     "thr_alpha_0.01": 6.768409189466287,
+     "thr_familywise": 7.911779850808759,
+     "power_0.01": 0.87475,
+     "power_familywise": 0.568,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.001
+    },
+    "kasiski": {
+     "thr_alpha_0.01": 1.1846389394771728,
+     "thr_familywise": 1.5475729167100438,
+     "power_0.01": 0.35875,
+     "power_familywise": 0.304,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.001
+    },
+    "modulo": {
+     "thr_alpha_0.01": 1.6862461718773747,
+     "thr_familywise": 2.2708695705730584,
+     "power_0.01": 0.6305,
+     "power_familywise": 0.5315,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.848
+    },
+    "mod26_cross": {
+     "thr_alpha_0.01": 2.0580779114262717,
+     "thr_familywise": 3.0487345200765303,
+     "power_0.01": 0.30875,
+     "power_familywise": 0.16875,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.107
+    },
+    "all": {
+     "thr_alpha_0.01": 11.862234837881765,
+     "thr_familywise": 15.743618012872448,
+     "power_0.01": 1.0,
+     "power_familywise": 0.99975,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.618
+    },
+    "H_autoreg": {
+     "thr_alpha_0.01": 4,
+     "thr_familywise": 6,
+     "power_0.01": 0.17175,
+     "power_familywise": 0.03875,
+     "null_rate_familywise": 0.0005,
+     "power_gpost_familywise": 0.0
+    },
+    "H_kasiski": {
+     "thr_alpha_0.01": 7,
+     "thr_familywise": 9,
+     "power_0.01": 0.00425,
+     "power_familywise": 0.0005,
+     "null_rate_familywise": 0.0006,
+     "power_gpost_familywise": 0.001
+    },
+    "H_modulo": {
+     "thr_alpha_0.01": 13,
+     "thr_familywise": 17,
+     "power_0.01": 0.4825,
+     "power_familywise": 0.40075,
+     "null_rate_familywise": 0.0007,
+     "power_gpost_familywise": 0.6575
+    },
+    "H_runs7": {
+     "thr_alpha_0.01": 14,
+     "thr_familywise": 17,
+     "power_0.01": 0.4235,
+     "power_familywise": 0.4125,
+     "null_rate_familywise": 0.0005,
+     "power_gpost_familywise": 0.012
+    }
+   },
+   "any_signature": {
+    "null_rate": 0.00855,
+    "power_M3": 1.0,
+    "power_M3_by_cell": {
+     "book_letter|scan": 1.0,
+     "book_letter|table": 1.0,
+     "book_word|scan": 1.0,
+     "book_word|table": 1.0,
+     "doi_letter|scan": 1.0,
+     "doi_letter|table": 1.0,
+     "doi_word|scan": 1.0,
+     "doi_word|table": 1.0
+    },
+    "power_gpost": 0.9425
+   },
+   "band_if_not_called": "closed",
+   "band_power": 0.9425,
+   "ratio": {
+    "null_q99": 7.037366673724663,
+    "null_thr_familywise_3targets": 7.253710021217916,
+    "power_book_letter_familywise": 0.15,
+    "false_rate_book_word_familywise": 0.0,
+    "discrimination": 0.15
+   },
+   "ratio_band_if_not_exceeded": "too weak to decide"
+  },
+  "B2": {
+   "signatures": {
+    "summary": {
+     "thr_alpha_0.01": 2.208344138997495,
+     "thr_familywise": 2.375274844378582,
+     "power_0.01": 0.13725,
+     "power_familywise": 0.062,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0005
+    },
+    "runs": {
+     "thr_alpha_0.01": 3.9905263247754634,
+     "thr_familywise": 5.515575571359061,
+     "power_0.01": 0.49925,
+     "power_familywise": 0.244,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0025
+    },
+    "logsort": {
+     "thr_alpha_0.01": 2.2383841892506697,
+     "thr_familywise": 2.524422230918764,
+     "power_0.01": 0.0045,
+     "power_familywise": 0.0005,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.024
+    },
+    "autoreg": {
+     "thr_alpha_0.01": 6.556450519006054,
+     "thr_familywise": 7.648167698901191,
+     "power_0.01": 0.888,
+     "power_familywise": 0.626,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.003
+    },
+    "kasiski": {
+     "thr_alpha_0.01": 1.1951864914337789,
+     "thr_familywise": 1.6226177025411963,
+     "power_0.01": 0.35125,
+     "power_familywise": 0.294,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.0
+    },
+    "modulo": {
+     "thr_alpha_0.01": 1.707656477112005,
+     "thr_familywise": 2.252448892009372,
+     "power_0.01": 0.66375,
+     "power_familywise": 0.5745,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.9355
+    },
+    "mod26_cross": {
+     "thr_alpha_0.01": 2.43563384583254,
+     "thr_familywise": 3.642301246192701,
+     "power_0.01": 0.3845,
+     "power_familywise": 0.2055,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.1425
+    },
+    "all": {
+     "thr_alpha_0.01": 11.838909632495596,
+     "thr_familywise": 15.351736610070017,
+     "power_0.01": 1.0,
+     "power_familywise": 0.99975,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.7635
+    },
+    "H_autoreg": {
+     "thr_alpha_0.01": 4,
+     "thr_familywise": 6,
+     "power_0.01": 0.1665,
+     "power_familywise": 0.0345,
+     "null_rate_familywise": 0.0003,
+     "power_gpost_familywise": 0.0005
+    },
+    "H_kasiski": {
+     "thr_alpha_0.01": 7,
+     "thr_familywise": 10,
+     "power_0.01": 0.0045,
+     "power_familywise": 0.0005,
+     "null_rate_familywise": 0.00035,
+     "power_gpost_familywise": 0.0005
+    },
+    "H_modulo": {
+     "thr_alpha_0.01": 13,
+     "thr_familywise": 17,
+     "power_0.01": 0.52825,
+     "power_familywise": 0.43025,
+     "null_rate_familywise": 0.0008,
+     "power_gpost_familywise": 0.8345
+    },
+    "H_runs7": {
+     "thr_alpha_0.01": 17,
+     "thr_familywise": 20,
+     "power_0.01": 0.421,
+     "power_familywise": 0.411,
+     "null_rate_familywise": 0.00075,
+     "power_gpost_familywise": 0.0195
+    }
+   },
+   "any_signature": {
+    "null_rate": 0.0084,
+    "power_M3": 1.0,
+    "power_M3_by_cell": {
+     "book_letter|scan": 1.0,
+     "book_letter|table": 1.0,
+     "book_word|scan": 1.0,
+     "book_word|table": 1.0,
+     "doi_letter|scan": 1.0,
+     "doi_letter|table": 1.0,
+     "doi_word|scan": 1.0,
+     "doi_word|table": 1.0
+    },
+    "power_gpost": 0.982
+   },
+   "band_if_not_called": "closed",
+   "band_power": 0.982,
+   "ratio": {
+    "null_q99": 7.469474901580398,
+    "null_thr_familywise_3targets": 7.686406541011335,
+    "power_book_letter_familywise": 0.207,
+    "false_rate_book_word_familywise": 0.001,
+    "discrimination": 0.206
+   },
+   "ratio_band_if_not_exceeded": "too weak to decide"
+  }
+ },
+ "lda_files": {
+  "B1": "d5b3b4422f50fa2c",
+  "B1p2": "05b98486aa1e4459",
+  "B1p2_207": "d9e14f12261f9f31",
+  "B3": "1fa09dbe2712b2e1",
+  "B2": "9b78a306eb051c6d"
+ },
+ "sims_files": {
+  "B1": "28d4675a837324f6",
+  "B1p2": "b099b7dd5950db41",
+  "B1p2_207": "00adfd9fb4c4f2e7",
+  "B3": "1dd19ed62b34cebf",
+  "B2": "54d584ac0a631e42"
+ },
+ "h255": {
+  "B1": {
+   "protocol_thr": 4.478923729771401,
+   "protocol_power_mean": 1.0,
+   "protocol_power_min": 1.0,
+   "slide_thr": 4.910189,
+   "slide_power_mean": 1.0,
+   "slide_power_min": 1.0,
+   "band_if_no_hit": "closed",
+   "latin_rule": {
+    "I": {
+     "thr_call_latin": -20.260181093217042,
+     "power_call_latin": 0.0
+    },
+    "III": {
+     "thr_call_latin": 75.692657241606,
+     "power_call_latin": 0.0
+    }
+   }
+  },
+  "B1p2": {
+   "protocol_thr": 4.452079306086561,
+   "protocol_power_mean": 1.0,
+   "protocol_power_min": 1.0,
+   "slide_thr": 4.932329999999999,
+   "slide_power_mean": 1.0,
+   "slide_power_min": 1.0,
+   "band_if_no_hit": "closed",
+   "latin_rule": {
+    "I": {
+     "thr_call_latin": -21.414628321329168,
+     "power_call_latin": 0.0
+    },
+    "III": {
+     "thr_call_latin": 41.131146846116465,
+     "power_call_latin": 0.0
+    }
+   }
+  },
+  "B3": {
+   "protocol_thr": 4.422442768205342,
+   "protocol_power_mean": 1.0,
+   "protocol_power_min": 1.0,
+   "slide_thr": 5.013964,
+   "slide_power_mean": 1.0,
+   "slide_power_min": 1.0,
+   "band_if_no_hit": "closed",
+   "latin_rule": {
+    "I": {
+     "thr_call_latin": -23.942720819176472,
+     "power_call_latin": 0.01
+    },
+    "III": {
+     "thr_call_latin": 88.20775050631283,
+     "power_call_latin": 0.0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "frozen_at": "2026-12-06T18:55:18",
+ "workstream": "M8.50 (H268)",
+ "question": "how often is a planted true key that the pipeline flags also claimed, i.e. does it pass acceptance rule A2?",
+ "inputs": {
+  "edition_drift_trials": "data/derived/edition_drift/power/trials_part{0,1}of2.jsonl: z, rank, gain per cell and hyphen stream only; no cipher numbers, no decodes. Regenerated at the stored seed 2026120501 with edition_drift's own run_unit logic (units 0-3 for every pair, units 0-11 for keyed 1800-1849 pairs).",
+  "drift_refine_synthetic": "results/drift_refine_calibration.json 'synthetic': aggregates only (60 trials per case, seed 2026). Regenerated with cal_synth's loop (60 Hugging Face hosts + corpus hosts).",
+  "blind_challenge": "data/derived/blind_challenge/blue_report.json and score.json: A2 values already stored for every flag; read, not rerun."
+ },
+ "regeneration_check": "every regenerated cell's (z, rank, gain) is compared with the stored value; the number of units that differ is reported; the synthetic arm's regenerated power_all_books_top3_K180k, power_shortlist_K300, power_scan_alone, gain_median and z_raw_median are compared with the stored calibration values",
+ "flag_rule": {
+  "scan_flag": "z >= 7.0 at the best raw start within +-12 words of the true start (edition arm: either hyphen stream; synthetic arm: the one scanned stream)",
+  "refine_flag": "that start is among the book's top 3 raw starts AND refinement gain >= threshold",
+  "edition_arm_thresholds": {
+   "B3": 3.71,
+   "B1_part2": 3.59
+  },
+  "synthetic_arm_thresholds": "the calibration's own: K = 180,000 (every book's top 3) as the primary flag, K = 300 shortlist as the secondary flag (thresholds and shortlist cut read from the stored calibration)"
+ },
+ "A2_as_applied": {
+  "rule": "results/acceptance_rule.md A2: fix every free parameter on one half of the cipher, decode the other half unchanged, quadgram z >= 3.0 against 400 shuffles of that decode, both directions",
+  "halves": "first n//2 numbers and the remaining numbers (cipher order)",
+  "scan_route": "beale.scan_triage.a2: the start is the best quadgram sliding score over every start of the stream, using the fit half only; the other half is decoded at that start; held-out z = (q - mean of shuffles) / sd of 400 shuffles",
+  "refine_route": "beale.blind_challenge.a2_refined: with the fit half only, slide over the stream, refine the top 3 starts (drift_refine.refine_batch, pen 30), take the best penalized score; decode the other half with that start and slip profile; same z",
+  "pass": "both directions finite and z_heldout >= 3.0",
+  "which_flags_get_A2": "every flagged (cell, hyphen stream, route). A flag from the scan route gets the scan A2; a flag from the refinement route gets the refined A2; a (cell, stream) flagged by both routes gets both. A2 does not use the flagged start: it re-fits the start from each half, as for a real hit.",
+  "claimed": "a cell is claimed when it is flagged and at least one flagged (stream, route) passes A2 (the blind challenge's rule: a claim through either hyphen stream counts). This is the primary 'power to claim'.",
+  "secondary_variants": {
+   "claim_with_tag": "claimed and the same route's decode passes the decode tag decode_ioc <= 0.12 (acceptance rule A4; the blind challenge's claim rule)",
+   "encoder_stream_only": "flag and A2 on the encoder's own hyphen convention stream alone (a single-stream pipeline)",
+   "per_flagged_stream": "share of flagged (cell, stream) pairs on which no flagged route passes A2 (the stream-level miss the audit saw once)"
+  },
+  "seeds": "A2's shuffle generators are seeded from [trial seed, pair, target, unit, cell, stream, route]; they do not touch the generators that make the trials"
+ },
+ "primary_statistics": {
+  "power_to_flag": "flagged cells / trials (the edition_drift 'detected' rule, recomputed)",
+  "power_to_claim": "claimed cells / trials",
+  "a2_miss_rate": "(flagged - claimed) / flagged",
+  "a2_cost": "power to flag - power to claim, in points, with the ratio claim / flag"
+ },
+ "cells": {
+  "design": "2 x 2 x 2 per target (B3: 618 numbers; B1 part 2 = B1[206:], 314 numbers; key length 1312 is the cipher's range, not used here): key numbered on same Gutenberg copy or period edition x prose or name list x Beale slips 0 or 0.062",
+  "groups": {
+   "keyed": "keyed pairs pooled, units 0-3 (460 units per cell, as the published headline table)",
+   "ocr": "uncorrected-OCR pairs, units 0-3, reported apart",
+   "by_period": "keyed pairs by imprint period of the period edition: 1640-1749, 1750-1799, 1800-1849 (all 12 units per pair), 1850-1885, and 'to 1799' = the first two (all stored units); a stratum with fewer than 10 pairs is labeled too thin"
+  },
+  "synthetic_arm": "per target, per case: slip rates 0, 0.03, 0.062, 0.09, 0.12, 0.18 and 0.062 with hyphen mismatch; 60 trials each"
+ },
+ "intervals": {
+  "wilson": "95% Wilson score interval, z = 1.959964, no continuity correction, on trials (the denominator is flagged cells for the A2 miss rate)",
+  "pair_clustered_bootstrap": "edition arm only: resample pairs with their units, 10000 draws, seed 20261206, 2.5 and 97.5 percentiles of the flag rate, claim rate and A2 miss rate (ratio of sums)"
+ },
+ "decision_rules": {
+  "band": "acceptance_rule.md C: >= 0.80 closed, 0.50-0.80 evidence against, < 0.50 too weak to decide, applied to the point estimate of power to claim",
+  "a_band_moves": "a closed key-search row moves when the power cell it rests on has a power-to-claim point estimate in a lower band than its power to flag (the cell that corresponds to the row's own control: clean key on the scanned copy for the Gutenberg and letter-count rows, Beale-slip cells for the rows that cite the slipped-key power). A row also goes on a 'could move' list when the lower Wilson bound of power to claim falls below the threshold that the flag's point estimate clears. The report lists rows; it does not reband.",
+  "A2_miss_is_material": "the A2 miss rate on true keys is called material when its point estimate is >= 0.10 or its upper Wilson bound >= 0.25",
+  "thin_strata": "fewer than 10 pairs: labeled, shown, not used for a band statement",
+  "nothing_tuned_after_looking": "the flag thresholds and the A2 rule are those of the stored reports; no threshold, window, seed or A2 setting is chosen after any result of this workstream is seen"
+ },
+ "budget": "one process, NUMBA_NUM_THREADS=2; if the regeneration were to need more than 2 h on one process the arm is reported as stored-data-only",
+ "no_real_cipher_scored": true,
+ "timing_smoke_test": "a handful of units were run into a scratch folder (M850_OUT) to time the code and catch errors before this freeze; they are not in any reported number"
+}

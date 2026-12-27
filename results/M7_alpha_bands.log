@@ -1,0 +1,41 @@
+control B3-like 0: acc 0.99 score -4.191 shuffled -6.160
+control B3-like 1: acc 0.97 score -4.571 shuffled -6.243
+control B3-like 2: acc 0.87 score -5.251 shuffled -6.262
+control B3-like 3: acc 0.85 score -5.605 shuffled -6.274
+control B3-like 4: acc 0.99 score -4.415 shuffled -6.217
+control B3-like 5: acc 0.99 score -4.345 shuffled -6.309
+control B3-like 6: acc 0.97 score -4.299 shuffled -6.218
+control B3-like 7: acc 0.95 score -4.617 shuffled -6.118
+control B3-like 8: acc 0.69 score -5.848 shuffled -6.264
+control B3-like 9: acc 0.78 score -5.356 shuffled -6.254
+control B3-like 10: acc 0.99 score -4.363 shuffled -6.185
+control B3-like 11: acc 0.94 score -4.580 shuffled -6.232
+control B1-like 0: acc 0.99 score -4.347 shuffled -6.171
+control B1-like 1: acc 1.00 score -4.248 shuffled -6.167
+control B1-like 2: acc 0.99 score -4.395 shuffled -6.051
+control B1-like 3: acc 0.98 score -4.313 shuffled -6.153
+control B1-like 4: acc 0.97 score -4.345 shuffled -6.223
+control B1-like 5: acc 0.98 score -4.307 shuffled -6.209
+control B1-like 6: acc 1.00 score -4.200 shuffled -6.109
+control B1-like 7: acc 0.42 score -5.914 shuffled -6.155
+control B1-like 8: acc 0.94 score -4.699 shuffled -6.144
+control B1-like 9: acc 0.97 score -4.242 shuffled -6.186
+control B1-like 10: acc 0.98 score -4.257 shuffled -6.149
+control B1-like 11: acc 0.99 score -4.297 shuffled -6.088
+control B1p2-like 0: acc 0.94 score -4.532 shuffled -6.028
+control B1p2-like 1: acc 0.98 score -4.162 shuffled -6.085
+control B1p2-like 2: acc 0.97 score -4.369 shuffled -5.977
+control B1p2-like 3: acc 0.95 score -4.517 shuffled -5.843
+control B1p2-like 4: acc 0.99 score -4.379 shuffled -6.136
+control B1p2-like 5: acc 0.98 score -4.399 shuffled -6.106
+control B1p2-like 6: acc 0.98 score -4.354 shuffled -5.926
+control B1p2-like 7: acc 1.00 score -4.398 shuffled -5.977
+control B1p2-like 8: acc 0.99 score -4.772 shuffled -6.175
+control B1p2-like 9: acc 0.75 score -5.632 shuffled -6.080
+control B1p2-like 10: acc 0.97 score -4.492 shuffled -6.041
+control B1p2-like 11: acc 0.90 score -4.493 shuffled -5.965
+REAL B3: score -6.865 vs shuffled -6.857±0.178 z -0.05 | naeeeedndeedseeoeeelneeeadddedeeiedddeeeddeeedinddadedeendeenedifenneeloddnadddd
+REAL B1: score -6.835 vs shuffled -6.902±0.108 z +0.62 | dedredderdededeeeinddddeeedeoddaerddmileimleeeheeeieiideheeddeeeeaedinedilieeede
+REAL B1_part2: score -6.466 vs shuffled -6.878±0.220 z +1.88 | kneeelencedledenonadeedieeddeeinaendodddcrieeegieeedeinndiddeeeionireddeloddeein
+REAL B2 (negative control): score -6.696 vs shuffled -6.764±0.127 z +0.53 | heatdedadetaaaiddeeeenactaineeiheldadotheeeeadadhedeenieeheindodweitaaaaddetdoed
+-> results/M7_alpha_bands.json

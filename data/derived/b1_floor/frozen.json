@@ -1,0 +1,54 @@
+{
+ "frozen_at": "2026-12-07 20:33:33 EST",
+ "workstream": "M8.61 (H279)",
+ "post_hoc": true,
+ "cipher": "B1 (whole)",
+ "key_length_note": "B1 part 1 = B1[:206], part 2 = B1[206:]; this check is B1 (whole), 520 numbers, largest 2,906; Beale's Declaration numbering ends at 1312",
+ "alpha": 0.01,
+ "passes": {
+  "m836b": {
+   "frozen_threshold": 6.045409493327165,
+   "stored_null_max": 4.8765,
+   "stored_null_candidates": 52425,
+   "stored_null_units": null,
+   "shuffled_max_M8_60": 6.404,
+   "pooled_null_max": 6.404,
+   "floor_a_frozen": 6.045409493327165,
+   "floor_b_shuffled_max": 6.404,
+   "floor_c_above_pooled_null_max": 6.5,
+   "ladder": [
+    6.5,
+    7.0,
+    7.5,
+    8.0
+   ],
+   "real_B1_units": 748,
+   "real_B1_max_M8_60": 5.757
+  },
+  "m837": {
+   "frozen_threshold": 6.9957344492429625,
+   "stored_null_max": 5.3948,
+   "stored_null_candidates": 287433,
+   "stored_null_units": 981,
+   "shuffled_max_M8_60": 7.223,
+   "pooled_null_max": 7.223,
+   "floor_a_frozen": 6.9957344492429625,
+   "floor_b_shuffled_max": 7.223,
+   "floor_c_above_pooled_null_max": 7.25,
+   "ladder": [
+    6.5,
+    7.0,
+    7.5,
+    8.0
+   ],
+   "real_B1_units": 3270,
+   "real_B1_max_M8_60": 5.682
+  }
+ },
+ "floor_rule": "Floor a: the pass's frozen threshold (reproduction). Floor b: the highest unit score of M8.60's shuffled copy of B1 (whole) in that pass (read from results/shuffle_check.json). Floor c, the decision floor: the pooled null maximum is the larger of (i) the highest rz over every candidate of the pass's stored synthetic null for B1 and (ii) floor b, both draws of the same null (ciphers no key can fit, scanned by the same matcher); floor c is the smallest multiple of 0.25 strictly above it. The shuffled maximum is above the stored null's, so the pooled maximum is floor b and floor c lies above it. Ladder (descriptive only, no decision rests on it): 6.5, 7.0, 7.5, 8.0.",
+ "cells": "Per pass: floors a, b, c and the ladder; M8.36b per group (Staples, Devotional, Niles' Weekly Register, Virginia statutes, Western travel, Southern Historical Society Papers) plus all items pooled; M8.37 per row (W005, W006, W007, W016, W021, W023, W024, W025, W026), the matcher's pooled cell, and the slip-arm band for a key numbered on a hand-keyed copy. Control power = found / trials with Wilson 95% intervals, found = the stored rz of the planted key's best candidate at or above the floor, over the same trials, arms and pooling each pass used.",
+ "band_rule": "Each pass's own rule, unchanged (imported): M8.36b `band` (closed needs power >= 0.80 and the group's measured event rate <= 1.25%; evidence against 0.50-0.80, or >= 0.80 at a higher rate; too weak to decide below 0.50; unmeasured rate: too weak to decide). M8.37 `power_tables` / `final_band` / `copy_band` with its frozen scan plan and statistic rule (the row takes the matcher where its power is higher than the exact count's). This is the C table of results/acceptance_rule.md (closed 0.80 or more, evidence against 0.50-0.80, too weak to decide below 0.50) plus each pass's own closure conditions. A band 'moves' if it differs from the published one; the decision is the band at floor c, floor b is reported beside it. The Wilson interval is reported; the band uses the point estimate, as the passes do.",
+ "real_pass_check": "The real B1 (whole) pass of each is read from its stored scan records (M8.60's `real_stats`); a unit at or above a floor would be a candidate to run through the acceptance rule. No real cipher is rescored.",
+ "decision": "This is a post hoc check on two frozen passes. It changes no band by itself; the coordinator re-bands the ledger. If the stored trials cannot answer, the report says so and stops at what they can.",
+ "module_sha256": "80c93db51929a99f608524dc4fc5d8ac6161fd4b56e2d6a18817f11ef3f8b841"
+}

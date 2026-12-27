@@ -1,0 +1,785 @@
+{
+ "workstream": "M8.78",
+ "hypothesis": "H296",
+ "frozen": {
+  "rule": {
+   "statistic": "lm7_per_letter",
+   "tests": 4,
+   "family_alpha": 0.01,
+   "z_star": 2.807,
+   "threshold": "max over the test's nulls of (mean + z* sd) and of every null run",
+   "std_nulls": "M8.9's null runs (data/derived/keyless_b3/runs/null.*.jsonl, base config)"
+  },
+  "lam": 0.98,
+  "frozen_at": "2026-12-10 15:36",
+  "tests": {
+   "std|B3": {
+    "threshold": -1.9736100437192374,
+    "nulls": {
+     "shuffled": {
+      "n": 30,
+      "mean": -2.183472766884532,
+      "sd": 0.04549345594796829,
+      "max": -2.0504575163398684,
+      "mean_plus_zstar_sd": -2.055772636038585
+     },
+     "fabricated": {
+      "n": 30,
+      "mean": -2.285372549019608,
+      "sd": 0.1110660866762988,
+      "max": -2.0815686274509826,
+      "mean_plus_zstar_sd": -1.9736100437192374
+     }
+    }
+   },
+   "std|B1P2": {
+    "threshold": -1.41110284660861,
+    "nulls": {
+     "shuffled": {
+      "n": 20,
+      "mean": -1.569935064935065,
+      "sd": 0.03989545907929055,
+      "max": -1.499220779220779,
+      "mean_plus_zstar_sd": -1.4579485112994963
+     },
+     "fabricated": {
+      "n": 20,
+      "mean": -1.6201298701298703,
+      "sd": 0.07446634254408986,
+      "max": -1.4794805194805194,
+      "mean_plus_zstar_sd": -1.41110284660861
+     }
+    }
+   },
+   "per|B3": {
+    "threshold": -1.9215120716886753,
+    "nulls": {
+     "shuffled": {
+      "n": 30,
+      "mean": -2.169115468409587,
+      "sd": 0.040244369017663595,
+      "max": -2.0760784313725513,
+      "mean_plus_zstar_sd": -2.056149524577005
+     },
+     "fabricated": {
+      "n": 30,
+      "mean": -2.2469498910675383,
+      "sd": 0.11593794776589346,
+      "max": -2.0203921568627474,
+      "mean_plus_zstar_sd": -1.9215120716886753
+     }
+    }
+   },
+   "per|B1P2": {
+    "threshold": -1.3529301469937765,
+    "nulls": {
+     "shuffled": {
+      "n": 20,
+      "mean": -1.5652987012987014,
+      "sd": 0.04569551593788283,
+      "max": -1.4807792207792216,
+      "mean_plus_zstar_sd": -1.4370313880610643
+     },
+     "fabricated": {
+      "n": 20,
+      "mean": -1.5916753246753246,
+      "sd": 0.08505350113343359,
+      "max": -1.4174025974025972,
+      "mean_plus_zstar_sd": -1.3529301469937765
+     }
+    }
+   }
+  },
+  "power": {
+   "per|B1P2|names|A": {
+    "scorer": "per",
+    "shape": "B1P2",
+    "kind": "names",
+    "spelling": "A",
+    "n": 8,
+    "acc_mean": 0.07882165605095542,
+    "acc_max": 0.13694267515923567,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -1.5518181818181822,
+    "S_max": -1.4703896103896106,
+    "search_ok": 8,
+    "words_changed_mean": 0.021513631296239993,
+    "threshold": -1.3529301469937765,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.45335571954634946
+    ]
+   },
+   "per|B1P2|names|clean": {
+    "scorer": "per",
+    "shape": "B1P2",
+    "kind": "names",
+    "spelling": "clean",
+    "n": 8,
+    "acc_mean": 0.08399681528662421,
+    "acc_max": 0.1337579617834395,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -1.5513636363636367,
+    "S_max": -1.516883116883117,
+    "search_ok": 8,
+    "words_changed_mean": 0.0,
+    "threshold": -1.3529301469937765,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.45335571954634946
+    ]
+   },
+   "per|B1P2|prose|A": {
+    "scorer": "per",
+    "shape": "B1P2",
+    "kind": "prose",
+    "spelling": "A",
+    "n": 8,
+    "acc_mean": 0.11783439490445861,
+    "acc_max": 0.18789808917197454,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -1.5182792207792208,
+    "S_max": -1.446233766233766,
+    "search_ok": 6,
+    "words_changed_mean": 0.03103149571279529,
+    "threshold": -1.3529301469937765,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.45335571954634946
+    ]
+   },
+   "per|B1P2|prose|clean": {
+    "scorer": "per",
+    "shape": "B1P2",
+    "kind": "prose",
+    "spelling": "clean",
+    "n": 8,
+    "acc_mean": 0.10748407643312102,
+    "acc_max": 0.1464968152866242,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -1.5556818181818184,
+    "S_max": -1.5309090909090908,
+    "search_ok": 4,
+    "words_changed_mean": 0.0,
+    "threshold": -1.3529301469937765,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.45335571954634946
+    ]
+   },
+   "per|B3|names|A": {
+    "scorer": "per",
+    "shape": "B3",
+    "kind": "names",
+    "spelling": "A",
+    "n": 10,
+    "acc_mean": 0.12459546925566342,
+    "acc_max": 0.22006472491909385,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -2.0919607843137262,
+    "S_max": -2.0397385620915016,
+    "search_ok": 0,
+    "words_changed_mean": 0.031140537707330922,
+    "threshold": -1.9215120716886753,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.39884863788034464
+    ]
+   },
+   "per|B3|names|clean": {
+    "scorer": "per",
+    "shape": "B3",
+    "kind": "names",
+    "spelling": "clean",
+    "n": 10,
+    "acc_mean": 0.12055016181229772,
+    "acc_max": 0.1779935275080906,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -2.1376601307189547,
+    "S_max": -2.047712418300653,
+    "search_ok": 0,
+    "words_changed_mean": 0.0,
+    "threshold": -1.9215120716886753,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.39884863788034464
+    ]
+   },
+   "per|B3|prose|A": {
+    "scorer": "per",
+    "shape": "B3",
+    "kind": "prose",
+    "spelling": "A",
+    "n": 10,
+    "acc_mean": 0.2768608414239483,
+    "acc_max": 0.5016181229773463,
+    "acc_ge_0.5": 1,
+    "acc_ge_0.8": 0,
+    "S_mean": -2.0619477124183017,
+    "S_max": -1.905228758169935,
+    "search_ok": 0,
+    "words_changed_mean": 0.02255641116787385,
+    "threshold": -1.9215120716886753,
+    "above": 1,
+    "power": 0.1,
+    "wilson99": [
+     0.011851717951702284,
+     0.5072271923525734
+    ]
+   },
+   "per|B3|prose|clean": {
+    "scorer": "per",
+    "shape": "B3",
+    "kind": "prose",
+    "spelling": "clean",
+    "n": 10,
+    "acc_mean": 0.20776699029126214,
+    "acc_max": 0.5080906148867314,
+    "acc_ge_0.5": 1,
+    "acc_ge_0.8": 0,
+    "S_mean": -2.060392156862746,
+    "S_max": -1.958954248366013,
+    "search_ok": 0,
+    "words_changed_mean": 0.0,
+    "threshold": -1.9215120716886753,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.39884863788034464
+    ]
+   },
+   "per|DIAG|prose|A": {
+    "scorer": "per",
+    "shape": "DIAG",
+    "kind": "prose",
+    "spelling": "A",
+    "n": 10,
+    "acc_mean": 0.8593851132686083,
+    "acc_max": 0.9773462783171522,
+    "acc_ge_0.5": 9,
+    "acc_ge_0.8": 9,
+    "S_mean": -1.592117647058824,
+    "S_max": -1.3569934640522876,
+    "search_ok": 3,
+    "words_changed_mean": 0.02326383426159721
+   },
+   "per|DIAG|prose|A3": {
+    "scorer": "per",
+    "shape": "DIAG",
+    "kind": "prose",
+    "spelling": "A3",
+    "n": 10,
+    "acc_mean": 0.9242718446601943,
+    "acc_max": 0.9757281553398058,
+    "acc_ge_0.5": 10,
+    "acc_ge_0.8": 9,
+    "S_mean": -1.5777908496732038,
+    "S_max": -1.3597385620915055,
+    "search_ok": 5,
+    "words_changed_mean": 0.04443495401747812
+   },
+   "per|DIAG|prose|clean": {
+    "scorer": "per",
+    "shape": "DIAG",
+    "kind": "prose",
+    "spelling": "clean",
+    "n": 10,
+    "acc_mean": 0.9555016181229773,
+    "acc_max": 0.9805825242718447,
+    "acc_ge_0.5": 10,
+    "acc_ge_0.8": 10,
+    "S_mean": -1.4326013071895436,
+    "S_max": -1.3351633986928113,
+    "search_ok": 2,
+    "words_changed_mean": 0.0
+   },
+   "std|B1P2|names|A": {
+    "scorer": "std",
+    "shape": "B1P2",
+    "kind": "names",
+    "spelling": "A",
+    "n": 8,
+    "acc_mean": 0.09195859872611466,
+    "acc_max": 0.11146496815286625,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -1.5492207792207795,
+    "S_max": -1.5028571428571436,
+    "search_ok": 8,
+    "words_changed_mean": 0.021513631296239993,
+    "threshold": -1.41110284660861,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.45335571954634946
+    ]
+   },
+   "std|B1P2|names|clean": {
+    "scorer": "std",
+    "shape": "B1P2",
+    "kind": "names",
+    "spelling": "clean",
+    "n": 8,
+    "acc_mean": 0.08598726114649682,
+    "acc_max": 0.15286624203821655,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -1.5496753246753248,
+    "S_max": -1.4906493506493514,
+    "search_ok": 8,
+    "words_changed_mean": 0.0,
+    "threshold": -1.41110284660861,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.45335571954634946
+    ]
+   },
+   "std|B1P2|prose|A": {
+    "scorer": "std",
+    "shape": "B1P2",
+    "kind": "prose",
+    "spelling": "A",
+    "n": 8,
+    "acc_mean": 0.10469745222929937,
+    "acc_max": 0.18152866242038215,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -1.5537337662337667,
+    "S_max": -1.5010389610389607,
+    "search_ok": 5,
+    "words_changed_mean": 0.03103149571279529,
+    "threshold": -1.41110284660861,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.45335571954634946
+    ]
+   },
+   "std|B1P2|prose|clean": {
+    "scorer": "std",
+    "shape": "B1P2",
+    "kind": "prose",
+    "spelling": "clean",
+    "n": 8,
+    "acc_mean": 0.10509554140127389,
+    "acc_max": 0.14968152866242038,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -1.5542857142857145,
+    "S_max": -1.472207792207792,
+    "search_ok": 4,
+    "words_changed_mean": 0.0,
+    "threshold": -1.41110284660861,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.45335571954634946
+    ]
+   },
+   "std|B3|names|A": {
+    "scorer": "std",
+    "shape": "B3",
+    "kind": "names",
+    "spelling": "A",
+    "n": 10,
+    "acc_mean": 0.1377022653721683,
+    "acc_max": 0.30097087378640774,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -2.1713594771241835,
+    "S_max": -2.06888888888889,
+    "search_ok": 0,
+    "words_changed_mean": 0.031140537707330922,
+    "threshold": -1.9736100437192374,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.39884863788034464
+    ]
+   },
+   "std|B3|names|clean": {
+    "scorer": "std",
+    "shape": "B3",
+    "kind": "names",
+    "spelling": "clean",
+    "n": 10,
+    "acc_mean": 0.14854368932038836,
+    "acc_max": 0.32362459546925565,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -2.1391895424836607,
+    "S_max": -2.0257516339869257,
+    "search_ok": 0,
+    "words_changed_mean": 0.0,
+    "threshold": -1.9736100437192374,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.39884863788034464
+    ]
+   },
+   "std|B3|prose|A": {
+    "scorer": "std",
+    "shape": "B3",
+    "kind": "prose",
+    "spelling": "A",
+    "n": 10,
+    "acc_mean": 0.20453074433656954,
+    "acc_max": 0.4110032362459547,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -2.1513202614379088,
+    "S_max": -2.033725490196076,
+    "search_ok": 0,
+    "words_changed_mean": 0.02255641116787385,
+    "threshold": -1.9736100437192374,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.39884863788034464
+    ]
+   },
+   "std|B3|prose|clean": {
+    "scorer": "std",
+    "shape": "B3",
+    "kind": "prose",
+    "spelling": "clean",
+    "n": 10,
+    "acc_mean": 0.15275080906148866,
+    "acc_max": 0.27346278317152106,
+    "acc_ge_0.5": 0,
+    "acc_ge_0.8": 0,
+    "S_mean": -2.094601307189543,
+    "S_max": -2.039346405228761,
+    "search_ok": 0,
+    "words_changed_mean": 0.0,
+    "threshold": -1.9736100437192374,
+    "above": 0,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.39884863788034464
+    ]
+   },
+   "std|DIAG|prose|A": {
+    "scorer": "std",
+    "shape": "DIAG",
+    "kind": "prose",
+    "spelling": "A",
+    "n": 10,
+    "acc_mean": 0.9158576051779935,
+    "acc_max": 0.9757281553398058,
+    "acc_ge_0.5": 10,
+    "acc_ge_0.8": 9,
+    "S_mean": -1.5558692810457522,
+    "S_max": -1.3729411764705883,
+    "search_ok": 2,
+    "words_changed_mean": 0.02326383426159721
+   },
+   "std|DIAG|prose|A3": {
+    "scorer": "std",
+    "shape": "DIAG",
+    "kind": "prose",
+    "spelling": "A3",
+    "n": 10,
+    "acc_mean": 0.8537216828478964,
+    "acc_max": 0.9773462783171522,
+    "acc_ge_0.5": 9,
+    "acc_ge_0.8": 9,
+    "S_mean": -1.6504313725490203,
+    "S_max": -1.388627450980394,
+    "search_ok": 5,
+    "words_changed_mean": 0.04443495401747812
+   },
+   "std|DIAG|prose|clean": {
+    "scorer": "std",
+    "shape": "DIAG",
+    "kind": "prose",
+    "spelling": "clean",
+    "n": 10,
+    "acc_mean": 0.8559870550161813,
+    "acc_max": 0.9724919093851133,
+    "acc_ge_0.5": 9,
+    "acc_ge_0.8": 8,
+    "S_mean": -1.5816862745098053,
+    "S_max": -1.3483660130718973,
+    "search_ok": 3,
+    "words_changed_mean": 0.0
+   }
+  },
+  "pooled": {
+   "per|B1P2|A": {
+    "above": 0,
+    "n": 16,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.2931221647251522
+    ]
+   },
+   "per|B1P2|clean": {
+    "above": 0,
+    "n": 16,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.2931221647251522
+    ]
+   },
+   "per|B3|A": {
+    "above": 1,
+    "n": 20,
+    "power": 0.05,
+    "wilson99": [
+     0.005897855447039885,
+     0.31829317519799694
+    ]
+   },
+   "per|B3|clean": {
+    "above": 0,
+    "n": 20,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.24910114516115203
+    ]
+   },
+   "std|B1P2|A": {
+    "above": 0,
+    "n": 16,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.2931221647251522
+    ]
+   },
+   "std|B1P2|clean": {
+    "above": 0,
+    "n": 16,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.2931221647251522
+    ]
+   },
+   "std|B3|A": {
+    "above": 0,
+    "n": 20,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.24910114516115203
+    ]
+   },
+   "std|B3|clean": {
+    "above": 0,
+    "n": 20,
+    "power": 0.0,
+    "wilson99": [
+     0.0,
+     0.24910114516115203
+    ]
+   }
+  },
+  "gate": {
+   "rule": "per-scorer power on period-spelled (channel A) B3-shaped controls >= 0.5",
+   "power": 0.05,
+   "n": 20,
+   "met": false
+  }
+ },
+ "sources": {
+  "sources": {
+   "8419": "The Journals of Lewis and Clark, 1804-1806",
+   "62018": "The Journal of Jacob Fowler"
+  },
+  "entries_by_writer_8419": {
+   "Clark": 2355,
+   "Lewis": 867
+  },
+  "A": {
+   "texts": 868,
+   "tokens": 310356,
+   "letters": 1391535,
+   "variant_tokens": 10305,
+   "variant_rate": 0.03320380466303213,
+   "standard_words_with_variants": 2864,
+   "variant_types": 3604,
+   "top": [
+    "reather>rather 157",
+    "speceis>species 128",
+    "extreemly>extremely 127",
+    "stard>stared 117",
+    "indeans>indians 108",
+    "rispect>respect 93",
+    "surch>such 76",
+    "beleive>believe 73",
+    "runing>running 72",
+    "buffelow>buffalo 68",
+    "wheare>where 65",
+    "prarie>prairie 63",
+    "discribed>described 60",
+    "redish>reddish 58",
+    "anamal>animal 57",
+    "perogue>pirogue 55",
+    "uce>use 54",
+    "pased>passed 52",
+    "immence>immense 49",
+    "arround>around 47",
+    "conl>cool 47",
+    "attatched>attached 46",
+    "charbono>carbon 46",
+    "decended>descended 45",
+    "clifts>clefts 44",
+    "pirarie>prairie 44",
+    "gees>goes 41",
+    "rappid>rapid 41",
+    "anamals>animals 39",
+    "perogues>pirogue 38"
+   ]
+  },
+  "B": {
+   "texts": 2355,
+   "tokens": 351293,
+   "letters": 1551710,
+   "variant_tokens": 15672,
+   "variant_rate": 0.0446123321557788,
+   "standard_words_with_variants": 3436,
+   "variant_types": 4895,
+   "top": [
+    "fiew>few 403",
+    "buffalow>buffalo 384",
+    "opposit>opposite 353",
+    "nativs>natives 257",
+    "prarie>prairie 228",
+    "stard>stared 193",
+    "enterance>entrance 146",
+    "butifull>beautiful 140",
+    "usial>usual 131",
+    "brackfast>breakfast 116",
+    "imediately>immediately 115",
+    "deturmined>determined 104",
+    "emence>eminence 98",
+    "leavel>level 95",
+    "beeds>beds 90",
+    "arived>arrived 88",
+    "makeing>making 85",
+    "cought>caught 83",
+    "assended>ascended 82",
+    "satturday>saturday 77",
+    "troublesom>troublesome 76",
+    "praries>prairies 71",
+    "chanel>channel 70",
+    "reather>rather 70",
+    "derected>directed 69",
+    "septr>sept 68",
+    "noumerous>numerous 64",
+    "inds>ends 62",
+    "perogue>pirogue 58",
+    "dificuelty>difficulty 54"
+   ]
+  }
+ },
+ "selection": {
+  "cut": {
+   "p99": 0.03224916342318347,
+   "median": 0.002290838418236402,
+   "cut": 0.03224916342318347,
+   "n_calibration": 362
+  },
+  "selected": [
+   {
+    "text_id": 62018,
+    "title": "The Journal of Jacob Fowler\nNarrating an Adventure from Arkansas Through the Indian\nTerritory, Oklahoma, Kansas, Colorad",
+    "authors": "Fowler, Jacob, 1765-1850; Coues, Elliott, 1842-1899 [Editor]",
+    "tokens": 24108,
+    "variant_rate": 0.0508130081300813,
+    "lm_training": true
+   },
+   {
+    "text_id": 8419,
+    "title": "The Journals of Lewis and Clark, 1804-1806",
+    "authors": "Clark, William, 1770-1838; Lewis, Meriwether, 1774-1809",
+    "tokens": 428071,
+    "variant_rate": 0.04206311569809681,
+    "lm_training": true
+   }
+  ]
+ },
+ "lam_tuning": {
+  "rule": "lam in LAMS maximizing mean order-7 log-likelihood per letter on channel-B-spelled held-out passages (100 prose + 100 name lists, 618 letters)",
+  "results": {
+   "1.0": {
+    "prose_clean": -1.4645006535947724,
+    "prose_periodB": -1.5835947712418312,
+    "names_clean": -1.7627202614379096,
+    "names_periodB": -1.8182562091503274,
+    "periodB_mean": -1.7009254901960793
+   },
+   "0.98": {
+    "prose_clean": -1.4553464052287588,
+    "prose_periodB": -1.551767320261439,
+    "names_clean": -1.7479294117647068,
+    "names_periodB": -1.7944470588235304,
+    "periodB_mean": -1.6731071895424847
+   },
+   "0.95": {
+    "prose_clean": -1.4673398692810469,
+    "prose_periodB": -1.5545529411764718,
+    "names_clean": -1.770096732026145,
+    "names_periodB": -1.8124967320261447,
+    "periodB_mean": -1.6835248366013082
+   },
+   "0.9": {
+    "prose_clean": -1.466203921568628,
+    "prose_periodB": -1.545040522875818,
+    "names_clean": -1.7640666666666678,
+    "names_periodB": -1.802652287581701,
+    "periodB_mean": -1.6738464052287596
+   },
+   "0.8": {
+    "prose_clean": -1.4958718954248373,
+    "prose_periodB": -1.5631934640522887,
+    "names_clean": -1.8144535947712424,
+    "names_periodB": -1.847484967320262,
+    "periodB_mean": -1.7053392156862754
+   },
+   "0.6": {
+    "prose_clean": -1.5616326797385631,
+    "prose_periodB": -1.614112418300654,
+    "names_clean": -1.914797385620915,
+    "names_periodB": -1.9407137254901963,
+    "periodB_mean": -1.7774130718954253
+   }
+  },
+  "lam": 0.98,
+  "frozen_at": "2026-12-10 13:00"
+ }
+}

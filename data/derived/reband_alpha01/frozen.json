@@ -1,0 +1,1319 @@
+{
+ "workstream": "M8.51 (H269)",
+ "frozen_at": "2026-12-06 19:01:26 EST",
+ "alpha_family_wise": 0.01,
+ "wilson": "95%, z = 1.959964, on every control rate",
+ "band_rule": {
+  "closed": "rate >= 0.80",
+  "evidence against": "0.50 <= rate < 0.80",
+  "too weak to decide": "rate < 0.50",
+  "supported": "a band is 'supported' when the Wilson lower bound is at or above the band's lower cutoff; the band itself is the band of the point estimate",
+  "row": "a ledger row takes the band of its lowest-rate cell (a row is as strong as its weakest cell)"
+ },
+ "other_languages": {
+  "source": "results/other_languages.json, homophonic.<lang>.<target> (20 genuine simulations, 20 shuffles of the real cipher, one shuffled copy per simulation); no recomputation of solves",
+  "rows": {
+   "H152": [
+    "en",
+    "B1p2_B3",
+    "English, B1 part 2 + B3 (reference)"
+   ],
+   "H154": [
+    "es",
+    "B3",
+    "Spanish, B3"
+   ],
+   "H155": [
+    "fr",
+    "B3",
+    "French, B3"
+   ],
+   "H156": [
+    "de",
+    "B3",
+    "German, B3"
+   ],
+   "H157": [
+    "la",
+    "B3",
+    "Latin, B3"
+   ],
+   "H158": [
+    "it",
+    "B3",
+    "Italian, B3"
+   ],
+   "H159": [
+    "nl",
+    "B3",
+    "Dutch, B3"
+   ],
+   "H160": [
+    "es",
+    "B1p2_B3",
+    "Spanish, B1 part 2 + B3"
+   ],
+   "H161": [
+    "fr",
+    "B1p2_B3",
+    "French, B1 part 2 + B3"
+   ],
+   "H162": [
+    "de",
+    "B1p2_B3",
+    "German, B1 part 2 + B3"
+   ],
+   "H163": [
+    "la",
+    "B1p2_B3",
+    "Latin, B1 part 2 + B3"
+   ],
+   "H164": [
+    "it",
+    "B1p2_B3",
+    "Italian, B1 part 2 + B3"
+   ],
+   "H165": [
+    "nl",
+    "B1p2_B3",
+    "Dutch, B1 part 2 + B3"
+   ]
+  },
+  "brief_rows": [
+   "H152",
+   "H159",
+   "H161",
+   "H164"
+  ],
+  "family": "primary: one language per row, so family size 1 and z_0.01 = 2.3263 (one-sided); sensitivity: Bonferroni over the 6 languages tested per cipher, alpha = 0.01/6, z = 2.9352",
+  "statistic": "other_languages.summarize: d = real - mean(20 shuffles), null sd sd_d = sd0*sqrt(1+1/20), threshold = z*sd_d",
+  "primary_rate": "parametric power as the original defined it (Gaussian genuine side with the shuffle noise deconvolved); the band is the band of this number",
+  "interval": "Wilson 95% on the empirical count of the 20 simulations whose lift (genuine - one shuffle) exceeds the threshold (model-free, conservative because a single-shuffle lift is noisier than the 20-shuffle test); and a 5,000-draw bootstrap percentile interval on the parametric power",
+  "bootstrap_seed": 851,
+  "check": "at z = 1.645 the module must reproduce the stored power_at_5pct and power_at_5pct_empirical"
+ },
+ "number_maps": {
+  "family": "50 rules per cipher; family-wise null = max over rules of the leave-one-out z of each shuffle",
+  "rows": {
+   "H032": [
+    [
+     "mod20",
+     "mod21",
+     "mod22",
+     "mod23",
+     "mod24",
+     "mod25",
+     "mod26",
+     "mod27",
+     "mod28",
+     "mod29",
+     "mod30",
+     "mod31",
+     "mod32",
+     "mod33",
+     "mod34",
+     "mod35",
+     "mod36",
+     "mod37",
+     "mod38",
+     "mod39",
+     "mod40",
+     "mod52"
+    ],
+    [
+     "B3",
+     "B1",
+     "B1p2"
+    ],
+    "closed"
+   ],
+   "H033": [
+    [
+     "affine24",
+     "affine25",
+     "affine26"
+    ],
+    [
+     "B3",
+     "B1",
+     "B1p2"
+    ],
+    "closed"
+   ],
+   "H034": [
+    [
+     "last1"
+    ],
+    [
+     "B3",
+     "B1"
+    ],
+    "closed"
+   ],
+   "H035": [
+    [
+     "last1"
+    ],
+    [
+     "B1p2"
+    ],
+    "evidence against"
+   ],
+   "H036": [
+    [
+     "last2"
+    ],
+    [
+     "B3",
+     "B1"
+    ],
+    "closed"
+   ],
+   "H037": [
+    [
+     "last2"
+    ],
+    [
+     "B1p2"
+    ],
+    "too weak to decide"
+   ],
+   "H038": [
+    [
+     "dsum",
+     "droot",
+     "firstlast"
+    ],
+    [
+     "B3",
+     "B1",
+     "B1p2"
+    ],
+    "closed"
+   ],
+   "H039": [
+    [
+     "stream2o0",
+     "stream2o1"
+    ],
+    [
+     "B3",
+     "B1"
+    ],
+    "closed"
+   ],
+   "H040": [
+    [
+     "stream2o0",
+     "stream2o1"
+    ],
+    [
+     "B1p2"
+    ],
+    "evidence against"
+   ],
+   "H041": [
+    [
+     "stream3o0",
+     "stream3o1",
+     "stream3o2"
+    ],
+    [
+     "B3",
+     "B1",
+     "B1p2"
+    ],
+    "too weak to decide"
+   ],
+   "H042": [
+    [
+     "rev_doi"
+    ],
+    [
+     "B3",
+     "B1",
+     "B1p2"
+    ],
+    "closed"
+   ],
+   "H043": [
+    [
+     "div3",
+     "div4",
+     "div5",
+     "div6",
+     "div7",
+     "div8",
+     "div9",
+     "div10"
+    ],
+    [
+     "B3"
+    ],
+    "closed"
+   ],
+   "H044": [
+    [
+     "div2"
+    ],
+    [
+     "B3"
+    ],
+    "evidence against"
+   ],
+   "H045": [
+    [
+     "div6",
+     "div7",
+     "div8",
+     "div9",
+     "div10"
+    ],
+    [
+     "B1"
+    ],
+    "closed"
+   ],
+   "H046": [
+    [
+     "div4",
+     "div5"
+    ],
+    [
+     "B1"
+    ],
+    "evidence against"
+   ],
+   "H047": [
+    [
+     "div2",
+     "div3"
+    ],
+    [
+     "B1"
+    ],
+    "too weak to decide"
+   ],
+   "H048": [
+    [
+     "div10"
+    ],
+    [
+     "B1p2"
+    ],
+    "closed"
+   ],
+   "H049": [
+    [
+     "div8",
+     "div9"
+    ],
+    [
+     "B1p2"
+    ],
+    "evidence against"
+   ],
+   "H050": [
+    [
+     "div2",
+     "div3",
+     "div4",
+     "div5",
+     "div6",
+     "div7"
+    ],
+    [
+     "B1p2"
+    ],
+    "too weak to decide"
+   ],
+   "H051": [
+    [
+     "diff26",
+     "progminus26",
+     "progplus26"
+    ],
+    [
+     "B3",
+     "B1",
+     "B1p2"
+    ],
+    "closed"
+   ]
+  },
+  "n_shuffles": 200,
+  "n_controls": 20,
+  "ctrl_shuffles_each": 2,
+  "seed": 12345,
+  "reuse": "the first 24 shuffles and first 10 controls are the stored ones; shuffles 24..199 use the original permutations rng([12345, 7, cipher index, j]) and solver seed base + 17*(j+1); new controls 10..19 use rng([12345, 851, cipher index, crc32(rule)]) and solver seeds base + 1000 + i, base + 5000 + 10*i + j",
+  "ciphers": [
+   "B3",
+   "B1",
+   "B1p2"
+  ],
+  "b2_negative_control": "not rerun (no control band depends on it)",
+  "t99_full": "the smallest t on a 0.005 grid with (1 + #{shuffle maxima >= t})/(N+1) + R*(1 - Phi(t)) <= 0.01, where N = 200 and R = number of rules of that cipher not rerun (union bound, Gaussian tail)",
+  "t99_quantile": "np.quantile of the 200 maxima over the rerun rules at 0.99 (a lower bound for the full family)",
+  "primary_threshold": "t99_full",
+  "control_z": "z of a control's score against the pooled shuffles of all that cell's controls (2 each), ddof = 1",
+  "control_rate": "share of the cell's controls with z > threshold",
+  "unrerun_cells": "banded from the stored 10 controls (pooled 20 shuffles) against the same t99_full, Wilson n = 10",
+  "real_cells": "the real ciphers are not re-solved; stored real scores are compared with the new 200-shuffle nulls",
+  "floor_claim_test": "report 1/(N+1) = 0.00498 against the claimed 0.04, the smallest real corrected p over rerun cells, and how many real cells fall below 0.04; corrected p = (1 + #{max >= z_real})/(N+1), plus the union-bound addition for rules not rerun as an upper figure",
+  "budget_s": 6600,
+  "order": "rules ascending by the summed single-solve time over the three ciphers (table below), all three ciphers of a rule together; before each rule the run projects elapsed + rule_cost*206*max(1, observed/estimated slowdown) and stops if it exceeds the budget; rules after the stop are 'not rerun'",
+  "rule_order": [
+   "rev_doi",
+   "affine24",
+   "affine25",
+   "affine26",
+   "poly5",
+   "poly6",
+   "mod24",
+   "progplus26",
+   "mod26",
+   "mod20",
+   "mod21",
+   "diff26",
+   "progminus26",
+   "mod23",
+   "mod22",
+   "mod25",
+   "droot",
+   "last1",
+   "mod30",
+   "mod36",
+   "mod37",
+   "dsum",
+   "mod38",
+   "mod33",
+   "mod52",
+   "mod40",
+   "mod32",
+   "mod35",
+   "mod31",
+   "mod27",
+   "mod39",
+   "mod34",
+   "mod28",
+   "mod29",
+   "div10",
+   "last2",
+   "stream3o2",
+   "div9",
+   "stream3o1",
+   "firstlast",
+   "div5",
+   "stream3o0",
+   "div4",
+   "div8",
+   "div2",
+   "div3",
+   "div6",
+   "stream2o1",
+   "stream2o0",
+   "div7"
+  ],
+  "solve_time_s": {
+   "mod20": {
+    "B3": {
+     "mode": "mono",
+     "k": 20,
+     "t1_s": 0.266
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 20,
+     "t1_s": 0.173
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 20,
+     "t1_s": 0.121
+    }
+   },
+   "mod21": {
+    "B3": {
+     "mode": "mono",
+     "k": 21,
+     "t1_s": 0.17
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 21,
+     "t1_s": 0.264
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 21,
+     "t1_s": 0.131
+    }
+   },
+   "mod22": {
+    "B3": {
+     "mode": "mono",
+     "k": 22,
+     "t1_s": 0.163
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 22,
+     "t1_s": 0.363
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 22,
+     "t1_s": 0.111
+    }
+   },
+   "mod23": {
+    "B3": {
+     "mode": "mono",
+     "k": 23,
+     "t1_s": 0.159
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 23,
+     "t1_s": 0.35
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 23,
+     "t1_s": 0.124
+    }
+   },
+   "mod24": {
+    "B3": {
+     "mode": "mono",
+     "k": 24,
+     "t1_s": 0.152
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 24,
+     "t1_s": 0.167
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 24,
+     "t1_s": 0.118
+    }
+   },
+   "mod25": {
+    "B3": {
+     "mode": "mono",
+     "k": 25,
+     "t1_s": 0.161
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 25,
+     "t1_s": 0.38
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 25,
+     "t1_s": 0.114
+    }
+   },
+   "mod26": {
+    "B3": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.155
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.26
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.14
+    }
+   },
+   "mod27": {
+    "B3": {
+     "mode": "homo",
+     "k": 27,
+     "t1_s": 0.266
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 27,
+     "t1_s": 0.72
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 27,
+     "t1_s": 0.164
+    }
+   },
+   "mod28": {
+    "B3": {
+     "mode": "homo",
+     "k": 28,
+     "t1_s": 0.29
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 28,
+     "t1_s": 0.99
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 28,
+     "t1_s": 0.174
+    }
+   },
+   "mod29": {
+    "B3": {
+     "mode": "homo",
+     "k": 29,
+     "t1_s": 0.256
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 29,
+     "t1_s": 1.31
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 29,
+     "t1_s": 0.168
+    }
+   },
+   "mod30": {
+    "B3": {
+     "mode": "homo",
+     "k": 30,
+     "t1_s": 0.25
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 30,
+     "t1_s": 0.377
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 30,
+     "t1_s": 0.169
+    }
+   },
+   "mod31": {
+    "B3": {
+     "mode": "homo",
+     "k": 31,
+     "t1_s": 0.261
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 31,
+     "t1_s": 0.69
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 31,
+     "t1_s": 0.176
+    }
+   },
+   "mod32": {
+    "B3": {
+     "mode": "homo",
+     "k": 32,
+     "t1_s": 0.3
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 32,
+     "t1_s": 0.621
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 32,
+     "t1_s": 0.178
+    }
+   },
+   "mod33": {
+    "B3": {
+     "mode": "homo",
+     "k": 33,
+     "t1_s": 0.265
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 33,
+     "t1_s": 0.527
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 33,
+     "t1_s": 0.203
+    }
+   },
+   "mod34": {
+    "B3": {
+     "mode": "homo",
+     "k": 34,
+     "t1_s": 0.251
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 34,
+     "t1_s": 0.806
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 34,
+     "t1_s": 0.183
+    }
+   },
+   "mod35": {
+    "B3": {
+     "mode": "homo",
+     "k": 35,
+     "t1_s": 0.284
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 35,
+     "t1_s": 0.648
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 35,
+     "t1_s": 0.186
+    }
+   },
+   "mod36": {
+    "B3": {
+     "mode": "homo",
+     "k": 36,
+     "t1_s": 0.254
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 36,
+     "t1_s": 0.448
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 36,
+     "t1_s": 0.183
+    }
+   },
+   "mod37": {
+    "B3": {
+     "mode": "homo",
+     "k": 37,
+     "t1_s": 0.264
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 37,
+     "t1_s": 0.456
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 37,
+     "t1_s": 0.184
+    }
+   },
+   "mod38": {
+    "B3": {
+     "mode": "homo",
+     "k": 38,
+     "t1_s": 0.264
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 38,
+     "t1_s": 0.546
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 38,
+     "t1_s": 0.183
+    }
+   },
+   "mod39": {
+    "B3": {
+     "mode": "homo",
+     "k": 39,
+     "t1_s": 0.256
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 39,
+     "t1_s": 0.704
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 39,
+     "t1_s": 0.195
+    }
+   },
+   "mod40": {
+    "B3": {
+     "mode": "homo",
+     "k": 40,
+     "t1_s": 0.263
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 40,
+     "t1_s": 0.584
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 40,
+     "t1_s": 0.188
+    }
+   },
+   "mod52": {
+    "B3": {
+     "mode": "homo",
+     "k": 52,
+     "t1_s": 0.278
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 52,
+     "t1_s": 0.532
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 52,
+     "t1_s": 0.199
+    }
+   },
+   "affine26": {
+    "B3": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.002
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.009
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.001
+    }
+   },
+   "affine25": {
+    "B3": {
+     "mode": "mono",
+     "k": 25,
+     "t1_s": 0.002
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 25,
+     "t1_s": 0.003
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 25,
+     "t1_s": 0.002
+    }
+   },
+   "affine24": {
+    "B3": {
+     "mode": "mono",
+     "k": 24,
+     "t1_s": 0.001
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 24,
+     "t1_s": 0.001
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 24,
+     "t1_s": 0.001
+    }
+   },
+   "last1": {
+    "B3": {
+     "mode": "mono",
+     "k": 10,
+     "t1_s": 0.224
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 10,
+     "t1_s": 0.368
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 10,
+     "t1_s": 0.133
+    }
+   },
+   "last2": {
+    "B3": {
+     "mode": "homo",
+     "k": 98,
+     "t1_s": 1.405
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 98,
+     "t1_s": 2.795
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 88,
+     "t1_s": 1.13
+    }
+   },
+   "dsum": {
+    "B3": {
+     "mode": "mono",
+     "k": 22,
+     "t1_s": 0.392
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 23,
+     "t1_s": 0.392
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 23,
+     "t1_s": 0.135
+    }
+   },
+   "droot": {
+    "B3": {
+     "mode": "mono",
+     "k": 9,
+     "t1_s": 0.286
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 9,
+     "t1_s": 0.268
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 9,
+     "t1_s": 0.146
+    }
+   },
+   "firstlast": {
+    "B3": {
+     "mode": "homo",
+     "k": 87,
+     "t1_s": 1.485
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 87,
+     "t1_s": 3.711
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 78,
+     "t1_s": 1.012
+    }
+   },
+   "poly5": {
+    "B3": {
+     "mode": "mono",
+     "k": 25,
+     "t1_s": 0.03
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 21,
+     "t1_s": 0.088
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 16,
+     "t1_s": 0.016
+    }
+   },
+   "poly6": {
+    "B3": {
+     "mode": "homo",
+     "k": 35,
+     "t1_s": 0.106
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 32,
+     "t1_s": 0.177
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 27,
+     "t1_s": 0.052
+    }
+   },
+   "stream2o0": {
+    "B3": {
+     "mode": "homo",
+     "k": 98,
+     "t1_s": 4.931
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 99,
+     "t1_s": 5.918
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 92,
+     "t1_s": 1.345
+    }
+   },
+   "stream2o1": {
+    "B3": {
+     "mode": "homo",
+     "k": 99,
+     "t1_s": 5.526
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 99,
+     "t1_s": 4.584
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 94,
+     "t1_s": 1.355
+    }
+   },
+   "stream3o0": {
+    "B3": {
+     "mode": "homo",
+     "k": 352,
+     "t1_s": 2.776
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 323,
+     "t1_s": 2.863
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 219,
+     "t1_s": 1.205
+    }
+   },
+   "stream3o1": {
+    "B3": {
+     "mode": "homo",
+     "k": 339,
+     "t1_s": 2.325
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 334,
+     "t1_s": 2.637
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 225,
+     "t1_s": 1.128
+    }
+   },
+   "stream3o2": {
+    "B3": {
+     "mode": "homo",
+     "k": 340,
+     "t1_s": 1.904
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 315,
+     "t1_s": 2.798
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 207,
+     "t1_s": 0.883
+    }
+   },
+   "rev_doi": {
+    "B3": {
+     "mode": "mono",
+     "k": 21,
+     "t1_s": 0.0
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 21,
+     "t1_s": 0.0
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 19,
+     "t1_s": 0.0
+    }
+   },
+   "div2": {
+    "B3": {
+     "mode": "homo",
+     "k": 176,
+     "t1_s": 3.572
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 226,
+     "t1_s": 4.404
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 177,
+     "t1_s": 1.152
+    }
+   },
+   "div3": {
+    "B3": {
+     "mode": "homo",
+     "k": 142,
+     "t1_s": 3.778
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 188,
+     "t1_s": 4.79
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 152,
+     "t1_s": 1.244
+    }
+   },
+   "div4": {
+    "B3": {
+     "mode": "homo",
+     "k": 116,
+     "t1_s": 2.605
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 155,
+     "t1_s": 3.629
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 132,
+     "t1_s": 1.188
+    }
+   },
+   "div5": {
+    "B3": {
+     "mode": "homo",
+     "k": 101,
+     "t1_s": 2.622
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 139,
+     "t1_s": 2.956
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 118,
+     "t1_s": 1.052
+    }
+   },
+   "div6": {
+    "B3": {
+     "mode": "homo",
+     "k": 89,
+     "t1_s": 7.723
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 132,
+     "t1_s": 1.863
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 110,
+     "t1_s": 0.987
+    }
+   },
+   "div7": {
+    "B3": {
+     "mode": "homo",
+     "k": 79,
+     "t1_s": 11.808
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 115,
+     "t1_s": 1.749
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 101,
+     "t1_s": 0.965
+    }
+   },
+   "div8": {
+    "B3": {
+     "mode": "homo",
+     "k": 74,
+     "t1_s": 4.929
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 110,
+     "t1_s": 1.58
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 93,
+     "t1_s": 0.914
+    }
+   },
+   "div9": {
+    "B3": {
+     "mode": "homo",
+     "k": 69,
+     "t1_s": 3.489
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 104,
+     "t1_s": 1.469
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 89,
+     "t1_s": 0.888
+    }
+   },
+   "div10": {
+    "B3": {
+     "mode": "homo",
+     "k": 61,
+     "t1_s": 1.756
+    },
+    "B1": {
+     "mode": "homo",
+     "k": 91,
+     "t1_s": 1.527
+    },
+    "B1p2": {
+     "mode": "homo",
+     "k": 77,
+     "t1_s": 0.89
+    }
+   },
+   "diff26": {
+    "B3": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.317
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.187
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.09
+    }
+   },
+   "progminus26": {
+    "B3": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.359
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.171
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.093
+    }
+   },
+   "progplus26": {
+    "B3": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.182
+    },
+    "B1": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.172
+    },
+    "B1p2": {
+     "mode": "mono",
+     "k": 26,
+     "t1_s": 0.104
+    }
+   }
+  },
+  "determinism_check": "recompute stored shuffle j = 0 and j = 23 for mod24, mod26 and affine26 on B3, B1 and B1p2; report whether they match to 1e-9"
+ },
+ "h134": {
+  "cell": "scan_B3fit/names_full",
+  "n_ciphers": 120,
+  "reps": 400,
+  "kinds": [
+   "shuffle",
+   "recency_local50"
+  ],
+  "statistic": "lr_pfw (Westfall-Young over kappa = 0.05, 0.1, 0.2, 0.3; p < alpha rejects)",
+  "fpr_cell": "scan_B3fit/iid_letters",
+  "fpr_n_ciphers": 80,
+  "seed_cipher": 851134,
+  "seed_null": 8510000,
+  "alpha": 0.01,
+  "reject": "p < 0.01 (strict, as the original used p < alpha)",
+  "also_reported": "rejection at p < 0.05 for continuity with the stored 0.925 / 0.900",
+  "band_cells": "the two null kinds; the row band is that of the lower rate",
+  "per_cipher_rng": "default_rng([seed_cipher, i]), resumable",
+  "why_regenerated": "the stored json keeps only rates at 0.05 from 40 ciphers and 100 null samples, not per-cipher p-values"
+ },
+ "h121": {
+  "scenario": "scan@B3 case A (drift-encoded with an M3 G_scan posterior draw, then numbers transposed)",
+  "n": 618,
+  "n_per_kind": 100,
+  "kinds": [
+   "none",
+   "period",
+   "columnar"
+  ],
+  "nulls": [
+   "shuffle",
+   "block",
+   "stepwalk"
+  ],
+  "families": [
+   "all_R",
+   "acf"
+  ],
+  "n_cal": 120,
+  "n_null": 600,
+  "band_cells": "acf family under the block and stepwalk nulls, period and columnar transpositions; the row band is that of the lowest of the four rates",
+  "seed": 851121,
+  "alpha": 0.01,
+  "reject": "corrected p < 0.01 and the family maximum at the true period or route (transposition_test.correct_hit)",
+  "real_cipher": "stored real B3 max z compared with the stored null_max_q99 for each null; no rescoring",
+  "why_regenerated": "the stored json keeps only rates at 0.05 and mean max z of 25 sims, not per-sim p-values"
+ },
+ "predevelopment_note": "Before this freeze one solve per number-map cell was timed (for the order and budget), one cell of each of H134 and H121 was run once to time it, and the stored files were opened to learn their structure. No number from those runs is reported."
+}

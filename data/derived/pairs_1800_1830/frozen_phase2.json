@@ -1,0 +1,700 @@
+{
+ "frozen_at": "2026-12-07T15:57:33",
+ "plan_sha256": "2c5e2344b2a622de06a2e325026745f2dc18a6ba7b693ee244bad73146858c1d",
+ "git_head_at_freeze": "795ec4e",
+ "plan": {
+  "workstream": "M8.58",
+  "hypothesis": "H276",
+  "phase": 2,
+  "decision": "approved 2026-12-07: (c) the keyed pairs only for the 1800-1849 headline, plus (a) the 86 held uncorrected-OCR pairs as a separate, labeled stratum; no download; no OCR cleaning",
+  "inputs": "held files only (data/derived/pairs_1800_1830/candidates.json, held_period.json, keyed_multivolume.json; the held Gutenberg mirror; the held Evans/ECCO TEI, Library of Congress parquet and Internet Archive text files); the old trials data/derived/edition_drift/power/trials_*.jsonl and pairs.json for the restated row",
+  "strata": {
+   "K (keyed, the headline)": {
+    "K1": "the three held TCP documents of imprint 1800: Evans N27804 (Edgar Huntly), ECCO K104624 (Ormond), Evans N28090 (Fox, Journal)",
+    "K2": "Gutenberg transcriptions of printings of 1800-1830 whose transcriber's note names the printing (by-eye read, 2026-12-07): Frankenstein 1818, Crabbe Poems 1808, Cambrian Tourist 1828",
+    "candidates": [
+     {
+      "pid": "K1_evans_N27804",
+      "cls": "K1",
+      "work": "Edgar Huntly, by Charles Brockden Brown",
+      "period": {
+       "src": "evans",
+       "id": "N27804"
+      },
+      "year": 1800,
+      "gut_ids": [
+       8223
+      ],
+      "why": "held Evans-TCP imprint 1800; Gutenberg title spelled Huntley (phase 1)"
+     },
+     {
+      "pid": "K1_ecco_K104624",
+      "cls": "K1",
+      "work": "Ormond, by Charles Brockden Brown",
+      "period": {
+       "src": "ecco",
+       "id": "K104624"
+      },
+      "year": 1800,
+      "gut_ids": [
+       36289,
+       36290,
+       36291
+      ],
+      "why": "held ECCO-TCP imprint 1800; Gutenberg copy split into three volumes (phase 1). Same work as the 1799 Evans pair on Gutenberg 36290 (a different printing; the Gutenberg volume overlaps); kept by choice; leave-out sensitivity frozen"
+     },
+     {
+      "pid": "K1_evans_N28090",
+      "cls": "K1",
+      "work": "A journal, by George Fox",
+      "period": {
+       "src": "evans",
+       "id": "N28090"
+      },
+      "year": 1800,
+      "gut_ids": [
+       75559,
+       75590
+      ],
+      "why": "held Evans-TCP imprint 1800; Gutenberg copy split into two volumes (phase 1)"
+     },
+     {
+      "pid": "K2_pg41445",
+      "cls": "K2",
+      "work": "Frankenstein, by Mary Shelley (1818 edition)",
+      "period": {
+       "gut_id": 41445
+      },
+      "year": 1818,
+      "gut_ids": [
+       42324
+      ],
+      "why": "Gutenberg 41445 note: produced from a photo-reprint of the 1818 edition; sibling Gutenberg 42324 is the 1831 revised edition"
+     },
+     {
+      "pid": "K2_pg57990",
+      "cls": "K2",
+      "work": "Poems, by George Crabbe (third edition, 1808)",
+      "period": {
+       "gut_id": 57990
+      },
+      "year": 1808,
+      "gut_ids": [
+       46858,
+       51003,
+       59204
+      ],
+      "why": "Gutenberg 57990 title page: third edition, Hatchard, 1808, from page images; copy is the Ward edition of 1905 in three Gutenberg volumes"
+     },
+     {
+      "pid": "K2_pg64127",
+      "cls": "K2",
+      "work": "The Cambrian Tourist (sixth edition, 1828)",
+      "period": {
+       "gut_id": 64127
+      },
+      "year": 1828,
+      "gut_ids": [
+       64132
+      ],
+      "why": "Gutenberg 64127 note: transcribed from the 1828 Whittaker edition; copy is Gutenberg 64132, the eighth edition of 1834"
+     }
+    ],
+    "excluded_after_by_eye_read": [
+     [
+      "Gutenberg 161 Sense and Sensibility",
+      "its '(1811)' is the author's date; no printing is named, so no period edition is established"
+     ],
+     [
+      "Gutenberg 42671 Pride and Prejudice",
+      "page images are from a twentieth-century collated edition (Internet Archive 'novelstextbasedo02austuoft'); only the title page imitates 1813"
+     ],
+     [
+      "Gutenberg 27219 Silius Italicus",
+      "Latin; and the sibling (27672) is the same 1823 Lemaire text with notes, so no second edition"
+     ],
+     [
+      "Gutenberg 32393, 2055, 56644, 18690, 18691, 43027, 14061, 44791",
+      "later books: the 'year' is a date inside the story or a birth year (phase 1 screen)"
+     ]
+    ],
+    "other_sources_searched": "Wright American Fiction as held is 1851-1875; DocSouth has no 1800-1830 document of 20,000 words or more with a Gutenberg copy; the other Evans-TCP 1800 documents have no Gutenberg copy (phase 1)"
+   },
+   "O (uncorrected OCR, a separate stratum)": {
+    "candidates": "the 86 entries of candidates.json held_pairs with class 'ocr', date_ok true and already_paired false (83 Library of Congress books, 3 Internet Archive items), each against the one Gutenberg copy phase 1 matched; no cleaning of the period text",
+    "never_pooled": "O is never added to K, to the 1800-1849 row, to any aggregate or to any band the verdict quotes; it measures OCR noise plus drift"
+   }
+  },
+  "acceptance": {
+   "rule": "as M8.26 (results/edition_drift.md, 'Pairs'): at least 70% of the period body's words inside aligned runs under both hyphen conventions, an aligned body of at least 20,000 words (both conventions), one pair per Gutenberg id and per work (largest aligned body wins); alignment = edition_drift.align_pair, unchanged",
+   "year": "imprint 1800-1849 (K) / 1800-1830 (O); K1 from the corpus metadata, K2 from the transcribed title page",
+   "uniqueness": "within each stratum; K also against the 345 old keyed pairs (a new K pair is dropped if one of its Gutenberg ids is already an old keyed pair), with the single exception of Ormond (ECCO 1800 against Gutenberg 36290, which is already the Gutenberg side of the Evans 1799 Ormond vol. II pair): kept, with a leave-out sensitivity",
+   "multi_volume_copies": "a Gutenberg copy in several volumes is the volumes' bodies (ngram.strip_gutenberg, via edition_drift.load_gut) joined by a blank line, in the order of the listed ids",
+   "failures": "a candidate that fails is reported with its numbers and does not enter any table"
+  },
+  "drift": "edition_drift.drift_stats through align_pair, both hyphen conventions: events per 10 words pooled (events / body words * 10), median pair, share of pairs above Beale's 0.062, size mix, windows; pooled by stratum and by decade of imprint; the 1800-1849 keyed drift restated with the 11 old pairs from edition_drift's pairs.json",
+  "power": {
+   "design": "the frozen 2 x 2 x 2 design of results/edition_drift.md, unchanged: edition_drift.run_unit, edition_drift.detected, edition_drift.CELLS, THR_GAIN (B3 3.71, B1 part 2 3.59), Z_HIT 7.0, WINDOW 12, TOP 3, targets B3 (618 numbers) and B1_part2 (314 numbers); headline cell = key numbered on the period edition / name list / Beale slips 0.062",
+   "units": "K: 12 units per accepted pair and target (units 0-3 are arm A, the pooled-table arm; all 12 are arm B, as the published 1800-1849 row); O: 4 units per accepted pair and target (arm A only)",
+   "seeds": {
+    "K_power": 2026120858,
+    "O_power": 2026120859,
+    "rng": "np.random.default_rng([seed, pair index, target index, unit]) inside run_unit; pair index = position among the accepted pairs of the stratum in the order of the candidate list (K) or sorted by (year, pid) (O)"
+   },
+   "prose_plaintext": "letters of another accepted pair's Gutenberg copy in the same stratum (run_unit's rule), at a random offset",
+   "one_process": "one process, NUMBA_NUM_THREADS=2, resumable (one JSON line per unit); a file STOP in data/derived/pairs_1800_1830 ends the run"
+  },
+  "statistics": {
+   "rate": "k/n over trials, pairs weighted by their trials, as M8.49",
+   "wilson": "Wilson 95% on trials (z = 1.959964)",
+   "clustered": "pair-clustered percentile bootstrap, 10,000 draws, seed 2026120860 (numpy.random.default_rng); pairs resampled with replacement within the stratum (restated rows: within each of the four imprint strata, via m849_drift_by_period.bootstrap, with the new K pairs added to the 1800-1849 stratum); all of a pair's trials kept together; one set of draws shared by the cells and the targets",
+   "conservative": "[min(clustered lower, Wilson lower), max(clustered upper, Wilson upper)]; every rule uses it",
+   "deff": "bootstrap variance / binomial variance",
+   "difference": "new K pairs minus the old 11 (1800-1849), headline cell: two independent clustered bootstraps (seeds 2026120860 and 2026120861), 2.5 and 97.5 percentiles of the difference; descriptive"
+  },
+  "rows_reported": [
+   "K new pairs alone (flagged too thin when under 10 pairs)",
+   "the old 1800-1849 row (11 pairs), reproduced from the stored trials first: B3 30/44 (arm A) and 72/132 (arm B), B1 part 2 2/44 and 5/132; editions to 1849 107/300 and 9/300",
+   "the restated 1800-1849 row: the old 11 + the accepted K pairs, arm A and arm B",
+   "the restated editions-to-1849 aggregate (arm A) and the restated pooled row",
+   "sensitivities of the restated 1800-1849 row: without Ormond; K1 only (TCP); K2 only (Gutenberg transcriptions)",
+   "descriptive: the keyed pairs printed 1800-1830 only (old 3 + new K), too thin if under 10",
+   "O stratum, apart: pairs passing, drift, power with intervals, never pooled"
+  ],
+  "bands": "results/acceptance_rule.md C on the rate: >= 0.80 closed, 0.50-0.80 evidence against, under 0.50 too weak to decide; 'determined' when the whole conservative interval lies in one band, else 'straddles'; too thin (under 10 pairs) = numbers printed, no rule uses them",
+  "decision_rules": {
+   "D1 restated 1800-1849 row usable alone": "usable for a target if it has at least 10 pairs and its band is determined in both arms (A and B) for that target; otherwise it may not be quoted alone",
+   "D2 the sentence for a key printed near 1822": "the restated editions-to-1849 aggregate (arm A) if its band is determined, with the restated 1800-1849 row and the new-only row beside it; the aggregate is the figure that carries the claim unless D1 holds for 1800-1849 alone",
+   "D3 the restated row moves": "for a target, the restated 1800-1849 headline rate (arm A) differs from the published 0.68 (B3) / 0.05 (B1 part 2) by at least 0.10 (B3) / 0.04 (B1 part 2) and the published rate lies outside the restated conservative interval; same for arm B against 0.55 / 0.04, with the published point as the reference. Also reported: whether the restated band differs from the published one",
+   "D4 O stratum": "no band is offered as a key claim; the headline-cell rate and interval are reported with the statement that they measure OCR noise plus drift; its drift and power are compared in words only with the 137 old OCR pairs (events 0.205 per 10 words; detection 0.13 / 0.06 for B3 and 0.02 / 0.01 for B1 part 2 at slips 0)",
+   "D5 reproduction": "R1: the old 1800-1849 row and editions-to-1849 aggregate above must reproduce from the stored trials before anything else is quoted; if not, the report says so and quotes no published figure"
+  },
+  "headline_sentence_template": "A B3-shaped (or B1-part-2-shaped) key numbered on a book printed in 1800-1849, hiding a name list with Beale-like slips, was found by the pipeline X of the time (interval), band Y",
+  "not_done": [
+   "no download",
+   "no OCR cleaning",
+   "no real cipher is scored",
+   "no shared module is edited",
+   "no threshold is re-estimated"
+  ]
+ },
+ "ocr_candidates": [
+  {
+   "key": "loc_pd_books:domesticmedicine00buch_1_djvu.txt",
+   "year": 1801,
+   "gut_id": 74359,
+   "containment": 0.6637
+  },
+  {
+   "key": "loc_pd_books:conversationsonp00font_0_djvu.txt",
+   "year": 1803,
+   "gut_id": 66559,
+   "containment": 0.9157
+  },
+  {
+   "key": "loc_pd_books:funeralorgriefal00stee_djvu.txt",
+   "year": 1803,
+   "gut_id": 55922,
+   "containment": 0.5357
+  },
+  {
+   "key": "loc_pd_books:poeticalworksofo00gold_djvu.txt",
+   "year": 1803,
+   "gut_id": 49723,
+   "containment": 0.5893
+  },
+  {
+   "key": "loc_pd_books:templeofnatureor00darw_djvu.txt",
+   "year": 1803,
+   "gut_id": 26861,
+   "containment": 0.9213
+  },
+  {
+   "key": "loc_pd_books:tourthroughoutso00barb_djvu.txt",
+   "year": 1803,
+   "gut_id": 36643,
+   "containment": 0.858
+  },
+  {
+   "key": "loc_pd_books:farmersboyruralp00bloo_djvu.txt",
+   "year": 1804,
+   "gut_id": 9092,
+   "containment": 0.684
+  },
+  {
+   "key": "loc_pd_books:shipwreckpo00falc_djvu.txt",
+   "year": 1804,
+   "gut_id": 69336,
+   "containment": 0.5003
+  },
+  {
+   "key": "ia:ia_virginia_1801_1822:V0042",
+   "year": 1805,
+   "gut_id": 58860,
+   "containment": 0.916
+  },
+  {
+   "key": "loc_pd_books:strangerinfrance00carr_djvu.txt",
+   "year": 1805,
+   "gut_id": 20296,
+   "containment": 0.8193
+  },
+  {
+   "key": "loc_pd_books:truerelationofh00buny_djvu.txt",
+   "year": 1806,
+   "gut_id": 395,
+   "containment": 0.641
+  },
+  {
+   "key": "ia:ia_virginia_1801_1822:V3311",
+   "year": 1807,
+   "gut_id": 71259,
+   "containment": 0.9447
+  },
+  {
+   "key": "loc_pd_books:botanicgardenpoe00darw_djvu.txt",
+   "year": 1807,
+   "gut_id": 9612,
+   "containment": 0.539
+  },
+  {
+   "key": "loc_pd_books:detailedaccounto00stut_djvu.txt",
+   "year": 1807,
+   "gut_id": 66641,
+   "containment": 0.9087
+  },
+  {
+   "key": "loc_pd_books:nocrossnocrowndi01penn_djvu.txt",
+   "year": 1807,
+   "gut_id": 44895,
+   "containment": 0.792
+  },
+  {
+   "key": "loc_pd_books:theoryofmoralsen00smit_2_djvu.txt",
+   "year": 1809,
+   "gut_id": 67363,
+   "containment": 0.6133
+  },
+  {
+   "key": "loc_pd_books:boroughpoe00crab_djvu.txt",
+   "year": 1810,
+   "gut_id": 5210,
+   "containment": 0.6977
+  },
+  {
+   "key": "loc_pd_books:microcosmography00ear_djvu.txt",
+   "year": 1811,
+   "gut_id": 26425,
+   "containment": 0.8827
+  },
+  {
+   "key": "loc_pd_books:someremarkablepa01dodd_djvu.txt",
+   "year": 1811,
+   "gut_id": 11253,
+   "containment": 0.5303
+  },
+  {
+   "key": "loc_pd_books:fatherdaughterta00opie_djvu.txt",
+   "year": 1812,
+   "gut_id": 49621,
+   "containment": 0.8557
+  },
+  {
+   "key": "loc_pd_books:hudibrasinthreep00bu_djvu.txt",
+   "year": 1812,
+   "gut_id": 4937,
+   "containment": 0.561
+  },
+  {
+   "key": "loc_pd_books:isleofpalmsother00wil_djvu.txt",
+   "year": 1812,
+   "gut_id": 38741,
+   "containment": 0.8613
+  },
+  {
+   "key": "loc_pd_books:juvenilelavater00brew_djvu.txt",
+   "year": 1812,
+   "gut_id": 48001,
+   "containment": 0.885
+  },
+  {
+   "key": "loc_pd_books:essayonprinciple00wood_djvu.txt",
+   "year": 1813,
+   "gut_id": 64890,
+   "containment": 0.588
+  },
+  {
+   "key": "loc_pd_books:historyofpersecu00cha_djvu.txt",
+   "year": 1813,
+   "gut_id": 61641,
+   "containment": 0.9323
+  },
+  {
+   "key": "loc_pd_books:travelsininterio00park_0_djvu.txt",
+   "year": 1813,
+   "gut_id": 74976,
+   "containment": 0.865
+  },
+  {
+   "key": "loc_pd_books:journalofvoyagef00kohl_0_djvu.txt",
+   "year": 1814,
+   "gut_id": 15436,
+   "containment": 0.8743
+  },
+  {
+   "key": "loc_pd_books:apparitionsormys00tayl_djvu.txt",
+   "year": 1815,
+   "gut_id": 31341,
+   "containment": 0.9237
+  },
+  {
+   "key": "loc_pd_books:tourthroughsomep00bern_djvu.txt",
+   "year": 1815,
+   "gut_id": 13377,
+   "containment": 0.9157
+  },
+  {
+   "key": "loc_pd_books:classicaldiction02lemp_djvu.txt",
+   "year": 1816,
+   "gut_id": 68769,
+   "containment": 0.6477
+  },
+  {
+   "key": "loc_pd_books:historyofbuccane00burn_djvu.txt",
+   "year": 1816,
+   "gut_id": 37116,
+   "containment": 0.8343
+  },
+  {
+   "key": "loc_pd_books:journalofyoungma00wate_djvu.txt",
+   "year": 1816,
+   "gut_id": 27763,
+   "containment": 0.5827
+  },
+  {
+   "key": "loc_pd_books:nightthoughtsonl00youn4_djvu.txt",
+   "year": 1816,
+   "gut_id": 33156,
+   "containment": 0.508
+  },
+  {
+   "key": "loc_pd_books:travelsininterio00mawe_1_djvu.txt",
+   "year": 1816,
+   "gut_id": 50653,
+   "containment": 0.7353
+  },
+  {
+   "key": "loc_pd_books:charactersofsh00hazl_djvu.txt",
+   "year": 1817,
+   "gut_id": 5085,
+   "containment": 0.9053
+  },
+  {
+   "key": "loc_pd_books:morningswalkfrom00phil_djvu.txt",
+   "year": 1817,
+   "gut_id": 31253,
+   "containment": 0.8147
+  },
+  {
+   "key": "ia:ia_virginia_1801_1822:V0055",
+   "year": 1818,
+   "gut_id": 171,
+   "containment": 0.8627
+  },
+  {
+   "key": "loc_pd_books:worksofmrschapon00chap_djvu.txt",
+   "year": 1818,
+   "gut_id": 35890,
+   "containment": 0.5277
+  },
+  {
+   "key": "loc_pd_books:missionfromcapec00bowd_0_djvu.txt",
+   "year": 1819,
+   "gut_id": 77375,
+   "containment": 0.8817
+  },
+  {
+   "key": "loc_pd_books:novanglusmassach00adams_djvu.txt",
+   "year": 1819,
+   "gut_id": 45205,
+   "containment": 0.9043
+  },
+  {
+   "key": "loc_pd_books:memorabilia00sava_djvu.txt",
+   "year": 1820,
+   "gut_id": 67755,
+   "containment": 0.8897
+  },
+  {
+   "key": "loc_pd_books:narrativeofadven01jewi_djvu.txt",
+   "year": 1820,
+   "gut_id": 38010,
+   "containment": 0.7967
+  },
+  {
+   "key": "loc_pd_books:robinhoodcollect00rit_djvu.txt",
+   "year": 1820,
+   "gut_id": 56926,
+   "containment": 0.8173
+  },
+  {
+   "key": "loc_pd_books:terencesandrianc00tere_djvu.txt",
+   "year": 1820,
+   "gut_id": 72921,
+   "containment": 0.871
+  },
+  {
+   "key": "loc_pd_books:tabletalk00hazl_djvu.txt",
+   "year": 1821,
+   "gut_id": 3020,
+   "containment": 0.9087
+  },
+  {
+   "key": "loc_pd_books:tenyearsexile00sta_djvu.txt",
+   "year": 1821,
+   "gut_id": 16245,
+   "containment": 0.8607
+  },
+  {
+   "key": "loc_pd_books:commonsensebiddi00metc_djvu.txt",
+   "year": 1822,
+   "gut_id": 66990,
+   "containment": 0.9387
+  },
+  {
+   "key": "loc_pd_books:politicalfragmen00stob_djvu.txt",
+   "year": 1822,
+   "gut_id": 75184,
+   "containment": 0.939
+  },
+  {
+   "key": "loc_pd_books:poweroffaithexe00grah_djvu.txt",
+   "year": 1822,
+   "gut_id": 16276,
+   "containment": 0.7033
+  },
+  {
+   "key": "loc_pd_books:specimensofrus00bowr_djvu.txt",
+   "year": 1822,
+   "gut_id": 78744,
+   "containment": 0.8167
+  },
+  {
+   "key": "loc_pd_books:confessionsofe00dequ_djvu.txt",
+   "year": 1823,
+   "gut_id": 2040,
+   "containment": 0.8637
+  },
+  {
+   "key": "loc_pd_books:criticalexamina00anne_djvu.txt",
+   "year": 1823,
+   "gut_id": 38102,
+   "containment": 0.9107
+  },
+  {
+   "key": "loc_pd_books:merchantofvenice21shak_djvu.txt",
+   "year": 1823,
+   "gut_id": 12578,
+   "containment": 0.5473
+  },
+  {
+   "key": "loc_pd_books:notpaulbutjesus00bent_djvu.txt",
+   "year": 1823,
+   "gut_id": 42984,
+   "containment": 0.8693
+  },
+  {
+   "key": "loc_pd_books:treatiseonsituat00taci_djvu.txt",
+   "year": 1823,
+   "gut_id": 7524,
+   "containment": 0.5877
+  },
+  {
+   "key": "loc_pd_books:christiansguidet00gaha_djvu.txt",
+   "year": 1824,
+   "gut_id": 62988,
+   "containment": 0.6653
+  },
+  {
+   "key": "loc_pd_books:fivepebblesfromb00engl_0_djvu.txt",
+   "year": 1824,
+   "gut_id": 19879,
+   "containment": 0.8887
+  },
+  {
+   "key": "loc_pd_books:guidetomountsbay00pari_djvu.txt",
+   "year": 1824,
+   "gut_id": 48116,
+   "containment": 0.9247
+  },
+  {
+   "key": "loc_pd_books:memoirsofgeneral00knap_djvu.txt",
+   "year": 1824,
+   "gut_id": 7449,
+   "containment": 0.757
+  },
+  {
+   "key": "loc_pd_books:tusculandisputat00cice_djvu.txt",
+   "year": 1824,
+   "gut_id": 14988,
+   "containment": 0.5943
+  },
+  {
+   "key": "loc_pd_books:lettersfromspain00whit_djvu.txt",
+   "year": 1825,
+   "gut_id": 48203,
+   "containment": 0.9397
+  },
+  {
+   "key": "loc_pd_books:livesofdrjohndo00walt_djvu.txt",
+   "year": 1825,
+   "gut_id": 13139,
+   "containment": 0.5027
+  },
+  {
+   "key": "loc_pd_books:subalternorsketc00glei_djvu.txt",
+   "year": 1825,
+   "gut_id": 73476,
+   "containment": 0.7917
+  },
+  {
+   "key": "loc_pd_books:twobooksoffranci00bac_djvu.txt",
+   "year": 1825,
+   "gut_id": 5500,
+   "containment": 0.7607
+  },
+  {
+   "key": "loc_pd_books:anecdotesofsamue00pioz_djvu.txt",
+   "year": 1826,
+   "gut_id": 2423,
+   "containment": 0.9
+  },
+  {
+   "key": "loc_pd_books:rasselasprinceof01john_djvu.txt",
+   "year": 1826,
+   "gut_id": 652,
+   "containment": 0.901
+  },
+  {
+   "key": "loc_pd_books:voyagetosouthame00frac_djvu.txt",
+   "year": 1826,
+   "gut_id": 74661,
+   "containment": 0.9713
+  },
+  {
+   "key": "loc_pd_books:wildoats01okee_djvu.txt",
+   "year": 1826,
+   "gut_id": 39060,
+   "containment": 0.624
+  },
+  {
+   "key": "loc_pd_books:apologyfortruech02barc_djvu.txt",
+   "year": 1827,
+   "gut_id": 56487,
+   "containment": 0.7707
+  },
+  {
+   "key": "loc_pd_books:conversationsonn00marc_1_djvu.txt",
+   "year": 1827,
+   "gut_id": 36691,
+   "containment": 0.5617
+  },
+  {
+   "key": "loc_pd_books:epicureantale00moor_1_djvu.txt",
+   "year": 1827,
+   "gut_id": 49332,
+   "containment": 0.9057
+  },
+  {
+   "key": "loc_pd_books:lifeofcardinal00cave_djvu.txt",
+   "year": 1827,
+   "gut_id": 54043,
+   "containment": 0.888
+  },
+  {
+   "key": "loc_pd_books:someaccountoflla00simp_djvu.txt",
+   "year": 1827,
+   "gut_id": 39590,
+   "containment": 0.907
+  },
+  {
+   "key": "loc_pd_books:substanceofjourn00west_djvu.txt",
+   "year": 1827,
+   "gut_id": 22254,
+   "containment": 0.6007
+  },
+  {
+   "key": "loc_pd_books:villageinmountai00wild_djvu.txt",
+   "year": 1827,
+   "gut_id": 10831,
+   "containment": 0.905
+  },
+  {
+   "key": "loc_pd_books:austria00shob_djvu.txt",
+   "year": 1828,
+   "gut_id": 42826,
+   "containment": 0.945
+  },
+  {
+   "key": "loc_pd_books:bookofcommonpray00epis_2_djvu.txt",
+   "year": 1828,
+   "gut_id": 29622,
+   "containment": 0.521
+  },
+  {
+   "key": "loc_pd_books:descentofdanubef00plan_djvu.txt",
+   "year": 1828,
+   "gut_id": 78472,
+   "containment": 0.924
+  },
+  {
+   "key": "loc_pd_books:advicetoyoungm00cobb_djvu.txt",
+   "year": 1829,
+   "gut_id": 15510,
+   "containment": 0.8223
+  },
+  {
+   "key": "loc_pd_books:aidstoreflection01cole_djvu.txt",
+   "year": 1829,
+   "gut_id": 44795,
+   "containment": 0.5567
+  },
+  {
+   "key": "loc_pd_books:generalhistoryof00peter_djvu.txt",
+   "year": 1829,
+   "gut_id": 56619,
+   "containment": 0.6573
+  },
+  {
+   "key": "loc_pd_books:memoirsofladyfa00fans_djvu.txt",
+   "year": 1829,
+   "gut_id": 6064,
+   "containment": 0.8027
+  },
+  {
+   "key": "loc_pd_books:civilizationofin00jack_djvu.txt",
+   "year": 1830,
+   "gut_id": 55063,
+   "containment": 0.97
+  },
+  {
+   "key": "loc_pd_books:lettersondemonol00sco_djvu.txt",
+   "year": 1830,
+   "gut_id": 14461,
+   "containment": 0.847
+  },
+  {
+   "key": "loc_pd_books:lifeoflordbyron00galt_djvu.txt",
+   "year": 1830,
+   "gut_id": 10421,
+   "containment": 0.767
+  },
+  {
+   "key": "loc_pd_books:vicarofwakefield00gold_6_djvu.txt",
+   "year": 1830,
+   "gut_id": 2667,
+   "containment": 0.7713
+  }
+ ],
+ "preregistration_md": "## Pre-registration (phase 2)\n\nDecision (approved 2026-12-07): option (c) plus (a). No download, no OCR cleaning. Frozen before any aligned drift figure or power trial of phase 2 was computed; the plan is `PLAN2` in `beale/m858_pairs_1800_1830.py`, written with its hash to `data/derived/pairs_1800_1830/frozen_phase2.json`, and `run2` and `analyze2` refuse to start unless the two agree. Committed as 'M8.58: analysis plan and thresholds frozen before phase 2'. What was read before the freeze: phase 1's candidate files, and by eye the openings of the Gutenberg transcription candidates (below). No pair of this phase had been aligned.\n\n**Strata.**\n\n- **K, keyed (the headline).** K1: the three held TCP documents of imprint 1800 (Evans N27804 Edgar Huntly, ECCO K104624 Ormond, Evans N28090 Fox's Journal). K2: Gutenberg transcriptions of 1800-1830 printings whose transcriber's note or title page names the printing, read by eye on 2026-12-07: Frankenstein (Gutenberg 41445, a photo-reprint of the 1818 edition, against Gutenberg 42324, the 1831 revision), Crabbe's Poems (57990, third edition 1808, against the three volumes of the 1905 Ward edition, 46858, 51003, 59204), The Cambrian Tourist (64127, sixth edition 1828, against 64132, the eighth edition 1834).\n- **Excluded after the by-eye read:**\n  - Gutenberg 161 Sense and Sensibility: its '(1811)' is the author's date; no printing is named, so no period edition is established.\n  - Gutenberg 42671 Pride and Prejudice: page images are from a twentieth-century collated edition (Internet Archive 'novelstextbasedo02austuoft'); only the title page imitates 1813.\n  - Gutenberg 27219 Silius Italicus: Latin; and the sibling (27672) is the same 1823 Lemaire text with notes, so no second edition.\n  - Gutenberg 32393, 2055, 56644, 18690, 18691, 43027, 14061, 44791: later books: the 'year' is a date inside the story or a birth year (phase 1 screen).\n- No other keyed source reaches 1800-1830 (Wright as held is 1851-1875; DocSouth has no document of 20,000 words or more with a Gutenberg copy; the other Evans-TCP 1800 documents have no Gutenberg copy).\n- **O, uncorrected OCR (a separate stratum).** The 86 held candidates (83 Library of Congress books and 3 Internet Archive items; imprint 1800-1830, date check passed, not already paired), each against the one Gutenberg copy phase 1 matched, with no cleaning. O is never added to K, to the 1800-1849 row, to an aggregate or to any band the verdict quotes: it measures OCR noise plus drift.\n\n**Acceptance (as M8.26, `edition_drift.align_pair` unchanged).** At least 70% of the period body's words inside aligned runs under both hyphen conventions; an aligned body of at least 20,000 words; one pair per Gutenberg id and per work within a stratum (the largest aligned body wins); K also against the 345 old keyed pairs. Exception, decided here: Ormond (ECCO 1800) is kept although Gutenberg 36290 is also the Gutenberg side of the Evans 1799 Ormond vol. II pair (a different printing, so a different pair of editions); a leave-out sensitivity is frozen. A multi-volume Gutenberg copy is the volumes' bodies joined by a blank line. A candidate that fails is reported with its numbers and enters no table.\n\n**Drift.** Events per 10 words (pooled, hyphenated word as one word and as two), median pair, share of pairs above Beale's 0.062, size mix and 1,000- and 3,000-word windows, by stratum and by decade of imprint; the 1800-1849 keyed drift is restated with the 11 old pairs.\n\n**Power.** The frozen 2 x 2 x 2 design of `results/edition_drift.md`, unchanged (`edition_drift.run_unit`, `detected`, `CELLS`; gain thresholds 3.71 for B3 and 3.59 for B1 part 2; z 7.0; window 12; top 3). K: 12 units per accepted pair and target (units 0-3 = arm A, the pooled-table arm; all 12 = arm B, the published 1800-1849 row's arm); O: 4 units per pair and target. Power seeds 2026120858 (K) and 2026120859 (O); prose plaintext from another pair of the same stratum; one process, `NUMBA_NUM_THREADS=2`.\n\n**Statistics.** Rate k/n over trials; Wilson 95%; pair-clustered percentile bootstrap (10,000 draws, seed 2026120860, pairs resampled with replacement within the stratum; for the restated rows within each of the four imprint strata, as M8.49, with the new K pairs added to the 1800-1849 stratum); conservative interval = [min of lowers, max of uppers] of the two; design effect; leave-one-pair-out. New K pairs minus the old 11: two independent clustered bootstraps (seeds 2026120860 and 2026120861), descriptive.\n\n**Rows reported.** K new alone (too thin when under 10 pairs); the old 1800-1849 row reproduced first from the stored trials; the restated 1800-1849 row (old 11 + accepted K), arm A and arm B; the restated editions-to-1849 aggregate and pooled row; sensitivities of the restated row (without Ormond, K1 only, K2 only); the keyed pairs printed 1800-1830 only (old 3 + new K), descriptive; O apart.\n\n**Bands and rules.** Bands per `results/acceptance_rule.md` C on the rate (0.80 or more closed, 0.50-0.80 evidence against, under 0.50 too weak to decide); 'determined' when the whole conservative interval lies in one band; the coordinator rebands.\n\n- **D1 restated 1800-1849 row usable alone.** usable for a target if it has at least 10 pairs and its band is determined in both arms (A and B) for that target; otherwise it may not be quoted alone.\n- **D2 the sentence for a key printed near 1822.** the restated editions-to-1849 aggregate (arm A) if its band is determined, with the restated 1800-1849 row and the new-only row beside it; the aggregate is the figure that carries the claim unless D1 holds for 1800-1849 alone.\n- **D3 the restated row moves.** for a target, the restated 1800-1849 headline rate (arm A) differs from the published 0.68 (B3) / 0.05 (B1 part 2) by at least 0.10 (B3) / 0.04 (B1 part 2) and the published rate lies outside the restated conservative interval; same for arm B against 0.55 / 0.04, with the published point as the reference. Also reported: whether the restated band differs from the published one.\n- **D4 O stratum.** no band is offered as a key claim; the headline-cell rate and interval are reported with the statement that they measure OCR noise plus drift; its drift and power are compared in words only with the 137 old OCR pairs (events 0.205 per 10 words; detection 0.13 / 0.06 for B3 and 0.02 / 0.01 for B1 part 2 at slips 0).\n- **D5 reproduction.** R1: the old 1800-1849 row and editions-to-1849 aggregate above must reproduce from the stored trials before anything else is quoted; if not, the report says so and quotes no published figure.\n\n**Not done.** No download, no OCR cleaning, no real cipher scored, no shared module edited, no threshold re-estimated.\n"
+}

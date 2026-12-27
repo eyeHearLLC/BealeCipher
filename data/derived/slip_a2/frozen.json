@@ -1,0 +1,2392 @@
+{
+ "frozen_at": "2026-12-08T21:48:16",
+ "module": "beale/m875_slip_a2.py",
+ "rule": "Choose the variant from planted trials only at slip 0.03 (M8.57's, pooled over the four corpora) and the pilot (own seeds and\nhosts, slips 0.03 and 0.09): the mean, over the six cells (two targets x M8.57 0.03, pilot 0.03, pilot 0.09), of claim power\n(flagged by M8.74's frozen rule and the variant passes at its null pass mark). Ties: the order of VARIANTS (simpler first).",
+ "mark_rule": "per target and variant, the smallest value on a 0.25 grid from 3.0 at which the shuffled-key null passes no more documents than the frozen A2 (both halves >= 3.0) passes on the same documents",
+ "gate_rule": "reproduction of M8.74's stored plant rows with 0 mismatches, and claim power (flagged by M8.74's frozen rule and the chosen check passes at its frozen mark) for B3 at Beale's slip rate, pooled over the four corpora, above 0.7",
+ "bands": "closed >= 0.80, evidence against 0.50-0.80, too weak to decide < 0.50 (point estimate; lowest cell for a mixed row)",
+ "chosen": "lat_slide|ext",
+ "marks": {
+  "B3": 3.0,
+  "B1_part2": 3.0
+ },
+ "null": {
+  "B3": {
+   "n_null_docs": 9038,
+   "frozen_a2_null_pass": 0,
+   "variants": {
+    "lat|below": {
+     "mark": 3.0,
+     "null_pass_at_mark": 0,
+     "null_pass_at_3.0": 0,
+     "null_max": 2.809,
+     "null_q": {
+      "0.5": -0.511,
+      "0.9": 0.52,
+      "0.99": 1.319,
+      "0.999": 1.962
+     },
+     "null_pass_either_with_frozen": 0
+    },
+    "lat|near": {
+     "mark": 3.0,
+     "null_pass_at_mark": 0,
+     "null_pass_at_3.0": 0,
+     "null_max": 2.913,
+     "null_q": {
+      "0.5": -0.513,
+      "0.9": 0.517,
+      "0.99": 1.313,
+      "0.999": 1.966
+     },
+     "null_pass_either_with_frozen": 0
+    },
+    "lat|ext": {
+     "mark": 3.0,
+     "null_pass_at_mark": 0,
+     "null_pass_at_3.0": 0,
+     "null_max": 2.847,
+     "null_q": {
+      "0.5": -0.505,
+      "0.9": 0.529,
+      "0.99": 1.323,
+      "0.999": 2.012
+     },
+     "null_pass_either_with_frozen": 0
+    },
+    "lat_slide|below": {
+     "mark": 3.0,
+     "null_pass_at_mark": 0,
+     "null_pass_at_3.0": 0,
+     "null_max": 2.687,
+     "null_q": {
+      "0.5": -0.508,
+      "0.9": 0.527,
+      "0.99": 1.366,
+      "0.999": 1.905
+     },
+     "null_pass_either_with_frozen": 0
+    },
+    "lat_slide|near": {
+     "mark": 3.0,
+     "null_pass_at_mark": 0,
+     "null_pass_at_3.0": 0,
+     "null_max": 2.604,
+     "null_q": {
+      "0.5": -0.507,
+      "0.9": 0.539,
+      "0.99": 1.39,
+      "0.999": 1.907
+     },
+     "null_pass_either_with_frozen": 0
+    },
+    "lat_slide|ext": {
+     "mark": 3.0,
+     "null_pass_at_mark": 0,
+     "null_pass_at_3.0": 0,
+     "null_max": 2.782,
+     "null_q": {
+      "0.5": -0.499,
+      "0.9": 0.537,
+      "0.99": 1.354,
+      "0.999": 1.954
+     },
+     "null_pass_either_with_frozen": 0
+    }
+   }
+  },
+  "B1_part2": {
+   "n_null_docs": 9038,
+   "frozen_a2_null_pass": 1,
+   "variants": {
+    "lat|below": {
+     "mark": 3.25,
+     "null_pass_at_mark": 0,
+     "null_pass_at_3.0": 2,
+     "null_max": 3.139,
+     "null_q": {
+      "0.5": -0.514,
+      "0.9": 0.565,
+      "0.99": 1.486,
+      "0.999": 2.325
+     },
+     "null_pass_either_with_frozen": 1
+    },
+    "lat|near": {
+     "mark": 3.0,
+     "null_pass_at_mark": 1,
+     "null_pass_at_3.0": 1,
+     "null_max": 3.026,
+     "null_q": {
+      "0.5": -0.509,
+      "0.9": 0.57,
+      "0.99": 1.462,
+      "0.999": 2.227
+     },
+     "null_pass_either_with_frozen": 1
+    },
+    "lat|ext": {
+     "mark": 3.0,
+     "null_pass_at_mark": 0,
+     "null_pass_at_3.0": 0,
+     "null_max": 2.988,
+     "null_q": {
+      "0.5": -0.508,
+      "0.9": 0.569,
+      "0.99": 1.468,
+      "0.999": 2.243
+     },
+     "null_pass_either_with_frozen": 1
+    },
+    "lat_slide|below": {
+     "mark": 3.0,
+     "null_pass_at_mark": 1,
+     "null_pass_at_3.0": 1,
+     "null_max": 3.188,
+     "null_q": {
+      "0.5": -0.52,
+      "0.9": 0.561,
+      "0.99": 1.435,
+      "0.999": 2.184
+     },
+     "null_pass_either_with_frozen": 1
+    },
+    "lat_slide|near": {
+     "mark": 3.0,
+     "null_pass_at_mark": 0,
+     "null_pass_at_3.0": 0,
+     "null_max": 2.858,
+     "null_q": {
+      "0.5": -0.514,
+      "0.9": 0.556,
+      "0.99": 1.449,
+      "0.999": 2.226
+     },
+     "null_pass_either_with_frozen": 1
+    },
+    "lat_slide|ext": {
+     "mark": 3.0,
+     "null_pass_at_mark": 1,
+     "null_pass_at_3.0": 1,
+     "null_max": 3.121,
+     "null_q": {
+      "0.5": -0.509,
+      "0.9": 0.565,
+      "0.99": 1.453,
+      "0.999": 2.175
+     },
+     "null_pass_either_with_frozen": 1
+    }
+   }
+  }
+ },
+ "reproduction_0.03": {
+  "n_rows": 2400,
+  "mismatches": {
+   "missing": 0,
+   "p0": 0,
+   "z_enc_window": 0,
+   "z_scan_doc": 0,
+   "flag_scan": 0,
+   "flag_lat": 0,
+   "near_any": 0,
+   "a2_scan": 0,
+   "a2_base": 0,
+   "cands": 0
+  },
+  "ok": true
+ },
+ "n_pilot": 400,
+ "n_null_rows": 18076,
+ "table": [
+  {
+   "variant": "lat_slide|ext",
+   "marks": {
+    "B3": 3.0,
+    "B1_part2": 3.0
+   },
+   "cells": {
+    "B3|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1125,
+      "n": 1200,
+      "p": 0.9375,
+      "wilson": [
+       0.9224,
+       0.9498
+      ]
+     },
+     "claim": {
+      "k": 1098,
+      "n": 1200,
+      "p": 0.915,
+      "wilson": [
+       0.8979,
+       0.9295
+      ]
+     },
+     "check_miss": {
+      "k": 27,
+      "n": 1125,
+      "p": 0.024,
+      "wilson": [
+       0.0165,
+       0.0347
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 959,
+      "n": 1200,
+      "p": 0.7992,
+      "wilson": [
+       0.7756,
+       0.8209
+      ]
+     },
+     "claim_either": {
+      "k": 1098,
+      "n": 1200,
+      "p": 0.915,
+      "wilson": [
+       0.8979,
+       0.9295
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 1119,
+      "n": 1200,
+      "p": 0.9325,
+      "wilson": [
+       0.9169,
+       0.9454
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 96,
+      "n": 100,
+      "p": 0.96,
+      "wilson": [
+       0.9016,
+       0.9843
+      ]
+     },
+     "claim": {
+      "k": 95,
+      "n": 100,
+      "p": 0.95,
+      "wilson": [
+       0.8882,
+       0.9785
+      ]
+     },
+     "check_miss": {
+      "k": 1,
+      "n": 96,
+      "p": 0.0104,
+      "wilson": [
+       0.0018,
+       0.0567
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 83,
+      "n": 100,
+      "p": 0.83,
+      "wilson": [
+       0.7445,
+       0.8911
+      ]
+     },
+     "claim_either": {
+      "k": 95,
+      "n": 100,
+      "p": 0.95,
+      "wilson": [
+       0.8882,
+       0.9785
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 96,
+      "n": 100,
+      "p": 0.96,
+      "wilson": [
+       0.9016,
+       0.9843
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 78,
+      "n": 100,
+      "p": 0.78,
+      "wilson": [
+       0.6893,
+       0.85
+      ]
+     },
+     "claim": {
+      "k": 72,
+      "n": 100,
+      "p": 0.72,
+      "wilson": [
+       0.6251,
+       0.7986
+      ]
+     },
+     "check_miss": {
+      "k": 6,
+      "n": 78,
+      "p": 0.0769,
+      "wilson": [
+       0.0357,
+       0.1578
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 50,
+      "n": 100,
+      "p": 0.5,
+      "wilson": [
+       0.4038,
+       0.5962
+      ]
+     },
+     "claim_either": {
+      "k": 72,
+      "n": 100,
+      "p": 0.72,
+      "wilson": [
+       0.6251,
+       0.7986
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 78,
+      "n": 100,
+      "p": 0.78,
+      "wilson": [
+       0.6893,
+       0.85
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1102,
+      "n": 1200,
+      "p": 0.9183,
+      "wilson": [
+       0.9015,
+       0.9325
+      ]
+     },
+     "claim": {
+      "k": 897,
+      "n": 1200,
+      "p": 0.7475,
+      "wilson": [
+       0.7222,
+       0.7713
+      ]
+     },
+     "check_miss": {
+      "k": 205,
+      "n": 1102,
+      "p": 0.186,
+      "wilson": [
+       0.1642,
+       0.2101
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 551,
+      "n": 1200,
+      "p": 0.4592,
+      "wilson": [
+       0.4311,
+       0.4874
+      ]
+     },
+     "claim_either": {
+      "k": 897,
+      "n": 1200,
+      "p": 0.7475,
+      "wilson": [
+       0.7222,
+       0.7713
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 923,
+      "n": 1200,
+      "p": 0.7692,
+      "wilson": [
+       0.7445,
+       0.7921
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 91,
+      "n": 100,
+      "p": 0.91,
+      "wilson": [
+       0.8377,
+       0.9519
+      ]
+     },
+     "claim": {
+      "k": 74,
+      "n": 100,
+      "p": 0.74,
+      "wilson": [
+       0.6463,
+       0.816
+      ]
+     },
+     "check_miss": {
+      "k": 17,
+      "n": 91,
+      "p": 0.1868,
+      "wilson": [
+       0.12,
+       0.279
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 53,
+      "n": 100,
+      "p": 0.53,
+      "wilson": [
+       0.4329,
+       0.6249
+      ]
+     },
+     "claim_either": {
+      "k": 74,
+      "n": 100,
+      "p": 0.74,
+      "wilson": [
+       0.6463,
+       0.816
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 76,
+      "n": 100,
+      "p": 0.76,
+      "wilson": [
+       0.6677,
+       0.8331
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 37,
+      "n": 100,
+      "p": 0.37,
+      "wilson": [
+       0.2818,
+       0.4678
+      ]
+     },
+     "claim": {
+      "k": 17,
+      "n": 100,
+      "p": 0.17,
+      "wilson": [
+       0.1089,
+       0.2555
+      ]
+     },
+     "check_miss": {
+      "k": 20,
+      "n": 37,
+      "p": 0.5405,
+      "wilson": [
+       0.3838,
+       0.6896
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 10,
+      "n": 100,
+      "p": 0.1,
+      "wilson": [
+       0.0552,
+       0.1744
+      ]
+     },
+     "claim_either": {
+      "k": 17,
+      "n": 100,
+      "p": 0.17,
+      "wilson": [
+       0.1089,
+       0.2555
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 24,
+      "n": 100,
+      "p": 0.24,
+      "wilson": [
+       0.1669,
+       0.3323
+      ]
+     },
+     "band_claim": "too weak to decide",
+     "band_claim_lower": "too weak to decide"
+    }
+   },
+   "score": 0.7071
+  },
+  {
+   "variant": "lat_slide|near",
+   "marks": {
+    "B3": 3.0,
+    "B1_part2": 3.0
+   },
+   "cells": {
+    "B3|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1125,
+      "n": 1200,
+      "p": 0.9375,
+      "wilson": [
+       0.9224,
+       0.9498
+      ]
+     },
+     "claim": {
+      "k": 1097,
+      "n": 1200,
+      "p": 0.9142,
+      "wilson": [
+       0.897,
+       0.9287
+      ]
+     },
+     "check_miss": {
+      "k": 28,
+      "n": 1125,
+      "p": 0.0249,
+      "wilson": [
+       0.0173,
+       0.0357
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 959,
+      "n": 1200,
+      "p": 0.7992,
+      "wilson": [
+       0.7756,
+       0.8209
+      ]
+     },
+     "claim_either": {
+      "k": 1097,
+      "n": 1200,
+      "p": 0.9142,
+      "wilson": [
+       0.897,
+       0.9287
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 1119,
+      "n": 1200,
+      "p": 0.9325,
+      "wilson": [
+       0.9169,
+       0.9454
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 96,
+      "n": 100,
+      "p": 0.96,
+      "wilson": [
+       0.9016,
+       0.9843
+      ]
+     },
+     "claim": {
+      "k": 95,
+      "n": 100,
+      "p": 0.95,
+      "wilson": [
+       0.8882,
+       0.9785
+      ]
+     },
+     "check_miss": {
+      "k": 1,
+      "n": 96,
+      "p": 0.0104,
+      "wilson": [
+       0.0018,
+       0.0567
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 83,
+      "n": 100,
+      "p": 0.83,
+      "wilson": [
+       0.7445,
+       0.8911
+      ]
+     },
+     "claim_either": {
+      "k": 95,
+      "n": 100,
+      "p": 0.95,
+      "wilson": [
+       0.8882,
+       0.9785
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 96,
+      "n": 100,
+      "p": 0.96,
+      "wilson": [
+       0.9016,
+       0.9843
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 78,
+      "n": 100,
+      "p": 0.78,
+      "wilson": [
+       0.6893,
+       0.85
+      ]
+     },
+     "claim": {
+      "k": 72,
+      "n": 100,
+      "p": 0.72,
+      "wilson": [
+       0.6251,
+       0.7986
+      ]
+     },
+     "check_miss": {
+      "k": 6,
+      "n": 78,
+      "p": 0.0769,
+      "wilson": [
+       0.0357,
+       0.1578
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 50,
+      "n": 100,
+      "p": 0.5,
+      "wilson": [
+       0.4038,
+       0.5962
+      ]
+     },
+     "claim_either": {
+      "k": 72,
+      "n": 100,
+      "p": 0.72,
+      "wilson": [
+       0.6251,
+       0.7986
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 78,
+      "n": 100,
+      "p": 0.78,
+      "wilson": [
+       0.6893,
+       0.85
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1102,
+      "n": 1200,
+      "p": 0.9183,
+      "wilson": [
+       0.9015,
+       0.9325
+      ]
+     },
+     "claim": {
+      "k": 895,
+      "n": 1200,
+      "p": 0.7458,
+      "wilson": [
+       0.7204,
+       0.7697
+      ]
+     },
+     "check_miss": {
+      "k": 207,
+      "n": 1102,
+      "p": 0.1878,
+      "wilson": [
+       0.1659,
+       0.212
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 551,
+      "n": 1200,
+      "p": 0.4592,
+      "wilson": [
+       0.4311,
+       0.4874
+      ]
+     },
+     "claim_either": {
+      "k": 896,
+      "n": 1200,
+      "p": 0.7467,
+      "wilson": [
+       0.7213,
+       0.7705
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 923,
+      "n": 1200,
+      "p": 0.7692,
+      "wilson": [
+       0.7445,
+       0.7921
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 91,
+      "n": 100,
+      "p": 0.91,
+      "wilson": [
+       0.8377,
+       0.9519
+      ]
+     },
+     "claim": {
+      "k": 74,
+      "n": 100,
+      "p": 0.74,
+      "wilson": [
+       0.6463,
+       0.816
+      ]
+     },
+     "check_miss": {
+      "k": 17,
+      "n": 91,
+      "p": 0.1868,
+      "wilson": [
+       0.12,
+       0.279
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 53,
+      "n": 100,
+      "p": 0.53,
+      "wilson": [
+       0.4329,
+       0.6249
+      ]
+     },
+     "claim_either": {
+      "k": 74,
+      "n": 100,
+      "p": 0.74,
+      "wilson": [
+       0.6463,
+       0.816
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 76,
+      "n": 100,
+      "p": 0.76,
+      "wilson": [
+       0.6677,
+       0.8331
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 37,
+      "n": 100,
+      "p": 0.37,
+      "wilson": [
+       0.2818,
+       0.4678
+      ]
+     },
+     "claim": {
+      "k": 17,
+      "n": 100,
+      "p": 0.17,
+      "wilson": [
+       0.1089,
+       0.2555
+      ]
+     },
+     "check_miss": {
+      "k": 20,
+      "n": 37,
+      "p": 0.5405,
+      "wilson": [
+       0.3838,
+       0.6896
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 10,
+      "n": 100,
+      "p": 0.1,
+      "wilson": [
+       0.0552,
+       0.1744
+      ]
+     },
+     "claim_either": {
+      "k": 17,
+      "n": 100,
+      "p": 0.17,
+      "wilson": [
+       0.1089,
+       0.2555
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 24,
+      "n": 100,
+      "p": 0.24,
+      "wilson": [
+       0.1669,
+       0.3323
+      ]
+     },
+     "band_claim": "too weak to decide",
+     "band_claim_lower": "too weak to decide"
+    }
+   },
+   "score": 0.7067
+  },
+  {
+   "variant": "lat_slide|below",
+   "marks": {
+    "B3": 3.0,
+    "B1_part2": 3.0
+   },
+   "cells": {
+    "B3|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1125,
+      "n": 1200,
+      "p": 0.9375,
+      "wilson": [
+       0.9224,
+       0.9498
+      ]
+     },
+     "claim": {
+      "k": 1097,
+      "n": 1200,
+      "p": 0.9142,
+      "wilson": [
+       0.897,
+       0.9287
+      ]
+     },
+     "check_miss": {
+      "k": 28,
+      "n": 1125,
+      "p": 0.0249,
+      "wilson": [
+       0.0173,
+       0.0357
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 959,
+      "n": 1200,
+      "p": 0.7992,
+      "wilson": [
+       0.7756,
+       0.8209
+      ]
+     },
+     "claim_either": {
+      "k": 1097,
+      "n": 1200,
+      "p": 0.9142,
+      "wilson": [
+       0.897,
+       0.9287
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 1119,
+      "n": 1200,
+      "p": 0.9325,
+      "wilson": [
+       0.9169,
+       0.9454
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 96,
+      "n": 100,
+      "p": 0.96,
+      "wilson": [
+       0.9016,
+       0.9843
+      ]
+     },
+     "claim": {
+      "k": 95,
+      "n": 100,
+      "p": 0.95,
+      "wilson": [
+       0.8882,
+       0.9785
+      ]
+     },
+     "check_miss": {
+      "k": 1,
+      "n": 96,
+      "p": 0.0104,
+      "wilson": [
+       0.0018,
+       0.0567
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 83,
+      "n": 100,
+      "p": 0.83,
+      "wilson": [
+       0.7445,
+       0.8911
+      ]
+     },
+     "claim_either": {
+      "k": 95,
+      "n": 100,
+      "p": 0.95,
+      "wilson": [
+       0.8882,
+       0.9785
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 96,
+      "n": 100,
+      "p": 0.96,
+      "wilson": [
+       0.9016,
+       0.9843
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 78,
+      "n": 100,
+      "p": 0.78,
+      "wilson": [
+       0.6893,
+       0.85
+      ]
+     },
+     "claim": {
+      "k": 72,
+      "n": 100,
+      "p": 0.72,
+      "wilson": [
+       0.6251,
+       0.7986
+      ]
+     },
+     "check_miss": {
+      "k": 6,
+      "n": 78,
+      "p": 0.0769,
+      "wilson": [
+       0.0357,
+       0.1578
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 50,
+      "n": 100,
+      "p": 0.5,
+      "wilson": [
+       0.4038,
+       0.5962
+      ]
+     },
+     "claim_either": {
+      "k": 72,
+      "n": 100,
+      "p": 0.72,
+      "wilson": [
+       0.6251,
+       0.7986
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 78,
+      "n": 100,
+      "p": 0.78,
+      "wilson": [
+       0.6893,
+       0.85
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1102,
+      "n": 1200,
+      "p": 0.9183,
+      "wilson": [
+       0.9015,
+       0.9325
+      ]
+     },
+     "claim": {
+      "k": 894,
+      "n": 1200,
+      "p": 0.745,
+      "wilson": [
+       0.7196,
+       0.7689
+      ]
+     },
+     "check_miss": {
+      "k": 208,
+      "n": 1102,
+      "p": 0.1887,
+      "wilson": [
+       0.1667,
+       0.2129
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 551,
+      "n": 1200,
+      "p": 0.4592,
+      "wilson": [
+       0.4311,
+       0.4874
+      ]
+     },
+     "claim_either": {
+      "k": 895,
+      "n": 1200,
+      "p": 0.7458,
+      "wilson": [
+       0.7204,
+       0.7697
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 923,
+      "n": 1200,
+      "p": 0.7692,
+      "wilson": [
+       0.7445,
+       0.7921
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 91,
+      "n": 100,
+      "p": 0.91,
+      "wilson": [
+       0.8377,
+       0.9519
+      ]
+     },
+     "claim": {
+      "k": 73,
+      "n": 100,
+      "p": 0.73,
+      "wilson": [
+       0.6357,
+       0.8073
+      ]
+     },
+     "check_miss": {
+      "k": 18,
+      "n": 91,
+      "p": 0.1978,
+      "wilson": [
+       0.1289,
+       0.2911
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 53,
+      "n": 100,
+      "p": 0.53,
+      "wilson": [
+       0.4329,
+       0.6249
+      ]
+     },
+     "claim_either": {
+      "k": 73,
+      "n": 100,
+      "p": 0.73,
+      "wilson": [
+       0.6357,
+       0.8073
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 76,
+      "n": 100,
+      "p": 0.76,
+      "wilson": [
+       0.6677,
+       0.8331
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 37,
+      "n": 100,
+      "p": 0.37,
+      "wilson": [
+       0.2818,
+       0.4678
+      ]
+     },
+     "claim": {
+      "k": 17,
+      "n": 100,
+      "p": 0.17,
+      "wilson": [
+       0.1089,
+       0.2555
+      ]
+     },
+     "check_miss": {
+      "k": 20,
+      "n": 37,
+      "p": 0.5405,
+      "wilson": [
+       0.3838,
+       0.6896
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 10,
+      "n": 100,
+      "p": 0.1,
+      "wilson": [
+       0.0552,
+       0.1744
+      ]
+     },
+     "claim_either": {
+      "k": 17,
+      "n": 100,
+      "p": 0.17,
+      "wilson": [
+       0.1089,
+       0.2555
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 24,
+      "n": 100,
+      "p": 0.24,
+      "wilson": [
+       0.1669,
+       0.3323
+      ]
+     },
+     "band_claim": "too weak to decide",
+     "band_claim_lower": "too weak to decide"
+    }
+   },
+   "score": 0.7049
+  },
+  {
+   "variant": "lat|ext",
+   "marks": {
+    "B3": 3.0,
+    "B1_part2": 3.0
+   },
+   "cells": {
+    "B3|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1125,
+      "n": 1200,
+      "p": 0.9375,
+      "wilson": [
+       0.9224,
+       0.9498
+      ]
+     },
+     "claim": {
+      "k": 1088,
+      "n": 1200,
+      "p": 0.9067,
+      "wilson": [
+       0.8889,
+       0.9219
+      ]
+     },
+     "check_miss": {
+      "k": 37,
+      "n": 1125,
+      "p": 0.0329,
+      "wilson": [
+       0.024,
+       0.045
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 959,
+      "n": 1200,
+      "p": 0.7992,
+      "wilson": [
+       0.7756,
+       0.8209
+      ]
+     },
+     "claim_either": {
+      "k": 1097,
+      "n": 1200,
+      "p": 0.9142,
+      "wilson": [
+       0.897,
+       0.9287
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 1110,
+      "n": 1200,
+      "p": 0.925,
+      "wilson": [
+       0.9087,
+       0.9386
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 96,
+      "n": 100,
+      "p": 0.96,
+      "wilson": [
+       0.9016,
+       0.9843
+      ]
+     },
+     "claim": {
+      "k": 94,
+      "n": 100,
+      "p": 0.94,
+      "wilson": [
+       0.8752,
+       0.9722
+      ]
+     },
+     "check_miss": {
+      "k": 2,
+      "n": 96,
+      "p": 0.0208,
+      "wilson": [
+       0.0057,
+       0.0728
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 83,
+      "n": 100,
+      "p": 0.83,
+      "wilson": [
+       0.7445,
+       0.8911
+      ]
+     },
+     "claim_either": {
+      "k": 94,
+      "n": 100,
+      "p": 0.94,
+      "wilson": [
+       0.8752,
+       0.9722
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 95,
+      "n": 100,
+      "p": 0.95,
+      "wilson": [
+       0.8882,
+       0.9785
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 78,
+      "n": 100,
+      "p": 0.78,
+      "wilson": [
+       0.6893,
+       0.85
+      ]
+     },
+     "claim": {
+      "k": 68,
+      "n": 100,
+      "p": 0.68,
+      "wilson": [
+       0.5834,
+       0.7633
+      ]
+     },
+     "check_miss": {
+      "k": 10,
+      "n": 78,
+      "p": 0.1282,
+      "wilson": [
+       0.0712,
+       0.2202
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 50,
+      "n": 100,
+      "p": 0.5,
+      "wilson": [
+       0.4038,
+       0.5962
+      ]
+     },
+     "claim_either": {
+      "k": 71,
+      "n": 100,
+      "p": 0.71,
+      "wilson": [
+       0.6146,
+       0.7899
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 73,
+      "n": 100,
+      "p": 0.73,
+      "wilson": [
+       0.6357,
+       0.8073
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1102,
+      "n": 1200,
+      "p": 0.9183,
+      "wilson": [
+       0.9015,
+       0.9325
+      ]
+     },
+     "claim": {
+      "k": 880,
+      "n": 1200,
+      "p": 0.7333,
+      "wilson": [
+       0.7076,
+       0.7576
+      ]
+     },
+     "check_miss": {
+      "k": 222,
+      "n": 1102,
+      "p": 0.2015,
+      "wilson": [
+       0.1788,
+       0.2262
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 551,
+      "n": 1200,
+      "p": 0.4592,
+      "wilson": [
+       0.4311,
+       0.4874
+      ]
+     },
+     "claim_either": {
+      "k": 890,
+      "n": 1200,
+      "p": 0.7417,
+      "wilson": [
+       0.7162,
+       0.7656
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 906,
+      "n": 1200,
+      "p": 0.755,
+      "wilson": [
+       0.7299,
+       0.7785
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 91,
+      "n": 100,
+      "p": 0.91,
+      "wilson": [
+       0.8377,
+       0.9519
+      ]
+     },
+     "claim": {
+      "k": 74,
+      "n": 100,
+      "p": 0.74,
+      "wilson": [
+       0.6463,
+       0.816
+      ]
+     },
+     "check_miss": {
+      "k": 17,
+      "n": 91,
+      "p": 0.1868,
+      "wilson": [
+       0.12,
+       0.279
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 53,
+      "n": 100,
+      "p": 0.53,
+      "wilson": [
+       0.4329,
+       0.6249
+      ]
+     },
+     "claim_either": {
+      "k": 74,
+      "n": 100,
+      "p": 0.74,
+      "wilson": [
+       0.6463,
+       0.816
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 76,
+      "n": 100,
+      "p": 0.76,
+      "wilson": [
+       0.6677,
+       0.8331
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 37,
+      "n": 100,
+      "p": 0.37,
+      "wilson": [
+       0.2818,
+       0.4678
+      ]
+     },
+     "claim": {
+      "k": 15,
+      "n": 100,
+      "p": 0.15,
+      "wilson": [
+       0.0931,
+       0.2328
+      ]
+     },
+     "check_miss": {
+      "k": 22,
+      "n": 37,
+      "p": 0.5946,
+      "wilson": [
+       0.4349,
+       0.7365
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 10,
+      "n": 100,
+      "p": 0.1,
+      "wilson": [
+       0.0552,
+       0.1744
+      ]
+     },
+     "claim_either": {
+      "k": 17,
+      "n": 100,
+      "p": 0.17,
+      "wilson": [
+       0.1089,
+       0.2555
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 21,
+      "n": 100,
+      "p": 0.21,
+      "wilson": [
+       0.1417,
+       0.2998
+      ]
+     },
+     "band_claim": "too weak to decide",
+     "band_claim_lower": "too weak to decide"
+    }
+   },
+   "score": 0.6917
+  },
+  {
+   "variant": "lat|near",
+   "marks": {
+    "B3": 3.0,
+    "B1_part2": 3.0
+   },
+   "cells": {
+    "B3|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1125,
+      "n": 1200,
+      "p": 0.9375,
+      "wilson": [
+       0.9224,
+       0.9498
+      ]
+     },
+     "claim": {
+      "k": 1089,
+      "n": 1200,
+      "p": 0.9075,
+      "wilson": [
+       0.8898,
+       0.9226
+      ]
+     },
+     "check_miss": {
+      "k": 36,
+      "n": 1125,
+      "p": 0.032,
+      "wilson": [
+       0.0232,
+       0.044
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 959,
+      "n": 1200,
+      "p": 0.7992,
+      "wilson": [
+       0.7756,
+       0.8209
+      ]
+     },
+     "claim_either": {
+      "k": 1098,
+      "n": 1200,
+      "p": 0.915,
+      "wilson": [
+       0.8979,
+       0.9295
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 1110,
+      "n": 1200,
+      "p": 0.925,
+      "wilson": [
+       0.9087,
+       0.9386
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 96,
+      "n": 100,
+      "p": 0.96,
+      "wilson": [
+       0.9016,
+       0.9843
+      ]
+     },
+     "claim": {
+      "k": 94,
+      "n": 100,
+      "p": 0.94,
+      "wilson": [
+       0.8752,
+       0.9722
+      ]
+     },
+     "check_miss": {
+      "k": 2,
+      "n": 96,
+      "p": 0.0208,
+      "wilson": [
+       0.0057,
+       0.0728
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 83,
+      "n": 100,
+      "p": 0.83,
+      "wilson": [
+       0.7445,
+       0.8911
+      ]
+     },
+     "claim_either": {
+      "k": 94,
+      "n": 100,
+      "p": 0.94,
+      "wilson": [
+       0.8752,
+       0.9722
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 95,
+      "n": 100,
+      "p": 0.95,
+      "wilson": [
+       0.8882,
+       0.9785
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 78,
+      "n": 100,
+      "p": 0.78,
+      "wilson": [
+       0.6893,
+       0.85
+      ]
+     },
+     "claim": {
+      "k": 68,
+      "n": 100,
+      "p": 0.68,
+      "wilson": [
+       0.5834,
+       0.7633
+      ]
+     },
+     "check_miss": {
+      "k": 10,
+      "n": 78,
+      "p": 0.1282,
+      "wilson": [
+       0.0712,
+       0.2202
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 50,
+      "n": 100,
+      "p": 0.5,
+      "wilson": [
+       0.4038,
+       0.5962
+      ]
+     },
+     "claim_either": {
+      "k": 71,
+      "n": 100,
+      "p": 0.71,
+      "wilson": [
+       0.6146,
+       0.7899
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 73,
+      "n": 100,
+      "p": 0.73,
+      "wilson": [
+       0.6357,
+       0.8073
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1102,
+      "n": 1200,
+      "p": 0.9183,
+      "wilson": [
+       0.9015,
+       0.9325
+      ]
+     },
+     "claim": {
+      "k": 880,
+      "n": 1200,
+      "p": 0.7333,
+      "wilson": [
+       0.7076,
+       0.7576
+      ]
+     },
+     "check_miss": {
+      "k": 222,
+      "n": 1102,
+      "p": 0.2015,
+      "wilson": [
+       0.1788,
+       0.2262
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 551,
+      "n": 1200,
+      "p": 0.4592,
+      "wilson": [
+       0.4311,
+       0.4874
+      ]
+     },
+     "claim_either": {
+      "k": 890,
+      "n": 1200,
+      "p": 0.7417,
+      "wilson": [
+       0.7162,
+       0.7656
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 906,
+      "n": 1200,
+      "p": 0.755,
+      "wilson": [
+       0.7299,
+       0.7785
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 91,
+      "n": 100,
+      "p": 0.91,
+      "wilson": [
+       0.8377,
+       0.9519
+      ]
+     },
+     "claim": {
+      "k": 73,
+      "n": 100,
+      "p": 0.73,
+      "wilson": [
+       0.6357,
+       0.8073
+      ]
+     },
+     "check_miss": {
+      "k": 18,
+      "n": 91,
+      "p": 0.1978,
+      "wilson": [
+       0.1289,
+       0.2911
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 53,
+      "n": 100,
+      "p": 0.53,
+      "wilson": [
+       0.4329,
+       0.6249
+      ]
+     },
+     "claim_either": {
+      "k": 73,
+      "n": 100,
+      "p": 0.73,
+      "wilson": [
+       0.6357,
+       0.8073
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 76,
+      "n": 100,
+      "p": 0.76,
+      "wilson": [
+       0.6677,
+       0.8331
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 37,
+      "n": 100,
+      "p": 0.37,
+      "wilson": [
+       0.2818,
+       0.4678
+      ]
+     },
+     "claim": {
+      "k": 15,
+      "n": 100,
+      "p": 0.15,
+      "wilson": [
+       0.0931,
+       0.2328
+      ]
+     },
+     "check_miss": {
+      "k": 22,
+      "n": 37,
+      "p": 0.5946,
+      "wilson": [
+       0.4349,
+       0.7365
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 10,
+      "n": 100,
+      "p": 0.1,
+      "wilson": [
+       0.0552,
+       0.1744
+      ]
+     },
+     "claim_either": {
+      "k": 17,
+      "n": 100,
+      "p": 0.17,
+      "wilson": [
+       0.1089,
+       0.2555
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 21,
+      "n": 100,
+      "p": 0.21,
+      "wilson": [
+       0.1417,
+       0.2998
+      ]
+     },
+     "band_claim": "too weak to decide",
+     "band_claim_lower": "too weak to decide"
+    }
+   },
+   "score": 0.6901
+  },
+  {
+   "variant": "lat|below",
+   "marks": {
+    "B3": 3.0,
+    "B1_part2": 3.25
+   },
+   "cells": {
+    "B3|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1125,
+      "n": 1200,
+      "p": 0.9375,
+      "wilson": [
+       0.9224,
+       0.9498
+      ]
+     },
+     "claim": {
+      "k": 1088,
+      "n": 1200,
+      "p": 0.9067,
+      "wilson": [
+       0.8889,
+       0.9219
+      ]
+     },
+     "check_miss": {
+      "k": 37,
+      "n": 1125,
+      "p": 0.0329,
+      "wilson": [
+       0.024,
+       0.045
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 959,
+      "n": 1200,
+      "p": 0.7992,
+      "wilson": [
+       0.7756,
+       0.8209
+      ]
+     },
+     "claim_either": {
+      "k": 1097,
+      "n": 1200,
+      "p": 0.9142,
+      "wilson": [
+       0.897,
+       0.9287
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 1110,
+      "n": 1200,
+      "p": 0.925,
+      "wilson": [
+       0.9087,
+       0.9386
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 96,
+      "n": 100,
+      "p": 0.96,
+      "wilson": [
+       0.9016,
+       0.9843
+      ]
+     },
+     "claim": {
+      "k": 94,
+      "n": 100,
+      "p": 0.94,
+      "wilson": [
+       0.8752,
+       0.9722
+      ]
+     },
+     "check_miss": {
+      "k": 2,
+      "n": 96,
+      "p": 0.0208,
+      "wilson": [
+       0.0057,
+       0.0728
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 83,
+      "n": 100,
+      "p": 0.83,
+      "wilson": [
+       0.7445,
+       0.8911
+      ]
+     },
+     "claim_either": {
+      "k": 94,
+      "n": 100,
+      "p": 0.94,
+      "wilson": [
+       0.8752,
+       0.9722
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 95,
+      "n": 100,
+      "p": 0.95,
+      "wilson": [
+       0.8882,
+       0.9785
+      ]
+     },
+     "band_claim": "closed",
+     "band_claim_lower": "closed"
+    },
+    "B3|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 78,
+      "n": 100,
+      "p": 0.78,
+      "wilson": [
+       0.6893,
+       0.85
+      ]
+     },
+     "claim": {
+      "k": 68,
+      "n": 100,
+      "p": 0.68,
+      "wilson": [
+       0.5834,
+       0.7633
+      ]
+     },
+     "check_miss": {
+      "k": 10,
+      "n": 78,
+      "p": 0.1282,
+      "wilson": [
+       0.0712,
+       0.2202
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 50,
+      "n": 100,
+      "p": 0.5,
+      "wilson": [
+       0.4038,
+       0.5962
+      ]
+     },
+     "claim_either": {
+      "k": 71,
+      "n": 100,
+      "p": 0.71,
+      "wilson": [
+       0.6146,
+       0.7899
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 73,
+      "n": 100,
+      "p": 0.73,
+      "wilson": [
+       0.6357,
+       0.8073
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|m857_0.03": {
+     "n": 1200,
+     "flag": {
+      "k": 1102,
+      "n": 1200,
+      "p": 0.9183,
+      "wilson": [
+       0.9015,
+       0.9325
+      ]
+     },
+     "claim": {
+      "k": 877,
+      "n": 1200,
+      "p": 0.7308,
+      "wilson": [
+       0.705,
+       0.7552
+      ]
+     },
+     "check_miss": {
+      "k": 225,
+      "n": 1102,
+      "p": 0.2042,
+      "wilson": [
+       0.1814,
+       0.229
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 551,
+      "n": 1200,
+      "p": 0.4592,
+      "wilson": [
+       0.4311,
+       0.4874
+      ]
+     },
+     "claim_either": {
+      "k": 888,
+      "n": 1200,
+      "p": 0.74,
+      "wilson": [
+       0.7144,
+       0.764
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 906,
+      "n": 1200,
+      "p": 0.755,
+      "wilson": [
+       0.7299,
+       0.7785
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.03": {
+     "n": 100,
+     "flag": {
+      "k": 91,
+      "n": 100,
+      "p": 0.91,
+      "wilson": [
+       0.8377,
+       0.9519
+      ]
+     },
+     "claim": {
+      "k": 73,
+      "n": 100,
+      "p": 0.73,
+      "wilson": [
+       0.6357,
+       0.8073
+      ]
+     },
+     "check_miss": {
+      "k": 18,
+      "n": 91,
+      "p": 0.1978,
+      "wilson": [
+       0.1289,
+       0.2911
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 53,
+      "n": 100,
+      "p": 0.53,
+      "wilson": [
+       0.4329,
+       0.6249
+      ]
+     },
+     "claim_either": {
+      "k": 73,
+      "n": 100,
+      "p": 0.73,
+      "wilson": [
+       0.6357,
+       0.8073
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 76,
+      "n": 100,
+      "p": 0.76,
+      "wilson": [
+       0.6677,
+       0.8331
+      ]
+     },
+     "band_claim": "evidence against",
+     "band_claim_lower": "evidence against"
+    },
+    "B1_part2|pilot_0.09": {
+     "n": 100,
+     "flag": {
+      "k": 37,
+      "n": 100,
+      "p": 0.37,
+      "wilson": [
+       0.2818,
+       0.4678
+      ]
+     },
+     "claim": {
+      "k": 15,
+      "n": 100,
+      "p": 0.15,
+      "wilson": [
+       0.0931,
+       0.2328
+      ]
+     },
+     "check_miss": {
+      "k": 22,
+      "n": 37,
+      "p": 0.5946,
+      "wilson": [
+       0.4349,
+       0.7365
+      ]
+     },
+     "claim_frozen_a2": {
+      "k": 10,
+      "n": 100,
+      "p": 0.1,
+      "wilson": [
+       0.0552,
+       0.1744
+      ]
+     },
+     "claim_either": {
+      "k": 17,
+      "n": 100,
+      "p": 0.17,
+      "wilson": [
+       0.1089,
+       0.2555
+      ]
+     },
+     "fit_near_truth_both_halves": {
+      "k": 21,
+      "n": 100,
+      "p": 0.21,
+      "wilson": [
+       0.1417,
+       0.2998
+      ]
+     },
+     "band_claim": "too weak to decide",
+     "band_claim_lower": "too weak to decide"
+    }
+   },
+   "score": 0.6896
+  }
+ ],
+ "seeds": {
+  "a2": 2026120876,
+  "pilot": 2026120875,
+  "null_shuffles": 2026120804
+ }
+}

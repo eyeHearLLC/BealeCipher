@@ -1,0 +1,706 @@
+{
+ "estimate": {
+  "frames": {
+   "VA_1800_1820": {
+    "frame": "Rawson, Index of Virginia Printing (LVA), imprints dated 1800-1820",
+    "n": 200,
+    "all": {
+     "n": 200,
+     "in_gutenberg": 0.0,
+     "in_scan": 0.0,
+     "in_scan_or_m86_m87": 0.0,
+     "scan_whole_work": 0,
+     "scan_partial": 0,
+     "share_scan_bounds": [
+      0.0,
+      0.0
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.0,
+      0.018845326668962936
+     ],
+     "share_scan": 0.0,
+     "share_scan_wilson95": [
+      0.0,
+      0.018845326668962936
+     ],
+     "share_scan_or_other_wilson95": [
+      0.0,
+      0.018845326668962936
+     ],
+     "share_gutenberg_wilson95": [
+      0.0,
+      0.018845326668962936
+     ]
+    },
+    "keyable": {
+     "n": 156,
+     "in_gutenberg": 0.0,
+     "in_scan": 0.0,
+     "in_scan_or_m86_m87": 0.0,
+     "scan_whole_work": 0,
+     "scan_partial": 0,
+     "share_scan_bounds": [
+      0.0,
+      0.0
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.0,
+      0.024032931807440552
+     ],
+     "share_scan": 0.0,
+     "share_scan_wilson95": [
+      0.0,
+      0.024032931807440552
+     ],
+     "share_scan_or_other_wilson95": [
+      0.0,
+      0.024032931807440552
+     ],
+     "share_gutenberg_wilson95": [
+      0.0,
+      0.024032931807440552
+     ]
+    },
+    "genres": {
+     "books (history, literature, schoolbooks, practical)": 27,
+     "orations/pamphlets": 10,
+     "government/legal/political": 98,
+     "religious/fraternal": 39,
+     "ephemera": 16,
+     "almanac": 10
+    },
+    "by_genre_scan": {
+     "books (history, literature, schoolbooks, practical)": {
+      "n": 27,
+      "in_scan": 0.0
+     },
+     "orations/pamphlets": {
+      "n": 10,
+      "in_scan": 0.0
+     },
+     "government/legal/political": {
+      "n": 98,
+      "in_scan": 0.0
+     },
+     "religious/fraternal": {
+      "n": 39,
+      "in_scan": 0.0
+     },
+     "ephemera": {
+      "n": 16,
+      "in_scan": 0.0
+     },
+     "almanac": {
+      "n": 10,
+      "in_scan": 0.0
+     }
+    }
+   },
+   "US_1801_1822": {
+    "frame": "Internet Archive advancedsearch: mediatype:texts AND collection:americana AND language:(eng OR English), imprint years 1801-1822; place filter 'us' + second pass (pages of 5)",
+    "n": 153,
+    "all": {
+     "n": 153,
+     "in_gutenberg": 6.0,
+     "in_scan": 6.0,
+     "in_scan_or_m86_m87": 6.0,
+     "scan_whole_work": 4,
+     "scan_partial": 4,
+     "share_scan_bounds": [
+      0.026143790849673203,
+      0.05228758169934641
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.01021273952878508,
+      0.09977641780277956
+     ],
+     "share_scan": 0.0392156862745098,
+     "share_scan_wilson95": [
+      0.018094740802421745,
+      0.08290826563661846
+     ],
+     "share_scan_or_other_wilson95": [
+      0.018094740802421745,
+      0.08290826563661846
+     ],
+     "share_gutenberg_wilson95": [
+      0.018094740802421745,
+      0.08290826563661846
+     ]
+    },
+    "keyable": {
+     "n": 150,
+     "in_gutenberg": 6.0,
+     "in_scan": 6.0,
+     "in_scan_or_m86_m87": 6.0,
+     "scan_whole_work": 4,
+     "scan_partial": 4,
+     "share_scan_bounds": [
+      0.02666666666666667,
+      0.05333333333333334
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.010417940750623522,
+      0.10170387886545448
+     ],
+     "share_scan": 0.04,
+     "share_scan_wilson95": [
+      0.01845916049402265,
+      0.08451346467796861
+     ],
+     "share_scan_or_other_wilson95": [
+      0.01845916049402265,
+      0.08451346467796861
+     ],
+     "share_gutenberg_wilson95": [
+      0.01845916049402265,
+      0.08451346467796861
+     ]
+    },
+    "genres": {
+     "religious": 46,
+     "science/medicine/practical": 10,
+     "music": 3,
+     "history/biography/travel": 31,
+     "other": 22,
+     "periodical": 9,
+     "law/government": 15,
+     "directory/catalogue": 2,
+     "schoolbook/reference": 9,
+     "fiction/poetry/drama": 6
+    },
+    "by_genre_scan": {
+     "religious": {
+      "n": 46,
+      "in_scan": 1.5
+     },
+     "science/medicine/practical": {
+      "n": 10,
+      "in_scan": 0.0
+     },
+     "music": {
+      "n": 3,
+      "in_scan": 0.0
+     },
+     "history/biography/travel": {
+      "n": 31,
+      "in_scan": 2.5
+     },
+     "other": {
+      "n": 22,
+      "in_scan": 0.0
+     },
+     "periodical": {
+      "n": 9,
+      "in_scan": 0.0
+     },
+     "law/government": {
+      "n": 15,
+      "in_scan": 0.0
+     },
+     "directory/catalogue": {
+      "n": 2,
+      "in_scan": 0.0
+     },
+     "schoolbook/reference": {
+      "n": 9,
+      "in_scan": 0.0
+     },
+     "fiction/poetry/drama": {
+      "n": 6,
+      "in_scan": 2.0
+     }
+    }
+   },
+   "US_1823_1885": {
+    "frame": "Internet Archive advancedsearch: mediatype:texts AND collection:americana AND language:(eng OR English), imprint years 1823-1885; place filter 'us'",
+    "n": 159,
+    "all": {
+     "n": 159,
+     "in_gutenberg": 16.0,
+     "in_scan": 13.0,
+     "in_scan_or_m86_m87": 17.0,
+     "scan_whole_work": 12,
+     "scan_partial": 2,
+     "share_scan_bounds": [
+      0.07547169811320754,
+      0.0880503144654088
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.043697452509926335,
+      0.14236278808329783
+     ],
+     "share_scan": 0.08176100628930817,
+     "share_scan_wilson95": [
+      0.048402298604288914,
+      0.13485237797687008
+     ],
+     "share_scan_or_other_wilson95": [
+      0.06783270632236263,
+      0.16454950850955372
+     ],
+     "share_gutenberg_wilson95": [
+      0.06289366451798808,
+      0.15720666575123893
+     ]
+    },
+    "keyable": {
+     "n": 145,
+     "in_gutenberg": 16.0,
+     "in_scan": 13.0,
+     "in_scan_or_m86_m87": 17.0,
+     "scan_whole_work": 12,
+     "scan_partial": 2,
+     "share_scan_bounds": [
+      0.08275862068965517,
+      0.09655172413793103
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.04797375026669245,
+      0.1555414428728561
+     ],
+     "share_scan": 0.0896551724137931,
+     "share_scan_wilson95": [
+      0.05314353007731132,
+      0.14734804737420476
+     ],
+     "share_scan_or_other_wilson95": [
+      0.07450140889656766,
+      0.17973863393635914
+     ],
+     "share_gutenberg_wilson95": [
+      0.0690713350520997,
+      0.1717315914354744
+     ]
+    },
+    "genres": {
+     "periodical": 6,
+     "religious": 19,
+     "history/biography/travel": 15,
+     "schoolbook/reference": 7,
+     "law/government": 12,
+     "other": 80,
+     "fiction/poetry/drama": 8,
+     "science/medicine/practical": 9,
+     "directory/catalogue": 2,
+     "music": 1
+    },
+    "by_genre_scan": {
+     "periodical": {
+      "n": 6,
+      "in_scan": 1.0
+     },
+     "religious": {
+      "n": 19,
+      "in_scan": 0.0
+     },
+     "history/biography/travel": {
+      "n": 15,
+      "in_scan": 2.5
+     },
+     "schoolbook/reference": {
+      "n": 7,
+      "in_scan": 0.0
+     },
+     "law/government": {
+      "n": 12,
+      "in_scan": 0.0
+     },
+     "other": {
+      "n": 80,
+      "in_scan": 5.0
+     },
+     "fiction/poetry/drama": {
+      "n": 8,
+      "in_scan": 4.5
+     },
+     "science/medicine/practical": {
+      "n": 9,
+      "in_scan": 0.0
+     },
+     "directory/catalogue": {
+      "n": 2,
+      "in_scan": 0.0
+     },
+     "music": {
+      "n": 1,
+      "in_scan": 0.0
+     }
+    }
+   },
+   "VA_1823_1885": {
+    "frame": "Internet Archive advancedsearch: mediatype:texts AND collection:americana AND publisher:(Richmond OR Lynchburg OR Petersburg OR Norfolk OR Alexandria OR Staunton OR Fredericksburg OR Winchester OR Charlottesville OR Virginia OR Va), imprint years 1823-1885; place filter 'va'",
+    "n": 58,
+    "all": {
+     "n": 58,
+     "in_gutenberg": 1.5,
+     "in_scan": 1.5,
+     "in_scan_or_m86_m87": 1.5,
+     "scan_whole_work": 1,
+     "scan_partial": 1,
+     "share_scan_bounds": [
+      0.017241379310344827,
+      0.034482758620689655
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.0030500384123437127,
+      0.11729145558444773
+     ],
+     "share_scan": 0.02586206896551724,
+     "share_scan_wilson95": [
+      0.009507928245542342,
+      0.11729145558444773
+     ],
+     "share_scan_or_other_wilson95": [
+      0.009507928245542342,
+      0.11729145558444773
+     ],
+     "share_gutenberg_wilson95": [
+      0.009507928245542342,
+      0.11729145558444773
+     ]
+    },
+    "keyable": {
+     "n": 39,
+     "in_gutenberg": 1.5,
+     "in_scan": 1.5,
+     "in_scan_or_m86_m87": 1.5,
+     "scan_whole_work": 1,
+     "scan_partial": 1,
+     "share_scan_bounds": [
+      0.02564102564102564,
+      0.05128205128205128
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.004540703050750619,
+      0.16885640175960576
+     ],
+     "share_scan": 0.038461538461538464,
+     "share_scan_wilson95": [
+      0.01417795528745254,
+      0.16885640175960576
+     ],
+     "share_scan_or_other_wilson95": [
+      0.01417795528745254,
+      0.16885640175960576
+     ],
+     "share_gutenberg_wilson95": [
+      0.01417795528745254,
+      0.16885640175960576
+     ]
+    },
+    "genres": {
+     "periodical": 3,
+     "religious": 8,
+     "directory/catalogue": 1,
+     "other": 24,
+     "science/medicine/practical": 1,
+     "fiction/poetry/drama": 4,
+     "schoolbook/reference": 3,
+     "law/government": 13,
+     "history/biography/travel": 1
+    },
+    "by_genre_scan": {
+     "periodical": {
+      "n": 3,
+      "in_scan": 0.0
+     },
+     "religious": {
+      "n": 8,
+      "in_scan": 0.0
+     },
+     "directory/catalogue": {
+      "n": 1,
+      "in_scan": 0.0
+     },
+     "other": {
+      "n": 24,
+      "in_scan": 0.0
+     },
+     "science/medicine/practical": {
+      "n": 1,
+      "in_scan": 0.0
+     },
+     "fiction/poetry/drama": {
+      "n": 4,
+      "in_scan": 1.0
+     },
+     "schoolbook/reference": {
+      "n": 3,
+      "in_scan": 0.5
+     },
+     "law/government": {
+      "n": 13,
+      "in_scan": 0.0
+     },
+     "history/biography/travel": {
+      "n": 1,
+      "in_scan": 0.0
+     }
+    }
+   },
+   "BEST_SELLERS": {
+    "frame": "Hackett 1956, Early best sellers (97 titles)",
+    "n": 97,
+    "all": {
+     "n": 97,
+     "in_gutenberg": 86.0,
+     "in_scan": 86.0,
+     "in_scan_or_m86_m87": 86.0,
+     "scan_whole_work": 79,
+     "scan_partial": 14,
+     "share_scan_bounds": [
+      0.8144329896907216,
+      0.9587628865979382
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.7256389650343248,
+      0.9838487635260202
+     ],
+     "share_scan": 0.8865979381443299,
+     "share_scan_wilson95": [
+      0.808255299993764,
+      0.9354864192557075
+     ],
+     "share_scan_or_other_wilson95": [
+      0.808255299993764,
+      0.9354864192557075
+     ],
+     "share_gutenberg_wilson95": [
+      0.808255299993764,
+      0.9354864192557075
+     ]
+    },
+    "keyable": {
+     "n": 97,
+     "in_gutenberg": 86.0,
+     "in_scan": 86.0,
+     "in_scan_or_m86_m87": 86.0,
+     "scan_whole_work": 79,
+     "scan_partial": 14,
+     "share_scan_bounds": [
+      0.8144329896907216,
+      0.9587628865979382
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.7256389650343248,
+      0.9838487635260202
+     ],
+     "share_scan": 0.8865979381443299,
+     "share_scan_wilson95": [
+      0.808255299993764,
+      0.9354864192557075
+     ],
+     "share_scan_or_other_wilson95": [
+      0.808255299993764,
+      0.9354864192557075
+     ],
+     "share_gutenberg_wilson95": [
+      0.808255299993764,
+      0.9354864192557075
+     ]
+    },
+    "genres": {
+     "best seller": 97
+    },
+    "by_genre_scan": {
+     "best seller": {
+      "n": 97,
+      "in_scan": 86.0
+     }
+    },
+    "<=1822": {
+     "n": 15,
+     "in_scan": 13.5,
+     "wilson95": [
+      0.7018346989112435,
+      0.9881331046384677
+     ]
+    },
+    "1823-1885": {
+     "n": 67,
+     "in_scan": 60.5,
+     "wilson95": [
+      0.7996871685915403,
+      0.9484623025932406
+     ]
+    },
+    "1886-1894": {
+     "n": 15,
+     "in_scan": 12.0,
+     "wilson95": [
+      0.5481455107594471,
+      0.9295245070826608
+     ]
+    }
+   },
+   "STAPLES": {
+    "frame": "categories Hackett excludes; my selection of standard titles",
+    "n": 25,
+    "all": {
+     "n": 25,
+     "in_gutenberg": 13.5,
+     "in_scan": 13.5,
+     "in_scan_or_m86_m87": 13.5,
+     "scan_whole_work": 12,
+     "scan_partial": 3,
+     "share_scan_bounds": [
+      0.48,
+      0.6
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.3003128583305077,
+      0.7659669772729795
+     ],
+     "share_scan": 0.54,
+     "share_scan_wilson95": [
+      0.37067331734646203,
+      0.7333436123222912
+     ],
+     "share_scan_or_other_wilson95": [
+      0.37067331734646203,
+      0.7333436123222912
+     ],
+     "share_gutenberg_wilson95": [
+      0.37067331734646203,
+      0.7333436123222912
+     ]
+    },
+    "keyable": {
+     "n": 25,
+     "in_gutenberg": 13.5,
+     "in_scan": 13.5,
+     "in_scan_or_m86_m87": 13.5,
+     "scan_whole_work": 12,
+     "scan_partial": 3,
+     "share_scan_bounds": [
+      0.48,
+      0.6
+     ],
+     "wilson95_lower_of_yes_upper_of_yes_plus_partial": [
+      0.3003128583305077,
+      0.7659669772729795
+     ],
+     "share_scan": 0.54,
+     "share_scan_wilson95": [
+      0.37067331734646203,
+      0.7333436123222912
+     ],
+     "share_scan_or_other_wilson95": [
+      0.37067331734646203,
+      0.7333436123222912
+     ],
+     "share_gutenberg_wilson95": [
+      0.37067331734646203,
+      0.7333436123222912
+     ]
+    },
+    "genres": {
+     "staple": 25
+    },
+    "by_genre_scan": {
+     "staple": {
+      "n": 25,
+      "in_scan": 13.5
+     }
+    }
+   }
+  },
+  "unadjudicated": []
+ },
+ "catalogue_counts": {
+  "evans_1639_1800": {
+   "entries": 39162,
+   "note": "books, pamphlets, periodicals; excludes tickets, circulars, blank forms; ghosts and duplicates included",
+   "source": "Harner, Literary Research Guide, https://lib.ecu.edu/catalog/literary-research-guide/ch17s04.html"
+  },
+  "bristol_supplement": {
+   "entries_approx": 11200,
+   "note": "Readex numbers 39163-49197 mostly Bristol items",
+   "source": "Harner (as above); https://guides.library.cornell.edu/earlyimprints/americanimprints"
+  },
+  "shaw_shoemaker_1801_1819": {
+   "entries": 51960,
+   "note": "22 vols incl. addenda; yearly volumes items 1-50192; based entirely on secondary sources; duplicates and ghosts included",
+   "source": "Harner ch17s05; https://find.library.upenn.edu/catalog/9978876102303681",
+   "per_year": {
+    "1801": 1702,
+    "1802": 1905,
+    "1803": 2030,
+    "1804": 2181,
+    "1805": 1967,
+    "1806": 2133,
+    "1807": 2332,
+    "1808": 2531,
+    "1809": 2511,
+    "1810": 2841,
+    "1811": 2379,
+    "1812": 3131,
+    "1813": 2962,
+    "1814": 3156,
+    "1815": 2904,
+    "1816": 3241,
+    "1817": 3087,
+    "1818": 3919,
+    "1819": 3280
+   },
+   "per_year_source": "item ranges of the yearly volumes (Open Library records; 1806, 1808, 1815, 1819 derived)"
+  },
+  "shoemaker_1820_1829": {
+   "1820": 4390,
+   "1821_derived": 3336,
+   "1822": 3790,
+   "1823": 3491,
+   "1829": 4291,
+   "items_1820_1829": 41633,
+   "note": "excludes serials; mostly from secondary sources",
+   "source": "Wikipedia 'Shaw and Shoemaker'; https://openlibrary.org/books/OL48572773M (1822: items 7727-11516)"
+  },
+  "american_imprints_1830_1846": {
+   "1832": 6432,
+   "1840": 7198,
+   "1846": 7783,
+   "note": "Cooper, Bruntjen, Rinderknecht et al.; series suspended after 1846"
+  },
+  "sabin": {
+   "entries": 106413,
+   "note": "books about America, not US imprints",
+   "source": "https://en.wikipedia.org/wiki/Joseph_Sabin"
+  },
+  "aas_naip": {
+   "records_pre1801": ">40,000",
+   "records_1801_1819_microform": "about 37,000",
+   "source": "https://www.americanantiquarian.org/naip (search excerpts; page refused direct reading)"
+  },
+  "virginia_rawson_1730_1820": {
+   "imprints": 3367,
+   "parsed": 3366,
+   "dated_1800_1820": 2101,
+   "source": "Library of Virginia, Index of Virginia Printing (David Rawson), https://www.lva.virginia.gov/collections/virginia-print/imprints/chronological"
+  },
+  "publishers_weekly_new_titles": {
+   "1880": 2076,
+   "1890": 4559,
+   "source": "Tebbel via https://www.encyclopedia.com/history/culture-magazines/literary-marketplace"
+  },
+  "hackett_early_best_sellers": {
+   "titles": 97,
+   "criterion": "published before 1895, sold >= 1,000,000 copies; prayer books, hymn books, textbooks excluded",
+   "source": "Hackett, 60 Years of Best Sellers 1895-1955 (1956), pp. 217-221; Project Gutenberg #79660"
+  },
+  "m87_corpora": {
+   "evans_tcp_texts": 4977,
+   "ecco_tcp_texts": 2473,
+   "wright_fiction_titles_1851_1875": 2887,
+   "ia_targeted_files": 81,
+   "source": "results/period_corpora.md"
+  },
+  "m86_doi_printings": {
+   "candidate_editions_1776_1822": 39,
+   "candidate_editions_1826_1885": 80,
+   "source": "results/doi_printings.md"
+  }
+ },
+ "updated": "2026-12-04"
+}

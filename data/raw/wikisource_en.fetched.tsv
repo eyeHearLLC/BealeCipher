@@ -1,0 +1,2 @@
+fetched_at_utc	tier	item	url	local_path	size_bytes	expected_bytes	checksum	note
+2026-12-06T03:07:05Z	A	pages-articles, recombined (current text, content namespaces)	https://dumps.wikimedia.org/enwikisource/20261201/enwikisource-20261201-pages-articles.xml.bz2	data/raw/wikisource_en/enwikisource-20261201-pages-articles.xml.bz2	3453940263	3453940263	sha1:c5b1693147867d476d505effac030e3d493a05a0	verified

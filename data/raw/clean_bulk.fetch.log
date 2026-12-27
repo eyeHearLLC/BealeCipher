@@ -1,0 +1,77 @@
+2026-12-14T02:07:42Z waiting for the last line of data/raw/news_reader_p2.fetch.log to be FETCH COMPLETE (M8.85 phase 2 fetches first)
+2026-12-16T12:49:29Z waiting for the last line of data/raw/news_reader_p2.fetch.log to be FETCH COMPLETE (M8.85 phase 2 fetches first)
+2026-12-23T02:07:25Z waiting for the last line of data/raw/news_reader_p2.fetch.log to be FETCH COMPLETE (M8.85 phase 2 fetches first)
+2026-12-23T02:17:25Z start: data/raw/news_reader_p2.fetch.log ends FETCH COMPLETE; 55 A1 files in the manifest
+2026-12-23T02:17:33Z C00001 ok statisticalgazet00edwa 868465 bytes md5 ok
+2026-12-23T02:17:51Z C00002 ok comprehensivedes00mart 2556044 bytes md5 ok
+2026-12-23T02:17:55Z C00003 ok newcomprehensive00mart_0 3832589 bytes md5 ok
+2026-12-23T02:18:06Z C00004 ok historyofvirgini00mary 490412 bytes md5 ok
+2026-12-23T02:18:16Z C00005 ok reportofproceedi02society 130760 bytes md5 ok
+2026-12-23T02:18:23Z C00007 ok appletonshandboo00hall 1551200 bytes md5 ok
+2026-12-23T02:18:30Z C00014 ok advantagesofrich00rich 151820 bytes md5 ok
+2026-12-23T02:18:37Z C00015 ok graphicsketchesf00bryt 38506 bytes md5 ok
+2026-12-23T02:18:53Z C00023 ok catalogueofwestv00west_0 91001 bytes md5 ok
+2026-12-23T02:19:00Z C00030 ok johngrayofmountv00dalz 172109 bytes md5 ok
+2026-12-23T02:19:22Z C00031 ok calvaryvirginiat00osboiala 278009 bytes md5 ok
+2026-12-23T02:19:33Z C00033 ok observationsonh00huntgoog 86079 bytes md5 ok
+2026-12-23T02:19:49Z C00036 ok statementofservi00port 387879 bytes md5 ok
+2026-12-23T02:20:00Z C00037 ok virginiageograph00virg 965620 bytes md5 ok
+2026-12-23T02:20:06Z C00039 ok speechofhonalexa02bote 47565 bytes md5 ok
+2026-12-23T02:20:20Z C00040 ok historyoftownofb00stil_0 400938 bytes md5 ok
+2026-12-23T02:20:48Z C00042 ok handbookvirgini00harrgoog 584341 bytes md5 ok
+2026-12-23T02:20:54Z C00043 ok reportmajorgene00mcclgoog 867128 bytes md5 ok
+2026-12-23T02:21:05Z C00044 ok journallieutwil00feltgoog 156860 bytes md5 ok
+2026-12-23T02:21:23Z C00045 ok letterofsecretar01mccl 976937 bytes md5 ok
+2026-12-23T02:21:51Z C00048 ok speechofhonjohnl00letc 83305 bytes md5 ok
+2026-12-23T02:22:10Z C00049 ok campaignsarmy00swinrich 1650483 bytes md5 ok
+2026-12-23T02:22:19Z C00050 ok visitorsguideto00johgoog 82228 bytes md5 ok
+2026-12-23T02:22:30Z C00051 ok letterfromhonwil00rive 83100 bytes md5 ok
+2026-12-23T02:22:51Z C00054 ok historyofcampaig00alla 541401 bytes md5 ok
+2026-12-23T02:22:58Z C00056 ok historyoftuckerc00maxw_0 2005857 bytes md5 ok
+2026-12-23T02:23:22Z C00057 ok somematerialstos00camp 169351 bytes md5 ok
+2026-12-23T02:23:34Z C00058 ok virginiabriefmem00virgini 48945 bytes md5 ok
+2026-12-23T02:23:41Z C00060 ok grandcivicmilita01wolf 714665 bytes md5 ok
+2026-12-23T02:23:52Z C00062 ok reportonorganiz00potogoog 1118300 bytes md5 ok
+2026-12-23T02:24:01Z C00063 ok speechofhonricha00parkrich 45682 bytes md5 ok
+2026-12-23T02:24:13Z C00064 ok lifecampaignsof00mccl 1133062 bytes md5 ok
+2026-12-23T02:24:29Z C00067 ok daisyswan00dagnrich 135633 bytes md5 ok
+2026-12-23T02:24:40Z C00068 ok mountvernonandit00lossiala 792634 bytes md5 ok
+2026-12-23T02:25:08Z C00069 ok campaigninvirgi00virggoog 221344 bytes md5 ok
+2026-12-23T02:25:26Z C00070 ok libbylifeexperi01cavagoog 251772 bytes md5 ok
+2026-12-23T02:25:39Z C00072 ok historyofcecilco01john 1336838 bytes md5 ok
+2026-12-23T02:25:58Z C00074 size 90159 exceeds manifest 78619; moved aside
+2026-12-23T02:26:23Z C00074 size 90159 exceeds manifest 78619; moved aside
+2026-12-23T02:26:49Z C00074 size 90159 exceeds manifest 78619; moved aside
+2026-12-23T02:26:53Z C00074 size 90159 exceeds manifest 78619; moved aside
+2026-12-23T02:27:21Z C00074 size 90159 exceeds manifest 78619; moved aside
+2026-12-23T02:27:47Z C00074 size 90159 exceeds manifest 78619; moved aside
+2026-12-23T02:28:08Z C00074 size 90159 exceeds manifest 78619; moved aside
+2026-12-23T02:28:25Z C00074 size 90159 exceeds manifest 78619; moved aside
+2026-12-23T02:28:25Z STOPPED: C00074 not complete after 8 tries
+2026-12-23T03:31:23Z start: data/raw/news_reader_p2.fetch.log ends FETCH COMPLETE; 55 A1 files in the manifest
+2026-12-23T03:31:27Z C00074 ok ASPC0005123000 90159 bytes md5 ok
+2026-12-23T03:32:02Z C00075 ok reportandaccomp00virggoog 1088330 bytes md5 ok
+2026-12-23T03:32:15Z C00081 ok housekeepinginoltyre 955800 bytes md5 ok
+2026-12-23T03:32:27Z C00084 ok memorialceremon00repugoog 56646 bytes md5 ok
+2026-12-23T03:32:34Z C00088 ok homewashingtono00lossgoog 681670 bytes md5 ok
+2026-12-23T03:32:47Z C00097 ok finalreportvirg00linegoog 386366 bytes md5 ok
+2026-12-23T03:32:53Z C00098 ok lifeofrevmichael00harb 654630 bytes md5 ok
+2026-12-23T03:33:03Z C00101 ok petroleumandpet00bonegoog 197188 bytes md5 ok
+2026-12-23T03:33:10Z C00102 ok reviewofslaveque02harr 174111 bytes md5 ok
+2026-12-23T03:33:17Z C00103 ok earlyhistorysou00biddgoog 272981 bytes md5 ok
+2026-12-23T03:33:28Z C00104 ok sketchesoflifech00wirt4 996348 bytes md5 ok
+2026-12-23T03:33:34Z C00105 ok speechofjohnthom32brow 96856 bytes md5 ok
+2026-12-23T03:33:41Z C00158 ok westvirginiaitsf00dodg 517142 bytes md5 ok
+2026-12-23T03:33:46Z C00166 ok resourcesofsouth00boydc 646552 bytes md5 ok
+2026-12-23T03:33:56Z C00172 ok oldchurchesminis01meaduoft 1536741 bytes md5 ok
+2026-12-23T03:34:00Z C00176 ok oldchurchesmini03meadgoog 1597667 bytes md5 ok
+2026-12-23T03:34:07Z C00183 ok cu31924027057417 653071 bytes md5 ok
+2026-12-23T03:34:19Z C00185 ok westovermanuscri00byrd 671749 bytes md5 ok
+2026-12-23T03:34:19Z all 55 verified, 36322869 bytes
+FETCH COMPLETE
+2026-12-23T18:04:19Z start: data/raw/news_reader_p2.fetch.log ends FETCH COMPLETE; 55 A1 files in the manifest
+2026-12-23T18:04:19Z all 55 verified, 36322869 bytes
+FETCH COMPLETE
+2026-12-23T18:13:03Z start: data/raw/news_reader_p2.fetch.log ends FETCH COMPLETE; 55 A1 files in the manifest
+2026-12-23T18:13:03Z all 55 verified, 36322869 bytes
+FETCH COMPLETE

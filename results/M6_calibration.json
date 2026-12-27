@@ -1,0 +1,64 @@
+{
+ "beale_numbering": {
+  "quad_best": -4.325824579125957,
+  "quad_start": 50001,
+  "quad_z": 13.568346334167217,
+  "llr_best": 0.4830734997600464,
+  "llr_start": 50001,
+  "llr_z": 8.493589323439936,
+  "drift_best_bits": 379.81913636843296,
+  "drift_start": 50001,
+  "drift_z_vs_random_starts": 4.599320557247928,
+  "n_starts": 192334,
+  "true_start": 50001
+ },
+ "plain_word_count": {
+  "quad_best": -6.285003719518059,
+  "quad_start": 50001,
+  "quad_z": 4.675176011754393,
+  "llr_best": 0.15152719300210066,
+  "llr_start": 105707,
+  "llr_z": 4.901679753983422,
+  "drift_best_bits": 367.6904142193305,
+  "drift_start": 87639,
+  "drift_z_vs_random_starts": 4.486486245470189,
+  "n_starts": 192344,
+  "true_start": 50001
+ },
+ "B2_first_520_plain": {
+  "quad_best": -6.310168417094985,
+  "quad_start": 50001,
+  "quad_z": 4.36518557011894,
+  "llr_best": 0.17355050735821093,
+  "llr_start": 87639,
+  "llr_z": 5.068368320424971,
+  "drift_best_bits": 237.59614724831627,
+  "drift_start": 50001,
+  "drift_z_vs_random_starts": 4.4735890263250715,
+  "n_starts": 192344
+ },
+ "B2_first_618_plain": {
+  "quad_best": -6.329848016180644,
+  "quad_start": 50001,
+  "quad_z": 4.368110003654556,
+  "llr_best": 0.1492316759410487,
+  "llr_start": 105707,
+  "llr_z": 4.8399768456433625,
+  "drift_best_bits": 285.29607804873115,
+  "drift_start": 87639,
+  "drift_z_vs_random_starts": 4.339935842008986,
+  "n_starts": 192344
+ },
+ "noise_B3_federalist": {
+  "quad_best": -6.491833877563477,
+  "quad_start": 124559,
+  "quad_z": 4.27407513205871,
+  "llr_best": 0.1174473292209245,
+  "llr_start": 113316,
+  "llr_z": 5.415680889318289,
+  "drift_best_bits": 172.319761923981,
+  "drift_start": 104317,
+  "drift_z_vs_random_starts": 4.749801863513112,
+  "n_starts": 191052
+ }
+}

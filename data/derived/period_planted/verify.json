@@ -1,0 +1,432 @@
+{
+ "written": "2026-12-07T13:29:10",
+ "scan_reproduced": [
+  {
+   "source": "evans",
+   "id": "N02545",
+   "n_words": [
+    15775,
+    15775
+   ],
+   "B3": {
+    "z": [
+     3.6772,
+     3.6772
+    ],
+    "start": [
+     6805,
+     6805
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     4.1695,
+     4.1695
+    ],
+    "start": [
+     7187,
+     7187
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "evans",
+   "id": "N10516",
+   "n_words": [
+    9660,
+    9660
+   ],
+   "B3": {
+    "z": [
+     3.8266,
+     3.8266
+    ],
+    "start": [
+     3339,
+     3339
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     3.6746,
+     3.6746
+    ],
+    "start": [
+     3250,
+     3250
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "evans",
+   "id": "N23504",
+   "n_words": [
+    6435,
+    6435
+   ],
+   "B3": {
+    "z": [
+     3.1339,
+     3.1339
+    ],
+    "start": [
+     2440,
+     2440
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     3.1456,
+     3.1456
+    ],
+    "start": [
+     2256,
+     2256
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "ecco",
+   "id": "K023195",
+   "n_words": [
+    7341,
+    7341
+   ],
+   "B3": {
+    "z": [
+     4.1484,
+     4.1484
+    ],
+    "start": [
+     3361,
+     3361
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     3.2637,
+     3.2637
+    ],
+    "start": [
+     3464,
+     3464
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "ecco",
+   "id": "K048292",
+   "n_words": [
+    6632,
+    6632
+   ],
+   "B3": {
+    "z": [
+     3.372,
+     3.372
+    ],
+    "start": [
+     4683,
+     4683
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     3.5221,
+     3.5221
+    ],
+    "start": [
+     2314,
+     2314
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "ecco",
+   "id": "K091366",
+   "n_words": [
+    35022,
+    35022
+   ],
+   "B3": {
+    "z": [
+     3.8034,
+     3.8034
+    ],
+    "start": [
+     16476,
+     16476
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     3.8523,
+     3.8523
+    ],
+    "start": [
+     16468,
+     16468
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "docsouth",
+   "id": "fpn-boggs-boggs",
+   "n_words": [
+    34058,
+    34058
+   ],
+   "B3": {
+    "z": [
+     3.9526,
+     3.9526
+    ],
+    "start": [
+     6345,
+     6345
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     3.7685,
+     3.7685
+    ],
+    "start": [
+     20424,
+     20424
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "docsouth",
+   "id": "neh-brownsn-brownsn",
+   "n_words": [
+    17489,
+    17489
+   ],
+   "B3": {
+    "z": [
+     3.8589,
+     3.8589
+    ],
+    "start": [
+     8323,
+     8323
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     4.4614,
+     4.4614
+    ],
+    "start": [
+     9131,
+     9131
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "docsouth",
+   "id": "neh-washstory-washin",
+   "n_words": [
+    87424,
+    87424
+   ],
+   "B3": {
+    "z": [
+     3.8863,
+     3.8863
+    ],
+    "start": [
+     82571,
+     82571
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     4.3039,
+     4.3039
+    ],
+    "start": [
+     77008,
+     77008
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "wright",
+   "id": "VAC6097",
+   "n_words": [
+    73604,
+    73604
+   ],
+   "B3": {
+    "z": [
+     3.9238,
+     3.9238
+    ],
+    "start": [
+     11909,
+     11909
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     4.2738,
+     4.2738
+    ],
+    "start": [
+     8343,
+     8343
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "wright",
+   "id": "VAC6962",
+   "n_words": [
+    76832,
+    76832
+   ],
+   "B3": {
+    "z": [
+     4.0503,
+     4.0503
+    ],
+    "start": [
+     54911,
+     54911
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     4.1016,
+     4.1016
+    ],
+    "start": [
+     19968,
+     19968
+    ],
+    "ok": true
+   }
+  },
+  {
+   "source": "wright",
+   "id": "VAC7828",
+   "n_words": [
+    83963,
+    83963
+   ],
+   "B3": {
+    "z": [
+     3.5819,
+     3.5819
+    ],
+    "start": [
+     78394,
+     78394
+    ],
+    "ok": true
+   },
+   "B1_part2": {
+    "z": [
+     4.338,
+     4.338
+    ],
+    "start": [
+     1458,
+     1458
+    ],
+    "ok": true
+   }
+  }
+ ],
+ "refine_reproduced": [
+  {
+   "list": "english|B3",
+   "id": "VAC7305",
+   "stat": "quad_hs",
+   "gain": [
+    1.517,
+    1.517
+   ],
+   "ok": true
+  },
+  {
+   "list": "english|B3",
+   "id": "VAC7040",
+   "stat": "quad_hs",
+   "gain": [
+    1.455,
+    1.455
+   ],
+   "ok": true
+  },
+  {
+   "list": "english|B3",
+   "id": "K063758",
+   "stat": "quad_hs",
+   "gain": [
+    1.298,
+    1.298
+   ],
+   "ok": true
+  },
+  {
+   "list": "english|B1_part2",
+   "id": "VAC7390",
+   "stat": "quad_hs",
+   "gain": [
+    0.854,
+    0.854
+   ],
+   "ok": true
+  },
+  {
+   "list": "english|B1_part2",
+   "id": "southlit-johnstonm-tohave",
+   "stat": "quad_hs",
+   "gain": [
+    0.802,
+    0.802
+   ],
+   "ok": true
+  },
+  {
+   "list": "english|B1_part2",
+   "id": "N14973",
+   "stat": "quad_eol",
+   "gain": [
+    0.789,
+    0.789
+   ],
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "settings_read_from_storage": {
+  "scan": "beale.gutenberg_scan.scan_words on TARGETS_HS (quad, B3 and B1_part2), z >= 7.0",
+  "refine": "beale.period_corpora.refine: K = 300 shortlist, drift_refine DEFAULTS (pen, window, steps), gain threshold = tail_threshold(K, 0.01) stored in refine.json"
+ }
+}

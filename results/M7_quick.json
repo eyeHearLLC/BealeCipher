@@ -1,0 +1,802 @@
+{
+ "coords": {
+  "B1": {
+   "distinct_ge_100": 208,
+   "distinct_residues_mod100": 80,
+   "max_empty_arc_mod100": 3,
+   "null_arc_mean": 1.93225,
+   "null_arc_p95": 3.0,
+   "p_arc_ge_obs": 0.1462,
+   "share_residue_ge_50": 0.34615384615384615,
+   "tens_digit_counts": [
+    35,
+    34,
+    29,
+    21,
+    17,
+    6,
+    29,
+    11,
+    16,
+    10
+   ],
+   "tens_digit_chi2_9df": 47.096153846153854
+  },
+  "B1_part1": {
+   "distinct_ge_100": 98,
+   "distinct_residues_mod100": 64,
+   "max_empty_arc_mod100": 4,
+   "null_arc_mean": 4.31955,
+   "null_arc_p95": 7.0,
+   "p_arc_ge_obs": 0.73895,
+   "share_residue_ge_50": 0.3979591836734694,
+   "tens_digit_counts": [
+    13,
+    15,
+    12,
+    11,
+    8,
+    4,
+    12,
+    7,
+    12,
+    4
+   ],
+   "tens_digit_chi2_9df": 13.428571428571429
+  },
+  "B1_part2": {
+   "distinct_ge_100": 144,
+   "distinct_residues_mod100": 65,
+   "max_empty_arc_mod100": 5,
+   "null_arc_mean": 2.90975,
+   "null_arc_p95": 4.0,
+   "p_arc_ge_obs": 0.04555,
+   "share_residue_ge_50": 0.3125,
+   "tens_digit_counts": [
+    25,
+    26,
+    21,
+    15,
+    12,
+    3,
+    21,
+    6,
+    6,
+    9
+   ],
+   "tens_digit_chi2_9df": 44.47222222222222
+  },
+  "B2": {
+   "distinct_ge_100": 101,
+   "distinct_residues_mod100": 63,
+   "max_empty_arc_mod100": 5,
+   "null_arc_mean": 4.1768,
+   "null_arc_p95": 6.0,
+   "p_arc_ge_obs": 0.32105,
+   "share_residue_ge_50": 0.37623762376237624,
+   "tens_digit_counts": [
+    22,
+    12,
+    8,
+    9,
+    12,
+    10,
+    4,
+    7,
+    10,
+    7
+   ],
+   "tens_digit_chi2_9df": 20.88118811881188
+  },
+  "B3": {
+   "distinct_ge_100": 171,
+   "distinct_residues_mod100": 82,
+   "max_empty_arc_mod100": 3,
+   "null_arc_mean": 2.4227,
+   "null_arc_p95": 4.0,
+   "p_arc_ge_obs": 0.3794,
+   "share_residue_ge_50": 0.3391812865497076,
+   "tens_digit_counts": [
+    20,
+    40,
+    22,
+    18,
+    13,
+    9,
+    14,
+    14,
+    9,
+    12
+   ],
+   "tens_digit_chi2_9df": 43.912280701754376
+  }
+ },
+ "coords_tens_smooth_null": {
+  "B1": {
+   "chi2": 47.096153846153854,
+   "p_smooth_null": 0.0,
+   "tens_counts": [
+    35,
+    34,
+    29,
+    21,
+    17,
+    6,
+    29,
+    11,
+    16,
+    10
+   ]
+  },
+  "B1_part1": {
+   "chi2": 13.428571428571429,
+   "p_smooth_null": 0.1986,
+   "tens_counts": [
+    13,
+    15,
+    12,
+    11,
+    8,
+    4,
+    12,
+    7,
+    12,
+    4
+   ]
+  },
+  "B1_part2": {
+   "chi2": 44.47222222222222,
+   "p_smooth_null": 0.0,
+   "tens_counts": [
+    25,
+    26,
+    21,
+    15,
+    12,
+    3,
+    21,
+    6,
+    6,
+    9
+   ]
+  },
+  "B2": {
+   "chi2": 20.88118811881188,
+   "p_smooth_null": 0.0188,
+   "tens_counts": [
+    22,
+    12,
+    8,
+    9,
+    12,
+    10,
+    4,
+    7,
+    10,
+    7
+   ]
+  },
+  "B3": {
+   "chi2": 43.912280701754376,
+   "p_smooth_null": 0.0,
+   "tens_counts": [
+    20,
+    40,
+    22,
+    18,
+    13,
+    9,
+    14,
+    14,
+    9,
+    12
+   ]
+  }
+ },
+ "coords_shift_null": {
+  "B1": {
+   "chi2": 47.096153846153854,
+   "shift_rank_p_chi2": 0.030303030303030304,
+   "share_res_lt30": 0.47115384615384615,
+   "shift_p_share_lt30": 0.0,
+   "shift_null_share_lt30_mean": 0.29827117327117325
+  },
+  "B1_part1": {
+   "chi2": 13.428571428571429,
+   "shift_rank_p_chi2": 0.1414141414141414,
+   "share_res_lt30": 0.40816326530612246,
+   "shift_p_share_lt30": 0.030303030303030304,
+   "shift_null_share_lt30_mean": 0.29890744176458456
+  },
+  "B1_part2": {
+   "chi2": 44.47222222222222,
+   "shift_rank_p_chi2": 0.09090909090909091,
+   "share_res_lt30": 0.5,
+   "shift_p_share_lt30": 0.0,
+   "shift_null_share_lt30_mean": 0.297979797979798
+  },
+  "B2": {
+   "chi2": 20.88118811881188,
+   "shift_rank_p_chi2": 0.3939393939393939,
+   "share_res_lt30": 0.4158415841584158,
+   "shift_p_share_lt30": 0.1414141414141414,
+   "shift_null_share_lt30_mean": 0.2988298829882988
+  },
+  "B3": {
+   "chi2": 43.912280701754376,
+   "shift_rank_p_chi2": 0.3939393939393939,
+   "share_res_lt30": 0.47953216374269003,
+   "shift_p_share_lt30": 0.020202020202020204,
+   "shift_null_share_lt30_mean": 0.2981865438005788
+  }
+ },
+ "words": {
+  "B1": {
+   "n_words": 509,
+   "score": -7.883507504498371,
+   "null_mean": -7.856657783849514,
+   "null_sd": 0.040092588032264745,
+   "z": -0.6696928775607932,
+   "dropped_numbers_gt_1312": 11,
+   "first_words": "separation be station endowed to for are god certain declare of the their unalienable created world warfare to which the assume all it suffer declare"
+  },
+  "B1_part1": {
+   "n_words": 200,
+   "score": -8.421984718968607,
+   "null_mean": -8.381768412915115,
+   "null_sd": 0.06449530307293265,
+   "z": -0.6235540285374238,
+   "dropped_numbers_gt_1312": 6,
+   "first_words": "separation be station endowed to for are god certain declare of the their unalienable created world warfare to which the assume all it suffer declare"
+  },
+  "B1_part2": {
+   "n_words": 309,
+   "score": -7.535972930290347,
+   "null_mean": -7.538782082692626,
+   "null_sd": 0.04848994119563969,
+   "z": 0.05793268321129609,
+   "dropped_numbers_gt_1312": 5,
+   "first_words": "people of with that among of men by becomes liberty station of endowed separation are on our suspending in station powers changed to absolute or"
+  },
+  "B2": {
+   "n_words": 763,
+   "score": -8.806004622285482,
+   "null_mean": -8.914052752254365,
+   "null_sd": 0.03077748369526027,
+   "z": 3.5106226043428164,
+   "dropped_numbers_gt_1312": 0,
+   "first_words": "instituted hold another valuable equal decent entitle political of should independent them events dissolve is nature's the happiness evident created opinions usurpations necessary to fundamentally"
+  },
+  "B3": {
+   "n_words": 618,
+   "score": -7.882367216986499,
+   "null_mean": -7.828209227353,
+   "null_sd": 0.03613966506833132,
+   "z": -1.4985747524112756,
+   "dropped_numbers_gt_1312": 0,
+   "first_words": "all it creator hold rights endowed impel having among rights happiness the of self to to deriving among are design laws among these are one"
+  },
+  "control_DoI_in_order_314": {
+   "n_words": 314,
+   "score": -6.478664013077529,
+   "null_mean": -7.8006864639769296,
+   "null_sd": 0.04767706996691121,
+   "z": 27.72868491686215
+  },
+  "control_DoI_in_order_618": {
+   "n_words": 618,
+   "score": -6.578976588885505,
+   "null_mean": -7.955325109026219,
+   "null_sd": 0.035077486974212514,
+   "z": 39.23737527472566
+  }
+ },
+ "length": {
+  "budget_letters": 618,
+  "n_people": 30,
+  "formats": {
+   "full: name, kin's full name + relation, residence (county + VA)": {
+    "letters_per_person_mean": 41.0,
+    "total_mean": 1231.3811,
+    "p_fits_in_618": 0.0,
+    "people_that_fit_on_average": 15.1
+   },
+   "name, kin's first name (same surname), residence": {
+    "letters_per_person_mean": 27.5,
+    "total_mean": 825.39625,
+    "p_fits_in_618": 0.0,
+    "people_that_fit_on_average": 22.5
+   },
+   "surname only, kin's first name, residence": {
+    "letters_per_person_mean": 21.1,
+    "total_mean": 633.4397,
+    "p_fits_in_618": 0.15855,
+    "people_that_fit_on_average": 29.3
+   },
+   "name + residence only (no kin)": {
+    "letters_per_person_mean": 21.1,
+    "total_mean": 633.8354,
+    "p_fits_in_618": 0.15435,
+    "people_that_fit_on_average": 29.3
+   },
+   "telegraphic: surname + residence only": {
+    "letters_per_person_mean": 14.7,
+    "total_mean": 442.0016,
+    "p_fits_in_618": 1.0,
+    "people_that_fit_on_average": 41.9
+   }
+  }
+ },
+ "shared": {
+  "B1_part2~B3": {
+   "overlap_distinct": 125,
+   "shift_null_mean": 107.3,
+   "shift_null_sd": 5.376802023508026,
+   "z": 3.291919606228791,
+   "n_distinct": [
+    215,
+    263
+   ]
+  },
+  "B1_part1~B3": {
+   "overlap_distinct": 97,
+   "shift_null_mean": 85.95,
+   "shift_null_sd": 4.104570623098109,
+   "z": 2.6921208122999287,
+   "n_distinct": [
+    156,
+    263
+   ]
+  },
+  "B2~B3": {
+   "overlap_distinct": 116,
+   "shift_null_mean": 109.675,
+   "shift_null_sd": 5.654146708390224,
+   "z": 1.1186480164395411,
+   "n_distinct": [
+    180,
+    263
+   ]
+  },
+  "B2~B1_part2": {
+   "overlap_distinct": 89,
+   "shift_null_mean": 77.775,
+   "shift_null_sd": 4.192180220362669,
+   "z": 2.677604351424146,
+   "n_distinct": [
+    180,
+    215
+   ]
+  },
+  "control B2~B1_part1 (same worksheet)": {
+   "overlap_distinct": 84,
+   "shift_null_mean": 64.15,
+   "shift_null_sd": 4.464022849403888,
+   "z": 4.446661827155803,
+   "n_distinct": [
+    180,
+    156
+   ]
+  }
+ },
+ "shared_more_nulls": {
+  "B1_part2~B3": {
+   "obs": 125,
+   "\u00b11..20": {
+    "mean": 107.3,
+    "sd": 5.376802023508026,
+    "z": 3.2919196062294036
+   },
+   "\u00b110..200 step 10 (keeps last digit)": {
+    "mean": 71.025,
+    "sd": 18.82483399661203,
+    "z": 2.8672231590309942
+   },
+   "\u00b1100..400 step 100 (keeps last two digits)": {
+    "mean": 44.25,
+    "sd": 20.801141795584204,
+    "z": 3.881998439967469
+   },
+   "shared_lt_100": 67,
+   "shared_100_399": 50,
+   "shared_ge_400": 8
+  },
+  "B1_part1~B3": {
+   "obs": 97,
+   "\u00b11..20": {
+    "mean": 85.95,
+    "sd": 4.104570623098109,
+    "z": 2.6921208123005846
+   },
+   "\u00b110..200 step 10 (keeps last digit)": {
+    "mean": 56.45,
+    "sd": 17.16966802241674,
+    "z": 2.3617230075187163
+   },
+   "\u00b1100..400 step 100 (keeps last two digits)": {
+    "mean": 34.0,
+    "sd": 15.771810295587505,
+    "z": 3.9944685371739204
+   },
+   "shared_lt_100": 54,
+   "shared_100_399": 37,
+   "shared_ge_400": 6
+  },
+  "B2~B3": {
+   "obs": 116,
+   "\u00b11..20": {
+    "mean": 109.675,
+    "sd": 5.654146708390224,
+    "z": 1.118648016439739
+   },
+   "\u00b110..200 step 10 (keeps last digit)": {
+    "mean": 70.475,
+    "sd": 22.48331325672442,
+    "z": 2.02483501787194
+   },
+   "\u00b1100..400 step 100 (keeps last two digits)": {
+    "mean": 39.875,
+    "sd": 21.062036345045083,
+    "z": 3.614322886585877
+   },
+   "shared_lt_100": 74,
+   "shared_100_399": 42,
+   "shared_ge_400": 0
+  },
+  "B2~B1_part2": {
+   "obs": 89,
+   "\u00b11..20": {
+    "mean": 77.775,
+    "sd": 4.192180220362669,
+    "z": 2.6776043514247845
+   },
+   "\u00b110..200 step 10 (keeps last digit)": {
+    "mean": 48.2,
+    "sd": 16.571360837299995,
+    "z": 2.4620790290296775
+   },
+   "\u00b1100..400 step 100 (keeps last two digits)": {
+    "mean": 26.625,
+    "sd": 10.487343562599635,
+    "z": 5.947645333413516
+   },
+   "shared_lt_100": 60,
+   "shared_100_399": 25,
+   "shared_ge_400": 4
+  },
+  "B2~B1_part1 (control)": {
+   "obs": 84,
+   "\u00b11..20": {
+    "mean": 64.15,
+    "sd": 4.464022849403888,
+    "z": 4.4466618271568
+   },
+   "\u00b110..200 step 10 (keeps last digit)": {
+    "mean": 38.975,
+    "sd": 13.474953617730934,
+    "z": 3.3413844141737252
+   },
+   "\u00b1100..400 step 100 (keeps last two digits)": {
+    "mean": 21.25,
+    "sd": 12.152674602736633,
+    "z": 5.163472408441634
+   },
+   "shared_lt_100": 48,
+   "shared_100_399": 30,
+   "shared_ge_400": 6
+  }
+ },
+ "shared_edge_safe": {
+  "B1_part2~B3": {
+   "obs_30_1000": 104,
+   "shift_null_30_1000": [
+    86.4,
+    5.262128846769148
+   ],
+   "z_30_1000": 3.3446539437752607,
+   "obs": 125,
+   "jitter3_null": [
+    91.049,
+    4.817737954683713
+   ],
+   "z_jitter3": 7.047083157977382
+  },
+  "B1_part1~B3": {
+   "obs_30_1000": 77,
+   "shift_null_30_1000": [
+    67.15,
+    3.844151401805085
+   ],
+   "z_30_1000": 2.5623340421438043,
+   "obs": 97,
+   "jitter3_null": [
+    74.0275,
+    4.307057435187044
+   ],
+   "z_jitter3": 5.333687870591946
+  },
+  "B2~B3": {
+   "obs_30_1000": 90,
+   "shift_null_30_1000": [
+    83.475,
+    6.012435030834013
+   ],
+   "z_30_1000": 1.0852508121147868,
+   "obs": 116,
+   "jitter3_null": [
+    86.589,
+    4.503229840903083
+   ],
+   "z_jitter3": 6.531090137318393
+  },
+  "B2~B1_part2": {
+   "obs_30_1000": 68,
+   "shift_null_30_1000": [
+    57.35,
+    4.464022849403888
+   ],
+   "z_30_1000": 2.385740476535009,
+   "obs": 89,
+   "jitter3_null": [
+    62.409,
+    4.444740599855069
+   ],
+   "z_jitter3": 5.982576351219925
+  },
+  "B2~B1_part1 (control)": {
+   "obs_30_1000": 65,
+   "shift_null_30_1000": [
+    45.8,
+    4.325505750776434
+   ],
+   "z_30_1000": 4.438787301705374,
+   "obs": 84,
+   "jitter3_null": [
+    53.1835,
+    4.163391376029883
+   ],
+   "z_jitter3": 7.401778314049814
+  }
+ },
+ "shared_shift_profile": {
+  "B1_part2~B3": {
+   "profile": {
+    "-20": 81,
+    "-19": 84,
+    "-18": 80,
+    "-17": 76,
+    "-16": 83,
+    "-15": 82,
+    "-14": 86,
+    "-13": 84,
+    "-12": 85,
+    "-11": 84,
+    "-10": 87,
+    "-9": 86,
+    "-8": 86,
+    "-7": 80,
+    "-6": 90,
+    "-5": 93,
+    "-4": 93,
+    "-3": 92,
+    "-2": 88,
+    "-1": 89,
+    "0": 104,
+    "1": 94,
+    "2": 91,
+    "3": 95,
+    "4": 90,
+    "5": 102,
+    "6": 86,
+    "7": 84,
+    "8": 85,
+    "9": 84,
+    "10": 90,
+    "11": 89,
+    "12": 77,
+    "13": 90,
+    "14": 90,
+    "15": 88,
+    "16": 86,
+    "17": 87,
+    "18": 80,
+    "19": 80,
+    "20": 79
+   },
+   "k0": 104,
+   "near_mean": 91.5,
+   "far_mean": 85.5,
+   "far_sd": 5.106224575140101
+  },
+  "B2~B1_part1 (control)": {
+   "profile": {
+    "-20": 40,
+    "-19": 47,
+    "-18": 45,
+    "-17": 39,
+    "-16": 41,
+    "-15": 43,
+    "-14": 46,
+    "-13": 43,
+    "-12": 46,
+    "-11": 44,
+    "-10": 42,
+    "-9": 46,
+    "-8": 45,
+    "-7": 49,
+    "-6": 43,
+    "-5": 46,
+    "-4": 58,
+    "-3": 50,
+    "-2": 51,
+    "-1": 55,
+    "0": 65,
+    "1": 49,
+    "2": 44,
+    "3": 50,
+    "4": 45,
+    "5": 49,
+    "6": 43,
+    "7": 52,
+    "8": 41,
+    "9": 40,
+    "10": 45,
+    "11": 52,
+    "12": 44,
+    "13": 42,
+    "14": 48,
+    "15": 39,
+    "16": 49,
+    "17": 51,
+    "18": 43,
+    "19": 42,
+    "20": 45
+   },
+   "k0": 65,
+   "near_mean": 49.833333333333336,
+   "far_mean": 45.088235294117645,
+   "far_sd": 4.097112663807379
+  },
+  "B2~B3": {
+   "profile": {
+    "-20": 76,
+    "-19": 75,
+    "-18": 71,
+    "-17": 75,
+    "-16": 76,
+    "-15": 74,
+    "-14": 79,
+    "-13": 79,
+    "-12": 78,
+    "-11": 81,
+    "-10": 80,
+    "-9": 81,
+    "-8": 82,
+    "-7": 75,
+    "-6": 88,
+    "-5": 84,
+    "-4": 88,
+    "-3": 83,
+    "-2": 84,
+    "-1": 88,
+    "0": 90,
+    "1": 91,
+    "2": 83,
+    "3": 90,
+    "4": 97,
+    "5": 83,
+    "6": 89,
+    "7": 88,
+    "8": 84,
+    "9": 84,
+    "10": 94,
+    "11": 92,
+    "12": 90,
+    "13": 86,
+    "14": 90,
+    "15": 84,
+    "16": 85,
+    "17": 91,
+    "18": 82,
+    "19": 82,
+    "20": 77
+   },
+   "k0": 90,
+   "near_mean": 86.5,
+   "far_mean": 82.94117647058823,
+   "far_sd": 6.221127079985485
+  }
+ },
+ "joint": {
+  "n": 932,
+  "k": 353,
+  "key_length_for_matching_k": 484,
+  "solver": {
+   "restarts": 6,
+   "iters": 3000000,
+   "lam": 1.0,
+   "beta": 0.15,
+   "t0": 0.03
+  },
+  "genuine_sims": [
+   {
+    "k": 366,
+    "acc": 0.2017167381974249,
+    "score": -4.352750190275528,
+    "shuffled_score": -4.3994464827753665,
+    "text": "eetentimetomakeraloodistheshewastuntomethattheareefirsandedwithadnotanishtofedet"
+   },
+   {
+    "k": 345,
+    "acc": 0.2017167381974249,
+    "score": -4.371169569043811,
+    "shuffled_score": -4.450211275345505,
+    "text": "intenateseamatertimeatithisfitathimifiderethewereahortheeblinthestonthaticomefee"
+   },
+   {
+    "k": 377,
+    "acc": 0.13412017167381973,
+    "score": -4.391594845096571,
+    "shuffled_score": -4.3975900504624175,
+    "text": "ntstometotheedonsalitereisssheasecansdonititwhenhewasedofarilliefeatiouscommewhi"
+   },
+   {
+    "k": 357,
+    "acc": 0.259656652360515,
+    "score": -4.3275613916539575,
+    "shuffled_score": -4.440473121582467,
+    "text": "vetingtheshatitingintomosensethenfessallbertofitanthesofsteadatteheirbyhearefore"
+   },
+   {
+    "k": 350,
+    "acc": 0.3626609442060086,
+    "score": -4.33533969998234,
+    "shuffled_score": -4.4881269963127846,
+    "text": "debenometrancoverichesenoththerebeentenineyearebeamorewhotheiraletheverboasttomi"
+   },
+   {
+    "k": 355,
+    "acc": 0.1834763948497854,
+    "score": -4.394436050113832,
+    "shuffled_score": -4.432188176844683,
+    "text": "lhaleadolosesewilthiseemeaternesuspartwiterientliedinthelorditandtheninowilltoff"
+   },
+   {
+    "k": 373,
+    "acc": 0.15021459227467812,
+    "score": -4.367857865164366,
+    "shuffled_score": -4.372983439537592,
+    "text": "idintednowesthewhendwortheformandwitrivengtheirwisivertheprelthechtheseencestati"
+   },
+   {
+    "k": 358,
+    "acc": 0.13090128755364808,
+    "score": -4.362940993839308,
+    "shuffled_score": -4.441528063685522,
+    "text": "heretittosethatetheewhernowhationshemtherioushallprodieaddersesforeastothandanda"
+   }
+  ],
+  "real": {
+   "score": -4.434184323717514,
+   "quadgram": -4.01161003112793,
+   "text": "bythelordmeothouancelydifeethecousesparatisingtomtheardsaiasttoutwillameancesouldosheosineedincleheredyoutonteandthemandherstthousimperasswaythesofawithenillistobeemereedthentesthotheretothewateredtolicomeeiatitinthehopeactedatisandamnoftytoledtotheforimsasitithistraintothstheedsofthedsoftheconstheewatcastowereemeiiantifleearningertheondendsailotantometiterenotteiteemeltothtowsonststhanctllthemateranesetothinerecttotheealeterattheendonintilletterswereheormthimstarrenenesiatleducernhermantmathatrehiseasteofrageisedofeeleforitwasreandoneroussartheeveresalillineandwereaihatoresedatareethellititellematchinessaidforedtotesamandaisinotheandtheelltheredneandslatecenothehetrountherheatstisstedtogetreataintforevereelitthahthenateaserapterofhecomewerendsmalosetsposetotherhaianhadateofandofthermedingreandstilierlageacessentheforeceiitoritionehottohistheintedandedtoaleanintoneofthehantohettonitedidnotheclostreingatheentherstandeep"
+  },
+  "real_shuffled_scores": [
+   -4.433530624275261,
+   -4.4572973334467,
+   -4.435979203756563,
+   -4.4452295709018825,
+   -4.441821175446638,
+   -4.435376335067861,
+   -4.4392085964837,
+   -4.45003513415311
+  ],
+  "summary": {
+   "genuine_acc_mean": 0.2030579399141631,
+   "genuine_lift_mean": 0.0648621251720779,
+   "genuine_lift_sd": 0.048124518320671314,
+   "real_minus_shuffled_mean": 0.008125422973949803,
+   "real_z_vs_own_shuffles": 1.0624514520272748
+  }
+ }
+}

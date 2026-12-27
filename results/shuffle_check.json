@@ -1,0 +1,631 @@
+{
+ "status_date": "2026-12-07",
+ "frozen": {
+  "frozen_at": "2026-12-07 16:41:44 EST",
+  "workstream": "M8.60 (H278), post hoc",
+  "plan": [
+   "**Post hoc check on two frozen passes.** M8.36b and M8.37 froze their matcher thresholds and scanned the real ciphers; M8.44's `posthoc` then found its own B1 threshold too low. This check was registered afterwards (H278, M8.60, 2026-12-07) and is not part of either pass's pre-registration. It makes no claim beyond what it states: a crossing is reported and changes no band by itself.",
+   "**What is scanned.** For each cipher in {B3, B1 (whole)}, one seeded order-shuffled copy of its numbers (a permutation of the stored sequence; no key can fit it) is scanned through each of the two frozen passes, over the same texts, hyphen conventions and 24,000-start units as the pass scanned the real cipher: M8.36b (76 texts; B3 under hs1 and hs2, B1 under hs1) and M8.37 (1,471 texts; hs1). Supplementary, after the main scans and decided by the same rule: one shuffle of B1 part 2 (`B1[206:]`) through both passes. The same shuffled copy of a cipher goes through both passes.",
+   "**Seeds.** `numpy.random.default_rng([860, k]).permutation(cipher)` with k = 0 for B3, 1 for B1 (whole), 2 for B1 part 2. The shuffle is drawn once, before any scan; it is not redrawn or selected.",
+   "**Scan, unchanged.** Per unit: `newspapers.issue_scan(m836b.unit_slice(W, a, n, cp.maxc), newspapers.OCRCipher(shuffled cipher))` with `W` the pass's own stream (`m836b.stream`, `m837.ostream`) and the units from `m836b.units(len(W), cp.maxc)`, as `cmd_scan` (M8.36b) and `cmd_oscan` (M8.37) do. The unit's score is the highest rz of its candidates (the real pass's `rz_max`; its hit test is `rz_max >= threshold`). The unit count of every text must equal the real pass's; a mismatch stops the run. No setting is changed.",
+   "**Threshold.** The frozen `rz_T_up95` of the pass and cipher, read from its `frozen.json` and refitted from its stored null for the check (the refit must reproduce it).",
+   "**Decision rule (frozen).** A pass's threshold is called **too low** for a cipher if its shuffled copy has at least one unit at or above the threshold; **consistent** if it has none. Counts, the shuffled maximum, the real pass's maximum and the shuffled 99.9% quantile are reported beside it. A crossing is reported to the coordinator with the real pass's crossings reconsidered under it (the real passes had none), and changes no band by itself. A consistent verdict from one shuffle is one draw of the family's chance maximum, not a proof that the threshold is right; it says the threshold is not visibly too low.",
+   "**What would change the verdict.** A different shuffle (a second seed) could cross where this one did not; a larger null for the threshold, or a floor above the null's own maximum, is the remedy M8.44 recorded for a crossing.",
+   "**Compute.** If the total estimated from the real passes' own timings exceeded about 12 hours, the same random half of the units would be used for the shuffled scan and for a re-run of the real cipher. The estimate in the table below is below that; the full units are scanned.",
+   "**Process.** One process, NUMBA_NUM_THREADS=2, resumable per text (progress in `data/derived/shuffle_check/`, `run.log`), run order M8.36b B3, M8.36b B1, M8.37 B3, M8.37 B1, then the B1 part 2 supplement. `touch data/derived/shuffle_check/STOP` stops it after the current text."
+  ],
+  "seed": 860,
+  "seed_index": {
+   "B3": 0,
+   "B1": 1,
+   "B1_part2": 2
+  },
+  "main_ciphers": [
+   "B3",
+   "B1"
+  ],
+  "supplement": [
+   "B1_part2"
+  ],
+  "passes": [
+   "m836b",
+   "m837"
+  ],
+  "conventions": {
+   "m836b|B3": [
+    "hs1",
+    "hs2"
+   ],
+   "m836b|B1": [
+    "hs1"
+   ],
+   "m836b|B1_part2": [
+    "hs1"
+   ],
+   "m837|B3": [
+    "hs1"
+   ],
+   "m837|B1": [
+    "hs1"
+   ],
+   "m837|B1_part2": [
+    "hs1"
+   ]
+  },
+  "run_order": [
+   [
+    "m836b",
+    "B3"
+   ],
+   [
+    "m836b",
+    "B1"
+   ],
+   [
+    "m837",
+    "B3"
+   ],
+   [
+    "m837",
+    "B1"
+   ],
+   [
+    "m836b",
+    "B1_part2"
+   ],
+   [
+    "m837",
+    "B1_part2"
+   ]
+  ],
+  "thresholds": {
+   "m836b|B3": 6.781939101264802,
+   "m836b|B1": 6.045409493327165,
+   "m836b|B1_part2": 7.5219325125897845,
+   "m837|B3": 7.102765734420803,
+   "m837|B1": 6.9957344492429625,
+   "m837|B1_part2": 6.279520407788871
+  },
+  "refit_matches": {
+   "m836b|B3": true,
+   "m836b|B1": true,
+   "m836b|B1_part2": true,
+   "m837|B3": true,
+   "m837|B1": true,
+   "m837|B1_part2": true
+  },
+  "real_max": {
+   "m836b|B3": {
+    "hs1": 5.23,
+    "hs2": 5.176
+   },
+   "m836b|B1": {
+    "hs1": 5.757
+   },
+   "m836b|B1_part2": {
+    "hs1": 4.985
+   },
+   "m837|B3": {
+    "hs1": 5.513
+   },
+   "m837|B1": {
+    "hs1": 5.682
+   },
+   "m837|B1_part2": {
+    "hs1": 5.554
+   }
+  },
+  "real_crossings": {
+   "m836b|B3": {
+    "hs1": 0,
+    "hs2": 0
+   },
+   "m836b|B1": {
+    "hs1": 0
+   },
+   "m836b|B1_part2": {
+    "hs1": 0
+   },
+   "m837|B3": {
+    "hs1": 0
+   },
+   "m837|B1": {
+    "hs1": 0
+   },
+   "m837|B1_part2": {
+    "hs1": 0
+   }
+  },
+  "decision_rule": "too low if the shuffled copy has >= 1 unit with rz_max >= the frozen threshold; consistent if none",
+  "estimate_hours": {
+   "main": 4.75,
+   "with_supplement": 5.76,
+   "half_of_units_fallback_above": 12.0
+  },
+  "shuffle_sha256": {
+   "B3": "d9943f8f907e6950e4305ced74da3932ba266c8b74342185ec0b8abdce0317fd",
+   "B1": "83009f1be48cdb0797d9d1fd232ac28fd8b395fd91da777401ef75c3fc0ddb32",
+   "B1_part2": "a14e65df582fd499195790f93c532c07e5e3601f3b75be5f84bb444a70e90cc4"
+  },
+  "module_sha256": "0b8e7608cce0cd4e7878ea582b8610269cde8839ecedb542fa8c2b856e41ae2d"
+ },
+ "reproduce": {
+  "t": "2026-12-07 16:41:30",
+  "passes": {
+   "m836b|B3": {
+    "frozen_threshold": 6.781939101264802,
+    "refit_threshold": 6.781939101264802,
+    "refit_matches": true,
+    "null_max": 4.861051633122909,
+    "gpd_point": 5.920229387139791,
+    "null_candidates": 105971,
+    "K": 593586,
+    "real": {
+     "hs1": {
+      "items": 76,
+      "units": 753,
+      "max": 5.23,
+      "max_where": [
+       "T012",
+       7
+      ],
+      "units_at_or_above": 0,
+      "top5": [
+       5.23,
+       4.989,
+       4.873,
+       4.705,
+       4.65
+      ]
+     },
+     "hs2": {
+      "items": 76,
+      "units": 756,
+      "max": 5.176,
+      "max_where": [
+       "T015",
+       1
+      ],
+      "units_at_or_above": 0,
+      "top5": [
+       5.176,
+       5.143,
+       5.068,
+       5.015,
+       4.959
+      ]
+     }
+    }
+   },
+   "m836b|B1": {
+    "frozen_threshold": 6.045409493327165,
+    "refit_threshold": 6.045409493327165,
+    "refit_matches": true,
+    "null_max": 4.876502530499329,
+    "gpd_point": 5.283740696974812,
+    "null_candidates": 52425,
+    "K": 293491,
+    "real": {
+     "hs1": {
+      "items": 76,
+      "units": 748,
+      "max": 5.757,
+      "max_where": [
+       "T017",
+       2
+      ],
+      "units_at_or_above": 0,
+      "top5": [
+       5.757,
+       5.557,
+       5.51,
+       5.276,
+       5.253
+      ]
+     }
+    }
+   },
+   "m836b|B1_part2": {
+    "frozen_threshold": 7.5219325125897845,
+    "refit_threshold": 7.5219325125897845,
+    "refit_matches": true,
+    "null_max": 4.339461814546191,
+    "gpd_point": 5.936406558793257,
+    "null_candidates": 53564,
+    "K": 293491,
+    "real": {
+     "hs1": {
+      "items": 76,
+      "units": 748,
+      "max": 4.985,
+      "max_where": [
+       "T080",
+       8
+      ],
+      "units_at_or_above": 0,
+      "top5": [
+       4.985,
+       4.891,
+       4.751,
+       4.523,
+       4.476
+      ]
+     }
+    }
+   },
+   "m837|B3": {
+    "frozen_threshold": 7.102765734420803,
+    "refit_threshold": 7.102765734420803,
+    "refit_matches": true,
+    "null_max": 5.7698,
+    "gpd_point": 6.168467700086568,
+    "null_candidates": 197455,
+    "K": 1100416,
+    "real": {
+     "hs1": {
+      "items": 1471,
+      "units": 3281,
+      "max": 5.513,
+      "max_where": [
+       "W021.D_023_040",
+       0
+      ],
+      "units_at_or_above": 0,
+      "top5": [
+       5.513,
+       5.329,
+       5.29,
+       5.268,
+       5.214
+      ]
+     }
+    }
+   },
+   "m837|B1": {
+    "frozen_threshold": 6.9957344492429625,
+    "refit_threshold": 6.9957344492429625,
+    "refit_matches": true,
+    "null_max": 5.3948,
+    "gpd_point": 6.255690227810339,
+    "null_candidates": 287433,
+    "K": 1053041,
+    "real": {
+     "hs1": {
+      "items": 1471,
+      "units": 3270,
+      "max": 5.682,
+      "max_where": [
+       "W021.D_026_064",
+       0
+      ],
+      "units_at_or_above": 0,
+      "top5": [
+       5.682,
+       5.441,
+       5.297,
+       5.256,
+       5.206
+      ]
+     }
+    }
+   },
+   "m837|B1_part2": {
+    "frozen_threshold": 6.279520407788871,
+    "refit_threshold": 6.279520407788871,
+    "refit_matches": true,
+    "null_max": 4.8286,
+    "gpd_point": 5.232744485724398,
+    "null_candidates": 96011,
+    "K": 1053041,
+    "real": {
+     "hs1": {
+      "items": 1471,
+      "units": 3270,
+      "max": 5.554,
+      "max_where": [
+       "W021.D_025_131",
+       0
+      ],
+      "units_at_or_above": 0,
+      "top5": [
+       5.554,
+       5.264,
+       5.205,
+       5.097,
+       4.839
+      ]
+     }
+    }
+   }
+  },
+  "compute_real_pass_seconds": {
+   "m836b|B3|hs1": {
+    "real_pass_seconds_summed": 2678,
+    "units": 753
+   },
+   "m836b|B3|hs2": {
+    "real_pass_seconds_summed": 2399,
+    "units": 756
+   },
+   "m836b|B1|hs1": {
+    "real_pass_seconds_summed": 1905,
+    "units": 748
+   },
+   "m836b|B1_part2|hs1": {
+    "real_pass_seconds_summed": 1091,
+    "units": 748
+   },
+   "m837|B3|hs1": {
+    "real_pass_seconds_summed": 5438,
+    "units": 3281
+   },
+   "m837|B1|hs1": {
+    "real_pass_seconds_summed": 4697,
+    "units": 3270
+   },
+   "m837|B1_part2|hs1": {
+    "real_pass_seconds_summed": 2520,
+    "units": 3270
+   }
+  },
+  "estimate_hours_main": 4.75,
+  "estimate_hours_with_supplement": 5.76
+ },
+ "results": {
+  "m836b|B3|hs1": {
+   "texts": 76,
+   "units": 753,
+   "real_units": 753,
+   "threshold": 6.781939101264802,
+   "max": 5.537,
+   "units_at_or_above": 0,
+   "top5": [
+    5.537,
+    5.466,
+    5.002,
+    4.984,
+    4.984
+   ],
+   "quantiles": {
+    "0.5": 3.378,
+    "0.9": 4.097,
+    "0.99": 4.766,
+    "0.999": 5.484
+   },
+   "real_max": 5.23,
+   "real_units_at_or_above": 0,
+   "real_top5": [
+    5.23,
+    4.989,
+    4.873,
+    4.705,
+    4.65
+   ],
+   "real_quantiles": null,
+   "crossings": []
+  },
+  "m836b|B3|hs2": {
+   "texts": 76,
+   "units": 756,
+   "real_units": 756,
+   "threshold": 6.781939101264802,
+   "max": 6.1,
+   "units_at_or_above": 0,
+   "top5": [
+    6.1,
+    5.09,
+    5.051,
+    5.046,
+    5.041
+   ],
+   "quantiles": {
+    "0.5": 3.329,
+    "0.9": 4.134,
+    "0.99": 4.852,
+    "0.999": 5.337
+   },
+   "real_max": 5.176,
+   "real_units_at_or_above": 0,
+   "real_top5": [
+    5.176,
+    5.143,
+    5.068,
+    5.015,
+    4.959
+   ],
+   "real_quantiles": null,
+   "crossings": []
+  },
+  "m836b|B1|hs1": {
+   "texts": 76,
+   "units": 748,
+   "real_units": 748,
+   "threshold": 6.045409493327165,
+   "max": 6.404,
+   "units_at_or_above": 1,
+   "top5": [
+    6.404,
+    5.253,
+    5.076,
+    5.032,
+    5.021
+   ],
+   "quantiles": {
+    "0.5": 3.452,
+    "0.9": 4.136,
+    "0.99": 4.927,
+    "0.999": 5.544
+   },
+   "real_max": 5.757,
+   "real_units_at_or_above": 0,
+   "real_top5": [
+    5.757,
+    5.557,
+    5.51,
+    5.276,
+    5.253
+   ],
+   "real_quantiles": null,
+   "crossings": [
+    {
+     "unit": 15,
+     "rz": 6.404,
+     "z_ref": 8.952,
+     "start": 374663,
+     "first_start": 360001,
+     "n_starts": 24000,
+     "decode": "motartorotsibittwataseattatatasapooesayapasttoepwatoabsareloasittasstinteetdiptassntiwattatwstsatteestteesostdatospsebenteeaassashaslcatstaaeaatatsoaptthewetnowptasdtomasfearttostrimaautteetdnpassawigpleetswugitobawetrassbttratoashoootbstoynatftonitweatgetestemceapetiiatlsspstoogtonsttaaasdoftsotsadowenrotiittestotdosatertfrtnoattadottalsiprertoesnotbtlacoiisaareasopatepswatinmetoottmifsisawbaistaantatcanseenretitasepittonreitsesstohtatitismatguttefteadbrtsssnermporatcassowceibsosadanaahhomtotaespiesapsisotnmoatofa",
+     "id": "T035"
+    }
+   ]
+  },
+  "m837|B3|hs1": {
+   "texts": 1471,
+   "units": 3281,
+   "real_units": 3281,
+   "threshold": 7.102765734420803,
+   "max": 5.763,
+   "units_at_or_above": 0,
+   "top5": [
+    5.763,
+    5.626,
+    5.471,
+    5.418,
+    5.36
+   ],
+   "quantiles": {
+    "0.5": 3.216,
+    "0.9": 4.034,
+    "0.99": 4.89,
+    "0.999": 5.402
+   },
+   "real_max": 5.513,
+   "real_units_at_or_above": 0,
+   "real_top5": [
+    5.513,
+    5.329,
+    5.29,
+    5.268,
+    5.214
+   ],
+   "real_quantiles": null,
+   "crossings": []
+  },
+  "m837|B1|hs1": {
+   "texts": 1471,
+   "units": 3270,
+   "real_units": 3270,
+   "threshold": 6.9957344492429625,
+   "max": 7.223,
+   "units_at_or_above": 1,
+   "top5": [
+    7.223,
+    6.18,
+    5.629,
+    5.615,
+    5.484
+   ],
+   "quantiles": {
+    "0.5": 3.311,
+    "0.9": 4.114,
+    "0.99": 4.938,
+    "0.999": 5.58
+   },
+   "real_max": 5.682,
+   "real_units_at_or_above": 0,
+   "real_top5": [
+    5.682,
+    5.441,
+    5.297,
+    5.256,
+    5.206
+   ],
+   "real_quantiles": null,
+   "crossings": [
+    {
+     "unit": 0,
+     "rz": 7.223,
+     "z_ref": 7.245,
+     "start": 421,
+     "first_start": 1,
+     "n_starts": 7064,
+     "decode": "wttoeadweatisateatappotaausscoetteaboooatossahasatodphopeseaotpaptosandstitnotooaottaaithitasiopooitasttoresacaotoapttarsaboopstcgarsoaasuolsoftotatotuhgtwpowatwhaontaidmofotsoistaidoowaoitsatsobstrtassbuadwensaasasodawseabaaishtrthiawtboamiahatatsoofabatoatatattlmftssoctoostattoaataodtoatstosstofbritattasccoatpacarappoteonanthtauteattasaowtowtidatnehosoftcstouttsoisabbtsertatetosatssaiedatssamodtothfuitisssttahasobtaatsatatoasdrootoftoohssbaattodasatoraeatoralamsdatacapetatswtehsbcotoopomaatwisetoupotsceidtalbolos",
+     "id": "W021.D_025_145"
+    }
+   ]
+  },
+  "m836b|B1_part2|hs1": {
+   "texts": 76,
+   "units": 748,
+   "real_units": 748,
+   "threshold": 7.5219325125897845,
+   "max": 4.428,
+   "units_at_or_above": 0,
+   "top5": [
+    4.428,
+    4.304,
+    4.28,
+    4.279,
+    4.234
+   ],
+   "quantiles": {
+    "0.5": 3.054,
+    "0.9": 3.598,
+    "0.99": 4.188,
+    "0.999": 4.335
+   },
+   "real_max": 4.985,
+   "real_units_at_or_above": 0,
+   "real_top5": [
+    4.985,
+    4.891,
+    4.751,
+    4.523,
+    4.476
+   ],
+   "real_quantiles": null,
+   "crossings": []
+  },
+  "m837|B1_part2|hs1": {
+   "texts": 1471,
+   "units": 3270,
+   "real_units": 3270,
+   "threshold": 6.279520407788871,
+   "max": 5.237,
+   "units_at_or_above": 0,
+   "top5": [
+    5.237,
+    4.907,
+    4.905,
+    4.837,
+    4.772
+   ],
+   "quantiles": {
+    "0.5": 2.97,
+    "0.9": 3.6,
+    "0.99": 4.168,
+    "0.999": 4.82
+   },
+   "real_max": 5.554,
+   "real_units_at_or_above": 0,
+   "real_top5": [
+    5.554,
+    5.264,
+    5.205,
+    5.097,
+    4.839
+   ],
+   "real_quantiles": null,
+   "crossings": []
+  }
+ },
+ "complete": {
+  "m836b|B3|hs1": true,
+  "m836b|B3|hs2": true,
+  "m836b|B1|hs1": true,
+  "m837|B3|hs1": true,
+  "m837|B1|hs1": true,
+  "m836b|B1_part2|hs1": true,
+  "m837|B1_part2|hs1": true
+ }
+}

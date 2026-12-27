@@ -1,0 +1,48 @@
+{
+ "frozen_at": "2026-12-08T10:21:17",
+ "plan_sha256": "94db01f1b5bd6de78e6619ba71edac59b83b04d6ee526833df73b4a0162f3f88",
+ "plan": {
+  "name": "M8.68 phase 2: the new keyed 1800-1830 pairs (Wikisource scans against held Gutenberg copies)",
+  "approval": "approved 2026-12-08 (scope: the 20 Wikisource works of data/raw/pairs_more.planned_manifest.tsv)",
+  "candidates": "P01-P20 of results/pairs_more.json (Wikisource Page: text of the scans named there, volumes in the manifest order, against the held Gutenberg ids; imprint year = the printing named) and H01 (Gutenberg 18979+18985 against 13518, held)",
+  "period_text": "Page: wikitext of the named Index pages, pages in numeric order; text outside <noinclude>; <ref> notes, comments, tags and layout templates dropped; text-bearing templates keep their last positional argument; {{hws|a|b}} keeps b and {{hwe}} is dropped; [[a|b]] keeps b; HTML entities unescaped; pages joined by a newline, volumes by a blank line. The cleaner is clean_wikitext in beale/m868_pairs_more.py, frozen with this plan",
+  "classes": {
+   "primary": "accepted pairs not in same_printing_suspect and not in own_row",
+   "same_printing_suspect": [
+    "P03",
+    "P05",
+    "P06",
+    "P11",
+    "P17"
+   ],
+   "own_row": {
+    "P09": "partly transcribed scan (472,316 bytes for a 172,360-word book)",
+    "H01": "held Gutenberg pair, edition relation unchecked"
+   },
+   "rule": "suspects, The Pioneers (P09), H01 and every pair failing acceptance are reported as their own rows and never pooled into the primary new-pair row; sensitivity rows add the accepted suspects"
+  },
+  "acceptance": "as M8.26 and M8.58: at least 70% of the period body's words inside aligned runs under both hyphen conventions; an aligned body of at least 20,000 words; one pair per Gutenberg id and per work; a pair is dropped if a Gutenberg id of its copy is already an old keyed pair of results/edition_drift.md or of M8.58's accepted K pairs",
+  "power": "the frozen 2 x 2 x 2 design of results/edition_drift.md, unchanged (edition_drift.run_unit, detected, CELLS; gain thresholds 3.71 B3 and 3.59 B1 part 2; z 7.0; window 12; top 3); 12 units per accepted pair and target (units 0-3 are arm A); seed 2026120868; pair index = position among the accepted pairs of the new list",
+  "statistics": "as M8.58: rate k/n over trials, Wilson 95%, pair-clustered percentile bootstrap 10,000 draws seed 2026120870 (difference seed 2026120871), conservative = wider of the two; bands per results/acceptance_rule.md C (0.80 or more closed, 0.50-0.80 evidence against, under 0.50 too weak to decide); too thin = under 10 pairs",
+  "rows": [
+   "new primary pairs alone, arm A and B",
+   "restated 1800-1849 = old 11 + M8.58's 6 + new primary, arm A and B, and the editions-to-1849 aggregate (arm A)",
+   "sensitivity: restated plus the accepted suspects; suspects alone",
+   "own rows: P09, H01, failures (alignment numbers only unless accepted)",
+   "difference of the new primary pairs from the restated 17, headline cell",
+   "drift (events per 10 words, both hyphen conventions) for each group"
+  ],
+  "decision_rules": {
+   "R1": "before anything else, the 17-pair restated row must reproduce from stored trials: B3 arm A 39/68 and arm B 103/204, B1 part 2 3/68 and 10/204; editions to 1849 116/324 and 10/324",
+   "D1": "a restated row is usable alone for a target if it has at least 10 pairs and its band is determined (whole conservative interval in one band) in both arms",
+   "D3": "the restated 1800-1849 headline rate moves for a target if it differs from the M8.58 restated rate (B3 0.57 arm A, 0.50 arm B; B1 part 2 0.04, 0.05) by at least 0.10 (B3) or 0.04 (B1 part 2) and that rate lies outside the new conservative interval",
+   "B3_band_question": "report what the B3 1800-1849 arm A and arm B bands are with the new pairs, and the number of additional pairs at the observed spread that would put the whole interval in one band (descriptive, from the pair-clustered variance)"
+  },
+  "not_done": [
+   "no real cipher is scored",
+   "no shared module is edited",
+   "no threshold is re-estimated",
+   "no ledger, plan, verdict or page edit"
+  ]
+ }
+}

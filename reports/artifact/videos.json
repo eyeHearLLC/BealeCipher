@@ -1,0 +1,10 @@
+[
+  {"id": "short", "name": "Two minutes", "sub": "The one thing that gives it away", "aria": "The Treasure Map That Says ABC, a 2-minute film", "poster": "video/poster_short.jpg", "srt": "captions_short.srt", "lede": "Two minutes: page one of the treasure map decodes to A, B, C. Here is what I think that means.", "parts": [{"src": "video/beale_short.mp4", "at": 0}]},
+  {"id": "long", "name": "Half an hour", "sub": "The whole investigation", "aria": "The Treasure Map That Says ABC, a 32-minute film", "poster": "video/poster_long.jpg", "srt": "captions_long.srt", "lede": "Thirty-two minutes: the diggers, the box, the codebreakers, the traps I nearly fell into, and what would change my mind. It comes in five parts, and each one starts the next.",
+   "parts": [
+     {"src": "video/beale_long_1.mp4", "scene": "night", "at": 0, "name": "The box and the key"},
+     {"src": "video/beale_long_2.mp4", "scene": "dig", "at": 372.2333, "name": "The diggers and the alphabet"},
+     {"src": "video/beale_long_3.mp4", "scene": "fake", "at": 729.0333, "name": "How to fake a cipher"},
+     {"src": "video/beale_long_4.mp4", "scene": "solve", "at": 1128.5333, "name": "The search for the book"},
+     {"src": "video/beale_long_5.mp4", "scene": "record", "at": 1479.1, "name": "Who wrote it"}]}
+]

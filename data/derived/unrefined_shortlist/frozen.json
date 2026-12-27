@@ -1,0 +1,172 @@
+{
+ "written": "2026-12-07 10:46:41",
+ "plan_hash": "f791e1c80e3832b157fc8734263a3ea66bdedf0c973514c14493653371add108",
+ "plan": {
+  "workstream": "M8.55",
+  "hypothesis": "H273",
+  "question": "Does any of the 21,390 B3 and 20,634 B1 part 2 candidates of the K = 0 shortlist that the K = 0 refinement counted in its family but never refined (the books of the Gutenberg mirror) pass M8.52's size-stratified gain thresholds?",
+  "candidate_list": {
+   "source": "data/derived/scan_final/results_english_baseline.jsonl, latest ok record per book id, books whose record has no 'hf:' source (3,604 records, the mirror books); every top-3 start of each of the two hyphen conventions (stat quad: hyphenated word counted once; quad_hs: counted twice) and each target (B3, B1 part 2), as drift_refine.shortlist(k = 0) lists them",
+   "expected_counts": {
+    "B3": 21390,
+    "B1_part2": 20634
+   },
+   "check_against_stored": "the stored K = 0 candidate file holds no candidate of these books, and stored refined + these = the family size (369,773 B3 and 361,453 B1 part 2)",
+   "unit": "one candidate = (book id, stat, target, start), z_scan = the scan's z of the top-3 entry, mean and sd = the scan's slide-score mean and sd for that book, stat and target"
+  },
+  "text": {
+   "source": "the cached word streams of the mirror books, data/derived/gpu_streams/mirror/ids_*/ (w.npy for quad, wh.npy for quad_hs), built from data/raw/gutenberg_mirror/<id>.txt by gpu_streams.build_mirror with the scan's own tokenizer (tok v3)",
+   "truncation": "the scan read some mirror books as a truncated download (record bytes a multiple of 4096 while the file on disk is longer), so a cached stream can be longer than the scanned one (the stream is never shorter). The scanned text is taken to be the first n_words (or n_words_hs) tokens of the cached stream: W = stream[:n_words under the stat]. A stream shorter than the scanned count, or no stream, makes the book not located.",
+   "reproduction_check": "after refinement, the candidate's z_raw (the plain decode at the given start, standardized with the scan's mean and sd) must equal the stored z_scan to within 0.002 (the stored values are rounded to three decimals). A candidate that does not reproduce is not scored: it is counted and listed as 'not reproduced' and stays outside the restated coverage."
+  },
+  "procedure": {
+   "refinement": "exactly gpu_pass.refine_k0 / drift_refine.candidates: D.refine_batch(W, Cipher(target), [start - 1 ...], pen = 30.0, window = None (default 12; max_seg 8, max_iter 40, slack 30)), one call per (book, stat, target) with that group's starts, then D.summarise(W, cipher, start - 1, row, profile, pen, mean, sd): z_raw, z_const, z_ref, gain = z_ref - z_const",
+   "targets": "B3 = the 618 numbers of Cipher 3; B1_part2 = B1[206:], as drift_refine.targets()",
+   "code": "beale/drift_refine.py is imported and never edited; the run is beale/m855_unrefined_shortlist.py run"
+  },
+  "strata": {
+   "unit": "one candidate, classified by its own n_starts (the scan's count for that stat and target) and n_words (the book's count under that stat), as M8.52 did",
+   "untestable": "n_starts < 30: listed, never scored or flagged (z cannot exceed sqrt(n_starts - 1); stored gains reach 10^11)",
+   "short": "30 <= n_starts < 1000",
+   "mid": "n_starts >= 1000 and n_words < 20000",
+   "large": "n_words >= 20000 (and n_starts >= 1000)"
+  },
+  "thresholds": {
+   "source": "M8.52 (results/gain_by_size.md, data/derived/gain_by_size/thresholds.json, primary level q = 0.01 / K_t for the whole K = 0 family of the target), plan frozen at commit 73d883a before any stratified number existed; used unchanged",
+   "values": {
+    "B3": {
+     "short": 6.512,
+     "mid": 4.548,
+     "large": 3.873
+    },
+    "B1_part2": {
+     "short": 5.503,
+     "mid": 4.102,
+     "large": 3.549
+    }
+   },
+   "file_sha256": "68b3e4ca0e0e2be754a2d4064f03068fbcaff772cc6356259d09db42a435a305",
+   "family_K": {
+    "B3": 369773,
+    "B1_part2": 361453
+   },
+   "note": "the family size K_t already counts these candidates, so no level is changed by refining them; the family-wise rate over the whole K = 0 family stays 0.01"
+  },
+  "decision_rule": {
+   "flag": "a testable, reproduced candidate is flagged if its gain >= the threshold of its (target, stratum). Strictly the values in thresholds.json (6.512 / 4.548 / 3.873 and 5.503 / 4.102 / 3.549); any candidate between the rounded values quoted in the plan (6.51, 4.55, 3.87, 5.50, 4.10, 3.55) and these is listed as well.",
+   "survivor": "a flagged candidate is a survivor: reported to the coordinator at once, with book, start, gain, slips, profile and decode, and sent through A1-A7 of results/acceptance_rule.md in full (A2 held-out halves, A3 coverage and the blind line-up, A4 tags, A5 second copy, A6 date, A7 error rate and slip pattern) before anyone calls it anything",
+   "degenerate": "a flag is logged as degenerate if |z_ref| > 50 or the book's sd is below 1e-4 (a numerically unstable standardization), or the decode's index of coincidence exceeds 0.12 (A4 tag); the candidate is still listed, and A1-A7 still decide",
+   "no_pass": "no flagged candidate: the K = 0 'no candidate passes' extends from the refined part of the shortlist to the refined part plus the candidates scored here, restated per target; the verdict bands do not move because the power figures of M8.52 are unchanged (B3 0.68 to 0.76, B1 part 2 0.30 to 0.40 at Beale's slip rate)",
+   "also_reported": "best gain per stratum and target against the threshold; the count at or above 2.5; the count at or above M8.52's secondary threshold (its own-family level); the expected number of flags by the primary level (0.01 x n / K_t); the gain quantiles against the null's q99 and q99.9 in thresholds.json (are mirror books like the null books?)"
+  },
+  "timing": "200 candidates drawn at random (seed 20261207) from the located candidates are refined once with the production call, only the elapsed seconds are kept (the outputs are discarded unseen); the estimate for all candidates is the mean seconds per candidate times their number",
+  "budget": "one process, NUMBA_NUM_THREADS=2; no download; no edit of the ledger, README.md, the verdict, the page, a shared module, or any other job's folder (data/derived/bulk_books/ untouched)"
+ },
+ "candidate_list_sha256": "17da5f19412589900749f2aa8fdeeff1e1bebbddebb504c91e6922647991663c",
+ "candidates_by_target": {
+  "B3": 21390,
+  "B1_part2": 20634
+ },
+ "locate": {
+  "family_check": {
+   "B3": {
+    "stored_refined": 348383,
+    "unrefined_listed": 21390,
+    "sum": 369773,
+    "family_K": 369773
+   },
+   "B1_part2": {
+    "stored_refined": 340819,
+    "unrefined_listed": 20634,
+    "sum": 361453,
+    "family_K": 361453
+   }
+  },
+  "text_status_by_book_and_stat": {
+   "quad|no stream": 2,
+   "quad|same length": 3332,
+   "quad|stream longer (truncated scan text)": 270,
+   "quad_hs|no stream": 2,
+   "quad_hs|same length": 3254,
+   "quad_hs|stream longer (truncated scan text)": 270
+  },
+  "candidates_by_target_stratum_text": {
+   "B1_part2|large|no stream": 12,
+   "B1_part2|large|same length": 12129,
+   "B1_part2|large|stream longer (truncated scan text)": 1536,
+   "B1_part2|mid|same length": 6423,
+   "B1_part2|mid|stream longer (truncated scan text)": 84,
+   "B1_part2|short|same length": 447,
+   "B1_part2|untestable|same length": 3,
+   "B3|large|no stream": 12,
+   "B3|large|same length": 12129,
+   "B3|large|stream longer (truncated scan text)": 1536,
+   "B3|mid|same length": 7359,
+   "B3|mid|stream longer (truncated scan text)": 84,
+   "B3|short|same length": 267,
+   "B3|untestable|same length": 3
+  },
+  "books_without_stream": [
+   3900,
+   23646
+  ],
+  "stored_file_candidates_in_mirror_books": 0,
+  "snapshot_candidates_total": {
+   "B3": 369773,
+   "B1_part2": 361453
+  }
+ },
+ "timing_estimate": {
+  "written": "2026-12-07 10:46:32",
+  "n_timed": 200,
+  "seconds": 1.07,
+  "seconds_per_candidate": 0.00535,
+  "candidates_to_refine": 42000,
+  "estimated_total_seconds": 225.0,
+  "estimated_total_minutes": 3.7,
+  "note": "outputs discarded unseen; timing includes opening the memory-mapped streams"
+ },
+ "thresholds_file": {
+  "path": "data/derived/gain_by_size/thresholds.json",
+  "sha256": "68b3e4ca0e0e2be754a2d4064f03068fbcaff772cc6356259d09db42a435a305",
+  "primary": {
+   "B3": {
+    "short": 6.512,
+    "mid": 4.548,
+    "large": 3.873
+   },
+   "B1_part2": {
+    "short": 5.503,
+    "mid": 4.102,
+    "large": 3.549
+   }
+  },
+  "m852_frozen_json_sha256": "ff7324e6852efb720f9fd66448e706fc58e7cf2392a01fe7b6ff3c48a2df702a",
+  "m852_commit": "73d883a"
+ },
+ "inputs": {
+  "data/derived/scan_final/results_english_baseline.jsonl": {
+   "bytes": 146803405,
+   "sha256": "bb560e3101deeba7740b12b084084d56e6defa6a9c51cbb828b01c1939ff6280"
+  },
+  "results/drift_refine_candidates_english_k0.json": {
+   "bytes": 144819507,
+   "sha256": "9b4ce5852f5fc5d412078ecfb3e6cb5ddd0da4f30082ca2bb86573a8d8c801e9"
+  },
+  "beale/drift_refine.py": {
+   "bytes": 46616,
+   "sha256": "2356968d4ac94bd78e63fdc7319b721542158d1efe47a3c0d6a6246d8165734b"
+  }
+ },
+ "constants": {
+  "seed": 20261207,
+  "pen": 30.0,
+  "window": "default (12)",
+  "z_tol": 0.002,
+  "min_starts": 30,
+  "short_starts": 1000,
+  "large_words": 20000,
+  "alpha": 0.01,
+  "n_timing": 200
+ }
+}

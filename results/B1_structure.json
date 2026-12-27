@@ -1,0 +1,164 @@
+{
+ "p_gillogly_like_run_in_520_random_doi_initials": 4.355041127109792e-15,
+ "B1": {
+  "plain_count": {
+   "runs_ge6": [
+    [
+     83,
+     "aabbce"
+    ],
+    [
+     133,
+     "bttttw"
+    ]
+   ],
+   "n_runs": 2,
+   "letters_in_runs": 12,
+   "null_n_runs": [
+    1.88,
+    1.3673331708109768
+   ],
+   "null_letters_in_runs": [
+    12.145,
+    8.1549969343955
+   ],
+   "p_n_runs_ge_observed": 0.568
+  },
+  "plain_count_hyphen_split": {
+   "runs_ge6": [
+    [
+     191,
+     "efghiijp"
+    ],
+    [
+     336,
+     "aasssw"
+    ]
+   ],
+   "n_runs": 2,
+   "letters_in_runs": 14,
+   "null_n_runs": [
+    1.844,
+    1.3622275874463854
+   ],
+   "null_letters_in_runs": [
+    11.165,
+    8.405223078538725
+   ],
+   "p_n_runs_ge_observed": 0.558
+  },
+  "beale_printed": {
+   "runs_ge6": [
+    [
+     10,
+     "cdottu"
+    ],
+    [
+     43,
+     "aaabbcdeffi"
+    ],
+    [
+     83,
+     "abbbccccdde"
+    ],
+    [
+     112,
+     "bcddel"
+    ],
+    [
+     187,
+     "abcdefghiijklmmno"
+    ]
+   ],
+   "n_runs": 5,
+   "letters_in_runs": 51,
+   "null_n_runs": [
+    1.674,
+    1.2488891063661336
+   ],
+   "null_letters_in_runs": [
+    10.065,
+    7.8797699839525785
+   ],
+   "p_n_runs_ge_observed": 0.024
+  },
+  "b2_homophone_overlap": {
+   "distinct_on_B2_homophones": 0.4250871080139373,
+   "shifted_null_mean": 0.37101473498619514,
+   "shifted_null_sd": 0.016576155541856673,
+   "z": 3.262057531446497
+  }
+ },
+ "B3": {
+  "plain_count": {
+   "runs_ge6": [],
+   "n_runs": 0,
+   "letters_in_runs": 0,
+   "null_n_runs": [
+    2.726,
+    1.710825531724378
+   ],
+   "null_letters_in_runs": [
+    16.44,
+    8.925603621044349
+   ],
+   "p_n_runs_ge_observed": 1.0
+  },
+  "plain_count_hyphen_split": {
+   "runs_ge6": [
+    [
+     110,
+     "aacctt"
+    ],
+    [
+     149,
+     "accsttt"
+    ]
+   ],
+   "n_runs": 2,
+   "letters_in_runs": 13,
+   "null_n_runs": [
+    2.8,
+    1.6136914203155448
+   ],
+   "null_letters_in_runs": [
+    16.81,
+    9.840929834116286
+   ],
+   "p_n_runs_ge_observed": 0.79
+  },
+  "beale_printed": {
+   "runs_ge6": [
+    [
+     56,
+     "aabmps"
+    ],
+    [
+     110,
+     "aacctt"
+    ],
+    [
+     149,
+     "accsttt"
+    ]
+   ],
+   "n_runs": 3,
+   "letters_in_runs": 19,
+   "null_n_runs": [
+    2.326,
+    1.499241141377864
+   ],
+   "null_letters_in_runs": [
+    15.01,
+    10.575911308251408
+   ],
+   "p_n_runs_ge_observed": 0.404
+  },
+  "b2_homophone_overlap": {
+   "distinct_on_B2_homophones": 0.44106463878326996,
+   "shifted_null_mean": 0.42831887636518545,
+   "shifted_null_sd": 0.020520184433305024,
+   "z": 0.6211329366707669
+  }
+ }
+}

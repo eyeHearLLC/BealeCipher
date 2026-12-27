@@ -1,0 +1,4601 @@
+{
+ "status": "done: no key; B3 evidence against, B1 part 2 too weak to decide, B1 evidence against (H266 row: too weak to decide); Hammer's Stubbs keytexts closed for all three; one alphabet-walk crossing (B1 part 2) fails A5",
+ "sections": {
+  "onb": {
+   "offsets": {
+    "art_ista": 671019,
+    "art_post": 671083,
+    "mc_head": 684923,
+    "art_end": 684923,
+    "jc_start": 685133,
+    "jc_end": 710716,
+    "h1216_head": 784334,
+    "h1216_start": 786640,
+    "h1217_head": 795024,
+    "h1216_end": 795024,
+    "h1217_start": 797047,
+    "h1217_pre_end": 797505,
+    "h1217_end": 803225,
+    "h1225_head": 816249,
+    "h1225_start": 817678,
+    "h1225_pre_end": 817978,
+    "h1225_end": 820228
+   },
+   "pages": {
+    "Articles of the Barons: heading": {
+     "offset": 669792,
+     "file": 299,
+     "page": 281
+    },
+    "Articles of the Barons: Latin 'Ista sunt Capitula'": {
+     "offset": 671019,
+     "file": 300,
+     "page": 282
+    },
+    "Great Charter 1215: heading": {
+     "offset": 684923,
+     "file": 306,
+     "page": 288
+    },
+    "Great Charter 1215: Latin 'JOHANNES Dei gratia'": {
+     "offset": 685133,
+     "file": 306,
+     "page": 288
+    },
+    "First Charter of Henry III 1216: heading": {
+     "offset": 784334,
+     "file": 347,
+     "page": 329
+    },
+    "First Charter of Henry III 1216: Latin": {
+     "offset": 786640,
+     "file": 348,
+     "page": 330
+    },
+    "Second Charter of Henry III 1217: heading": {
+     "offset": 795024,
+     "file": 352,
+     "page": 334
+    },
+    "Second Charter of Henry III 1217: Latin": {
+     "offset": 797047,
+     "file": 353,
+     "page": 335
+    },
+    "Third Charter of Henry III 1225: heading": {
+     "offset": 816249,
+     "file": 362,
+     "page": 344
+    },
+    "Third Charter of Henry III 1225: Latin 'HENRICUS Dei gratia'": {
+     "offset": 817678,
+     "file": 362,
+     "page": 344
+    },
+    "Order for Inquiry 1215: heading (end of the first section range)": {
+     "offset": 710716,
+     "file": 316,
+     "page": 298
+    },
+    "Third Charter of Henry III 1225: last line (end of the second range)": {
+     "offset": 820228,
+     "file": 363,
+     "page": 345
+    }
+   },
+   "span_fit": {
+    "2": {
+     "words_here_for_9th_words": 364,
+     "letters_here": 2339,
+     "letters_9th": 2340,
+     "hammer_letters": 2337
+    },
+    "4a": {
+     "words_here_for_9th_words": 341,
+     "letters_here": 1965,
+     "letters_9th": 1969,
+     "hammer_letters": 1990
+    },
+    "4b": {
+     "words_here_for_9th_words": 340,
+     "letters_here": 1969,
+     "letters_9th": 1975,
+     "hammer_letters": 1990
+    }
+   },
+   "keytexts": {
+    "2": {
+     "line": 2,
+     "hammer_words": 363,
+     "hammer_letters": 2337,
+     "words_available": 3630,
+     "letters_in_hammer_words": 2337,
+     "words_to_hammer_letters": 363,
+     "word_offset_at_hammer_letters": 0,
+     "first_words": "JOHANNES Dei gratia rex Angliae dominus Hyberniae dux",
+     "last_words": "minus det secundum antiquam consuetudinem feodorum"
+    },
+    "4a": {
+     "line": 4,
+     "hammer_words": 344,
+     "hammer_letters": 1990,
+     "words_available": 2044,
+     "letters_in_hammer_words": 1991,
+     "words_to_hammer_letters": 344,
+     "word_offset_at_hammer_letters": 0,
+     "first_words": "Ista sunt Capitula quae Barones petunt et dominus",
+     "last_words": "salva marcandisa per sacramentum proborum hominum"
+    },
+    "4b": {
+     "line": 4,
+     "hammer_words": 344,
+     "hammer_letters": 1990,
+     "words_available": 2034,
+     "letters_in_hammer_words": 1990,
+     "words_to_hammer_letters": 344,
+     "word_offset_at_hammer_letters": 0,
+     "first_words": "Post decessum antecessorum haeredes plenae aetatis habebunt haereditatem",
+     "last_words": "amercietur de laico feodo suo secundum"
+    },
+    "3a": {
+     "line": 3,
+     "hammer_words": 284,
+     "hammer_letters": 1725,
+     "words_available": 2200,
+     "letters_in_hammer_words": 1685,
+     "words_to_hammer_letters": 291,
+     "word_offset_at_hammer_letters": 7,
+     "first_words": "HENRICUS Dei gratia rex Angliae dominus Hiberniae dux",
+     "last_words": "fiat miles nichilominus terra remaneat in"
+    },
+    "3b": {
+     "line": 3,
+     "hammer_words": 284,
+     "hammer_letters": 1725,
+     "words_available": 368,
+     "letters_in_hammer_words": 1481,
+     "words_to_hammer_letters": 326,
+     "word_offset_at_hammer_letters": 42,
+     "first_words": "HENRICUS Dei gratia et emendationem regni nostri as",
+     "last_words": "Bigod comite Norff W comite Aubemarl"
+    }
+   }
+  },
+  "bsb": {
+   "offsets": {
+    "art_ista": 671383,
+    "art_post": 671447,
+    "mc_head": 685289,
+    "art_end": 685289,
+    "jc_start": 685499,
+    "jc_end": 711082,
+    "h1216_head": 784612,
+    "h1216_start": 786918,
+    "h1217_head": 795299,
+    "h1216_end": 795299,
+    "h1217_start": 797322,
+    "h1217_pre_end": 797780,
+    "h1217_end": 803493,
+    "h1225_head": 816518,
+    "h1225_start": 817947,
+    "h1225_pre_end": 818245,
+    "h1225_end": 820496
+   },
+   "pages": {
+    "Articles of the Barons: heading": {
+     "offset": 670156,
+     "file": 299,
+     "page": 281
+    },
+    "Articles of the Barons: Latin 'Ista sunt Capitula'": {
+     "offset": 671383,
+     "file": 300,
+     "page": 282
+    },
+    "Great Charter 1215: heading": {
+     "offset": 685289,
+     "file": 306,
+     "page": 288
+    },
+    "Great Charter 1215: Latin 'JOHANNES Dei gratia'": {
+     "offset": 685499,
+     "file": 306,
+     "page": 288
+    },
+    "First Charter of Henry III 1216: heading": {
+     "offset": 784612,
+     "file": 347,
+     "page": 329
+    },
+    "First Charter of Henry III 1216: Latin": {
+     "offset": 786918,
+     "file": 348,
+     "page": 330
+    },
+    "Second Charter of Henry III 1217: heading": {
+     "offset": 795299,
+     "file": 352,
+     "page": 334
+    },
+    "Second Charter of Henry III 1217: Latin": {
+     "offset": 797322,
+     "file": 353,
+     "page": 335
+    },
+    "Third Charter of Henry III 1225: heading": {
+     "offset": 816518,
+     "file": 362,
+     "page": 344
+    },
+    "Third Charter of Henry III 1225: Latin 'HENRICUS Dei gratia'": {
+     "offset": 817947,
+     "file": 362,
+     "page": 344
+    },
+    "Order for Inquiry 1215: heading (end of the first section range)": {
+     "offset": 711082,
+     "file": 316,
+     "page": 298
+    },
+    "Third Charter of Henry III 1225: last line (end of the second range)": {
+     "offset": 820496,
+     "file": 363,
+     "page": 345
+    }
+   },
+   "span_fit": {
+    "2": {
+     "words_here_for_9th_words": 364,
+     "letters_here": 2339,
+     "letters_9th": 2340,
+     "hammer_letters": 2337
+    },
+    "4a": {
+     "words_here_for_9th_words": 342,
+     "letters_here": 1964,
+     "letters_9th": 1969,
+     "hammer_letters": 1990
+    },
+    "4b": {
+     "words_here_for_9th_words": 341,
+     "letters_here": 1968,
+     "letters_9th": 1975,
+     "hammer_letters": 1990
+    }
+   },
+   "keytexts": {
+    "2": {
+     "line": 2,
+     "hammer_words": 363,
+     "hammer_letters": 2337,
+     "words_available": 3627,
+     "letters_in_hammer_words": 2337,
+     "words_to_hammer_letters": 363,
+     "word_offset_at_hammer_letters": 0,
+     "first_words": "JOHANNES Dei gratia rex Angliae dominus Hyberniae dux",
+     "last_words": "minus det secundum antiquam consuetudinem feodorum"
+    },
+    "4a": {
+     "line": 4,
+     "hammer_words": 344,
+     "hammer_letters": 1990,
+     "words_available": 2044,
+     "letters_in_hammer_words": 1983,
+     "words_to_hammer_letters": 345,
+     "word_offset_at_hammer_letters": 1,
+     "first_words": "Ista sunt Capitula quae Barones petunt et dominus",
+     "last_words": "modo salva marcandisa per sacramentum proborum"
+    },
+    "4b": {
+     "line": 4,
+     "hammer_words": 344,
+     "hammer_letters": 1990,
+     "words_available": 2034,
+     "letters_in_hammer_words": 1981,
+     "words_to_hammer_letters": 346,
+     "word_offset_at_hammer_letters": 2,
+     "first_words": "Post decessum antecessorum haeredes plenae aetatis habebunt haereditatem",
+     "last_words": "clericus amercietur de laico feodo suo"
+    },
+    "3a": {
+     "line": 3,
+     "hammer_words": 284,
+     "hammer_letters": 1725,
+     "words_available": 2200,
+     "letters_in_hammer_words": 1685,
+     "words_to_hammer_letters": 291,
+     "word_offset_at_hammer_letters": 7,
+     "first_words": "HENRICUS Dei gratia rex Angliae dominus Hiberniae dux",
+     "last_words": "fiat miles nichilominus terra remaneat in"
+    },
+    "3b": {
+     "line": 3,
+     "hammer_words": 284,
+     "hammer_letters": 1725,
+     "words_available": 368,
+     "letters_in_hammer_words": 1481,
+     "words_to_hammer_letters": 326,
+     "word_offset_at_hammer_letters": 42,
+     "first_words": "HENRICUS Dei gratia et emendationem regni nostri as",
+     "last_words": "Bigod comite Norff W comite Aubemarl"
+    }
+   }
+  },
+  "onb_heads": {
+   "offsets": {
+    "art_ista": 678274,
+    "art_post": 678338,
+    "mc_head": 692325,
+    "art_end": 692325,
+    "jc_start": 692535,
+    "jc_end": 718308,
+    "h1216_head": 792582,
+    "h1216_start": 794910,
+    "h1217_head": 803371,
+    "h1216_end": 803371,
+    "h1217_start": 805434,
+    "h1217_pre_end": 805892,
+    "h1217_end": 811696,
+    "h1225_head": 824885,
+    "h1225_start": 826314,
+    "h1225_pre_end": 826614,
+    "h1225_end": 828911
+   },
+   "pages": {
+    "Articles of the Barons: heading": {
+     "offset": 677030,
+     "file": 299,
+     "page": 281
+    },
+    "Articles of the Barons: Latin 'Ista sunt Capitula'": {
+     "offset": 678274,
+     "file": 300,
+     "page": 282
+    },
+    "Great Charter 1215: heading": {
+     "offset": 692325,
+     "file": 306,
+     "page": 288
+    },
+    "Great Charter 1215: Latin 'JOHANNES Dei gratia'": {
+     "offset": 692535,
+     "file": 306,
+     "page": 288
+    },
+    "First Charter of Henry III 1216: heading": {
+     "offset": 792582,
+     "file": 347,
+     "page": 329
+    },
+    "First Charter of Henry III 1216: Latin": {
+     "offset": 794910,
+     "file": 348,
+     "page": 330
+    },
+    "Second Charter of Henry III 1217: heading": {
+     "offset": 803371,
+     "file": 352,
+     "page": 334
+    },
+    "Second Charter of Henry III 1217: Latin": {
+     "offset": 805434,
+     "file": 353,
+     "page": 335
+    },
+    "Third Charter of Henry III 1225: heading": {
+     "offset": 824885,
+     "file": 362,
+     "page": 344
+    },
+    "Third Charter of Henry III 1225: Latin 'HENRICUS Dei gratia'": {
+     "offset": 826314,
+     "file": 362,
+     "page": 344
+    },
+    "Order for Inquiry 1215: heading (end of the first section range)": {
+     "offset": 718308,
+     "file": 316,
+     "page": 298
+    },
+    "Third Charter of Henry III 1225: last line (end of the second range)": {
+     "offset": 828911,
+     "file": 363,
+     "page": 345
+    }
+   },
+   "span_fit": {
+    "2": {
+     "words_here_for_9th_words": 367,
+     "letters_here": 2350,
+     "letters_9th": 2340,
+     "hammer_letters": 2337
+    },
+    "4a": {
+     "words_here_for_9th_words": 346,
+     "letters_here": 1985,
+     "letters_9th": 1969,
+     "hammer_letters": 1990
+    },
+    "4b": {
+     "words_here_for_9th_words": 345,
+     "letters_here": 1989,
+     "letters_9th": 1975,
+     "hammer_letters": 1990
+    }
+   },
+   "keytexts": {
+    "2": {
+     "line": 2,
+     "hammer_words": 363,
+     "hammer_letters": 2337,
+     "words_available": 3655,
+     "letters_in_hammer_words": 2319,
+     "words_to_hammer_letters": 365,
+     "word_offset_at_hammer_letters": 2,
+     "first_words": "JOHANNES Dei gratia rex Angliae dominus Hyberniae dux",
+     "last_words": "qui minus debuerit minus det secundum"
+    },
+    "4a": {
+     "line": 4,
+     "hammer_words": 344,
+     "hammer_letters": 1990,
+     "words_available": 2065,
+     "letters_in_hammer_words": 1972,
+     "words_to_hammer_letters": 347,
+     "word_offset_at_hammer_letters": 3,
+     "first_words": "Ista sunt Capitula quae Barones petunt et dominus",
+     "last_words": "suo et mercator eodem modo salva"
+    },
+    "4b": {
+     "line": 4,
+     "hammer_words": 344,
+     "hammer_letters": 1990,
+     "words_available": 2055,
+     "letters_in_hammer_words": 1987,
+     "words_to_hammer_letters": 346,
+     "word_offset_at_hammer_letters": 2,
+     "first_words": "Post decessum antecessorum haeredes plenae aetatis habebunt haereditatem",
+     "last_words": "hominum de visneto Ut clericus amercietur"
+    },
+    "3a": {
+     "line": 3,
+     "hammer_words": 284,
+     "hammer_letters": 1725,
+     "words_available": 2200,
+     "letters_in_hammer_words": 1685,
+     "words_to_hammer_letters": 291,
+     "word_offset_at_hammer_letters": 7,
+     "first_words": "HENRICUS Dei gratia rex Angliae dominus Hiberniae dux",
+     "last_words": "fiat miles nichilominus terra remaneat in"
+    },
+    "3b": {
+     "line": 3,
+     "hammer_words": 284,
+     "hammer_letters": 1725,
+     "words_available": 376,
+     "letters_in_hammer_words": 1478,
+     "words_to_hammer_letters": 328,
+     "word_offset_at_hammer_letters": 44,
+     "first_words": "HENRICUS Dei gratia et emendationem regni nostri as",
+     "last_words": "Derb W de Mandeville comite Essex"
+    }
+   }
+  },
+  "keytexts_vs_1881": {
+   "2": {
+    "ratio": 0.9504132231404959,
+    "same_words": 345,
+    "n": 363,
+    "diffs": [
+     [
+      "replace",
+      "forestariis",
+      "forestaviis"
+     ],
+     [
+      "replace",
+      "ballivis",
+      "balljvis"
+     ],
+     [
+      "replace",
+      "antecessorum",
+      "aritecessorum"
+     ],
+     [
+      "replace",
+      "venerabilium",
+      "ven rabilium"
+     ],
+     [
+      "replace",
+      "Walteri",
+      "Walter"
+     ],
+     [
+      "replace",
+      "Benedicti",
+      "Benedict"
+     ],
+     [
+      "replace",
+      "Roberti",
+      "Robert"
+     ],
+     [
+      "replace",
+      "Johannis",
+      "Johanriis"
+     ],
+     [
+      "insert",
+      "",
+      "i"
+     ],
+     [
+      "replace",
+      "magis necessaria",
+      "niagis neces saria"
+     ],
+     [
+      "replace",
+      "confirmavimus",
+      "confirm avimus"
+     ],
+     [
+      "replace",
+      "eam",
+      "earn"
+     ],
+     [
+      "replace",
+      "haeredibus",
+      "Imeredibus"
+     ],
+     [
+      "replace",
+      "suus",
+      "suns"
+     ],
+     [
+      "delete",
+      "secundum antiquam consuetudinem feodorum",
+      ""
+     ]
+    ]
+   },
+   "4a": {
+    "ratio": 0.9709302325581395,
+    "same_words": 334,
+    "n": 344,
+    "diffs": [
+     [
+      "replace",
+      "illum",
+      "ilium"
+     ],
+     [
+      "replace",
+      "debito",
+      "clebito"
+     ],
+     [
+      "replace",
+      "nec",
+      "nee"
+     ],
+     [
+      "replace",
+      "donec",
+      "donee"
+     ],
+     [
+      "replace",
+      "maritandam",
+      "maritandarn"
+     ],
+     [
+      "replace",
+      "regist",
+      "regis"
+     ],
+     [
+      "replace",
+      "justiciarios",
+      "justiciaries"
+     ],
+     [
+      "replace",
+      "iiiior",
+      "iiii r"
+     ],
+     [
+      "replace",
+      "nec",
+      "nee"
+     ],
+     [
+      "delete",
+      "hominum",
+      ""
+     ]
+    ]
+   },
+   "4b": {
+    "ratio": 0.9709302325581395,
+    "same_words": 334,
+    "n": 344,
+    "diffs": [
+     [
+      "replace",
+      "illum",
+      "ilium"
+     ],
+     [
+      "replace",
+      "debito",
+      "clebito"
+     ],
+     [
+      "replace",
+      "nec",
+      "nee"
+     ],
+     [
+      "replace",
+      "donec",
+      "donee"
+     ],
+     [
+      "replace",
+      "maritandam",
+      "maritandarn"
+     ],
+     [
+      "replace",
+      "regist",
+      "regis"
+     ],
+     [
+      "replace",
+      "justiciarios",
+      "justiciaries"
+     ],
+     [
+      "replace",
+      "iiiior",
+      "iiii r"
+     ],
+     [
+      "replace",
+      "nec",
+      "nee"
+     ],
+     [
+      "delete",
+      "secundum",
+      ""
+     ]
+    ]
+   },
+   "3a": {
+    "ratio": 0.9964788732394366,
+    "same_words": 283,
+    "n": 284,
+    "diffs": [
+     [
+      "replace",
+      "HENRICUS",
+      "HENRICTJS"
+     ]
+    ]
+   },
+   "3b": {
+    "ratio": 0.926056338028169,
+    "same_words": 263,
+    "n": 284,
+    "diffs": [
+     [
+      "insert",
+      "",
+      "A a"
+     ],
+     [
+      "replace",
+      "bilibus",
+      "uxori ipsius et pueris suis rationabilibus"
+     ],
+     [
+      "replace",
+      "uxori ipsius et pueris suis rationain",
+      "in"
+     ],
+     [
+      "replace",
+      "archiepiscopi",
+      "arclriepiscopi"
+     ],
+     [
+      "replace",
+      "nec",
+      "nee"
+     ],
+     [
+      "replace",
+      "nec",
+      "nee"
+     ],
+     [
+      "replace",
+      "infirmentur",
+      "infirrnentur"
+     ],
+     [
+      "insert",
+      "",
+      "j"
+     ],
+     [
+      "replace",
+      "Linc R",
+      "Line K"
+     ],
+     [
+      "replace",
+      "Roffen",
+      "Boffen"
+     ],
+     [
+      "replace",
+      "R",
+      "K"
+     ],
+     [
+      "replace",
+      "Rading",
+      "Hading"
+     ],
+     [
+      "replace",
+      "R",
+      "K"
+     ],
+     [
+      "replace",
+      "Linc",
+      "Line"
+     ],
+     [
+      "delete",
+      "W comite Aubemarl",
+      ""
+     ]
+    ]
+   }
+  }
+ },
+ "texts": {
+  "onb": {
+   "files": 556,
+   "book_files": [
+    9,
+    549
+   ],
+   "heads_found": 519,
+   "stamp_lines": 2,
+   "bytes": 1294070,
+   "running_heads_dropped": 519,
+   "page_chain": 486,
+   "first_page": 2,
+   "last_page": 531,
+   "words_h1": 192765,
+   "words_hs": 193065,
+   "letters": 1025791,
+   "off_chain_heads": [
+    [
+     21,
+     1,
+     3
+    ],
+    [
+     23,
+     1,
+     5
+    ],
+    [
+     25,
+     1,
+     7
+    ],
+    [
+     29,
+     1,
+     11
+    ],
+    [
+     31,
+     1,
+     13
+    ],
+    [
+     37,
+     1,
+     19
+    ],
+    [
+     39,
+     1,
+     21
+    ],
+    [
+     41,
+     1,
+     23
+    ],
+    [
+     43,
+     1,
+     25
+    ],
+    [
+     45,
+     1,
+     27
+    ],
+    [
+     47,
+     1,
+     29
+    ],
+    [
+     49,
+     1,
+     31
+    ],
+    [
+     53,
+     1,
+     35
+    ],
+    [
+     55,
+     1,
+     37
+    ],
+    [
+     57,
+     1,
+     39
+    ],
+    [
+     61,
+     1,
+     43
+    ],
+    [
+     63,
+     1,
+     45
+    ],
+    [
+     65,
+     1,
+     47
+    ],
+    [
+     67,
+     1,
+     49
+    ],
+    [
+     69,
+     1,
+     51
+    ],
+    [
+     73,
+     11,
+     55
+    ],
+    [
+     75,
+     11,
+     57
+    ],
+    [
+     81,
+     11,
+     63
+    ],
+    [
+     85,
+     11,
+     67
+    ],
+    [
+     87,
+     11,
+     69
+    ],
+    [
+     89,
+     11,
+     71
+    ],
+    [
+     91,
+     11,
+     73
+    ],
+    [
+     374,
+     355,
+     356
+    ]
+   ],
+   "title_page": {
+    "file": 9,
+    "text": "Clarendon Press Series SELECT CHARTERS AND OTHER ILLUSTRATIONS OF ENGLISH CONSTITUTIONAL HISTORY FROM THE EARLIEST TIMES TO THE REIGN OF EDWARD THE FIRST ARRANGED AND EDITED BY WILLIAM STUBBS, M. A. Regius Professor of Modern History [stamp] Oxford AT THE CLARENDON PRESS M.DCCC.LXX [ All rights reserved]",
+    "date_1870": true,
+    "no_edition_statement": true
+   }
+  },
+  "bsb": {
+   "files": 586,
+   "book_files": [
+    9,
+    549
+   ],
+   "heads_found": 519,
+   "stamp_lines": 1,
+   "bytes": 19101384,
+   "running_heads_dropped": 519,
+   "page_chain": 491,
+   "first_page": 2,
+   "last_page": 531,
+   "words_h1": 192725,
+   "words_hs": 193064,
+   "letters": 1025814,
+   "off_chain_heads": [
+    [
+     23,
+     1,
+     5
+    ],
+    [
+     25,
+     1,
+     7
+    ],
+    [
+     29,
+     1,
+     11
+    ],
+    [
+     31,
+     1,
+     13
+    ],
+    [
+     35,
+     1,
+     17
+    ],
+    [
+     41,
+     1,
+     23
+    ],
+    [
+     43,
+     1,
+     25
+    ],
+    [
+     45,
+     1,
+     27
+    ],
+    [
+     49,
+     1,
+     31
+    ],
+    [
+     53,
+     1,
+     35
+    ],
+    [
+     57,
+     1,
+     39
+    ],
+    [
+     59,
+     1,
+     41
+    ],
+    [
+     61,
+     1,
+     43
+    ],
+    [
+     63,
+     1,
+     45
+    ],
+    [
+     65,
+     1,
+     47
+    ],
+    [
+     69,
+     1,
+     51
+    ],
+    [
+     77,
+     11,
+     59
+    ],
+    [
+     81,
+     11,
+     63
+    ],
+    [
+     87,
+     11,
+     69
+    ],
+    [
+     89,
+     11,
+     71
+    ],
+    [
+     91,
+     11,
+     73
+    ],
+    [
+     97,
+     111,
+     79
+    ],
+    [
+     522,
+     2,
+     504
+    ]
+   ],
+   "title_page": {
+    "file": 9,
+    "text": "Clarendon Press Series SELECT CHARTERS AND OTHER ILLUSTRATIONS OF ENGLISH CONSTITUTIONAL HISTORY 1 FROM THE EARLIEST TIMES TO THE REIGN OF EDWARD THE FIRST ARRANGED AND EDITED BY WILLIAM STUBBS, M.A. Regius Professor of Modern History Oxford AT THE CLARENDON PRESS M.DCCC.LXX (1870) [All rights reserved ]",
+    "date_1870": true,
+    "no_edition_statement": true
+   }
+  },
+  "onb_heads": {
+   "files": 556,
+   "book_files": [
+    9,
+    549
+   ],
+   "heads_found": 519,
+   "stamp_lines": 2,
+   "bytes": 1294070,
+   "running_heads_dropped": 0,
+   "page_chain": 486,
+   "first_page": 2,
+   "last_page": 531,
+   "words_h1": 194499,
+   "words_hs": 194799,
+   "letters": 1033798,
+   "off_chain_heads": [
+    [
+     21,
+     1,
+     3
+    ],
+    [
+     23,
+     1,
+     5
+    ],
+    [
+     25,
+     1,
+     7
+    ],
+    [
+     29,
+     1,
+     11
+    ],
+    [
+     31,
+     1,
+     13
+    ],
+    [
+     37,
+     1,
+     19
+    ],
+    [
+     39,
+     1,
+     21
+    ],
+    [
+     41,
+     1,
+     23
+    ],
+    [
+     43,
+     1,
+     25
+    ],
+    [
+     45,
+     1,
+     27
+    ],
+    [
+     47,
+     1,
+     29
+    ],
+    [
+     49,
+     1,
+     31
+    ],
+    [
+     53,
+     1,
+     35
+    ],
+    [
+     55,
+     1,
+     37
+    ],
+    [
+     57,
+     1,
+     39
+    ],
+    [
+     61,
+     1,
+     43
+    ],
+    [
+     63,
+     1,
+     45
+    ],
+    [
+     65,
+     1,
+     47
+    ],
+    [
+     67,
+     1,
+     49
+    ],
+    [
+     69,
+     1,
+     51
+    ],
+    [
+     73,
+     11,
+     55
+    ],
+    [
+     75,
+     11,
+     57
+    ],
+    [
+     81,
+     11,
+     63
+    ],
+    [
+     85,
+     11,
+     67
+    ],
+    [
+     87,
+     11,
+     69
+    ],
+    [
+     89,
+     11,
+     71
+    ],
+    [
+     91,
+     11,
+     73
+    ],
+    [
+     374,
+     355,
+     356
+    ]
+   ]
+  }
+ },
+ "ocr": {
+  "charters": {
+   "onb|1215 charter": {
+    "h1": {
+     "n": 3515,
+     "events": 11,
+     "r": 0.0031294452347083927,
+     "g": 0.0034139402560455193,
+     "g_all": 0.007681365576102418,
+     "in_runs": 0.8853485064011379,
+     "size_mix": {
+      "+1": 2,
+      "-1": 8,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 3515,
+     "events": 11,
+     "r": 0.0031294452347083927,
+     "g": 0.0034139402560455193,
+     "g_all": 0.007681365576102418,
+     "in_runs": 0.8853485064011379,
+     "size_mix": {
+      "+1": 2,
+      "-1": 8,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 20596,
+     "events": 238,
+     "r": 0.011555641872208196,
+     "g": 0.0039813556030297145,
+     "g_all": 0.01645950670033016,
+     "in_runs": 0.9821810060205866,
+     "size_mix": {
+      "+1": 17,
+      "-1": 204,
+      "+-2": 9,
+      "3..12": 8,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "words_a": 3630,
+    "words_b": 3544,
+    "words_stubbs": 3630,
+    "words_mckechnie": 3544
+   },
+   "onb|Articles of the Barons": {
+    "h1": {
+     "n": 1989,
+     "events": 16,
+     "r": 0.008044243338360985,
+     "g": 0.0015082956259426848,
+     "g_all": 0.013574660633484163,
+     "in_runs": 0.9291101055806938,
+     "size_mix": {
+      "+1": 6,
+      "-1": 2,
+      "+-2": 3,
+      "3..12": 5,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 1989,
+     "events": 16,
+     "r": 0.008044243338360985,
+     "g": 0.0015082956259426848,
+     "g_all": 0.013574660633484163,
+     "in_runs": 0.9291101055806938,
+     "size_mix": {
+      "+1": 6,
+      "-1": 2,
+      "+-2": 3,
+      "3..12": 5,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 11324,
+     "events": 94,
+     "r": 0.008300953726598375,
+     "g": 0.0012363122571529496,
+     "g_all": 0.018456375838926176,
+     "in_runs": 0.9805722359590251,
+     "size_mix": {
+      "+1": 6,
+      "-1": 70,
+      "+-2": 5,
+      "3..12": 6,
+      "13..42": 5,
+      ">42": 2
+     }
+    },
+    "words_a": 2044,
+    "words_b": 2052,
+    "words_stubbs": 2044,
+    "words_mckechnie": 2052
+   },
+   "bsb|1215 charter": {
+    "h1": {
+     "n": 3512,
+     "events": 7,
+     "r": 0.0019931662870159455,
+     "g": 0.003416856492027335,
+     "g_all": 0.007403189066059226,
+     "in_runs": 0.8861047835990888,
+     "size_mix": {
+      "+1": 1,
+      "-1": 6,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 3512,
+     "events": 7,
+     "r": 0.0019931662870159455,
+     "g": 0.003416856492027335,
+     "g_all": 0.007403189066059226,
+     "in_runs": 0.8861047835990888,
+     "size_mix": {
+      "+1": 1,
+      "-1": 6,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 20591,
+     "events": 235,
+     "r": 0.011412753144577728,
+     "g": 0.004030887280850857,
+     "g_all": 0.01631780875139624,
+     "in_runs": 0.9824195036666504,
+     "size_mix": {
+      "+1": 17,
+      "-1": 202,
+      "+-2": 7,
+      "3..12": 9,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "words_a": 3627,
+    "words_b": 3544,
+    "words_stubbs": 3627,
+    "words_mckechnie": 3544
+   },
+   "bsb|Articles of the Barons": {
+    "h1": {
+     "n": 1989,
+     "events": 17,
+     "r": 0.008547008547008548,
+     "g": 0.001005530417295123,
+     "g_all": 0.015082956259426848,
+     "in_runs": 0.9281045751633987,
+     "size_mix": {
+      "+1": 6,
+      "-1": 4,
+      "+-2": 3,
+      "3..12": 3,
+      "13..42": 1,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 1989,
+     "events": 17,
+     "r": 0.008547008547008548,
+     "g": 0.001005530417295123,
+     "g_all": 0.015082956259426848,
+     "in_runs": 0.9281045751633987,
+     "size_mix": {
+      "+1": 6,
+      "-1": 4,
+      "+-2": 3,
+      "3..12": 3,
+      "13..42": 1,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 11323,
+     "events": 94,
+     "r": 0.00830168683211163,
+     "g": 0.001148105625717566,
+     "g_all": 0.01730990020312638,
+     "in_runs": 0.9819835732579705,
+     "size_mix": {
+      "+1": 5,
+      "-1": 71,
+      "+-2": 5,
+      "3..12": 8,
+      "13..42": 4,
+      ">42": 1
+     }
+    },
+    "words_a": 2044,
+    "words_b": 2052,
+    "words_stubbs": 2044,
+    "words_mckechnie": 2052
+   }
+  },
+  "copies": {
+   "h1": {
+    "n": 192763,
+    "events": 460,
+    "r": 0.0023863500775563773,
+    "g": 0.0006536524125480513,
+    "g_all": 0.002801367482348791,
+    "in_runs": 0.9951079823410094,
+    "size_mix": {
+     "+1": 164,
+     "-1": 193,
+     "+-2": 49,
+     "3..12": 45,
+     "13..42": 9,
+     ">42": 0
+    }
+   },
+   "hs": {
+    "n": 193063,
+    "events": 412,
+    "r": 0.0021340184292174057,
+    "g": 0.0006526367040810512,
+    "g_all": 0.002553570596126653,
+    "in_runs": 0.9956387293266965,
+    "size_mix": {
+     "+1": 156,
+     "-1": 155,
+     "+-2": 47,
+     "3..12": 45,
+     "13..42": 9,
+     ">42": 0
+    }
+   },
+   "letters": {
+    "n": 1025785,
+    "events": 446,
+    "r": 0.0004347889664988277,
+    "g": 9.163713643697266e-05,
+    "g_all": 0.0017050356556198424,
+    "in_runs": 0.9980561228717518,
+    "size_mix": {
+     "+1": 84,
+     "-1": 90,
+     "+-2": 95,
+     "3..12": 118,
+     "13..42": 39,
+     ">42": 20
+    }
+   }
+  },
+  "sections_vs_1881": {
+   "onb|Articles of the Barons": {
+    "h1": {
+     "n": 2044,
+     "events": 10,
+     "r": 0.004892367906066536,
+     "g": 0.003424657534246575,
+     "g_all": 0.012720156555772993,
+     "in_runs": 0.9545009784735812,
+     "size_mix": {
+      "+1": 5,
+      "-1": 3,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 2044,
+     "events": 10,
+     "r": 0.004892367906066536,
+     "g": 0.003424657534246575,
+     "g_all": 0.012720156555772993,
+     "in_runs": 0.9545009784735812,
+     "size_mix": {
+      "+1": 5,
+      "-1": 3,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 11345,
+     "events": 27,
+     "r": 0.002379903040987219,
+     "g": 0.002996914940502424,
+     "g_all": 0.012957249889819304,
+     "in_runs": 0.9861613045394447,
+     "size_mix": {
+      "+1": 18,
+      "-1": 4,
+      "+-2": 2,
+      "3..12": 1,
+      "13..42": 0,
+      ">42": 2
+     }
+    },
+    "words_a": 2044,
+    "words_b": 2046
+   },
+   "bsb|Articles of the Barons": {
+    "h1": {
+     "n": 2044,
+     "events": 10,
+     "r": 0.004892367906066536,
+     "g": 0.003424657534246575,
+     "g_all": 0.0053816046966731895,
+     "in_runs": 0.9637964774951077,
+     "size_mix": {
+      "+1": 6,
+      "-1": 4,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 2044,
+     "events": 10,
+     "r": 0.004892367906066536,
+     "g": 0.003424657534246575,
+     "g_all": 0.0053816046966731895,
+     "in_runs": 0.9637964774951077,
+     "size_mix": {
+      "+1": 6,
+      "-1": 4,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 11344,
+     "events": 24,
+     "r": 0.0021156558533145277,
+     "g": 0.002997179125528914,
+     "g_all": 0.005377291960507758,
+     "in_runs": 0.9946227080394923,
+     "size_mix": {
+      "+1": 17,
+      "-1": 2,
+      "+-2": 2,
+      "3..12": 3,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "words_a": 2044,
+    "words_b": 2046
+   },
+   "onb|Great Charter 1215": {
+    "h1": {
+     "n": 3552,
+     "events": 19,
+     "r": 0.005349099099099099,
+     "g": 0.0045045045045045045,
+     "g_all": 0.00731981981981982,
+     "in_runs": 0.9656531531531531,
+     "size_mix": {
+      "+1": 12,
+      "-1": 6,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 3552,
+     "events": 19,
+     "r": 0.005349099099099099,
+     "g": 0.0045045045045045045,
+     "g_all": 0.00731981981981982,
+     "in_runs": 0.9656531531531531,
+     "size_mix": {
+      "+1": 12,
+      "-1": 6,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 21084,
+     "events": 57,
+     "r": 0.002703471826977803,
+     "g": 0.003177765129956365,
+     "g_all": 0.01309049516220831,
+     "in_runs": 0.9858660595712389,
+     "size_mix": {
+      "+1": 26,
+      "-1": 15,
+      "+-2": 2,
+      "3..12": 1,
+      "13..42": 11,
+      ">42": 2
+     }
+    },
+    "words_a": 3630,
+    "words_b": 3634
+   },
+   "bsb|Great Charter 1215": {
+    "h1": {
+     "n": 3560,
+     "events": 15,
+     "r": 0.004213483146067416,
+     "g": 0.0044943820224719105,
+     "g_all": 0.006179775280898876,
+     "in_runs": 0.9662921348314607,
+     "size_mix": {
+      "+1": 11,
+      "-1": 4,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 3560,
+     "events": 15,
+     "r": 0.004213483146067416,
+     "g": 0.0044943820224719105,
+     "g_all": 0.006179775280898876,
+     "in_runs": 0.9662921348314607,
+     "size_mix": {
+      "+1": 11,
+      "-1": 4,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 21079,
+     "events": 53,
+     "r": 0.002514350775653494,
+     "g": 0.0031310783243986904,
+     "g_all": 0.013757768395085156,
+     "in_runs": 0.985245979410788,
+     "size_mix": {
+      "+1": 27,
+      "-1": 13,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 10,
+      ">42": 1
+     }
+    },
+    "words_a": 3627,
+    "words_b": 3634
+   },
+   "onb|First Charter of Henry III 1216": {
+    "h1": {
+     "n": 1235,
+     "events": 24,
+     "r": 0.019433198380566803,
+     "g": 0.021052631578947368,
+     "g_all": 0.038866396761133605,
+     "in_runs": 0.9174089068825911,
+     "size_mix": {
+      "+1": 18,
+      "-1": 3,
+      "+-2": 2,
+      "3..12": 1,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 1253,
+     "events": 14,
+     "r": 0.0111731843575419,
+     "g": 0.018355945730247406,
+     "g_all": 0.03112529928172386,
+     "in_runs": 0.9401436552274541,
+     "size_mix": {
+      "+1": 6,
+      "-1": 6,
+      "+-2": 1,
+      "3..12": 1,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 6370,
+     "events": 31,
+     "r": 0.004866562009419153,
+     "g": 0.004866562009419153,
+     "g_all": 0.01271585557299843,
+     "in_runs": 0.9863422291993721,
+     "size_mix": {
+      "+1": 18,
+      "-1": 5,
+      "+-2": 5,
+      "3..12": 2,
+      "13..42": 1,
+      ">42": 0
+     }
+    },
+    "words_a": 1236,
+    "words_b": 1245
+   },
+   "bsb|First Charter of Henry III 1216": {
+    "h1": {
+     "n": 1233,
+     "events": 26,
+     "r": 0.021086780210867802,
+     "g": 0.024330900243309004,
+     "g_all": 0.0413625304136253,
+     "in_runs": 0.9124087591240876,
+     "size_mix": {
+      "+1": 20,
+      "-1": 3,
+      "+-2": 2,
+      "3..12": 1,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 1253,
+     "events": 14,
+     "r": 0.0111731843575419,
+     "g": 0.017557861133280128,
+     "g_all": 0.03192338387869114,
+     "in_runs": 0.9377494014365523,
+     "size_mix": {
+      "+1": 6,
+      "-1": 6,
+      "+-2": 1,
+      "3..12": 1,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 6368,
+     "events": 30,
+     "r": 0.004711055276381909,
+     "g": 0.004868090452261307,
+     "g_all": 0.012405778894472362,
+     "in_runs": 0.9866520100502513,
+     "size_mix": {
+      "+1": 18,
+      "-1": 5,
+      "+-2": 4,
+      "3..12": 2,
+      "13..42": 1,
+      ">42": 0
+     }
+    },
+    "words_a": 1234,
+    "words_b": 1245
+   },
+   "onb|Second Charter of Henry III 1217": {
+    "h1": {
+     "n": 844,
+     "events": 12,
+     "r": 0.014218009478672985,
+     "g": 0.001184834123222749,
+     "g_all": 0.018957345971563982,
+     "in_runs": 0.9443127962085308,
+     "size_mix": {
+      "+1": 7,
+      "-1": 2,
+      "+-2": 1,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 851,
+     "events": 7,
+     "r": 0.008225616921269096,
+     "g": 0.0011750881316098707,
+     "g_all": 0.011750881316098707,
+     "in_runs": 0.9565217391304348,
+     "size_mix": {
+      "+1": 3,
+      "-1": 2,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 4677,
+     "events": 12,
+     "r": 0.0025657472738935213,
+     "g": 0.0025657472738935213,
+     "g_all": 0.008124866367329484,
+     "in_runs": 0.9914475090870216,
+     "size_mix": {
+      "+1": 8,
+      "-1": 2,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "words_a": 849,
+    "words_b": 857
+   },
+   "bsb|Second Charter of Henry III 1217": {
+    "h1": {
+     "n": 845,
+     "events": 8,
+     "r": 0.009467455621301775,
+     "g": 0.046153846153846156,
+     "g_all": 0.05562130177514793,
+     "in_runs": 0.9005917159763314,
+     "size_mix": {
+      "+1": 6,
+      "-1": 1,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 851,
+     "events": 5,
+     "r": 0.005875440658049354,
+     "g": 0.03525264394829612,
+     "g_all": 0.04465334900117509,
+     "in_runs": 0.9142185663924794,
+     "size_mix": {
+      "+1": 3,
+      "-1": 2,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 4643,
+     "events": 28,
+     "r": 0.0060305836743484815,
+     "g": 0.0025845358604350637,
+     "g_all": 0.005384449709239716,
+     "in_runs": 0.9946155502907603,
+     "size_mix": {
+      "+1": 9,
+      "-1": 3,
+      "+-2": 15,
+      "3..12": 1,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "words_a": 849,
+    "words_b": 857
+   },
+   "onb|Third Charter of Henry III 1225": {
+    "h1": {
+     "n": 368,
+     "events": 5,
+     "r": 0.01358695652173913,
+     "g": 0.029891304347826088,
+     "g_all": 0.051630434782608696,
+     "in_runs": 0.9130434782608695,
+     "size_mix": {
+      "+1": 2,
+      "-1": 0,
+      "+-2": 1,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 368,
+     "events": 5,
+     "r": 0.01358695652173913,
+     "g": 0.029891304347826088,
+     "g_all": 0.051630434782608696,
+     "in_runs": 0.9130434782608695,
+     "size_mix": {
+      "+1": 2,
+      "-1": 0,
+      "+-2": 1,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 1951,
+     "events": 6,
+     "r": 0.0030753459764223477,
+     "g": 0.008713480266529985,
+     "g_all": 0.02409021014864172,
+     "in_runs": 0.97385955920041,
+     "size_mix": {
+      "+1": 3,
+      "-1": 0,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "words_a": 368,
+    "words_b": 372
+   },
+   "bsb|Third Charter of Henry III 1225": {
+    "h1": {
+     "n": 368,
+     "events": 3,
+     "r": 0.008152173913043478,
+     "g": 0.029891304347826088,
+     "g_all": 0.03260869565217391,
+     "in_runs": 0.9320652173913043,
+     "size_mix": {
+      "+1": 2,
+      "-1": 0,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 368,
+     "events": 3,
+     "r": 0.008152173913043478,
+     "g": 0.029891304347826088,
+     "g_all": 0.03260869565217391,
+     "in_runs": 0.9320652173913043,
+     "size_mix": {
+      "+1": 2,
+      "-1": 0,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 1951,
+     "events": 4,
+     "r": 0.0020502306509482316,
+     "g": 0.008713480266529985,
+     "g_all": 0.009738595592004101,
+     "in_runs": 0.9892362890825218,
+     "size_mix": {
+      "+1": 3,
+      "-1": 0,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "words_a": 368,
+    "words_b": 372
+   }
+  },
+  "sections_vs_9th": {
+   "onb|Articles of the Barons": {
+    "h1": {
+     "n": 2044,
+     "events": 18,
+     "r": 0.008806262230919765,
+     "g": 0.0014677103718199608,
+     "g_all": 0.02054794520547945,
+     "in_runs": 0.9706457925636007,
+     "size_mix": {
+      "+1": 7,
+      "-1": 1,
+      "+-2": 4,
+      "3..12": 5,
+      "13..42": 1,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 2044,
+     "events": 18,
+     "r": 0.008806262230919765,
+     "g": 0.0014677103718199608,
+     "g_all": 0.02054794520547945,
+     "in_runs": 0.9706457925636007,
+     "size_mix": {
+      "+1": 7,
+      "-1": 1,
+      "+-2": 4,
+      "3..12": 5,
+      "13..42": 1,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 11345,
+     "events": 25,
+     "r": 0.0022036139268400176,
+     "g": 0.0007051564565888057,
+     "g_all": 0.021066549140590567,
+     "in_runs": 0.976817981489643,
+     "size_mix": {
+      "+1": 7,
+      "-1": 2,
+      "+-2": 4,
+      "3..12": 4,
+      "13..42": 5,
+      ">42": 3
+     }
+    },
+    "words_a": 2044,
+    "words_b": 2041
+   },
+   "bsb|Articles of the Barons": {
+    "h1": {
+     "n": 2044,
+     "events": 19,
+     "r": 0.009295499021526418,
+     "g": 0.0009784735812133072,
+     "g_all": 0.023972602739726026,
+     "in_runs": 0.9672211350293543,
+     "size_mix": {
+      "+1": 8,
+      "-1": 2,
+      "+-2": 3,
+      "3..12": 4,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 2044,
+     "events": 19,
+     "r": 0.009295499021526418,
+     "g": 0.0009784735812133072,
+     "g_all": 0.023972602739726026,
+     "in_runs": 0.9672211350293543,
+     "size_mix": {
+      "+1": 8,
+      "-1": 2,
+      "+-2": 3,
+      "3..12": 4,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 11344,
+     "events": 24,
+     "r": 0.0021156558533145277,
+     "g": 0.0007933709449929478,
+     "g_all": 0.021685472496473908,
+     "in_runs": 0.9760225669957687,
+     "size_mix": {
+      "+1": 6,
+      "-1": 0,
+      "+-2": 4,
+      "3..12": 6,
+      "13..42": 6,
+      ">42": 2
+     }
+    },
+    "words_a": 2044,
+    "words_b": 2041
+   },
+   "onb|Great Charter 1215": {
+    "h1": {
+     "n": 3553,
+     "events": 16,
+     "r": 0.004503236701379116,
+     "g": 0.0014072614691809737,
+     "g_all": 0.004221784407542921,
+     "in_runs": 0.9845201238390093,
+     "size_mix": {
+      "+1": 5,
+      "-1": 8,
+      "+-2": 3,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 3553,
+     "events": 16,
+     "r": 0.004503236701379116,
+     "g": 0.0014072614691809737,
+     "g_all": 0.004221784407542921,
+     "in_runs": 0.9845201238390093,
+     "size_mix": {
+      "+1": 5,
+      "-1": 8,
+      "+-2": 3,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 21084,
+     "events": 37,
+     "r": 0.0017548852210206793,
+     "g": 0.0010908745968506925,
+     "g_all": 0.012379055207740467,
+     "in_runs": 0.9858660595712389,
+     "size_mix": {
+      "+1": 6,
+      "-1": 9,
+      "+-2": 5,
+      "3..12": 7,
+      "13..42": 7,
+      ">42": 3
+     }
+    },
+    "words_a": 3630,
+    "words_b": 3628
+   },
+   "bsb|Great Charter 1215": {
+    "h1": {
+     "n": 3561,
+     "events": 12,
+     "r": 0.003369839932603201,
+     "g": 0.0016849199663016006,
+     "g_all": 0.003369839932603201,
+     "in_runs": 0.9851165402976692,
+     "size_mix": {
+      "+1": 4,
+      "-1": 6,
+      "+-2": 2,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 3561,
+     "events": 12,
+     "r": 0.003369839932603201,
+     "g": 0.0016849199663016006,
+     "g_all": 0.003369839932603201,
+     "in_runs": 0.9851165402976692,
+     "size_mix": {
+      "+1": 4,
+      "-1": 6,
+      "+-2": 2,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 20900,
+     "events": 35,
+     "r": 0.0016746411483253589,
+     "g": 0.0011004784688995214,
+     "g_all": 0.0037320574162679424,
+     "in_runs": 0.9955502392344497,
+     "size_mix": {
+      "+1": 6,
+      "-1": 7,
+      "+-2": 3,
+      "3..12": 10,
+      "13..42": 9,
+      ">42": 0
+     }
+    },
+    "words_a": 3627,
+    "words_b": 3628
+   },
+   "onb|First Charter of Henry III 1216": {
+    "h1": {
+     "n": 1236,
+     "events": 26,
+     "r": 0.021035598705501618,
+     "g": 0.0008090614886731392,
+     "g_all": 0.012944983818770227,
+     "in_runs": 0.9652103559870551,
+     "size_mix": {
+      "+1": 18,
+      "-1": 1,
+      "+-2": 4,
+      "3..12": 3,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 1254,
+     "events": 13,
+     "r": 0.01036682615629984,
+     "g": 0.001594896331738437,
+     "g_all": 0.007974481658692184,
+     "in_runs": 0.981658692185008,
+     "size_mix": {
+      "+1": 9,
+      "-1": 1,
+      "+-2": 0,
+      "3..12": 3,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 6373,
+     "events": 15,
+     "r": 0.002353679585752393,
+     "g": 0.0014122077514514358,
+     "g_all": 0.0053350070610387575,
+     "in_runs": 0.9941942570218107,
+     "size_mix": {
+      "+1": 6,
+      "-1": 1,
+      "+-2": 2,
+      "3..12": 3,
+      "13..42": 3,
+      ">42": 0
+     }
+    },
+    "words_a": 1236,
+    "words_b": 1268
+   },
+   "bsb|First Charter of Henry III 1216": {
+    "h1": {
+     "n": 1234,
+     "events": 29,
+     "r": 0.023500810372771474,
+     "g": 0.0008103727714748784,
+     "g_all": 0.013776337115072933,
+     "in_runs": 0.9627228525121556,
+     "size_mix": {
+      "+1": 19,
+      "-1": 2,
+      "+-2": 5,
+      "3..12": 3,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 1254,
+     "events": 15,
+     "r": 0.011961722488038277,
+     "g": 0.0007974481658692185,
+     "g_all": 0.007974481658692184,
+     "in_runs": 0.9808612440191388,
+     "size_mix": {
+      "+1": 10,
+      "-1": 2,
+      "+-2": 0,
+      "3..12": 3,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 6371,
+     "events": 16,
+     "r": 0.0025113796892167633,
+     "g": 0.001098728614032334,
+     "g_all": 0.005022759378433527,
+     "in_runs": 0.9945063569298384,
+     "size_mix": {
+      "+1": 6,
+      "-1": 1,
+      "+-2": 3,
+      "3..12": 3,
+      "13..42": 3,
+      ">42": 0
+     }
+    },
+    "words_a": 1234,
+    "words_b": 1268
+   },
+   "onb|Second Charter of Henry III 1217": {
+    "h1": {
+     "n": 848,
+     "events": 14,
+     "r": 0.01650943396226415,
+     "g": 0.0047169811320754715,
+     "g_all": 0.03419811320754717,
+     "in_runs": 0.9445754716981132,
+     "size_mix": {
+      "+1": 7,
+      "-1": 1,
+      "+-2": 3,
+      "3..12": 3,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 855,
+     "events": 13,
+     "r": 0.0152046783625731,
+     "g": 0.0035087719298245615,
+     "g_all": 0.022222222222222223,
+     "in_runs": 0.960233918128655,
+     "size_mix": {
+      "+1": 7,
+      "-1": 2,
+      "+-2": 1,
+      "3..12": 3,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 4677,
+     "events": 17,
+     "r": 0.0036348086380158223,
+     "g": 0.0010690613641223007,
+     "g_all": 0.005986743639084883,
+     "in_runs": 0.9908060722685482,
+     "size_mix": {
+      "+1": 4,
+      "-1": 0,
+      "+-2": 0,
+      "3..12": 12,
+      "13..42": 1,
+      ">42": 0
+     }
+    },
+    "words_a": 849,
+    "words_b": 865
+   },
+   "bsb|Second Charter of Henry III 1217": {
+    "h1": {
+     "n": 845,
+     "events": 12,
+     "r": 0.014201183431952662,
+     "g": 0.02603550295857988,
+     "g_all": 0.06035502958579882,
+     "in_runs": 0.9207100591715977,
+     "size_mix": {
+      "+1": 5,
+      "-1": 2,
+      "+-2": 3,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 855,
+     "events": 10,
+     "r": 0.011695906432748537,
+     "g": 0.025730994152046785,
+     "g_all": 0.047953216374269005,
+     "in_runs": 0.935672514619883,
+     "size_mix": {
+      "+1": 6,
+      "-1": 2,
+      "+-2": 1,
+      "3..12": 1,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 4643,
+     "events": 19,
+     "r": 0.004092181779022184,
+     "g": 0.0015076459185871204,
+     "g_all": 0.0038768037906525953,
+     "in_runs": 0.9950463062674995,
+     "size_mix": {
+      "+1": 2,
+      "-1": 1,
+      "+-2": 3,
+      "3..12": 12,
+      "13..42": 1,
+      ">42": 0
+     }
+    },
+    "words_a": 849,
+    "words_b": 865
+   },
+   "onb|Third Charter of Henry III 1225": {
+    "h1": {
+     "n": 368,
+     "events": 4,
+     "r": 0.010869565217391304,
+     "g": 0.005434782608695652,
+     "g_all": 0.024456521739130436,
+     "in_runs": 0.9619565217391305,
+     "size_mix": {
+      "+1": 2,
+      "-1": 0,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 368,
+     "events": 4,
+     "r": 0.010869565217391304,
+     "g": 0.005434782608695652,
+     "g_all": 0.024456521739130436,
+     "in_runs": 0.9619565217391305,
+     "size_mix": {
+      "+1": 2,
+      "-1": 0,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 1951,
+     "events": 6,
+     "r": 0.0030753459764223477,
+     "g": 0.0015376729882111738,
+     "g_all": 0.016914402870322913,
+     "in_runs": 0.981547924141466,
+     "size_mix": {
+      "+1": 1,
+      "-1": 3,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "words_a": 368,
+    "words_b": 370
+   },
+   "bsb|Third Charter of Henry III 1225": {
+    "h1": {
+     "n": 368,
+     "events": 2,
+     "r": 0.005434782608695652,
+     "g": 0.005434782608695652,
+     "g_all": 0.005434782608695652,
+     "in_runs": 0.9836956521739131,
+     "size_mix": {
+      "+1": 2,
+      "-1": 0,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 368,
+     "events": 2,
+     "r": 0.005434782608695652,
+     "g": 0.005434782608695652,
+     "g_all": 0.005434782608695652,
+     "in_runs": 0.9836956521739131,
+     "size_mix": {
+      "+1": 2,
+      "-1": 0,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 1951,
+     "events": 4,
+     "r": 0.0020502306509482316,
+     "g": 0.0015376729882111738,
+     "g_all": 0.0025627883136852894,
+     "in_runs": 0.9969246540235777,
+     "size_mix": {
+      "+1": 1,
+      "-1": 3,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "words_a": 368,
+    "words_b": 370
+   }
+  },
+  "sections_copies": {
+   "Articles of the Barons": {
+    "h1": {
+     "n": 2044,
+     "events": 6,
+     "r": 0.0029354207436399216,
+     "g": 0.0004892367906066536,
+     "g_all": 0.008806262230919765,
+     "in_runs": 0.988747553816047,
+     "size_mix": {
+      "+1": 2,
+      "-1": 2,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 2044,
+     "events": 6,
+     "r": 0.0029354207436399216,
+     "g": 0.0004892367906066536,
+     "g_all": 0.008806262230919765,
+     "in_runs": 0.988747553816047,
+     "size_mix": {
+      "+1": 2,
+      "-1": 2,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 11345,
+     "events": 7,
+     "r": 0.0006170118995152049,
+     "g": 0.0,
+     "g_all": 0.008109299250771265,
+     "in_runs": 0.9910092551784927,
+     "size_mix": {
+      "+1": 1,
+      "-1": 2,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 2
+     }
+    },
+    "words_a": 2044,
+    "words_b": 2044
+   },
+   "Great Charter 1215": {
+    "h1": {
+     "n": 3622,
+     "events": 9,
+     "r": 0.002484815019326339,
+     "g": 0.0,
+     "g_all": 0.004693539480949751,
+     "in_runs": 0.9936499171728327,
+     "size_mix": {
+      "+1": 2,
+      "-1": 5,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 3622,
+     "events": 9,
+     "r": 0.002484815019326339,
+     "g": 0.0,
+     "g_all": 0.004693539480949751,
+     "in_runs": 0.9936499171728327,
+     "size_mix": {
+      "+1": 2,
+      "-1": 5,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 21040,
+     "events": 9,
+     "r": 0.00042775665399239545,
+     "g": 0.0,
+     "g_all": 0.0039923954372623575,
+     "in_runs": 0.995532319391635,
+     "size_mix": {
+      "+1": 1,
+      "-1": 3,
+      "+-2": 2,
+      "3..12": 1,
+      "13..42": 0,
+      ">42": 2
+     }
+    },
+    "words_a": 3630,
+    "words_b": 3627
+   },
+   "First Charter of Henry III 1216": {
+    "h1": {
+     "n": 1236,
+     "events": 6,
+     "r": 0.0048543689320388345,
+     "g": 0.0,
+     "g_all": 0.003236245954692557,
+     "in_runs": 0.9927184466019418,
+     "size_mix": {
+      "+1": 2,
+      "-1": 4,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 1254,
+     "events": 2,
+     "r": 0.001594896331738437,
+     "g": 0.0,
+     "g_all": 0.0007974481658692185,
+     "in_runs": 0.9984051036682615,
+     "size_mix": {
+      "+1": 1,
+      "-1": 1,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 6373,
+     "events": 1,
+     "r": 0.00015691197238349287,
+     "g": 0.0,
+     "g_all": 0.00031382394476698575,
+     "in_runs": 0.999686176055233,
+     "size_mix": {
+      "+1": 0,
+      "-1": 0,
+      "+-2": 1,
+      "3..12": 0,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "words_a": 1236,
+    "words_b": 1234
+   },
+   "Second Charter of Henry III 1217": {
+    "h1": {
+     "n": 845,
+     "events": 5,
+     "r": 0.005917159763313609,
+     "g": 0.02485207100591716,
+     "g_all": 0.047337278106508875,
+     "in_runs": 0.9420118343195266,
+     "size_mix": {
+      "+1": 2,
+      "-1": 1,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 856,
+     "events": 2,
+     "r": 0.002336448598130841,
+     "g": 0.02453271028037383,
+     "g_all": 0.04672897196261682,
+     "in_runs": 0.947429906542056,
+     "size_mix": {
+      "+1": 0,
+      "-1": 0,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 4684,
+     "events": 15,
+     "r": 0.0032023911187019642,
+     "g": 0.0,
+     "g_all": 0.009607173356105893,
+     "in_runs": 0.9899658411614005,
+     "size_mix": {
+      "+1": 1,
+      "-1": 0,
+      "+-2": 11,
+      "3..12": 2,
+      "13..42": 1,
+      ">42": 0
+     }
+    },
+    "words_a": 849,
+    "words_b": 849
+   },
+   "Third Charter of Henry III 1225": {
+    "h1": {
+     "n": 368,
+     "events": 2,
+     "r": 0.005434782608695652,
+     "g": 0.0,
+     "g_all": 0.019021739130434784,
+     "in_runs": 0.9809782608695652,
+     "size_mix": {
+      "+1": 0,
+      "-1": 0,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "hs": {
+     "n": 368,
+     "events": 2,
+     "r": 0.005434782608695652,
+     "g": 0.0,
+     "g_all": 0.019021739130434784,
+     "in_runs": 0.9809782608695652,
+     "size_mix": {
+      "+1": 0,
+      "-1": 0,
+      "+-2": 0,
+      "3..12": 2,
+      "13..42": 0,
+      ">42": 0
+     }
+    },
+    "letters": {
+     "n": 1951,
+     "events": 2,
+     "r": 0.0010251153254741158,
+     "g": 0.0,
+     "g_all": 0.014351614556637622,
+     "in_runs": 0.9846232701178883,
+     "size_mix": {
+      "+1": 0,
+      "-1": 0,
+      "+-2": 0,
+      "3..12": 0,
+      "13..42": 2,
+      ">42": 0
+     }
+    },
+    "words_a": 368,
+    "words_b": 368
+   }
+  },
+  "pooled": {
+   "onb|h1": {
+    "n": 5504,
+    "events": 27,
+    "r": 0.0049055232558139535,
+    "g": 0.0027252906976744187
+   },
+   "onb|hs": {
+    "n": 5504,
+    "events": 27,
+    "r": 0.0049055232558139535,
+    "g": 0.0027252906976744187
+   },
+   "onb|letters": {
+    "n": 31920,
+    "events": 332,
+    "r": 0.010401002506265664,
+    "g": 0.0030075187969924814
+   },
+   "bsb|h1": {
+    "n": 5501,
+    "events": 24,
+    "r": 0.004362843119432831,
+    "g": 0.002544991819669151
+   },
+   "bsb|hs": {
+    "n": 5501,
+    "events": 24,
+    "r": 0.004362843119432831,
+    "g": 0.002544991819669151
+   },
+   "bsb|letters": {
+    "n": 31914,
+    "events": 329,
+    "r": 0.010308955317415554,
+    "g": 0.0030080842263583377
+   }
+  },
+  "offsets_1881": {
+   "art_ista": 692554,
+   "art_post": 692618,
+   "mc_head": 706525,
+   "art_end": 706525,
+   "jc_start": 706735,
+   "jc_end": 732390,
+   "h1216_head": 807302,
+   "h1216_start": 809629,
+   "h1217_head": 818053,
+   "h1216_end": 818053,
+   "h1217_start": 820092,
+   "h1217_pre_end": 820551,
+   "h1217_end": 826310,
+   "h1225_head": 839368,
+   "h1225_start": 840805,
+   "h1225_pre_end": 841109,
+   "h1225_end": 843378
+  },
+  "offsets_9th": {
+   "art_ista": 651375,
+   "art_post": 651439,
+   "mc_head": 665246,
+   "art_end": 665246,
+   "jc_start": 665899,
+   "jc_end": 691488,
+   "h1216_head": 762426,
+   "h1216_start": 764734,
+   "h1217_head": 773129,
+   "h1216_end": 773129,
+   "h1217_start": 775168,
+   "h1217_pre_end": 775628,
+   "h1217_end": 781352,
+   "h1225_head": 793517,
+   "h1225_start": 794971,
+   "h1225_pre_end": 795276,
+   "h1225_end": 797531
+  },
+  "whole_vs_1881": {
+   "h1": {
+    "n": 192760,
+    "events": 1414,
+    "r": 0.007335546793940652,
+    "g": 0.004477069931521063,
+    "g_all": 0.014676281386179706,
+    "in_runs": 0.9628605519817389,
+    "size_mix": {
+     "+1": 610,
+     "-1": 325,
+     "+-2": 141,
+     "3..12": 275,
+     "13..42": 40,
+     ">42": 23
+    }
+   },
+   "words_a": 192765,
+   "words_b": 202557
+  }
+ },
+ "frozen": {
+  "frozen_at": "2026-12-06T18:06:01",
+  "primary": "onb",
+  "second": "bsb",
+  "alpha": 0.01,
+  "a_families": [
+   "slide",
+   "matcher",
+   "sec",
+   "proto"
+  ],
+  "alpha_per_a_family": 0.0025,
+  "rates": {
+   "h1": {
+    "r": 0.0049055232558139535,
+    "g": 0.0027252906976744187
+   },
+   "hs": {
+    "r": 0.0049055232558139535,
+    "g": 0.0027252906976744187
+   },
+   "letters": {
+    "r": 0.0004347889664988277,
+    "g": 9.163713643697266e-05
+   },
+   "hi": {
+    "r": 0.0023863500775563773,
+    "g": 0.0006536524125480513
+   }
+  },
+  "groups": {
+   "B3": {
+    "quad": [
+     "B3"
+    ],
+    "alpha": [
+     "B3"
+    ],
+    "proto": [
+     "B3"
+    ]
+   },
+   "B1p2": {
+    "quad": [
+     "B1p2",
+     "B1p2_207"
+    ],
+    "alpha": [
+     "B1p2",
+     "B1p2_207"
+    ],
+    "proto": [
+     "B1p2",
+     "B1p2_207"
+    ]
+   },
+   "B1": {
+    "quad": [
+     "B1",
+     "B1_in_key"
+    ],
+    "alpha": [
+     "B1_part1"
+    ],
+    "proto": [
+     "B1"
+    ]
+   }
+  },
+  "thresholds": {
+   "B3": {
+    "n_null": 300,
+    "slide": {
+     "thr": 5.643513340566256,
+     "empirical": 5.521243123743345,
+     "gumbel": 5.643513340566256,
+     "n": 300,
+     "median": 4.711817901411789,
+     "max": 5.757519018433503,
+     "alpha": 0.0025
+    },
+    "sec": {
+     "thr": 5.078258384131258,
+     "empirical": 4.852695692554077,
+     "gumbel": 5.078258384131258,
+     "n": 300,
+     "median": 4.183329230269685,
+     "max": 4.967341989940784,
+     "alpha": 0.0025
+    },
+    "proto": {
+     "thr": 4.765838743768766,
+     "empirical": 4.292664056263322,
+     "gumbel": 4.765838743768766,
+     "n": 300,
+     "median": 2.9469860120080704,
+     "max": 4.478897664488706,
+     "alpha": 0.0025
+    },
+    "alpha": {
+     "thr": 5.767245921766185,
+     "empirical": 5.669663813397555,
+     "gumbel": 5.767245921766185,
+     "n": 300,
+     "median": 4.831910927860197,
+     "max": 5.862480417610144,
+     "alpha": 0.01
+    },
+    "matcher": {
+     "thr": 8.272195412468566,
+     "by_stream": {
+      "w1": 5.807541997379005,
+      "ws": 5.807541997379005,
+      "L": 8.272195412468566
+     },
+     "gpd": {
+      "w1": {
+       "n": 45294,
+       "u": 2.5340788439904918,
+       "xi": -0.14803295078159406,
+       "sigma": 0.43993224702642403,
+       "T_point": 4.960316704884957,
+       "T_up95": 5.807541997379005,
+       "K": 23480,
+       "q999": 3.3756461816374266,
+       "max": 4.450724939818228
+      },
+      "ws": {
+       "n": 45294,
+       "u": 2.5340788439904918,
+       "xi": -0.14803295078159406,
+       "sigma": 0.43993224702642403,
+       "T_point": 4.960316704884957,
+       "T_up95": 5.807541997379005,
+       "K": 23480,
+       "q999": 3.3756461816374266,
+       "max": 4.450724939818228
+      },
+      "L": {
+       "n": 124648,
+       "u": 2.966475844120695,
+       "xi": -0.0690231587969703,
+       "sigma": 0.5501776173412505,
+       "T_point": 7.3211253029363155,
+       "T_up95": 8.272195412468566,
+       "K": 23480,
+       "q999": 4.1369818067268564,
+       "max": 5.831335609648503
+      }
+     },
+     "K": 23480,
+     "unpooled_per_stream_not_used": {
+      "w1": 8.212163952910496,
+      "ws": 5.11561716057742,
+      "L": 8.272195412468566
+     },
+     "target": "B3"
+    }
+   },
+   "B1p2": {
+    "n_null": 300,
+    "slide": {
+     "thr": 5.83368990915335,
+     "empirical": 5.704116693240633,
+     "gumbel": 5.83368990915335,
+     "n": 300,
+     "median": 4.799989463917029,
+     "max": 5.818745766594319,
+     "alpha": 0.0025
+    },
+    "sec": {
+     "thr": 5.289992537644059,
+     "empirical": 5.051084866176757,
+     "gumbel": 5.289992537644059,
+     "n": 300,
+     "median": 4.259889693194365,
+     "max": 5.116500489914674,
+     "alpha": 0.0025
+    },
+    "proto": {
+     "thr": 4.890413087529024,
+     "empirical": 4.618183032523681,
+     "gumbel": 4.890413087529024,
+     "n": 300,
+     "median": 3.106221867350271,
+     "max": 4.686705873816058,
+     "alpha": 0.0025
+    },
+    "alpha": {
+     "thr": 5.96739142461233,
+     "empirical": 5.81326574291608,
+     "gumbel": 5.96739142461233,
+     "n": 300,
+     "median": 5.030065198669538,
+     "max": 6.210838397395148,
+     "alpha": 0.01
+    },
+    "matcher": {
+     "thr": 6.884238038648533,
+     "by_stream": {
+      "w1": 6.279894639313291,
+      "ws": 6.279894639313291,
+      "L": 6.884238038648533
+     },
+     "gpd": {
+      "w1": {
+       "n": 45739,
+       "u": 2.435096531216565,
+       "xi": -0.08280194525515361,
+       "sigma": 0.3817754526763233,
+       "T_point": 5.258851129929299,
+       "T_up95": 6.279894639313291,
+       "K": 23384,
+       "q999": 3.287821210541012,
+       "max": 4.079737510968766
+      },
+      "ws": {
+       "n": 45739,
+       "u": 2.435096531216565,
+       "xi": -0.08280194525515361,
+       "sigma": 0.3817754526763233,
+       "T_point": 5.258851129929299,
+       "T_up95": 6.279894639313291,
+       "K": 23384,
+       "q999": 3.287821210541012,
+       "max": 4.079737510968766
+      },
+      "L": {
+       "n": 127888,
+       "u": 3.2792878688859686,
+       "xi": -0.15156486049439444,
+       "sigma": 0.5587120150233572,
+       "T_point": 6.3152121107584485,
+       "T_up95": 6.884238038648533,
+       "K": 23384,
+       "q999": 4.358615087168361,
+       "max": 5.684535473021876
+      }
+     },
+     "K": 23384,
+     "unpooled_per_stream_not_used": {
+      "w1": 8.50180607139976,
+      "ws": 6.731939670489696,
+      "L": 6.884238038648533
+     },
+     "target": "B1p2"
+    }
+   },
+   "B1": {
+    "n_null": 300,
+    "slide": {
+     "thr": 6.008948666807459,
+     "empirical": 5.82206432200651,
+     "gumbel": 6.008948666807459,
+     "n": 300,
+     "median": 4.877459255732591,
+     "max": 5.935031640341755,
+     "alpha": 0.0025
+    },
+    "sec": {
+     "thr": 5.567858944221758,
+     "empirical": 5.567858944221758,
+     "gumbel": 5.414900820641414,
+     "n": 300,
+     "median": 4.300740572092804,
+     "max": 5.718621459198442,
+     "alpha": 0.0025
+    },
+    "proto": {
+     "thr": 4.924805171184559,
+     "empirical": 4.710003788099422,
+     "gumbel": 4.924805171184559,
+     "n": 300,
+     "median": 2.9462716995623044,
+     "max": 5.204601005123119,
+     "alpha": 0.0025
+    },
+    "alpha": {
+     "thr": 5.954006601489712,
+     "empirical": 5.879287531498864,
+     "gumbel": 5.954006601489712,
+     "n": 300,
+     "median": 4.978453658794359,
+     "max": 6.233387604578398,
+     "alpha": 0.01
+    },
+    "matcher": {
+     "thr": 9.238482397175288,
+     "by_stream": {
+      "w1": 5.343702423839199,
+      "ws": 5.343702423839199,
+      "L": 9.238482397175288
+     },
+     "gpd": {
+      "w1": {
+       "n": 45193,
+       "u": 2.5306427686741695,
+       "xi": -0.20011428054040792,
+       "sigma": 0.46905014996140587,
+       "T_point": 4.6373273238608625,
+       "T_up95": 5.343702423839199,
+       "K": 23384,
+       "q999": 3.3545272637186088,
+       "max": 4.569267678650377
+      },
+      "ws": {
+       "n": 45193,
+       "u": 2.5306427686741695,
+       "xi": -0.20011428054040792,
+       "sigma": 0.46905014996140587,
+       "T_point": 4.6373273238608625,
+       "T_up95": 5.343702423839199,
+       "K": 23384,
+       "q999": 3.3545272637186088,
+       "max": 4.569267678650377
+      },
+      "L": {
+       "n": 126717,
+       "u": 3.3162302565597415,
+       "xi": -0.09126270602997666,
+       "sigma": 0.6799799327644864,
+       "T_point": 8.145757243174955,
+       "T_up95": 9.238482397175288,
+       "K": 23384,
+       "q999": 4.770380428456924,
+       "max": 6.940967415809109
+      }
+     },
+     "K": 23384,
+     "unpooled_per_stream_not_used": {
+      "w1": 5.639292934010795,
+      "ws": 5.701104194890524,
+      "L": 9.238482397175288
+     },
+     "target": "B1"
+    }
+   }
+  },
+  "matcher_z_ref_null": {
+   "B3": {
+    "w1": {
+     "med": 2.7716485792620777,
+     "mad": 0.6671176762253348,
+     "n_scans": 8
+    },
+    "ws": {
+     "med": 2.807347964130736,
+     "mad": 0.6764636955704688,
+     "n_scans": 8
+    },
+    "L": {
+     "med": 2.4842785873838023,
+     "mad": 0.8276689455369275,
+     "n_scans": 8
+    }
+   },
+   "B1p2": {
+    "w1": {
+     "med": 2.6261030033083905,
+     "mad": 0.8464092779143143,
+     "n_scans": 8
+    },
+    "ws": {
+     "med": 2.6692881349752255,
+     "mad": 0.8690892967470355,
+     "n_scans": 8
+    },
+    "L": {
+     "med": 2.426791578813602,
+     "mad": 0.7996066380844794,
+     "n_scans": 8
+    }
+   },
+   "B1": {
+    "w1": {
+     "med": 2.6648737974163508,
+     "mad": 0.7763524381061058,
+     "n_scans": 8
+    },
+    "ws": {
+     "med": 2.6590210384198745,
+     "mad": 0.7666664890792235,
+     "n_scans": 8
+    },
+    "L": {
+     "med": 2.3370117245935624,
+     "mad": 0.7854504966275307,
+     "n_scans": 8
+    }
+   }
+  },
+  "power": {
+   "B3": {
+    "word": {
+     "n": 100,
+     "slide": 0.15,
+     "sec": 0.03,
+     "matcher": 0.93,
+     "any": 0.93,
+     "median_z": 3.4025,
+     "median_rz": 11.834271077043459
+    },
+    "letter": {
+     "n": 100,
+     "slide": 0.37,
+     "sec": 0.02,
+     "matcher": 0.75,
+     "any": 0.76,
+     "median_z": 3.9959999999999996,
+     "median_rz": 12.81759025733904
+    },
+    "word_hs": {
+     "n": 30,
+     "slide": 0.16666666666666666,
+     "sec": 0.0,
+     "matcher": 0.9666666666666667,
+     "any": 0.9666666666666667,
+     "median_z": 3.1395,
+     "median_rz": 12.636527417277758
+    },
+    "word_hi": {
+     "n": 50,
+     "slide": 0.24,
+     "sec": 0.0,
+     "matcher": 0.98,
+     "any": 0.98,
+     "median_z": 3.7335,
+     "median_rz": 11.999909020599727
+    },
+    "latin_word": {
+     "n": 30,
+     "slide": 0.13333333333333333,
+     "sec": 0.0,
+     "matcher": 0.0,
+     "any": 0.13333333333333333,
+     "median_z": 2.9895,
+     "median_rz": -9.0
+    },
+    "latin_letter": {
+     "n": 30,
+     "slide": 0.03333333333333333,
+     "sec": 0.0,
+     "matcher": 0.0,
+     "any": 0.03333333333333333,
+     "median_z": 2.613,
+     "median_rz": -9.0
+    },
+    "noslip_word": {
+     "n": 30,
+     "slide": 0.43333333333333335,
+     "sec": 0.0,
+     "matcher": 1.0,
+     "any": 1.0,
+     "median_z": 4.6555,
+     "median_rz": 13.037207273458883
+    },
+    "exact_word": {
+     "n": 10,
+     "slide": 1.0,
+     "sec": 0.0,
+     "matcher": 1.0,
+     "any": 1.0,
+     "median_z": 12.1475,
+     "median_rz": 14.054269216471798
+    },
+    "sec_word": {
+     "n": 50,
+     "slide": 0.22,
+     "sec": 0.28,
+     "matcher": 0.94,
+     "any": 0.94,
+     "median_z": 3.5765000000000002,
+     "median_rz": 11.894230513624914
+    },
+    "sec_letter": {
+     "n": 50,
+     "slide": 0.44,
+     "sec": 0.52,
+     "matcher": 0.76,
+     "any": 0.78,
+     "median_z": 5.224,
+     "median_rz": 12.302891714766993
+    },
+    "natural_word": {
+     "n": 50,
+     "slide": 0.14,
+     "sec": 0.16,
+     "matcher": 0.92,
+     "any": 0.92,
+     "median_z": 2.965,
+     "median_rz": 11.651394795470026
+    },
+    "natural_letter": {
+     "n": 30,
+     "slide": 0.16666666666666666,
+     "sec": 0.16666666666666666,
+     "matcher": 0.4666666666666667,
+     "any": 0.4666666666666667,
+     "median_z": 2.5995,
+     "median_rz": 3.7197498217345366
+    },
+    "walk": {
+     "n": 40,
+     "alpha": 0.7,
+     "any": 0.7,
+     "median_z": 8.0075
+    },
+    "proto": {
+     "n": 300,
+     "cells": {
+      "2|I": 0.8,
+      "2|III": 1.0,
+      "4a|I": 0.9,
+      "4a|III": 0.9333333333333333,
+      "4b|I": 0.9,
+      "4b|III": 0.9666666666666667,
+      "3a|I": 0.7333333333333333,
+      "3a|III": 1.0,
+      "3b|I": 0.9,
+      "3b|III": 1.0
+     },
+     "mean": 0.9133333333333334,
+     "min": 0.7333333333333333
+    },
+    "mfull": {
+     "rows": [
+      {
+       "start": 155092,
+       "full_rz_near": null,
+       "full_zref_near": null,
+       "full_med": 3.027642381729217,
+       "m_zref": null
+      },
+      {
+       "start": 67968,
+       "full_rz_near": 10.238570438742054,
+       "full_zref_near": 9.652113356019875,
+       "full_med": 3.159654631035124,
+       "m_zref": 9.652
+      },
+      {
+       "start": 116840,
+       "full_rz_near": 12.080213868626133,
+       "full_zref_near": 10.805682934821792,
+       "full_med": 3.2009218710773886,
+       "m_zref": 10.806
+      }
+     ]
+    },
+    "letter_hi": {
+     "n": 50,
+     "slide": 0.3,
+     "sec": 0.0,
+     "matcher": 0.72,
+     "any": 0.72,
+     "median_z": 3.7075,
+     "median_rz": 12.848399677140888
+    }
+   },
+   "B1p2": {
+    "word": {
+     "n": 100,
+     "slide": 0.04,
+     "sec": 0.0,
+     "matcher": 0.59,
+     "any": 0.59,
+     "median_z": 2.44,
+     "median_rz": 7.047887059309282
+    },
+    "letter": {
+     "n": 100,
+     "slide": 0.1,
+     "sec": 0.01,
+     "matcher": 0.37,
+     "any": 0.39,
+     "median_z": 2.732,
+     "median_rz": 3.700204926104937
+    },
+    "word_hs": {
+     "n": 30,
+     "slide": 0.03333333333333333,
+     "sec": 0.0,
+     "matcher": 0.5333333333333333,
+     "any": 0.5333333333333333,
+     "median_z": 1.8014999999999999,
+     "median_rz": 6.571490278848905
+    },
+    "word_hi": {
+     "n": 50,
+     "slide": 0.08,
+     "sec": 0.0,
+     "matcher": 0.56,
+     "any": 0.56,
+     "median_z": 2.4859999999999998,
+     "median_rz": 6.950416483132125
+    },
+    "latin_word": {
+     "n": 30,
+     "slide": 0.0,
+     "sec": 0.0,
+     "matcher": 0.0,
+     "any": 0.0,
+     "median_z": 2.552,
+     "median_rz": -9.0
+    },
+    "latin_letter": {
+     "n": 30,
+     "slide": 0.0,
+     "sec": 0.0,
+     "matcher": 0.0,
+     "any": 0.0,
+     "median_z": 1.854,
+     "median_rz": -9.0
+    },
+    "noslip_word": {
+     "n": 30,
+     "slide": 0.26666666666666666,
+     "sec": 0.0,
+     "matcher": 1.0,
+     "any": 1.0,
+     "median_z": 3.809,
+     "median_rz": 9.835545537975985
+    },
+    "exact_word": {
+     "n": 10,
+     "slide": 1.0,
+     "sec": 0.0,
+     "matcher": 1.0,
+     "any": 1.0,
+     "median_z": 12.1965,
+     "median_rz": 11.307055872868709
+    },
+    "sec_word": {
+     "n": 50,
+     "slide": 0.02,
+     "sec": 0.08,
+     "matcher": 0.62,
+     "any": 0.64,
+     "median_z": 2.5294999999999996,
+     "median_rz": 6.9840881367205965
+    },
+    "sec_letter": {
+     "n": 50,
+     "slide": 0.02,
+     "sec": 0.08,
+     "matcher": 0.34,
+     "any": 0.34,
+     "median_z": 2.8165,
+     "median_rz": 2.3983147836046226
+    },
+    "natural_word": {
+     "n": 50,
+     "slide": 0.02,
+     "sec": 0.02,
+     "matcher": 0.36,
+     "any": 0.36,
+     "median_z": 2.377,
+     "median_rz": 4.288583657348662
+    },
+    "natural_letter": {
+     "n": 30,
+     "slide": 0.03333333333333333,
+     "sec": 0.03333333333333333,
+     "matcher": 0.03333333333333333,
+     "any": 0.06666666666666667,
+     "median_z": 2.1975,
+     "median_rz": -4.898190527994544
+    },
+    "walk": {
+     "n": 40,
+     "alpha": 0.375,
+     "any": 0.375,
+     "median_z": 5.2204999999999995
+    },
+    "proto": {
+     "n": 300,
+     "cells": {
+      "2|I": 0.8666666666666667,
+      "2|III": 0.9333333333333333,
+      "4a|I": 0.7,
+      "4a|III": 0.9666666666666667,
+      "4b|I": 0.5666666666666667,
+      "4b|III": 0.9666666666666667,
+      "3a|I": 0.6666666666666666,
+      "3a|III": 0.9,
+      "3b|I": 0.7333333333333333,
+      "3b|III": 1.0
+     },
+     "mean": 0.8300000000000001,
+     "min": 0.5666666666666667
+    },
+    "mfull": {
+     "rows": [
+      {
+       "start": 16660,
+       "full_rz_near": 7.61660129270078,
+       "full_zref_near": 9.414527211865558,
+       "full_med": 2.963462809559821,
+       "m_zref": 9.415
+      },
+      {
+       "start": 29451,
+       "full_rz_near": 3.325488307228892,
+       "full_zref_near": 5.771216851653329,
+       "full_med": 2.843875710959477,
+       "m_zref": 5.771
+      },
+      {
+       "start": 2117,
+       "full_rz_near": 4.273971960685498,
+       "full_zref_near": 6.250452783893156,
+       "full_med": 2.9003086234463993,
+       "m_zref": 6.25
+      }
+     ]
+    },
+    "letter_hi": {
+     "n": 50,
+     "slide": 0.1,
+     "sec": 0.0,
+     "matcher": 0.26,
+     "any": 0.28,
+     "median_z": 2.314,
+     "median_rz": 1.407202451297707
+    }
+   },
+   "B1": {
+    "word": {
+     "n": 100,
+     "slide": 0.05,
+     "sec": 0.0,
+     "matcher": 0.9,
+     "any": 0.9,
+     "median_z": 2.855,
+     "median_rz": 9.83268143165198
+    },
+    "letter": {
+     "n": 100,
+     "slide": 0.25,
+     "sec": 0.04,
+     "matcher": 0.54,
+     "any": 0.56,
+     "median_z": 3.0694999999999997,
+     "median_rz": 9.448066182744489
+    },
+    "word_hs": {
+     "n": 30,
+     "slide": 0.1,
+     "sec": 0.0,
+     "matcher": 0.9,
+     "any": 0.9,
+     "median_z": 3.4025,
+     "median_rz": 9.748018294833614
+    },
+    "word_hi": {
+     "n": 50,
+     "slide": 0.08,
+     "sec": 0.04,
+     "matcher": 0.8,
+     "any": 0.8,
+     "median_z": 2.9515000000000002,
+     "median_rz": 9.513238884907373
+    },
+    "latin_word": {
+     "n": 30,
+     "slide": 0.1,
+     "sec": 0.0,
+     "matcher": 0.0,
+     "any": 0.1,
+     "median_z": 2.9770000000000003,
+     "median_rz": -9.0
+    },
+    "latin_letter": {
+     "n": 30,
+     "slide": 0.0,
+     "sec": 0.0,
+     "matcher": 0.0,
+     "any": 0.0,
+     "median_z": 1.876,
+     "median_rz": -9.0
+    },
+    "noslip_word": {
+     "n": 30,
+     "slide": 0.3333333333333333,
+     "sec": 0.0,
+     "matcher": 1.0,
+     "any": 1.0,
+     "median_z": 4.9045000000000005,
+     "median_rz": 12.522181583275938
+    },
+    "exact_word": {
+     "n": 10,
+     "slide": 1.0,
+     "sec": 0.0,
+     "matcher": 1.0,
+     "any": 1.0,
+     "median_z": 13.1025,
+     "median_rz": 13.444443129522465
+    },
+    "sec_word": {
+     "n": 50,
+     "slide": 0.04,
+     "sec": 0.06,
+     "matcher": 0.84,
+     "any": 0.84,
+     "median_z": 2.398,
+     "median_rz": 9.471376454386405
+    },
+    "sec_letter": {
+     "n": 50,
+     "slide": 0.2,
+     "sec": 0.22,
+     "matcher": 0.52,
+     "any": 0.54,
+     "median_z": 3.3135,
+     "median_rz": 10.470409415637995
+    },
+    "natural_word": {
+     "n": 50,
+     "slide": 0.04,
+     "sec": 0.04,
+     "matcher": 0.82,
+     "any": 0.82,
+     "median_z": 2.7335,
+     "median_rz": 8.120186004648122
+    },
+    "natural_letter": {
+     "n": 30,
+     "slide": 0.06666666666666667,
+     "sec": 0.06666666666666667,
+     "matcher": 0.26666666666666666,
+     "any": 0.3,
+     "median_z": 2.4545,
+     "median_rz": 2.414522982096697
+    },
+    "walk": {
+     "n": 40,
+     "alpha": 0.3,
+     "any": 0.3,
+     "median_z": 5.079000000000001
+    },
+    "proto": {
+     "n": 300,
+     "cells": {
+      "2|I": 0.7333333333333333,
+      "2|III": 1.0,
+      "4a|I": 0.7333333333333333,
+      "4a|III": 1.0,
+      "4b|I": 0.7333333333333333,
+      "4b|III": 0.9333333333333333,
+      "3a|I": 0.9,
+      "3a|III": 0.9666666666666667,
+      "3b|I": 0.8666666666666667,
+      "3b|III": 0.9666666666666667
+     },
+     "mean": 0.8833333333333334,
+     "min": 0.7333333333333333
+    },
+    "mfull": {
+     "rows": [
+      {
+       "start": 18443,
+       "full_rz_near": 5.597679122393792,
+       "full_zref_near": 7.253360665351304,
+       "full_med": 3.023574151660586,
+       "m_zref": 7.253
+      },
+      {
+       "start": 165795,
+       "full_rz_near": 6.658993027174205,
+       "full_zref_near": 8.318880399541921,
+       "full_med": 3.1030992766890217,
+       "m_zref": 8.319
+      },
+      {
+       "start": 58667,
+       "full_rz_near": 8.437384480989001,
+       "full_zref_near": 9.633987363080951,
+       "full_med": 2.5607413345238808,
+       "m_zref": 9.634
+      }
+     ]
+    },
+    "letter_hi": {
+     "n": 50,
+     "slide": 0.08,
+     "sec": 0.02,
+     "matcher": 0.52,
+     "any": 0.52,
+     "median_z": 2.702,
+     "median_rz": 10.448765785551831
+    }
+   }
+  },
+  "bands_if_no_crossing": {
+   "B3": {
+    "word_key": 0.93,
+    "letter_key": 0.76,
+    "H258": "evidence against",
+    "H258_power": 0.76,
+    "word_key_band": "closed",
+    "letter_key_band": "evidence against",
+    "hammer_protocol": 0.9133333333333334,
+    "hammer_protocol_min": 0.7333333333333333,
+    "H255_stubbs": "closed",
+    "alpha_walk": 0.7,
+    "alpha_band": "evidence against"
+   },
+   "B1p2": {
+    "word_key": 0.59,
+    "letter_key": 0.39,
+    "H258": "too weak to decide",
+    "H258_power": 0.39,
+    "word_key_band": "evidence against",
+    "letter_key_band": "too weak to decide",
+    "hammer_protocol": 0.8300000000000001,
+    "hammer_protocol_min": 0.5666666666666667,
+    "H255_stubbs": "closed",
+    "alpha_walk": 0.375,
+    "alpha_band": "too weak to decide"
+   },
+   "B1": {
+    "word_key": 0.9,
+    "letter_key": 0.56,
+    "H258": "evidence against",
+    "H258_power": 0.56,
+    "word_key_band": "closed",
+    "letter_key_band": "evidence against",
+    "hammer_protocol": 0.8833333333333334,
+    "hammer_protocol_min": 0.7333333333333333,
+    "H255_stubbs": "closed",
+    "alpha_walk": 0.3,
+    "alpha_band": "too weak to decide"
+   }
+  },
+  "win": 12,
+  "n_null": 300,
+  "n_mnull": 8,
+  "keytexts": [
+   "2",
+   "4a",
+   "4b",
+   "3a",
+   "3b"
+  ]
+ },
+ "real": {
+  "scored_at": "2026-12-06T18:06:17",
+  "copies": {
+   "onb": {
+    "B3": {
+     "best": {
+      "slide": {
+       "cell": "quad|B3|w1|la",
+       "z": 4.348,
+       "start": 63324,
+       "thr": 5.643513340566256,
+       "crosses": false,
+       "decode": "ctedltemsssevivrcdquicmoqesprneiarineppiinpsmsoaeeeptcipcscefhiassvnreceisniesseldssrsmnoiiaestseisiacitqclssisndeeeudid",
+       "decode_ioc": 0.0846,
+       "cap_density": 0.071,
+       "index_like": 0.544
+      },
+      "alpha": {
+       "cell": "alpha|B3|ws",
+       "z": 5.026,
+       "start": 128142,
+       "thr": 5.767245921766185,
+       "crosses": false,
+       "decode": "ccntvtvpnoboesnoitspjqatartotmphhvbtoiifooaoctbpoitttfpicnldetowcesetppvageaienittlgvbcftpaapstmssovccotfltmobnttrioptdt",
+       "decode_ioc": 0.0756,
+       "cap_density": 0.091,
+       "index_like": 0.557
+      },
+      "sec": {
+       "cell": "quad|B3|L|en",
+       "z": 3.992,
+       "start": 563260,
+       "thr": 5.078258384131258,
+       "crosses": false,
+       "decode": "inesrimsatasanioeeereebtueimsirarletosaopectrseloisciriaiamiurpitoocsrudeccaibaiaenclarstipcrriountcunpiamasteaoieusrice"
+      },
+      "matcher": {
+       "cell": "matcher|B3|ws",
+       "z": 3.515,
+       "start": 19852,
+       "implied_start": 19852,
+       "z_ref": 5.311165195054031,
+       "thr": 5.807541997379005,
+       "crosses": false,
+       "all": {
+        "w1": {
+         "rz": 3.1974709080682167,
+         "z_ref": 5.153337633232927,
+         "start": 145422,
+         "implied_start": 145427
+        },
+        "ws": {
+         "rz": 3.514778672961573,
+         "z_ref": 5.311165195054031,
+         "start": 19852,
+         "implied_start": 19852
+        },
+        "L": {
+         "rz": 4.805687945909157,
+         "z_ref": 6.689885646953846,
+         "start": 938949,
+         "implied_start": 938945
+        }
+       }
+      },
+      "proto": {
+       "cell": "proto|B3|4b|IV|0|la",
+       "z": 2.304,
+       "thr": 4.765838743768766,
+       "crosses": false
+      }
+     },
+     "whole": {
+      "quad|B3|w1|en": 3.670463493661627,
+      "quad|B3|w1|la": 4.347717867757526,
+      "quad|B3|ws|en": 3.609018873951691,
+      "quad|B3|ws|la": 4.343234964570026,
+      "quad|B3|L|en": 4.342489015355289,
+      "quad|B3|L|la": 2.8765110305799912,
+      "alpha|B3|w1": 5.0252336621182065,
+      "alpha|B3|ws": 5.026058665944202
+     },
+     "sec": {
+      "quad|B3|w1|en": 2.753977728485133,
+      "quad|B3|w1|la": 2.866465672096931,
+      "quad|B3|ws|en": 3.089580357245303,
+      "quad|B3|ws|la": 3.0055218991379817,
+      "quad|B3|L|en": 3.992303902264121,
+      "quad|B3|L|la": 2.7307628494513985
+     },
+     "proto": {
+      "B3": 2.304423310975415
+     }
+    },
+    "B1p2": {
+     "best": {
+      "slide": {
+       "cell": "quad|B1p2|L|en",
+       "z": 5.475,
+       "start": 735542,
+       "thr": 5.83368990915335,
+       "crosses": false,
+       "decode": "eirmerenrtnedeeaetenelinrenreetzeslessederaanernremedotssnseraetlungcslisuesseeridseemerietfsudenlusosseseaarngmeedntsii"
+      },
+      "alpha": {
+       "cell": "alpha|B1p2_207|w1",
+       "z": 5.998,
+       "start": 181170,
+       "thr": 5.96739142461233,
+       "crosses": true,
+       "decode": "tdslaseeviadtsepadissmmmsatnsqdcqqppdeedpcbeerenlsalmcnvmdpqpseddmsevppnpaeqspqmuqoadenmnddcpehajitmsllvdlvcitccpdeepmmp",
+       "decode_ioc": 0.0827,
+       "cap_density": 0.073,
+       "index_like": 0.58
+      },
+      "sec": {
+       "cell": "quad|B1p2|L|en",
+       "z": 4.1,
+       "start": 649486,
+       "thr": 5.289992537644059,
+       "crosses": false,
+       "decode": "tepsoeaiasstairracsssatrbstudstaatualenvertasootiusttplooreausrmlirasoaollultrsntitetprtdiltcasltarraitejespositemulsadt"
+      },
+      "matcher": {
+       "cell": "matcher|B1p2|L",
+       "z": 5.336,
+       "start": 735542,
+       "implied_start": 735542,
+       "z_ref": 6.922473681154405,
+       "thr": 6.884238038648533,
+       "crosses": false,
+       "all": {
+        "w1": {
+         "rz": 3.8066770741105547,
+         "z_ref": 5.9992276027305955,
+         "start": 92858,
+         "implied_start": 92860
+        },
+        "ws": {
+         "rz": 3.353491600631424,
+         "z_ref": 5.585387868935329,
+         "start": 161718,
+         "implied_start": 161722
+        },
+        "L": {
+         "rz": 5.335523171580884,
+         "z_ref": 6.922473681154405,
+         "start": 735542,
+         "implied_start": 735542
+        }
+       }
+      },
+      "proto": {
+       "cell": "proto|B1p2|3a|IV|-2|en",
+       "z": 3.023,
+       "thr": 4.890413087529024,
+       "crosses": false
+      }
+     },
+     "whole": {
+      "quad|B1p2|w1|en": 3.882849614520093,
+      "quad|B1p2|w1|la": 4.562192558078631,
+      "quad|B1p2|ws|en": 4.4394446029129595,
+      "quad|B1p2|ws|la": 4.559260947452167,
+      "quad|B1p2|L|en": 5.475263933515308,
+      "quad|B1p2|L|la": 3.410335049063246,
+      "quad|B1p2_207|w1|en": 3.877498932072466,
+      "quad|B1p2_207|w1|la": 4.5926578368651665,
+      "quad|B1p2_207|ws|en": 4.426455887089431,
+      "quad|B1p2_207|ws|la": 4.5899171783727075,
+      "quad|B1p2_207|L|en": 5.446358679613039,
+      "quad|B1p2_207|L|la": 3.411065033272723,
+      "alpha|B1p2|w1": 5.276573712854427,
+      "alpha|B1p2|ws": 4.706708377334086,
+      "alpha|B1p2_207|w1": 5.997598461430746,
+      "alpha|B1p2_207|ws": 5.474521348161064
+     },
+     "sec": {
+      "quad|B1p2|w1|en": 2.8439807241801076,
+      "quad|B1p2|w1|la": 3.108917919685065,
+      "quad|B1p2|ws|en": 2.5083853345970617,
+      "quad|B1p2|ws|la": 3.6854163053913753,
+      "quad|B1p2|L|en": 4.099551172181093,
+      "quad|B1p2|L|la": 2.8414534935281224,
+      "quad|B1p2_207|w1|en": 2.8019568827487897,
+      "quad|B1p2_207|w1|la": 3.1122390536739366,
+      "quad|B1p2_207|ws|en": 2.530994224897613,
+      "quad|B1p2_207|ws|la": 3.6818985528108326,
+      "quad|B1p2_207|L|en": 4.0714586916395294,
+      "quad|B1p2_207|L|la": 2.8497966712198206
+     },
+     "proto": {
+      "B1p2": 3.022806695071293,
+      "B1p2_207": 2.839285161954838
+     }
+    },
+    "B1": {
+     "best": {
+      "slide": {
+       "cell": "quad|B1_in_key|L|en",
+       "z": 5.104,
+       "start": 733384,
+       "thr": 6.008948666807459,
+       "crosses": false,
+       "decode": "teunnieagdeegrnesedensradtenssedszreksereumfeeretefinnrerleuledgsrmneldereuneletnrrseneeesearsstrsaeenenelreenedleouuaep"
+      },
+      "alpha": {
+       "cell": "alpha|B1_part1|w1",
+       "z": 4.65,
+       "start": 22653,
+       "thr": 5.954006601489712,
+       "crosses": false,
+       "decode": "linfenuurccufnppmdwnccummtuvoneenocnthkapctcdcsssnenqnuvimsppmcinhcoltmfgtuspauuipsahqpsmpdsiqnldelghsnqmmbphjddaeuuebca",
+       "decode_ioc": 0.0588,
+       "cap_density": 0.112,
+       "index_like": 0.502
+      },
+      "sec": {
+       "cell": "quad|B1_in_key|L|en",
+       "z": 3.951,
+       "start": 656992,
+       "thr": 5.567858944221758,
+       "crosses": false,
+       "decode": "tatisiitgomnsiretbunaiitoinsercurineeeasuifusrieitrireisturasntgodttnttapefamnreenrevroteitodiettrantrraidirtttomeaofnte"
+      },
+      "matcher": {
+       "cell": "matcher|B1|ws",
+       "z": 4.238,
+       "start": 46616,
+       "implied_start": 46625,
+       "z_ref": 5.951085730980021,
+       "thr": 5.343702423839199,
+       "crosses": false,
+       "all": {
+        "w1": {
+         "rz": 3.577530219600492,
+         "z_ref": 5.56449148314256,
+         "start": 48502,
+         "implied_start": 48501
+        },
+        "ws": {
+         "rz": 4.238258027273079,
+         "z_ref": 5.951085730980021,
+         "start": 46616,
+         "implied_start": 46625
+        },
+        "L": {
+         "rz": 5.373852656816435,
+         "z_ref": 6.7598853215099926,
+         "start": 597484,
+         "implied_start": 597482
+        }
+       }
+      },
+      "proto": {
+       "cell": "proto|B1|4b|I|-1|en",
+       "z": 2.864,
+       "thr": 4.924805171184559,
+       "crosses": false
+      }
+     },
+     "whole": {
+      "quad|B1|w1|en": 3.9256772888513733,
+      "quad|B1|w1|la": 4.805932635132353,
+      "quad|B1|ws|en": 3.912411124263838,
+      "quad|B1|ws|la": 4.801256882082524,
+      "quad|B1|L|en": 4.821700639479499,
+      "quad|B1|L|la": 2.97576379196841,
+      "quad|B1_in_key|w1|en": 3.9235074516268207,
+      "quad|B1_in_key|w1|la": 4.5480724836528035,
+      "quad|B1_in_key|ws|en": 3.9341820770091904,
+      "quad|B1_in_key|ws|la": 4.542748254791421,
+      "quad|B1_in_key|L|en": 5.104132861746615,
+      "quad|B1_in_key|L|la": 2.9665355324368763,
+      "alpha|B1_part1|w1": 4.6495518181943964,
+      "alpha|B1_part1|ws": 4.546618007420979
+     },
+     "sec": {
+      "quad|B1|w1|en": 2.7572979186171396,
+      "quad|B1|w1|la": 3.4220936992210556,
+      "quad|B1|ws|en": 2.645003806558236,
+      "quad|B1|ws|la": 3.5391747199872827,
+      "quad|B1|L|en": 3.8230470723409304,
+      "quad|B1|L|la": 2.705211562368326,
+      "quad|B1_in_key|w1|en": 2.770936384749287,
+      "quad|B1_in_key|w1|la": 3.385231507228125,
+      "quad|B1_in_key|ws|en": 2.6290344464809836,
+      "quad|B1_in_key|ws|la": 3.407495025592199,
+      "quad|B1_in_key|L|en": 3.950675997766106,
+      "quad|B1_in_key|L|la": 2.751267569350003
+     },
+     "proto": {
+      "B1": 2.8643254926135597
+     }
+    }
+   },
+   "bsb": {
+    "B3": {
+     "best": {
+      "slide": {
+       "cell": "quad|B3|L|en",
+       "z": 4.291,
+       "start": 610563,
+       "thr": 5.643513340566256,
+       "crosses": false,
+       "decode": "pssisousaerossaifcameuoslmtiteisciimeenssutelnceeeasolnnpaleuascretetosredepeeaencsdirlosnrdopoiaserstsotlnieiactmpomtec"
+      },
+      "alpha": {
+       "cell": "alpha|B3|ws",
+       "z": 5.202,
+       "start": 43405,
+       "thr": 5.767245921766185,
+       "crosses": false,
+       "decode": "oeeefedaeemaibxmedwaadmmnreeebgsccrcspweeeeeneaoseeceeiwoehrtdestbmnebtwwjneeceeddwjcmnemihrbretfbeflheeehdferedoreaaotd",
+       "decode_ioc": 0.1133,
+       "cap_density": 0.196,
+       "index_like": 0.574
+      },
+      "sec": {
+       "cell": "quad|B3|L|en",
+       "z": 3.992,
+       "start": 563294,
+       "thr": 5.078258384131258,
+       "crosses": false,
+       "decode": "inesrimsatasanioeeereebtueimsirarletosaopectrseloisciriaiamiurpitoocsrudeccaibaiaenclarstipcrriountcunpiamasteaoieusrice"
+      },
+      "matcher": {
+       "cell": "matcher|B3|ws",
+       "z": 4.041,
+       "start": 24892,
+       "implied_start": 24949,
+       "z_ref": 5.492569262510843,
+       "thr": 5.807541997379005,
+       "crosses": false,
+       "all": {
+        "w1": {
+         "rz": 3.766503444085803,
+         "z_ref": 5.400381544049217,
+         "start": 191336,
+         "implied_start": 191341
+        },
+        "ws": {
+         "rz": 4.0412984157448015,
+         "z_ref": 5.492569262510843,
+         "start": 24892,
+         "implied_start": 24949
+        },
+        "L": {
+         "rz": 4.282941673539723,
+         "z_ref": 6.186025137899169,
+         "start": 171632,
+         "implied_start": 171653
+        }
+       }
+      },
+      "proto": {
+       "cell": "proto|B3|3b|I|1|la",
+       "z": 2.298,
+       "thr": 4.765838743768766,
+       "crosses": false
+      }
+     },
+     "whole": {
+      "quad|B3|w1|en": 3.576048964828665,
+      "quad|B3|w1|la": 4.080264683452942,
+      "quad|B3|ws|en": 3.5802230579162315,
+      "quad|B3|ws|la": 4.073626164139877,
+      "quad|B3|L|en": 4.290516600518888,
+      "quad|B3|L|la": 2.8751756566812854,
+      "alpha|B3|w1": 5.198149413153865,
+      "alpha|B3|ws": 5.202117346303639
+     },
+     "sec": {
+      "quad|B3|w1|en": 2.627471179217382,
+      "quad|B3|w1|la": 2.931582933755763,
+      "quad|B3|ws|en": 2.7800437598051486,
+      "quad|B3|ws|la": 2.7358571017739304,
+      "quad|B3|L|en": 3.991624024001939,
+      "quad|B3|L|la": 2.738910328551543
+     },
+     "proto": {
+      "B3": 2.298157864647769
+     }
+    },
+    "B1p2": {
+     "best": {
+      "slide": {
+       "cell": "quad|B1p2|L|en",
+       "z": 5.555,
+       "start": 735545,
+       "thr": 5.83368990915335,
+       "crosses": false,
+       "decode": "eirmerenrtnedeeaetenelinrenreetzeslessederaanernremedotssnseraetlungcslisuesseeridseemerietfsudenlusosseseaarngmeedntsii"
+      },
+      "alpha": {
+       "cell": "alpha|B1p2_207|ws",
+       "z": 5.899,
+       "start": 181368,
+       "thr": 5.96739142461233,
+       "crosses": false,
+       "decode": "tdslaseeviadtspeidissmmmsatnsqncqqpddeedtcbeerenlsalmsrvmdpqpsevemrevppnuaeqspqmuqoadenmnddcpehajitvdclsdlvcitccppeepmmp",
+       "decode_ioc": 0.0799,
+       "cap_density": 0.073,
+       "index_like": 0.573
+      },
+      "sec": {
+       "cell": "quad|B1p2|L|en",
+       "z": 3.88,
+       "start": 660980,
+       "thr": 5.289992537644059,
+       "crosses": false,
+       "decode": "eedrrenfistieihoiuntoilnenmssnrteitogiadesanssiseirndeiinniofthsutnohnmocrdiihielhionoiteoxnpmllmdiasesleegvrtpnloeobrel"
+      },
+      "matcher": {
+       "cell": "matcher|B1p2|L",
+       "z": 5.031,
+       "start": 735545,
+       "implied_start": 735545,
+       "z_ref": 6.677253508902935,
+       "thr": 6.884238038648533,
+       "crosses": false,
+       "all": {
+        "w1": {
+         "rz": 3.4054601378572755,
+         "z_ref": 5.6954033099943295,
+         "start": 169671,
+         "implied_start": 169673
+        },
+        "ws": {
+         "rz": 3.127769448889394,
+         "z_ref": 5.409274184107251,
+         "start": 6817,
+         "implied_start": 6817
+        },
+        "L": {
+         "rz": 5.031391992622245,
+         "z_ref": 6.677253508902935,
+         "start": 735545,
+         "implied_start": 735545
+        }
+       }
+      },
+      "proto": {
+       "cell": "proto|B1p2_207|2|III|-10|la",
+       "z": 3.03,
+       "thr": 4.890413087529024,
+       "crosses": false
+      }
+     },
+     "whole": {
+      "quad|B1p2|w1|en": 3.8018809255298587,
+      "quad|B1p2|w1|la": 4.538942676872923,
+      "quad|B1p2|ws|en": 4.136381249045916,
+      "quad|B1p2|ws|la": 4.535257086500825,
+      "quad|B1p2|L|en": 5.555381554749334,
+      "quad|B1p2|L|la": 3.1564249722731175,
+      "quad|B1p2_207|w1|en": 3.8296623378560013,
+      "quad|B1p2_207|w1|la": 4.569434953059292,
+      "quad|B1p2_207|ws|en": 4.164811715647375,
+      "quad|B1p2_207|ws|la": 4.565650203697903,
+      "quad|B1p2_207|L|en": 5.526694482701016,
+      "quad|B1p2_207|L|la": 3.1564644928273653,
+      "alpha|B1p2|w1": 5.190676370634835,
+      "alpha|B1p2|ws": 5.022624223166856,
+      "alpha|B1p2_207|w1": 5.522431644708826,
+      "alpha|B1p2_207|ws": 5.8991131865894895
+     },
+     "sec": {
+      "quad|B1p2|w1|en": 2.7320837185801086,
+      "quad|B1p2|w1|la": 3.2498748533143402,
+      "quad|B1p2|ws|en": 2.408001567608142,
+      "quad|B1p2|ws|la": 3.699907398521414,
+      "quad|B1p2|L|en": 3.879611628889377,
+      "quad|B1p2|L|la": 2.8370357124398327,
+      "quad|B1p2_207|w1|en": 2.7572677297684742,
+      "quad|B1p2_207|w1|la": 3.2775047717294274,
+      "quad|B1p2_207|ws|en": 2.3847212584806705,
+      "quad|B1p2_207|ws|la": 3.68222946735109,
+      "quad|B1p2_207|L|en": 3.8637708399382227,
+      "quad|B1p2_207|L|la": 2.8404923121032866
+     },
+     "proto": {
+      "B1p2": 2.9816279285872307,
+      "B1p2_207": 3.0296712250345306
+     }
+    },
+    "B1": {
+     "best": {
+      "slide": {
+       "cell": "quad|B1_in_key|L|en",
+       "z": 4.976,
+       "start": 733388,
+       "thr": 6.008948666807459,
+       "crosses": false,
+       "decode": "teunnieagdeegrnesedensradtlnssedszreksereumfeeretefinnrerleuledgsrmneldereuneletnrrseneeesearsstrsaeenenelreenedleouuaep"
+      },
+      "alpha": {
+       "cell": "alpha|B1_part1|w1",
+       "z": 5.317,
+       "start": 137155,
+       "thr": 5.954006601489712,
+       "crosses": false,
+       "decode": "editsdnnodldaafcalcdftrnpsdchebelbfswbamemurfrcpddttaanfepsmffslhsleftamdbdedvrsrilmbdefalldcabfmbeetraaaflppdlledddttmv",
+       "decode_ioc": 0.0688,
+       "cap_density": 0.102,
+       "index_like": 0.594
+      },
+      "sec": {
+       "cell": "quad|B1|L|en",
+       "z": 4.004,
+       "start": 656996,
+       "thr": 5.567858944221758,
+       "crosses": false,
+       "decode": "tatiisiiatgomnsiretbunaiitoinserceurineeeasuifusrieitrireisturasntgodttnttapefamnreenrevroteitodiettrantrraidirtttomeaof"
+      },
+      "matcher": {
+       "cell": "matcher|B1|w1",
+       "z": 3.963,
+       "start": 185212,
+       "implied_start": 185189,
+       "z_ref": 5.851020138206388,
+       "thr": 5.343702423839199,
+       "crosses": false,
+       "all": {
+        "w1": {
+         "rz": 3.962716973166921,
+         "z_ref": 5.851020138206388,
+         "start": 185212,
+         "implied_start": 185189
+        },
+        "ws": {
+         "rz": 3.7107065736564726,
+         "z_ref": 5.6074454462748315,
+         "start": 169541,
+         "implied_start": 169598
+        },
+        "L": {
+         "rz": 5.956137909679481,
+         "z_ref": 7.248523473593823,
+         "start": 315118,
+         "implied_start": 315120
+        }
+       }
+      },
+      "proto": {
+       "cell": "proto|B1|2|III|-10|la",
+       "z": 2.59,
+       "thr": 4.924805171184559,
+       "crosses": false
+      }
+     },
+     "whole": {
+      "quad|B1|w1|en": 3.9327381670727126,
+      "quad|B1|w1|la": 4.7113457984884946,
+      "quad|B1|ws|en": 3.7968321012576856,
+      "quad|B1|ws|la": 4.7048098359813615,
+      "quad|B1|L|en": 4.807345678697777,
+      "quad|B1|L|la": 2.9739725893439646,
+      "quad|B1_in_key|w1|en": 3.9818372339089776,
+      "quad|B1_in_key|w1|la": 4.734704468509296,
+      "quad|B1_in_key|ws|en": 3.904063048276409,
+      "quad|B1_in_key|ws|la": 4.730120110759395,
+      "quad|B1_in_key|L|en": 4.976158946688193,
+      "quad|B1_in_key|L|la": 2.9648014194353003,
+      "alpha|B1_part1|w1": 5.317253789982678,
+      "alpha|B1_part1|ws": 4.841571815769881
+     },
+     "sec": {
+      "quad|B1|w1|en": 2.895221184837449,
+      "quad|B1|w1|la": 3.4254436048348698,
+      "quad|B1|ws|en": 2.413286468031409,
+      "quad|B1|ws|la": 3.166076578471721,
+      "quad|B1|L|en": 4.004238334799648,
+      "quad|B1|L|la": 2.7035861729503923,
+      "quad|B1_in_key|w1|en": 2.9471746760342645,
+      "quad|B1_in_key|w1|la": 3.4639232302738114,
+      "quad|B1_in_key|ws|en": 2.293426331974972,
+      "quad|B1_in_key|ws|la": 3.004363760025747,
+      "quad|B1_in_key|L|en": 3.925029205486292,
+      "quad|B1_in_key|L|la": 2.8105127210598413
+     },
+     "proto": {
+      "B1": 2.5897134109868825
+     }
+    }
+   }
+  }
+ },
+ "real_heads_kept": {
+  "scored_at": "2026-12-06T18:12:00",
+  "copy": "onb_heads",
+  "groups": {
+   "B3": {
+    "slide": {
+     "z": 4.341813913689424,
+     "thr": 5.643513340566256,
+     "crosses": false
+    },
+    "sec": {
+     "z": 3.979757426368549,
+     "thr": 5.078258384131258,
+     "crosses": false
+    },
+    "proto": {
+     "z": 2.6529314955577945,
+     "thr": 4.765838743768766,
+     "crosses": false
+    },
+    "alpha": {
+     "z": 5.167267614092624,
+     "thr": 5.767245921766185,
+     "crosses": false
+    },
+    "matcher": {
+     "z": 3.412700071927084,
+     "thr": 5.807541997379005,
+     "stream": "w1",
+     "all": {
+      "w1": {
+       "rz": 3.412700071927084,
+       "z_ref": 5.186283113329553,
+       "start": 48171,
+       "implied_start": 48172
+      },
+      "ws": {
+       "rz": 3.176602434134788,
+       "z_ref": 5.1070077712608875,
+       "start": 65877,
+       "implied_start": 65891
+      },
+      "L": {
+       "rz": 4.951840416187132,
+       "z_ref": 6.833754782944181,
+       "start": 597239,
+       "implied_start": 597239
+      }
+     },
+     "crosses": false
+    }
+   },
+   "B1p2": {
+    "slide": {
+     "z": 5.404607811389184,
+     "thr": 5.83368990915335,
+     "crosses": false
+    },
+    "sec": {
+     "z": 3.98803173146271,
+     "thr": 5.289992537644059,
+     "crosses": false
+    },
+    "proto": {
+     "z": 3.0518215722055624,
+     "thr": 4.890413087529024,
+     "crosses": false
+    },
+    "alpha": {
+     "z": 4.548363630711588,
+     "thr": 5.96739142461233,
+     "crosses": false
+    },
+    "matcher": {
+     "z": 5.115812584910038,
+     "thr": 6.884238038648533,
+     "stream": "L",
+     "all": {
+      "w1": {
+       "rz": 3.538702025739059,
+       "z_ref": 5.758734645975283,
+       "start": 16440,
+       "implied_start": 16453
+      },
+      "ws": {
+       "rz": 3.7162875365458703,
+       "z_ref": 5.854231585942479,
+       "start": 4136,
+       "implied_start": 4137
+      },
+      "L": {
+       "rz": 5.115812584910038,
+       "z_ref": 6.671883705859559,
+       "start": 16332,
+       "implied_start": 16332
+      }
+     },
+     "crosses": false
+    }
+   },
+   "B1": {
+    "slide": {
+     "z": 5.237369512197197,
+     "thr": 6.008948666807459,
+     "crosses": false
+    },
+    "sec": {
+     "z": 4.019946641736303,
+     "thr": 5.567858944221758,
+     "crosses": false
+    },
+    "proto": {
+     "z": 3.05990567271259,
+     "thr": 4.924805171184559,
+     "crosses": false
+    },
+    "alpha": {
+     "z": 4.809527099423633,
+     "thr": 5.954006601489712,
+     "crosses": false
+    },
+    "matcher": {
+     "z": 4.07483974616821,
+     "thr": 5.343702423839199,
+     "stream": "w1",
+     "all": {
+      "w1": {
+       "rz": 4.07483974616821,
+       "z_ref": 5.921744254358365,
+       "start": 188118,
+       "implied_start": 188121
+      },
+      "ws": {
+       "rz": 3.971794315345929,
+       "z_ref": 5.855730610422465,
+       "start": 2355,
+       "implied_start": 2295
+      },
+      "L": {
+       "rz": 5.645352856007542,
+       "z_ref": 6.967966399526182,
+       "start": 982512,
+       "implied_start": 982530
+      }
+     },
+     "crosses": false
+    }
+   }
+  }
+ },
+ "ledger": "H266",
+ "workstream": "M8.48"
+}

@@ -1,0 +1,6 @@
+{
+ "n_windows": 4000,
+ "p_both_ciphers_at_rotation_minus1": 0.0605,
+ "p_both_ciphers_at_one_of_pm1": 0.09975,
+ "status": "post hoc"
+}

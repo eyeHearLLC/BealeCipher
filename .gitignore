@@ -1,0 +1,40 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+.DS_Store
+
+# Data: large and/or third-party. Re-obtain from data/SOURCES.md; see REPRODUCE.md.
+# Downloads are not tracked, but their manifests and fetch logs are.
+data/raw/**
+!data/raw/**/
+!data/raw/*.tsv
+!data/raw/*.log
+!data/raw/*.rev
+!data/raw/**/MANIFEST.tsv
+!data/raw/**/MANIFEST.json
+!data/raw/**/fetched.tsv
+data/derived/
+data/corpus/
+
+# Large generated result (rebuild: see REPRODUCE.md, M8.2 K = 0 refinement)
+results/drift_refine_candidates_english_k0.json
+
+# Binaries in research notes (papers, scans, page images)
+research_notes/**/*.pdf
+research_notes/**/*.png
+research_notes/**/*.jpg
+research_notes/**/*.jpeg
+research_notes/**/*.djvu
+research_notes/**/*.epub
+
+# The films and their copies: rebuildable with reports/video/film.sh and web_copy_films.sh
+reports/video/*.mp4
+reports/artifact/video/*.mp4
+site/video/*.mp4
+
+# Wrangler and its scratch files (site/)
+.wrangler/
+site/node_modules/

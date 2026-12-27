@@ -1,0 +1,15 @@
+date_utc	method	url	status	content_length	last_modified	purpose
+2026-12-07	GET	https://justus.anglican.org/resources/bcp/1789/BCP_1789.htm	200	30734		contents page of the 1789 book: where the Psalter is (item 30 links to the 1928 site page)
+2026-12-07	GET	https://justus.anglican.org/resources/bcp/1928/Psalms.htm	200	6888	2006-08-02	index of the Psalter pages
+2026-12-07	HEAD	https://justus.anglican.org/resources/bcp/1928/Psalms1.htm	200	178041	2005-07-12	size
+2026-12-07	HEAD	https://justus.anglican.org/resources/bcp/1928/Psalms2.htm	200	173598	2005-07-12	size
+2026-12-07	HEAD	https://justus.anglican.org/resources/bcp/1928/Psalms3.htm	200	172950	2005-07-12	size
+2026-12-07	GET+HEAD	https://justus.anglican.org/resources/bcp/1789/Psalter1789&1892.htm	200	13148	2005-07-12	change table; size
+2026-12-07	GET	https://justus.anglican.org/resources/bcp/1789/1795%20folio/index.html	200	5308		page of the 1795 folio: three PDFs, text layer uncorrected
+2026-12-07	HEAD	https://justus.anglican.org/resources/bcp/1789/1795%20folio/psalms.pdf	200	40018577	2013-09-02	size
+2026-12-07	GET	https://justus.anglican.org/resources/bcp/1789/1845Standard/index.html	200	10158		page of the 1845 Standard
+2026-12-07	HEAD	https://justus.anglican.org/resources/bcp/1789/1845Standard/psalms.pdf	200	63706034	2023-11-12	size
+2026-12-07	GET	https://justus.anglican.org/resources/bcp/1789/1871Standard/index.htm	200	10827		page of the 1871 Standard: no separate Psalter file (full book 1871Std.pdf only; not sized)
+2026-12-07	HEAD	https://justus.anglican.org/resources/bcp/1789/1871Standard/Psalms.pdf	404			guessed name; not a file
+2026-12-07	HEAD	https://justus.anglican.org/resources/bcp/1789/1790/1790folio.pdf	200	71982918	2020-11-23	size (full 1790 folio; Psalter share unknown; not in the manifest)
+2026-12-07	GET	https://justus.anglican.org/resources/bcp/copyrights.html	200	5262		the site's copyright note; saved as data/licenses/sources/justus_anglican_copyrights.html

@@ -1,0 +1,9446 @@
+{
+ "freeze_commit": "d0a7c38426c3fba670ec2ecc6f453d57daee9032 2026-12-05T22:00:04-05:00",
+ "scored_at": "2026-12-05T22:00:09",
+ "H245": {
+  "B1": {
+   "T": 2.239,
+   "threshold_T": 3.8505,
+   "crosses": false,
+   "p_familywise": 0.464,
+   "top": [
+    {
+     "variant": "rot:cyclic:bw:+4",
+     "z": 2.239,
+     "raw": -7.0701,
+     "start0": 4,
+     "decode_head": "oiavtattlootfttpewnnafacantacintmoaamlobebewovtrfiatcatooasl"
+    },
+    {
+     "variant": "rot:sample289:fw:-5",
+     "z": 1.667,
+     "raw": -6.8108,
+     "start0": -5,
+     "decode_head": ""
+    },
+    {
+     "variant": "rot:sample289:fw:-3",
+     "z": 1.656,
+     "raw": -6.9671,
+     "start0": -3,
+     "decode_head": ""
+    },
+    {
+     "variant": "rot:cyclic:fw:+5",
+     "z": 1.62,
+     "raw": -7.0792,
+     "start0": 5,
+     "decode_head": "ftticiavtdtuboalwbttstoofouowtugttstntlittftocothfeeeoalafov"
+    },
+    {
+     "variant": "rot:sample289:fw:-2",
+     "z": 1.398,
+     "raw": -7.0407,
+     "start0": -2,
+     "decode_head": ""
+    }
+   ],
+   "sliding": {
+    "slide:rw:fw:wrap": {
+     "z_std": 0.345,
+     "z_starts": 3.523,
+     "best_start0": 148
+    },
+    "slide:rw:fw:nowrap": {
+     "z_std": 0.188,
+     "z_starts": 3.418,
+     "best_start0": 148
+    },
+    "slide:rw:bw:wrap": {
+     "z_std": -0.096,
+     "z_starts": 3.468,
+     "best_start0": 430
+    },
+    "slide:rw:bw:nowrap": {
+     "z_std": 0.246,
+     "z_starts": 3.79,
+     "best_start0": 313
+    },
+    "slide:rl:fw:wrap": {
+     "z_std": -0.048,
+     "z_starts": 3.732,
+     "best_start0": 192
+    },
+    "slide:rl:fw:nowrap": {
+     "z_std": -0.16,
+     "z_starts": 3.676,
+     "best_start0": 192
+    },
+    "slide:rl:bw:wrap": {
+     "z_std": 0.535,
+     "z_starts": 3.963,
+     "best_start0": 427
+    },
+    "slide:rl:bw:nowrap": {
+     "z_std": 0.994,
+     "z_starts": 4.323,
+     "best_start0": 427
+    }
+   },
+   "fixed": {
+    "rot:cyclic:fw:-5": {
+     "z": 0.634,
+     "raw": -7.0974
+    },
+    "rot:cyclic:fw:-4": {
+     "z": -0.943,
+     "raw": -7.2772
+    },
+    "rot:cyclic:fw:-3": {
+     "z": -0.72,
+     "raw": -7.2632
+    },
+    "rot:cyclic:fw:-2": {
+     "z": -0.055,
+     "raw": -7.1323
+    },
+    "rot:cyclic:fw:-1": {
+     "z": -2.058,
+     "raw": -7.4504
+    },
+    "rot:cyclic:fw:+0": {
+     "z": -0.542,
+     "raw": -7.307
+    },
+    "rot:cyclic:fw:+1": {
+     "z": 0.831,
+     "raw": -7.1823
+    },
+    "rot:cyclic:fw:+2": {
+     "z": 0.799,
+     "raw": -7.0403
+    },
+    "rot:cyclic:fw:+3": {
+     "z": 0.649,
+     "raw": -7.1666
+    },
+    "rot:cyclic:fw:+4": {
+     "z": 0.746,
+     "raw": -7.0932
+    },
+    "rot:cyclic:fw:+5": {
+     "z": 1.62,
+     "raw": -7.0792
+    },
+    "rot:cyclic:bw:-5": {
+     "z": 1.043,
+     "raw": -7.0516
+    },
+    "rot:cyclic:bw:-4": {
+     "z": 1.326,
+     "raw": -7.1137
+    },
+    "rot:cyclic:bw:-3": {
+     "z": -0.246,
+     "raw": -7.3693
+    },
+    "rot:cyclic:bw:-2": {
+     "z": 0.553,
+     "raw": -7.108
+    },
+    "rot:cyclic:bw:-1": {
+     "z": 0.708,
+     "raw": -7.2287
+    },
+    "rot:cyclic:bw:+0": {
+     "z": 1.013,
+     "raw": -6.996
+    },
+    "rot:cyclic:bw:+1": {
+     "z": -0.248,
+     "raw": -7.2689
+    },
+    "rot:cyclic:bw:+2": {
+     "z": -0.626,
+     "raw": -7.3406
+    },
+    "rot:cyclic:bw:+3": {
+     "z": -0.724,
+     "raw": -7.3525
+    },
+    "rot:cyclic:bw:+4": {
+     "z": 2.239,
+     "raw": -7.0701
+    },
+    "rot:cyclic:bw:+5": {
+     "z": -1.02,
+     "raw": -7.2339
+    },
+    "rot:sample289:fw:-5": {
+     "z": 1.667,
+     "raw": -6.8108
+    },
+    "rot:sample289:fw:-4": {
+     "z": -0.268,
+     "raw": -7.0789
+    },
+    "rot:sample289:fw:-3": {
+     "z": 1.656,
+     "raw": -6.9671
+    },
+    "rot:sample289:fw:-2": {
+     "z": 1.398,
+     "raw": -7.0407
+    },
+    "rot:sample289:fw:-1": {
+     "z": 0.182,
+     "raw": -7.0861
+    },
+    "rot:sample289:fw:+0": {
+     "z": -0.77,
+     "raw": -7.2649
+    },
+    "rot:sample289:fw:+1": {
+     "z": -1.839,
+     "raw": -7.6581
+    },
+    "rot:sample289:fw:+2": {
+     "z": -0.766,
+     "raw": -7.3141
+    },
+    "rot:sample289:fw:+3": {
+     "z": 1.299,
+     "raw": -7.1048
+    },
+    "rot:sample289:fw:+4": {
+     "z": -1.776,
+     "raw": -7.4611
+    },
+    "rot:sample289:fw:+5": {
+     "z": -0.009,
+     "raw": -7.1773
+    }
+   }
+  },
+  "B1p2": {
+   "T": 2.2685,
+   "threshold_T": 3.9784,
+   "crosses": false,
+   "p_familywise": 0.412,
+   "top": [
+    {
+     "variant": "rot:cyclic:bw:+4",
+     "z": 2.268,
+     "raw": -7.0726,
+     "start0": 4,
+     "decode_head": "pvtsmiobivawtowmfttakcnopoaahosaicaostotlsosftiionspttowfoto"
+    },
+    {
+     "variant": "rot:cyclic:bw:-4",
+     "z": 1.638,
+     "raw": -6.926,
+     "start0": 1702,
+     "decode_head": "wwooftaslgattrrfwblatbabtaotaattitbmdaoqaeeotsmpwtoicttotbam"
+    },
+    {
+     "variant": "slide:rl:bw:wrap",
+     "z": 1.622,
+     "raw": 4.4636,
+     "start0": 1545,
+     "decode_head": "adficbhiettisiraeemtfpitidotedoseeohstsshtlteitotrienaractth"
+    },
+    {
+     "variant": "rot:cyclic:fw:+0",
+     "z": 1.605,
+     "raw": -6.9031,
+     "start0": 0,
+     "decode_head": "tptoadaaaalfwrfttaolsttcaioftiatainattatoaitvnebltotifwaccta"
+    },
+    {
+     "variant": "rot:cyclic:bw:-3",
+     "z": 1.21,
+     "raw": -7.2274,
+     "start0": 1703,
+     "decode_head": "htottntatswattotwbiwioiwibicpbbtpfratotalaccpowohntaouciowoa"
+    }
+   ],
+   "sliding": {
+    "slide:rw:fw:wrap": {
+     "z_std": 0.107,
+     "z_starts": 3.403,
+     "best_start0": 148
+    },
+    "slide:rw:fw:nowrap": {
+     "z_std": 0.059,
+     "z_starts": 3.289,
+     "best_start0": 148
+    },
+    "slide:rw:bw:wrap": {
+     "z_std": -0.115,
+     "z_starts": 3.456,
+     "best_start0": 1491
+    },
+    "slide:rw:bw:nowrap": {
+     "z_std": -0.334,
+     "z_starts": 3.603,
+     "best_start0": 311
+    },
+    "slide:rl:fw:wrap": {
+     "z_std": 0.223,
+     "z_starts": 3.851,
+     "best_start0": 192
+    },
+    "slide:rl:fw:nowrap": {
+     "z_std": -0.018,
+     "z_starts": 3.785,
+     "best_start0": 192
+    },
+    "slide:rl:bw:wrap": {
+     "z_std": 1.622,
+     "z_starts": 4.464,
+     "best_start0": 1545
+    },
+    "slide:rl:bw:nowrap": {
+     "z_std": 0.75,
+     "z_starts": 4.248,
+     "best_start0": 1545
+    }
+   },
+   "fixed": {
+    "rot:cyclic:fw:-5": {
+     "z": -0.286,
+     "raw": -7.1281
+    },
+    "rot:cyclic:fw:-4": {
+     "z": -0.934,
+     "raw": -7.2528
+    },
+    "rot:cyclic:fw:-3": {
+     "z": -0.505,
+     "raw": -7.2104
+    },
+    "rot:cyclic:fw:-2": {
+     "z": 0.994,
+     "raw": -7.0823
+    },
+    "rot:cyclic:fw:-1": {
+     "z": -2.547,
+     "raw": -7.4402
+    },
+    "rot:cyclic:fw:+0": {
+     "z": 1.605,
+     "raw": -6.9031
+    },
+    "rot:cyclic:fw:+1": {
+     "z": -1.061,
+     "raw": -7.4468
+    },
+    "rot:cyclic:fw:+2": {
+     "z": 0.697,
+     "raw": -6.9843
+    },
+    "rot:cyclic:fw:+3": {
+     "z": -1.012,
+     "raw": -7.4542
+    },
+    "rot:cyclic:fw:+4": {
+     "z": 1.033,
+     "raw": -6.8849
+    },
+    "rot:cyclic:fw:+5": {
+     "z": 0.253,
+     "raw": -7.3639
+    },
+    "rot:cyclic:bw:-5": {
+     "z": 1.165,
+     "raw": -6.9449
+    },
+    "rot:cyclic:bw:-4": {
+     "z": 1.638,
+     "raw": -6.926
+    },
+    "rot:cyclic:bw:-3": {
+     "z": 1.21,
+     "raw": -7.2274
+    },
+    "rot:cyclic:bw:-2": {
+     "z": 0.647,
+     "raw": -7.0258
+    },
+    "rot:cyclic:bw:-1": {
+     "z": 0.173,
+     "raw": -7.2161
+    },
+    "rot:cyclic:bw:+0": {
+     "z": 1.041,
+     "raw": -6.9105
+    },
+    "rot:cyclic:bw:+1": {
+     "z": -0.528,
+     "raw": -7.3381
+    },
+    "rot:cyclic:bw:+2": {
+     "z": 0.315,
+     "raw": -7.3688
+    },
+    "rot:cyclic:bw:+3": {
+     "z": -0.401,
+     "raw": -7.2778
+    },
+    "rot:cyclic:bw:+4": {
+     "z": 2.268,
+     "raw": -7.0726
+    },
+    "rot:cyclic:bw:+5": {
+     "z": -1.409,
+     "raw": -7.251
+    },
+    "rot:sample289:fw:-5": {
+     "z": 1.167,
+     "raw": -6.6511
+    },
+    "rot:sample289:fw:-4": {
+     "z": -1.239,
+     "raw": -7.2723
+    },
+    "rot:sample289:fw:-3": {
+     "z": 0.786,
+     "raw": -7.073
+    },
+    "rot:sample289:fw:-2": {
+     "z": 0.866,
+     "raw": -7.039
+    },
+    "rot:sample289:fw:-1": {
+     "z": 0.406,
+     "raw": -6.896
+    },
+    "rot:sample289:fw:+0": {
+     "z": -0.265,
+     "raw": -7.2463
+    },
+    "rot:sample289:fw:+1": {
+     "z": -3.013,
+     "raw": -8.0421
+    },
+    "rot:sample289:fw:+2": {
+     "z": -1.039,
+     "raw": -7.3463
+    },
+    "rot:sample289:fw:+3": {
+     "z": 0.327,
+     "raw": -7.3795
+    },
+    "rot:sample289:fw:+4": {
+     "z": -1.762,
+     "raw": -7.3707
+    },
+    "rot:sample289:fw:+5": {
+     "z": -0.229,
+     "raw": -7.3898
+    }
+   }
+  },
+  "B3": {
+   "T": 1.748,
+   "threshold_T": 3.8523,
+   "crosses": false,
+   "p_familywise": 0.816,
+   "top": [
+    {
+     "variant": "slide:rl:bw:wrap",
+     "z": 1.748,
+     "raw": 4.4188,
+     "start0": 230,
+     "decode_head": "sssfpetutenesthtmtrnekondruertruentecaiotioeasfcceioestistdi"
+    },
+    {
+     "variant": "rot:sample289:fw:+1",
+     "z": 1.74,
+     "raw": -7.0066,
+     "start0": 1,
+     "decode_head": "aofutsptfairtgfdordtutrtutsdvltatrmsrmtsblasratttrptamsftata"
+    },
+    {
+     "variant": "rot:cyclic:bw:+5",
+     "z": 1.226,
+     "raw": -7.0818,
+     "start0": 5,
+     "decode_head": "awdttfteaptarsbottynaoaotfoitapceesrntpaiikpmtesnalwflapaatc"
+    },
+    {
+     "variant": "slide:rw:fw:nowrap",
+     "z": 1.175,
+     "raw": 3.8401,
+     "start0": 1597,
+     "decode_head": "tiioootiailqatmtootawohowtatdtrooewottoititototyocooalitwita"
+    },
+    {
+     "variant": "slide:rl:bw:nowrap",
+     "z": 1.146,
+     "raw": 4.1632,
+     "start0": 230,
+     "decode_head": "ssfpettenethmtrkondruertruentecaiotioeasfceioestitdihtesiroo"
+    }
+   ],
+   "sliding": {
+    "slide:rw:fw:wrap": {
+     "z_std": -0.094,
+     "z_starts": 3.283,
+     "best_start0": 155
+    },
+    "slide:rw:fw:nowrap": {
+     "z_std": 1.175,
+     "z_starts": 3.84,
+     "best_start0": 1597
+    },
+    "slide:rw:bw:wrap": {
+     "z_std": 0.265,
+     "z_starts": 3.537,
+     "best_start0": 286
+    },
+    "slide:rw:bw:nowrap": {
+     "z_std": 0.336,
+     "z_starts": 3.738,
+     "best_start0": 293
+    },
+    "slide:rl:fw:wrap": {
+     "z_std": -0.323,
+     "z_starts": 3.495,
+     "best_start0": 1132
+    },
+    "slide:rl:fw:nowrap": {
+     "z_std": -0.474,
+     "z_starts": 3.466,
+     "best_start0": 1132
+    },
+    "slide:rl:bw:wrap": {
+     "z_std": 1.748,
+     "z_starts": 4.419,
+     "best_start0": 230
+    },
+    "slide:rl:bw:nowrap": {
+     "z_std": 1.146,
+     "z_starts": 4.163,
+     "best_start0": 230
+    }
+   },
+   "fixed": {
+    "rot:cyclic:fw:-5": {
+     "z": -0.231,
+     "raw": -7.1462
+    },
+    "rot:cyclic:fw:-4": {
+     "z": -0.482,
+     "raw": -7.2123
+    },
+    "rot:cyclic:fw:-3": {
+     "z": 0.304,
+     "raw": -7.0095
+    },
+    "rot:cyclic:fw:-2": {
+     "z": 0.512,
+     "raw": -7.2286
+    },
+    "rot:cyclic:fw:-1": {
+     "z": -1.284,
+     "raw": -7.2699
+    },
+    "rot:cyclic:fw:+0": {
+     "z": -0.491,
+     "raw": -7.1504
+    },
+    "rot:cyclic:fw:+1": {
+     "z": -1.292,
+     "raw": -7.2793
+    },
+    "rot:cyclic:fw:+2": {
+     "z": -0.46,
+     "raw": -7.1253
+    },
+    "rot:cyclic:fw:+3": {
+     "z": -0.878,
+     "raw": -7.3414
+    },
+    "rot:cyclic:fw:+4": {
+     "z": -0.077,
+     "raw": -7.1768
+    },
+    "rot:cyclic:fw:+5": {
+     "z": -0.169,
+     "raw": -7.3198
+    },
+    "rot:cyclic:bw:-5": {
+     "z": 0.756,
+     "raw": -7.3231
+    },
+    "rot:cyclic:bw:-4": {
+     "z": -1.285,
+     "raw": -7.2842
+    },
+    "rot:cyclic:bw:-3": {
+     "z": 0.52,
+     "raw": -7.0647
+    },
+    "rot:cyclic:bw:-2": {
+     "z": -0.063,
+     "raw": -7.4278
+    },
+    "rot:cyclic:bw:-1": {
+     "z": -0.116,
+     "raw": -7.1406
+    },
+    "rot:cyclic:bw:+0": {
+     "z": -1.377,
+     "raw": -7.4122
+    },
+    "rot:cyclic:bw:+1": {
+     "z": -1.231,
+     "raw": -7.3309
+    },
+    "rot:cyclic:bw:+2": {
+     "z": 1.106,
+     "raw": -7.0755
+    },
+    "rot:cyclic:bw:+3": {
+     "z": 1.081,
+     "raw": -7.2483
+    },
+    "rot:cyclic:bw:+4": {
+     "z": 0.282,
+     "raw": -7.2171
+    },
+    "rot:cyclic:bw:+5": {
+     "z": 1.226,
+     "raw": -7.0818
+    },
+    "rot:sample289:fw:-5": {
+     "z": -0.834,
+     "raw": -7.1453
+    },
+    "rot:sample289:fw:-4": {
+     "z": 0.471,
+     "raw": -7.2577
+    },
+    "rot:sample289:fw:-3": {
+     "z": -0.368,
+     "raw": -7.1566
+    },
+    "rot:sample289:fw:-2": {
+     "z": 0.004,
+     "raw": -7.1996
+    },
+    "rot:sample289:fw:-1": {
+     "z": -2.553,
+     "raw": -7.3704
+    },
+    "rot:sample289:fw:+0": {
+     "z": -0.399,
+     "raw": -7.2951
+    },
+    "rot:sample289:fw:+1": {
+     "z": 1.74,
+     "raw": -7.0066
+    },
+    "rot:sample289:fw:+2": {
+     "z": 0.043,
+     "raw": -7.1385
+    },
+    "rot:sample289:fw:+3": {
+     "z": 0.837,
+     "raw": -7.2121
+    },
+    "rot:sample289:fw:+4": {
+     "z": 1.018,
+     "raw": -7.0964
+    },
+    "rot:sample289:fw:+5": {
+     "z": -0.307,
+     "raw": -7.3264
+    }
+   }
+  },
+  "B1p2_207": {
+   "T": 2.387,
+   "threshold_T": 3.711,
+   "crosses": false,
+   "p_familywise": 0.354,
+   "top": [
+    {
+     "variant": "rot:cyclic:bw:+4",
+     "z": 2.387,
+     "raw": -7.0652,
+     "start0": 4,
+     "decode_head": "vtsmiobivawtowmfttakcnopoaahosaicaostotlsosftiionspttowfotoi"
+    },
+    {
+     "variant": "rot:cyclic:fw:+0",
+     "z": 1.892,
+     "raw": -6.8951,
+     "start0": 0,
+     "decode_head": "ptoadaaaalfwrfttaolsttcaioftiatainattatoaitvnebltotifwacctam"
+    },
+    {
+     "variant": "slide:rl:bw:wrap",
+     "z": 1.573,
+     "raw": 4.4395,
+     "start0": 1545,
+     "decode_head": "dficbhiettisiraeemtfpitidotedoseeohstsshtlteitotrienaracttho"
+    },
+    {
+     "variant": "rot:cyclic:bw:-4",
+     "z": 1.55,
+     "raw": -6.9265,
+     "start0": 1702,
+     "decode_head": "wooftaslgattrrfwblatbabtaotaattitbmdaoqaeeotsmpwtoicttotbamt"
+    },
+    {
+     "variant": "rot:cyclic:bw:-5",
+     "z": 1.283,
+     "raw": -6.9371,
+     "start0": 1701,
+     "decode_head": "fvpfidtatttgttbfstttgioosafrsaanasgaltittootavaeepwowrsaolgh"
+    }
+   ],
+   "sliding": {
+    "slide:rw:fw:wrap": {
+     "z_std": 0.231,
+     "z_starts": 3.439,
+     "best_start0": 148
+    },
+    "slide:rw:fw:nowrap": {
+     "z_std": 0.148,
+     "z_starts": 3.325,
+     "best_start0": 148
+    },
+    "slide:rw:bw:wrap": {
+     "z_std": -0.155,
+     "z_starts": 3.43,
+     "best_start0": 1491
+    },
+    "slide:rw:bw:nowrap": {
+     "z_std": -0.278,
+     "z_starts": 3.6,
+     "best_start0": 311
+    },
+    "slide:rl:fw:wrap": {
+     "z_std": 0.297,
+     "z_starts": 3.876,
+     "best_start0": 326
+    },
+    "slide:rl:fw:nowrap": {
+     "z_std": 0.055,
+     "z_starts": 3.81,
+     "best_start0": 326
+    },
+    "slide:rl:bw:wrap": {
+     "z_std": 1.573,
+     "z_starts": 4.44,
+     "best_start0": 1545
+    },
+    "slide:rl:bw:nowrap": {
+     "z_std": 0.649,
+     "z_starts": 4.225,
+     "best_start0": 1545
+    }
+   },
+   "fixed": {
+    "rot:cyclic:fw:-5": {
+     "z": -0.366,
+     "raw": -7.1328
+    },
+    "rot:cyclic:fw:-4": {
+     "z": -0.954,
+     "raw": -7.2618
+    },
+    "rot:cyclic:fw:-3": {
+     "z": -0.508,
+     "raw": -7.2138
+    },
+    "rot:cyclic:fw:-2": {
+     "z": 1.129,
+     "raw": -7.075
+    },
+    "rot:cyclic:fw:-1": {
+     "z": -2.737,
+     "raw": -7.4498
+    },
+    "rot:cyclic:fw:+0": {
+     "z": 1.892,
+     "raw": -6.8951
+    },
+    "rot:cyclic:fw:+1": {
+     "z": -0.904,
+     "raw": -7.4407
+    },
+    "rot:cyclic:fw:+2": {
+     "z": 0.667,
+     "raw": -6.9856
+    },
+    "rot:cyclic:fw:+3": {
+     "z": -0.984,
+     "raw": -7.4481
+    },
+    "rot:cyclic:fw:+4": {
+     "z": 0.971,
+     "raw": -6.8849
+    },
+    "rot:cyclic:fw:+5": {
+     "z": 0.289,
+     "raw": -7.3691
+    },
+    "rot:cyclic:bw:-5": {
+     "z": 1.283,
+     "raw": -6.9371
+    },
+    "rot:cyclic:bw:-4": {
+     "z": 1.55,
+     "raw": -6.9265
+    },
+    "rot:cyclic:bw:-3": {
+     "z": 1.272,
+     "raw": -7.2358
+    },
+    "rot:cyclic:bw:-2": {
+     "z": 0.699,
+     "raw": -7.0182
+    },
+    "rot:cyclic:bw:-1": {
+     "z": 0.153,
+     "raw": -7.2092
+    },
+    "rot:cyclic:bw:+0": {
+     "z": 1.009,
+     "raw": -6.9176
+    },
+    "rot:cyclic:bw:+1": {
+     "z": -0.646,
+     "raw": -7.3316
+    },
+    "rot:cyclic:bw:+2": {
+     "z": 0.338,
+     "raw": -7.3624
+    },
+    "rot:cyclic:bw:+3": {
+     "z": -0.465,
+     "raw": -7.2871
+    },
+    "rot:cyclic:bw:+4": {
+     "z": 2.387,
+     "raw": -7.0652
+    },
+    "rot:cyclic:bw:+5": {
+     "z": -1.242,
+     "raw": -7.2442
+    },
+    "rot:sample289:fw:-5": {
+     "z": 1.194,
+     "raw": -6.6511
+    },
+    "rot:sample289:fw:-4": {
+     "z": -1.244,
+     "raw": -7.2723
+    },
+    "rot:sample289:fw:-3": {
+     "z": 0.677,
+     "raw": -7.073
+    },
+    "rot:sample289:fw:-2": {
+     "z": 0.823,
+     "raw": -7.039
+    },
+    "rot:sample289:fw:-1": {
+     "z": 0.384,
+     "raw": -6.896
+    },
+    "rot:sample289:fw:+0": {
+     "z": -0.269,
+     "raw": -7.2463
+    },
+    "rot:sample289:fw:+1": {
+     "z": -2.71,
+     "raw": -8.0421
+    },
+    "rot:sample289:fw:+2": {
+     "z": -0.852,
+     "raw": -7.3463
+    },
+    "rot:sample289:fw:+3": {
+     "z": 0.33,
+     "raw": -7.3795
+    },
+    "rot:sample289:fw:+4": {
+     "z": -1.628,
+     "raw": -7.3707
+    },
+    "rot:sample289:fw:+5": {
+     "z": -0.274,
+     "raw": -7.3898
+    }
+   }
+  }
+ },
+ "H246": {
+  "B1": {
+   "T": 3.0679,
+   "threshold_T": 3.9206,
+   "crosses": false,
+   "p_familywise": 0.128,
+   "top": [
+    {
+     "variant": "nelson:beale:983:fw:nowrap:shift-1",
+     "z": 3.068,
+     "raw": -7.0767,
+     "start0": 981,
+     "decode_head": "fwbhawatctaiwoufaoottotrorawatbibewftgawwotttwwatcactbbthdor"
+    },
+    {
+     "variant": "nelson:hart:994:fw:nowrap:shift-1",
+     "z": 3.068,
+     "raw": -7.0767,
+     "start0": 992,
+     "decode_head": "fwbhawatctaiwoufaoottotrorawatbibewftgawwotttwwatcactbbthdor"
+    },
+    {
+     "variant": "nelson:plain:993:bw:nowrap:shift+1",
+     "z": 2.529,
+     "raw": -7.1292,
+     "start0": 993,
+     "decode_head": "cftouoiotcuiaaprhwttemoaccasarthalafmtrcfpatcgatwhocaormdcii"
+    },
+    {
+     "variant": "nelson:beale:983:fw:wrap:shift-1",
+     "z": 2.443,
+     "raw": -7.089,
+     "start0": 981,
+     "decode_head": "fwbmhawaptctaiwounrfaoottotriorawoatfifbptaibewftgaattwwottt"
+    },
+    {
+     "variant": "nelson:plain:993:bw:nowrap:shift-1",
+     "z": 2.313,
+     "raw": -7.092,
+     "start0": 991,
+     "decode_head": "oftwakstdfwthdpobitoaiuefbwmootuopnbetpiotgtratfookmtusfhcai"
+    }
+   ],
+   "sliding": {
+    "slide:hart:fw:wrap": {
+     "z_std": 0.087,
+     "z_starts": 3.239,
+     "best_start0": 20
+    },
+    "slide:hart:fw:nowrap": {
+     "z_std": 0.329,
+     "z_starts": 3.246,
+     "best_start0": 20
+    },
+    "slide:hart:bw:wrap": {
+     "z_std": 0.683,
+     "z_starts": 3.55,
+     "best_start0": 636
+    },
+    "slide:hart:bw:nowrap": {
+     "z_std": 0.057,
+     "z_starts": 3.547,
+     "best_start0": 244
+    },
+    "slide:beale:fw:nowrap": {
+     "z_std": 0.2,
+     "z_starts": 3.258,
+     "best_start0": 35
+    },
+    "slide:beale:bw:wrap": {
+     "z_std": -0.815,
+     "z_starts": 2.87,
+     "best_start0": 164
+    },
+    "slide:beale:bw:nowrap": {
+     "z_std": 0.783,
+     "z_starts": 3.732,
+     "best_start0": 355
+    },
+    "slide:plain:fw:nowrap": {
+     "z_std": -0.08,
+     "z_starts": 3.047,
+     "best_start0": 581
+    },
+    "slide:plain:bw:wrap": {
+     "z_std": 0.992,
+     "z_starts": 3.744,
+     "best_start0": 636
+    },
+    "slide:plain:bw:nowrap": {
+     "z_std": -0.041,
+     "z_starts": 3.488,
+     "best_start0": 244
+    },
+    "slide:letters:fw:wrap": {
+     "z_std": -0.077,
+     "z_starts": 3.591,
+     "best_start0": 1746
+    },
+    "slide:letters:fw:nowrap": {
+     "z_std": 1.137,
+     "z_starts": 4.111,
+     "best_start0": 6013
+    },
+    "slide:letters:bw:wrap": {
+     "z_std": 0.068,
+     "z_starts": 3.661,
+     "best_start0": 5014
+    },
+    "slide:letters:bw:nowrap": {
+     "z_std": 0.585,
+     "z_starts": 4.081,
+     "best_start0": 460
+    }
+   },
+   "fixed": {
+    "nelson:hart:994:fw:wrap:shift-1": {
+     "z": 1.717,
+     "raw": -7.1976
+    },
+    "nelson:hart:994:fw:wrap:shift+0": {
+     "z": -0.286,
+     "raw": -7.542
+    },
+    "nelson:hart:994:fw:wrap:shift+1": {
+     "z": -0.637,
+     "raw": -7.2747
+    },
+    "nelson:hart:994:fw:nowrap:shift-1": {
+     "z": 3.068,
+     "raw": -7.0767
+    },
+    "nelson:hart:994:fw:nowrap:shift+0": {
+     "z": 0.835,
+     "raw": -7.3769
+    },
+    "nelson:hart:994:fw:nowrap:shift+1": {
+     "z": 1.212,
+     "raw": -7.0842
+    },
+    "nelson:hart:994:bw:wrap:shift-1": {
+     "z": -0.623,
+     "raw": -7.337
+    },
+    "nelson:hart:994:bw:wrap:shift+0": {
+     "z": -0.016,
+     "raw": -7.3782
+    },
+    "nelson:hart:994:bw:wrap:shift+1": {
+     "z": -0.16,
+     "raw": -7.2144
+    },
+    "nelson:hart:994:bw:nowrap:shift-1": {
+     "z": -0.465,
+     "raw": -7.3276
+    },
+    "nelson:hart:994:bw:nowrap:shift+0": {
+     "z": 0.072,
+     "raw": -7.3885
+    },
+    "nelson:hart:994:bw:nowrap:shift+1": {
+     "z": -0.312,
+     "raw": -7.256
+    },
+    "nelson:hart:822:fw:wrap:shift-1": {
+     "z": 0.436,
+     "raw": -7.2734
+    },
+    "nelson:hart:822:fw:wrap:shift+0": {
+     "z": -0.234,
+     "raw": -7.3863
+    },
+    "nelson:hart:822:fw:wrap:shift+1": {
+     "z": 0.587,
+     "raw": -7.1601
+    },
+    "nelson:hart:822:fw:nowrap:shift-1": {
+     "z": -0.283,
+     "raw": -7.3966
+    },
+    "nelson:hart:822:fw:nowrap:shift+0": {
+     "z": -0.148,
+     "raw": -7.4809
+    },
+    "nelson:hart:822:fw:nowrap:shift+1": {
+     "z": 1.144,
+     "raw": -7.1209
+    },
+    "nelson:hart:822:bw:wrap:shift-1": {
+     "z": -0.094,
+     "raw": -7.3136
+    },
+    "nelson:hart:822:bw:wrap:shift+0": {
+     "z": 0.132,
+     "raw": -7.1235
+    },
+    "nelson:hart:822:bw:wrap:shift+1": {
+     "z": -0.881,
+     "raw": -7.3324
+    },
+    "nelson:hart:822:bw:nowrap:shift-1": {
+     "z": -0.059,
+     "raw": -7.2991
+    },
+    "nelson:hart:822:bw:nowrap:shift+0": {
+     "z": 0.209,
+     "raw": -7.0804
+    },
+    "nelson:hart:822:bw:nowrap:shift+1": {
+     "z": -0.525,
+     "raw": -7.3
+    },
+    "nelson:beale:983:fw:wrap:shift-1": {
+     "z": 2.443,
+     "raw": -7.089
+    },
+    "nelson:beale:983:fw:wrap:shift+0": {
+     "z": -0.983,
+     "raw": -7.5318
+    },
+    "nelson:beale:983:fw:wrap:shift+1": {
+     "z": -1.061,
+     "raw": -7.367
+    },
+    "nelson:beale:983:fw:nowrap:shift-1": {
+     "z": 3.068,
+     "raw": -7.0767
+    },
+    "nelson:beale:983:fw:nowrap:shift+0": {
+     "z": 0.835,
+     "raw": -7.3769
+    },
+    "nelson:beale:983:fw:nowrap:shift+1": {
+     "z": 1.212,
+     "raw": -7.0842
+    },
+    "nelson:beale:983:bw:wrap:shift-1": {
+     "z": 1.0,
+     "raw": -7.3172
+    },
+    "nelson:beale:983:bw:wrap:shift+0": {
+     "z": 1.254,
+     "raw": -7.1922
+    },
+    "nelson:beale:983:bw:wrap:shift+1": {
+     "z": 0.044,
+     "raw": -7.2053
+    },
+    "nelson:beale:983:bw:nowrap:shift-1": {
+     "z": 1.135,
+     "raw": -7.2878
+    },
+    "nelson:beale:983:bw:nowrap:shift+0": {
+     "z": 1.459,
+     "raw": -7.2114
+    },
+    "nelson:beale:983:bw:nowrap:shift+1": {
+     "z": 0.058,
+     "raw": -7.1988
+    },
+    "nelson:beale:811:fw:wrap:shift-1": {
+     "z": -0.387,
+     "raw": -7.3501
+    },
+    "nelson:beale:811:fw:wrap:shift+0": {
+     "z": -1.044,
+     "raw": -7.4919
+    },
+    "nelson:beale:811:fw:wrap:shift+1": {
+     "z": 0.326,
+     "raw": -7.169
+    },
+    "nelson:beale:811:fw:nowrap:shift-1": {
+     "z": -0.283,
+     "raw": -7.3966
+    },
+    "nelson:beale:811:fw:nowrap:shift+0": {
+     "z": -0.148,
+     "raw": -7.4809
+    },
+    "nelson:beale:811:fw:nowrap:shift+1": {
+     "z": 1.144,
+     "raw": -7.1209
+    },
+    "nelson:beale:811:bw:wrap:shift-1": {
+     "z": 0.935,
+     "raw": -7.1692
+    },
+    "nelson:beale:811:bw:wrap:shift+0": {
+     "z": 1.268,
+     "raw": -7.0677
+    },
+    "nelson:beale:811:bw:wrap:shift+1": {
+     "z": -0.943,
+     "raw": -7.4117
+    },
+    "nelson:beale:811:bw:nowrap:shift-1": {
+     "z": 0.185,
+     "raw": -7.2618
+    },
+    "nelson:beale:811:bw:nowrap:shift+0": {
+     "z": 1.658,
+     "raw": -6.9788
+    },
+    "nelson:beale:811:bw:nowrap:shift+1": {
+     "z": -0.689,
+     "raw": -7.4233
+    },
+    "nelson:plain:993:fw:wrap:shift-1": {
+     "z": 2.073,
+     "raw": -7.2665
+    },
+    "nelson:plain:993:fw:wrap:shift+0": {
+     "z": -1.357,
+     "raw": -7.4114
+    },
+    "nelson:plain:993:fw:wrap:shift+1": {
+     "z": 0.289,
+     "raw": -7.2452
+    },
+    "nelson:plain:993:fw:nowrap:shift-1": {
+     "z": 1.74,
+     "raw": -7.2567
+    },
+    "nelson:plain:993:fw:nowrap:shift+0": {
+     "z": -0.458,
+     "raw": -7.4143
+    },
+    "nelson:plain:993:fw:nowrap:shift+1": {
+     "z": 0.717,
+     "raw": -7.236
+    },
+    "nelson:plain:993:bw:wrap:shift-1": {
+     "z": 1.622,
+     "raw": -7.1782
+    },
+    "nelson:plain:993:bw:wrap:shift+0": {
+     "z": 0.043,
+     "raw": -7.1982
+    },
+    "nelson:plain:993:bw:wrap:shift+1": {
+     "z": 2.075,
+     "raw": -7.1588
+    },
+    "nelson:plain:993:bw:nowrap:shift-1": {
+     "z": 2.313,
+     "raw": -7.092
+    },
+    "nelson:plain:993:bw:nowrap:shift+0": {
+     "z": -0.244,
+     "raw": -7.2422
+    },
+    "nelson:plain:993:bw:nowrap:shift+1": {
+     "z": 2.529,
+     "raw": -7.1292
+    },
+    "nelson:plain:822:fw:wrap:shift-1": {
+     "z": -1.719,
+     "raw": -7.5682
+    },
+    "nelson:plain:822:fw:wrap:shift+0": {
+     "z": -0.168,
+     "raw": -7.3367
+    },
+    "nelson:plain:822:fw:wrap:shift+1": {
+     "z": 1.355,
+     "raw": -7.1865
+    },
+    "nelson:plain:822:fw:nowrap:shift-1": {
+     "z": -0.962,
+     "raw": -7.5485
+    },
+    "nelson:plain:822:fw:nowrap:shift+0": {
+     "z": -0.046,
+     "raw": -7.3547
+    },
+    "nelson:plain:822:fw:nowrap:shift+1": {
+     "z": 1.974,
+     "raw": -7.1836
+    },
+    "nelson:plain:822:bw:wrap:shift-1": {
+     "z": -0.264,
+     "raw": -7.3015
+    },
+    "nelson:plain:822:bw:wrap:shift+0": {
+     "z": 0.089,
+     "raw": -7.1086
+    },
+    "nelson:plain:822:bw:wrap:shift+1": {
+     "z": -1.161,
+     "raw": -7.3895
+    },
+    "nelson:plain:822:bw:nowrap:shift-1": {
+     "z": -0.059,
+     "raw": -7.2991
+    },
+    "nelson:plain:822:bw:nowrap:shift+0": {
+     "z": 0.209,
+     "raw": -7.0804
+    },
+    "nelson:plain:822:bw:nowrap:shift+1": {
+     "z": -0.525,
+     "raw": -7.3
+    },
+    "nelson:letters:sexes:fw:wrap:shift-1": {
+     "z": 0.909,
+     "raw": -6.7157
+    },
+    "nelson:letters:sexes:fw:wrap:shift+0": {
+     "z": -0.325,
+     "raw": -6.9155
+    },
+    "nelson:letters:sexes:fw:wrap:shift+1": {
+     "z": 0.349,
+     "raw": -6.8057
+    },
+    "nelson:letters:sexes:fw:nowrap:shift-1": {
+     "z": 1.153,
+     "raw": -6.6929
+    },
+    "nelson:letters:sexes:fw:nowrap:shift+0": {
+     "z": 0.303,
+     "raw": -6.8527
+    },
+    "nelson:letters:sexes:fw:nowrap:shift+1": {
+     "z": 0.582,
+     "raw": -6.782
+    },
+    "nelson:letters:sexes:bw:wrap:shift-1": {
+     "z": -0.949,
+     "raw": -7.0053
+    },
+    "nelson:letters:sexes:bw:wrap:shift+0": {
+     "z": -0.425,
+     "raw": -6.9665
+    },
+    "nelson:letters:sexes:bw:wrap:shift+1": {
+     "z": -1.878,
+     "raw": -7.1575
+    },
+    "nelson:letters:sexes:bw:nowrap:shift-1": {
+     "z": -0.949,
+     "raw": -7.0053
+    },
+    "nelson:letters:sexes:bw:nowrap:shift+0": {
+     "z": -0.425,
+     "raw": -6.9665
+    },
+    "nelson:letters:sexes:bw:nowrap:shift+1": {
+     "z": -1.878,
+     "raw": -7.1575
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift-1": {
+     "z": 0.757,
+     "raw": -6.9587
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift+0": {
+     "z": -0.056,
+     "raw": -6.9101
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift+1": {
+     "z": -0.452,
+     "raw": -7.1698
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift-1": {
+     "z": 0.773,
+     "raw": -6.9569
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift+0": {
+     "z": -0.252,
+     "raw": -6.9326
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift+1": {
+     "z": -0.301,
+     "raw": -7.1555
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift-1": {
+     "z": 0.531,
+     "raw": -6.8645
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift+0": {
+     "z": 1.991,
+     "raw": -6.9024
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift+1": {
+     "z": 1.039,
+     "raw": -6.9196
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift-1": {
+     "z": 0.531,
+     "raw": -6.8645
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift+0": {
+     "z": 1.991,
+     "raw": -6.9024
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift+1": {
+     "z": 1.039,
+     "raw": -6.9196
+    }
+   }
+  },
+  "B1p2": {
+   "T": 2.1367,
+   "threshold_T": 4.0689,
+   "crosses": false,
+   "p_familywise": 0.741,
+   "top": [
+    {
+     "variant": "nelson:plain:993:bw:nowrap:shift+1",
+     "z": 2.137,
+     "raw": -7.0177,
+     "start0": 993,
+     "decode_head": "haaportfitthocptptsttiwohstahshtomsotftdwobcctlasphispntofoo"
+    },
+    {
+     "variant": "nelson:plain:993:bw:wrap:shift+1",
+     "z": 2.049,
+     "raw": -7.025,
+     "start0": 993,
+     "decode_head": "haaportfitthocptptsttiwohstahshtomsotftdwaobcctlasphispntofo"
+    },
+    {
+     "variant": "nelson:beale:811:bw:nowrap:shift+0",
+     "z": 1.947,
+     "raw": -6.9025,
+     "start0": 810,
+     "decode_head": "oowiatwociartbacaauoceahafphtvoglseaotawothhoiiatueslatatehu"
+    },
+    {
+     "variant": "nelson:beale:983:fw:nowrap:shift-1",
+     "z": 1.943,
+     "raw": -7.1723,
+     "start0": 981,
+     "decode_head": "totethbhfssbkffotsmpcsitthawoowofdbotdooohttjseoiohatrtstftt"
+    },
+    {
+     "variant": "nelson:hart:994:fw:nowrap:shift-1",
+     "z": 1.943,
+     "raw": -7.1723,
+     "start0": 992,
+     "decode_head": "totethbhfssbkffotsmpcsitthawoowofdbotdooohttjseoiohatrtstftt"
+    }
+   ],
+   "sliding": {
+    "slide:hart:fw:wrap": {
+     "z_std": -1.237,
+     "z_starts": 2.719,
+     "best_start0": 1271
+    },
+    "slide:hart:fw:nowrap": {
+     "z_std": -0.04,
+     "z_starts": 3.119,
+     "best_start0": 1163
+    },
+    "slide:hart:bw:wrap": {
+     "z_std": 0.039,
+     "z_starts": 3.248,
+     "best_start0": 636
+    },
+    "slide:hart:bw:nowrap": {
+     "z_std": -0.346,
+     "z_starts": 3.397,
+     "best_start0": 582
+    },
+    "slide:beale:fw:nowrap": {
+     "z_std": -0.214,
+     "z_starts": 3.116,
+     "best_start0": 1152
+    },
+    "slide:beale:bw:wrap": {
+     "z_std": 0.23,
+     "z_starts": 3.305,
+     "best_start0": 257
+    },
+    "slide:beale:bw:nowrap": {
+     "z_std": -0.017,
+     "z_starts": 3.535,
+     "best_start0": 238
+    },
+    "slide:plain:fw:nowrap": {
+     "z_std": -0.206,
+     "z_starts": 3.062,
+     "best_start0": 1161
+    },
+    "slide:plain:bw:wrap": {
+     "z_std": -0.869,
+     "z_starts": 2.872,
+     "best_start0": 636
+    },
+    "slide:plain:bw:nowrap": {
+     "z_std": -0.432,
+     "z_starts": 3.331,
+     "best_start0": 582
+    },
+    "slide:letters:fw:wrap": {
+     "z_std": 0.294,
+     "z_starts": 3.757,
+     "best_start0": 5882
+    },
+    "slide:letters:fw:nowrap": {
+     "z_std": 1.665,
+     "z_starts": 4.547,
+     "best_start0": 5882
+    },
+    "slide:letters:bw:wrap": {
+     "z_std": -0.505,
+     "z_starts": 3.4,
+     "best_start0": 6356
+    },
+    "slide:letters:bw:nowrap": {
+     "z_std": 0.448,
+     "z_starts": 4.041,
+     "best_start0": 548
+    }
+   },
+   "fixed": {
+    "nelson:hart:994:fw:wrap:shift-1": {
+     "z": 1.108,
+     "raw": -7.2451
+    },
+    "nelson:hart:994:fw:wrap:shift+0": {
+     "z": -0.817,
+     "raw": -7.5513
+    },
+    "nelson:hart:994:fw:wrap:shift+1": {
+     "z": -0.673,
+     "raw": -7.2332
+    },
+    "nelson:hart:994:fw:nowrap:shift-1": {
+     "z": 1.943,
+     "raw": -7.1723
+    },
+    "nelson:hart:994:fw:nowrap:shift+0": {
+     "z": -0.293,
+     "raw": -7.463
+    },
+    "nelson:hart:994:fw:nowrap:shift+1": {
+     "z": 0.201,
+     "raw": -7.1671
+    },
+    "nelson:hart:994:bw:wrap:shift-1": {
+     "z": -1.535,
+     "raw": -7.4117
+    },
+    "nelson:hart:994:bw:wrap:shift+0": {
+     "z": 0.236,
+     "raw": -7.256
+    },
+    "nelson:hart:994:bw:wrap:shift+1": {
+     "z": -0.9,
+     "raw": -7.3821
+    },
+    "nelson:hart:994:bw:nowrap:shift-1": {
+     "z": -1.678,
+     "raw": -7.4261
+    },
+    "nelson:hart:994:bw:nowrap:shift+0": {
+     "z": 0.308,
+     "raw": -7.2855
+    },
+    "nelson:hart:994:bw:nowrap:shift+1": {
+     "z": -0.954,
+     "raw": -7.4256
+    },
+    "nelson:hart:822:fw:wrap:shift-1": {
+     "z": 0.999,
+     "raw": -7.1218
+    },
+    "nelson:hart:822:fw:wrap:shift+0": {
+     "z": -0.059,
+     "raw": -7.2614
+    },
+    "nelson:hart:822:fw:wrap:shift+1": {
+     "z": 0.83,
+     "raw": -7.1031
+    },
+    "nelson:hart:822:fw:nowrap:shift-1": {
+     "z": 0.013,
+     "raw": -7.3137
+    },
+    "nelson:hart:822:fw:nowrap:shift+0": {
+     "z": -0.41,
+     "raw": -7.4703
+    },
+    "nelson:hart:822:fw:nowrap:shift+1": {
+     "z": 1.616,
+     "raw": -6.9914
+    },
+    "nelson:hart:822:bw:wrap:shift-1": {
+     "z": -0.999,
+     "raw": -7.4707
+    },
+    "nelson:hart:822:bw:wrap:shift+0": {
+     "z": 0.348,
+     "raw": -7.1246
+    },
+    "nelson:hart:822:bw:wrap:shift+1": {
+     "z": -0.502,
+     "raw": -7.3175
+    },
+    "nelson:hart:822:bw:nowrap:shift-1": {
+     "z": -1.103,
+     "raw": -7.504
+    },
+    "nelson:hart:822:bw:nowrap:shift+0": {
+     "z": 0.353,
+     "raw": -7.0958
+    },
+    "nelson:hart:822:bw:nowrap:shift+1": {
+     "z": -0.15,
+     "raw": -7.2527
+    },
+    "nelson:beale:983:fw:wrap:shift-1": {
+     "z": 1.275,
+     "raw": -7.2041
+    },
+    "nelson:beale:983:fw:wrap:shift+0": {
+     "z": -0.934,
+     "raw": -7.5281
+    },
+    "nelson:beale:983:fw:wrap:shift+1": {
+     "z": -0.553,
+     "raw": -7.2908
+    },
+    "nelson:beale:983:fw:nowrap:shift-1": {
+     "z": 1.943,
+     "raw": -7.1723
+    },
+    "nelson:beale:983:fw:nowrap:shift+0": {
+     "z": -0.293,
+     "raw": -7.463
+    },
+    "nelson:beale:983:fw:nowrap:shift+1": {
+     "z": 0.201,
+     "raw": -7.1671
+    },
+    "nelson:beale:983:bw:wrap:shift-1": {
+     "z": 0.318,
+     "raw": -7.2561
+    },
+    "nelson:beale:983:bw:wrap:shift+0": {
+     "z": 1.342,
+     "raw": -7.1594
+    },
+    "nelson:beale:983:bw:wrap:shift+1": {
+     "z": -0.698,
+     "raw": -7.3259
+    },
+    "nelson:beale:983:bw:nowrap:shift-1": {
+     "z": 0.624,
+     "raw": -7.2227
+    },
+    "nelson:beale:983:bw:nowrap:shift+0": {
+     "z": 1.159,
+     "raw": -7.2199
+    },
+    "nelson:beale:983:bw:nowrap:shift+1": {
+     "z": -0.479,
+     "raw": -7.276
+    },
+    "nelson:beale:811:fw:wrap:shift-1": {
+     "z": 0.023,
+     "raw": -7.2686
+    },
+    "nelson:beale:811:fw:wrap:shift+0": {
+     "z": -0.463,
+     "raw": -7.3933
+    },
+    "nelson:beale:811:fw:wrap:shift+1": {
+     "z": 1.305,
+     "raw": -6.9614
+    },
+    "nelson:beale:811:fw:nowrap:shift-1": {
+     "z": 0.013,
+     "raw": -7.3137
+    },
+    "nelson:beale:811:fw:nowrap:shift+0": {
+     "z": -0.41,
+     "raw": -7.4703
+    },
+    "nelson:beale:811:fw:nowrap:shift+1": {
+     "z": 1.616,
+     "raw": -6.9914
+    },
+    "nelson:beale:811:bw:wrap:shift-1": {
+     "z": -0.53,
+     "raw": -7.4302
+    },
+    "nelson:beale:811:bw:wrap:shift+0": {
+     "z": 1.001,
+     "raw": -7.0734
+    },
+    "nelson:beale:811:bw:wrap:shift+1": {
+     "z": -0.738,
+     "raw": -7.3704
+    },
+    "nelson:beale:811:bw:nowrap:shift-1": {
+     "z": -1.001,
+     "raw": -7.5357
+    },
+    "nelson:beale:811:bw:nowrap:shift+0": {
+     "z": 1.947,
+     "raw": -6.9025
+    },
+    "nelson:beale:811:bw:nowrap:shift+1": {
+     "z": -0.828,
+     "raw": -7.4342
+    },
+    "nelson:plain:993:fw:wrap:shift-1": {
+     "z": 1.654,
+     "raw": -7.3528
+    },
+    "nelson:plain:993:fw:wrap:shift+0": {
+     "z": -1.618,
+     "raw": -7.3168
+    },
+    "nelson:plain:993:fw:wrap:shift+1": {
+     "z": -0.031,
+     "raw": -7.2682
+    },
+    "nelson:plain:993:fw:nowrap:shift-1": {
+     "z": 1.615,
+     "raw": -7.3159
+    },
+    "nelson:plain:993:fw:nowrap:shift+0": {
+     "z": -1.494,
+     "raw": -7.4211
+    },
+    "nelson:plain:993:fw:nowrap:shift+1": {
+     "z": 0.74,
+     "raw": -7.2556
+    },
+    "nelson:plain:993:bw:wrap:shift-1": {
+     "z": 0.728,
+     "raw": -7.2275
+    },
+    "nelson:plain:993:bw:wrap:shift+0": {
+     "z": -0.292,
+     "raw": -7.2233
+    },
+    "nelson:plain:993:bw:wrap:shift+1": {
+     "z": 2.049,
+     "raw": -7.025
+    },
+    "nelson:plain:993:bw:nowrap:shift-1": {
+     "z": 1.211,
+     "raw": -7.1397
+    },
+    "nelson:plain:993:bw:nowrap:shift+0": {
+     "z": -0.488,
+     "raw": -7.263
+    },
+    "nelson:plain:993:bw:nowrap:shift+1": {
+     "z": 2.137,
+     "raw": -7.0177
+    },
+    "nelson:plain:822:fw:wrap:shift-1": {
+     "z": -1.537,
+     "raw": -7.6148
+    },
+    "nelson:plain:822:fw:wrap:shift+0": {
+     "z": -0.594,
+     "raw": -7.3135
+    },
+    "nelson:plain:822:fw:wrap:shift+1": {
+     "z": 1.254,
+     "raw": -7.23
+    },
+    "nelson:plain:822:fw:nowrap:shift-1": {
+     "z": -0.978,
+     "raw": -7.5738
+    },
+    "nelson:plain:822:fw:nowrap:shift+0": {
+     "z": -1.023,
+     "raw": -7.377
+    },
+    "nelson:plain:822:fw:nowrap:shift+1": {
+     "z": 1.543,
+     "raw": -7.2904
+    },
+    "nelson:plain:822:bw:wrap:shift-1": {
+     "z": -1.378,
+     "raw": -7.4784
+    },
+    "nelson:plain:822:bw:wrap:shift+0": {
+     "z": 0.367,
+     "raw": -7.0834
+    },
+    "nelson:plain:822:bw:wrap:shift+1": {
+     "z": -0.467,
+     "raw": -7.3375
+    },
+    "nelson:plain:822:bw:nowrap:shift-1": {
+     "z": -1.103,
+     "raw": -7.504
+    },
+    "nelson:plain:822:bw:nowrap:shift+0": {
+     "z": 0.353,
+     "raw": -7.0958
+    },
+    "nelson:plain:822:bw:nowrap:shift+1": {
+     "z": -0.15,
+     "raw": -7.2527
+    },
+    "nelson:letters:sexes:fw:wrap:shift-1": {
+     "z": 0.495,
+     "raw": -6.74
+    },
+    "nelson:letters:sexes:fw:wrap:shift+0": {
+     "z": -0.221,
+     "raw": -6.9329
+    },
+    "nelson:letters:sexes:fw:wrap:shift+1": {
+     "z": -0.148,
+     "raw": -6.9028
+    },
+    "nelson:letters:sexes:fw:nowrap:shift-1": {
+     "z": 0.626,
+     "raw": -6.7167
+    },
+    "nelson:letters:sexes:fw:nowrap:shift+0": {
+     "z": -0.059,
+     "raw": -6.9211
+    },
+    "nelson:letters:sexes:fw:nowrap:shift+1": {
+     "z": 0.118,
+     "raw": -6.8725
+    },
+    "nelson:letters:sexes:bw:wrap:shift-1": {
+     "z": -1.563,
+     "raw": -7.1466
+    },
+    "nelson:letters:sexes:bw:wrap:shift+0": {
+     "z": -0.336,
+     "raw": -6.9179
+    },
+    "nelson:letters:sexes:bw:wrap:shift+1": {
+     "z": -1.54,
+     "raw": -7.0457
+    },
+    "nelson:letters:sexes:bw:nowrap:shift-1": {
+     "z": -1.563,
+     "raw": -7.1466
+    },
+    "nelson:letters:sexes:bw:nowrap:shift+0": {
+     "z": -0.336,
+     "raw": -6.9179
+    },
+    "nelson:letters:sexes:bw:nowrap:shift+1": {
+     "z": -1.54,
+     "raw": -7.0457
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift-1": {
+     "z": 0.193,
+     "raw": -7.0147
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift+0": {
+     "z": 0.357,
+     "raw": -6.7755
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift+1": {
+     "z": 0.146,
+     "raw": -7.0999
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift-1": {
+     "z": 0.219,
+     "raw": -7.0119
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift+0": {
+     "z": 0.082,
+     "raw": -6.8124
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift+1": {
+     "z": 0.366,
+     "raw": -7.0757
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift-1": {
+     "z": -0.036,
+     "raw": -6.9029
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift+0": {
+     "z": 1.023,
+     "raw": -7.0472
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift+1": {
+     "z": 0.62,
+     "raw": -6.9248
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift-1": {
+     "z": -0.036,
+     "raw": -6.9029
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift+0": {
+     "z": 1.023,
+     "raw": -7.0472
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift+1": {
+     "z": 0.62,
+     "raw": -6.9248
+    }
+   }
+  },
+  "B3": {
+   "T": 2.0048,
+   "threshold_T": 4.2378,
+   "crosses": false,
+   "p_familywise": 0.751,
+   "top": [
+    {
+     "variant": "nelson:plain:993:fw:wrap:shift+0",
+     "z": 2.005,
+     "raw": -7.1326,
+     "start0": 992,
+     "decode_head": "mtttcrhpreamotmtosbawtohpbwretmtaocwimwbabdeomotithurhbwmrta"
+    },
+    {
+     "variant": "nelson:plain:993:fw:nowrap:shift+0",
+     "z": 1.968,
+     "raw": -7.1851,
+     "start0": 992,
+     "decode_head": "mtttcrhpreamtmosbatohpbwretmtaocwimwbabdeomotithurhbwmrtatta"
+    },
+    {
+     "variant": "nelson:letters:sexes:bw:nowrap:shift+1",
+     "z": 1.814,
+     "raw": -6.6972,
+     "start0": 4939,
+     "decode_head": "sleahtgnuoaiosssnfitehihnstiltnneesettaireiotnohtaortreasusi"
+    },
+    {
+     "variant": "nelson:letters:sexes:bw:wrap:shift+1",
+     "z": 1.814,
+     "raw": -6.6972,
+     "start0": 4939,
+     "decode_head": "sleahtgnuoaiosssnfitehihnstiltnneesettaireiotnohtaortreasusi"
+    },
+    {
+     "variant": "slide:plain:bw:wrap",
+     "z": 1.772,
+     "raw": 3.7934,
+     "start0": 635,
+     "decode_head": "deocoohisscfhmtimotanttnhoaotaararahoalhwasseoabohodosildslo"
+    }
+   ],
+   "sliding": {
+    "slide:hart:fw:wrap": {
+     "z_std": 0.512,
+     "z_starts": 3.289,
+     "best_start0": 210
+    },
+    "slide:hart:fw:nowrap": {
+     "z_std": 0.5,
+     "z_starts": 3.255,
+     "best_start0": 210
+    },
+    "slide:hart:bw:wrap": {
+     "z_std": 1.119,
+     "z_starts": 3.611,
+     "best_start0": 635
+    },
+    "slide:hart:bw:nowrap": {
+     "z_std": 1.027,
+     "z_starts": 3.667,
+     "best_start0": 635
+    },
+    "slide:beale:fw:nowrap": {
+     "z_std": -0.446,
+     "z_starts": 2.927,
+     "best_start0": 23
+    },
+    "slide:beale:bw:wrap": {
+     "z_std": 0.589,
+     "z_starts": 3.365,
+     "best_start0": 265
+    },
+    "slide:beale:bw:nowrap": {
+     "z_std": 0.237,
+     "z_starts": 3.356,
+     "best_start0": 265
+    },
+    "slide:plain:fw:nowrap": {
+     "z_std": 0.475,
+     "z_starts": 3.253,
+     "best_start0": 210
+    },
+    "slide:plain:bw:wrap": {
+     "z_std": 1.772,
+     "z_starts": 3.793,
+     "best_start0": 635
+    },
+    "slide:plain:bw:nowrap": {
+     "z_std": 1.112,
+     "z_starts": 3.712,
+     "best_start0": 635
+    },
+    "slide:letters:fw:wrap": {
+     "z_std": 0.073,
+     "z_starts": 3.547,
+     "best_start0": 4940
+    },
+    "slide:letters:fw:nowrap": {
+     "z_std": -0.032,
+     "z_starts": 3.521,
+     "best_start0": 4940
+    },
+    "slide:letters:bw:wrap": {
+     "z_std": -0.536,
+     "z_starts": 3.357,
+     "best_start0": 5048
+    },
+    "slide:letters:bw:nowrap": {
+     "z_std": -0.504,
+     "z_starts": 3.322,
+     "best_start0": 5048
+    }
+   },
+   "fixed": {
+    "nelson:hart:994:fw:wrap:shift-1": {
+     "z": 1.414,
+     "raw": -7.2948
+    },
+    "nelson:hart:994:fw:wrap:shift+0": {
+     "z": 1.112,
+     "raw": -7.3608
+    },
+    "nelson:hart:994:fw:wrap:shift+1": {
+     "z": -0.432,
+     "raw": -7.2967
+    },
+    "nelson:hart:994:fw:nowrap:shift-1": {
+     "z": 0.971,
+     "raw": -7.3657
+    },
+    "nelson:hart:994:fw:nowrap:shift+0": {
+     "z": 1.175,
+     "raw": -7.3895
+    },
+    "nelson:hart:994:fw:nowrap:shift+1": {
+     "z": -1.056,
+     "raw": -7.4261
+    },
+    "nelson:hart:994:bw:wrap:shift-1": {
+     "z": -1.158,
+     "raw": -7.4526
+    },
+    "nelson:hart:994:bw:wrap:shift+0": {
+     "z": 0.356,
+     "raw": -7.1744
+    },
+    "nelson:hart:994:bw:wrap:shift+1": {
+     "z": -0.361,
+     "raw": -7.3306
+    },
+    "nelson:hart:994:bw:nowrap:shift-1": {
+     "z": -1.158,
+     "raw": -7.4526
+    },
+    "nelson:hart:994:bw:nowrap:shift+0": {
+     "z": 0.356,
+     "raw": -7.1744
+    },
+    "nelson:hart:994:bw:nowrap:shift+1": {
+     "z": -0.361,
+     "raw": -7.3306
+    },
+    "nelson:hart:822:fw:wrap:shift-1": {
+     "z": 1.588,
+     "raw": -7.1151
+    },
+    "nelson:hart:822:fw:wrap:shift+0": {
+     "z": -0.094,
+     "raw": -7.4102
+    },
+    "nelson:hart:822:fw:wrap:shift+1": {
+     "z": 1.149,
+     "raw": -7.3919
+    },
+    "nelson:hart:822:fw:nowrap:shift-1": {
+     "z": 1.699,
+     "raw": -7.122
+    },
+    "nelson:hart:822:fw:nowrap:shift+0": {
+     "z": 0.286,
+     "raw": -7.3901
+    },
+    "nelson:hart:822:fw:nowrap:shift+1": {
+     "z": 1.082,
+     "raw": -7.4153
+    },
+    "nelson:hart:822:bw:wrap:shift-1": {
+     "z": -2.36,
+     "raw": -7.5166
+    },
+    "nelson:hart:822:bw:wrap:shift+0": {
+     "z": 0.061,
+     "raw": -7.2452
+    },
+    "nelson:hart:822:bw:wrap:shift+1": {
+     "z": 0.179,
+     "raw": -7.2095
+    },
+    "nelson:hart:822:bw:nowrap:shift-1": {
+     "z": -2.204,
+     "raw": -7.4855
+    },
+    "nelson:hart:822:bw:nowrap:shift+0": {
+     "z": -0.465,
+     "raw": -7.3028
+    },
+    "nelson:hart:822:bw:nowrap:shift+1": {
+     "z": 0.154,
+     "raw": -7.214
+    },
+    "nelson:beale:983:fw:wrap:shift-1": {
+     "z": 1.537,
+     "raw": -7.2499
+    },
+    "nelson:beale:983:fw:wrap:shift+0": {
+     "z": 0.723,
+     "raw": -7.3983
+    },
+    "nelson:beale:983:fw:wrap:shift+1": {
+     "z": -1.122,
+     "raw": -7.3938
+    },
+    "nelson:beale:983:fw:nowrap:shift-1": {
+     "z": 0.971,
+     "raw": -7.3657
+    },
+    "nelson:beale:983:fw:nowrap:shift+0": {
+     "z": 1.175,
+     "raw": -7.3895
+    },
+    "nelson:beale:983:fw:nowrap:shift+1": {
+     "z": -1.056,
+     "raw": -7.4261
+    },
+    "nelson:beale:983:bw:wrap:shift-1": {
+     "z": -0.173,
+     "raw": -7.3586
+    },
+    "nelson:beale:983:bw:wrap:shift+0": {
+     "z": 0.411,
+     "raw": -7.2415
+    },
+    "nelson:beale:983:bw:wrap:shift+1": {
+     "z": -1.317,
+     "raw": -7.4475
+    },
+    "nelson:beale:983:bw:nowrap:shift-1": {
+     "z": -0.173,
+     "raw": -7.3586
+    },
+    "nelson:beale:983:bw:nowrap:shift+0": {
+     "z": 0.411,
+     "raw": -7.2415
+    },
+    "nelson:beale:983:bw:nowrap:shift+1": {
+     "z": -1.317,
+     "raw": -7.4475
+    },
+    "nelson:beale:811:fw:wrap:shift-1": {
+     "z": 1.686,
+     "raw": -7.1009
+    },
+    "nelson:beale:811:fw:wrap:shift+0": {
+     "z": -0.27,
+     "raw": -7.4291
+    },
+    "nelson:beale:811:fw:wrap:shift+1": {
+     "z": 1.412,
+     "raw": -7.3421
+    },
+    "nelson:beale:811:fw:nowrap:shift-1": {
+     "z": 1.699,
+     "raw": -7.122
+    },
+    "nelson:beale:811:fw:nowrap:shift+0": {
+     "z": 0.286,
+     "raw": -7.3901
+    },
+    "nelson:beale:811:fw:nowrap:shift+1": {
+     "z": 1.082,
+     "raw": -7.4153
+    },
+    "nelson:beale:811:bw:wrap:shift-1": {
+     "z": 0.913,
+     "raw": -7.2577
+    },
+    "nelson:beale:811:bw:wrap:shift+0": {
+     "z": -1.113,
+     "raw": -7.3244
+    },
+    "nelson:beale:811:bw:wrap:shift+1": {
+     "z": -0.699,
+     "raw": -7.2761
+    },
+    "nelson:beale:811:bw:nowrap:shift-1": {
+     "z": 1.01,
+     "raw": -7.24
+    },
+    "nelson:beale:811:bw:nowrap:shift+0": {
+     "z": -0.682,
+     "raw": -7.3041
+    },
+    "nelson:beale:811:bw:nowrap:shift+1": {
+     "z": -0.146,
+     "raw": -7.2274
+    },
+    "nelson:plain:993:fw:wrap:shift-1": {
+     "z": -0.628,
+     "raw": -7.5239
+    },
+    "nelson:plain:993:fw:wrap:shift+0": {
+     "z": 2.005,
+     "raw": -7.1326
+    },
+    "nelson:plain:993:fw:wrap:shift+1": {
+     "z": -1.144,
+     "raw": -7.5454
+    },
+    "nelson:plain:993:fw:nowrap:shift-1": {
+     "z": -0.81,
+     "raw": -7.5758
+    },
+    "nelson:plain:993:fw:nowrap:shift+0": {
+     "z": 1.968,
+     "raw": -7.1851
+    },
+    "nelson:plain:993:fw:nowrap:shift+1": {
+     "z": -1.139,
+     "raw": -7.5601
+    },
+    "nelson:plain:993:bw:wrap:shift-1": {
+     "z": -0.252,
+     "raw": -7.3374
+    },
+    "nelson:plain:993:bw:wrap:shift+0": {
+     "z": 0.476,
+     "raw": -7.1928
+    },
+    "nelson:plain:993:bw:wrap:shift+1": {
+     "z": 0.184,
+     "raw": -7.2005
+    },
+    "nelson:plain:993:bw:nowrap:shift-1": {
+     "z": -0.252,
+     "raw": -7.3374
+    },
+    "nelson:plain:993:bw:nowrap:shift+0": {
+     "z": 0.476,
+     "raw": -7.1928
+    },
+    "nelson:plain:993:bw:nowrap:shift+1": {
+     "z": 0.184,
+     "raw": -7.2005
+    },
+    "nelson:plain:822:fw:wrap:shift-1": {
+     "z": -0.24,
+     "raw": -7.436
+    },
+    "nelson:plain:822:fw:wrap:shift+0": {
+     "z": -1.069,
+     "raw": -7.4919
+    },
+    "nelson:plain:822:fw:wrap:shift+1": {
+     "z": 1.272,
+     "raw": -7.383
+    },
+    "nelson:plain:822:fw:nowrap:shift-1": {
+     "z": 0.151,
+     "raw": -7.4072
+    },
+    "nelson:plain:822:fw:nowrap:shift+0": {
+     "z": -0.154,
+     "raw": -7.404
+    },
+    "nelson:plain:822:fw:nowrap:shift+1": {
+     "z": 1.099,
+     "raw": -7.39
+    },
+    "nelson:plain:822:bw:wrap:shift-1": {
+     "z": -2.36,
+     "raw": -7.5166
+    },
+    "nelson:plain:822:bw:wrap:shift+0": {
+     "z": 0.061,
+     "raw": -7.2452
+    },
+    "nelson:plain:822:bw:wrap:shift+1": {
+     "z": 0.179,
+     "raw": -7.2095
+    },
+    "nelson:plain:822:bw:nowrap:shift-1": {
+     "z": -2.204,
+     "raw": -7.4855
+    },
+    "nelson:plain:822:bw:nowrap:shift+0": {
+     "z": -0.465,
+     "raw": -7.3028
+    },
+    "nelson:plain:822:bw:nowrap:shift+1": {
+     "z": 0.154,
+     "raw": -7.214
+    },
+    "nelson:letters:sexes:fw:wrap:shift-1": {
+     "z": 0.1,
+     "raw": -6.8883
+    },
+    "nelson:letters:sexes:fw:wrap:shift+0": {
+     "z": 0.749,
+     "raw": -6.7352
+    },
+    "nelson:letters:sexes:fw:wrap:shift+1": {
+     "z": -0.159,
+     "raw": -7.0148
+    },
+    "nelson:letters:sexes:fw:nowrap:shift-1": {
+     "z": 0.1,
+     "raw": -6.8883
+    },
+    "nelson:letters:sexes:fw:nowrap:shift+0": {
+     "z": 0.749,
+     "raw": -6.7352
+    },
+    "nelson:letters:sexes:fw:nowrap:shift+1": {
+     "z": -0.159,
+     "raw": -7.0148
+    },
+    "nelson:letters:sexes:bw:wrap:shift-1": {
+     "z": -2.116,
+     "raw": -7.137
+    },
+    "nelson:letters:sexes:bw:wrap:shift+0": {
+     "z": -0.892,
+     "raw": -7.0889
+    },
+    "nelson:letters:sexes:bw:wrap:shift+1": {
+     "z": 1.814,
+     "raw": -6.6972
+    },
+    "nelson:letters:sexes:bw:nowrap:shift-1": {
+     "z": -2.116,
+     "raw": -7.137
+    },
+    "nelson:letters:sexes:bw:nowrap:shift+0": {
+     "z": -0.892,
+     "raw": -7.0889
+    },
+    "nelson:letters:sexes:bw:nowrap:shift+1": {
+     "z": 1.814,
+     "raw": -6.6972
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift-1": {
+     "z": 0.17,
+     "raw": -6.9791
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift+0": {
+     "z": 0.955,
+     "raw": -6.8912
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift+1": {
+     "z": 0.16,
+     "raw": -6.9405
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift-1": {
+     "z": 0.17,
+     "raw": -6.9791
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift+0": {
+     "z": 0.955,
+     "raw": -6.8912
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift+1": {
+     "z": 0.16,
+     "raw": -6.9405
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift-1": {
+     "z": 0.013,
+     "raw": -6.9522
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift+0": {
+     "z": 0.056,
+     "raw": -6.9468
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift+1": {
+     "z": 1.2,
+     "raw": -6.8183
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift-1": {
+     "z": 0.013,
+     "raw": -6.9522
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift+0": {
+     "z": 0.056,
+     "raw": -6.9468
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift+1": {
+     "z": 1.2,
+     "raw": -6.8183
+    }
+   }
+  },
+  "B1p2_207": {
+   "T": 2.1739,
+   "threshold_T": 3.8063,
+   "crosses": false,
+   "p_familywise": 0.705,
+   "top": [
+    {
+     "variant": "nelson:plain:993:bw:nowrap:shift+1",
+     "z": 2.174,
+     "raw": -7.0189,
+     "start0": 993,
+     "decode_head": "aaportfitthocptptsttiwohstahshtomsotftdwobcctlasphispntofoos"
+    },
+    {
+     "variant": "nelson:plain:993:bw:wrap:shift+1",
+     "z": 2.072,
+     "raw": -7.0261,
+     "start0": 993,
+     "decode_head": "aaportfitthocptptsttiwohstahshtomsotftdwaobcctlasphispntofoo"
+    },
+    {
+     "variant": "nelson:plain:993:fw:wrap:shift-1",
+     "z": 1.891,
+     "raw": -7.3567,
+     "start0": 991,
+     "decode_head": "mtotaeuthbthfppkasbktffttmpctotitttthawofsowaptitottlllofhtt"
+    },
+    {
+     "variant": "nelson:plain:993:fw:nowrap:shift-1",
+     "z": 1.829,
+     "raw": -7.3159,
+     "start0": 991,
+     "decode_head": "totethbhfpsbktffttmpctitthawoowapitottlofhttjpcfsohitrtpeftt"
+    },
+    {
+     "variant": "slide:letters:fw:nowrap",
+     "z": 1.824,
+     "raw": 4.527,
+     "start0": 5882,
+     "decode_head": "enhicieieasoafeeausgofoooatertonoctletenemnteiesotsoatsredco"
+    }
+   ],
+   "sliding": {
+    "slide:hart:fw:wrap": {
+     "z_std": -0.969,
+     "z_starts": 2.737,
+     "best_start0": 283
+    },
+    "slide:hart:fw:nowrap": {
+     "z_std": -0.067,
+     "z_starts": 3.116,
+     "best_start0": 1163
+    },
+    "slide:hart:bw:wrap": {
+     "z_std": 0.124,
+     "z_starts": 3.285,
+     "best_start0": 636
+    },
+    "slide:hart:bw:nowrap": {
+     "z_std": -0.272,
+     "z_starts": 3.446,
+     "best_start0": 582
+    },
+    "slide:beale:fw:nowrap": {
+     "z_std": -0.167,
+     "z_starts": 3.111,
+     "best_start0": 1152
+    },
+    "slide:beale:bw:wrap": {
+     "z_std": 0.368,
+     "z_starts": 3.343,
+     "best_start0": 257
+    },
+    "slide:beale:bw:nowrap": {
+     "z_std": 0.001,
+     "z_starts": 3.53,
+     "best_start0": 238
+    },
+    "slide:plain:fw:nowrap": {
+     "z_std": -0.305,
+     "z_starts": 3.058,
+     "best_start0": 1161
+    },
+    "slide:plain:bw:wrap": {
+     "z_std": -0.774,
+     "z_starts": 2.909,
+     "best_start0": 636
+    },
+    "slide:plain:bw:nowrap": {
+     "z_std": -0.357,
+     "z_starts": 3.38,
+     "best_start0": 582
+    },
+    "slide:letters:fw:wrap": {
+     "z_std": 0.144,
+     "z_starts": 3.719,
+     "best_start0": 5882
+    },
+    "slide:letters:fw:nowrap": {
+     "z_std": 1.824,
+     "z_starts": 4.527,
+     "best_start0": 5882
+    },
+    "slide:letters:bw:wrap": {
+     "z_std": -0.594,
+     "z_starts": 3.387,
+     "best_start0": 6356
+    },
+    "slide:letters:bw:nowrap": {
+     "z_std": 0.416,
+     "z_starts": 4.02,
+     "best_start0": 548
+    }
+   },
+   "fixed": {
+    "nelson:hart:994:fw:wrap:shift-1": {
+     "z": 0.946,
+     "raw": -7.2499
+    },
+    "nelson:hart:994:fw:wrap:shift+0": {
+     "z": -0.7,
+     "raw": -7.5454
+    },
+    "nelson:hart:994:fw:wrap:shift+1": {
+     "z": -0.719,
+     "raw": -7.2407
+    },
+    "nelson:hart:994:fw:nowrap:shift-1": {
+     "z": 1.717,
+     "raw": -7.1723
+    },
+    "nelson:hart:994:fw:nowrap:shift+0": {
+     "z": -0.318,
+     "raw": -7.463
+    },
+    "nelson:hart:994:fw:nowrap:shift+1": {
+     "z": 0.227,
+     "raw": -7.1671
+    },
+    "nelson:hart:994:bw:wrap:shift-1": {
+     "z": -1.418,
+     "raw": -7.422
+    },
+    "nelson:hart:994:bw:wrap:shift+0": {
+     "z": 0.245,
+     "raw": -7.2579
+    },
+    "nelson:hart:994:bw:wrap:shift+1": {
+     "z": -0.893,
+     "raw": -7.3757
+    },
+    "nelson:hart:994:bw:nowrap:shift-1": {
+     "z": -1.572,
+     "raw": -7.4368
+    },
+    "nelson:hart:994:bw:nowrap:shift+0": {
+     "z": 0.283,
+     "raw": -7.2876
+    },
+    "nelson:hart:994:bw:nowrap:shift+1": {
+     "z": -0.913,
+     "raw": -7.4191
+    },
+    "nelson:hart:822:fw:wrap:shift-1": {
+     "z": 1.077,
+     "raw": -7.123
+    },
+    "nelson:hart:822:fw:wrap:shift+0": {
+     "z": 0.074,
+     "raw": -7.2546
+    },
+    "nelson:hart:822:fw:wrap:shift+1": {
+     "z": 0.774,
+     "raw": -7.1101
+    },
+    "nelson:hart:822:fw:nowrap:shift-1": {
+     "z": -0.036,
+     "raw": -7.3258
+    },
+    "nelson:hart:822:fw:nowrap:shift+0": {
+     "z": -0.337,
+     "raw": -7.4626
+    },
+    "nelson:hart:822:fw:nowrap:shift+1": {
+     "z": 1.629,
+     "raw": -6.9992
+    },
+    "nelson:hart:822:bw:wrap:shift-1": {
+     "z": -0.697,
+     "raw": -7.4646
+    },
+    "nelson:hart:822:bw:wrap:shift+0": {
+     "z": 0.311,
+     "raw": -7.1323
+    },
+    "nelson:hart:822:bw:wrap:shift+1": {
+     "z": -0.581,
+     "raw": -7.3234
+    },
+    "nelson:hart:822:bw:nowrap:shift-1": {
+     "z": -0.815,
+     "raw": -7.4973
+    },
+    "nelson:hart:822:bw:nowrap:shift+0": {
+     "z": 0.299,
+     "raw": -7.1042
+    },
+    "nelson:hart:822:bw:nowrap:shift+1": {
+     "z": -0.151,
+     "raw": -7.2591
+    },
+    "nelson:beale:983:fw:wrap:shift-1": {
+     "z": 1.224,
+     "raw": -7.2088
+    },
+    "nelson:beale:983:fw:wrap:shift+0": {
+     "z": -0.927,
+     "raw": -7.5222
+    },
+    "nelson:beale:983:fw:wrap:shift+1": {
+     "z": -0.558,
+     "raw": -7.2906
+    },
+    "nelson:beale:983:fw:nowrap:shift-1": {
+     "z": 1.717,
+     "raw": -7.1723
+    },
+    "nelson:beale:983:fw:nowrap:shift+0": {
+     "z": -0.318,
+     "raw": -7.463
+    },
+    "nelson:beale:983:fw:nowrap:shift+1": {
+     "z": 0.227,
+     "raw": -7.1671
+    },
+    "nelson:beale:983:bw:wrap:shift-1": {
+     "z": 0.269,
+     "raw": -7.2614
+    },
+    "nelson:beale:983:bw:wrap:shift+0": {
+     "z": 1.181,
+     "raw": -7.1523
+    },
+    "nelson:beale:983:bw:wrap:shift+1": {
+     "z": -0.658,
+     "raw": -7.3194
+    },
+    "nelson:beale:983:bw:nowrap:shift-1": {
+     "z": 0.598,
+     "raw": -7.2281
+    },
+    "nelson:beale:983:bw:nowrap:shift+0": {
+     "z": 1.069,
+     "raw": -7.2127
+    },
+    "nelson:beale:983:bw:nowrap:shift+1": {
+     "z": -0.454,
+     "raw": -7.269
+    },
+    "nelson:beale:811:fw:wrap:shift-1": {
+     "z": 0.078,
+     "raw": -7.2618
+    },
+    "nelson:beale:811:fw:wrap:shift+0": {
+     "z": -0.422,
+     "raw": -7.3934
+    },
+    "nelson:beale:811:fw:wrap:shift+1": {
+     "z": 1.508,
+     "raw": -6.9536
+    },
+    "nelson:beale:811:fw:nowrap:shift-1": {
+     "z": -0.036,
+     "raw": -7.3258
+    },
+    "nelson:beale:811:fw:nowrap:shift+0": {
+     "z": -0.337,
+     "raw": -7.4626
+    },
+    "nelson:beale:811:fw:nowrap:shift+1": {
+     "z": 1.629,
+     "raw": -6.9992
+    },
+    "nelson:beale:811:bw:wrap:shift-1": {
+     "z": -0.44,
+     "raw": -7.4334
+    },
+    "nelson:beale:811:bw:wrap:shift+0": {
+     "z": 0.997,
+     "raw": -7.0787
+    },
+    "nelson:beale:811:bw:wrap:shift+1": {
+     "z": -0.578,
+     "raw": -7.3771
+    },
+    "nelson:beale:811:bw:nowrap:shift-1": {
+     "z": -1.14,
+     "raw": -7.5399
+    },
+    "nelson:beale:811:bw:nowrap:shift+0": {
+     "z": 1.667,
+     "raw": -6.908
+    },
+    "nelson:beale:811:bw:nowrap:shift+1": {
+     "z": -0.771,
+     "raw": -7.4421
+    },
+    "nelson:plain:993:fw:wrap:shift-1": {
+     "z": 1.891,
+     "raw": -7.3567
+    },
+    "nelson:plain:993:fw:wrap:shift+0": {
+     "z": -1.349,
+     "raw": -7.3102
+    },
+    "nelson:plain:993:fw:wrap:shift+1": {
+     "z": 0.007,
+     "raw": -7.2614
+    },
+    "nelson:plain:993:fw:nowrap:shift-1": {
+     "z": 1.829,
+     "raw": -7.3159
+    },
+    "nelson:plain:993:fw:nowrap:shift+0": {
+     "z": -1.592,
+     "raw": -7.4211
+    },
+    "nelson:plain:993:fw:nowrap:shift+1": {
+     "z": 0.691,
+     "raw": -7.2556
+    },
+    "nelson:plain:993:bw:wrap:shift-1": {
+     "z": 0.622,
+     "raw": -7.2206
+    },
+    "nelson:plain:993:bw:wrap:shift+0": {
+     "z": -0.488,
+     "raw": -7.233
+    },
+    "nelson:plain:993:bw:wrap:shift+1": {
+     "z": 2.072,
+     "raw": -7.0261
+    },
+    "nelson:plain:993:bw:nowrap:shift-1": {
+     "z": 1.061,
+     "raw": -7.1322
+    },
+    "nelson:plain:993:bw:nowrap:shift+0": {
+     "z": -0.716,
+     "raw": -7.2732
+    },
+    "nelson:plain:993:bw:nowrap:shift+1": {
+     "z": 2.174,
+     "raw": -7.0189
+    },
+    "nelson:plain:822:fw:wrap:shift-1": {
+     "z": -1.86,
+     "raw": -7.6255
+    },
+    "nelson:plain:822:fw:wrap:shift+0": {
+     "z": -0.659,
+     "raw": -7.3068
+    },
+    "nelson:plain:822:fw:wrap:shift+1": {
+     "z": 1.184,
+     "raw": -7.2231
+    },
+    "nelson:plain:822:fw:nowrap:shift-1": {
+     "z": -1.011,
+     "raw": -7.5815
+    },
+    "nelson:plain:822:fw:nowrap:shift+0": {
+     "z": -0.847,
+     "raw": -7.3689
+    },
+    "nelson:plain:822:fw:nowrap:shift+1": {
+     "z": 1.699,
+     "raw": -7.297
+    },
+    "nelson:plain:822:bw:wrap:shift-1": {
+     "z": -1.135,
+     "raw": -7.4723
+    },
+    "nelson:plain:822:bw:wrap:shift+0": {
+     "z": 0.352,
+     "raw": -7.0909
+    },
+    "nelson:plain:822:bw:wrap:shift+1": {
+     "z": -0.427,
+     "raw": -7.3436
+    },
+    "nelson:plain:822:bw:nowrap:shift-1": {
+     "z": -0.815,
+     "raw": -7.4973
+    },
+    "nelson:plain:822:bw:nowrap:shift+0": {
+     "z": 0.299,
+     "raw": -7.1042
+    },
+    "nelson:plain:822:bw:nowrap:shift+1": {
+     "z": -0.151,
+     "raw": -7.2591
+    },
+    "nelson:letters:sexes:fw:wrap:shift-1": {
+     "z": 0.54,
+     "raw": -6.7443
+    },
+    "nelson:letters:sexes:fw:wrap:shift+0": {
+     "z": -0.115,
+     "raw": -6.9251
+    },
+    "nelson:letters:sexes:fw:wrap:shift+1": {
+     "z": -0.21,
+     "raw": -6.9044
+    },
+    "nelson:letters:sexes:fw:nowrap:shift-1": {
+     "z": 0.679,
+     "raw": -6.7209
+    },
+    "nelson:letters:sexes:fw:nowrap:shift+0": {
+     "z": 0.071,
+     "raw": -6.9132
+    },
+    "nelson:letters:sexes:fw:nowrap:shift+1": {
+     "z": 0.061,
+     "raw": -6.874
+    },
+    "nelson:letters:sexes:bw:wrap:shift-1": {
+     "z": -1.374,
+     "raw": -7.1394
+    },
+    "nelson:letters:sexes:bw:wrap:shift+0": {
+     "z": -0.3,
+     "raw": -6.91
+    },
+    "nelson:letters:sexes:bw:wrap:shift+1": {
+     "z": -1.647,
+     "raw": -7.0482
+    },
+    "nelson:letters:sexes:bw:nowrap:shift-1": {
+     "z": -1.374,
+     "raw": -7.1394
+    },
+    "nelson:letters:sexes:bw:nowrap:shift+0": {
+     "z": -0.3,
+     "raw": -6.91
+    },
+    "nelson:letters:sexes:bw:nowrap:shift+1": {
+     "z": -1.647,
+     "raw": -7.0482
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift-1": {
+     "z": 0.149,
+     "raw": -7.0171
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift+0": {
+     "z": 0.472,
+     "raw": -6.7671
+    },
+    "nelson:letters:fundamentally:fw:wrap:shift+1": {
+     "z": 0.078,
+     "raw": -7.1058
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift-1": {
+     "z": 0.211,
+     "raw": -7.0142
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift+0": {
+     "z": 0.221,
+     "raw": -6.8041
+    },
+    "nelson:letters:fundamentally:fw:nowrap:shift+1": {
+     "z": 0.284,
+     "raw": -7.0816
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift-1": {
+     "z": 0.047,
+     "raw": -6.8949
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift+0": {
+     "z": 0.932,
+     "raw": -7.0555
+    },
+    "nelson:letters:fundamentally:bw:wrap:shift+1": {
+     "z": 0.816,
+     "raw": -6.917
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift-1": {
+     "z": 0.047,
+     "raw": -6.8949
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift+0": {
+     "z": 0.932,
+     "raw": -7.0555
+    },
+    "nelson:letters:fundamentally:bw:nowrap:shift+1": {
+     "z": 0.816,
+     "raw": -6.917
+    }
+   }
+  }
+ },
+ "protocol": {
+  "B1": {
+   "T": 2.6578,
+   "threshold_T_family": 3.8377,
+   "crosses": false,
+   "p_familywise": 0.4335,
+   "n_above_q99": 3,
+   "samples": [
+    {
+     "name": "N1 Jefferson First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.187,
+     "top3": [
+      [
+       "t",
+       0.187
+      ],
+      [
+       "a",
+       0.13
+      ],
+      [
+       "o",
+       0.108
+      ]
+     ],
+     "vowel_share": 0.344,
+     "q_drop": -7.1421,
+     "q_gap": -7.1745,
+     "above_q99": false,
+     "decode_head": "paf.ntop.maitawfs..cwawotris.tito.wg...a...two.ttw.t..ow.ttm"
+    },
+    {
+     "name": "N1 Jefferson First Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.192,
+     "top3": [
+      [
+       "t",
+       0.192
+      ],
+      [
+       "a",
+       0.141
+      ],
+      [
+       "o",
+       0.119
+      ]
+     ],
+     "vowel_share": 0.331,
+     "q_drop": -7.2952,
+     "q_gap": -7.5796,
+     "above_q99": false,
+     "decode_head": "taf.fwot.lpmooagt..gmogbdwmw.tcat.mb...t...rat.pao.j..ot.dbo"
+    },
+    {
+     "name": "N1 Jefferson Second Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.146,
+     "top3": [
+      [
+       "o",
+       0.157
+      ],
+      [
+       "t",
+       0.146
+      ],
+      [
+       "a",
+       0.117
+      ]
+     ],
+     "vowel_share": 0.39,
+     "q_drop": -7.2765,
+     "q_gap": -7.1414,
+     "above_q99": false,
+     "decode_head": "hwl.poof.yboiatet..ooagiotoo.tjao.oi...j...ooi.iot.a..ou.owa"
+    },
+    {
+     "name": "N1 Jefferson Third Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.206,
+     "top3": [
+      [
+       "t",
+       0.206
+      ],
+      [
+       "a",
+       0.146
+      ],
+      [
+       "o",
+       0.111
+      ]
+     ],
+     "vowel_share": 0.314,
+     "q_drop": -7.2543,
+     "q_gap": -7.1792,
+     "above_q99": false,
+     "decode_head": "swy.tiwo.tnabooao..tbpttfaap.eayf.ba...c...awo.tws.a..wm.ftt"
+    },
+    {
+     "name": "N1 Jefferson Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.225,
+     "top3": [
+      [
+       "t",
+       0.225
+      ],
+      [
+       "o",
+       0.103
+      ],
+      [
+       "w",
+       0.087
+      ]
+     ],
+     "vowel_share": 0.276,
+     "q_drop": -7.5836,
+     "q_gap": -7.7615,
+     "above_q99": false,
+     "decode_head": "tob.ttpo.lhfbthit..nsttiaufc.ttpt.ss...p...sto.aiw.f..pt.abw"
+    },
+    {
+     "name": "N1 Jefferson Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.184,
+     "top3": [
+      [
+       "t",
+       0.184
+      ],
+      [
+       "o",
+       0.136
+      ],
+      [
+       "a",
+       0.092
+      ]
+     ],
+     "vowel_share": 0.331,
+     "q_drop": -7.724,
+     "q_gap": -7.7113,
+     "above_q99": false,
+     "decode_head": "tmm.tbma.ieteaeoo..tasdatrtm.cctt.aw...w...ois.htw.f..ma.tbc"
+    },
+    {
+     "name": "N1 Jefferson Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.209,
+     "top3": [
+      [
+       "t",
+       0.209
+      ],
+      [
+       "o",
+       0.157
+      ],
+      [
+       "a",
+       0.119
+      ]
+     ],
+     "vowel_share": 0.407,
+     "q_drop": -7.067,
+     "q_gap": -6.9893,
+     "above_q99": false,
+     "decode_head": "oio.ttco.mitcotoo..atreetttt.eemv.tb...a...fgc.iti.f..ce.tsa"
+    },
+    {
+     "name": "N1 Jefferson Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.141,
+     "top3": [
+      [
+       "t",
+       0.141
+      ],
+      [
+       "o",
+       0.1
+      ],
+      [
+       "a",
+       0.092
+      ]
+     ],
+     "vowel_share": 0.279,
+     "q_drop": -7.5355,
+     "q_gap": -7.3862,
+     "above_q99": false,
+     "decode_head": "fsi.ioid.mbpnmcgw..onatfnipo.syhw.nn...c...dob.afa.t..ic.nbt"
+    },
+    {
+     "name": "N1 Jefferson Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.171,
+     "top3": [
+      [
+       "t",
+       0.171
+      ],
+      [
+       "a",
+       0.127
+      ],
+      [
+       "o",
+       0.111
+      ]
+     ],
+     "vowel_share": 0.317,
+     "q_drop": -7.2385,
+     "q_gap": -7.2578,
+     "above_q99": false,
+     "decode_head": "dow.tahy.cwqatahp..asposgoqp.odwi.so...a...ata.tca.s..ha.gpc"
+    },
+    {
+     "name": "N1 Jefferson Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.136,
+     "top3": [
+      [
+       "t",
+       0.136
+      ],
+      [
+       "o",
+       0.125
+      ],
+      [
+       "e",
+       0.079
+      ]
+     ],
+     "vowel_share": 0.36,
+     "q_drop": -7.2213,
+     "q_gap": -6.99,
+     "above_q99": false,
+     "decode_head": "oic.asit.oieteats..cbiwpopel.ofht.ba...o...gcp.mao.l..it.oth"
+    },
+    {
+     "name": "N1 Madison First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.233,
+     "top3": [
+      [
+       "t",
+       0.233
+      ],
+      [
+       "a",
+       0.157
+      ],
+      [
+       "o",
+       0.098
+      ]
+     ],
+     "vowel_share": 0.35,
+     "q_drop": -7.4123,
+     "q_gap": -7.3942,
+     "above_q99": false,
+     "decode_head": "nad.ahiw.ttawotba..owtbdowas.mtds.wa...r...tmf.pta.g..iw.oin"
+    },
+    {
+     "name": "N1 Madison First Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.182,
+     "top3": [
+      [
+       "t",
+       0.182
+      ],
+      [
+       "a",
+       0.122
+      ],
+      [
+       "o",
+       0.087
+      ]
+     ],
+     "vowel_share": 0.341,
+     "q_drop": -7.0067,
+     "q_gap": -6.6971,
+     "above_q99": true,
+     "decode_head": "aii.ttst.tmadwtbc..adbasenar.iapm.de...c...bba.wtt.o..se.eto"
+    },
+    {
+     "name": "N1 Madison Second Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.152,
+     "top3": [
+      [
+       "a",
+       0.168
+      ],
+      [
+       "t",
+       0.152
+      ],
+      [
+       "o",
+       0.125
+      ]
+     ],
+     "vowel_share": 0.423,
+     "q_drop": -7.4152,
+     "q_gap": -7.5526,
+     "above_q99": false,
+     "decode_head": "ola.lnsi.tvhfottf..taicaatha.fdwa.aa...a...ofa.toa.t..st.atc"
+    },
+    {
+     "name": "N1 Madison Third Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.217,
+     "top3": [
+      [
+       "t",
+       0.217
+      ],
+      [
+       "o",
+       0.087
+      ],
+      [
+       "a",
+       0.079
+      ]
+     ],
+     "vowel_share": 0.238,
+     "q_drop": -7.5727,
+     "q_gap": -7.583,
+     "above_q99": false,
+     "decode_head": "bhy.oohw.dfuurbdh..hrtfctrut.sbyo.rt...n...aco.its.g..ho.tbi"
+    },
+    {
+     "name": "N1 Madison Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.141,
+     "top3": [
+      [
+       "t",
+       0.141
+      ],
+      [
+       "i",
+       0.13
+      ],
+      [
+       "a",
+       0.103
+      ]
+     ],
+     "vowel_share": 0.333,
+     "q_drop": -7.5334,
+     "q_gap": -7.8213,
+     "above_q99": false,
+     "decode_head": "iww.aoib.isgappoa..ttiowbsgv.ftpp.ta...s...ipb.owt.a..is.bbf"
+    },
+    {
+     "name": "N1 Madison Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.173,
+     "top3": [
+      [
+       "t",
+       0.173
+      ],
+      [
+       "a",
+       0.146
+      ],
+      [
+       "w",
+       0.081
+      ]
+     ],
+     "vowel_share": 0.32,
+     "q_drop": -7.4138,
+     "q_gap": -7.2503,
+     "above_q99": false,
+     "decode_head": "dto.tboo.cfswchtt..araiapast.osad.rd...w...wnr.nfu.t..ot.pdt"
+    },
+    {
+     "name": "N1 Madison Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.209,
+     "top3": [
+      [
+       "t",
+       0.209
+      ],
+      [
+       "a",
+       0.079
+      ],
+      [
+       "w",
+       0.079
+      ]
+     ],
+     "vowel_share": 0.26,
+     "q_drop": -7.4255,
+     "q_gap": -7.299,
+     "above_q99": false,
+     "decode_head": "fmt.wfhf.ttobisnt..sdtwtnioc.ciyt.dt...w...tit.dmu.i..ht.ndc"
+    },
+    {
+     "name": "N1 Madison Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.217,
+     "top3": [
+      [
+       "t",
+       0.217
+      ],
+      [
+       "i",
+       0.114
+      ],
+      [
+       "o",
+       0.103
+      ]
+     ],
+     "vowel_share": 0.301,
+     "q_drop": -7.4784,
+     "q_gap": -7.3681,
+     "above_q99": false,
+     "decode_head": "ott.imst.htitiorr..pmstttiio.fyeb.mf...a...ohv.oat.a..sa.thw"
+    },
+    {
+     "name": "N1 Madison Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.228,
+     "top3": [
+      [
+       "t",
+       0.228
+      ],
+      [
+       "a",
+       0.165
+      ],
+      [
+       "o",
+       0.119
+      ]
+     ],
+     "vowel_share": 0.35,
+     "q_drop": -7.0713,
+     "q_gap": -6.951,
+     "above_q99": false,
+     "decode_head": "caa.coab.mwtdthbt..ttctshoto.myth.th...b...tpt.tat.c..ab.hhs"
+    },
+    {
+     "name": "N1 Madison Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.146,
+     "top3": [
+      [
+       "t",
+       0.146
+      ],
+      [
+       "a",
+       0.114
+      ],
+      [
+       "i",
+       0.092
+      ]
+     ],
+     "vowel_share": 0.322,
+     "q_drop": -7.3274,
+     "q_gap": -6.8168,
+     "above_q99": true,
+     "decode_head": "fcd.fcco.attathat..whstboetw.cfti.he...s...ioi.tgd.m..cw.oie"
+    },
+    {
+     "name": "N1 Monroe First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.133,
+     "top3": [
+      [
+       "t",
+       0.133
+      ],
+      [
+       "a",
+       0.122
+      ],
+      [
+       "i",
+       0.106
+      ]
+     ],
+     "vowel_share": 0.336,
+     "q_drop": -7.511,
+     "q_gap": -7.4043,
+     "above_q99": false,
+     "decode_head": "ctt.oada.mtagpanj..taccijiat.isbn.ai...c...meh.wig.n..dw.jew"
+    },
+    {
+     "name": "N1 Monroe First Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.089,
+     "top3": [
+      [
+       "a",
+       0.168
+      ],
+      [
+       "t",
+       0.089
+      ],
+      [
+       "o",
+       0.089
+      ]
+     ],
+     "vowel_share": 0.355,
+     "q_drop": -7.6873,
+     "q_gap": -7.6909,
+     "above_q99": false,
+     "decode_head": "wba.wtmw.cwfsaias..fcwfuoafs.hopv.ct...p...fes.sag.i..mt.ott"
+    },
+    {
+     "name": "N1 Monroe Second Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "o",
+       0.089
+      ],
+      [
+       "a",
+       0.084
+      ]
+     ],
+     "vowel_share": 0.276,
+     "q_drop": -7.7498,
+     "q_gap": -7.8415,
+     "above_q99": false,
+     "decode_head": "btf.tpon.pccsliwa..srftdbdco.cwcw.rt...a...mha.mca.i..oi.bnt"
+    },
+    {
+     "name": "N1 Monroe Third Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.157,
+     "top3": [
+      [
+       "t",
+       0.157
+      ],
+      [
+       "s",
+       0.108
+      ],
+      [
+       "a",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.276,
+     "q_drop": -7.5136,
+     "q_gap": -7.5003,
+     "above_q99": false,
+     "decode_head": "waw.adao.hhufyihm..iodtsstut.sobw.ot...h...tws.ctr.w..ap.slm"
+    },
+    {
+     "name": "N1 Monroe Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.141,
+     "top3": [
+      [
+       "t",
+       0.141
+      ],
+      [
+       "a",
+       0.127
+      ],
+      [
+       "i",
+       0.117
+      ]
+     ],
+     "vowel_share": 0.371,
+     "q_drop": -7.5864,
+     "q_gap": -7.8527,
+     "above_q99": false,
+     "decode_head": "gtr.ooas.rwttpwiv..otbctrttc.oytt.tt...k...eta.wsl.f..al.rll"
+    },
+    {
+     "name": "N1 Monroe Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.184,
+     "top3": [
+      [
+       "t",
+       0.184
+      ],
+      [
+       "a",
+       0.1
+      ],
+      [
+       "c",
+       0.089
+      ]
+     ],
+     "vowel_share": 0.279,
+     "q_drop": -7.58,
+     "q_gap": -7.8235,
+     "above_q99": false,
+     "decode_head": "gsw.iitt.arwwpeag..vaitcpaww.gdna.ao...h...iti.rwt.a..tw.pio"
+    },
+    {
+     "name": "N1 Monroe Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.136,
+     "top3": [
+      [
+       "t",
+       0.136
+      ],
+      [
+       "a",
+       0.125
+      ],
+      [
+       "o",
+       0.087
+      ]
+     ],
+     "vowel_share": 0.341,
+     "q_drop": -7.5866,
+     "q_gap": -7.8766,
+     "above_q99": false,
+     "decode_head": "uwo.etbe.wcpobtti..mcvfwocpi.ljop.cb...w...osy.wam.t..bt.otc"
+    },
+    {
+     "name": "N1 Monroe Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "o",
+       0.149
+      ],
+      [
+       "i",
+       0.133
+      ]
+     ],
+     "vowel_share": 0.415,
+     "q_drop": -7.206,
+     "q_gap": -6.9969,
+     "above_q99": false,
+     "decode_head": "wad.cttp.hutiocso..ttrwttatv.moud.ti...s...pts.soa.i..tt.tgo"
+    },
+    {
+     "name": "N1 Monroe Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.16,
+     "top3": [
+      [
+       "t",
+       0.16
+      ],
+      [
+       "i",
+       0.125
+      ],
+      [
+       "w",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.366,
+     "q_drop": -7.4941,
+     "q_gap": -7.5363,
+     "above_q99": false,
+     "decode_head": "ttv.wssr.tuioevtt..iowirmwia.dssi.oa...a...fot.mit.t..si.mit"
+    },
+    {
+     "name": "N1 Monroe Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.182,
+     "top3": [
+      [
+       "t",
+       0.182
+      ],
+      [
+       "o",
+       0.117
+      ],
+      [
+       "a",
+       0.098
+      ]
+     ],
+     "vowel_share": 0.314,
+     "q_drop": -7.592,
+     "q_gap": -7.6312,
+     "above_q99": false,
+     "decode_head": "gta.dioh.tntcdbpb..fnvttwatg.pawa.na...t...fuc.tot.p..od.war"
+    },
+    {
+     "name": "N4 British Spy Letter I",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.152,
+     "top3": [
+      [
+       "a",
+       0.152
+      ],
+      [
+       "t",
+       0.152
+      ],
+      [
+       "m",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.317,
+     "q_drop": -7.2322,
+     "q_gap": -7.433,
+     "above_q99": false,
+     "decode_head": "omi.ptbe.mtatosst..rwtamcnat.auma.ws...v...att.sno.c..bt.cvs"
+    },
+    {
+     "name": "N4 British Spy Letter II",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.19,
+     "top3": [
+      [
+       "t",
+       0.19
+      ],
+      [
+       "o",
+       0.119
+      ],
+      [
+       "i",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.347,
+     "q_drop": -7.5079,
+     "q_gap": -7.6678,
+     "above_q99": false,
+     "decode_head": "tci.tbip.uhoaaiew..octotccom.btdo.ci...a...wfb.eoh.t..io.cwr"
+    },
+    {
+     "name": "N4 British Spy Letter III",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.171,
+     "top3": [
+      [
+       "t",
+       0.171
+      ],
+      [
+       "o",
+       0.095
+      ],
+      [
+       "s",
+       0.092
+      ]
+     ],
+     "vowel_share": 0.301,
+     "q_drop": -7.3465,
+     "q_gap": -7.3853,
+     "above_q99": false,
+     "decode_head": "tot.bveo.tflostgt..soatrdgli.fhis.oh...c...mfe.hrt.o..eo.dwv"
+    },
+    {
+     "name": "N4 British Spy Letter V",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.179,
+     "top3": [
+      [
+       "t",
+       0.179
+      ],
+      [
+       "o",
+       0.098
+      ],
+      [
+       "w",
+       0.079
+      ]
+     ],
+     "vowel_share": 0.282,
+     "q_drop": -7.4333,
+     "q_gap": -7.6225,
+     "above_q99": false,
+     "decode_head": "tat.blss.ytgyvwdi..sfaafregh.romt.ft...i...ite.aph.t..sh.rwn"
+    },
+    {
+     "name": "N4 British Spy Letter VII",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.152,
+     "top3": [
+      [
+       "t",
+       0.152
+      ],
+      [
+       "a",
+       0.117
+      ],
+      [
+       "o",
+       0.087
+      ]
+     ],
+     "vowel_share": 0.309,
+     "q_drop": -7.5805,
+     "q_gap": -7.3297,
+     "above_q99": false,
+     "decode_head": "ova.otte.yriwaoow..wltottpih.albt.li...t...bth.mgo.b..tn.tbt"
+    },
+    {
+     "name": "N4 British Spy Letter X",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.154,
+     "top3": [
+      [
+       "t",
+       0.154
+      ],
+      [
+       "i",
+       0.114
+      ],
+      [
+       "a",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.287,
+     "q_drop": -7.1535,
+     "q_gap": -7.2695,
+     "above_q99": false,
+     "decode_head": "bsf.twio.fbobimic..abttrsnot.tlea.bh...d...vhs.wtw.t..ii.slt"
+    },
+    {
+     "name": "N4 British Spy Letter IX",
+     "L": 2560,
+     "share_defined": 0.998,
+     "n_letters": 519,
+     "t_share": 0.202,
+     "top3": [
+      [
+       "t",
+       0.202
+      ],
+      [
+       "o",
+       0.106
+      ],
+      [
+       "a",
+       0.092
+      ]
+     ],
+     "vowel_share": 0.339,
+     "q_drop": -7.2359,
+     "q_gap": -7.2234,
+     "above_q99": false,
+     "decode_head": "uftstttwetvgttdgbipneteratgmchfdrdeianotvodfoeowpottmttdwate"
+    },
+    {
+     "name": "N5 Patrick Henry Preface, words 1-300",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.184,
+     "top3": [
+      [
+       "t",
+       0.184
+      ],
+      [
+       "o",
+       0.117
+      ],
+      [
+       "a",
+       0.092
+      ]
+     ],
+     "vowel_share": 0.306,
+     "q_drop": -7.3421,
+     "q_gap": -7.2856,
+     "above_q99": false,
+     "decode_head": "bit.nscr.whtifoho..tomgborto.wtht.oa...c...eai.gat.t..co.own"
+    },
+    {
+     "name": "N5 Patrick Henry Preface, words 301-600",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.206,
+     "top3": [
+      [
+       "t",
+       0.206
+      ],
+      [
+       "a",
+       0.182
+      ],
+      [
+       "o",
+       0.098
+      ]
+     ],
+     "vowel_share": 0.344,
+     "q_drop": -7.2396,
+     "q_gap": -7.0923,
+     "above_q99": false,
+     "decode_head": "vtm.ahho.ooprtaht..cawitispa.prab.ab...w...ttt.tiw.o..hi.irm"
+    },
+    {
+     "name": "N8 Lady of the Lake, Canto First (The Chase)",
+     "L": 200,
+     "share_defined": 0.59,
+     "n_letters": 307,
+     "t_share": 0.153,
+     "top3": [
+      [
+       "t",
+       0.153
+      ],
+      [
+       "s",
+       0.104
+      ],
+      [
+       "a",
+       0.098
+      ]
+     ],
+     "vowel_share": 0.225,
+     "q_drop": -7.8558,
+     "q_gap": -7.9656,
+     "above_q99": false,
+     "decode_head": "wss.odta.rwadfsat..smwevo.ah.hsto.mi.......m....t.....tp.ohs"
+    },
+    {
+     "name": "N8 Lady of the Lake, Canto Second (The Island)",
+     "L": 200,
+     "share_defined": 0.59,
+     "n_letters": 307,
+     "t_share": 0.169,
+     "top3": [
+      [
+       "t",
+       0.169
+      ],
+      [
+       "s",
+       0.085
+      ],
+      [
+       "m",
+       0.078
+      ]
+     ],
+     "vowel_share": 0.169,
+     "q_drop": -7.8814,
+     "q_gap": -7.5705,
+     "above_q99": false,
+     "decode_head": "nab.tfmf.imwilgiy..lttwsf.ws.wbtt.tr.......m....p.....mf.fsa"
+    },
+    {
+     "name": "N9 Ivanhoe, Chapter I (from the motto)",
+     "L": 200,
+     "share_defined": 0.59,
+     "n_letters": 307,
+     "t_share": 0.169,
+     "top3": [
+      [
+       "t",
+       0.169
+      ],
+      [
+       "o",
+       0.101
+      ],
+      [
+       "w",
+       0.091
+      ]
+     ],
+     "vowel_share": 0.251,
+     "q_drop": -7.7102,
+     "q_gap": -8.0923,
+     "above_q99": false,
+     "decode_head": "doi.oesa.trlwcdht..ebbcbi.lw.dhtt.bo.......o....i.....sd.imr"
+    },
+    {
+     "name": "N2 Jefferson report, Nelson's 289 initials (Attachment IV)",
+     "L": 289,
+     "share_defined": 0.706,
+     "n_letters": 365,
+     "t_share": 0.255,
+     "top3": [
+      [
+       "t",
+       0.255
+      ],
+      [
+       "o",
+       0.189
+      ],
+      [
+       "a",
+       0.099
+      ]
+     ],
+     "vowel_share": 0.334,
+     "q_drop": -7.2649,
+     "q_gap": -7.1655,
+     "above_q99": false,
+     "decode_head": "vbl.daua.ftotaoao..ttttlobot.grtt.tf...a...loo.tat.d..uw.oav"
+    },
+    {
+     "name": "N2 Jefferson report, first 289 words (Cabell 1856)",
+     "L": 289,
+     "share_defined": 0.706,
+     "n_letters": 367,
+     "t_share": 0.245,
+     "top3": [
+      [
+       "t",
+       0.245
+      ],
+      [
+       "o",
+       0.155
+      ],
+      [
+       "a",
+       0.112
+      ]
+     ],
+     "vowel_share": 0.349,
+     "q_drop": -6.929,
+     "q_gap": -6.5063,
+     "above_q99": true,
+     "decode_head": "rol.wfvl.actsatot..ttctiootf.grtc.tm...e...psa.tss.r..vg.otv"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.171,
+     "top3": [
+      [
+       "t",
+       0.171
+      ],
+      [
+       "o",
+       0.119
+      ],
+      [
+       "a",
+       0.098
+      ]
+     ],
+     "vowel_share": 0.325,
+     "q_drop": -7.2028,
+     "q_gap": -7.0688,
+     "above_q99": false,
+     "decode_head": "fwb.hawa.tctaiwou..faoottotr.oraw.at...b...ibe.ftg.a..ww.ttt"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.217,
+     "top3": [
+      [
+       "t",
+       0.217
+      ],
+      [
+       "o",
+       0.089
+      ],
+      [
+       "h",
+       0.079
+      ]
+     ],
+     "vowel_share": 0.312,
+     "q_drop": -7.3152,
+     "q_gap": -7.4144,
+     "above_q99": false,
+     "decode_head": "tfe.rmhu.boocthoj..rwbbettot.ticw.wo...f...ttc.aup.o..hh.tsm"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.222,
+     "top3": [
+      [
+       "t",
+       0.222
+      ],
+      [
+       "a",
+       0.141
+      ],
+      [
+       "o",
+       0.108
+      ]
+     ],
+     "vowel_share": 0.347,
+     "q_drop": -7.1395,
+     "q_gap": -7.4834,
+     "above_q99": false,
+     "decode_head": "tta.tbpj.tobtmceo..imbravcbo.otii.ma...a...naa.iwo.r..pa.vjh"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.171,
+     "top3": [
+      [
+       "t",
+       0.171
+      ],
+      [
+       "o",
+       0.146
+      ],
+      [
+       "a",
+       0.13
+      ]
+     ],
+     "vowel_share": 0.36,
+     "q_drop": -7.359,
+     "q_gap": -7.2805,
+     "above_q99": false,
+     "decode_head": "ait.ctkp.tacatids..itfatotcw.wmos.tt...t...acf.boa.a..kt.oaf"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.13,
+     "top3": [
+      [
+       "t",
+       0.13
+      ],
+      [
+       "a",
+       0.125
+      ],
+      [
+       "o",
+       0.119
+      ]
+     ],
+     "vowel_share": 0.36,
+     "q_drop": -7.2724,
+     "q_gap": -7.4333,
+     "above_q99": false,
+     "decode_head": "cfb.ouri.ettumaap..sfchmoatc.iiar.fh...f...cfp.tcg.t..rc.ort"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.168,
+     "top3": [
+      [
+       "a",
+       0.171
+      ],
+      [
+       "t",
+       0.168
+      ],
+      [
+       "o",
+       0.106
+      ]
+     ],
+     "vowel_share": 0.398,
+     "q_drop": -7.2156,
+     "q_gap": -7.0926,
+     "above_q99": false,
+     "decode_head": "nit.ctot.oachitti..wttebhaco.asao.to...p...wdf.fba.f..ot.him"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.157,
+     "top3": [
+      [
+       "a",
+       0.171
+      ],
+      [
+       "t",
+       0.157
+      ],
+      [
+       "o",
+       0.114
+      ]
+     ],
+     "vowel_share": 0.385,
+     "q_drop": -7.5838,
+     "q_gap": -7.4683,
+     "above_q99": false,
+     "decode_head": "frp.pwob.smibicbw..dwahthwis.fttt.wc...w...tth.bte.a..oh.htw"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.165,
+     "top3": [
+      [
+       "t",
+       0.165
+      ],
+      [
+       "a",
+       0.144
+      ],
+      [
+       "o",
+       0.106
+      ]
+     ],
+     "vowel_share": 0.328,
+     "q_drop": -7.5462,
+     "q_gap": -7.532,
+     "above_q99": false,
+     "decode_head": "mpa.solw.rbaowtac..twthahmap.sipe.wt...b...blc.wba.f..lo.hmp"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.187,
+     "top3": [
+      [
+       "t",
+       0.187
+      ],
+      [
+       "a",
+       0.136
+      ],
+      [
+       "o",
+       0.122
+      ]
+     ],
+     "vowel_share": 0.339,
+     "q_drop": -7.2542,
+     "q_gap": -7.2614,
+     "above_q99": false,
+     "decode_head": "thw.pdac.oattpcao..iatabhdti.owoo.aw...w...ott.itw.p..aa.hht"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.192,
+     "top3": [
+      [
+       "t",
+       0.192
+      ],
+      [
+       "a",
+       0.117
+      ],
+      [
+       "o",
+       0.117
+      ]
+     ],
+     "vowel_share": 0.344,
+     "q_drop": -7.2289,
+     "q_gap": -7.2333,
+     "above_q99": false,
+     "decode_head": "tag.outo.eouarpot..tatowosup.cill.am...o...uhp.doh.t..ti.oha"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.108,
+     "top3": [
+      [
+       "o",
+       0.19
+      ],
+      [
+       "a",
+       0.179
+      ],
+      [
+       "t",
+       0.108
+      ]
+     ],
+     "vowel_share": 0.491,
+     "q_drop": -6.9742,
+     "q_gap": -6.9448,
+     "above_q99": false,
+     "decode_head": "bea.tiau.ltboifoo..cauaolhbo.atab.ac...h...too.oae.t..ao.lhr"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.19,
+     "top3": [
+      [
+       "t",
+       0.19
+      ],
+      [
+       "a",
+       0.141
+      ],
+      [
+       "o",
+       0.119
+      ]
+     ],
+     "vowel_share": 0.39,
+     "q_drop": -7.2538,
+     "q_gap": -7.3523,
+     "above_q99": false,
+     "decode_head": "ooe.wmow.iwsptatu..fgbecghst.ocao.go...w...att.hta.o..ot.gki"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.1,
+     "top3": [
+      [
+       "e",
+       0.16
+      ],
+      [
+       "t",
+       0.1
+      ],
+      [
+       "n",
+       0.089
+      ]
+     ],
+     "vowel_share": 0.374,
+     "q_drop": -6.6233,
+     "q_gap": -6.75,
+     "above_q99": false,
+     "decode_head": "dte.lios.nmnoitst..ipesmeane.ntes.ps...r...rhb.uay.b..op.eeo"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.065,
+     "top3": [
+      [
+       "e",
+       0.149
+      ],
+      [
+       "o",
+       0.119
+      ],
+      [
+       "s",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.423,
+     "q_drop": -6.9229,
+     "q_gap": -6.8613,
+     "above_q99": false,
+     "decode_head": "rwo.ennt.ssenoioh..tpdtopnet.dixw.ps...u...yar.lnr.e..ne.prn"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.06,
+     "top3": [
+      [
+       "e",
+       0.163
+      ],
+      [
+       "n",
+       0.106
+      ],
+      [
+       "i",
+       0.087
+      ]
+     ],
+     "vowel_share": 0.428,
+     "q_drop": -6.9109,
+     "q_gap": -6.7687,
+     "above_q99": false,
+     "decode_head": "ehp.ttdh.wodlnouu..irfasetde.coee.ri...l...avi.esa.t..da.eys"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.051,
+     "top3": [
+      [
+       "s",
+       0.133
+      ],
+      [
+       "e",
+       0.119
+      ],
+      [
+       "n",
+       0.103
+      ]
+     ],
+     "vowel_share": 0.336,
+     "q_drop": -7.0312,
+     "q_gap": -7.2038,
+     "above_q99": false,
+     "decode_head": "abs.rsoe.oosdrnrm..ceegcnnse.fuge.en...f...shr.rtr.d..oo.nit"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.092,
+     "top3": [
+      [
+       "s",
+       0.117
+      ],
+      [
+       "e",
+       0.103
+      ],
+      [
+       "r",
+       0.098
+      ]
+     ],
+     "vowel_share": 0.379,
+     "q_drop": -6.8665,
+     "q_gap": -6.8181,
+     "above_q99": false,
+     "decode_head": "nya.sinr.fnweuhoe..tisuidowr.aced.id...r...aea.fot.s..nf.drr"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.71,
+     "n_letters": 369,
+     "t_share": 0.084,
+     "top3": [
+      [
+       "e",
+       0.108
+      ],
+      [
+       "i",
+       0.092
+      ],
+      [
+       "n",
+       0.087
+      ]
+     ],
+     "vowel_share": 0.36,
+     "q_drop": -7.0076,
+     "q_gap": -6.8577,
+     "above_q99": false,
+     "decode_head": "stn.tnoc.wthacanr..iswilhrhs.ltst.si...i...mer.rbo.a..oo.hhu"
+    }
+   ]
+  },
+  "B1p2": {
+   "T": 2.7025,
+   "threshold_T_family": 3.8189,
+   "crosses": false,
+   "p_familywise": 0.368,
+   "n_above_q99": 2,
+   "samples": [
+    {
+     "name": "N1 Jefferson First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.181,
+     "top3": [
+      [
+       "t",
+       0.181
+      ],
+      [
+       "a",
+       0.131
+      ],
+      [
+       "w",
+       0.086
+      ]
+     ],
+     "vowel_share": 0.321,
+     "q_drop": -7.2992,
+     "q_gap": -7.1844,
+     "above_q99": false,
+     "decode_head": "..wia.m.ftf.npd...uftpc.cwotcw..to.m.tfme..arow.fvift...a.tm"
+    },
+    {
+     "name": "N1 Jefferson First Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.199,
+     "top3": [
+      [
+       "t",
+       0.199
+      ],
+      [
+       "a",
+       0.145
+      ],
+      [
+       "o",
+       0.127
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.1558,
+     "q_gap": -7.4764,
+     "above_q99": false,
+     "decode_head": "..woq.i.mof.ftr...ifasg.hantia..ob.l.iowt..bait.huowa...o.il"
+    },
+    {
+     "name": "N1 Jefferson Second Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.145,
+     "top3": [
+      [
+       "t",
+       0.145
+      ],
+      [
+       "o",
+       0.145
+      ],
+      [
+       "a",
+       0.109
+      ]
+     ],
+     "vowel_share": 0.367,
+     "q_drop": -7.1923,
+     "q_gap": -7.1256,
+     "above_q99": false,
+     "decode_head": "..gwo.s.swl.pho...wlsfo.ftfsat..fi.y.dtfo..ytbe.mfwai...a.dy"
+    },
+    {
+     "name": "N1 Jefferson Third Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.222,
+     "top3": [
+      [
+       "t",
+       0.222
+      ],
+      [
+       "o",
+       0.14
+      ],
+      [
+       "a",
+       0.127
+      ]
+     ],
+     "vowel_share": 0.303,
+     "q_drop": -7.2644,
+     "q_gap": -7.282,
+     "above_q99": false,
+     "decode_head": "..oom.s.day.tst...cytct.wnlfrn..ft.t.sift..nabo.ttoct...p.st"
+    },
+    {
+     "name": "N1 Jefferson Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.208,
+     "top3": [
+      [
+       "t",
+       0.208
+      ],
+      [
+       "w",
+       0.095
+      ],
+      [
+       "o",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.276,
+     "q_drop": -7.8295,
+     "q_gap": -8.0563,
+     "above_q99": false,
+     "decode_head": "..nwc.t.hob.ttt...abhpn.odjohd..wi.l.cbta..nhwo.lbwit...t.cl"
+    },
+    {
+     "name": "N1 Jefferson Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "o",
+       0.131
+      ],
+      [
+       "m",
+       0.118
+      ]
+     ],
+     "vowel_share": 0.308,
+     "q_drop": -7.7843,
+     "q_gap": -7.7013,
+     "above_q99": false,
+     "decode_head": "..oct.t.rtm.ttt...fmwdt.ooomao..qa.i.mtnb..hcwo.tnccw...s.mi"
+    },
+    {
+     "name": "N1 Jefferson Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.217,
+     "top3": [
+      [
+       "t",
+       0.217
+      ],
+      [
+       "o",
+       0.167
+      ],
+      [
+       "a",
+       0.118
+      ]
+     ],
+     "vowel_share": 0.403,
+     "q_drop": -7.1594,
+     "q_gap": -6.9631,
+     "above_q99": false,
+     "decode_head": "..tto.s.ato.tob...aoaha.tawpoa..te.m.tawi..awfy.lotot...r.tm"
+    },
+    {
+     "name": "N1 Jefferson Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.131,
+     "top3": [
+      [
+       "t",
+       0.131
+      ],
+      [
+       "o",
+       0.109
+      ],
+      [
+       "a",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.303,
+     "q_drop": -7.2953,
+     "q_gap": -7.0788,
+     "above_q99": false,
+     "decode_head": "..tsm.t.twi.ifo...wibho.thtath..mf.m.dtba..wpvi.sosjm...a.dm"
+    },
+    {
+     "name": "N1 Jefferson Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "a",
+       0.154
+      ],
+      [
+       "s",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.299,
+     "q_drop": -7.1796,
+     "q_gap": -7.2598,
+     "above_q99": false,
+     "decode_head": "..lso.f.ouw.tdt...fwaca.sfywlf..ts.c.altc..poup.atsot...p.ac"
+    },
+    {
+     "name": "N1 Jefferson Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.158,
+     "top3": [
+      [
+       "t",
+       0.158
+      ],
+      [
+       "o",
+       0.113
+      ],
+      [
+       "w",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.317,
+     "q_drop": -7.2036,
+     "q_gap": -6.8076,
+     "above_q99": false,
+     "decode_head": "..wlo.o.moc.aor...wcwwc.otemot..ap.o.mnbg..pmar.wbltc...i.mo"
+    },
+    {
+     "name": "N1 Madison First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.213,
+     "top3": [
+      [
+       "t",
+       0.213
+      ],
+      [
+       "a",
+       0.163
+      ],
+      [
+       "o",
+       0.118
+      ]
+     ],
+     "vowel_share": 0.371,
+     "q_drop": -7.4348,
+     "q_gap": -7.4516,
+     "above_q99": false,
+     "decode_head": "..tmt.a.rgd.ano...tdato.twpaiw..ed.t.tmta..tabt.ntmtp...t.tt"
+    },
+    {
+     "name": "N1 Madison First Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.222,
+     "top3": [
+      [
+       "t",
+       0.222
+      ],
+      [
+       "a",
+       0.118
+      ],
+      [
+       "i",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.317,
+     "q_drop": -7.096,
+     "q_gap": -6.9235,
+     "above_q99": false,
+     "decode_head": "..ptm.t.hfi.tat...tiwha.nrobar..os.t.tiat..wset.iptaf...b.tt"
+    },
+    {
+     "name": "N1 Madison Second Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.154,
+     "top3": [
+      [
+       "a",
+       0.154
+      ],
+      [
+       "t",
+       0.154
+      ],
+      [
+       "o",
+       0.136
+      ]
+     ],
+     "vowel_share": 0.462,
+     "q_drop": -7.6539,
+     "q_gap": -7.5344,
+     "above_q99": false,
+     "decode_head": "..aom.w.rea.loi...eatwt.hjmawj..pa.t.itta..waat.dnoop...i.it"
+    },
+    {
+     "name": "N1 Madison Third Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.231,
+     "top3": [
+      [
+       "t",
+       0.231
+      ],
+      [
+       "o",
+       0.081
+      ],
+      [
+       "f",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.195,
+     "q_drop": -7.7952,
+     "q_gap": -7.836,
+     "above_q99": false,
+     "decode_head": "..tti.i.fny.obf...cyath.oaypta..sc.d.topy..ocot.cttta...t.td"
+    },
+    {
+     "name": "N1 Madison Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.136,
+     "top3": [
+      [
+       "t",
+       0.136
+      ],
+      [
+       "i",
+       0.131
+      ],
+      [
+       "w",
+       0.104
+      ]
+     ],
+     "vowel_share": 0.33,
+     "q_drop": -7.5079,
+     "q_gap": -7.6133,
+     "above_q99": false,
+     "decode_head": "..tmi.t.dhw.aih...owist.vrwbpr..iw.i.odat..tpta.cbmrb...i.oi"
+    },
+    {
+     "name": "N1 Madison Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.186,
+     "top3": [
+      [
+       "t",
+       0.186
+      ],
+      [
+       "a",
+       0.122
+      ],
+      [
+       "w",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.285,
+     "q_drop": -7.602,
+     "q_gap": -7.364,
+     "above_q99": false,
+     "decode_head": "..rps.c.tio.tdb...togua.tntiwn..sa.c.smtt..bwws.lrpaa...a.sc"
+    },
+    {
+     "name": "N1 Madison Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.231,
+     "top3": [
+      [
+       "t",
+       0.231
+      ],
+      [
+       "a",
+       0.09
+      ],
+      [
+       "w",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.262,
+     "q_drop": -7.2852,
+     "q_gap": -7.3338,
+     "above_q99": false,
+     "decode_head": "..nwb.l.ibt.wfs...mtabs.sfhttf..tt.t.ccww..tpei.tfwer...t.ct"
+    },
+    {
+     "name": "N1 Madison Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.244,
+     "top3": [
+      [
+       "t",
+       0.244
+      ],
+      [
+       "i",
+       0.1
+      ],
+      [
+       "o",
+       0.081
+      ]
+     ],
+     "vowel_share": 0.258,
+     "q_drop": -7.5975,
+     "q_gap": -7.2488,
+     "above_q99": false,
+     "decode_head": "..hnv.w.ftt.iot...tttep.tbitob..wt.h.twpy..okci.ovnwi...s.th"
+    },
+    {
+     "name": "N1 Madison Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.222,
+     "top3": [
+      [
+       "t",
+       0.222
+      ],
+      [
+       "a",
+       0.204
+      ],
+      [
+       "s",
+       0.113
+      ]
+     ],
+     "vowel_share": 0.362,
+     "q_drop": -6.9614,
+     "q_gap": -6.9106,
+     "above_q99": false,
+     "decode_head": "..caa.c.oha.ccf...haott.patita..os.m.oaob..ahpg.ttasu...c.om"
+    },
+    {
+     "name": "N1 Madison Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.14,
+     "top3": [
+      [
+       "t",
+       0.14
+      ],
+      [
+       "i",
+       0.095
+      ],
+      [
+       "a",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.285,
+     "q_drop": -7.48,
+     "q_gap": -6.7989,
+     "above_q99": true,
+     "decode_head": "..mde.n.ohd.ffh...rduiw.mlptil..sb.a.biaa..fpid.indib...s.ba"
+    },
+    {
+     "name": "N1 Monroe First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.14,
+     "top3": [
+      [
+       "t",
+       0.14
+      ],
+      [
+       "a",
+       0.113
+      ],
+      [
+       "o",
+       0.104
+      ]
+     ],
+     "vowel_share": 0.344,
+     "q_drop": -7.4281,
+     "q_gap": -7.2402,
+     "above_q99": false,
+     "decode_head": "..ooa.b.wtt.oca...stmpt.timdwi..oi.m.fiwn..aiso.heoat...c.fm"
+    },
+    {
+     "name": "N1 Monroe First Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.077,
+     "top3": [
+      [
+       "a",
+       0.19
+      ],
+      [
+       "s",
+       0.095
+      ],
+      [
+       "o",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.371,
+     "q_drop": -7.6901,
+     "q_gap": -7.5913,
+     "above_q99": false,
+     "decode_head": "..waj.a.wia.wws...namcf.osppas..ou.c.aais..adpb.boaal...w.ac"
+    },
+    {
+     "name": "N1 Monroe Second Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "o",
+       0.109
+      ],
+      [
+       "a",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.312,
+     "q_drop": -7.5323,
+     "q_gap": -7.6408,
+     "above_q99": false,
+     "decode_head": "..ctn.o.ttf.tbp...afpos.cobnco..wd.p.iybd..tfht.catct...f.ip"
+    },
+    {
+     "name": "N1 Monroe Third Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "s",
+       0.095
+      ],
+      [
+       "i",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.267,
+     "q_drop": -7.4731,
+     "q_gap": -7.3641,
+     "above_q99": false,
+     "decode_head": "..awt.o.ttw.awo...pwtsi.nespse..as.h.cita..iphl.iuwdf...d.ch"
+    },
+    {
+     "name": "N1 Monroe Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.136,
+     "top3": [
+      [
+       "a",
+       0.154
+      ],
+      [
+       "t",
+       0.136
+      ],
+      [
+       "i",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.385,
+     "q_drop": -7.6222,
+     "q_gap": -7.7345,
+     "above_q99": false,
+     "decode_head": "..oaa.o.ptr.ogt...criro.upiuap..at.r.daia..pvta.jsacw...b.dr"
+    },
+    {
+     "name": "N1 Monroe Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.181,
+     "top3": [
+      [
+       "t",
+       0.181
+      ],
+      [
+       "m",
+       0.1
+      ],
+      [
+       "a",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.276,
+     "q_drop": -7.6342,
+     "q_gap": -7.8015,
+     "above_q99": false,
+     "decode_head": "..mat.o.ebw.igm...swoov.aptpip..tc.a.criw..icot.ttatt...i.ca"
+    },
+    {
+     "name": "N1 Monroe Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.127,
+     "top3": [
+      [
+       "t",
+       0.127
+      ],
+      [
+       "a",
+       0.118
+      ],
+      [
+       "b",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.344,
+     "q_drop": -7.6915,
+     "q_gap": -8.1077,
+     "above_q99": false,
+     "decode_head": "..gci.t.slo.euw...potsm.adatsd..aw.w.eplh..iate.cictm...v.ew"
+    },
+    {
+     "name": "N1 Monroe Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "o",
+       0.158
+      ],
+      [
+       "i",
+       0.154
+      ]
+     ],
+     "vowel_share": 0.462,
+     "q_drop": -6.8907,
+     "q_gap": -6.7205,
+     "above_q99": false,
+     "decode_head": "..tmh.n.pbd.cwi...cdwct.talita..mt.h.oari..tips.iomai...r.oh"
+    },
+    {
+     "name": "N1 Monroe Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.154,
+     "top3": [
+      [
+       "t",
+       0.154
+      ],
+      [
+       "i",
+       0.136
+      ],
+      [
+       "o",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.389,
+     "q_drop": -7.4265,
+     "q_gap": -7.4779,
+     "above_q99": false,
+     "decode_head": "..ooo.w.ttv.wtl...ivaei.pegeve..cr.t.iidp..bcfc.edofa...w.it"
+    },
+    {
+     "name": "N1 Monroe Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.167,
+     "top3": [
+      [
+       "t",
+       0.167
+      ],
+      [
+       "o",
+       0.122
+      ],
+      [
+       "a",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.276,
+     "q_drop": -7.9393,
+     "q_gap": -7.9431,
+     "above_q99": false,
+     "decode_head": "..aca.e.tta.dgg...vatef.cftstf..ht.t.moty..bhfo.ohcoe...v.mt"
+    },
+    {
+     "name": "N4 British Spy Letter I",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.131,
+     "top3": [
+      [
+       "a",
+       0.14
+      ],
+      [
+       "t",
+       0.131
+      ],
+      [
+       "w",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.303,
+     "q_drop": -7.5145,
+     "q_gap": -7.7886,
+     "above_q99": false,
+     "decode_head": "..fwa.w.ici.poa...ciutr.rbmhtb..dm.m.yxsh..rbti.hdwah...t.ym"
+    },
+    {
+     "name": "N4 British Spy Letter II",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.199,
+     "top3": [
+      [
+       "t",
+       0.199
+      ],
+      [
+       "o",
+       0.109
+      ],
+      [
+       "c",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.321,
+     "q_drop": -7.5865,
+     "q_gap": -7.7321,
+     "above_q99": false,
+     "decode_head": "..ebp.t.eti.tto...eitoo.icocsc..dt.u.ttep..sfpi.tmbtc...t.tu"
+    },
+    {
+     "name": "N4 British Spy Letter III",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "o",
+       0.104
+      ],
+      [
+       "i",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.339,
+     "q_drop": -7.3075,
+     "q_gap": -7.3828,
+     "above_q99": false,
+     "decode_head": "..abt.t.itt.bte...itfts.drhphr..sr.t.iabv..hsoh.tibfc...a.it"
+    },
+    {
+     "name": "N4 British Spy Letter V",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.19,
+     "top3": [
+      [
+       "t",
+       0.19
+      ],
+      [
+       "o",
+       0.104
+      ],
+      [
+       "i",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.312,
+     "q_drop": -7.4405,
+     "q_gap": -7.466,
+     "above_q99": false,
+     "decode_head": "..cia.p.nmt.bte...tthhs.hwwvpw..sf.y.htwo..ttot.obiwo...a.hy"
+    },
+    {
+     "name": "N4 British Spy Letter VII",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.131,
+     "top3": [
+      [
+       "t",
+       0.131
+      ],
+      [
+       "a",
+       0.122
+      ],
+      [
+       "w",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.285,
+     "q_drop": -7.7823,
+     "q_gap": -7.4543,
+     "above_q99": false,
+     "decode_head": "..abt.m.efa.oof...hadaw.utesrt..dt.y.sdmc..ndvw.habst...t.sy"
+    },
+    {
+     "name": "N4 British Spy Letter X",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.131,
+     "top3": [
+      [
+       "t",
+       0.131
+      ],
+      [
+       "i",
+       0.122
+      ],
+      [
+       "a",
+       0.104
+      ]
+     ],
+     "vowel_share": 0.308,
+     "q_drop": -7.1604,
+     "q_gap": -7.2852,
+     "above_q99": false,
+     "decode_head": "..oha.w.ltf.tba...cfhla.rdrbld..lr.f.sloe..tite.ochin...t.sf"
+    },
+    {
+     "name": "N4 British Spy Letter IX",
+     "L": 2560,
+     "share_defined": 0.997,
+     "n_letters": 313,
+     "t_share": 0.182,
+     "top3": [
+      [
+       "t",
+       0.182
+      ],
+      [
+       "o",
+       0.121
+      ],
+      [
+       "a",
+       0.105
+      ]
+     ],
+     "vowel_share": 0.355,
+     "q_drop": -7.1661,
+     "q_gap": -7.1446,
+     "above_q99": false,
+     "decode_head": "iieaaoijsctjtugptamtubntlsfrosiawrtttoicldnebrtnafaitohottot"
+    },
+    {
+     "name": "N5 Patrick Henry Preface, words 1-300",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "o",
+       0.104
+      ],
+      [
+       "i",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.312,
+     "q_drop": -7.4733,
+     "q_gap": -7.4089,
+     "above_q99": false,
+     "decode_head": "..ptt.t.dct.nbb...rtwvt.wcawtc..rb.w.itio..hkau.totoo...m.iw"
+    },
+    {
+     "name": "N5 Patrick Henry Preface, words 301-600",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.24,
+     "top3": [
+      [
+       "t",
+       0.24
+      ],
+      [
+       "a",
+       0.186
+      ],
+      [
+       "o",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.339,
+     "q_drop": -7.1778,
+     "q_gap": -7.0031,
+     "above_q99": false,
+     "decode_head": "..crp.c.sgm.ava...tmmuc.osotws..mt.o.twto..ajte.afrff...w.to"
+    },
+    {
+     "name": "N8 Lady of the Lake, Canto First (The Chase)",
+     "L": 200,
+     "share_defined": 0.564,
+     "n_letters": 177,
+     "t_share": 0.164,
+     "top3": [
+      [
+       "t",
+       0.164
+      ],
+      [
+       "s",
+       0.102
+      ],
+      [
+       "o",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.192,
+     "q_drop": -8.0213,
+     "q_gap": -8.3629,
+     "above_q99": false,
+     "decode_head": "..gcd.m.has.ow....osbts.o.atd...tv.r.dtmo..olu....cr....w.dr"
+    },
+    {
+     "name": "N8 Lady of the Lake, Canto Second (The Island)",
+     "L": 200,
+     "share_defined": 0.564,
+     "n_letters": 177,
+     "t_share": 0.158,
+     "top3": [
+      [
+       "t",
+       0.158
+      ],
+      [
+       "m",
+       0.096
+      ],
+      [
+       "b",
+       0.096
+      ]
+     ],
+     "vowel_share": 0.169,
+     "q_drop": -8.1198,
+     "q_gap": -8.0001,
+     "above_q99": false,
+     "decode_head": "..lbn.n.tmb.tn....mblsl.t.nop...ts.i.crli..itb....bd....t.ci"
+    },
+    {
+     "name": "N9 Ivanhoe, Chapter I (from the motto)",
+     "L": 200,
+     "share_defined": 0.564,
+     "n_letters": 177,
+     "t_share": 0.181,
+     "top3": [
+      [
+       "t",
+       0.181
+      ],
+      [
+       "o",
+       0.113
+      ],
+      [
+       "w",
+       0.079
+      ]
+     ],
+     "vowel_share": 0.277,
+     "q_drop": -7.8089,
+     "q_gap": -7.97,
+     "above_q99": false,
+     "decode_head": "..asw.s.toi.od....cihse.d.tpo...tb.t.tudf..awb....se....b.tt"
+    },
+    {
+     "name": "N2 Jefferson report, Nelson's 289 initials (Attachment IV)",
+     "L": 289,
+     "share_defined": 0.697,
+     "n_letters": 217,
+     "t_share": 0.263,
+     "top3": [
+      [
+       "t",
+       0.263
+      ],
+      [
+       "o",
+       0.189
+      ],
+      [
+       "l",
+       0.097
+      ]
+     ],
+     "vowel_share": 0.327,
+     "q_drop": -7.2463,
+     "q_gap": -7.0896,
+     "above_q99": false,
+     "decode_head": "..ovs.t.a.l.dvo...olfft.ftooat..al.f.tato..cfst.tavto...t.tf"
+    },
+    {
+     "name": "N2 Jefferson report, first 289 words (Cabell 1856)",
+     "L": 289,
+     "share_defined": 0.697,
+     "n_letters": 219,
+     "t_share": 0.228,
+     "top3": [
+      [
+       "t",
+       0.228
+      ],
+      [
+       "o",
+       0.174
+      ],
+      [
+       "a",
+       0.132
+      ]
+     ],
+     "vowel_share": 0.393,
+     "q_drop": -6.6539,
+     "q_gap": -6.2289,
+     "above_q99": true,
+     "decode_head": "..toa.a.aal.wrf...olstt.aiofti..ai.a.tato..tvne.ltoti...c.ta"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.167,
+     "top3": [
+      [
+       "t",
+       0.167
+      ],
+      [
+       "o",
+       0.127
+      ],
+      [
+       "w",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.303,
+     "q_drop": -7.2179,
+     "q_gap": -7.4078,
+     "above_q99": false,
+     "decode_head": "..tot.e.thb.hfs...sbkff.tsmpcs..it.t.hawo..owof.dbotd...o.ht"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.199,
+     "top3": [
+      [
+       "t",
+       0.199
+      ],
+      [
+       "a",
+       0.09
+      ],
+      [
+       "o",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.4498,
+     "q_gap": -7.6278,
+     "above_q99": false,
+     "decode_head": "..cut.a.oae.rtp...aettr.athnat..ee.b.tocw..thap.itumt...b.tb"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.226,
+     "top3": [
+      [
+       "t",
+       0.226
+      ],
+      [
+       "a",
+       0.158
+      ],
+      [
+       "o",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.2121,
+     "q_gap": -7.6382,
+     "above_q99": false,
+     "decode_head": "..owo.u.wta.tta...cadri.itthct..sa.t.obih..crit.tawbt...b.ot"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.172,
+     "top3": [
+      [
+       "t",
+       0.172
+      ],
+      [
+       "o",
+       0.167
+      ],
+      [
+       "a",
+       0.136
+      ]
+     ],
+     "vowel_share": 0.389,
+     "q_drop": -7.2902,
+     "q_gap": -7.2978,
+     "above_q99": false,
+     "decode_head": "..tal.i.omt.can...atofi.wbobub..ut.t.ohhr..aooo.ibatl...f.ot"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.136,
+     "top3": [
+      [
+       "t",
+       0.136
+      ],
+      [
+       "o",
+       0.131
+      ],
+      [
+       "a",
+       0.127
+      ]
+     ],
+     "vowel_share": 0.357,
+     "q_drop": -7.2131,
+     "q_gap": -7.3978,
+     "above_q99": false,
+     "decode_head": "..apo.t.wtb.ocp...abtis.hsfahs..dm.e.oeeo..bcct.asphi...c.oe"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.167,
+     "top3": [
+      [
+       "t",
+       0.167
+      ],
+      [
+       "a",
+       0.163
+      ],
+      [
+       "o",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.403,
+     "q_drop": -7.3861,
+     "q_gap": -7.2765,
+     "above_q99": false,
+     "decode_head": "..bso.m.ict.cne...stafw.httaht..ob.o.ftdw..waai.oasha...t.fo"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.145,
+     "top3": [
+      [
+       "a",
+       0.176
+      ],
+      [
+       "t",
+       0.145
+      ],
+      [
+       "o",
+       0.131
+      ]
+     ],
+     "vowel_share": 0.412,
+     "q_drop": -7.3815,
+     "q_gap": -7.319,
+     "above_q99": false,
+     "decode_head": "..toh.a.sop.pfa...fpapd.hapaaa..ot.s.twdo..iata.rcoou...a.ts"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.181,
+     "top3": [
+      [
+       "t",
+       0.181
+      ],
+      [
+       "a",
+       0.154
+      ],
+      [
+       "o",
+       0.113
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.5681,
+     "q_gap": -7.5261,
+     "above_q99": false,
+     "decode_head": "..mcs.b.oaa.smt...tatht.ettdbt..oa.r.lhuo..tpot.iicht...t.lr"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.172,
+     "top3": [
+      [
+       "t",
+       0.172
+      ],
+      [
+       "a",
+       0.145
+      ],
+      [
+       "o",
+       0.136
+      ]
+     ],
+     "vowel_share": 0.367,
+     "q_drop": -7.0718,
+     "q_gap": -6.9486,
+     "above_q99": false,
+     "decode_head": "..bat.w.ocw.pti...pwcbi.toltoo..gb.o.fhol..mswt.atapb...t.fo"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "a",
+       0.127
+      ],
+      [
+       "o",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.317,
+     "q_drop": -7.3901,
+     "q_gap": -7.5029,
+     "above_q99": false,
+     "decode_head": "..tfb.u.otg.otp...agapt.ahsooh..mw.e.tasa..wtpl.snfet...t.te"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.068,
+     "top3": [
+      [
+       "o",
+       0.195
+      ],
+      [
+       "a",
+       0.176
+      ],
+      [
+       "s",
+       0.086
+      ]
+     ],
+     "vowel_share": 0.502,
+     "q_drop": -7.0101,
+     "q_gap": -6.8989,
+     "above_q99": false,
+     "decode_head": "..wia.w.cia.tbo...aauac.jmafpm..vo.l.seao..awso.ooiia...u.sl"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.199,
+     "top3": [
+      [
+       "t",
+       0.199
+      ],
+      [
+       "a",
+       0.145
+      ],
+      [
+       "o",
+       0.14
+      ]
+     ],
+     "vowel_share": 0.421,
+     "q_drop": -7.1721,
+     "q_gap": -7.1715,
+     "above_q99": false,
+     "decode_head": "..atm.o.aoe.wot...fefef.fjralj..lc.i.aatc..pfan.oatba...b.ai"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.109,
+     "top3": [
+      [
+       "e",
+       0.167
+      ],
+      [
+       "t",
+       0.109
+      ],
+      [
+       "i",
+       0.104
+      ]
+     ],
+     "vowel_share": 0.412,
+     "q_drop": -6.5279,
+     "q_gap": -6.8011,
+     "above_q99": false,
+     "decode_head": "..ruh.o.dee.ldi...seewi.jrnedr..em.n.syfc..ebrt.aiuen...e.sn"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.059,
+     "top3": [
+      [
+       "o",
+       0.14
+      ],
+      [
+       "e",
+       0.136
+      ],
+      [
+       "s",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.448,
+     "q_drop": -7.1114,
+     "q_gap": -7.0579,
+     "above_q99": false,
+     "decode_head": "..mma.s.cao.ers...eoeht.uospoo..so.s.isto..rlki.ynmsf...d.is"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.059,
+     "top3": [
+      [
+       "e",
+       0.163
+      ],
+      [
+       "n",
+       0.131
+      ],
+      [
+       "r",
+       0.081
+      ]
+     ],
+     "vowel_share": 0.407,
+     "q_drop": -7.1262,
+     "q_gap": -6.8964,
+     "above_q99": false,
+     "decode_head": "..sbv.t.otp.teu...xpnii.rfienf..as.w.nthn..meeo.debei...f.nw"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.036,
+     "top3": [
+      [
+       "e",
+       0.145
+      ],
+      [
+       "n",
+       0.113
+      ],
+      [
+       "s",
+       0.109
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.0642,
+     "q_gap": -7.2604,
+     "above_q99": false,
+     "decode_head": "..nhn.r.oss.rah...esrsc.mhsoeh..lc.o.eudn..tsen.mlhnr...e.eo"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.1,
+     "top3": [
+      [
+       "s",
+       0.122
+      ],
+      [
+       "e",
+       0.118
+      ],
+      [
+       "r",
+       0.109
+      ]
+     ],
+     "vowel_share": 0.371,
+     "q_drop": -6.8735,
+     "q_gap": -6.7198,
+     "above_q99": false,
+     "decode_head": "..tet.c.foa.snr...saibt.oetwae..ai.f.siio..iths.sleue...s.sf"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.704,
+     "n_letters": 221,
+     "t_share": 0.077,
+     "top3": [
+      [
+       "e",
+       0.127
+      ],
+      [
+       "i",
+       0.118
+      ],
+      [
+       "s",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.389,
+     "q_drop": -7.0094,
+     "q_gap": -6.9717,
+     "above_q99": false,
+     "decode_head": "..imh.i.afn.tse...snnyi.nirnvi..gl.w.tssf..ehat.etmnt...w.tw"
+    }
+   ]
+  },
+  "B3": {
+   "T": 2.6596,
+   "threshold_T_family": 3.9061,
+   "crosses": false,
+   "p_familywise": 0.4005,
+   "n_above_q99": 2,
+   "samples": [
+    {
+     "name": "N1 Jefferson First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "o",
+       0.12
+      ],
+      [
+       "a",
+       0.094
+      ]
+     ],
+     "vowel_share": 0.337,
+     "q_drop": -6.9913,
+     "q_gap": -7.0549,
+     "above_q99": true,
+     "decode_head": ".tatnnt.ilit.ab.rafm.agroiecotttdjmwieacbodlffw.ipolnosa.ism"
+    },
+    {
+     "name": "N1 Jefferson First Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.236,
+     "top3": [
+      [
+       "t",
+       0.236
+      ],
+      [
+       "a",
+       0.125
+      ],
+      [
+       "o",
+       0.103
+      ]
+     ],
+     "vowel_share": 0.298,
+     "q_drop": -7.2587,
+     "q_gap": -7.298,
+     "above_q99": false,
+     "decode_head": ".tbtsfw.otpy.bw.ctop.qbamatgbiwarswtctwhottttwo.csohfniw.owi"
+    },
+    {
+     "name": "N1 Jefferson Second Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.163,
+     "top3": [
+      [
+       "t",
+       0.163
+      ],
+      [
+       "o",
+       0.127
+      ],
+      [
+       "a",
+       0.105
+      ]
+     ],
+     "vowel_share": 0.301,
+     "q_drop": -7.733,
+     "q_gap": -7.7755,
+     "above_q99": false,
+     "decode_head": ".tyowph.otrt.lu.ratf.oitbrwoidosopfajwgbowitpat.jfobpfag.oos"
+    },
+    {
+     "name": "N1 Jefferson Third Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.184,
+     "top3": [
+      [
+       "t",
+       0.184
+      ],
+      [
+       "a",
+       0.097
+      ],
+      [
+       "o",
+       0.097
+      ]
+     ],
+     "vowel_share": 0.298,
+     "q_drop": -7.4373,
+     "q_gap": -7.4486,
+     "above_q99": false,
+     "decode_head": ".enettw.tosm.pc.tpwq.maaccrttsittrfcatatgnaoics.apwhtlia.tps"
+    },
+    {
+     "name": "N1 Jefferson Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.215,
+     "top3": [
+      [
+       "t",
+       0.215
+      ],
+      [
+       "o",
+       0.133
+      ],
+      [
+       "w",
+       0.088
+      ]
+     ],
+     "vowel_share": 0.268,
+     "q_drop": -7.3809,
+     "q_gap": -7.4262,
+     "above_q99": false,
+     "decode_head": ".tnwbtn.odtt.of.edfw.cshoownicthtotntabftiadaiw.ttpwtjcb.oct"
+    },
+    {
+     "name": "N1 Jefferson Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.193,
+     "top3": [
+      [
+       "t",
+       0.193
+      ],
+      [
+       "a",
+       0.148
+      ],
+      [
+       "o",
+       0.124
+      ]
+     ],
+     "vowel_share": 0.386,
+     "q_drop": -7.3845,
+     "q_gap": -7.3702,
+     "above_q99": false,
+     "decode_head": ".choctf.satl.mt.ytie.twceottambwtonactoitthaocw.czmwtowo.smt"
+    },
+    {
+     "name": "N1 Jefferson Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.247,
+     "top3": [
+      [
+       "t",
+       0.247
+      ],
+      [
+       "w",
+       0.112
+      ],
+      [
+       "o",
+       0.105
+      ]
+     ],
+     "vowel_share": 0.346,
+     "q_drop": -7.4451,
+     "q_gap": -7.4233,
+     "above_q99": false,
+     "decode_head": ".eahwtn.itto.dc.watl.obwaoaaettabcwtepiucpsttoi.etcetwfi.its"
+    },
+    {
+     "name": "N1 Jefferson Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.18,
+     "top3": [
+      [
+       "t",
+       0.18
+      ],
+      [
+       "a",
+       0.11
+      ],
+      [
+       "i",
+       0.082
+      ]
+     ],
+     "vowel_share": 0.311,
+     "q_drop": -7.3991,
+     "q_gap": -7.3934,
+     "above_q99": false,
+     "decode_head": ".swloii.oaet.od.ehsh.mnptihofdobohbaytteteyabja.ytiwitdt.oot"
+    },
+    {
+     "name": "N1 Jefferson Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.155,
+     "top3": [
+      [
+       "t",
+       0.155
+      ],
+      [
+       "o",
+       0.114
+      ],
+      [
+       "a",
+       0.099
+      ]
+     ],
+     "vowel_share": 0.343,
+     "q_drop": -7.4729,
+     "q_gap": -7.4748,
+     "above_q99": false,
+     "decode_head": ".opottt.pbrl.ut.rbat.ooomoiasaaatttidomntuabtoa.dphttyym.ppf"
+    },
+    {
+     "name": "N1 Jefferson Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "a",
+       0.12
+      ],
+      [
+       "o",
+       0.114
+      ]
+     ],
+     "vowel_share": 0.391,
+     "q_drop": -6.9614,
+     "q_gap": -7.0079,
+     "above_q99": false,
+     "decode_head": ".opawat.deaa.wa.wttd.oamolhcpmswrebnfiiittoeoto.fditaeii.dlo"
+    },
+    {
+     "name": "N1 Madison First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.219,
+     "top3": [
+      [
+       "t",
+       0.219
+      ],
+      [
+       "a",
+       0.169
+      ],
+      [
+       "o",
+       0.075
+      ]
+     ],
+     "vowel_share": 0.341,
+     "q_drop": -7.3686,
+     "q_gap": -7.3653,
+     "above_q99": false,
+     "decode_head": ".mtubaa.taei.mo.athc.taaascodthaoftotpfcamiarta.ttimaptf.tsa"
+    },
+    {
+     "name": "N1 Madison First Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.165,
+     "top3": [
+      [
+       "t",
+       0.165
+      ],
+      [
+       "a",
+       0.118
+      ],
+      [
+       "i",
+       0.107
+      ]
+     ],
+     "vowel_share": 0.375,
+     "q_drop": -7.1726,
+     "q_gap": -7.1154,
+     "above_q99": false,
+     "decode_head": ".iwioto.succ.ud.iaen.mesotpasttwtoaaawitainurat.ansitoii.srt"
+    },
+    {
+     "name": "N1 Madison Second Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.155,
+     "top3": [
+      [
+       "t",
+       0.155
+      ],
+      [
+       "a",
+       0.146
+      ],
+      [
+       "i",
+       0.109
+      ]
+     ],
+     "vowel_share": 0.39,
+     "q_drop": -7.1145,
+     "q_gap": -7.104,
+     "above_q99": false,
+     "decode_head": ".fwecln.wiao.cc.pmtp.maamiitaintittadbfclmaiaoa.dssclmtf.waw"
+    },
+    {
+     "name": "N1 Madison Third Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.245,
+     "top3": [
+      [
+       "t",
+       0.245
+      ],
+      [
+       "o",
+       0.107
+      ],
+      [
+       "a",
+       0.082
+      ]
+     ],
+     "vowel_share": 0.272,
+     "q_drop": -7.4729,
+     "q_gap": -7.539,
+     "above_q99": false,
+     "decode_head": ".soatoi.astw.ln.aait.itcwnthctoaftpcbgtttprscts.bthooytt.ati"
+    },
+    {
+     "name": "N1 Madison Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.161,
+     "top3": [
+      [
+       "t",
+       0.161
+      ],
+      [
+       "a",
+       0.131
+      ],
+      [
+       "i",
+       0.122
+      ]
+     ],
+     "vowel_share": 0.369,
+     "q_drop": -7.5243,
+     "q_gap": -7.4995,
+     "above_q99": false,
+     "decode_head": ".ftoiat.hwpe.ca.awsa.iapyfitwooihnattonmrtdwart.ttibawcn.hvt"
+    },
+    {
+     "name": "N1 Madison Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.148,
+     "top3": [
+      [
+       "t",
+       0.148
+      ],
+      [
+       "a",
+       0.116
+      ],
+      [
+       "o",
+       0.105
+      ]
+     ],
+     "vowel_share": 0.343,
+     "q_drop": -7.1805,
+     "q_gap": -7.1863,
+     "above_q99": false,
+     "decode_head": ".obaltm.fwtm.es.amod.sdwieoaasbgbmttssffshpwoau.soodttwf.ftc"
+    },
+    {
+     "name": "N1 Madison Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.212,
+     "top3": [
+      [
+       "t",
+       0.212
+      ],
+      [
+       "w",
+       0.082
+      ],
+      [
+       "i",
+       0.082
+      ]
+     ],
+     "vowel_share": 0.258,
+     "q_drop": -7.6535,
+     "q_gap": -7.6695,
+     "above_q99": false,
+     "decode_head": ".ctptwt.ntet.ao.pbet.btpbpistcfaslwoifuidtotaeu.ishhwhwu.ncl"
+    },
+    {
+     "name": "N1 Madison Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.172,
+     "top3": [
+      [
+       "t",
+       0.172
+      ],
+      [
+       "a",
+       0.118
+      ],
+      [
+       "o",
+       0.101
+      ]
+     ],
+     "vowel_share": 0.361,
+     "q_drop": -7.1966,
+     "q_gap": -7.1603,
+     "above_q99": false,
+     "decode_head": ".foowia.aowb.pm.pofo.vfkorepttmttipaywteaspowwt.ytsdiitt.aow"
+    },
+    {
+     "name": "N1 Madison Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.2,
+     "top3": [
+      [
+       "t",
+       0.2
+      ],
+      [
+       "a",
+       0.15
+      ],
+      [
+       "o",
+       0.122
+      ]
+     ],
+     "vowel_share": 0.356,
+     "q_drop": -7.1457,
+     "q_gap": -7.0896,
+     "above_q99": false,
+     "decode_head": ".maoacs.usas.tp.otwf.ahhtirtsooofaotywaocbasgst.ydanctaa.uoc"
+    },
+    {
+     "name": "N1 Madison Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.154,
+     "top3": [
+      [
+       "t",
+       0.154
+      ],
+      [
+       "a",
+       0.122
+      ],
+      [
+       "o",
+       0.088
+      ]
+     ],
+     "vowel_share": 0.328,
+     "q_drop": -7.6782,
+     "q_gap": -7.5973,
+     "above_q99": false,
+     "decode_head": ".cfasfa.acai.tm.ttpa.eepnfewbbcuhiatftwmvvscaid.focofptw.awn"
+    },
+    {
+     "name": "N1 Monroe First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.127,
+     "top3": [
+      [
+       "t",
+       0.127
+      ],
+      [
+       "i",
+       0.124
+      ],
+      [
+       "o",
+       0.118
+      ]
+     ],
+     "vowel_share": 0.391,
+     "q_drop": -7.5884,
+     "q_gap": -7.5988,
+     "above_q99": false,
+     "decode_head": ".iamgod.matt.mw.cofu.aiiaootifamaewhshafotoaiag.stdoomra.mtb"
+    },
+    {
+     "name": "N1 Monroe First Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.12,
+     "top3": [
+      [
+       "o",
+       0.124
+      ],
+      [
+       "t",
+       0.12
+      ],
+      [
+       "a",
+       0.116
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.6363,
+     "q_gap": -7.6161,
+     "above_q99": false,
+     "decode_head": ".handwe.ooph.et.rgst.jtdcbffuatmswitohobacgoaag.oomtwpio.osa"
+    },
+    {
+     "name": "N1 Monroe Second Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.204,
+     "top3": [
+      [
+       "t",
+       0.204
+      ],
+      [
+       "a",
+       0.086
+      ],
+      [
+       "w",
+       0.084
+      ]
+     ],
+     "vowel_share": 0.257,
+     "q_drop": -7.8117,
+     "q_gap": -7.7793,
+     "above_q99": false,
+     "decode_head": ".ctgttb.fgah.wa.dwss.ntftthsdippptbiwiwwtcogica.wmoatbew.foo"
+    },
+    {
+     "name": "N1 Monroe Third Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.18,
+     "top3": [
+      [
+       "t",
+       0.18
+      ],
+      [
+       "a",
+       0.105
+      ],
+      [
+       "s",
+       0.096
+      ]
+     ],
+     "vowel_share": 0.275,
+     "q_drop": -7.2316,
+     "q_gap": -7.2655,
+     "above_q99": false,
+     "decode_head": ".sianai.cths.bo.oiro.ttpfhviscdtoitpoothlyltpdr.osarasat.cto"
+    },
+    {
+     "name": "N1 Monroe Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.131,
+     "top3": [
+      [
+       "t",
+       0.131
+      ],
+      [
+       "o",
+       0.131
+      ],
+      [
+       "i",
+       0.129
+      ]
+     ],
+     "vowel_share": 0.436,
+     "q_drop": -7.1478,
+     "q_gap": -7.1425,
+     "above_q99": false,
+     "decode_head": ".opiooe.iedf.nq.ofts.atvtsaotdoiteiiybiaobwercl.ysamoioi.ico"
+    },
+    {
+     "name": "N1 Monroe Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.18,
+     "top3": [
+      [
+       "t",
+       0.18
+      ],
+      [
+       "i",
+       0.107
+      ],
+      [
+       "o",
+       0.101
+      ]
+     ],
+     "vowel_share": 0.315,
+     "q_drop": -7.5571,
+     "q_gap": -7.6375,
+     "above_q99": false,
+     "decode_head": ".ginhie.ttmo.tm.aopm.tocnhevcciomoibdzaicbmthtt.ditpitwa.two"
+    },
+    {
+     "name": "N1 Monroe Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.154,
+     "top3": [
+      [
+       "t",
+       0.154
+      ],
+      [
+       "a",
+       0.109
+      ],
+      [
+       "b",
+       0.105
+      ]
+     ],
+     "vowel_share": 0.326,
+     "q_drop": -7.6782,
+     "q_gap": -7.6705,
+     "above_q99": false,
+     "decode_head": ".lihrec.abof.gi.hwfe.ibasbumwettwtltjaitsapbatm.jpbpeaoi.ait"
+    },
+    {
+     "name": "N1 Monroe Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.182,
+     "top3": [
+      [
+       "t",
+       0.182
+      ],
+      [
+       "o",
+       0.146
+      ],
+      [
+       "i",
+       0.116
+      ]
+     ],
+     "vowel_share": 0.382,
+     "q_drop": -7.0428,
+     "q_gap": -7.0257,
+     "above_q99": false,
+     "decode_head": ".mthtca.toor.ci.wcwt.hiiowottotwiirbouowawaofaa.oftoclto.tvn"
+    },
+    {
+     "name": "N1 Monroe Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.185,
+     "top3": [
+      [
+       "t",
+       0.185
+      ],
+      [
+       "w",
+       0.116
+      ],
+      [
+       "i",
+       0.11
+      ]
+     ],
+     "vowel_share": 0.322,
+     "q_drop": -7.4312,
+     "q_gap": -7.4464,
+     "above_q99": false,
+     "decode_head": ".dbwpwa.twrt.eh.mnut.oacoztirisalcdfsdttoanwcft.swshwggt.taw"
+    },
+    {
+     "name": "N1 Monroe Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.182,
+     "top3": [
+      [
+       "t",
+       0.182
+      ],
+      [
+       "a",
+       0.092
+      ],
+      [
+       "o",
+       0.086
+      ]
+     ],
+     "vowel_share": 0.301,
+     "q_drop": -7.5452,
+     "q_gap": -7.5556,
+     "above_q99": false,
+     "decode_head": ".pbiodo.pigc.sr.hqwd.aahotlftmitgmtwaaltbbtieot.aroedtvl.pge"
+    },
+    {
+     "name": "N4 British Spy Letter I",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.142,
+     "top3": [
+      [
+       "a",
+       0.154
+      ],
+      [
+       "t",
+       0.142
+      ],
+      [
+       "m",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.277,
+     "q_drop": -7.6614,
+     "q_gap": -7.6604,
+     "above_q99": false,
+     "decode_head": ".ariepb.taat.tr.spcw.asbrchrmytuaasbutfwammaaao.utbspmff.ttw"
+    },
+    {
+     "name": "N4 British Spy Letter II",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.23,
+     "top3": [
+      [
+       "t",
+       0.23
+      ],
+      [
+       "o",
+       0.09
+      ],
+      [
+       "c",
+       0.084
+      ]
+     ],
+     "vowel_share": 0.285,
+     "q_drop": -7.5747,
+     "q_gap": -7.6526,
+     "above_q99": false,
+     "decode_head": ".bsmutr.fhfs.mc.iccp.pifijpottbtohettbtfrcohwth.tdibtost.fmt"
+    },
+    {
+     "name": "N4 British Spy Letter III",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.193,
+     "top3": [
+      [
+       "t",
+       0.193
+      ],
+      [
+       "a",
+       0.097
+      ],
+      [
+       "o",
+       0.092
+      ]
+     ],
+     "vowel_share": 0.307,
+     "q_drop": -7.3692,
+     "q_gap": -7.3611,
+     "above_q99": false,
+     "decode_head": ".fhsabt.tprw.gt.noos.thsmatsrivfepbahavmnoophft.hbeibhtv.tit"
+    },
+    {
+     "name": "N4 British Spy Letter V",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.178,
+     "top3": [
+      [
+       "t",
+       0.178
+      ],
+      [
+       "o",
+       0.094
+      ],
+      [
+       "p",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.255,
+     "q_drop": -7.6965,
+     "q_gap": -7.7482,
+     "above_q99": false,
+     "decode_head": ".rtrwbo.yort.vd.imtt.attceasfhlhetwpofttpssodwh.omsibwft.yhp"
+    },
+    {
+     "name": "N4 British Spy Letter VII",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.163,
+     "top3": [
+      [
+       "t",
+       0.163
+      ],
+      [
+       "a",
+       0.097
+      ],
+      [
+       "o",
+       0.088
+      ]
+     ],
+     "vowel_share": 0.307,
+     "q_drop": -7.429,
+     "q_gap": -7.4204,
+     "above_q99": false,
+     "decode_head": ".anabot.twhf.cb.iitw.tidtciwtstdfcmolfttpabwsso.lstmoeht.thm"
+    },
+    {
+     "name": "N4 British Spy Letter X",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.191,
+     "top3": [
+      [
+       "t",
+       0.191
+      ],
+      [
+       "a",
+       0.105
+      ],
+      [
+       "i",
+       0.094
+      ]
+     ],
+     "vowel_share": 0.27,
+     "q_drop": -7.5054,
+     "q_gap": -7.6402,
+     "above_q99": false,
+     "decode_head": ".tttmtm.atob.ho.abcs.ahissharswhapowlfwtoaptliw.lkittrlw.atw"
+    },
+    {
+     "name": "N4 British Spy Letter IX",
+     "L": 2560,
+     "share_defined": 1.0,
+     "n_letters": 618,
+     "t_share": 0.21,
+     "top3": [
+      [
+       "t",
+       0.21
+      ],
+      [
+       "o",
+       0.113
+      ],
+      [
+       "a",
+       0.094
+      ]
+     ],
+     "vowel_share": 0.333,
+     "q_drop": -7.313,
+     "q_gap": -7.313,
+     "above_q99": false,
+     "decode_head": "iheiotaioohbataaehaahaibhfcnrotugacofktstroovioufotytfttiomi"
+    },
+    {
+     "name": "N5 Patrick Henry Preface, words 1-300",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "w",
+       0.09
+      ],
+      [
+       "o",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.266,
+     "q_drop": -7.5822,
+     "q_gap": -7.5219,
+     "above_q99": false,
+     "decode_head": ".whrant.hnow.tt.whtn.takinwtbiswbiibttlnbthndot.twccnafl.hot"
+    },
+    {
+     "name": "N5 Patrick Henry Preface, words 301-600",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.206,
+     "top3": [
+      [
+       "t",
+       0.206
+      ],
+      [
+       "a",
+       0.182
+      ],
+      [
+       "o",
+       0.11
+      ]
+     ],
+     "vowel_share": 0.376,
+     "q_drop": -7.2348,
+     "q_gap": -7.2082,
+     "above_q99": false,
+     "decode_head": ".paeoao.tatt.tc.whch.pbjtaictthmaatoretaomaahfw.rvhsaoat.tac"
+    },
+    {
+     "name": "N8 Lady of the Lake, Canto First (The Chase)",
+     "L": 200,
+     "share_defined": 0.739,
+     "n_letters": 457,
+     "t_share": 0.16,
+     "top3": [
+      [
+       "t",
+       0.16
+      ],
+      [
+       "s",
+       0.105
+      ],
+      [
+       "a",
+       0.101
+      ]
+     ],
+     "vowel_share": 0.247,
+     "q_drop": -7.4422,
+     "q_gap": -7.2307,
+     "above_q99": false,
+     "decode_head": ".hotsot.ithh.ct.coh..dilwscsvddb.fmnsaaomnftar..sttsoaea.ihm"
+    },
+    {
+     "name": "N8 Lady of the Lake, Canto Second (The Island)",
+     "L": 200,
+     "share_defined": 0.739,
+     "n_letters": 457,
+     "t_share": 0.166,
+     "top3": [
+      [
+       "t",
+       0.166
+      ],
+      [
+       "s",
+       0.088
+      ],
+      [
+       "w",
+       0.063
+      ]
+     ],
+     "vowel_share": 0.155,
+     "q_drop": -7.8649,
+     "q_gap": -7.9107,
+     "above_q99": false,
+     "decode_head": ".wiygto.rtfs.tb.aat..nrtpsylscfl.rlhbdwfhoittd..bwmmtnhw.rsn"
+    },
+    {
+     "name": "N9 Ivanhoe, Chapter I (from the motto)",
+     "L": 200,
+     "share_defined": 0.739,
+     "n_letters": 457,
+     "t_share": 0.19,
+     "top3": [
+      [
+       "t",
+       0.19
+      ],
+      [
+       "o",
+       0.105
+      ],
+      [
+       "w",
+       0.092
+      ]
+     ],
+     "vowel_share": 0.241,
+     "q_drop": -7.3927,
+     "q_gap": -7.2984,
+     "above_q99": false,
+     "decode_head": ".darbot.phmt.as.tyt..wowrspebteh.ndahopwdoahoe..htsiotrp.pws"
+    },
+    {
+     "name": "N2 Jefferson report, Nelson's 289 initials (Attachment IV)",
+     "L": 289,
+     "share_defined": 0.854,
+     "n_letters": 525,
+     "t_share": 0.272,
+     "top3": [
+      [
+       "t",
+       0.272
+      ],
+      [
+       "o",
+       0.143
+      ],
+      [
+       "a",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.297,
+     "q_drop": -7.2951,
+     "q_gap": -7.3192,
+     "above_q99": false,
+     "decode_head": ".gcttdt.toll.mu.slab.sffrsotltafotturfsttmsoott.rsuedocs.ttt"
+    },
+    {
+     "name": "N2 Jefferson report, first 289 words (Cabell 1856)",
+     "L": 289,
+     "share_defined": 0.854,
+     "n_letters": 528,
+     "t_share": 0.239,
+     "top3": [
+      [
+       "t",
+       0.239
+      ],
+      [
+       "o",
+       0.155
+      ],
+      [
+       "a",
+       0.119
+      ]
+     ],
+     "vowel_share": 0.347,
+     "q_drop": -7.1301,
+     "q_gap": -7.2514,
+     "above_q99": false,
+     "decode_head": ".gtvuws.ttbl.al.sote.amvrootitfsfattrturtmmtfts.rnvswotu.tfa"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.155,
+     "top3": [
+      [
+       "t",
+       0.155
+      ],
+      [
+       "o",
+       0.127
+      ],
+      [
+       "a",
+       0.116
+      ]
+     ],
+     "vowel_share": 0.333,
+     "q_drop": -7.3375,
+     "q_gap": -7.429,
+     "above_q99": false,
+     "decode_head": ".oothhw.bojw.bw.oata.ttwhbpfthaksjwbrahmdhtottg.rawihmhh.bre"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.17,
+     "top3": [
+      [
+       "t",
+       0.17
+      ],
+      [
+       "a",
+       0.11
+      ],
+      [
+       "o",
+       0.092
+      ]
+     ],
+     "vowel_share": 0.328,
+     "q_drop": -7.3839,
+     "q_gap": -7.3601,
+     "above_q99": false,
+     "decode_head": ".tttcrh.ream.tm.osbt.tohpbwretmtpocwimwbabdeomp.ithurhbw.rta"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.24,
+     "top3": [
+      [
+       "t",
+       0.24
+      ],
+      [
+       "a",
+       0.135
+      ],
+      [
+       "o",
+       0.11
+      ]
+     ],
+     "vowel_share": 0.358,
+     "q_drop": -7.4673,
+     "q_gap": -7.4994,
+     "above_q99": false,
+     "decode_head": ".ocottw.iamd.lt.chta.oarfwciaobdauihtatttataobo.tiptttdt.iou"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "o",
+       0.155
+      ],
+      [
+       "a",
+       0.127
+      ]
+     ],
+     "vowel_share": 0.375,
+     "q_drop": -7.3915,
+     "q_gap": -7.3992,
+     "above_q99": false,
+     "decode_head": ".wahhch.udto.ah.dwom.ltowoeitotonphcmthaatbdtta.mfkocoph.uwi"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.14,
+     "top3": [
+      [
+       "a",
+       0.146
+      ],
+      [
+       "t",
+       0.14
+      ],
+      [
+       "o",
+       0.139
+      ]
+     ],
+     "vowel_share": 0.401,
+     "q_drop": -7.1722,
+     "q_gap": -7.1485,
+     "above_q99": false,
+     "decode_head": ".iboioc.adlt.aa.topc.ohckfdsmoutpseoithtbbodlhg.iartofah.act"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.15,
+     "top3": [
+      [
+       "a",
+       0.165
+      ],
+      [
+       "t",
+       0.15
+      ],
+      [
+       "o",
+       0.12
+      ]
+     ],
+     "vowel_share": 0.386,
+     "q_drop": -7.3787,
+     "q_gap": -7.4155,
+     "above_q99": false,
+     "decode_head": ".awaaco.haaf.tg.ldho.ooarciwbftaepdfslcuootaoha.sbofctwc.hom"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.208,
+     "top3": [
+      [
+       "t",
+       0.208
+      ],
+      [
+       "a",
+       0.155
+      ],
+      [
+       "o",
+       0.114
+      ]
+     ],
+     "vowel_share": 0.363,
+     "q_drop": -7.1483,
+     "q_gap": -7.1542,
+     "above_q99": false,
+     "decode_head": ".fittpt.hahw.du.ttot.hcaltbdttwaacdttclouatasoe.thoppptl.hsa"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.182,
+     "top3": [
+      [
+       "t",
+       0.182
+      ],
+      [
+       "a",
+       0.139
+      ],
+      [
+       "o",
+       0.099
+      ]
+     ],
+     "vowel_share": 0.328,
+     "q_drop": -7.3311,
+     "q_gap": -7.3664,
+     "above_q99": false,
+     "decode_head": ".stccsl.aaca.da.buto.stpatdtalottoutioadhccatha.ihlostba.apb"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.174,
+     "top3": [
+      [
+       "t",
+       0.174
+      ],
+      [
+       "o",
+       0.122
+      ],
+      [
+       "a",
+       0.103
+      ]
+     ],
+     "vowel_share": 0.307,
+     "q_drop": -7.3461,
+     "q_gap": -7.4439,
+     "above_q99": false,
+     "decode_head": ".omtopa.gtou.ah.atha.twsdtuibfdcicolwfodhwttbpw.wpasplto.giw"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.167,
+     "top3": [
+      [
+       "t",
+       0.167
+      ],
+      [
+       "a",
+       0.135
+      ],
+      [
+       "o",
+       0.107
+      ]
+     ],
+     "vowel_share": 0.367,
+     "q_drop": -7.4105,
+     "q_gap": -7.3882,
+     "above_q99": false,
+     "decode_head": ".cwcfob.acwt.ff.psmj.bmtffatwtuapisjimtdpatcteh.intiosht.apu"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.144,
+     "top3": [
+      [
+       "a",
+       0.174
+      ],
+      [
+       "o",
+       0.146
+      ],
+      [
+       "t",
+       0.144
+      ]
+     ],
+     "vowel_share": 0.434,
+     "q_drop": -7.3569,
+     "q_gap": -7.379,
+     "above_q99": false,
+     "decode_head": ".aaoptj.oota.dt.tftb.acwtttcosiuotaftwbuefaobie.tpaataab.oow"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.154,
+     "top3": [
+      [
+       "t",
+       0.154
+      ],
+      [
+       "o",
+       0.15
+      ],
+      [
+       "a",
+       0.127
+      ]
+     ],
+     "vowel_share": 0.412,
+     "q_drop": -7.2202,
+     "q_gap": -7.1842,
+     "above_q99": false,
+     "decode_head": ".optfwf.aosa.uo.bcfr.mofaurfcamftottctjitiuoaba.ceonwrtj.ato"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.081,
+     "top3": [
+      [
+       "e",
+       0.135
+      ],
+      [
+       "s",
+       0.107
+      ],
+      [
+       "n",
+       0.094
+      ]
+     ],
+     "vowel_share": 0.369,
+     "q_drop": -6.865,
+     "q_gap": -6.8159,
+     "above_q99": false,
+     "decode_head": ".neeilo.topp.ti.vrnl.hsbndoimsieihffterneeeoaey.tsoilnbr.teo"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.079,
+     "top3": [
+      [
+       "e",
+       0.161
+      ],
+      [
+       "s",
+       0.107
+      ],
+      [
+       "n",
+       0.081
+      ]
+     ],
+     "vowel_share": 0.416,
+     "q_drop": -6.8134,
+     "q_gap": -6.7591,
+     "above_q99": false,
+     "decode_head": ".drsoer.auer.hn.erse.asldfftoinesutoitrtsrnuvsr.isnoesyr.ats"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.105,
+     "top3": [
+      [
+       "e",
+       0.165
+      ],
+      [
+       "t",
+       0.105
+      ],
+      [
+       "n",
+       0.103
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -6.922,
+     "q_gap": -6.9431,
+     "above_q99": false,
+     "decode_head": ".cmsntr.grte.ej.behn.vieiotisntnumhroiehsyareea.oidntire.get"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.062,
+     "top3": [
+      [
+       "e",
+       0.124
+      ],
+      [
+       "s",
+       0.105
+      ],
+      [
+       "r",
+       0.094
+      ]
+     ],
+     "vowel_share": 0.388,
+     "q_drop": -7.0675,
+     "q_gap": -7.1369,
+     "above_q99": false,
+     "decode_head": ".ftdirv.nfir.en.guhc.nnsigiccesrhedaubasfsbfonr.urowrsaa.ner"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.086,
+     "top3": [
+      [
+       "s",
+       0.112
+      ],
+      [
+       "n",
+       0.103
+      ],
+      [
+       "e",
+       0.099
+      ]
+     ],
+     "vowel_share": 0.335,
+     "q_drop": -6.9185,
+     "q_gap": -7.0061,
+     "above_q99": false,
+     "decode_head": ".aiinsa.grte.sg.oreu.tdtoestisiirmigcivsahrrnut.cfnastsv.grc"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.864,
+     "n_letters": 534,
+     "t_share": 0.109,
+     "top3": [
+      [
+       "t",
+       0.109
+      ],
+      [
+       "e",
+       0.103
+      ],
+      [
+       "r",
+       0.099
+      ]
+     ],
+     "vowel_share": 0.376,
+     "q_drop": -6.6404,
+     "q_gap": -6.5055,
+     "above_q99": true,
+     "decode_head": ".leahtg.uoai.ss.nfit.hihnstiltnneesettaireiotno.taortrea.usi"
+    }
+   ]
+  },
+  "B1p2_207": {
+   "T": 2.7858,
+   "threshold_T_family": 3.9002,
+   "crosses": false,
+   "p_familywise": 0.324,
+   "n_above_q99": 2,
+   "samples": [
+    {
+     "name": "N1 Jefferson First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.181,
+     "top3": [
+      [
+       "t",
+       0.181
+      ],
+      [
+       "a",
+       0.131
+      ],
+      [
+       "w",
+       0.086
+      ]
+     ],
+     "vowel_share": 0.321,
+     "q_drop": -7.2992,
+     "q_gap": -7.1844,
+     "above_q99": false,
+     "decode_head": ".wia.m.ftf.npd...uftpc.cwotcw..to.m.tfme..arow.fvift...a.tmd"
+    },
+    {
+     "name": "N1 Jefferson First Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.199,
+     "top3": [
+      [
+       "t",
+       0.199
+      ],
+      [
+       "a",
+       0.145
+      ],
+      [
+       "o",
+       0.127
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.1558,
+     "q_gap": -7.4764,
+     "above_q99": false,
+     "decode_head": ".woq.i.mof.ftr...ifasg.hantia..ob.l.iowt..bait.huowa...o.ilt"
+    },
+    {
+     "name": "N1 Jefferson Second Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.145,
+     "top3": [
+      [
+       "t",
+       0.145
+      ],
+      [
+       "o",
+       0.145
+      ],
+      [
+       "a",
+       0.109
+      ]
+     ],
+     "vowel_share": 0.367,
+     "q_drop": -7.1923,
+     "q_gap": -7.1256,
+     "above_q99": false,
+     "decode_head": ".gwo.s.swl.pho...wlsfo.ftfsat..fi.y.dtfo..ytbe.mfwai...a.dyi"
+    },
+    {
+     "name": "N1 Jefferson Third Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.222,
+     "top3": [
+      [
+       "t",
+       0.222
+      ],
+      [
+       "o",
+       0.14
+      ],
+      [
+       "a",
+       0.127
+      ]
+     ],
+     "vowel_share": 0.303,
+     "q_drop": -7.2644,
+     "q_gap": -7.282,
+     "above_q99": false,
+     "decode_head": ".oom.s.day.tst...cytct.wnlfrn..ft.t.sift..nabo.ttoct...p.sta"
+    },
+    {
+     "name": "N1 Jefferson Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.208,
+     "top3": [
+      [
+       "t",
+       0.208
+      ],
+      [
+       "w",
+       0.095
+      ],
+      [
+       "o",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.276,
+     "q_drop": -7.8295,
+     "q_gap": -8.0563,
+     "above_q99": false,
+     "decode_head": ".nwc.t.hob.ttt...abhpn.odjohd..wi.l.cbta..nhwo.lbwit...t.cla"
+    },
+    {
+     "name": "N1 Jefferson Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "o",
+       0.131
+      ],
+      [
+       "m",
+       0.118
+      ]
+     ],
+     "vowel_share": 0.308,
+     "q_drop": -7.7843,
+     "q_gap": -7.7013,
+     "above_q99": false,
+     "decode_head": ".oct.t.rtm.ttt...fmwdt.ooomao..qa.i.mtnb..hcwo.tnccw...s.mih"
+    },
+    {
+     "name": "N1 Jefferson Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.217,
+     "top3": [
+      [
+       "t",
+       0.217
+      ],
+      [
+       "o",
+       0.167
+      ],
+      [
+       "a",
+       0.118
+      ]
+     ],
+     "vowel_share": 0.403,
+     "q_drop": -7.1594,
+     "q_gap": -6.9631,
+     "above_q99": false,
+     "decode_head": ".tto.s.ato.tob...aoaha.tawpoa..te.m.tawi..awfy.lotot...r.tms"
+    },
+    {
+     "name": "N1 Jefferson Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.131,
+     "top3": [
+      [
+       "t",
+       0.131
+      ],
+      [
+       "o",
+       0.109
+      ],
+      [
+       "a",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.303,
+     "q_drop": -7.2953,
+     "q_gap": -7.0788,
+     "above_q99": false,
+     "decode_head": ".tsm.t.twi.ifo...wibho.thtath..mf.m.dtba..wpvi.sosjm...a.dmy"
+    },
+    {
+     "name": "N1 Jefferson Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "a",
+       0.154
+      ],
+      [
+       "s",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.299,
+     "q_drop": -7.1796,
+     "q_gap": -7.2598,
+     "above_q99": false,
+     "decode_head": ".lso.f.ouw.tdt...fwaca.sfywlf..ts.c.altc..poup.atsot...p.aca"
+    },
+    {
+     "name": "N1 Jefferson Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.158,
+     "top3": [
+      [
+       "t",
+       0.158
+      ],
+      [
+       "o",
+       0.113
+      ],
+      [
+       "w",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.317,
+     "q_drop": -7.2036,
+     "q_gap": -6.8076,
+     "above_q99": false,
+     "decode_head": ".wlo.o.moc.aor...wcwwc.otemot..ap.o.mnbg..pmar.wbltc...i.moo"
+    },
+    {
+     "name": "N1 Madison First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.213,
+     "top3": [
+      [
+       "t",
+       0.213
+      ],
+      [
+       "a",
+       0.163
+      ],
+      [
+       "o",
+       0.118
+      ]
+     ],
+     "vowel_share": 0.371,
+     "q_drop": -7.4348,
+     "q_gap": -7.4516,
+     "above_q99": false,
+     "decode_head": ".tmt.a.rgd.ano...tdato.twpaiw..ed.t.tmta..tabt.ntmtp...t.tti"
+    },
+    {
+     "name": "N1 Madison First Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.222,
+     "top3": [
+      [
+       "t",
+       0.222
+      ],
+      [
+       "a",
+       0.118
+      ],
+      [
+       "i",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.317,
+     "q_drop": -7.096,
+     "q_gap": -6.9235,
+     "above_q99": false,
+     "decode_head": ".ptm.t.hfi.tat...tiwha.nrobar..os.t.tiat..wset.iptaf...b.ttn"
+    },
+    {
+     "name": "N1 Madison Second Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.154,
+     "top3": [
+      [
+       "a",
+       0.154
+      ],
+      [
+       "t",
+       0.154
+      ],
+      [
+       "o",
+       0.136
+      ]
+     ],
+     "vowel_share": 0.462,
+     "q_drop": -7.6539,
+     "q_gap": -7.5344,
+     "above_q99": false,
+     "decode_head": ".aom.w.rea.loi...eatwt.hjmawj..pa.t.itta..waat.dnoop...i.ita"
+    },
+    {
+     "name": "N1 Madison Third Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.231,
+     "top3": [
+      [
+       "t",
+       0.231
+      ],
+      [
+       "o",
+       0.081
+      ],
+      [
+       "f",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.195,
+     "q_drop": -7.7952,
+     "q_gap": -7.836,
+     "above_q99": false,
+     "decode_head": ".tti.i.fny.obf...cyath.oaypta..sc.d.topy..ocot.cttta...t.tdr"
+    },
+    {
+     "name": "N1 Madison Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.136,
+     "top3": [
+      [
+       "t",
+       0.136
+      ],
+      [
+       "i",
+       0.131
+      ],
+      [
+       "w",
+       0.104
+      ]
+     ],
+     "vowel_share": 0.33,
+     "q_drop": -7.5079,
+     "q_gap": -7.6133,
+     "above_q99": false,
+     "decode_head": ".tmi.t.dhw.aih...owist.vrwbpr..iw.i.odat..tpta.cbmrb...i.oid"
+    },
+    {
+     "name": "N1 Madison Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.186,
+     "top3": [
+      [
+       "t",
+       0.186
+      ],
+      [
+       "a",
+       0.122
+      ],
+      [
+       "w",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.285,
+     "q_drop": -7.602,
+     "q_gap": -7.364,
+     "above_q99": false,
+     "decode_head": ".rps.c.tio.tdb...togua.tntiwn..sa.c.smtt..bwws.lrpaa...a.scp"
+    },
+    {
+     "name": "N1 Madison Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.231,
+     "top3": [
+      [
+       "t",
+       0.231
+      ],
+      [
+       "a",
+       0.09
+      ],
+      [
+       "w",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.262,
+     "q_drop": -7.2852,
+     "q_gap": -7.3338,
+     "above_q99": false,
+     "decode_head": ".nwb.l.ibt.wfs...mtabs.sfhttf..tt.t.ccww..tpei.tfwer...t.cto"
+    },
+    {
+     "name": "N1 Madison Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.244,
+     "top3": [
+      [
+       "t",
+       0.244
+      ],
+      [
+       "i",
+       0.1
+      ],
+      [
+       "o",
+       0.081
+      ]
+     ],
+     "vowel_share": 0.258,
+     "q_drop": -7.5975,
+     "q_gap": -7.2488,
+     "above_q99": false,
+     "decode_head": ".hnv.w.ftt.iot...tttep.tbitob..wt.h.twpy..okci.ovnwi...s.thp"
+    },
+    {
+     "name": "N1 Madison Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.222,
+     "top3": [
+      [
+       "t",
+       0.222
+      ],
+      [
+       "a",
+       0.204
+      ],
+      [
+       "s",
+       0.113
+      ]
+     ],
+     "vowel_share": 0.362,
+     "q_drop": -6.9614,
+     "q_gap": -6.9106,
+     "above_q99": false,
+     "decode_head": ".caa.c.oha.ccf...haott.patita..os.m.oaob..ahpg.ttasu...c.oma"
+    },
+    {
+     "name": "N1 Madison Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.14,
+     "top3": [
+      [
+       "t",
+       0.14
+      ],
+      [
+       "i",
+       0.095
+      ],
+      [
+       "a",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.285,
+     "q_drop": -7.48,
+     "q_gap": -6.7989,
+     "above_q99": true,
+     "decode_head": ".mde.n.ohd.ffh...rduiw.mlptil..sb.a.biaa..fpid.indib...s.bas"
+    },
+    {
+     "name": "N1 Monroe First Inaugural Address",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.14,
+     "top3": [
+      [
+       "t",
+       0.14
+      ],
+      [
+       "a",
+       0.113
+      ],
+      [
+       "o",
+       0.104
+      ]
+     ],
+     "vowel_share": 0.344,
+     "q_drop": -7.4281,
+     "q_gap": -7.2402,
+     "above_q99": false,
+     "decode_head": ".ooa.b.wtt.oca...stmpt.timdwi..oi.m.fiwn..aiso.heoat...c.fmo"
+    },
+    {
+     "name": "N1 Monroe First Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.077,
+     "top3": [
+      [
+       "a",
+       0.19
+      ],
+      [
+       "s",
+       0.095
+      ],
+      [
+       "o",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.371,
+     "q_drop": -7.6901,
+     "q_gap": -7.5913,
+     "above_q99": false,
+     "decode_head": ".waj.a.wia.wws...namcf.osppas..ou.c.aais..adpb.boaal...w.acg"
+    },
+    {
+     "name": "N1 Monroe Second Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "o",
+       0.109
+      ],
+      [
+       "a",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.312,
+     "q_drop": -7.5323,
+     "q_gap": -7.6408,
+     "above_q99": false,
+     "decode_head": ".ctn.o.ttf.tbp...afpos.cobnco..wd.p.iybd..tfht.catct...f.ipo"
+    },
+    {
+     "name": "N1 Monroe Third Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "s",
+       0.095
+      ],
+      [
+       "i",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.267,
+     "q_drop": -7.4731,
+     "q_gap": -7.3641,
+     "above_q99": false,
+     "decode_head": ".awt.o.ttw.awo...pwtsi.nespse..as.h.cita..iphl.iuwdf...d.chl"
+    },
+    {
+     "name": "N1 Monroe Fourth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.136,
+     "top3": [
+      [
+       "a",
+       0.154
+      ],
+      [
+       "t",
+       0.136
+      ],
+      [
+       "i",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.385,
+     "q_drop": -7.6222,
+     "q_gap": -7.7345,
+     "above_q99": false,
+     "decode_head": ".oaa.o.ptr.ogt...criro.upiuap..at.r.daia..pvta.jsacw...b.drw"
+    },
+    {
+     "name": "N1 Monroe Second Inaugural Address",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.181,
+     "top3": [
+      [
+       "t",
+       0.181
+      ],
+      [
+       "m",
+       0.1
+      ],
+      [
+       "a",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.276,
+     "q_drop": -7.6342,
+     "q_gap": -7.8015,
+     "above_q99": false,
+     "decode_head": ".mat.o.ebw.igm...swoov.aptpip..tc.a.criw..icot.ttatt...i.cam"
+    },
+    {
+     "name": "N1 Monroe Fifth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.127,
+     "top3": [
+      [
+       "t",
+       0.127
+      ],
+      [
+       "a",
+       0.118
+      ],
+      [
+       "b",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.344,
+     "q_drop": -7.6915,
+     "q_gap": -8.1077,
+     "above_q99": false,
+     "decode_head": ".gci.t.slo.euw...potsm.adatsd..aw.w.eplh..iate.cictm...v.ewp"
+    },
+    {
+     "name": "N1 Monroe Sixth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "o",
+       0.158
+      ],
+      [
+       "i",
+       0.154
+      ]
+     ],
+     "vowel_share": 0.462,
+     "q_drop": -6.8907,
+     "q_gap": -6.7205,
+     "above_q99": false,
+     "decode_head": ".tmh.n.pbd.cwi...cdwct.talita..mt.h.oari..tips.iomai...r.oha"
+    },
+    {
+     "name": "N1 Monroe Seventh Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.154,
+     "top3": [
+      [
+       "t",
+       0.154
+      ],
+      [
+       "i",
+       0.136
+      ],
+      [
+       "o",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.389,
+     "q_drop": -7.4265,
+     "q_gap": -7.4779,
+     "above_q99": false,
+     "decode_head": ".ooo.w.ttv.wtl...ivaei.pegeve..cr.t.iidp..bcfc.edofa...w.itn"
+    },
+    {
+     "name": "N1 Monroe Eighth Annual Message",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.167,
+     "top3": [
+      [
+       "t",
+       0.167
+      ],
+      [
+       "o",
+       0.122
+      ],
+      [
+       "a",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.276,
+     "q_drop": -7.9393,
+     "q_gap": -7.9431,
+     "above_q99": false,
+     "decode_head": ".aca.e.tta.dgg...vatef.cftstf..ht.t.moty..bhfo.ohcoe...v.mtt"
+    },
+    {
+     "name": "N4 British Spy Letter I",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.131,
+     "top3": [
+      [
+       "a",
+       0.14
+      ],
+      [
+       "t",
+       0.131
+      ],
+      [
+       "w",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.303,
+     "q_drop": -7.5145,
+     "q_gap": -7.7886,
+     "above_q99": false,
+     "decode_head": ".fwa.w.ici.poa...ciutr.rbmhtb..dm.m.yxsh..rbti.hdwah...t.ymm"
+    },
+    {
+     "name": "N4 British Spy Letter II",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.199,
+     "top3": [
+      [
+       "t",
+       0.199
+      ],
+      [
+       "o",
+       0.109
+      ],
+      [
+       "c",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.321,
+     "q_drop": -7.5865,
+     "q_gap": -7.7321,
+     "above_q99": false,
+     "decode_head": ".ebp.t.eti.tto...eitoo.icocsc..dt.u.ttep..sfpi.tmbtc...t.tuo"
+    },
+    {
+     "name": "N4 British Spy Letter III",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "o",
+       0.104
+      ],
+      [
+       "i",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.339,
+     "q_drop": -7.3075,
+     "q_gap": -7.3828,
+     "above_q99": false,
+     "decode_head": ".abt.t.itt.bte...itfts.drhphr..sr.t.iabv..hsoh.tibfc...a.ito"
+    },
+    {
+     "name": "N4 British Spy Letter V",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.19,
+     "top3": [
+      [
+       "t",
+       0.19
+      ],
+      [
+       "o",
+       0.104
+      ],
+      [
+       "i",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.312,
+     "q_drop": -7.4405,
+     "q_gap": -7.466,
+     "above_q99": false,
+     "decode_head": ".cia.p.nmt.bte...tthhs.hwwvpw..sf.y.htwo..ttot.obiwo...a.hys"
+    },
+    {
+     "name": "N4 British Spy Letter VII",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.131,
+     "top3": [
+      [
+       "t",
+       0.131
+      ],
+      [
+       "a",
+       0.122
+      ],
+      [
+       "w",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.285,
+     "q_drop": -7.7823,
+     "q_gap": -7.4543,
+     "above_q99": false,
+     "decode_head": ".abt.m.efa.oof...hadaw.utesrt..dt.y.sdmc..ndvw.habst...t.syb"
+    },
+    {
+     "name": "N4 British Spy Letter X",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.131,
+     "top3": [
+      [
+       "t",
+       0.131
+      ],
+      [
+       "i",
+       0.122
+      ],
+      [
+       "a",
+       0.104
+      ]
+     ],
+     "vowel_share": 0.308,
+     "q_drop": -7.1604,
+     "q_gap": -7.2852,
+     "above_q99": false,
+     "decode_head": ".oha.w.ltf.tba...cfhla.rdrbld..lr.f.sloe..tite.ochin...t.sfp"
+    },
+    {
+     "name": "N4 British Spy Letter IX",
+     "L": 2560,
+     "share_defined": 0.997,
+     "n_letters": 312,
+     "t_share": 0.183,
+     "top3": [
+      [
+       "t",
+       0.183
+      ],
+      [
+       "o",
+       0.122
+      ],
+      [
+       "a",
+       0.106
+      ]
+     ],
+     "vowel_share": 0.353,
+     "q_drop": -7.1589,
+     "q_gap": -7.1373,
+     "above_q99": false,
+     "decode_head": "ieaaoijsctjtugptamtubntlsfrosiawrtttoicldnebrtnafaitohottoto"
+    },
+    {
+     "name": "N5 Patrick Henry Preface, words 1-300",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.176,
+     "top3": [
+      [
+       "t",
+       0.176
+      ],
+      [
+       "o",
+       0.104
+      ],
+      [
+       "i",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.312,
+     "q_drop": -7.4733,
+     "q_gap": -7.4089,
+     "above_q99": false,
+     "decode_head": ".ptt.t.dct.nbb...rtwvt.wcawtc..rb.w.itio..hkau.totoo...m.iwh"
+    },
+    {
+     "name": "N5 Patrick Henry Preface, words 301-600",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.24,
+     "top3": [
+      [
+       "t",
+       0.24
+      ],
+      [
+       "a",
+       0.186
+      ],
+      [
+       "o",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.339,
+     "q_drop": -7.1778,
+     "q_gap": -7.0031,
+     "above_q99": false,
+     "decode_head": ".crp.c.sgm.ava...tmmuc.osotws..mt.o.twto..ajte.afrff...w.toa"
+    },
+    {
+     "name": "N8 Lady of the Lake, Canto First (The Chase)",
+     "L": 200,
+     "share_defined": 0.565,
+     "n_letters": 177,
+     "t_share": 0.164,
+     "top3": [
+      [
+       "t",
+       0.164
+      ],
+      [
+       "s",
+       0.102
+      ],
+      [
+       "o",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.192,
+     "q_drop": -8.0213,
+     "q_gap": -8.3629,
+     "above_q99": false,
+     "decode_head": ".gcd.m.has.ow....osbts.o.atd...tv.r.dtmo..olu....cr....w.drf"
+    },
+    {
+     "name": "N8 Lady of the Lake, Canto Second (The Island)",
+     "L": 200,
+     "share_defined": 0.565,
+     "n_letters": 177,
+     "t_share": 0.158,
+     "top3": [
+      [
+       "t",
+       0.158
+      ],
+      [
+       "m",
+       0.096
+      ],
+      [
+       "b",
+       0.096
+      ]
+     ],
+     "vowel_share": 0.169,
+     "q_drop": -8.1198,
+     "q_gap": -8.0001,
+     "above_q99": false,
+     "decode_head": ".lbn.n.tmb.tn....mblsl.t.nop...ts.i.crli..itb....bd....t.cii"
+    },
+    {
+     "name": "N9 Ivanhoe, Chapter I (from the motto)",
+     "L": 200,
+     "share_defined": 0.565,
+     "n_letters": 177,
+     "t_share": 0.181,
+     "top3": [
+      [
+       "t",
+       0.181
+      ],
+      [
+       "o",
+       0.113
+      ],
+      [
+       "w",
+       0.079
+      ]
+     ],
+     "vowel_share": 0.277,
+     "q_drop": -7.8089,
+     "q_gap": -7.97,
+     "above_q99": false,
+     "decode_head": ".asw.s.toi.od....cihse.d.tpo...tb.t.tudf..awb....se....b.tta"
+    },
+    {
+     "name": "N2 Jefferson report, Nelson's 289 initials (Attachment IV)",
+     "L": 289,
+     "share_defined": 0.7,
+     "n_letters": 217,
+     "t_share": 0.263,
+     "top3": [
+      [
+       "t",
+       0.263
+      ],
+      [
+       "o",
+       0.189
+      ],
+      [
+       "l",
+       0.097
+      ]
+     ],
+     "vowel_share": 0.327,
+     "q_drop": -7.2463,
+     "q_gap": -7.0896,
+     "above_q99": false,
+     "decode_head": ".ovs.t.a.l.dvo...olfft.ftooat..al.f.tato..cfst.tavto...t.tfs"
+    },
+    {
+     "name": "N2 Jefferson report, first 289 words (Cabell 1856)",
+     "L": 289,
+     "share_defined": 0.7,
+     "n_letters": 219,
+     "t_share": 0.228,
+     "top3": [
+      [
+       "t",
+       0.228
+      ],
+      [
+       "o",
+       0.174
+      ],
+      [
+       "a",
+       0.132
+      ]
+     ],
+     "vowel_share": 0.393,
+     "q_drop": -6.6539,
+     "q_gap": -6.2289,
+     "above_q99": true,
+     "decode_head": ".toa.a.aal.wrf...olstt.aiofti..ai.a.tato..tvne.ltoti...c.tam"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.167,
+     "top3": [
+      [
+       "t",
+       0.167
+      ],
+      [
+       "o",
+       0.127
+      ],
+      [
+       "w",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.303,
+     "q_drop": -7.2179,
+     "q_gap": -7.4078,
+     "above_q99": false,
+     "decode_head": ".tot.e.thb.hfs...sbkff.tsmpcs..it.t.hawo..owof.dbotd...o.htt"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.199,
+     "top3": [
+      [
+       "t",
+       0.199
+      ],
+      [
+       "a",
+       0.09
+      ],
+      [
+       "o",
+       0.077
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.4498,
+     "q_gap": -7.6278,
+     "above_q99": false,
+     "decode_head": ".cut.a.oae.rtp...aettr.athnat..ee.b.tocw..thap.itumt...b.tbd"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.226,
+     "top3": [
+      [
+       "t",
+       0.226
+      ],
+      [
+       "a",
+       0.158
+      ],
+      [
+       "o",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.2121,
+     "q_gap": -7.6382,
+     "above_q99": false,
+     "decode_head": ".owo.u.wta.tta...cadri.itthct..sa.t.obih..crit.tawbt...b.ott"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.172,
+     "top3": [
+      [
+       "t",
+       0.172
+      ],
+      [
+       "o",
+       0.167
+      ],
+      [
+       "a",
+       0.136
+      ]
+     ],
+     "vowel_share": 0.389,
+     "q_drop": -7.2902,
+     "q_gap": -7.2978,
+     "above_q99": false,
+     "decode_head": ".tal.i.omt.can...atofi.wbobub..ut.t.ohhr..aooo.ibatl...f.otb"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.136,
+     "top3": [
+      [
+       "t",
+       0.136
+      ],
+      [
+       "o",
+       0.131
+      ],
+      [
+       "a",
+       0.127
+      ]
+     ],
+     "vowel_share": 0.357,
+     "q_drop": -7.2131,
+     "q_gap": -7.3978,
+     "above_q99": false,
+     "decode_head": ".apo.t.wtb.ocp...abtis.hsfahs..dm.e.oeeo..bcct.asphi...c.oeo"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 994 'sexes', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.167,
+     "top3": [
+      [
+       "t",
+       0.167
+      ],
+      [
+       "a",
+       0.163
+      ],
+      [
+       "o",
+       0.095
+      ]
+     ],
+     "vowel_share": 0.403,
+     "q_drop": -7.3861,
+     "q_gap": -7.2765,
+     "above_q99": false,
+     "decode_head": ".bso.m.ict.cne...stafw.httaht..ob.o.ftdw..waai.oasha...t.fot"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.145,
+     "top3": [
+      [
+       "a",
+       0.176
+      ],
+      [
+       "t",
+       0.145
+      ],
+      [
+       "o",
+       0.131
+      ]
+     ],
+     "vowel_share": 0.412,
+     "q_drop": -7.3815,
+     "q_gap": -7.319,
+     "above_q99": false,
+     "decode_head": ".toh.a.sop.pfa...fpapd.hapaaa..ot.s.twdo..iata.rcoou...a.tst"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.181,
+     "top3": [
+      [
+       "t",
+       0.181
+      ],
+      [
+       "a",
+       0.154
+      ],
+      [
+       "o",
+       0.113
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.5681,
+     "q_gap": -7.5261,
+     "above_q99": false,
+     "decode_head": ".mcs.b.oaa.smt...tatht.ettdbt..oa.r.lhuo..tpot.iicht...t.lrc"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.172,
+     "top3": [
+      [
+       "t",
+       0.172
+      ],
+      [
+       "a",
+       0.145
+      ],
+      [
+       "o",
+       0.136
+      ]
+     ],
+     "vowel_share": 0.367,
+     "q_drop": -7.0718,
+     "q_gap": -6.9486,
+     "above_q99": false,
+     "decode_head": ".bat.w.ocw.pti...pwcbi.toltoo..gb.o.fhol..mswt.atapb...t.fot"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.195,
+     "top3": [
+      [
+       "t",
+       0.195
+      ],
+      [
+       "a",
+       0.127
+      ],
+      [
+       "o",
+       0.1
+      ]
+     ],
+     "vowel_share": 0.317,
+     "q_drop": -7.3901,
+     "q_gap": -7.5029,
+     "above_q99": false,
+     "decode_head": ".tfb.u.otg.otp...agapt.ahsooh..mw.e.tasa..wtpl.snfet...t.tet"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.068,
+     "top3": [
+      [
+       "o",
+       0.195
+      ],
+      [
+       "a",
+       0.176
+      ],
+      [
+       "s",
+       0.086
+      ]
+     ],
+     "vowel_share": 0.502,
+     "q_drop": -7.0101,
+     "q_gap": -6.8989,
+     "above_q99": false,
+     "decode_head": ".wia.w.cia.tbo...aauac.jmafpm..vo.l.seao..awso.ooiia...u.sla"
+    },
+    {
+     "name": "N11 DoI (Hart), words from 822 'fundamentally', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.199,
+     "top3": [
+      [
+       "t",
+       0.199
+      ],
+      [
+       "a",
+       0.145
+      ],
+      [
+       "o",
+       0.14
+      ]
+     ],
+     "vowel_share": 0.421,
+     "q_drop": -7.1721,
+     "q_gap": -7.1715,
+     "above_q99": false,
+     "decode_head": ".atm.o.aoe.wot...fefef.fjralj..lc.i.aatc..pfan.oatba...b.aiu"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift -1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.109,
+     "top3": [
+      [
+       "e",
+       0.167
+      ],
+      [
+       "t",
+       0.109
+      ],
+      [
+       "i",
+       0.104
+      ]
+     ],
+     "vowel_share": 0.412,
+     "q_drop": -6.5279,
+     "q_gap": -6.8011,
+     "above_q99": false,
+     "decode_head": ".ruh.o.dee.ldi...seewi.jrnedr..em.n.syfc..ebrt.aiuen...e.sne"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +0",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.059,
+     "top3": [
+      [
+       "o",
+       0.14
+      ],
+      [
+       "e",
+       0.136
+      ],
+      [
+       "s",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.448,
+     "q_drop": -7.1114,
+     "q_gap": -7.0579,
+     "above_q99": false,
+     "decode_head": ".mma.s.cao.ers...eoeht.uospoo..so.s.isto..rlki.ynmsf...d.isn"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', forwards, shift +1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.059,
+     "top3": [
+      [
+       "e",
+       0.163
+      ],
+      [
+       "n",
+       0.131
+      ],
+      [
+       "r",
+       0.081
+      ]
+     ],
+     "vowel_share": 0.407,
+     "q_drop": -7.1262,
+     "q_gap": -6.8964,
+     "above_q99": false,
+     "decode_head": ".sbv.t.otp.teu...xpnii.rfienf..as.w.nthn..meeo.debei...f.nwa"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift -1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.036,
+     "top3": [
+      [
+       "e",
+       0.145
+      ],
+      [
+       "n",
+       0.113
+      ],
+      [
+       "s",
+       0.109
+      ]
+     ],
+     "vowel_share": 0.348,
+     "q_drop": -7.0642,
+     "q_gap": -7.2604,
+     "above_q99": false,
+     "decode_head": ".nhn.r.oss.rah...esrsc.mhsoeh..lc.o.eudn..tsen.mlhnr...e.eob"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +0",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.1,
+     "top3": [
+      [
+       "s",
+       0.122
+      ],
+      [
+       "e",
+       0.118
+      ],
+      [
+       "r",
+       0.109
+      ]
+     ],
+     "vowel_share": 0.371,
+     "q_drop": -6.8735,
+     "q_gap": -6.7198,
+     "above_q99": false,
+     "decode_head": ".tet.c.foa.snr...saibt.oetwae..ai.f.siio..iths.sleue...s.sfr"
+    },
+    {
+     "name": "N11 DoI (Hart), letters from 'sexes', backwards, shift +1",
+     "L": 300,
+     "share_defined": 0.706,
+     "n_letters": 221,
+     "t_share": 0.077,
+     "top3": [
+      [
+       "e",
+       0.127
+      ],
+      [
+       "i",
+       0.118
+      ],
+      [
+       "s",
+       0.09
+      ]
+     ],
+     "vowel_share": 0.389,
+     "q_drop": -7.0094,
+     "q_gap": -6.9717,
+     "above_q99": false,
+     "decode_head": ".imh.i.afn.tse...snnyi.nirnvi..gl.w.tssf..ehat.etmnt...w.twi"
+    }
+   ]
+  }
+ },
+ "vowel_real": {
+  "B1": {
+   "-1": {
+    "n_letters": 365,
+    "vowel_share": 0.375,
+    "english_band95": [
+     0.345,
+     0.408
+    ],
+    "english_like": true,
+    "t_share": 0.233,
+    "decode_head": "atbfrotaocarutatboaablcdttosbtsttnamtooabtaowwiiomctsawaotam"
+   },
+   "+0": {
+    "n_letters": 365,
+    "vowel_share": 0.334,
+    "english_band95": [
+     0.345,
+     0.408
+    ],
+    "english_like": false,
+    "t_share": 0.255,
+    "decode_head": "vbldauaftotaoaottttlobotgrtttfalootatduwoavtfatcittotocotaho"
+   },
+   "+1": {
+    "n_letters": 365,
+    "vowel_share": 0.288,
+    "english_band95": [
+     0.345,
+     0.408
+    ],
+    "english_like": false,
+    "t_share": 0.263,
+    "decode_head": "mfbttroaatsvtotrlsttoattaatclrtbatrslirotoldmbuoafwpstataaua"
+   }
+  },
+  "B3": {
+   "-1": {
+    "n_letters": 524,
+    "vowel_share": 0.363,
+    "english_band95": [
+     0.351,
+     0.404
+    ],
+    "english_like": true,
+    "t_share": 0.216,
+    "decode_head": "ttmofutatttcotutftwutdtaordsoostltaasfasftttosfvattdlaaaboal"
+   },
+   "+0": {
+    "n_letters": 525,
+    "vowel_share": 0.297,
+    "english_band95": [
+     0.35,
+     0.404
+    ],
+    "english_like": false,
+    "t_share": 0.272,
+    "decode_head": "gcttdttollmuslabsffrsotltafotturfsttmsoottrsuedocstttvttoalg"
+   },
+   "+1": {
+    "n_letters": 525,
+    "vowel_share": 0.307,
+    "english_band95": [
+     0.35,
+     0.404
+    ],
+    "english_like": false,
+    "t_share": 0.261,
+    "decode_head": "aofutsptfairtgfdordtutrtutsdvltatrmsrmtsblasratttrptamsftata"
+   }
+  }
+ }
+}

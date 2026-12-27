@@ -1,0 +1,9 @@
+set	issues	format	files	bytes	note
+pilot	22	jp2_zip	22	3323603134	exact
+pilot	22	orig_jp2_tar	0	0	exact
+pilot	22	tif_zip	0	0	exact
+pilot	22	text_pdf	22	800382269	exact
+pilot	22	pdf	0	0	exact
+all	2213	jp2_zip	2213	352960619781	exact
+all	2213	orig_jp2_tar	1	7823360	exact
+all	2213	text_pdf	2213	89431353239	exact

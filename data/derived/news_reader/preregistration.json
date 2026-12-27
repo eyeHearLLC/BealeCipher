@@ -1,0 +1,39 @@
+{
+ "workstream": "M8.85 (H303) phase 1",
+ "written": "2026-12-10, before any reader other than tesseract was measured",
+ "inputs": "M8.83's 88 held page images (data/derived/news_reocr/img); no download",
+ "windows": {
+  "handcheck": "M8.83's 10 hand-checked windows (m883 handcheck_windows, seed 883)",
+  "extra": "20 more of tesseract's good 50-word windows (M8.44 _good, n_true 50), drawn by default_rng([885, 1]) from the 75 not already drawn",
+  "list": "data/derived/news_reader/windows.json"
+ },
+ "crops": "tess_cols lines holding the window's aligned tokens, one line of margin each side, split into blocks (one page, overlapping x ranges); full-resolution crop for machine readers; crop resized to 1500 px wide for viewing",
+ "readers": {
+  "claude_vision": "Claude (Opus 5.5) viewing the 1500-px crop with the Read tool; transcribe each complete line as printed, line by line, keeping line-end hyphens and punctuation, long s written as s; blind: no reference text or OCR text of the window is read before the crop is transcribed and the transcription saved; image pixels, output characters and wall time recorded",
+  "apple_vision": "macOS Vision VNRecognizeTextRequest (revision 3, accurate, en-US, language correction off) on the full-resolution crop; lines sorted top to bottom",
+  "apple_vision_lc": "the same with language correction on"
+ },
+ "measure": "substitution: the reader's lines replace the window's tess_cols lines; the issue text is rebuilt as M8.83 built it (repair_line_ends, ocr_running_text, norm_tokens); a copy of M8.44's _news_windows loop counts the 50 reference words starting at the drawn word, in the reprint segment that holds them. Control: identity substitution must reproduce M8.83's 30 stored rows exactly.",
+ "statistics": {
+  "rate": "M8.44 events (split, merge, drop, insert, runs) / reference words, pooled over the 30 windows; every window counts whether or not it is good for the reader",
+  "broad_rate": "the same plus split_bad and merge_bad (the events M8.83's hand check found M8.44 misses)",
+  "wrong_first_letter": "init_bad / (init_ok + init_bad)",
+  "intervals": "bootstrap 2,000, seed 885, over windows (primary) and over issues",
+  "paired": "reader events / tesseract events on the same windows (M8.83's rows), interval by paired window bootstrap",
+  "gate_rate": "max(reader's pooled rate, 0.078 x paired ratio)"
+ },
+ "projection": {
+  "arm": "M8.83 cmd_project (M8.44 m_syn), copied; noise = reader's gate_rate, wrong-first-letter rate and event mix; seeds default_rng([885, 3, reader, arm, trial])",
+  "B3": {"trials": 200, "threshold": 7.34, "also": [6.52, 8.385], "upper_end": "100 trials at the upper end of the window-bootstrap interval"},
+  "B1_part2": {"trials": 200, "threshold": 7.77},
+  "run_for": "every measured reader"
+ },
+ "gate": {
+  "statistic": "projected B3 power, point estimate, rz >= 7.34, at gate_rate, per reader",
+  "value": 0.5,
+  "if_met": "the reader is recommended for phase 2 (bulk images and a real scan, separate yes, thresholds frozen first); model downloads proposed on a manifest",
+  "if_not": "the reader is not recommended; the band stays too weak to decide"
+ },
+ "cost": "per reader: seconds (and for Claude, tokens) per printed word from the 30 windows, scaled to the words of all 2,213 issues (mean tess_cols tokens per issue x 2,213)",
+ "not_done": "no download, no image sent to an outside service, no real cipher scored"
+}

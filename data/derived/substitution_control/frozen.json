@@ -1,0 +1,366 @@
+{
+ "group": "main",
+ "frozen_utc": "2026-12-06T04:30:00Z",
+ "frozen_local": "2026-12-05 23:30:00",
+ "alpha_family_wise": 0.01,
+ "statistic": "max over 69 variants of mono_best quadgram score",
+ "mono_best": "3 restarts x 400,000 iterations, lam=1.0, beta=0, t0=0.03 (M5, unchanged)",
+ "threshold": {
+  "B1": {
+   "N": 100,
+   "rank_k": 1,
+   "threshold": -4.7567219734191895,
+   "p_at_threshold": 0.009900990099009901,
+   "null_max": -4.7567219734191895,
+   "null_mean": -4.872098932266235,
+   "null_sd": 0.04019777351269555,
+   "null_q50": -4.877081632614136,
+   "null_q99_interpolated": -4.769499459266663,
+   "gumbel_q99": -4.746011845141887,
+   "normal_q99": -4.778586851743651,
+   "null_winners_top": {
+    "first_offset-16": 6,
+    "first_offset-30": 6,
+    "first_offset-26": 5,
+    "first_offset-2": 4,
+    "third": 4,
+    "first_offset-12": 3,
+    "first_offset+25": 3,
+    "first_offset-20": 3
+   }
+  },
+  "B3": {
+   "N": 100,
+   "rank_k": 1,
+   "threshold": -4.804745197296143,
+   "p_at_threshold": 0.009900990099009901,
+   "null_max": -4.804745197296143,
+   "null_mean": -4.9232421350479125,
+   "null_sd": 0.03849733521396096,
+   "null_q50": -4.924064636230469,
+   "null_q99_interpolated": -4.828441634178161,
+   "gumbel_q99": -4.802488759051979,
+   "normal_q99": -4.833685784139675,
+   "null_winners_top": {
+    "first_offset-30": 6,
+    "first_offset+12": 6,
+    "first_offset-27": 5,
+    "first_offset-1": 4,
+    "first_offset-10": 4,
+    "third": 4,
+    "first_offset+25": 3,
+    "first_offset-16": 3
+   }
+  }
+ },
+ "power": {
+  "B1": {
+   "R": 40,
+   "found": 40,
+   "power": 1.0,
+   "power_ci95": [
+    0.9123754607496077,
+    1.0
+   ],
+   "detected_any_variant": 40,
+   "detected_any_frac": 1.0,
+   "planted_variant_exceeds": 39,
+   "best_is_planted_class": 40,
+   "wrong_variant_exceeds": 1,
+   "wrong_variant_exceeds_frac": 0.025,
+   "wrong_variant_ci95": [
+    0.0044267174077949195,
+    0.1288165948800778
+   ],
+   "planted_score_mean": -4.287357032299042,
+   "planted_score_min": -4.77587366104126,
+   "plain_quad_mean": -4.229290759563446,
+   "nonequiv_best_mean": -4.851166713237762,
+   "skipped_letters_mean": 14.425,
+   "band": "closed",
+   "by_variant_found_total": {
+    "first": [
+     1,
+     1
+    ],
+    "first_drop_big": [
+     1,
+     1
+    ],
+    "first_offset+10": [
+     1,
+     1
+    ],
+    "first_offset+15": [
+     1,
+     1
+    ],
+    "first_offset+16": [
+     2,
+     2
+    ],
+    "first_offset+22": [
+     2,
+     2
+    ],
+    "first_offset+23": [
+     1,
+     1
+    ],
+    "first_offset+25": [
+     1,
+     1
+    ],
+    "first_offset+26": [
+     2,
+     2
+    ],
+    "first_offset+5": [
+     1,
+     1
+    ],
+    "first_offset+9": [
+     1,
+     1
+    ],
+    "first_offset-11": [
+     2,
+     2
+    ],
+    "first_offset-13": [
+     2,
+     2
+    ],
+    "first_offset-14": [
+     1,
+     1
+    ],
+    "first_offset-15": [
+     1,
+     1
+    ],
+    "first_offset-17": [
+     1,
+     1
+    ],
+    "first_offset-2": [
+     1,
+     1
+    ],
+    "first_offset-21": [
+     2,
+     2
+    ],
+    "first_offset-25": [
+     2,
+     2
+    ],
+    "first_offset-28": [
+     1,
+     1
+    ],
+    "first_offset-5": [
+     2,
+     2
+    ],
+    "first_offset-6": [
+     1,
+     1
+    ],
+    "first_offset-7": [
+     1,
+     1
+    ],
+    "first_offset-8": [
+     2,
+     2
+    ],
+    "first_offset-9": [
+     1,
+     1
+    ],
+    "first_wrap": [
+     1,
+     1
+    ],
+    "from_end": [
+     1,
+     1
+    ],
+    "letter_stream": [
+     1,
+     1
+    ],
+    "letter_stream_wrap": [
+     1,
+     1
+    ],
+    "second": [
+     2,
+     2
+    ]
+   },
+   "misses": []
+  },
+  "B3": {
+   "R": 40,
+   "found": 40,
+   "power": 1.0,
+   "power_ci95": [
+    0.9123754607496077,
+    1.0
+   ],
+   "detected_any_variant": 40,
+   "detected_any_frac": 1.0,
+   "planted_variant_exceeds": 40,
+   "best_is_planted_class": 40,
+   "wrong_variant_exceeds": 0,
+   "wrong_variant_exceeds_frac": 0.0,
+   "wrong_variant_ci95": [
+    0.0,
+    0.08762453925039232
+   ],
+   "planted_score_mean": -4.261473768949509,
+   "planted_score_min": -4.748654842376709,
+   "plain_quad_mean": -4.292859452962875,
+   "nonequiv_best_mean": -4.895649337768555,
+   "skipped_letters_mean": 24.925,
+   "band": "closed",
+   "by_variant_found_total": {
+    "first_drop_big": [
+     1,
+     1
+    ],
+    "first_offset+12": [
+     1,
+     1
+    ],
+    "first_offset+15": [
+     2,
+     2
+    ],
+    "first_offset+18": [
+     2,
+     2
+    ],
+    "first_offset+19": [
+     1,
+     1
+    ],
+    "first_offset+2": [
+     1,
+     1
+    ],
+    "first_offset+22": [
+     1,
+     1
+    ],
+    "first_offset+24": [
+     2,
+     2
+    ],
+    "first_offset+27": [
+     2,
+     2
+    ],
+    "first_offset+30": [
+     1,
+     1
+    ],
+    "first_offset+5": [
+     2,
+     2
+    ],
+    "first_offset+6": [
+     1,
+     1
+    ],
+    "first_offset-1": [
+     2,
+     2
+    ],
+    "first_offset-11": [
+     1,
+     1
+    ],
+    "first_offset-15": [
+     1,
+     1
+    ],
+    "first_offset-17": [
+     1,
+     1
+    ],
+    "first_offset-20": [
+     1,
+     1
+    ],
+    "first_offset-21": [
+     1,
+     1
+    ],
+    "first_offset-22": [
+     1,
+     1
+    ],
+    "first_offset-24": [
+     1,
+     1
+    ],
+    "first_offset-25": [
+     1,
+     1
+    ],
+    "first_offset-28": [
+     2,
+     2
+    ],
+    "first_offset-3": [
+     1,
+     1
+    ],
+    "first_offset-4": [
+     1,
+     1
+    ],
+    "first_offset-5": [
+     1,
+     1
+    ],
+    "first_offset-6": [
+     1,
+     1
+    ],
+    "first_offset-8": [
+     1,
+     1
+    ],
+    "first_offset-9": [
+     1,
+     1
+    ],
+    "letter_stream_wrap": [
+     1,
+     1
+    ],
+    "third": [
+     4,
+     4
+    ]
+   },
+   "misses": []
+  }
+ },
+ "N_null": {
+  "B1": 100,
+  "B3": 100,
+  "B1p2": 100
+ },
+ "R_plant": {
+  "B1": 40,
+  "B3": 40,
+  "B1p2": 30
+ },
+ "real_ciphers_scored_before_this_file": false,
+ "note": "Computed from null and planted sweeps only. M5's real best scores were NOT read by this step."
+}

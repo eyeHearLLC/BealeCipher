@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<title>The Treasure Map That Says ABC: the set</title>
+<!-- The filmed cuts. window.seek(seconds) draws one frame. ?cut=long or ?cut=short picks the cut; #t=123.4 a moment. -->
+<style>
+@font-face{font-family:"Special Elite";src:url(../../data/raw/video_fonts/SpecialElite-Regular.woff2)}
+@font-face{font-family:"Courier Prime";src:url(../../data/raw/video_fonts/CourierPrime-Regular.woff2)}
+@font-face{font-family:"Courier Prime";font-weight:700;src:url(../../data/raw/video_fonts/CourierPrime-Bold.woff2)}
+@font-face{font-family:"Libre Caslon Text";src:url(../../data/raw/video_fonts/LibreCaslonText-Regular.woff2)}
+@font-face{font-family:"Libre Caslon Text";font-weight:700;src:url(../../data/raw/video_fonts/LibreCaslonText-Bold.woff2)}
+@font-face{font-family:"Libre Caslon Text";font-style:italic;src:url(../../data/raw/video_fonts/LibreCaslonText-Italic.woff2)}
+*{box-sizing:border-box;margin:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000;color:#f3ead6}
+#film{position:absolute;inset:0;width:1920px;height:1080px}
+#over{position:absolute;inset:0;text-shadow:0 2px 18px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.6)}
+#over>div{position:absolute}
+.place,.mid,.quote,.src{text-shadow:0 0 14px rgba(0,0,0,.95),0 0 34px rgba(0,0,0,.85),0 0 70px rgba(0,0,0,.7),0 2px 5px rgba(0,0,0,.9)!important}
+.place{left:110px;bottom:118px;font:400 46px/1.25 "Special Elite"}
+.place small{display:block;font:400 25px/1.4 "Courier Prime";letter-spacing:.05em;color:#d9ceb4;margin-top:6px}
+.shade{left:0;bottom:0;width:1920px;height:440px;background:linear-gradient(to top,rgba(8,5,2,.86),rgba(8,5,2,.62) 45%,rgba(8,5,2,0))}
+.src{right:56px;bottom:44px;font:400 20px/1.35 "Courier Prime";color:#cdc2a8;text-align:right;max-width:900px}
+.mid{left:0;width:1920px;text-align:center;font:400 90px/1.15 "Special Elite"}
+.title1{left:0;top:372px;width:1920px;text-align:center;font:400 40px/1 "Courier Prime";letter-spacing:.42em;text-transform:uppercase;color:#d9ceb4}
+.title2{left:0;top:440px;width:1920px;text-align:center;font:400 150px/1.05 "Special Elite"}
+.quote{left:0;width:1920px;text-align:center;font:italic 400 54px/1.4 "Libre Caslon Text"}
+</style>
+<body>
+<canvas id="film"></canvas><div id="over"></div>
+<script src="../../data/derived/video/data.js"></script>
+<script src="../../data/derived/video/film_data.js"></script>
+<script>
+const CUT = new URLSearchParams(location.search).get("cut") || "short";
+const D = window.DATA, PART = new URLSearchParams(location.search).has("draft"); // draft: some scenes may still be missing
+const load = src => new Promise((ok, no) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => no(new Error("cannot load " + src)); document.body.append(s); });
+(async () => {
+  await Promise.all(["400 30px 'Special Elite'", "400 30px 'Courier Prime'", "700 30px 'Courier Prime'", "400 30px 'Libre Caslon Text'", "700 30px 'Libre Caslon Text'", "italic 400 30px 'Libre Caslon Text'"].map(f => document.fonts.load(f)));
+  await load(`../../data/derived/video/${CUT}/timeline.js`);
+  await load("grade.js"); if (!new URLSearchParams(location.search).has("plain")) await load("grade_trims.js"); await load("film.js"); await load("sets.js"); await SETS_READY; await load("models.js"); await load("people.js"); await load("props.js"); await load("pen.js"); await load("takes.js"); await QR.p; for (const f of CUT === "long" ? ["extras", "shots_long1", "shots_long2", "shots_long3", "shots_long4"] : ["shots_short"]) await load(f + ".js").catch(e => { if (!PART) throw e; });
+  await REEL.ready();
+})().catch(e => { setTimeout(() => { throw e; }); });
+</script>
+</body>
+</html>

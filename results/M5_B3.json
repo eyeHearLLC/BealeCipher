@@ -1,0 +1,1860 @@
+{
+ "target": "B3",
+ "per_layer": {
+  "identity": {
+   "best_real": -6.759615045252854,
+   "extraction": "first_offset+23",
+   "detail": null,
+   "null_mean": -6.737729664483631,
+   "null_sd": 0.04594651509088179,
+   "null_max": -6.690866871883995,
+   "z": -0.4763229648562327
+  },
+  "reverse": {
+   "best_real": -6.797291015997166,
+   "extraction": "first_offset+23",
+   "detail": null,
+   "null_mean": -6.792206385805869,
+   "null_sd": 0.042937280632552526,
+   "null_max": -6.727130963147141,
+   "z": -0.11841993712619432
+  },
+  "affine": {
+   "best_real": -6.759615045252854,
+   "extraction": "first_offset+23",
+   "detail": "a=1 b=0",
+   "null_mean": -6.737729664483631,
+   "null_sd": 0.04594651509088179,
+   "null_max": -6.690866871883995,
+   "z": -0.4763229648562327
+  },
+  "vigenere/beaufort": {
+   "best_real": -6.633620273388498,
+   "extraction": "first_offset+23",
+   "detail": "vig p=23",
+   "null_mean": -6.675750571417469,
+   "null_sd": 0.04974140139980714,
+   "null_max": -6.571464144815767,
+   "z": 0.8469865342826354
+  },
+  "mono_substitution": {
+   "best_real": -4.832024097442627,
+   "extraction": "from_end",
+   "detail": "esetssnteseeeserseessessisnessstsseeieseeessaereinsesisseesa",
+   "null_mean": -4.924902439117432,
+   "null_sd": 0.044837408743951215,
+   "null_max": -4.869821548461914,
+   "z": 2.0714475302029336
+  },
+  "columnar": {
+   "best_real": -6.4859587527413405,
+   "extraction": "first_offset-28",
+   "detail": "w=8 perm=[4, 6, 7, 5, 0, 1, 3, 2] mode=0",
+   "null_mean": -6.417405031046476,
+   "null_sd": 0.027358728516726834,
+   "null_max": -6.358122148746397,
+   "z": -2.5057348387815814,
+   "note": "recomputed with corrected decoder (m5_fix_columnar.py)"
+  }
+ },
+ "n_null": 10,
+ "reference": {
+  "english_B2_plaintext": -4.154476642608643
+ },
+ "all_real": {
+  "first": {
+   "identity": [
+    -7.310695489635313,
+    null
+   ],
+   "reverse": [
+    -7.322396783130925,
+    null
+   ],
+   "affine": [
+    -7.310695489635313,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.233739750172065,
+    "vig p=20"
+   ],
+   "mono_substitution": [
+    -5.103291988372803,
+    "eeoniseneinsetssteetieseeosseasressatssheetioetntstesheseeho"
+   ],
+   "columnar": [
+    -6.782217602613495,
+    "w=8 perm=[0, 5, 1, 3, 2, 6, 7, 4] mode=0"
+   ]
+  },
+  "first_wrap": {
+   "identity": [
+    -7.310695489635313,
+    null
+   ],
+   "reverse": [
+    -7.322396783130925,
+    null
+   ],
+   "affine": [
+    -7.310695489635313,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.233739750172065,
+    "vig p=20"
+   ],
+   "mono_substitution": [
+    -5.103291988372803,
+    "eeoniseneinsetssteetieseeosseasressatssheetioetntstesheseeho"
+   ],
+   "columnar": [
+    -6.782217602613495,
+    "w=8 perm=[0, 5, 1, 3, 2, 6, 7, 4] mode=0"
+   ]
+  },
+  "first_drop_big": {
+   "identity": [
+    -7.310695489635313,
+    null
+   ],
+   "reverse": [
+    -7.322396783130925,
+    null
+   ],
+   "affine": [
+    -7.310695489635313,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.233739750172065,
+    "vig p=20"
+   ],
+   "mono_substitution": [
+    -5.103291988372803,
+    "eeoniseneinsetssteetieseeosseasressatssheetioetntstesheseeho"
+   ],
+   "columnar": [
+    -6.782217602613495,
+    "w=8 perm=[0, 5, 1, 3, 2, 6, 7, 4] mode=0"
+   ]
+  },
+  "last": {
+   "identity": [
+    -7.0217507552325245,
+    null
+   ],
+   "reverse": [
+    -7.018850341269641,
+    null
+   ],
+   "affine": [
+    -7.0217507552325245,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.798098856065331,
+    "vig p=24"
+   ],
+   "mono_substitution": [
+    -5.314946174621582,
+    "rssstsrootteeeaaooeitoeeetearhaterhhesaeesatissneesestearoni"
+   ],
+   "columnar": [
+    -6.585048806958082,
+    "w=8 perm=[4, 0, 7, 3, 2, 1, 5, 6] mode=0"
+   ]
+  },
+  "second": {
+   "identity": [
+    -7.382968257065692,
+    null
+   ],
+   "reverse": [
+    -7.4585580105095906,
+    null
+   ],
+   "affine": [
+    -7.382968257065692,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.263028712054483,
+    "vig p=10"
+   ],
+   "mono_substitution": [
+    -5.073155403137207,
+    "iuistanentesressenieensiaessisssihestsseraiteatttesraersinne"
+   ],
+   "columnar": [
+    -6.945977889634426,
+    "w=8 perm=[1, 5, 0, 4, 6, 2, 7, 3] mode=0"
+   ]
+  },
+  "third": {
+   "identity": [
+    -7.015269822981751,
+    null
+   ],
+   "reverse": [
+    -7.002654146916658,
+    null
+   ],
+   "affine": [
+    -7.015269822981751,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.854355335235596,
+    "vig p=18"
+   ],
+   "mono_substitution": [
+    -5.15179443359375,
+    "isinriaanisieasenassstsionsteoetsaanereeeheresiaesisreistoth"
+   ],
+   "columnar": [
+    -6.600513103633251,
+    "w=7 perm=[2, 0, 6, 4, 1, 3, 5] mode=0"
+   ]
+  },
+  "from_end": {
+   "identity": [
+    -7.320493134831994,
+    null
+   ],
+   "reverse": [
+    -7.304445622219303,
+    null
+   ],
+   "affine": [
+    -7.320493134831994,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.194119565467524,
+    "vig p=23"
+   ],
+   "mono_substitution": [
+    -4.832024097442627,
+    "esetssnteseeeserseessessisnessstsseeieseeessaereinsesisseesa"
+   ],
+   "columnar": [
+    -6.849900405775241,
+    "w=8 perm=[3, 1, 0, 2, 5, 4, 7, 6] mode=0"
+   ]
+  },
+  "letter_stream": {
+   "identity": [
+    -6.970345880539437,
+    null
+   ],
+   "reverse": [
+    -6.985413069453666,
+    null
+   ],
+   "affine": [
+    -6.970345880539437,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.970345880539437,
+    "vig p=1"
+   ],
+   "mono_substitution": [
+    -5.036425590515137,
+    "eeseshatteisthtoonesteisrestortaathisisstatessotsseeheesetes"
+   ],
+   "columnar": [
+    -6.501728675035927,
+    "w=7 perm=[4, 6, 5, 0, 1, 2, 3] mode=0"
+   ]
+  },
+  "letter_stream_wrap": {
+   "identity": [
+    -6.970345880539437,
+    null
+   ],
+   "reverse": [
+    -6.985413069453666,
+    null
+   ],
+   "affine": [
+    -6.970345880539437,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.970345880539437,
+    "vig p=1"
+   ],
+   "mono_substitution": [
+    -5.036425590515137,
+    "eeseshatteisthtoonesteisrestortaathisisstatessotsseeheesetes"
+   ],
+   "columnar": [
+    -6.501728675035927,
+    "w=7 perm=[4, 6, 5, 0, 1, 2, 3] mode=0"
+   ]
+  },
+  "first_offset-30": {
+   "identity": [
+    -7.1840345708803195,
+    null
+   ],
+   "reverse": [
+    -7.22479346063402,
+    null
+   ],
+   "affine": [
+    -7.1840345708803195,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.044046253993593,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.20577335357666,
+    "neitdoeatnlhshserslentehsieaeeseentraeleneedieneseetoheenset"
+   ],
+   "columnar": [
+    -6.790093267100981,
+    "w=8 perm=[1, 0, 7, 6, 4, 3, 5, 2] mode=0"
+   ]
+  },
+  "first_offset-29": {
+   "identity": [
+    -7.252148752468299,
+    null
+   ],
+   "reverse": [
+    -7.206313051939924,
+    null
+   ],
+   "affine": [
+    -7.252148752468299,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.022021203662244,
+    "vig p=15"
+   ],
+   "mono_substitution": [
+    -5.1534576416015625,
+    "einteonsosssatsesosethteintistsseieaststeineseeehoseootsaiee"
+   ],
+   "columnar": [
+    -6.818997531558362,
+    "w=8 perm=[6, 3, 0, 4, 2, 7, 1, 5] mode=0"
+   ]
+  },
+  "first_offset-28": {
+   "identity": [
+    -6.832531816176786,
+    null
+   ],
+   "reverse": [
+    -7.07966745354747,
+    null
+   ],
+   "affine": [
+    -6.832531816176786,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.80532003723028,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.070137977600098,
+    "rseasstshnhsenessseetshadntsttestheashaiesesstresiteretsadet"
+   ],
+   "columnar": [
+    -6.4859587527413405,
+    "w=8 perm=[4, 6, 7, 5, 0, 1, 3, 2] mode=0"
+   ]
+  },
+  "first_offset-27": {
+   "identity": [
+    -6.942662876204582,
+    null
+   ],
+   "reverse": [
+    -7.010468395865345,
+    null
+   ],
+   "affine": [
+    -6.942662876204582,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.7848805510167125,
+    "vig p=17"
+   ],
+   "mono_substitution": [
+    -5.09188985824585,
+    "htatihthssseesesissatesiastthrosesssosnntithisshhasnesnestss"
+   ],
+   "columnar": [
+    -6.700376908882414,
+    "w=8 perm=[3, 1, 2, 5, 4, 7, 0, 6] mode=0"
+   ]
+  },
+  "first_offset-26": {
+   "identity": [
+    -7.114743697509337,
+    null
+   ],
+   "reverse": [
+    -6.962047638518087,
+    null
+   ],
+   "affine": [
+    -7.114743697509337,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.842387158325995,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.065456390380859,
+    "nateseesessishanastedeteieeahtraihsoteetstdisthnselesonessee"
+   ],
+   "columnar": [
+    -6.794227339801717,
+    "w=7 perm=[6, 4, 0, 2, 3, 1, 5] mode=0"
+   ]
+  },
+  "first_offset-25": {
+   "identity": [
+    -7.157233810513601,
+    null
+   ],
+   "reverse": [
+    -7.246870332146046,
+    null
+   ],
+   "affine": [
+    -7.157233810513601,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.948885574465136,
+    "vig p=9"
+   ],
+   "mono_substitution": [
+    -5.225275993347168,
+    "eadeeaeermetoarnihehehsnhtsoheaeststersoninseeteestattoearst"
+   ],
+   "columnar": [
+    -6.790052476097974,
+    "w=8 perm=[7, 3, 1, 5, 4, 0, 6, 2] mode=0"
+   ]
+  },
+  "first_offset-24": {
+   "identity": [
+    -7.42112111424868,
+    null
+   ],
+   "reverse": [
+    -7.446302278334324,
+    null
+   ],
+   "affine": [
+    -7.42112111424868,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.144164566213757,
+    "vig p=24"
+   ],
+   "mono_substitution": [
+    -5.050817966461182,
+    "ssiethetseedsintstthtsssnhasrstetdesesshathstedstserdserensh"
+   ],
+   "columnar": [
+    -6.977995976639503,
+    "w=8 perm=[3, 1, 5, 2, 4, 7, 6, 0] mode=0"
+   ]
+  },
+  "first_offset-23": {
+   "identity": [
+    -7.468019106731203,
+    null
+   ],
+   "reverse": [
+    -7.618432119323758,
+    null
+   ],
+   "affine": [
+    -7.468019106731203,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.2488860683687495,
+    "vig p=11"
+   ],
+   "mono_substitution": [
+    -5.012386798858643,
+    "ssseansentiesssassssasteiahsnrneessnasntesstaaissetheinsrsne"
+   ],
+   "columnar": [
+    -7.066962540369632,
+    "w=8 perm=[5, 1, 3, 2, 7, 6, 0, 4] mode=0"
+   ]
+  },
+  "first_offset-22": {
+   "identity": [
+    -7.168875031173229,
+    null
+   ],
+   "reverse": [
+    -6.961561502340962,
+    null
+   ],
+   "affine": [
+    -7.168875031173229,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.0188962729538185,
+    "vig p=24"
+   ],
+   "mono_substitution": [
+    -5.077657699584961,
+    "sstnathesisteoeisostoaseeissnahesesoatsosorstatesesssiostast"
+   ],
+   "columnar": [
+    -6.758587625096826,
+    "w=8 perm=[6, 3, 5, 4, 7, 0, 1, 2] mode=0"
+   ]
+  },
+  "first_offset-21": {
+   "identity": [
+    -7.082442308864454,
+    null
+   ],
+   "reverse": [
+    -6.8784723560305405,
+    null
+   ],
+   "affine": [
+    -7.082442308864454,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.902011686432971,
+    "vig p=17"
+   ],
+   "mono_substitution": [
+    -5.126712799072266,
+    "hsseeosreeasooeertheanttheesneosetoeeiensistsetthreeneenisto"
+   ],
+   "columnar": [
+    -6.601308412360449,
+    "w=8 perm=[7, 1, 0, 4, 6, 3, 2, 5] mode=0"
+   ]
+  },
+  "first_offset-20": {
+   "identity": [
+    -6.89810640755669,
+    null
+   ],
+   "reverse": [
+    -6.814668820687517,
+    null
+   ],
+   "affine": [
+    -6.89810640755669,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.753814011000895,
+    "vig p=23"
+   ],
+   "mono_substitution": [
+    -5.0721001625061035,
+    "heeeseiasserasrthesiesstisinneiitoieensssoitsstohashttetseeo"
+   ],
+   "columnar": [
+    -6.511376169762031,
+    "w=7 perm=[6, 1, 4, 5, 3, 2, 0] mode=0"
+   ]
+  },
+  "first_offset-19": {
+   "identity": [
+    -7.2921155276505845,
+    null
+   ],
+   "reverse": [
+    -7.452436932619067,
+    null
+   ],
+   "affine": [
+    -7.2921155276505845,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.135309137727903,
+    "vig p=17"
+   ],
+   "mono_substitution": [
+    -5.138174533843994,
+    "asetettoosenotseshteeeeatnaiiterssssasostnessessaoninisssthe"
+   ],
+   "columnar": [
+    -6.870413141406101,
+    "w=8 perm=[7, 2, 3, 4, 6, 0, 5, 1] mode=0"
+   ]
+  },
+  "first_offset-18": {
+   "identity": [
+    -7.272596836515077,
+    null
+   ],
+   "reverse": [
+    -7.112967865564819,
+    null
+   ],
+   "affine": [
+    -7.272596836515077,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.928096884712178,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.154568195343018,
+    "httneiteeiratteststesatetornssaohitssotetientseothertassstit"
+   ],
+   "columnar": [
+    -6.761168431895727,
+    "w=8 perm=[0, 1, 5, 2, 7, 6, 4, 3] mode=0"
+   ]
+  },
+  "first_offset-17": {
+   "identity": [
+    -7.10176571349164,
+    null
+   ],
+   "reverse": [
+    -7.0262808274555875,
+    null
+   ],
+   "affine": [
+    -7.10176571349164,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.894942904268945,
+    "vig p=23"
+   ],
+   "mono_substitution": [
+    -5.106820106506348,
+    "sstassatehetsshaesesstinnsoissssesesseeeesheessssestarnsseio"
+   ],
+   "columnar": [
+    -6.744312112564807,
+    "w=8 perm=[1, 7, 6, 3, 5, 4, 2, 0] mode=0"
+   ]
+  },
+  "first_offset-16": {
+   "identity": [
+    -7.13299150783146,
+    null
+   ],
+   "reverse": [
+    -7.082815494836937,
+    null
+   ],
+   "affine": [
+    -7.13299150783146,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.000514337113598,
+    "vig p=19"
+   ],
+   "mono_substitution": [
+    -5.191921710968018,
+    "testtssseeseosstossisorheseeiseiesiesnsettsositnoitsereestsa"
+   ],
+   "columnar": [
+    -6.732932091175366,
+    "w=8 perm=[2, 7, 0, 3, 5, 1, 4, 6] mode=0"
+   ]
+  },
+  "first_offset-15": {
+   "identity": [
+    -7.319943158576886,
+    null
+   ],
+   "reverse": [
+    -7.17752063812481,
+    null
+   ],
+   "affine": [
+    -7.264676224854258,
+    "a=19 b=7"
+   ],
+   "vigenere/beaufort": [
+    -7.186456061899662,
+    "vig p=25"
+   ],
+   "mono_substitution": [
+    -5.039831161499023,
+    "itasshseenshheeeestsethseensiesteettetheenersissetiesrliethi"
+   ],
+   "columnar": [
+    -6.793520226660702,
+    "w=8 perm=[4, 0, 5, 2, 3, 7, 6, 1] mode=0"
+   ]
+  },
+  "first_offset-14": {
+   "identity": [
+    -7.278509091592286,
+    null
+   ],
+   "reverse": [
+    -7.114239908126463,
+    null
+   ],
+   "affine": [
+    -7.278509091592286,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.083098567496479,
+    "vig p=23"
+   ],
+   "mono_substitution": [
+    -5.062224864959717,
+    "stheshisoreasarsteroossenhatdetrirtsistsoesotrissthsssssrass"
+   ],
+   "columnar": [
+    -6.939043759478965,
+    "w=8 perm=[3, 6, 2, 5, 0, 7, 1, 4] mode=0"
+   ]
+  },
+  "first_offset-13": {
+   "identity": [
+    -7.022965520620346,
+    null
+   ],
+   "reverse": [
+    -7.060710934743489,
+    null
+   ],
+   "affine": [
+    -7.022965520620346,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.841983695144522,
+    "vig p=25"
+   ],
+   "mono_substitution": [
+    -5.267660140991211,
+    "atssssmitataaheatotitssiooshistohnrlssaistsotsretsessainsata"
+   ],
+   "columnar": [
+    -6.750469722568172,
+    "w=8 perm=[7, 4, 2, 0, 3, 1, 5, 6] mode=0"
+   ]
+  },
+  "first_offset-12": {
+   "identity": [
+    -7.0809128992386645,
+    null
+   ],
+   "reverse": [
+    -7.0585146943050034,
+    null
+   ],
+   "affine": [
+    -7.0809128992386645,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.965428759620458,
+    "vig p=10"
+   ],
+   "mono_substitution": [
+    -5.225242614746094,
+    "osseestsriseaeitsmmesisnotsassaorssntrttirneshssseortosissnt"
+   ],
+   "columnar": [
+    -6.86007806709602,
+    "w=8 perm=[7, 4, 1, 6, 5, 3, 2, 0] mode=0"
+   ]
+  },
+  "first_offset-11": {
+   "identity": [
+    -7.13991273400739,
+    null
+   ],
+   "reverse": [
+    -6.961626829234772,
+    null
+   ],
+   "affine": [
+    -7.13991273400739,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.003217147040246,
+    "vig p=25"
+   ],
+   "mono_substitution": [
+    -5.180902004241943,
+    "osshsoarthrtinttesesrnnaeseeissteeeseoaeretossastsstooortsee"
+   ],
+   "columnar": [
+    -6.58670351298839,
+    "w=8 perm=[5, 1, 7, 4, 6, 2, 0, 3] mode=0"
+   ]
+  },
+  "first_offset-10": {
+   "identity": [
+    -6.897069971833453,
+    null
+   ],
+   "reverse": [
+    -7.136488788479927,
+    null
+   ],
+   "affine": [
+    -6.897069971833453,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.821287228357072,
+    "vig p=24"
+   ],
+   "mono_substitution": [
+    -5.165746688842773,
+    "ooshissseessesretesesetneeatsaeteasstoniereretaseatineooseat"
+   ],
+   "columnar": [
+    -6.599491452210701,
+    "w=8 perm=[6, 0, 3, 2, 1, 5, 7, 4] mode=0"
+   ]
+  },
+  "first_offset-9": {
+   "identity": [
+    -7.17313146511581,
+    null
+   ],
+   "reverse": [
+    -6.951348567446803,
+    null
+   ],
+   "affine": [
+    -7.17313146511581,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.881228924593663,
+    "vig p=25"
+   ],
+   "mono_substitution": [
+    -5.04012393951416,
+    "ieseshtssessssosereetiesasasntasseatsasssesseestotesieaisets"
+   ],
+   "columnar": [
+    -6.671312619927331,
+    "w=8 perm=[7, 6, 0, 4, 2, 3, 5, 1] mode=0"
+   ]
+  },
+  "first_offset-8": {
+   "identity": [
+    -7.1805723377068835,
+    null
+   ],
+   "reverse": [
+    -7.356153436899185,
+    null
+   ],
+   "affine": [
+    -7.1805723377068835,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.903561625083287,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.099316596984863,
+    "eiistetotsiasinaeetisasietootslretritssasttsttsitsatnsseorst"
+   ],
+   "columnar": [
+    -6.853019044399262,
+    "w=7 perm=[6, 5, 3, 2, 4, 0, 1] mode=0"
+   ]
+  },
+  "first_offset-7": {
+   "identity": [
+    -7.0323185936478545,
+    null
+   ],
+   "reverse": [
+    -7.112849820349827,
+    null
+   ],
+   "affine": [
+    -7.0323185936478545,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.973707787064481,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.008153915405273,
+    "edsdansheseshtrssshedsreinessiseetsaressearstssersesnedseees"
+   ],
+   "columnar": [
+    -6.774358049897123,
+    "w=8 perm=[1, 5, 6, 2, 4, 7, 3, 0] mode=0"
+   ]
+  },
+  "first_offset-6": {
+   "identity": [
+    -6.998035485415082,
+    null
+   ],
+   "reverse": [
+    -7.090745077321404,
+    null
+   ],
+   "affine": [
+    -6.998035485415082,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.90552463813832,
+    "vig p=24"
+   ],
+   "mono_substitution": [
+    -4.86499547958374,
+    "ntstessesehenitstisanesantstsastersseheeresesanseeeisesensis"
+   ],
+   "columnar": [
+    -6.7139644912983245,
+    "w=8 perm=[3, 4, 6, 7, 5, 0, 2, 1] mode=0"
+   ]
+  },
+  "first_offset-5": {
+   "identity": [
+    -7.330339769457208,
+    null
+   ],
+   "reverse": [
+    -7.3668659132035055,
+    null
+   ],
+   "affine": [
+    -7.330339769457208,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.1635576494404525,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.167640686035156,
+    "rssstetoisaeltsshisetssenseessteasesueaitinsorthustseaharine"
+   ],
+   "columnar": [
+    -6.87428400282,
+    "w=8 perm=[2, 0, 4, 5, 1, 3, 6, 7] mode=0"
+   ]
+  },
+  "first_offset-4": {
+   "identity": [
+    -7.272171319899011,
+    null
+   ],
+   "reverse": [
+    -7.290481205064743,
+    null
+   ],
+   "affine": [
+    -7.272171319899011,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.171137612374102,
+    "vig p=23"
+   ],
+   "mono_substitution": [
+    -5.1163434982299805,
+    "siesshereiehessseitssssirsetneensestosststeiosstoehohsassest"
+   ],
+   "columnar": [
+    -6.834106296398601,
+    "w=8 perm=[4, 0, 5, 1, 2, 3, 7, 6] mode=0"
+   ]
+  },
+  "first_offset-3": {
+   "identity": [
+    -7.217316863579758,
+    null
+   ],
+   "reverse": [
+    -7.205168794297938,
+    null
+   ],
+   "affine": [
+    -7.217316863579758,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.019672858929673,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.158004283905029,
+    "ieettttssetnoteoiotnoaneinthntohnaaheastesteseaeetiethasiste"
+   ],
+   "columnar": [
+    -6.872592506158957,
+    "w=8 perm=[5, 0, 7, 4, 3, 1, 6, 2] mode=0"
+   ]
+  },
+  "first_offset-2": {
+   "identity": [
+    -7.06889120387096,
+    null
+   ],
+   "reverse": [
+    -7.004301223489973,
+    null
+   ],
+   "affine": [
+    -7.06889120387096,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.970607957029654,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.093770980834961,
+    "eearrsthstssosseeddieensatsiesssneissinsssotoseesnaassaneses"
+   ],
+   "columnar": [
+    -6.745190172413595,
+    "w=7 perm=[6, 3, 2, 0, 5, 4, 1] mode=0"
+   ]
+  },
+  "first_offset-1": {
+   "identity": [
+    -7.116699342432069,
+    null
+   ],
+   "reverse": [
+    -6.994040892524781,
+    null
+   ],
+   "affine": [
+    -7.116699342432069,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.961541116723812,
+    "vig p=17"
+   ],
+   "mono_substitution": [
+    -4.882318019866943,
+    "ineheshssieherttaernetseseetereansesesteahtissneeensstitisns"
+   ],
+   "columnar": [
+    -6.827209217902303,
+    "w=7 perm=[2, 3, 5, 1, 6, 4, 0] mode=0"
+   ]
+  },
+  "first_offset+1": {
+   "identity": [
+    -6.919103823250872,
+    null
+   ],
+   "reverse": [
+    -7.102667476685067,
+    null
+   ],
+   "affine": [
+    -6.919103823250872,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.884356007149549,
+    "vig p=21"
+   ],
+   "mono_substitution": [
+    -5.129388809204102,
+    "oansoasasssheetessasssseenersoaressasssedtssresistidanssosst"
+   ],
+   "columnar": [
+    -6.808844452757176,
+    "w=8 perm=[0, 2, 4, 5, 1, 6, 7, 3] mode=0"
+   ]
+  },
+  "first_offset+2": {
+   "identity": [
+    -7.039603201548259,
+    null
+   ],
+   "reverse": [
+    -6.889720828746393,
+    null
+   ],
+   "affine": [
+    -7.039603201548259,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.812284242816087,
+    "vig p=19"
+   ],
+   "mono_substitution": [
+    -5.285149097442627,
+    "erostssontseiseesttarosesesstoisssisnishtsotsiisnentsahsenoo"
+   ],
+   "columnar": [
+    -6.647855891638655,
+    "w=6 perm=[2, 4, 3, 5, 0, 1] mode=0"
+   ]
+  },
+  "first_offset+3": {
+   "identity": [
+    -7.171453969846896,
+    null
+   ],
+   "reverse": [
+    -7.257125752921996,
+    null
+   ],
+   "affine": [
+    -7.171453969846896,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.995485784173981,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.094651699066162,
+    "arastoseessreesahaistsisasshosnoseesissseeesasthirsnootsaetn"
+   ],
+   "columnar": [
+    -6.878078388973949,
+    "w=8 perm=[6, 0, 1, 5, 3, 2, 4, 7] mode=0"
+   ]
+  },
+  "first_offset+4": {
+   "identity": [
+    -7.061521575121375,
+    null
+   ],
+   "reverse": [
+    -7.120891949025596,
+    null
+   ],
+   "affine": [
+    -7.061521575121375,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.901850428232333,
+    "vig p=17"
+   ],
+   "mono_substitution": [
+    -5.245500087738037,
+    "ttoreinsseseidehhoinernassertistottsioieheseeithiaisislitsas"
+   ],
+   "columnar": [
+    -6.7674088074909,
+    "w=8 perm=[6, 7, 4, 5, 1, 2, 0, 3] mode=0"
+   ]
+  },
+  "first_offset+5": {
+   "identity": [
+    -7.169983617658538,
+    null
+   ],
+   "reverse": [
+    -7.0845502667310765,
+    null
+   ],
+   "affine": [
+    -7.169983617658538,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.081815381166412,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.121270656585693,
+    "shsnrtaeeiheseissesetheahseaseessdnntatrasaitseetesetastsees"
+   ],
+   "columnar": [
+    -6.8092448056228765,
+    "w=7 perm=[1, 6, 2, 3, 0, 5, 4] mode=0"
+   ]
+  },
+  "first_offset+6": {
+   "identity": [
+    -7.390378714770805,
+    null
+   ],
+   "reverse": [
+    -7.195475679102952,
+    null
+   ],
+   "affine": [
+    -7.390378714770805,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.034117317975052,
+    "vig p=24"
+   ],
+   "mono_substitution": [
+    -5.319780349731445,
+    "aesaahitesnoddssdemattedtooiestnteeidsesaresesonderahsheaehs"
+   ],
+   "columnar": [
+    -6.774400571109803,
+    "w=8 perm=[6, 1, 4, 3, 7, 2, 0, 5] mode=0"
+   ]
+  },
+  "first_offset+7": {
+   "identity": [
+    -7.206483162903204,
+    null
+   ],
+   "reverse": [
+    -7.194457546869914,
+    null
+   ],
+   "affine": [
+    -7.206483162903204,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.9864195036694285,
+    "vig p=23"
+   ],
+   "mono_substitution": [
+    -5.111073017120361,
+    "eosssiststtheeseeeeassthaashtststhansashseathesistiiitesesse"
+   ],
+   "columnar": [
+    -6.645945262521263,
+    "w=8 perm=[5, 7, 0, 3, 2, 4, 1, 6] mode=0"
+   ]
+  },
+  "first_offset+8": {
+   "identity": [
+    -7.314233213130051,
+    null
+   ],
+   "reverse": [
+    -7.329613504564859,
+    null
+   ],
+   "affine": [
+    -7.212895562396786,
+    "a=1 b=11"
+   ],
+   "vigenere/beaufort": [
+    -7.152682990562625,
+    "vig p=17"
+   ],
+   "mono_substitution": [
+    -5.047312259674072,
+    "eseensseesthtstostotetetooashetasassaeshesestastanassssseeei"
+   ],
+   "columnar": [
+    -6.918297814159859,
+    "w=8 perm=[7, 1, 2, 5, 4, 6, 0, 3] mode=0"
+   ]
+  },
+  "first_offset+9": {
+   "identity": [
+    -7.186474968747395,
+    null
+   ],
+   "reverse": [
+    -7.336739614145543,
+    null
+   ],
+   "affine": [
+    -7.186474968747395,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.986332508412803,
+    "vig p=25"
+   ],
+   "mono_substitution": [
+    -5.105082035064697,
+    "enatnessrnesaseoaassatesessstereoeasettsoronseheehaseenterss"
+   ],
+   "columnar": [
+    -6.975113327134915,
+    "w=7 perm=[5, 0, 3, 4, 6, 2, 1] mode=0"
+   ]
+  },
+  "first_offset+10": {
+   "identity": [
+    -7.145524926689582,
+    null
+   ],
+   "reverse": [
+    -7.027684918845572,
+    null
+   ],
+   "affine": [
+    -7.145524926689582,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.084345866412651,
+    "vig p=24"
+   ],
+   "mono_substitution": [
+    -5.241550922393799,
+    "steetstaraoehedassithsiesseessstsoaseirstsaasashesiasesrsrei"
+   ],
+   "columnar": [
+    -6.7569799655821265,
+    "w=8 perm=[2, 6, 3, 7, 0, 5, 1, 4] mode=0"
+   ]
+  },
+  "first_offset+11": {
+   "identity": [
+    -7.29166684809739,
+    null
+   ],
+   "reverse": [
+    -7.318160835126551,
+    null
+   ],
+   "affine": [
+    -7.29166684809739,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.971330480265424,
+    "vig p=23"
+   ],
+   "mono_substitution": [
+    -5.2303900718688965,
+    "theosetssnaatioihstrnoishsteoistheasssiestonsastsssteseitsah"
+   ],
+   "columnar": [
+    -6.867748466352137,
+    "w=8 perm=[7, 0, 2, 1, 5, 4, 6, 3] mode=0"
+   ]
+  },
+  "first_offset+12": {
+   "identity": [
+    -7.056215066056911,
+    null
+   ],
+   "reverse": [
+    -6.968907907532483,
+    null
+   ],
+   "affine": [
+    -7.056215066056911,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.961897543000012,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.099380016326904,
+    "seseineeossisanntesanssttarsottasstetosestasoatittoinhtssoni"
+   ],
+   "columnar": [
+    -6.61356540772973,
+    "w=8 perm=[1, 2, 7, 4, 6, 3, 0, 5] mode=0"
+   ]
+  },
+  "first_offset+13": {
+   "identity": [
+    -7.139730034804925,
+    null
+   ],
+   "reverse": [
+    -7.263542117529768,
+    null
+   ],
+   "affine": [
+    -7.139730034804925,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.952313694527478,
+    "vig p=21"
+   ],
+   "mono_substitution": [
+    -5.104401111602783,
+    "aieseassssosisostsisresatattisshttestethesnstssotetiaestastn"
+   ],
+   "columnar": [
+    -6.754202456978279,
+    "w=8 perm=[6, 0, 1, 4, 2, 5, 7, 3] mode=0"
+   ]
+  },
+  "first_offset+14": {
+   "identity": [
+    -6.95992424158546,
+    null
+   ],
+   "reverse": [
+    -6.989972587135749,
+    null
+   ],
+   "affine": [
+    -6.95992424158546,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.831499185794737,
+    "vig p=23"
+   ],
+   "mono_substitution": [
+    -5.223115921020508,
+    "eeseesssitseelassnetossieassoantseeeeareststaeasersesesreien"
+   ],
+   "columnar": [
+    -6.57654083647379,
+    "w=7 perm=[5, 6, 4, 0, 1, 3, 2] mode=0"
+   ]
+  },
+  "first_offset+15": {
+   "identity": [
+    -7.1413880138862424,
+    null
+   ],
+   "reverse": [
+    -7.101748539374126,
+    null
+   ],
+   "affine": [
+    -7.1413880138862424,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.9756246671444035,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.147719860076904,
+    "atreosrsestertetootsstheesasssseteoeaseirssseesoasssshieaeas"
+   ],
+   "columnar": [
+    -6.7936683170194545,
+    "w=8 perm=[0, 6, 1, 4, 2, 7, 5, 3] mode=0"
+   ]
+  },
+  "first_offset+16": {
+   "identity": [
+    -6.924850560009964,
+    null
+   ],
+   "reverse": [
+    -6.973801848171203,
+    null
+   ],
+   "affine": [
+    -6.924850560009964,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.779716675455977,
+    "vig p=25"
+   ],
+   "mono_substitution": [
+    -5.100369453430176,
+    "sesasieantsttootteesittseesisooshaantoohthatsshetseoiseosnte"
+   ],
+   "columnar": [
+    -6.696249857956801,
+    "w=7 perm=[0, 1, 5, 6, 4, 2, 3] mode=0"
+   ]
+  },
+  "first_offset+17": {
+   "identity": [
+    -7.074615683982043,
+    null
+   ],
+   "reverse": [
+    -7.141867807822499,
+    null
+   ],
+   "affine": [
+    -7.074615683982043,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.912757241629003,
+    "vig p=24"
+   ],
+   "mono_substitution": [
+    -5.125163555145264,
+    "hesettsneisatrasarnthisasaiteetiehsestisssriensosseatssiheos"
+   ],
+   "columnar": [
+    -6.751703002976209,
+    "w=8 perm=[0, 2, 3, 5, 4, 1, 7, 6] mode=0"
+   ]
+  },
+  "first_offset+18": {
+   "identity": [
+    -6.901449809423307,
+    null
+   ],
+   "reverse": [
+    -6.801420721581311,
+    null
+   ],
+   "affine": [
+    -6.901449809423307,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.821374276789223,
+    "vig p=20"
+   ],
+   "mono_substitution": [
+    -5.295754432678223,
+    "netesnrtosotststosototionseeeriaassireeseaasiesarteensaenoes"
+   ],
+   "columnar": [
+    -6.624011086642257,
+    "w=8 perm=[0, 3, 4, 5, 1, 6, 2, 7] mode=0"
+   ]
+  },
+  "first_offset+19": {
+   "identity": [
+    -7.182666347860321,
+    null
+   ],
+   "reverse": [
+    -7.046612674046338,
+    null
+   ],
+   "affine": [
+    -7.182666347860321,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.0344423782534715,
+    "vig p=18"
+   ],
+   "mono_substitution": [
+    -5.052112102508545,
+    "atseissonhssoseestssheiaeetrtoahssersssioeshesteseeesrtsanst"
+   ],
+   "columnar": [
+    -6.679799262876433,
+    "w=8 perm=[7, 3, 5, 0, 6, 1, 2, 4] mode=0"
+   ]
+  },
+  "first_offset+20": {
+   "identity": [
+    -7.05590272880182,
+    null
+   ],
+   "reverse": [
+    -6.984829669657762,
+    null
+   ],
+   "affine": [
+    -7.05590272880182,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.905275853087263,
+    "vig p=25"
+   ],
+   "mono_substitution": [
+    -5.0932698249816895,
+    "isanteeeasaeeshassesstreesseseaeteaeiesesrasetetietneirsiais"
+   ],
+   "columnar": [
+    -6.616484666839848,
+    "w=7 perm=[3, 0, 2, 5, 1, 4, 6] mode=0"
+   ]
+  },
+  "first_offset+21": {
+   "identity": [
+    -7.381593603816459,
+    null
+   ],
+   "reverse": [
+    -7.422992179451919,
+    null
+   ],
+   "affine": [
+    -7.3253146028131,
+    "a=19 b=7"
+   ],
+   "vigenere/beaufort": [
+    -7.162719996382551,
+    "beau p=20"
+   ],
+   "mono_substitution": [
+    -5.119454860687256,
+    "eesesatthneaeesnneseseseheradsertieetshtetinhiseteenaeshehet"
+   ],
+   "columnar": [
+    -6.92860669043006,
+    "w=8 perm=[1, 0, 6, 3, 5, 4, 2, 7] mode=0"
+   ]
+  },
+  "first_offset+22": {
+   "identity": [
+    -7.205248066274131,
+    null
+   ],
+   "reverse": [
+    -7.323635171874752,
+    null
+   ],
+   "affine": [
+    -7.205248066274131,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.014041782006985,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.270236492156982,
+    "eternsitsststehshhothiressseeseoeaseienstosshaeiitisstanesrs"
+   ],
+   "columnar": [
+    -6.852337201048688,
+    "w=7 perm=[4, 2, 3, 6, 1, 0, 5] mode=0"
+   ]
+  },
+  "first_offset+23": {
+   "identity": [
+    -6.759615045252854,
+    null
+   ],
+   "reverse": [
+    -6.797291015997166,
+    null
+   ],
+   "affine": [
+    -6.759615045252854,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.633620273388498,
+    "vig p=23"
+   ],
+   "mono_substitution": [
+    -5.044581890106201,
+    "asshshahtetersiserearseeiteseseeressinethareshssiseeheseatir"
+   ],
+   "columnar": [
+    -6.573261597486046,
+    "w=8 perm=[0, 2, 1, 4, 3, 5, 6, 7] mode=0"
+   ]
+  },
+  "first_offset+24": {
+   "identity": [
+    -7.237893120835467,
+    null
+   ],
+   "reverse": [
+    -7.203771003087362,
+    null
+   ],
+   "affine": [
+    -7.237893120835467,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.1202686550171395,
+    "vig p=25"
+   ],
+   "mono_substitution": [
+    -5.164297580718994,
+    "iesetieresnoransanhisosashtsttsttetnetoaoieseeeseeseianoiest"
+   ],
+   "columnar": [
+    -6.853637886435036,
+    "w=8 perm=[4, 1, 5, 3, 2, 6, 7, 0] mode=0"
+   ]
+  },
+  "first_offset+25": {
+   "identity": [
+    -6.87275751431783,
+    null
+   ],
+   "reverse": [
+    -6.802385095658341,
+    null
+   ],
+   "affine": [
+    -6.87275751431783,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.819349807258544,
+    "vig p=21"
+   ],
+   "mono_substitution": [
+    -5.191029071807861,
+    "oshtettoaisiottaseshseershsesanessheirinestiaestietstssioaso"
+   ],
+   "columnar": [
+    -6.577481791643592,
+    "w=8 perm=[4, 3, 6, 2, 7, 0, 1, 5] mode=0"
+   ]
+  },
+  "first_offset+26": {
+   "identity": [
+    -7.104555824326306,
+    null
+   ],
+   "reverse": [
+    -7.158707282601333,
+    null
+   ],
+   "affine": [
+    -7.104555824326306,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.942361439728155,
+    "vig p=16"
+   ],
+   "mono_substitution": [
+    -5.0324296951293945,
+    "neresstseassheesehseesssteatnsiseesheahseeiaitseeeststthnese"
+   ],
+   "columnar": [
+    -6.693466719185434,
+    "w=7 perm=[4, 1, 2, 5, 3, 0, 6] mode=0"
+   ]
+  },
+  "first_offset+27": {
+   "identity": [
+    -7.02992760999416,
+    null
+   ],
+   "reverse": [
+    -6.917857222828439,
+    null
+   ],
+   "affine": [
+    -7.02992760999416,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.949058752912816,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.105952739715576,
+    "ieseaestssrshissitshtteassissteteishernssesssreteeeteeinisrs"
+   ],
+   "columnar": [
+    -6.540847506561899,
+    "w=7 perm=[6, 2, 4, 3, 1, 0, 5] mode=0"
+   ]
+  },
+  "first_offset+28": {
+   "identity": [
+    -7.206674076483502,
+    null
+   ],
+   "reverse": [
+    -7.174471522540581,
+    null
+   ],
+   "affine": [
+    -7.206674076483502,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -7.053787268274199,
+    "vig p=22"
+   ],
+   "mono_substitution": [
+    -5.125010967254639,
+    "dsaasntsstiessreeenreeasooeaeseeshetssnaristaetesoeenssndsir"
+   ],
+   "columnar": [
+    -6.891007473022957,
+    "w=7 perm=[5, 3, 0, 1, 4, 2, 6] mode=0"
+   ]
+  },
+  "first_offset+29": {
+   "identity": [
+    -6.986651941625083,
+    null
+   ],
+   "reverse": [
+    -7.188513987238815,
+    null
+   ],
+   "affine": [
+    -6.986651941625083,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.863932953811274,
+    "vig p=24"
+   ],
+   "mono_substitution": [
+    -5.197702884674072,
+    "sotteanessseeahssishatsiereshitsoshsneestnoserthnateansessee"
+   ],
+   "columnar": [
+    -6.801783303128994,
+    "w=8 perm=[0, 3, 5, 7, 2, 6, 4, 1] mode=0"
+   ]
+  },
+  "first_offset+30": {
+   "identity": [
+    -6.9179084754571685,
+    null
+   ],
+   "reverse": [
+    -6.945593867650846,
+    null
+   ],
+   "affine": [
+    -6.9179084754571685,
+    "a=1 b=0"
+   ],
+   "vigenere/beaufort": [
+    -6.753286703233797,
+    "vig p=17"
+   ],
+   "mono_substitution": [
+    -5.195908546447754,
+    "srsetssonssrrsnsassnesstoerosiahthtteiennseseihsessssthesntt"
+   ],
+   "columnar": [
+    -6.613540831232458,
+    "w=8 perm=[6, 3, 1, 0, 2, 4, 7, 5] mode=0"
+   ]
+  }
+ }
+}

@@ -1,0 +1,5 @@
+file	bytes	sha256	retrieved
+espeakng_loader/espeakng_loader-0.2.4-py3-none-macosx_11_0_arm64.whl	9892565	d27cdca31112226e7299d8562e889d3e38a1e48055c9ee381b45d669072ee59f	2026-12-26
+kokoro_onnx/kokoro_onnx-0.7.0-py3-none-any.whl	27391	59ccb1cb2dab49eb03865b1b19c1a30a27fc9151c376942caff0929b0b26ec0e	2026-12-26
+model/kokoro-v1.0.onnx	325532387	7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5	2026-12-26
+model/voices-v1.0.bin	28214398	bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d	2026-12-26

@@ -1,0 +1,367 @@
+{
+ "status": "phase 2 measured; rule frozen in a0bcdbf before the measurement",
+ "total_bytes": 61618189,
+ "files": 12,
+ "rows": [
+  {
+   "volume": "llsp011",
+   "label": "Class III Finance vol. III",
+   "identifier": "americanstatepap03unit",
+   "file": "americanstatepap03unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap03unit/americanstatepap03unit_djvu.txt",
+   "bytes": 5533701,
+   "sha1": "72dd9d9a2ac370263b427e06f9bcb954a37644cc",
+   "loc_bytes": 4557820,
+   "toc_4gram_overlap": 0.729,
+   "imagecount": "876",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp012",
+   "label": "Class III Finance vol. IV",
+   "identifier": "americanstatepap_k04unit",
+   "file": "americanstatepap_k04unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap_k04unit/americanstatepap_k04unit_djvu.txt",
+   "bytes": 5349178,
+   "sha1": "596c281e0acf9b854dba7bda944bb676b7fc8192",
+   "loc_bytes": 5402173,
+   "toc_4gram_overlap": 0.844,
+   "imagecount": "1116",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp013",
+   "label": "Class III Finance vol. V",
+   "identifier": "americanstatepap_j05unit",
+   "file": "americanstatepap_j05unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap_j05unit/americanstatepap_j05unit_djvu.txt",
+   "bytes": 7158784,
+   "sha1": "959b35516360e7173400cd9477e73af0ef3d8921",
+   "loc_bytes": 6651362,
+   "toc_4gram_overlap": 0.604,
+   "imagecount": "1186",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp015",
+   "label": "Class IV Commerce and Navigation vol. II",
+   "identifier": "americanstatepap_h02unit",
+   "file": "americanstatepap_h02unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap_h02unit/americanstatepap_h02unit_djvu.txt",
+   "bytes": 3814944,
+   "sha1": "722b6fba2a0bd21a42d547c1eebbb1344c0a38e1",
+   "loc_bytes": 2881865,
+   "toc_4gram_overlap": 0.862,
+   "imagecount": "814",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp019",
+   "label": "Class V Military Affairs vol. IV",
+   "identifier": "americanstatepap_r04unit",
+   "file": "americanstatepap_r04unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap_r04unit/americanstatepap_r04unit_djvu.txt",
+   "bytes": 5545388,
+   "sha1": "2556f1e1a70d3f5ee446e9908622adb0c1afb7e7",
+   "loc_bytes": 5403692,
+   "toc_4gram_overlap": 0.749,
+   "imagecount": "1030",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp020",
+   "label": "Class V Military Affairs vol. V",
+   "identifier": "americanstatepap_p05unit",
+   "file": "americanstatepap_p05unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap_p05unit/americanstatepap_p05unit_djvu.txt",
+   "bytes": 4583908,
+   "sha1": "d2012edc1220d38eace69db5be86a7e8f7bbb776",
+   "loc_bytes": 5126429,
+   "toc_4gram_overlap": 0.697,
+   "imagecount": "984",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp021",
+   "label": "Class V Military Affairs vol. VI",
+   "identifier": "americanstatepap_s06unit",
+   "file": "americanstatepap_s06unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap_s06unit/americanstatepap_s06unit_djvu.txt",
+   "bytes": 6532242,
+   "sha1": "b6fe5624c0d7b4ff6e43fe8319dd92bedba1c11f",
+   "loc_bytes": 6395105,
+   "toc_4gram_overlap": 0.735,
+   "imagecount": "1180",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp025",
+   "label": "Class VI Naval Affairs vol. III",
+   "identifier": "americanstatepap_d63unit",
+   "file": "americanstatepap_d63unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap_d63unit/americanstatepap_d63unit_djvu.txt",
+   "bytes": 4567363,
+   "sha1": "468bf569ea302875b9394ba522ed85d44472f1bd",
+   "loc_bytes": 5673759,
+   "toc_4gram_overlap": 0.678,
+   "imagecount": "1016",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp026",
+   "label": "Class VI Naval Affairs vol. IV",
+   "identifier": "americanstatepa_e64unit",
+   "file": "americanstatepa_e64unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepa_e64unit/americanstatepa_e64unit_djvu.txt",
+   "bytes": 5110756,
+   "sha1": "b476fd60179f171b0b87f5cf002928b0483a47ae",
+   "loc_bytes": 5813582,
+   "toc_4gram_overlap": 0.765,
+   "imagecount": "1050",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp027",
+   "label": "Class VII Post Office Department",
+   "identifier": "americanstatepa_f01unit",
+   "file": "americanstatepa_f01unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepa_f01unit/americanstatepa_f01unit_djvu.txt",
+   "bytes": 2536978,
+   "sha1": "7ad5ab5b7af766d596afb5dccdba2b551d4f8d7b",
+   "loc_bytes": 2245530,
+   "toc_4gram_overlap": 0.849,
+   "imagecount": "394",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp031",
+   "label": "Class VIII Public Lands vol. IV",
+   "identifier": "americanstatepap04unit",
+   "file": "americanstatepap04unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap04unit/americanstatepap04unit_djvu.txt",
+   "bytes": 6301382,
+   "sha1": "05bf03da402ca762b80d5c39f049c104babfa892",
+   "loc_bytes": 5749401,
+   "toc_4gram_overlap": 0.527,
+   "imagecount": "1032",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  },
+  {
+   "volume": "llsp034",
+   "label": "Class VIII Public Lands vol. VII",
+   "identifier": "americanstatepap87unit",
+   "file": "americanstatepap87unit_djvu.txt",
+   "url": "https://archive.org/download/americanstatepap87unit/americanstatepap87unit_djvu.txt",
+   "bytes": 4583565,
+   "sha1": "1740044abc1c5185135bac0336c7692172b3ae2d",
+   "loc_bytes": 4915601,
+   "toc_4gram_overlap": 0.454,
+   "imagecount": "980",
+   "license": "public domain (Gales and Seaton, 1832-1834); no licenseurl on the item; scan by University of Pittsburgh Library System"
+  }
+ ],
+ "phase2": {
+  "volumes": {
+   "llsp011": {
+    "pair_r": 0.01192,
+    "pair_g": 0.03058,
+    "r": 0.00596,
+    "g": 0.01529,
+    "aligned_words": 612187,
+    "n_words_loc": 683903,
+    "n_words_ia": 681364,
+    "share_aligned": 0.8951,
+    "identifier": "americanstatepap03unit"
+   },
+   "llsp012": {
+    "pair_r": 0.00643,
+    "pair_g": 0.0274,
+    "r": 0.00321,
+    "g": 0.0137,
+    "aligned_words": 594223,
+    "n_words_loc": 823101,
+    "n_words_ia": 714264,
+    "share_aligned": 0.7219,
+    "identifier": "americanstatepap_k04unit"
+   },
+   "llsp013": {
+    "pair_r": 0.00488,
+    "pair_g": 0.02101,
+    "r": 0.00244,
+    "g": 0.01051,
+    "aligned_words": 824596,
+    "n_words_loc": 1023793,
+    "n_words_ia": 952253,
+    "share_aligned": 0.8054,
+    "identifier": "americanstatepap_j05unit"
+   },
+   "llsp015": {
+    "pair_r": 0.01629,
+    "pair_g": 0.04378,
+    "r": 0.00814,
+    "g": 0.02189,
+    "aligned_words": 282321,
+    "n_words_loc": 392608,
+    "n_words_ia": 416148,
+    "share_aligned": 0.7191,
+    "identifier": "americanstatepap_h02unit"
+   },
+   "llsp019": {
+    "pair_r": 0.00771,
+    "pair_g": 0.03268,
+    "r": 0.00385,
+    "g": 0.01634,
+    "aligned_words": 563482,
+    "n_words_loc": 809707,
+    "n_words_ia": 722092,
+    "share_aligned": 0.6959,
+    "identifier": "americanstatepap_r04unit"
+   },
+   "llsp020": {
+    "pair_r": 0.00613,
+    "pair_g": 0.02568,
+    "r": 0.00307,
+    "g": 0.01284,
+    "aligned_words": 488631,
+    "n_words_loc": 757587,
+    "n_words_ia": 596609,
+    "share_aligned": 0.645,
+    "identifier": "americanstatepap_p05unit"
+   },
+   "llsp021": {
+    "pair_r": 0.01219,
+    "pair_g": 0.04148,
+    "r": 0.00609,
+    "g": 0.02074,
+    "aligned_words": 724911,
+    "n_words_loc": 999680,
+    "n_words_ia": 884447,
+    "share_aligned": 0.7251,
+    "identifier": "americanstatepap_s06unit"
+   },
+   "llsp025": {
+    "pair_r": 0.01639,
+    "pair_g": 0.07501,
+    "r": 0.00819,
+    "g": 0.0375,
+    "aligned_words": 368009,
+    "n_words_loc": 883163,
+    "n_words_ia": 609943,
+    "share_aligned": 0.4167,
+    "identifier": "americanstatepap_d63unit"
+   },
+   "llsp026": {
+    "pair_r": 0.01405,
+    "pair_g": 0.0523,
+    "r": 0.00702,
+    "g": 0.02615,
+    "aligned_words": 523893,
+    "n_words_loc": 903832,
+    "n_words_ia": 684963,
+    "share_aligned": 0.5796,
+    "identifier": "americanstatepa_e64unit"
+   },
+   "llsp027": {
+    "pair_r": 0.01427,
+    "pair_g": 0.03752,
+    "r": 0.00713,
+    "g": 0.01876,
+    "aligned_words": 260001,
+    "n_words_loc": 301107,
+    "n_words_ia": 291216,
+    "share_aligned": 0.8635,
+    "identifier": "americanstatepa_f01unit"
+   },
+   "llsp031": {
+    "pair_r": 0.01409,
+    "pair_g": 0.05344,
+    "r": 0.00705,
+    "g": 0.02672,
+    "aligned_words": 784706,
+    "n_words_loc": 916420,
+    "n_words_ia": 873646,
+    "share_aligned": 0.8563,
+    "identifier": "americanstatepap04unit"
+   },
+   "llsp034": {
+    "pair_r": 0.01919,
+    "pair_g": 0.08807,
+    "r": 0.00959,
+    "g": 0.04403,
+    "aligned_words": 141863,
+    "n_words_loc": 779277,
+    "n_words_ia": 642926,
+    "share_aligned": 0.182,
+    "identifier": "americanstatepap87unit"
+   }
+  },
+  "old_ids_sample": [
+   "W005.llsp001",
+   "W005.llsp002",
+   "W005.llsp003"
+  ],
+  "n_old_measured": 26,
+  "n_new_measured": 12,
+  "pooled_old": {
+   "texts": 26,
+   "aligned_words": 303467,
+   "r": 0.01232,
+   "g": 0.02782
+  },
+  "pooled_new_two_scan_halved": {
+   "texts": 12,
+   "aligned_words": 6168823,
+   "r": 0.00541,
+   "g": 0.01985
+  },
+  "pooled_new_unhalved": {
+   "r": 0.01083
+  },
+  "pooled_row_after": {
+   "texts": 38,
+   "aligned_words": 6472290,
+   "r": 0.00574,
+   "g": 0.02022
+  },
+  "row_total_words": 33265798,
+  "words_in_new_volumes": 9241605,
+  "share_of_row_words_in_new_volumes": 0.278,
+  "share_words_measured_any_basis_after": 1.0,
+  "share_words_measured_clean_reprint_only": 0.722,
+  "share_words_in_volumes_at_1.25pct_or_less_after": 0.684,
+  "share_words_in_volumes_at_1.25pct_or_less_before": 0.407,
+  "sensitivity_unhalved_pair_rates": {
+   "volumes_over_1.25pct": [
+    "W005.llsp015",
+    "W005.llsp025",
+    "W005.llsp026",
+    "W005.llsp027",
+    "W005.llsp031",
+    "W005.llsp034"
+   ],
+   "pooled_row_after": {
+    "texts": 38,
+    "aligned_words": 6472290,
+    "r": 0.0109,
+    "g": 0.03914
+   },
+   "share_words_in_volumes_at_1.25pct_or_less_after": 0.559
+  },
+  "words_in_volumes_over_1.25pct_after_halved": 10497439,
+  "old_volumes_over_1.25pct": [
+   "W005.llsp001",
+   "W005.llsp002",
+   "W005.llsp006",
+   "W005.llsp009",
+   "W005.llsp010",
+   "W005.llsp014",
+   "W005.llsp016",
+   "W005.llsp017",
+   "W005.llsp023",
+   "W005.llsp028",
+   "W005.llsp029",
+   "W005.llsp037"
+  ],
+  "pooled_row_after_by_text_words": 0.0103
+ }
+}

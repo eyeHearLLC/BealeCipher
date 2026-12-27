@@ -1,0 +1,657 @@
+{
+ "frozen": {
+  "frozen_at": "2026-12-08T00:45:37",
+  "workstream": "M8.63 (H281)",
+  "ledger": "H281",
+  "cell": "rz60|hs|B3",
+  "tier": "t2",
+  "stride": 60,
+  "min_words": 10000,
+  "hyphenated": "2 words",
+  "target": "B3",
+  "threshold_detail": {
+   "n_null": 1951593,
+   "null_books": 1410,
+   "K": 75028391,
+   "family_books": 48164,
+   "alpha_cell": 0.0004166666666666667,
+   "gpd": {
+    "n": 1951593,
+    "u": 2.637898185382285,
+    "n_above_u": 19516,
+    "xi": -0.1142555994535428,
+    "sigma": 0.48404307487350856,
+    "T_point": 6.503265878996391,
+    "T_up95": 6.794886241631531,
+    "K": 75028391,
+    "q999": 3.615841107550343,
+    "max": 6.91229731496234
+   },
+   "exp_tail": {
+    "u": 3.615841107550343,
+    "beta": 0.3312546860738513,
+    "p_u": 0.0010000000000000009,
+    "n": 1951593
+   },
+   "exp_tail_quantile": 0.999,
+   "exp_tail_threshold": 9.913,
+   "null_max": 6.91229731496234,
+   "threshold": 9.913
+  },
+  "threshold": 9.913,
+  "alpha_fw": 0.01,
+  "n_cells": 24,
+  "alpha_cell": 0.0004166666666666667,
+  "power": {
+   "bl|t2|q3": {
+    "trials": 140,
+    "stride60_k": 116,
+    "stride60_power": 0.8285714285714286,
+    "stride60_ci95": [
+     0.7575827935158305,
+     0.8820096470576894
+    ],
+    "found_old_no_rz": {
+     "k": 80,
+     "n": 140,
+     "power": 0.5714285714285714,
+     "ci95": [
+      0.4886248912364871,
+      0.6504169436707997
+     ]
+    },
+    "found_old": {
+     "k": 112,
+     "n": 140,
+     "power": 0.8,
+     "ci95": [
+      0.7261293732249361,
+      0.857846333385669
+     ]
+    },
+    "found300": {
+     "k": 103,
+     "n": 140,
+     "power": 0.7357142857142858,
+     "ci95": [
+      0.6570827509682577,
+      0.8017553042257892
+     ]
+    },
+    "found_union": {
+     "k": 120,
+     "n": 140,
+     "power": 0.8571428571428571,
+     "ci95": [
+      0.7896283632688841,
+      0.9055808112675503
+     ]
+    },
+    "found_union_with300": {
+     "k": 122,
+     "n": 140,
+     "power": 0.8714285714285714,
+     "ci95": [
+      0.8059147605959991,
+      0.9171027809218928
+     ]
+    }
+   },
+   "bl|t2|all": {
+    "trials": 400,
+    "stride60_k": 315,
+    "stride60_power": 0.7875,
+    "stride60_ci95": [
+     0.7447731098540312,
+     0.8247571218011523
+    ],
+    "found_old_no_rz": {
+     "k": 204,
+     "n": 400,
+     "power": 0.51,
+     "ci95": [
+      0.4611481516482723,
+      0.558661595539734
+     ]
+    },
+    "found_old": {
+     "k": 291,
+     "n": 400,
+     "power": 0.7275,
+     "ci95": [
+      0.6818559365326374,
+      0.768815811994508
+     ]
+    },
+    "found300": {
+     "k": 269,
+     "n": 400,
+     "power": 0.6725,
+     "ci95": [
+      0.6250574069613036,
+      0.7166607320318065
+     ]
+    },
+    "found_union": {
+     "k": 323,
+     "n": 400,
+     "power": 0.8075,
+     "ci95": [
+      0.766010151768214,
+      0.8431395742629825
+     ]
+    },
+    "found_union_with300": {
+     "k": 328,
+     "n": 400,
+     "power": 0.82,
+     "ci95": [
+      0.7793616474280234,
+      0.8545502625881809
+     ]
+    }
+   },
+   "all": {
+    "trials": 832,
+    "stride60_k": 640,
+    "stride60_power": 0.7692307692307693,
+    "stride60_ci95": [
+     0.7394030753288664,
+     0.7965836475143134
+    ],
+    "found_old_no_rz": {
+     "k": 470,
+     "n": 832,
+     "power": 0.5649038461538461,
+     "ci95": [
+      0.5309937965210909,
+      0.5982172884500327
+     ]
+    },
+    "found_old": {
+     "k": 598,
+     "n": 832,
+     "power": 0.71875,
+     "ci95": [
+      0.6872470250986048,
+      0.7482421872114787
+     ]
+    },
+    "found300": {
+     "k": 537,
+     "n": 832,
+     "power": 0.6454326923076923,
+     "ci95": [
+      0.6123257441580972,
+      0.6772027980920134
+     ]
+    },
+    "found_union": {
+     "k": 657,
+     "n": 832,
+     "power": 0.7896634615384616,
+     "ci95": [
+      0.7606706231048825,
+      0.815993663525503
+     ]
+    },
+    "found_union_with300": {
+     "k": 663,
+     "n": 832,
+     "power": 0.796875,
+     "ci95": [
+      0.7682010455142189,
+      0.8228200283351804
+     ]
+    }
+   },
+   "bl|t2|q2": {
+    "trials": 134,
+    "stride60_k": 100,
+    "stride60_power": 0.746268656716418,
+    "stride60_ci95": [
+     0.6664375833857817,
+     0.812372877316938
+    ],
+    "found_old_no_rz": {
+     "k": 60,
+     "n": 134,
+     "power": 0.44776119402985076,
+     "ci95": [
+      0.3661900652361557,
+      0.5322440794632676
+     ]
+    },
+    "found_old": {
+     "k": 85,
+     "n": 134,
+     "power": 0.6343283582089553,
+     "ci95": [
+      0.550095233757141,
+      0.7110741084443426
+     ]
+    },
+    "found300": {
+     "k": 79,
+     "n": 134,
+     "power": 0.5895522388059702,
+     "ci95": [
+      0.5048971938717156,
+      0.6692157009292735
+     ]
+    },
+    "found_union": {
+     "k": 101,
+     "n": 134,
+     "power": 0.753731343283582,
+     "ci95": [
+      0.6743883326956772,
+      0.8189315359071248
+     ]
+    },
+    "found_union_with300": {
+     "k": 103,
+     "n": 134,
+     "power": 0.7686567164179104,
+     "ci95": [
+      0.6903742500361434,
+      0.8319644343668235
+     ]
+    }
+   },
+   "bl|t2|q1": {
+    "trials": 126,
+    "stride60_k": 99,
+    "stride60_power": 0.7857142857142857,
+    "stride60_ci95": [
+     0.7061770574215046,
+     0.8483447599313315
+    ],
+    "found_old_no_rz": {
+     "k": 64,
+     "n": 126,
+     "power": 0.5079365079365079,
+     "ci95": [
+      0.4217081082666577,
+      0.5936952755486987
+     ]
+    },
+    "found_old": {
+     "k": 94,
+     "n": 126,
+     "power": 0.746031746031746,
+     "ci95": [
+      0.6635277527494343,
+      0.8139771455266189
+     ]
+    },
+    "found300": {
+     "k": 87,
+     "n": 126,
+     "power": 0.6904761904761905,
+     "ci95": [
+      0.6051222263493414,
+      0.7645589852192161
+     ]
+    },
+    "found_union": {
+     "k": 102,
+     "n": 126,
+     "power": 0.8095238095238095,
+     "ci95": [
+      0.7322043694706766,
+      0.8685275993282293
+     ]
+    },
+    "found_union_with300": {
+     "k": 103,
+     "n": 126,
+     "power": 0.8174603174603174,
+     "ci95": [
+      0.74096226837539,
+      0.8751730842388723
+     ]
+    }
+   },
+   "loc|t2|q3": {
+    "trials": 150,
+    "stride60_k": 121,
+    "stride60_power": 0.8066666666666666,
+    "stride60_ci95": [
+     0.7361357242542107,
+     0.8618819770697485
+    ],
+    "found_old_no_rz": {
+     "k": 106,
+     "n": 150,
+     "power": 0.7066666666666667,
+     "ci95": [
+      0.6293750243784035,
+      0.7736369047746994
+     ]
+    },
+    "found_old": {
+     "k": 122,
+     "n": 150,
+     "power": 0.8133333333333334,
+     "ci95": [
+      0.7434413916324496,
+      0.8675766945029
+     ]
+    },
+    "found300": {
+     "k": 108,
+     "n": 150,
+     "power": 0.72,
+     "ci95": [
+      0.6433420194970179,
+      0.7856706792788659
+     ]
+    },
+    "found_union": {
+     "k": 126,
+     "n": 150,
+     "power": 0.84,
+     "ci95": [
+      0.772958942656478,
+      0.8900606827244333
+     ]
+    },
+    "found_union_with300": {
+     "k": 126,
+     "n": 150,
+     "power": 0.84,
+     "ci95": [
+      0.772958942656478,
+      0.8900606827244333
+     ]
+    }
+   },
+   "loc|t2|all": {
+    "trials": 432,
+    "stride60_k": 325,
+    "stride60_power": 0.7523148148148148,
+    "stride60_ci95": [
+     0.7095031542135897,
+     0.7906785631809865
+    ],
+    "found_old_no_rz": {
+     "k": 266,
+     "n": 432,
+     "power": 0.6157407407407407,
+     "ci95": [
+      0.5690421457002854,
+      0.6603990090678689
+     ]
+    },
+    "found_old": {
+     "k": 307,
+     "n": 432,
+     "power": 0.7106481481481481,
+     "ci95": [
+      0.6661781861735236,
+      0.7514047155045172
+     ]
+    },
+    "found300": {
+     "k": 268,
+     "n": 432,
+     "power": 0.6203703703703703,
+     "ci95": [
+      0.5737356232739051,
+      0.6648831776849752
+     ]
+    },
+    "found_union": {
+     "k": 334,
+     "n": 432,
+     "power": 0.7731481481481481,
+     "ci95": [
+      0.7313486625495026,
+      0.8101324627033416
+     ]
+    },
+    "found_union_with300": {
+     "k": 335,
+     "n": 432,
+     "power": 0.7754629629629629,
+     "ci95": [
+      0.733784152601401,
+      0.812285795746806
+     ]
+    }
+   },
+   "loc|t2|q1": {
+    "trials": 134,
+    "stride60_k": 87,
+    "stride60_power": 0.6492537313432836,
+    "stride60_ci95": [
+     0.5653201688044022,
+     0.7248679891972462
+    ],
+    "found_old_no_rz": {
+     "k": 63,
+     "n": 134,
+     "power": 0.4701492537313433,
+     "ci95": [
+      0.3876548616084964,
+      0.5543075067911741
+     ]
+    },
+    "found_old": {
+     "k": 73,
+     "n": 134,
+     "power": 0.5447761194029851,
+     "ci95": [
+      0.46038317580010935,
+      0.6266732716003851
+     ]
+    },
+    "found300": {
+     "k": 63,
+     "n": 134,
+     "power": 0.4701492537313433,
+     "ci95": [
+      0.3876548616084964,
+      0.5543075067911741
+     ]
+    },
+    "found_union": {
+     "k": 89,
+     "n": 134,
+     "power": 0.664179104477612,
+     "ci95": [
+      0.5806279644040448,
+      0.7385790093977684
+     ]
+    },
+    "found_union_with300": {
+     "k": 89,
+     "n": 134,
+     "power": 0.664179104477612,
+     "ci95": [
+      0.5806279644040448,
+      0.7385790093977684
+     ]
+    }
+   },
+   "loc|t2|q2": {
+    "trials": 148,
+    "stride60_k": 117,
+    "stride60_power": 0.7905405405405406,
+    "stride60_ci95": [
+     0.7180486840678373,
+     0.8483310168836806
+    ],
+    "found_old_no_rz": {
+     "k": 97,
+     "n": 148,
+     "power": 0.6554054054054054,
+     "ci95": [
+      0.5757804860157698,
+      0.7271667958885304
+     ]
+    },
+    "found_old": {
+     "k": 112,
+     "n": 148,
+     "power": 0.7567567567567568,
+     "ci95": [
+      0.6817091490832874,
+      0.8188124471064262
+     ]
+    },
+    "found300": {
+     "k": 97,
+     "n": 148,
+     "power": 0.6554054054054054,
+     "ci95": [
+      0.5757804860157698,
+      0.7271667958885304
+     ]
+    },
+    "found_union": {
+     "k": 119,
+     "n": 148,
+     "power": 0.8040540540540541,
+     "ci95": [
+      0.7327593702425502,
+      0.8599635726136895
+     ]
+    },
+    "found_union_with300": {
+     "k": 120,
+     "n": 148,
+     "power": 0.8108108108108109,
+     "ci95": [
+      0.7401557404920971,
+      0.8657388233165035
+     ]
+    }
+   },
+   "_plants_reproduced": {
+    "same_s0": 832,
+    "compared": 832
+   }
+  },
+  "gpu_parity": {
+   "starts": 5106,
+   "gpu_vs_gridref_mismatch": 0,
+   "gpu_vs_numba_mismatch": 9,
+   "gridref_vs_numba_mismatch": 9
+  },
+  "band_rule": "closed: power >= 0.80 with r_total <= 1.25% and >= 30 pairs; evidence against: 0.50-0.80; too weak: < 0.50 (acceptance_rule.md C). The band for B3 over 1823-1885 uses the 'found_union' power (M8.33's word routes without the stride-300 pass, plus this stride-60 pass) on the tier's pairs.",
+  "scan_rule": "a book is a candidate when its rz_max >= threshold; any candidate goes through the acceptance rule in full"
+ },
+ "scan": {
+  "shards_done": 113,
+  "books_ok": 48151,
+  "books_too_short": 13,
+  "books_error": 0,
+  "words": 4537034886,
+  "windows": 74859263,
+  "best": [
+   {
+    "rz": 8.138,
+    "z_ref": 11.877,
+    "id": "copiousphraseolo00frde",
+    "key": "loc:train_00100:667",
+    "title": "A copious phraseological English-Greek lexicon;",
+    "year": 1856,
+    "stratum": "loc|t2|q1",
+    "decode": "eamstegeseitegsaoroowasarelsteoataeeangthshedtaaaaoweefgesgo"
+   },
+   {
+    "rz": 6.841,
+    "z_ref": 8.858,
+    "id": "001521007_0",
+    "key": "bl:train-00013-of-00061:111806",
+    "title": "A review of England and Wales, in which the historical events of every town, vil",
+    "year": 1849,
+    "stratum": "bl|t2|q2",
+    "decode": "tssitisiissinsidtitiwtssdiiisisisisssisssitsigiisissiststiss"
+   },
+   {
+    "rz": 6.768,
+    "z_ref": 7.562,
+    "id": "courseofelementa00mcul",
+    "key": "loc:train_00080:54",
+    "title": "A course of elementary reading in science and literature,",
+    "year": 1857,
+    "stratum": "loc|t2|q1",
+    "decode": "sisetssasassiesasasassesssisesssssessssesslaassassisssisssse"
+   },
+   {
+    "rz": 6.66,
+    "z_ref": 7.245,
+    "id": "compilationofall00unit",
+    "key": "loc:train_00133:802",
+    "title": "A compilation of all the treaties between the United States and the Indian tribe",
+    "year": 1873,
+    "stratum": "loc|t2|q1",
+    "decode": "eteseethetestthhseshehesteettestestestsetsstethessesetsseets"
+   },
+   {
+    "rz": 6.587,
+    "z_ref": 8.352,
+    "id": "003009535_0",
+    "key": "bl:train-00018-of-00061:15206",
+    "title": "Laurie's Sailing Directory for the Ethiopic or Southern Atlantic Ocean ... compo",
+    "year": 1855,
+    "stratum": "bl|t2|q1",
+    "decode": "assesnnnanttnnsectnensensesbesessneetseaeeensseltaesnseeaawn"
+   },
+   {
+    "rz": 6.55,
+    "z_ref": 7.838,
+    "id": "martyrdomofjacqu00snow",
+    "key": "loc:train_00129:720",
+    "title": "The martyrdom of Jacques De Molay, the last grand master of the antique order of",
+    "year": 1885,
+    "stratum": "loc|t2|q1",
+    "decode": "btppatciretafthwitounititctxsoattaatifooaapethomirsototobrea"
+   },
+   {
+    "rz": 6.431,
+    "z_ref": 7.218,
+    "id": "grammarcontainin00swin",
+    "key": "loc:train_00080:2",
+    "title": "A grammar containing the etymology and syntax of the English language : for adva",
+    "year": 1877,
+    "stratum": "loc|t2|q1",
+    "decode": "pssstescesissssdssreosseseseeesseesssisesssssstosssseesspess"
+   },
+   {
+    "rz": 6.328,
+    "z_ref": 7.91,
+    "id": "000567217_0",
+    "key": "bl:train-00008-of-00061:164107",
+    "title": "Travels through Central Africa to Timbuctoo; and across the Great Desert, to Mor",
+    "year": 1830,
+    "stratum": "bl|t2|q3",
+    "decode": "aseeeesonessesenseconieesttesededeeseeserssesbkbessieetsanse"
+   },
+   {
+    "rz": 6.321,
+    "z_ref": 7.211,
+    "id": "diomedefromiliad00home",
+    "key": "loc:train_00111:227",
+    "title": "Diomede; from the Iliad of Homer.",
+    "year": 1869,
+    "stratum": "loc|t2|q2",
+    "decode": "patiasgatoastatithiahtnaistsietcwsiantbebevottwontsiserbptpi"
+   },
+   {
+    "rz": 6.228,
+    "z_ref": 8.493,
+    "id": "002653531_0",
+    "key": "bl:train-00016-of-00061:76997",
+    "title": "[Historische ... Vortr\u00e4ge. Abth. III.] Lectures on Ancient Ethnography and Geogr",
+    "year": 1853,
+    "stratum": "bl|t2|q3",
+    "decode": "sassieriiiisiissisistsicsiiisssissssrsisiiiisisirisseatisies"
+   }
+  ]
+ },
+ "candidates": []
+}

@@ -1,0 +1,86 @@
+{
+ "target": "B3",
+ "n": 618,
+ "k": 263,
+ "key_length_for_matching_k": 385,
+ "solver": {
+  "restarts": 6,
+  "iters": 3000000,
+  "lam": 1.0,
+  "beta": 0.15,
+  "t0": 0.03
+ },
+ "genuine_sims": [
+  {
+   "k": 271,
+   "acc": 0.05016181229773463,
+   "score": -4.25450163943287,
+   "shuffled_score": -4.269621022665877,
+   "text": "elhownthensthisiwasthatenttherisoicernreandereleethatseetakeneswortheyesthowedth"
+  },
+  {
+   "k": 259,
+   "acc": 0.1553398058252427,
+   "score": -4.275162435512415,
+   "shuffled_score": -4.337681239064215,
+   "text": "nowerefortastintharandconthroadtomintfortredherestinestocaresposeoredarehanymore"
+  },
+  {
+   "k": 253,
+   "acc": 0.2621359223300971,
+   "score": -4.319681007553529,
+   "shuffled_score": -4.3268013151374864,
+   "text": "mittheedbeenthewalesardsablehatweedcretobegivesandtheusenthevenerofineishowedand"
+  },
+  {
+   "k": 267,
+   "acc": 0.2621359223300971,
+   "score": -4.268733024951327,
+   "shuffled_score": -4.293451760834294,
+   "text": "someandeandtobellatitsometheinthertobescouldyouhesoftheedestoneonthelontedustrad"
+  },
+  {
+   "k": 254,
+   "acc": 0.13592233009708737,
+   "score": -4.286323836271479,
+   "shuffled_score": -4.352417592555436,
+   "text": "itofthemoshalttheaveareaniforateredayshionwitandsitiseonthewasitionthereatingers"
+  },
+  {
+   "k": 265,
+   "acc": 0.045307443365695796,
+   "score": -4.251190650638739,
+   "shuffled_score": -4.28627649697481,
+   "text": "istinehadoneyoucomeadastheepoileeththelffailthemosayatesolesseretotheyweleonedhe"
+  },
+  {
+   "k": 264,
+   "acc": 0.1407766990291262,
+   "score": -4.279345007182203,
+   "shuffled_score": -4.279613685214785,
+   "text": "blethenendanoinethatthedthesterspearateivethepeonlittheedthandofhisoisteranderne"
+  },
+  {
+   "k": 272,
+   "acc": 0.2621359223300971,
+   "score": -4.2115339176191116,
+   "shuffled_score": -4.295462307810904,
+   "text": "eacconcefiereeththeditshatimearellandeedandiscoutheofforntofthealsofthesanethest"
+  }
+ ],
+ "real": {
+  "score": -4.306776334591638,
+  "quadgram": -3.9008841514587402,
+  "text": "uasasthetearstandthewhenihadneisneareforaimetookeshitetoutseatallamaninofwaysstsatdweatintediathaterehatisaleattohereofthatergreasorttheninteasetaccordoerelorninointhetheratendtooutominehandownsesandalingfivehthereitheremandsomethinedofathertoanosticallallthearntothestrmathestontitsthaterasheisthatcomethisitterformeisawasfleconthepreforedtheadestoeveretthertreforeherewentioncedandonetitialallyoultiesinecetottratenerendsecomesandedthertereseentedwelledthreastranditestingthemothelorddricionithheshalthederallowillbesidedingesthattomintheingodforhismethecoreisheathehiseofusemandedofallyaccoundeinancethourethoughoug"
+ },
+ "real_shuffled_scores": [
+  -4.3017695401674345,
+  -4.319326784712841,
+  -4.280315914258835,
+  -4.314539244014579,
+  -4.315462026875953,
+  -4.318737208019788,
+  -4.277635271637627,
+  -4.278651990380115
+ ]
+}

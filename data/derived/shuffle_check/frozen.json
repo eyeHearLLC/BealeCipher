@@ -1,0 +1,149 @@
+{
+ "frozen_at": "2026-12-07 16:41:44 EST",
+ "workstream": "M8.60 (H278), post hoc",
+ "plan": [
+  "**Post hoc check on two frozen passes.** M8.36b and M8.37 froze their matcher thresholds and scanned the real ciphers; M8.44's `posthoc` then found its own B1 threshold too low. This check was registered afterwards (H278, M8.60, 2026-12-07) and is not part of either pass's pre-registration. It makes no claim beyond what it states: a crossing is reported and changes no band by itself.",
+  "**What is scanned.** For each cipher in {B3, B1 (whole)}, one seeded order-shuffled copy of its numbers (a permutation of the stored sequence; no key can fit it) is scanned through each of the two frozen passes, over the same texts, hyphen conventions and 24,000-start units as the pass scanned the real cipher: M8.36b (76 texts; B3 under hs1 and hs2, B1 under hs1) and M8.37 (1,471 texts; hs1). Supplementary, after the main scans and decided by the same rule: one shuffle of B1 part 2 (`B1[206:]`) through both passes. The same shuffled copy of a cipher goes through both passes.",
+  "**Seeds.** `numpy.random.default_rng([860, k]).permutation(cipher)` with k = 0 for B3, 1 for B1 (whole), 2 for B1 part 2. The shuffle is drawn once, before any scan; it is not redrawn or selected.",
+  "**Scan, unchanged.** Per unit: `newspapers.issue_scan(m836b.unit_slice(W, a, n, cp.maxc), newspapers.OCRCipher(shuffled cipher))` with `W` the pass's own stream (`m836b.stream`, `m837.ostream`) and the units from `m836b.units(len(W), cp.maxc)`, as `cmd_scan` (M8.36b) and `cmd_oscan` (M8.37) do. The unit's score is the highest rz of its candidates (the real pass's `rz_max`; its hit test is `rz_max >= threshold`). The unit count of every text must equal the real pass's; a mismatch stops the run. No setting is changed.",
+  "**Threshold.** The frozen `rz_T_up95` of the pass and cipher, read from its `frozen.json` and refitted from its stored null for the check (the refit must reproduce it).",
+  "**Decision rule (frozen).** A pass's threshold is called **too low** for a cipher if its shuffled copy has at least one unit at or above the threshold; **consistent** if it has none. Counts, the shuffled maximum, the real pass's maximum and the shuffled 99.9% quantile are reported beside it. A crossing is reported to the coordinator with the real pass's crossings reconsidered under it (the real passes had none), and changes no band by itself. A consistent verdict from one shuffle is one draw of the family's chance maximum, not a proof that the threshold is right; it says the threshold is not visibly too low.",
+  "**What would change the verdict.** A different shuffle (a second seed) could cross where this one did not; a larger null for the threshold, or a floor above the null's own maximum, is the remedy M8.44 recorded for a crossing.",
+  "**Compute.** If the total estimated from the real passes' own timings exceeded about 12 hours, the same random half of the units would be used for the shuffled scan and for a re-run of the real cipher. The estimate in the table below is below that; the full units are scanned.",
+  "**Process.** One process, NUMBA_NUM_THREADS=2, resumable per text (progress in `data/derived/shuffle_check/`, `run.log`), run order M8.36b B3, M8.36b B1, M8.37 B3, M8.37 B1, then the B1 part 2 supplement. `touch data/derived/shuffle_check/STOP` stops it after the current text."
+ ],
+ "seed": 860,
+ "seed_index": {
+  "B3": 0,
+  "B1": 1,
+  "B1_part2": 2
+ },
+ "main_ciphers": [
+  "B3",
+  "B1"
+ ],
+ "supplement": [
+  "B1_part2"
+ ],
+ "passes": [
+  "m836b",
+  "m837"
+ ],
+ "conventions": {
+  "m836b|B3": [
+   "hs1",
+   "hs2"
+  ],
+  "m836b|B1": [
+   "hs1"
+  ],
+  "m836b|B1_part2": [
+   "hs1"
+  ],
+  "m837|B3": [
+   "hs1"
+  ],
+  "m837|B1": [
+   "hs1"
+  ],
+  "m837|B1_part2": [
+   "hs1"
+  ]
+ },
+ "run_order": [
+  [
+   "m836b",
+   "B3"
+  ],
+  [
+   "m836b",
+   "B1"
+  ],
+  [
+   "m837",
+   "B3"
+  ],
+  [
+   "m837",
+   "B1"
+  ],
+  [
+   "m836b",
+   "B1_part2"
+  ],
+  [
+   "m837",
+   "B1_part2"
+  ]
+ ],
+ "thresholds": {
+  "m836b|B3": 6.781939101264802,
+  "m836b|B1": 6.045409493327165,
+  "m836b|B1_part2": 7.5219325125897845,
+  "m837|B3": 7.102765734420803,
+  "m837|B1": 6.9957344492429625,
+  "m837|B1_part2": 6.279520407788871
+ },
+ "refit_matches": {
+  "m836b|B3": true,
+  "m836b|B1": true,
+  "m836b|B1_part2": true,
+  "m837|B3": true,
+  "m837|B1": true,
+  "m837|B1_part2": true
+ },
+ "real_max": {
+  "m836b|B3": {
+   "hs1": 5.23,
+   "hs2": 5.176
+  },
+  "m836b|B1": {
+   "hs1": 5.757
+  },
+  "m836b|B1_part2": {
+   "hs1": 4.985
+  },
+  "m837|B3": {
+   "hs1": 5.513
+  },
+  "m837|B1": {
+   "hs1": 5.682
+  },
+  "m837|B1_part2": {
+   "hs1": 5.554
+  }
+ },
+ "real_crossings": {
+  "m836b|B3": {
+   "hs1": 0,
+   "hs2": 0
+  },
+  "m836b|B1": {
+   "hs1": 0
+  },
+  "m836b|B1_part2": {
+   "hs1": 0
+  },
+  "m837|B3": {
+   "hs1": 0
+  },
+  "m837|B1": {
+   "hs1": 0
+  },
+  "m837|B1_part2": {
+   "hs1": 0
+  }
+ },
+ "decision_rule": "too low if the shuffled copy has >= 1 unit with rz_max >= the frozen threshold; consistent if none",
+ "estimate_hours": {
+  "main": 4.75,
+  "with_supplement": 5.76,
+  "half_of_units_fallback_above": 12.0
+ },
+ "shuffle_sha256": {
+  "B3": "d9943f8f907e6950e4305ced74da3932ba266c8b74342185ec0b8abdce0317fd",
+  "B1": "83009f1be48cdb0797d9d1fd232ac28fd8b395fd91da777401ef75c3fc0ddb32",
+  "B1_part2": "a14e65df582fd499195790f93c532c07e5e3601f3b75be5f84bb444a70e90cc4"
+ },
+ "module_sha256": "0b8e7608cce0cd4e7878ea582b8610269cde8839ecedb542fa8c2b856e41ae2d"
+}

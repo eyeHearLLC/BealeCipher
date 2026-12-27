@@ -1,0 +1,4697 @@
+{
+ "status": "Status: done (2026-12-06 02:53). The 76 texts scanned with the OCR-tolerant matcher for B3, B1 part 2 and B1; no unit candidate at or above a frozen threshold. Thresholds frozen in commit 9245e9c (2026-12-06T01:42:55-05:00).",
+ "frozen": {
+  "frozen_at": "2026-12-06 01:42:34 EST",
+  "workstream": "M8.36b (H252, OCR-tolerant pass)",
+  "statistic": "rz: the refined z (newspapers.ocr_refine_batch on the best exact-count start of every window of 60 starts) standardized by the median and MAD of its scan unit's candidates",
+  "unit": {
+   "starts": 24000,
+   "min_last": 8000,
+   "slack_words": 100
+  },
+  "targets": {
+   "B3": "618 numbers, max 975; hyphenated word = 1 and = 2 words",
+   "B1_part2": "B1[206:], 314 numbers, max 2906; hyphenated = 1. B1[207:] differs by one number and is not scanned separately",
+   "B1": "520 numbers, max 2906; hyphenated = 1"
+  },
+  "K": {
+   "B3": 593586,
+   "B1_part2": 293491,
+   "B1": 293491
+  },
+  "units": {
+   "B3": 1509,
+   "B1_part2": 748,
+   "B1": 748
+  },
+  "thresholds": {
+   "B3": {
+    "rz_T_up95": 6.781939101264802,
+    "rz_T_point": 5.920229387139791,
+    "null_candidates": 105971,
+    "null_units": 302,
+    "null_max": 4.861051633122909,
+    "gpd": {
+     "n": 105971,
+     "u": 2.650304253283071,
+     "xi": -0.10278677952904713,
+     "sigma": 0.45115123971327853,
+     "T_point": 5.920229387139791,
+     "T_up95": 6.781939101264802,
+     "K": 593586,
+     "q999": 3.5770480257173296,
+     "max": 4.861051633122909
+    }
+   },
+   "B1_part2": {
+    "rz_T_up95": 7.5219325125897845,
+    "rz_T_point": 5.936406558793257,
+    "null_candidates": 53564,
+    "null_units": 150,
+    "null_max": 4.339461814546191,
+    "gpd": {
+     "n": 53564,
+     "u": 2.5727563490667813,
+     "xi": -0.047622757566903484,
+     "sigma": 0.3552119436134813,
+     "T_point": 5.936406558793257,
+     "T_up95": 7.5219325125897845,
+     "K": 293491,
+     "q999": 3.392587002923564,
+     "max": 4.339461814546191
+    }
+   },
+   "B1": {
+    "rz_T_up95": 6.045409493327165,
+    "rz_T_point": 5.283740696974812,
+    "null_candidates": 52425,
+    "null_units": 150,
+    "null_max": 4.876502530499329,
+    "gpd": {
+     "n": 52425,
+     "u": 2.733522839990924,
+     "xi": -0.17224198700882942,
+     "sigma": 0.49595496343690854,
+     "T_point": 5.283740696974812,
+     "T_up95": 6.045409493327165,
+     "K": 293491,
+     "q999": 3.670391190091592,
+     "max": 4.876502530499329
+    }
+   }
+  },
+  "null": {
+   "share": 0.2,
+   "pool": [
+    "pg1260",
+    "pg1342",
+    "pg1400",
+    "pg1404",
+    "pg15",
+    "pg1661",
+    "pg1837",
+    "pg20203",
+    "pg203",
+    "pg2048",
+    "pg2147",
+    "pg2148",
+    "pg2149",
+    "pg2150",
+    "pg245",
+    "pg25344",
+    "pg2701",
+    "pg30",
+    "pg3176",
+    "pg33",
+    "pg3300",
+    "pg4300",
+    "pg6593",
+    "pg74",
+    "pg76",
+    "pg940",
+    "pg98",
+    "pg100",
+    "pg105",
+    "pg10676",
+    "pg1184",
+    "pg12242",
+    "pg1232",
+    "pg1279",
+    "pg131",
+    "pg1322",
+    "pg13415",
+    "pg145",
+    "pg1497",
+    "pg158",
+    "pg16",
+    "pg161",
+    "pg16643",
+    "pg17",
+    "pg1727",
+    "pg19",
+    "pg1998",
+    "pg20",
+    "pg205",
+    "pg2083",
+    "pg21",
+    "pg23",
+    "pg2591",
+    "pg26",
+    "pg2600",
+    "pg2610",
+    "pg2667",
+    "pg2852",
+    "pg3011",
+    "pg32",
+    "pg3207",
+    "pg3600",
+    "pg3742",
+    "pg3743",
+    "pg4280",
+    "pg4705",
+    "pg5131",
+    "pg521",
+    "pg6130",
+    "pg674",
+    "pg730",
+    "pg8118",
+    "pg82",
+    "pg829",
+    "pg8800",
+    "pg996",
+    "hf26056",
+    "hf45083",
+    "hf60126",
+    "hf20242",
+    "hf65524",
+    "hf39899",
+    "hf64055",
+    "hf43716",
+    "hf11725",
+    "hf18423",
+    "hf22215",
+    "hf14327",
+    "hf42857",
+    "hf16647",
+    "hf2727",
+    "hf10079",
+    "hf31012",
+    "hf24436",
+    "hf12742",
+    "hf63320",
+    "hf1895",
+    "hf43374",
+    "hf11811",
+    "hf51285",
+    "hf41035",
+    "hf44183",
+    "hf63347",
+    "hf54697",
+    "hf25191",
+    "hf41493",
+    "hf63456",
+    "hf7033",
+    "hf51282",
+    "hf1629",
+    "hf34413",
+    "hf42450",
+    "hf20707",
+    "hf16273",
+    "hf55162",
+    "hf5128"
+   ],
+   "dropped_from_pool": [
+    "pg10"
+   ],
+   "method": "newspapers_scan.synth_cipher (the target's length and number distribution, English plaintext, Beale-style slips, keyed on a pool book) scanned over a random 20% of the (item, convention, unit) triples; GPD above q99, bootstrap upper 95%, alpha = 0.01 over K"
+  },
+  "rates_from_first_pass": {
+   "per_item": {
+    "T003": {
+     "r": 0.02378,
+     "g": 0.17326,
+     "words": 79268,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T004": {
+     "r": 0.0176,
+     "g": 0.04512,
+     "words": 95238,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T007": {
+     "r": 0.01676,
+     "g": 0.09942,
+     "words": 92484,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T008": {
+     "r": 0.01532,
+     "g": 0.03742,
+     "words": 90986,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T009": {
+     "r": 0.01694,
+     "g": 0.10303,
+     "words": 81774,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T010": {
+     "r": 0.03402,
+     "g": 0.09071,
+     "words": 79433,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T015": {
+     "r": 0.01823,
+     "g": 0.03835,
+     "words": 41905,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03506,
+     "gu": 0.07756,
+     "lines": 5905,
+     "u_basis": "verse lines of a clean copy",
+     "u_measured": true
+    },
+    "T016": {
+     "r": 0.01313,
+     "g": 0.02831,
+     "words": 41363,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03405,
+     "gu": 0.05766,
+     "lines": 5845,
+     "u_basis": "verse lines of a clean copy",
+     "u_measured": true
+    },
+    "T017": {
+     "r": 0.01508,
+     "g": 0.08171,
+     "words": 81789,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T018": {
+     "r": 0.03538,
+     "g": 0.14321,
+     "words": 80293,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T019": {
+     "r": 0.02856,
+     "g": 0.08447,
+     "words": 10785,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T020": {
+     "r": 0.03389,
+     "g": 0.08926,
+     "words": 10946,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T024": {
+     "r": 0.02865,
+     "g": 0.17973,
+     "words": 110640,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.02697,
+     "gu": 0.16059,
+     "lines": 18687,
+     "u_basis": "verse lines of a clean copy",
+     "u_measured": true
+    },
+    "T025": {
+     "r": 0.02533,
+     "g": 0.08515,
+     "words": 116086,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.05169,
+     "gu": 0.16171,
+     "lines": 19077,
+     "u_basis": "verse lines of a clean copy",
+     "u_measured": true
+    },
+    "T026": {
+     "r": 0.02838,
+     "g": 0.12499,
+     "words": 19306,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03946,
+     "gu": 0.16116,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T027": {
+     "r": 0.01533,
+     "g": 0.04417,
+     "words": 117505,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03946,
+     "gu": 0.16116,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T028": {
+     "r": 0.02744,
+     "g": 0.08306,
+     "words": 4009,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03946,
+     "gu": 0.16116,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T029": {
+     "r": 0.02812,
+     "g": 0.10478,
+     "words": 4018,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03946,
+     "gu": 0.16116,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T030": {
+     "r": 0.03075,
+     "g": 0.17185,
+     "words": 5365,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03946,
+     "gu": 0.16116,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T031": {
+     "r": 0.03814,
+     "g": 0.17004,
+     "words": 5034,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.03946,
+     "gu": 0.16116,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T032": {
+     "r": 0.01306,
+     "g": 0.04571,
+     "words": 4747,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T033": {
+     "r": 0.0218,
+     "g": 0.08824,
+     "words": 6743,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T034": {
+     "r": 0.01586,
+     "g": 0.02974,
+     "words": 1513,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T035": {
+     "r": 0.01501,
+     "g": 0.02551,
+     "words": 4664,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T037": {
+     "r": 0.0173,
+     "g": 0.02878,
+     "words": 6011,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T038": {
+     "r": 0.02324,
+     "g": 0.06198,
+     "words": 1807,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T039": {
+     "r": 0.0237,
+     "g": 0.07907,
+     "words": 4009,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T040": {
+     "r": 0.00751,
+     "g": 0.01714,
+     "words": 5194,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T041": {
+     "r": 0.01942,
+     "g": 0.06186,
+     "words": 6693,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T042": {
+     "r": 0.01154,
+     "g": 0.02062,
+     "words": 36909,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T045": {
+     "r": 0.01873,
+     "g": 0.06746,
+     "words": 240560,
+     "basis": "two scans of one volume, halved",
+     "measured": true,
+     "u": 0.00756,
+     "gu": 0.12854,
+     "lines": 30678,
+     "u_basis": "two scans of one volume, halved",
+     "u_measured": true
+    },
+    "T046": {
+     "r": 0.01321,
+     "g": 0.0411,
+     "words": 242498,
+     "basis": "two scans of one volume, halved",
+     "measured": true,
+     "u": 0.01099,
+     "gu": 0.07376,
+     "lines": 27792,
+     "u_basis": "two scans of one volume, halved",
+     "u_measured": true
+    },
+    "T047": {
+     "r": 0.01603,
+     "g": 0.05364,
+     "words": 230860,
+     "basis": "two scans of one volume, halved",
+     "measured": true,
+     "u": 0.00645,
+     "gu": 0.0838,
+     "lines": 28246,
+     "u_basis": "two scans of one volume, halved",
+     "u_measured": true
+    },
+    "T048": {
+     "r": 0.01731,
+     "g": 0.10143,
+     "words": 97948,
+     "basis": "two scans of one volume, halved",
+     "measured": true,
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T050": {
+     "r": 0.01591,
+     "g": 0.05659,
+     "words": 232487,
+     "basis": "two scans of one volume, halved",
+     "measured": true,
+     "u": 0.00637,
+     "gu": 0.08804,
+     "lines": 28572,
+     "u_basis": "two scans of one volume, halved",
+     "u_measured": true
+    },
+    "T054": {
+     "r": 0.0189,
+     "g": 0.06388,
+     "words": 238378,
+     "basis": "two scans of one volume, halved",
+     "measured": true,
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T055": {
+     "r": 0.01803,
+     "g": 0.08949,
+     "words": 96245,
+     "basis": "two scans of one volume, halved",
+     "measured": true,
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T057": {
+     "r": 0.01308,
+     "g": 0.0448,
+     "words": 244775,
+     "basis": "two scans of one volume, halved",
+     "measured": true,
+     "u": 0.01067,
+     "gu": 0.08364,
+     "lines": 28539,
+     "u_basis": "two scans of one volume, halved",
+     "u_measured": true
+    },
+    "T062": {
+     "r": 0.03544,
+     "g": 0.06455,
+     "words": 146390,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01155,
+     "gu": 0.15254,
+     "lines": 12597,
+     "u_basis": "two scans of one volume, halved",
+     "u_measured": true
+    },
+    "T063": {
+     "r": 0.05241,
+     "g": 0.15435,
+     "words": 129508,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.00873,
+     "gu": 0.20394,
+     "lines": 8424,
+     "u_basis": "two scans of one volume, halved",
+     "u_measured": true
+    },
+    "T064": {
+     "r": 0.02487,
+     "g": 0.07557,
+     "words": 19704,
+     "basis": "clean copy",
+     "measured": true,
+     "u": 0.01042,
+     "gu": 0.17314,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T005": {
+     "r": 0.02118,
+     "g": 0.0879,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T006": {
+     "r": 0.02118,
+     "g": 0.0879,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T011": {
+     "r": 0.02118,
+     "g": 0.0879,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T012": {
+     "r": 0.02118,
+     "g": 0.0879,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T013": {
+     "r": 0.02118,
+     "g": 0.0879,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T014": {
+     "r": 0.02118,
+     "g": 0.0879,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T023": {
+     "r": 0.02118,
+     "g": 0.0879,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.03456,
+     "gu": 0.06766,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T036": {
+     "r": 0.01455,
+     "g": 0.0363,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T043": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T044": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T049": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T051": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T052": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T053": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T056": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T058": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T059": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T060": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T061": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.00839,
+     "gu": 0.09221,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T065": {
+     "r": 0.04217,
+     "g": 0.10463,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.01042,
+     "gu": 0.17314,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T066": {
+     "r": 0.04217,
+     "g": 0.10463,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.01042,
+     "gu": 0.17314,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T067": {
+     "r": 0.04217,
+     "g": 0.10463,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the group's measured items (unmeasured)",
+     "u": 0.01042,
+     "gu": 0.17314,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the group (unmeasured)"
+    },
+    "T068": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T069": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T070": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T071": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T072": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T073": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T074": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T075": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T076": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T077": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T078": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T079": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    },
+    "T080": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 0,
+     "measured": false,
+     "basis": "pooled rate of the whole set's measured items (unmeasured)",
+     "u": 0.01549,
+     "gu": 0.11095,
+     "u_measured": false,
+     "u_basis": "pooled line rate of the whole set (unmeasured)"
+    }
+   },
+   "pooled_by_group": {
+    "staple": {
+     "r": 0.02118,
+     "g": 0.0879,
+     "words": 786264
+    },
+    "all": {
+     "r": 0.0207,
+     "g": 0.07557,
+     "words": 3165870
+    },
+    "devotional": {
+     "r": 0.02367,
+     "g": 0.10447,
+     "words": 381963
+    },
+    "niles": {
+     "r": 0.01455,
+     "g": 0.0363,
+     "words": 78290
+    },
+    "va_law": {
+     "r": 0.01616,
+     "g": 0.05942,
+     "words": 1623751
+    },
+    "travel": {
+     "r": 0.04217,
+     "g": 0.10463,
+     "words": 295602
+    }
+   },
+   "event_mix": "newspapers.EVENT_MIX (split 0.50, merge 0.21, drop 0.15, insert 0.14): the first pass measured the total event rate, not the mix"
+  },
+  "power": {
+   "per_group": {
+    "staple": {
+     "items": 19,
+     "rate": {
+      "r": 0.02118,
+      "g": 0.0879,
+      "words": 786264
+     },
+     "measured": true,
+     "targets": {
+      "B3": {
+       "trials": 76,
+       "found": 51,
+       "power": 0.671,
+       "ci95": [
+        0.559,
+        0.766
+       ],
+       "items_natural": 12,
+       "band_if_no_hit": "evidence against"
+      },
+      "B1_part2": {
+       "trials": 76,
+       "found": 0,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.048
+       ],
+       "items_natural": 11,
+       "band_if_no_hit": "too weak to decide"
+      },
+      "B1": {
+       "trials": 76,
+       "found": 31,
+       "power": 0.408,
+       "ci95": [
+        0.304,
+        0.52
+       ],
+       "items_natural": 11,
+       "band_if_no_hit": "too weak to decide"
+      }
+     }
+    },
+    "devotional": {
+     "items": 8,
+     "rate": {
+      "r": 0.02367,
+      "g": 0.10447,
+      "words": 381963
+     },
+     "measured": true,
+     "targets": {
+      "B3": {
+       "trials": 32,
+       "found": 21,
+       "power": 0.656,
+       "ci95": [
+        0.483,
+        0.796
+       ],
+       "items_natural": 8,
+       "band_if_no_hit": "evidence against"
+      },
+      "B1_part2": {
+       "trials": 32,
+       "found": 0,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.107
+       ],
+       "items_natural": 5,
+       "band_if_no_hit": "too weak to decide"
+      },
+      "B1": {
+       "trials": 32,
+       "found": 5,
+       "power": 0.156,
+       "ci95": [
+        0.069,
+        0.318
+       ],
+       "items_natural": 5,
+       "band_if_no_hit": "too weak to decide"
+      }
+     }
+    },
+    "niles": {
+     "items": 11,
+     "rate": {
+      "r": 0.01455,
+      "g": 0.0363,
+      "words": 78290
+     },
+     "measured": true,
+     "targets": {
+      "B3": {
+       "trials": 44,
+       "found": 35,
+       "power": 0.795,
+       "ci95": [
+        0.655,
+        0.888
+       ],
+       "items_natural": 9,
+       "band_if_no_hit": "evidence against"
+      },
+      "B1_part2": {
+       "trials": 44,
+       "found": 3,
+       "power": 0.068,
+       "ci95": [
+        0.023,
+        0.182
+       ],
+       "items_natural": 7,
+       "band_if_no_hit": "too weak to decide"
+      },
+      "B1": {
+       "trials": 44,
+       "found": 30,
+       "power": 0.682,
+       "ci95": [
+        0.534,
+        0.8
+       ],
+       "items_natural": 7,
+       "band_if_no_hit": "evidence against"
+      }
+     }
+    },
+    "va_law": {
+     "items": 19,
+     "rate": {
+      "r": 0.01616,
+      "g": 0.05942,
+      "words": 1623751
+     },
+     "measured": true,
+     "targets": {
+      "B3": {
+       "trials": 76,
+       "found": 49,
+       "power": 0.645,
+       "ci95": [
+        0.533,
+        0.743
+       ],
+       "items_natural": 8,
+       "band_if_no_hit": "evidence against"
+      },
+      "B1_part2": {
+       "trials": 76,
+       "found": 0,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.048
+       ],
+       "items_natural": 8,
+       "band_if_no_hit": "too weak to decide"
+      },
+      "B1": {
+       "trials": 76,
+       "found": 21,
+       "power": 0.276,
+       "ci95": [
+        0.188,
+        0.386
+       ],
+       "items_natural": 8,
+       "band_if_no_hit": "too weak to decide"
+      }
+     }
+    },
+    "travel": {
+     "items": 6,
+     "rate": {
+      "r": 0.04217,
+      "g": 0.10463,
+      "words": 295602
+     },
+     "measured": true,
+     "targets": {
+      "B3": {
+       "trials": 24,
+       "found": 11,
+       "power": 0.458,
+       "ci95": [
+        0.279,
+        0.649
+       ],
+       "items_natural": 3,
+       "band_if_no_hit": "too weak to decide"
+      },
+      "B1_part2": {
+       "trials": 24,
+       "found": 0,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.138
+       ],
+       "items_natural": 2,
+       "band_if_no_hit": "too weak to decide"
+      },
+      "B1": {
+       "trials": 24,
+       "found": 2,
+       "power": 0.083,
+       "ci95": [
+        0.023,
+        0.258
+       ],
+       "items_natural": 2,
+       "band_if_no_hit": "too weak to decide"
+      }
+     }
+    },
+    "shsp": {
+     "items": 13,
+     "rate": null,
+     "measured": false,
+     "targets": {
+      "B3": {
+       "trials": 52,
+       "found": 47,
+       "power": 0.904,
+       "ci95": [
+        0.794,
+        0.958
+       ],
+       "items_natural": 0,
+       "band_if_no_hit": "too weak to decide (rate unmeasured)"
+      },
+      "B1_part2": {
+       "trials": 52,
+       "found": 0,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.069
+       ],
+       "items_natural": 0,
+       "band_if_no_hit": "too weak to decide (rate unmeasured)"
+      },
+      "B1": {
+       "trials": 52,
+       "found": 24,
+       "power": 0.462,
+       "ci95": [
+        0.333,
+        0.595
+       ],
+       "items_natural": 0,
+       "band_if_no_hit": "too weak to decide (rate unmeasured)"
+      }
+     }
+    },
+    "all": {
+     "items": 76,
+     "rate": {
+      "r": 0.0207,
+      "g": 0.07557,
+      "words": 3165870
+     },
+     "measured": false,
+     "targets": {
+      "B3": {
+       "trials": 304,
+       "found": 214,
+       "power": 0.704,
+       "ci95": [
+        0.65,
+        0.752
+       ],
+       "items_natural": 40,
+       "band_if_no_hit": "-"
+      },
+      "B1_part2": {
+       "trials": 304,
+       "found": 3,
+       "power": 0.01,
+       "ci95": [
+        0.003,
+        0.029
+       ],
+       "items_natural": 33,
+       "band_if_no_hit": "-"
+      },
+      "B1": {
+       "trials": 304,
+       "found": 113,
+       "power": 0.372,
+       "ci95": [
+        0.319,
+        0.427
+       ],
+       "items_natural": 33,
+       "band_if_no_hit": "-"
+      }
+     }
+    }
+   },
+   "by_arm": {
+    "staple": {
+     "natural": {
+      "B3": {
+       "found": 34,
+       "trials": 48,
+       "power": 0.708,
+       "ci95": [
+        0.568,
+        0.818
+       ],
+       "key_recovered": 47
+      },
+      "B1_part2": {
+       "found": 0,
+       "trials": 44,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.08
+       ],
+       "key_recovered": 30
+      },
+      "B1": {
+       "found": 14,
+       "trials": 44,
+       "power": 0.318,
+       "ci95": [
+        0.2,
+        0.466
+       ],
+       "key_recovered": 35
+      }
+     },
+     "synthetic": {
+      "B3": {
+       "found": 58,
+       "trials": 76,
+       "power": 0.763,
+       "ci95": [
+        0.656,
+        0.845
+       ],
+       "key_recovered": 73
+      },
+      "B1_part2": {
+       "found": 1,
+       "trials": 76,
+       "power": 0.013,
+       "ci95": [
+        0.002,
+        0.071
+       ],
+       "key_recovered": 67
+      },
+      "B1": {
+       "found": 36,
+       "trials": 76,
+       "power": 0.474,
+       "ci95": [
+        0.365,
+        0.584
+       ],
+       "key_recovered": 73
+      }
+     }
+    },
+    "devotional": {
+     "natural": {
+      "B3": {
+       "found": 21,
+       "trials": 32,
+       "power": 0.656,
+       "ci95": [
+        0.483,
+        0.796
+       ],
+       "key_recovered": 31
+      },
+      "B1_part2": {
+       "found": 0,
+       "trials": 20,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.161
+       ],
+       "key_recovered": 14
+      },
+      "B1": {
+       "found": 3,
+       "trials": 20,
+       "power": 0.15,
+       "ci95": [
+        0.052,
+        0.36
+       ],
+       "key_recovered": 16
+      }
+     },
+     "synthetic": {
+      "B3": {
+       "found": 17,
+       "trials": 32,
+       "power": 0.531,
+       "ci95": [
+        0.364,
+        0.691
+       ],
+       "key_recovered": 32
+      },
+      "B1_part2": {
+       "found": 1,
+       "trials": 32,
+       "power": 0.031,
+       "ci95": [
+        0.006,
+        0.157
+       ],
+       "key_recovered": 18
+      },
+      "B1": {
+       "found": 8,
+       "trials": 32,
+       "power": 0.25,
+       "ci95": [
+        0.133,
+        0.421
+       ],
+       "key_recovered": 26
+      }
+     }
+    },
+    "niles": {
+     "natural": {
+      "B3": {
+       "found": 27,
+       "trials": 36,
+       "power": 0.75,
+       "ci95": [
+        0.589,
+        0.862
+       ],
+       "key_recovered": 34
+      },
+      "B1_part2": {
+       "found": 3,
+       "trials": 28,
+       "power": 0.107,
+       "ci95": [
+        0.037,
+        0.272
+       ],
+       "key_recovered": 25
+      },
+      "B1": {
+       "found": 19,
+       "trials": 28,
+       "power": 0.679,
+       "ci95": [
+        0.493,
+        0.821
+       ],
+       "key_recovered": 27
+      }
+     },
+     "synthetic": {
+      "B3": {
+       "found": 36,
+       "trials": 44,
+       "power": 0.818,
+       "ci95": [
+        0.68,
+        0.905
+       ],
+       "key_recovered": 44
+      },
+      "B1_part2": {
+       "found": 0,
+       "trials": 44,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.08
+       ],
+       "key_recovered": 41
+      },
+      "B1": {
+       "found": 27,
+       "trials": 44,
+       "power": 0.614,
+       "ci95": [
+        0.466,
+        0.743
+       ],
+       "key_recovered": 41
+      }
+     }
+    },
+    "va_law": {
+     "natural": {
+      "B3": {
+       "found": 13,
+       "trials": 32,
+       "power": 0.406,
+       "ci95": [
+        0.255,
+        0.577
+       ],
+       "key_recovered": 28
+      },
+      "B1_part2": {
+       "found": 0,
+       "trials": 32,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.107
+       ],
+       "key_recovered": 12
+      },
+      "B1": {
+       "found": 1,
+       "trials": 32,
+       "power": 0.031,
+       "ci95": [
+        0.006,
+        0.157
+       ],
+       "key_recovered": 24
+      }
+     },
+     "synthetic": {
+      "B3": {
+       "found": 63,
+       "trials": 76,
+       "power": 0.829,
+       "ci95": [
+        0.729,
+        0.897
+       ],
+       "key_recovered": 76
+      },
+      "B1_part2": {
+       "found": 0,
+       "trials": 76,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.048
+       ],
+       "key_recovered": 69
+      },
+      "B1": {
+       "found": 39,
+       "trials": 76,
+       "power": 0.513,
+       "ci95": [
+        0.403,
+        0.622
+       ],
+       "key_recovered": 73
+      }
+     }
+    },
+    "travel": {
+     "natural": {
+      "B3": {
+       "found": 6,
+       "trials": 12,
+       "power": 0.5,
+       "ci95": [
+        0.254,
+        0.746
+       ],
+       "key_recovered": 9
+      },
+      "B1_part2": {
+       "found": 0,
+       "trials": 8,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.324
+       ],
+       "key_recovered": 2
+      },
+      "B1": {
+       "found": 0,
+       "trials": 8,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.324
+       ],
+       "key_recovered": 3
+      }
+     },
+     "synthetic": {
+      "B3": {
+       "found": 13,
+       "trials": 24,
+       "power": 0.542,
+       "ci95": [
+        0.351,
+        0.721
+       ],
+       "key_recovered": 24
+      },
+      "B1_part2": {
+       "found": 0,
+       "trials": 24,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.138
+       ],
+       "key_recovered": 18
+      },
+      "B1": {
+       "found": 3,
+       "trials": 24,
+       "power": 0.125,
+       "ci95": [
+        0.043,
+        0.31
+       ],
+       "key_recovered": 20
+      }
+     }
+    },
+    "shsp": {
+     "synthetic": {
+      "B3": {
+       "found": 47,
+       "trials": 52,
+       "power": 0.904,
+       "ci95": [
+        0.794,
+        0.958
+       ],
+       "key_recovered": 52
+      },
+      "B1_part2": {
+       "found": 0,
+       "trials": 52,
+       "power": 0.0,
+       "ci95": [
+        0.0,
+        0.069
+       ],
+       "key_recovered": 47
+      },
+      "B1": {
+       "found": 24,
+       "trials": 52,
+       "power": 0.462,
+       "ci95": [
+        0.333,
+        0.595
+       ],
+       "key_recovered": 49
+      }
+     }
+    },
+    "all": {
+     "natural": {
+      "B3": {
+       "found": 101,
+       "trials": 160,
+       "power": 0.631,
+       "ci95": [
+        0.554,
+        0.702
+       ],
+       "key_recovered": 149
+      },
+      "B1_part2": {
+       "found": 3,
+       "trials": 132,
+       "power": 0.023,
+       "ci95": [
+        0.008,
+        0.065
+       ],
+       "key_recovered": 83
+      },
+      "B1": {
+       "found": 37,
+       "trials": 132,
+       "power": 0.28,
+       "ci95": [
+        0.211,
+        0.362
+       ],
+       "key_recovered": 105
+      }
+     },
+     "synthetic": {
+      "B3": {
+       "found": 234,
+       "trials": 304,
+       "power": 0.77,
+       "ci95": [
+        0.719,
+        0.814
+       ],
+       "key_recovered": 301
+      },
+      "B1_part2": {
+       "found": 2,
+       "trials": 304,
+       "power": 0.007,
+       "ci95": [
+        0.002,
+        0.024
+       ],
+       "key_recovered": 260
+      },
+      "B1": {
+       "found": 137,
+       "trials": 304,
+       "power": 0.451,
+       "ci95": [
+        0.396,
+        0.507
+       ],
+       "key_recovered": 282
+      }
+     }
+    }
+   },
+   "per_item": {
+    "T003": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T004": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T005": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T006": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T007": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T008": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T009": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T010": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T011": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T012": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T013": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T014": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T015": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T016": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T017": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T018": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T019": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T020": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T023": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T024": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T025": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T026": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T027": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T028": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T029": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T030": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T031": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T032": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     }
+    },
+    "T033": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T034": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T035": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T036": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T037": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T038": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T039": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T040": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T041": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T042": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T043": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T044": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     }
+    },
+    "T045": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T046": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T047": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     }
+    },
+    "T048": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T049": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T050": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T051": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T052": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T053": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T054": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     }
+    },
+    "T055": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T056": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T057": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 3,
+      "natural": [
+       3,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 1,
+      "natural": [
+       1,
+       4
+      ],
+      "synthetic": [
+       4,
+       4
+      ]
+     }
+    },
+    "T058": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T059": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T060": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T061": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T062": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 4,
+      "natural": [
+       4,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T063": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       2,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "natural",
+      "n": 4,
+      "found": 0,
+      "natural": [
+       0,
+       4
+      ],
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T064": {
+     "B3": {
+      "arm": "natural",
+      "n": 4,
+      "found": 2,
+      "natural": [
+       2,
+       4
+      ],
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T065": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T066": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T067": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     }
+    },
+    "T068": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T069": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T070": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T071": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T072": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T073": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T074": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T075": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T076": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     }
+    },
+    "T077": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    },
+    "T078": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 3,
+      "natural": null,
+      "synthetic": [
+       3,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T079": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 1,
+      "natural": null,
+      "synthetic": [
+       1,
+       4
+      ]
+     }
+    },
+    "T080": {
+     "B3": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 4,
+      "natural": null,
+      "synthetic": [
+       4,
+       4
+      ]
+     },
+     "B1_part2": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 0,
+      "natural": null,
+      "synthetic": [
+       0,
+       4
+      ]
+     },
+     "B1": {
+      "arm": "synthetic",
+      "n": 4,
+      "found": 2,
+      "natural": null,
+      "synthetic": [
+       2,
+       4
+      ]
+     }
+    }
+   }
+  },
+  "found_rule": "a candidate whose decode matches at least 25% of the planted plaintext (newspapers.KEY_ACC) has rz >= the target's threshold, in the unit that holds the key",
+  "band_rule": "Per group and cipher (acceptance rule C with M8.8's rule): closed needs pooled control power >= 0.80 and the group's measured event rate <= 1.25%; power >= 0.80 with a higher rate, or power 0.50-0.80: evidence against; below 0.50: too weak to decide; a group whose rate is unmeasured (the Southern Historical Society Papers) is too weak to decide whatever its power at the assumed rate. Power per item is the natural control where the item has at least 3 natural trials, else the synthetic one. A unit candidate with rz at or above the threshold is recorded with its decode and checked on held-out halves (A2); it is not called a find here.",
+  "seen_before_design": "The first pass's real maxima on these texts were seen before this design: best exact-count z 6.09 (letters, B3) and 6.05 (words, B3) against 7.863, nothing near a threshold. The statistic, the unit, the null method and the threshold rule are M8.8's, chosen for the matcher's measured power on OCR text there (B3 power 0.85 at 2% OCR events per word), not from those values.",
+  "module_sha256": "8c19ea01c1d15594c1c113b70f570bf0f9557308f94e2fcb17a64c9f6b3a047e"
+ },
+ "freeze_commit": [
+  "9245e9c3689cd457567db58178b1e3154b19b8fb",
+  "2026-12-06T01:42:55-05:00"
+ ],
+ "real": {
+  "done": {
+   "B3|hs1": 76,
+   "B3|hs2": 76,
+   "B1_part2|hs1": 76,
+   "B1|hs1": 76
+  },
+  "best": {
+   "B3|hs1": {
+    "rz": 5.23,
+    "z_ref": 8.46,
+    "z_const": 4.083,
+    "start": 188938,
+    "window_start": 188949,
+    "slips": 190.0,
+    "decode": "atroltsissoovasoatctkhorelssaictsoatouwasicsbackossstatwastastslockhataplthcstssttdtoobarttstitamascisstattssascalcotacthsoottcottpatastacutatfabcifacuainascarmaaatthitssnssasdccatclnaatttluctasattsadocasiccsssiirtiokiocdorstassattaisalotbrctsatinssfottboonhitsnattltfoocabsattattctralctscasvoiltscatiscatesatttotatfiaattitloicapbbialwvslatalistttoasuitastshatnaciahitsatoatasaissssactatstattsaltaisamatcaofitasntotsntacoptiabsoskadahacitotcinatostpatstoassnoorattotatstfitstoinstsstatasaafestitsiatidoctcutahtasicaoaaraaassttolntistancasticcrstjcvtitmissifitoollatssitslotlksomslastaihlcastoacasasldoihchapsiaspaicsst",
+    "id": "T012",
+    "ident": "dictionaryofengl00john",
+    "group": "staple",
+    "unit": 7,
+    "conv": "hs1",
+    "target": "B3"
+   },
+   "B3|hs2": {
+    "rz": 5.176,
+    "z_ref": 7.958,
+    "z_const": 2.219,
+    "start": 27489,
+    "window_start": 27497,
+    "slips": 246.0,
+    "decode": "atllssidsetatortnepsalustoitrattustasttestwehtotsoissattastsissnciwareroasatowsosehssthsstosessotoeftassotsietsasopassmelihuahastthesaitryagaswshwwttwoswasitessrtstilstaeainathmostmhpsitssmossroapttphstroadeeisedtttnsalpolstpwhotasracsatemtftatwwwssttapacsslatohasgoowhawthiacstwitslaodiewtofatstliwhshusstoosesatwasworthstasaspurttachhgwalooailowtsetiasasicetashtacetoassrsoarwetsunststetstpiantasissawtistassncalsehoeptbathphatswharfptahowawsotasbtsilurniaallwastlisepooashpupagtentancesttattiiestmhsmisoseatvtwatsralorscsthuschsatsporahtoohglmtoneahasiwtwastsostatihesssasoshimreltaanheasospicaswhtwcalwhotstouattpw",
+    "id": "T015",
+    "ident": "season00tho",
+    "group": "staple",
+    "unit": 1,
+    "conv": "hs2",
+    "target": "B3"
+   },
+   "B1_part2|hs1": {
+    "rz": 4.985,
+    "z_ref": 7.82,
+    "z_const": 2.177,
+    "start": 194697,
+    "window_start": 194676,
+    "slips": 136.0,
+    "decode": "onarttwoiianaitorsoatrostocotoobwaybtsttitegttotatrntiutossbtsttoosawofirtauatisohainuesoithahoactonamwasifwaantoosttwooitseeantstsshatstersweroopttotfrattottattsstattofimstriatamtaiotatupantseiftestoopesuaowssprdtocantasoastiatoitasathnogotatiawstosoffitnetsttitatiotsttortfarshsirattoatstotothatiusopionesottctio",
+    "id": "T080",
+    "ident": "southernhistoric1318sout",
+    "group": "shsp",
+    "unit": 8,
+    "conv": "hs1",
+    "target": "B1_part2"
+   },
+   "B1|hs1": {
+    "rz": 5.757,
+    "z_ref": 8.69,
+    "z_const": 2.829,
+    "start": 68226,
+    "window_start": 68204,
+    "slips": 152.0,
+    "decode": "ocountcettooataooattatathtocetfawvaidoiltantoteipttotictthbbttaatdoptlcittowiaattoofoetcoftcntotofothattttcaofatpcootofadwcetthnoopnoetottctobtootothoytoltaatatotsoftioatosodefitfigtttarectanaiawbtitowiafottobntaaofcotnotootnotathideondhabtithlatopictactatnoawfothltiattoihapttwoofttthititwofocbofairtiecitdstthowosottfraoefbtwaboatatotatwhalfbrldandbattootnottatooitthcahanclawatootsotsonahofttoalawpwaooacwattoctacttwiteittaltohotttblotlatinceciecentolooraactttpotowttiwtctomonttithatiahftpotototnorttofhtdontboritccow",
+    "id": "T017",
+    "ident": "notesonstateofvirg00jeff",
+    "group": "staple",
+    "unit": 2,
+    "conv": "hs1",
+    "target": "B1"
+   }
+  },
+  "hits": [],
+  "n_units": {
+   "B3|hs1": 753,
+   "B3|hs2": 756,
+   "B1_part2|hs1": 748,
+   "B1|hs1": 748
+  },
+  "group_max": {
+   "B3|hs1|staple": 5.23,
+   "B3|hs1|devotional": 4.226,
+   "B3|hs1|niles": 4.989,
+   "B3|hs1|va_law": 4.551,
+   "B3|hs1|travel": 4.3,
+   "B3|hs1|shsp": 4.873,
+   "B3|hs2|staple": 5.176,
+   "B3|hs2|devotional": 4.594,
+   "B3|hs2|niles": 4.635,
+   "B3|hs2|va_law": 4.559,
+   "B3|hs2|travel": 4.515,
+   "B3|hs2|shsp": 5.068,
+   "B1_part2|hs1|staple": 4.348,
+   "B1_part2|hs1|devotional": 4.096,
+   "B1_part2|hs1|niles": 4.751,
+   "B1_part2|hs1|va_law": 4.891,
+   "B1_part2|hs1|travel": 4.431,
+   "B1_part2|hs1|shsp": 4.985,
+   "B1|hs1|staple": 5.757,
+   "B1|hs1|devotional": 5.253,
+   "B1|hs1|niles": 5.557,
+   "B1|hs1|va_law": 5.083,
+   "B1|hs1|travel": 4.642,
+   "B1|hs1|shsp": 5.51
+  }
+ },
+ "a2": []
+}

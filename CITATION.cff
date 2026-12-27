@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Beale Ciphers: a reproducible attack, hypothesis ledger and verdict"
+authors:
+  - family-names: Crank
+    given-names: Nathan
+version: "1.0"
+date-released: "2026-12-26"
+license: [MIT, CC-BY-4.0]
+url: "https://claude.ai/artifact/WM8c1vJKAANXHdR1cNQ7t6"
+abstract: >-
+  Code, sources catalog, pre-registered tests, a ledger of every hypothesis tested and a per-family
+  verdict on the Beale ciphers, with the published explainer page. Every test has a planted positive
+  control and a null, with thresholds committed before the real ciphers were scored.

@@ -1,0 +1,735 @@
+{
+ "status": "done",
+ "date": "2026-12-06",
+ "freeze_commit": "ca64e9b",
+ "crib": "noesoonersedthandone",
+ "doi": {
+  "threshold_minp": 0.0015,
+  "power": {
+   "clean": 200,
+   "slipped": 183,
+   "n": 200,
+   "power_clean": 1.0,
+   "power_slipped": 0.915
+  },
+  "min_p": 0.06946526736631684,
+  "rows": [
+   {
+    "numbering": "beale",
+    "rule": "any",
+    "cipher": "B1",
+    "best": 13,
+    "offset": 89,
+    "p": 0.06946526736631684
+   },
+   {
+    "numbering": "plain",
+    "rule": "letters",
+    "cipher": "B1",
+    "best": 7,
+    "offset": 342,
+    "p": 0.2863568215892054
+   },
+   {
+    "numbering": "beale",
+    "rule": "letters",
+    "cipher": "B1",
+    "best": 7,
+    "offset": 342,
+    "p": 0.2993503248375812
+   },
+   {
+    "numbering": "plain",
+    "rule": "second",
+    "cipher": "B1",
+    "best": 6,
+    "offset": 34,
+    "p": 0.42778610694652675
+   },
+   {
+    "numbering": "plain",
+    "rule": "first",
+    "cipher": "B3",
+    "best": 5,
+    "offset": -58,
+    "p": 0.4732633683158421
+   },
+   {
+    "numbering": "beale",
+    "rule": "first",
+    "cipher": "B3",
+    "best": 5,
+    "offset": -58,
+    "p": 0.47926036981509246
+   },
+   {
+    "numbering": "plain",
+    "rule": "third",
+    "cipher": "B1",
+    "best": 5,
+    "offset": 60,
+    "p": 0.5817091454272864
+   },
+   {
+    "numbering": "plain",
+    "rule": "second",
+    "cipher": "B3",
+    "best": 6,
+    "offset": -72,
+    "p": 0.6721639180409795
+   },
+   {
+    "numbering": "beale",
+    "rule": "last",
+    "cipher": "B3",
+    "best": 6,
+    "offset": 34,
+    "p": 0.7656171914042978
+   },
+   {
+    "numbering": "plain",
+    "rule": "last",
+    "cipher": "B3",
+    "best": 6,
+    "offset": -43,
+    "p": 0.769615192403798
+   },
+   {
+    "numbering": "plain",
+    "rule": "any",
+    "cipher": "B1",
+    "best": 11,
+    "offset": 99,
+    "p": 0.7816091954022989
+   },
+   {
+    "numbering": "beale",
+    "rule": "third",
+    "cipher": "B3",
+    "best": 5,
+    "offset": 4,
+    "p": 0.7881059470264867
+   },
+   {
+    "numbering": "beale",
+    "rule": "reversed",
+    "cipher": "B1",
+    "best": 4,
+    "offset": 17,
+    "p": 0.8295852073963018
+   },
+   {
+    "numbering": "plain",
+    "rule": "reversed",
+    "cipher": "B1",
+    "best": 4,
+    "offset": -34,
+    "p": 0.8510744627686156
+   },
+   {
+    "numbering": "plain",
+    "rule": "first",
+    "cipher": "B1",
+    "best": 4,
+    "offset": -10,
+    "p": 0.8735632183908046
+   },
+   {
+    "numbering": "beale",
+    "rule": "first",
+    "cipher": "B1",
+    "best": 4,
+    "offset": -46,
+    "p": 0.895552223888056
+   },
+   {
+    "numbering": "beale",
+    "rule": "letters",
+    "cipher": "B3",
+    "best": 6,
+    "offset": -16,
+    "p": 0.9025487256371814
+   },
+   {
+    "numbering": "plain",
+    "rule": "letters",
+    "cipher": "B3",
+    "best": 6,
+    "offset": -16,
+    "p": 0.9025487256371814
+   },
+   {
+    "numbering": "beale",
+    "rule": "second",
+    "cipher": "B1",
+    "best": 5,
+    "offset": -59,
+    "p": 0.9320339830084957
+   },
+   {
+    "numbering": "beale",
+    "rule": "reversed",
+    "cipher": "B3",
+    "best": 4,
+    "offset": -4,
+    "p": 0.9610194902548725
+   },
+   {
+    "numbering": "plain",
+    "rule": "reversed",
+    "cipher": "B3",
+    "best": 4,
+    "offset": -77,
+    "p": 0.9620189905047476
+   },
+   {
+    "numbering": "beale",
+    "rule": "last",
+    "cipher": "B1",
+    "best": 5,
+    "offset": -22,
+    "p": 0.9685157421289355
+   },
+   {
+    "numbering": "plain",
+    "rule": "last",
+    "cipher": "B1",
+    "best": 5,
+    "offset": -1,
+    "p": 0.9820089955022488
+   },
+   {
+    "numbering": "beale",
+    "rule": "third",
+    "cipher": "B1",
+    "best": 4,
+    "offset": -13,
+    "p": 0.9905047476261869
+   },
+   {
+    "numbering": "beale",
+    "rule": "second",
+    "cipher": "B3",
+    "best": 5,
+    "offset": -72,
+    "p": 0.993503248375812
+   },
+   {
+    "numbering": "beale",
+    "rule": "any",
+    "cipher": "B3",
+    "best": 11,
+    "offset": -18,
+    "p": 0.9950024987506247
+   },
+   {
+    "numbering": "plain",
+    "rule": "third",
+    "cipher": "B3",
+    "best": 4,
+    "offset": -46,
+    "p": 0.9985007496251874
+   },
+   {
+    "numbering": "plain",
+    "rule": "any",
+    "cipher": "B3",
+    "best": 11,
+    "offset": 61,
+    "p": 0.9985007496251874
+   }
+  ]
+ },
+ "corpus": {
+  "k_star": 15,
+  "n_texts": 10215,
+  "n_words": 487415316,
+  "power": {
+   "B1_clean": 1.0,
+   "B1_slipped": 0.53,
+   "B3_clean": 1.0,
+   "B3_slipped": 0.6
+  },
+  "expected_hits": [
+   1902998948.0,
+   1450075148.47739,
+   825470270.9171034,
+   367664342.49925303,
+   131389694.0239599,
+   37882573.98681414,
+   8811648.457373934,
+   1655075.8322876696,
+   251619.2601936531,
+   31037.619730773076,
+   3110.3088941066358,
+   253.03661700945943,
+   16.65715686975979,
+   0.8815240296136236,
+   0.03710906665550052,
+   0.001222697866402248,
+   3.07740928639871e-05,
+   5.698692508416163e-07,
+   7.298863094302326e-09,
+   5.7601523724637714e-11,
+   2.104240534492547e-13
+  ],
+  "decoy_check": {
+   "n_texts": 300,
+   "n_decoys": 20,
+   "obs_ge_k": [
+    949071840.0,
+    725619554.0,
+    413917087.0,
+    184619532.0,
+    66051522.0,
+    19054697.0,
+    4428774.0,
+    831451.0,
+    126285.0,
+    15497.0,
+    1511.0,
+    129.0,
+    8.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "exp_ge_k": [
+    949071840.0,
+    725783708.4131458,
+    413922349.97420585,
+    184486828.50491416,
+    65928488.96169158,
+    18992403.838878103,
+    4410088.045942423,
+    826293.8292138096,
+    125238.88642315383,
+    15395.27575573606,
+    1537.0702607584217,
+    124.56617685096357,
+    8.167924958783658,
+    0.4305497966421025,
+    0.018052430180757487,
+    0.0005924109299392823,
+    1.4849286885738433e-05,
+    2.738174566581084e-07,
+    3.4916940016704606e-09,
+    2.7430265854852144e-11,
+    9.973235700601434e-14
+   ],
+   "ratio_obs_exp": [
+    1.0,
+    0.9997738246102207,
+    0.9999872851171091,
+    1.00071931148777,
+    1.001866158928349,
+    1.0032798987242668,
+    1.004237093196987,
+    1.0062413279681603,
+    1.008352945372826,
+    1.0066074973828278,
+    0.9830389921501974,
+    1.0355941176098007,
+    0.9794409278205876,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "top": [
+   [
+    13,
+    "last",
+    "B1",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/79475.txt",
+    57673
+   ],
+   [
+    12,
+    "last",
+    "B1",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/31133.txt",
+    21291
+   ],
+   [
+    12,
+    "last",
+    "B1",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/34679.txt",
+    7163
+   ],
+   [
+    12,
+    "last",
+    "B1",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/4178.txt",
+    11628
+   ],
+   [
+    12,
+    "last",
+    "B1",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/4184.txt",
+    122282
+   ],
+   [
+    12,
+    "last",
+    "B1",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/4308.txt",
+    60572
+   ],
+   [
+    12,
+    "last",
+    "B1",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/79672.txt",
+    5697
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/17897.txt",
+    111262
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/19167.txt",
+    17040
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/20474.txt",
+    19135
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/35704.txt",
+    58837
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/3851.txt",
+    8957
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/5244.txt",
+    33805
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/5245.txt",
+    183951
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/5486.txt",
+    5512
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/5600.txt",
+    788548
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/79225.txt",
+    5356
+   ],
+   [
+    12,
+    "last",
+    "B3",
+    "corpus/data/corpus/keys/pg2600.txt",
+    57800
+   ],
+   [
+    11,
+    "first",
+    "B1",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/2113.txt",
+    48658
+   ],
+   [
+    11,
+    "last",
+    "B1",
+    "gutenberg_mirror/data/raw/gutenberg_mirror/1143.txt",
+    9894
+   ]
+  ],
+  "n_over_threshold": 0,
+  "hist": {
+   "first_B1": [
+    165430351,
+    179488402,
+    90394406,
+    28055182,
+    6024655,
+    952614,
+    115266,
+    11009,
+    820,
+    51,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first_B3": [
+    169043918,
+    183686794,
+    92472379,
+    28623758,
+    6115174,
+    958502,
+    114631,
+    10664,
+    849,
+    45,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "last_B1": [
+    59334178,
+    129010236,
+    135176560,
+    88518321,
+    40403455,
+    13649225,
+    3531092,
+    717284,
+    115768,
+    14974,
+    1526,
+    133,
+    6,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "last_B3": [
+    60360698,
+    132020430,
+    138464723,
+    90597441,
+    41256793,
+    13885217,
+    3582495,
+    725197,
+    116889,
+    15114,
+    1576,
+    131,
+    11,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "spelling": {
+  "evans": {
+   "1640-1699": {
+    "docs": 669,
+    "words": 8433537,
+    "noe": 5,
+    "no": 6629,
+    "sed": 1,
+    "said": 4645,
+    "idiom": 0
+   },
+   "1700-1749": {
+    "docs": 1124,
+    "words": 21959946,
+    "noe": 0,
+    "no": 17976,
+    "sed": 6,
+    "said": 11900,
+    "idiom": 0
+   },
+   "1750-1775": {
+    "docs": 1033,
+    "words": 18243543,
+    "noe": 28,
+    "no": 14637,
+    "sed": 5,
+    "said": 9486,
+    "idiom": 0
+   },
+   "1776-1800": {
+    "docs": 2180,
+    "words": 56114502,
+    "noe": 2,
+    "no": 45765,
+    "sed": 10,
+    "said": 23370,
+    "idiom": 2
+   },
+   "1801-1899": {
+    "docs": 2,
+    "words": 16281,
+    "noe": 0,
+    "no": 8,
+    "sed": 0,
+    "said": 14,
+    "idiom": 0
+   }
+  },
+  "ecco": {
+   "1700-1749": {
+    "docs": 673,
+    "words": 18096844,
+    "noe": 2,
+    "no": 18359,
+    "sed": 5,
+    "said": 8994,
+    "idiom": 0
+   },
+   "1750-1775": {
+    "docs": 716,
+    "words": 23652254,
+    "noe": 1,
+    "no": 20030,
+    "sed": 7,
+    "said": 8172,
+    "idiom": 6
+   },
+   "1776-1800": {
+    "docs": 1083,
+    "words": 34088844,
+    "noe": 8,
+    "no": 26418,
+    "sed": 5,
+    "said": 12471,
+    "idiom": 5
+   },
+   "1500-1639": {
+    "docs": 1,
+    "words": 12806,
+    "noe": 0,
+    "no": 15,
+    "sed": 0,
+    "said": 6,
+    "idiom": 0
+   }
+  },
+  "docsouth": {
+   "19th c. (undated per file)": {
+    "docs": 703,
+    "words": 34895062,
+    "noe": 1,
+    "no": 23830,
+    "sed": 63,
+    "said": 30345,
+    "idiom": 11
+   }
+  }
+ },
+ "pamphlet_reference": {
+  "no": 145,
+  "noe": 0,
+  "said": 28,
+  "sed": 0
+ },
+ "site_versions": [
+  {
+   "capture": "2024-12-27",
+   "content": "stock site template (placeholder 'decryption specialists' text); domain registered 2024-12-27"
+  },
+  {
+   "capture": "2025-01-09",
+   "value": "$30 million",
+   "refund": false,
+   "notes": "'19th-century cowboy'; 'the cipher itself dates back to 1911'; opening phrase; \u00a32.4 million"
+  },
+  {
+   "capture": "2025-03-05",
+   "value": "$30 million",
+   "refund": false,
+   "notes": "adds 'Book 1, Book 3 Deciphered', 'There are a lot of errors in the cipher, but the location is clear', and a caveat emptor, 'offered as-is'"
+  },
+  {
+   "capture": "2025-07-10",
+   "value": "$30 million",
+   "refund": true,
+   "notes": "adds 'Full refund given if you don't find the gold' while keeping the as-is caveat"
+  },
+  {
+   "capture": "2026-12-06 (live; RDAP last changed 2026-12-01)",
+   "value": "$100m",
+   "refund": true,
+   "notes": "'19th-century adventurer'; 1911 date and the 'errors' line gone; price unchanged at \u00a32.4m"
+  }
+ ],
+ "b2_inventory": {
+  "gold_lb": 2921,
+  "silver_lb": 5100,
+  "gold_ozt": 42598,
+  "silver_ozt": 74375,
+  "metal_t": 3.64,
+  "value_usd_m_at": {
+   "gold 1900, silver 24": 83,
+   "gold 2300, silver 28": 100,
+   "gold 2650, silver 31": 115,
+   "gold 3000, silver 33": 130
+  }
+ },
+ "spelling_examples_file": "data/derived/pilgrim_crib/spelling_examples.json (rebuilt by `m839_pilgrim.py real`; period quotations, kept out of results/)"
+}

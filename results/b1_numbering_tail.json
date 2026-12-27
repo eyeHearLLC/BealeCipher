@@ -1,0 +1,83 @@
+{
+ "module": "beale/m887_numbering_tail.py",
+ "frozen_commit": "9ad13d3 2026-12-13T21:32:37-05:00",
+ "combinations": 363,
+ "computed_at": "2026-12-14T02:32:41Z",
+ "targets": {
+  "B1[:206]": {
+   "n": 206,
+   "observed_rate": 0.3170731707317073,
+   "z_point": 10.010527818527882,
+   "observed_peak_at": [
+    "beale_printed",
+    0
+   ],
+   "unique_peak": true,
+   "second_best": {
+    "at": [
+     "plain_count",
+     0
+    ],
+    "z": 3.153190510404087
+   },
+   "null_max_z_mean": 3.062822651627144,
+   "null_max_z_sd": 0.463601756557417,
+   "null_max_z_largest": 5.724527428239916,
+   "exceed_point": 0,
+   "exceed_familywise": 0,
+   "p_point": 9.999000099990002e-05,
+   "p_familywise": 9.999000099990002e-05
+  },
+  "B1[:207]": {
+   "n": 207,
+   "observed_rate": 0.32038834951456313,
+   "z_point": 10.238233151884605,
+   "observed_peak_at": [
+    "beale_printed",
+    0
+   ],
+   "unique_peak": true,
+   "second_best": {
+    "at": [
+     "plain_count",
+     0
+    ],
+    "z": 3.3755053825164327
+   },
+   "null_max_z_mean": 3.062856707101113,
+   "null_max_z_sd": 0.458563560673167,
+   "null_max_z_largest": 5.422273969893348,
+   "exceed_point": 0,
+   "exceed_familywise": 0,
+   "p_point": 9.999000099990002e-05,
+   "p_familywise": 9.999000099990002e-05
+  },
+  "B1 whole": {
+   "n": 520,
+   "observed_rate": 0.2003853564547206,
+   "z_point": 5.888617264020308,
+   "observed_peak_at": [
+    "beale_printed",
+    0
+   ],
+   "unique_peak": true,
+   "second_best": {
+    "at": [
+     "plain_count",
+     0
+    ],
+    "z": 3.4722733895447675
+   },
+   "null_max_z_mean": 3.0024503744817097,
+   "null_max_z_sd": 0.44498976435578597,
+   "null_max_z_largest": 5.1668215267339965,
+   "exceed_point": 0,
+   "exceed_familywise": 0,
+   "p_point": 9.999000099990002e-05,
+   "p_familywise": 9.999000099990002e-05
+  }
+ },
+ "weakest_p_familywise": 9.999000099990002e-05,
+ "all_unique_peaks": true,
+ "label_under_amendment_5": "very strong"
+}

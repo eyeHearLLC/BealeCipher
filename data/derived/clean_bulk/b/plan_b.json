@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-13T20:33:17",
+ "plan": {
+  "workstream": "M8.84 phase 2, part B",
+  "ledger": "H302",
+  "approval": "approved 2026-12-13: tier A1 rows, 55 files, 36,311,329 bytes",
+  "texts": "the 55 A1 _djvu.txt files, cleaned as the Library of Congress books (m833_bulk_books.clean_text('loc', raw)); a file that serves two bulk books is one text",
+  "ocr_measure": {
+   "chosen_before_fetch": true,
+   "per_text": "M8.33's lexicon measure (m833_bulk_books.quality: share of tokens of 3+ letters in the project lexicon) on the second scan and on its bulk twin, same cleaning; the second scan is cleaner when its share is higher",
+   "pair_rate": "M8.71's two-scan method on the pair: edition_drift.align_pair(second scan, bulk twin); when at least 70% of the second scan's body words lie in aligned runs under both conventions and the body has 2,000+ words, m833_bulk_books.ocr_windows (seed 20261213) on the hs alignment -> window_rates -> rates_from_counts: pair rate r_pair, its event mix and wrong-initial rate g (both scans' errors together)",
+   "rate_for_controls": "r_pair itself (an upper bound on the second scan's own rate, since the pair rate counts both scans' errors; M8.71's own rule would halve it); where the pair does not align, the bulk twin's stratum rates from data/derived/bulk_books/ocr_rates.json",
+   "a2_rule": "tier A2 is not approved: if A1 shows cleaner OCR, the report says so and stops"
+  },
+  "cells": [
+   "quad|h1|B3",
+   "quad|hs|B3",
+   "gain|h1|B3",
+   "gain|hs|B3",
+   "quad|h1|B1_part2",
+   "quad|hs|B1_part2",
+   "gain|h1|B1_part2",
+   "gain|hs|B1_part2",
+   "ocr|both|B3",
+   "ocr|both|B1_part2",
+   "rz|hs|B3",
+   "rz|hs|B1_part2"
+  ],
+  "cells_note": "quad: sliding quadgram z at every start (m6 slide_scores, gutenberg_scan._stats); gain: drift_refine refinement of the text's top 3 starts (texts of 20,000+ words); ocr: M8.8's OCR matcher z_ref on the top 3 starts, both conventions pooled into one cell (texts of 5,000+ words); rz: the strided OCR matcher at stride 60 (M8.63's matcher; m833_bulk_books.rz_scan, the numba path, hs, texts of 10,000+ words). Targets B3 and B1 part 2 = B1[206:]; B1[207:] is scored in the real pass for the record against the B1[206:] thresholds",
+  "alpha": {
+   "family_wise": 0.01,
+   "cells": 12,
+   "per_cell": 0.0008333333333333334
+  },
+  "family_K": "quad: starts of the 55 texts per convention; gain: 3 x texts of 20,000+ words; ocr: 3 x texts of 5,000+ words x 2 conventions; rz: the texts' windows at stride 60",
+  "null": {
+   "design": "order-shuffled real ciphers (same numbers, no key can fit) on each of the 55 texts",
+   "reps": {
+    "quad_gain_ocr": 16,
+    "rz": 3
+   },
+   "seed": "numpy default_rng([20261213, text index, rep])"
+  },
+  "thresholds": {
+   "quad": "period_corpora._fit on the pooled per-start null z histogram at alpha_cell over the family's starts; threshold = max(7.0, the larger of the Gaussian and exponential tail values) (acceptance rule A1 floor)",
+   "gain": "drift_refine.tail_model above the null's 95th percentile, tail_threshold at alpha_cell over K",
+   "ocr": "max(generalized Pareto bootstrap upper 95% above the 99th percentile, exponential tail above the 99th) at alpha_cell over K",
+   "rz": "max(generalized Pareto bootstrap upper 95% above the 99th percentile, exponential tail above the 99.9th) at alpha_cell over K (M8.63's recipe)"
+  },
+  "controls": {
+   "design": "per text, target and slip arm, 3 planted keys: the key is numbered on the text's own word stream (as the printing Beale counted), the text is re-noised with newspapers.ocr_noise at its rate_for_controls (event mix and g as measured), and the noised stream is scanned with every cell; prose plaintext (m833 plain_letters)",
+   "numbering": "drift_refine.slipped_numbering at rate 0 (exact; then 1% of numbers off by one, as M8.33) and at Beale's rate 0.062 (DOI_SLIP_RATE, SLIP_MIX); drift_refine.encode with the target's number weights",
+   "key_convention": "h1 for even trials, hs for odd",
+   "found": "a cell reaches its frozen threshold and the decode there is the planted message (at least 25% of letters): quad at the text's best start; gain or ocr at one of its top 3 starts; rz at the best candidate whose decode is the message",
+   "seed": "numpy default_rng([20261214, text index, target index, slip arm, trial])",
+   "power": "found / trials per target and slip arm, Wilson 95%; also per OCR third of the bulk twins"
+  },
+  "band_rule": "results/acceptance_rule.md C on the exact-arm power (>= 0.80 closed, 0.50-0.80 evidence against, < 0.50 too weak), Beale-slip arm reported beside it; coverage: the 55 texts only",
+  "stop_rule": "any real value at or above its frozen threshold goes through acceptance rule A2 (Amendment 3's slip-tolerant check for slip-tolerant cells) and A4, is reported, and the workstream stops; nothing is called a find"
+ }
+}

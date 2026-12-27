@@ -1,0 +1,81 @@
+2026-12-10 12:48:43 selftest OK: {"null": [{"i": 0, "t": "B1_part2", "max_abs_diff": 0.0, "same_key": true, "s1_gt_o": 17, "sec_unit": 3.25}, {"i": 0, "t": "B1_207", "max_abs_diff": 0.0, "same_key": true, "s1_gt_o": 14, "sec_unit": 3.25}, {"i": 1, "t": "B1_part2", "max_abs_diff": 0.0, "same_key": true, "s1_gt_o": 8, "sec_unit": 0.59}, {"i": 1, "t": "B1_207", "max_abs_diff": 0.0, "same_key": true, "s1_gt_o": 7, "sec_unit": 0.59}, {"i": 2, "t": "B1_part2", "max_abs_diff": 0.0, "same_key": true, "s1_gt_o": 7, "sec_unit": 0.55}, {"i": 2, "t": "B1_207", "max_abs_diff": 0.0, "same_key": true, "s1_gt_o": 6, "sec_unit": 0.55}], "natural": [{"i": 0, "t": "B1_part2", "same_starts": true, "max_abs_diff": 0.0, "acc_same": true, "zkey": {"base16": 9.601, "a16": 9.601, "b64": 9.601, "ab64": 9.601}, "ref_zkey": 9.601, "sec_trial": 1.92}, {"i": 0, "t": "B1_207", "same_starts": true, "max_abs_diff": 0.0, "acc_same": true, "zkey": {"base16": 9.485, "a16": 9.485, "b64": 9.485, "ab64": 9.485}, "ref_zkey": 9.485, "sec_trial": 1.92}, {"i": 1, "t": "B1_part2", "same_starts": true, "max_abs_diff": 0.0, "acc_same": true, "zkey": {"base16": null, "a16": null, "b64": 6.757, "ab64": 8.547}, "ref_zkey": null, "sec_trial": 2.62}, {"i": 1, "t": "B1_207", "same_starts": true, "max_abs_diff": 0.0, "acc_same": true, "zkey": {"base16": null, "a16": null, "b64": 6.716, "ab64": 6.716}, "ref_zkey": null, "sec_trial": 2.62}, {"i": 2, "t": "B1_part2", "same_starts": true, "max_abs_diff": 0.0, "acc_same": true, "zkey": {"base16": 7.034, "a16": 7.03
+2026-12-10 12:48:53 rule written
+2026-12-10 12:49:26 pilot_null.jsonl 50/500
+2026-12-10 12:49:55 pilot_null.jsonl 100/500
+2026-12-10 12:50:24 pilot_null.jsonl 150/500
+2026-12-10 12:50:41 pilot_natural.jsonl 25/200
+2026-12-10 12:50:53 pilot_null.jsonl 200/500
+2026-12-10 12:51:22 pilot_null.jsonl 250/500
+2026-12-10 12:51:50 pilot_null.jsonl 300/500
+2026-12-10 12:52:17 pilot_natural.jsonl 50/200
+2026-12-10 12:52:18 pilot_null.jsonl 350/500
+2026-12-10 12:52:46 pilot_null.jsonl 400/500
+2026-12-10 12:53:14 pilot_null.jsonl 450/500
+2026-12-10 12:53:43 pilot_null.jsonl 500/500
+2026-12-10 12:53:43 pilot_null.jsonl done 500
+exit 0 pilot null
+2026-12-10 12:54:05 pilot_natural.jsonl 75/200
+2026-12-10 12:55:49 pilot_natural.jsonl 100/200
+2026-12-10 12:57:41 pilot_natural.jsonl 125/200
+2026-12-10 12:59:33 pilot_natural.jsonl 150/200
+2026-12-10 13:01:14 pilot_natural.jsonl 175/200
+2026-12-10 13:03:06 pilot_natural.jsonl 200/200
+2026-12-10 13:03:06 pilot_natural.jsonl done 200
+exit 0 pilot natural
+2026-12-10 13:03:10 design: chosen a16; pilot found base16 61/200 (T 8.583), a16 103/200 (T 7.8737), b64 59/200 (T 8.8619), ab64 75/200 (T 9.4619)
+2026-12-10 13:03:50 null.jsonl 50/1500
+2026-12-10 13:04:30 null.jsonl 100/1500
+2026-12-10 13:05:08 controls_natural.jsonl 25/400
+2026-12-10 13:05:09 null.jsonl 150/1500
+2026-12-10 13:06:00 null.jsonl 200/1500
+2026-12-10 13:07:07 null.jsonl 250/1500
+2026-12-10 13:07:26 controls_natural.jsonl 50/400
+2026-12-10 13:08:06 null.jsonl 300/1500
+2026-12-10 13:09:05 null.jsonl 350/1500
+2026-12-10 13:09:37 controls_natural.jsonl 75/400
+2026-12-10 13:10:04 null.jsonl 400/1500
+2026-12-10 13:10:58 null.jsonl 450/1500
+2026-12-10 13:11:38 controls_natural.jsonl 100/400
+2026-12-10 13:11:47 null.jsonl 500/1500
+2026-12-10 13:12:46 null.jsonl 550/1500
+2026-12-10 13:13:46 null.jsonl 600/1500
+2026-12-10 13:13:53 controls_natural.jsonl 125/400
+2026-12-10 13:14:45 null.jsonl 650/1500
+2026-12-10 13:15:46 null.jsonl 700/1500
+2026-12-10 13:16:17 controls_natural.jsonl 150/400
+2026-12-10 13:16:46 null.jsonl 750/1500
+2026-12-10 13:17:43 null.jsonl 800/1500
+2026-12-10 13:18:23 controls_natural.jsonl 175/400
+2026-12-10 13:18:34 null.jsonl 850/1500
+2026-12-10 13:19:26 null.jsonl 900/1500
+2026-12-10 13:20:28 null.jsonl 950/1500
+2026-12-10 13:20:36 controls_natural.jsonl 200/400
+2026-12-10 13:21:51 null.jsonl 1000/1500
+2026-12-10 13:22:46 null.jsonl 1050/1500
+2026-12-10 13:23:25 controls_natural.jsonl 225/400
+2026-12-10 13:23:39 null.jsonl 1100/1500
+2026-12-10 13:24:52 null.jsonl 1150/1500
+2026-12-10 13:25:45 null.jsonl 1200/1500
+2026-12-10 13:27:25 null.jsonl 1250/1500
+2026-12-10 13:27:59 controls_natural.jsonl 250/400
+2026-12-10 13:29:04 null.jsonl 1300/1500
+2026-12-10 13:30:19 null.jsonl 1350/1500
+2026-12-10 13:31:41 null.jsonl 1400/1500
+2026-12-10 13:33:39 controls_natural.jsonl 275/400
+2026-12-10 13:33:45 null.jsonl 1450/1500
+2026-12-10 13:35:25 null.jsonl 1500/1500
+2026-12-10 13:35:25 null.jsonl done 1500
+exit 0 null
+2026-12-10 13:38:20 controls_natural.jsonl 300/400
+2026-12-10 13:40:47 controls_natural.jsonl 325/400
+2026-12-10 13:43:41 controls_natural.jsonl 350/400
+2026-12-10 13:48:25 controls_natural.jsonl 375/400
+2026-12-10 13:50:28 controls_natural.jsonl 400/400
+2026-12-10 13:50:28 controls_natural.jsonl done 400
+exit 0 natural
+2026-12-10 13:50:34 base16: K 46512 threshold 7.9393 (point 7.4717, null max 7.303)
+2026-12-10 13:50:34 a16: K 46512 threshold 8.2865 (point 7.7091, null max 7.5)
+2026-12-10 13:50:34 b64: K 186048 threshold 8.2348 (point 7.8855, null max 7.792)
+2026-12-10 13:50:34 ab64: K 186048 threshold 8.2784 (point 7.9178, null max 7.792)
+2026-12-10 13:50:53 frozen; chosen a16; natural power 0.4525; real pass will not run
+2026-12-10 13:51:02 report written

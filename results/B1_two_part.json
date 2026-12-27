@@ -1,0 +1,107 @@
+{
+ "change_point": 207,
+ "alphabet_step_rate": [
+  0.32038834951456313,
+  0.12140575079872204
+ ],
+ "part1": {
+  "n": 207,
+  "next_letter_steps": 0.18461538461538463,
+  "next_letter_z": 9.877528529857827,
+  "same_letter_steps": 0.15384615384615385,
+  "same_letter_z": 4.647644929700169,
+  "serial_corr": 0.11775803179084547,
+  "distinct_ratio": 0.7584541062801933,
+  "ioc_doi_decode": 0.07009950248756219,
+  "b2_overlap": {
+   "distinct_on_B2_homophones": 0.5562913907284768,
+   "shifted_null_mean": 0.44134391419134644,
+   "shifted_null_sd": 0.030255631656127446,
+   "z": 3.799209279236809
+  },
+  "n_pairs": 195
+ },
+ "part2": {
+  "n": 313,
+  "next_letter_steps": 0.039603960396039604,
+  "next_letter_z": 0.02317992241123743,
+  "same_letter_steps": 0.0858085808580858,
+  "same_letter_z": -0.893417743588576,
+  "serial_corr": 0.33382126546849444,
+  "distinct_ratio": 0.6837060702875399,
+  "ioc_doi_decode": 0.09875629256736748,
+  "b2_overlap": {
+   "distinct_on_B2_homophones": 0.4258373205741627,
+   "shifted_null_mean": 0.3803198152829576,
+   "shifted_null_sd": 0.021884296133735964,
+   "z": 2.0799163479165816
+  },
+  "n_pairs": 303
+ },
+ "key_alphabet_test": {
+  "alphabet_first_appearance": "sbetfagcdouwilkpmnhjrqvxyz",
+  "observed": {
+   "first_appearance": -7.805586939952413,
+   "first_appearance_reversed": -7.074773084140214
+  },
+  "random_alphabets": {
+   "mean": -7.583120778974393,
+   "sd": 0.196008695718488,
+   "max": -6.732340236570014
+  },
+  "p_values": {
+   "first_appearance": 0.8803,
+   "first_appearance_reversed": 0.0112
+  }
+ },
+ "part2_layer_battery": {
+  "identity": {
+   "best_real": -6.668026248875417,
+   "extraction": "first_offset+28",
+   "detail": "None",
+   "null_mean": -6.71048543847409,
+   "null_sd": 0.07452722706029684,
+   "z": 0.569713790566863
+  },
+  "reverse": {
+   "best_real": -6.7011541546368205,
+   "extraction": "last",
+   "detail": "None",
+   "null_mean": -6.73058156504853,
+   "null_sd": 0.08733954469824677,
+   "z": 0.336931113809307
+  },
+  "affine": {
+   "best_real": -6.668026248875417,
+   "extraction": "first_offset+28",
+   "detail": "a=1 b=0",
+   "null_mean": -6.71048543847409,
+   "null_sd": 0.07452722706029684,
+   "z": 0.569713790566863
+  },
+  "vigenere/beaufort": {
+   "best_real": -6.408535301685333,
+   "extraction": "first_offset+26",
+   "detail": "vig p=24",
+   "null_mean": -6.4293209960967586,
+   "null_sd": 0.09611237245508282,
+   "z": 0.21626450023252516
+  },
+  "mono_substitution": {
+   "best_real": -4.648824214935303,
+   "extraction": "third",
+   "detail": "iesiaheanserederiiseirsthateandssearaseatesrtashsaterissstss",
+   "null_mean": -4.724386215209961,
+   "null_sd": 0.039790364293272304,
+   "z": 1.8990024272894552
+  },
+  "columnar": {
+   "best_real": -6.245531982305098,
+   "extraction": "third",
+   "detail": "w=7 perm=[3, 4, 5, 0, 6, 2, 1] mode=0",
+   "null_mean": -6.2165956900204815,
+   "null_sd": 0.07109011521191463,
+   "z": -0.40703678410596145
+  }
+ }
+}

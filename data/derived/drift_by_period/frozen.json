@@ -1,0 +1,105 @@
+{
+ "frozen_at": "2026-12-06T18:51:37",
+ "git_head_at_freeze": "4b9b42b",
+ "plan_sha256": "74789b64b23bbb0dc2e2093d6442f6ace46125076ccf45aa65042e3924cdc1da",
+ "plan": {
+  "workstream": "M8.49",
+  "hypothesis": "H267",
+  "question": "Do the end-to-end detection rates of the edition-drift power test (B3- and B1-part-2-shaped keys, 2 x 2 x 2 cells) change with the imprint period of the period edition, and how wide are the intervals once the four trials of a matched pair are treated as one cluster?",
+  "inputs": {
+   "trials": "data/derived/edition_drift/power/trials_part0of2.jsonl and trials_part1of2.jsonl (1,512 trial units; read through edition_drift.read_trials)",
+   "pairs": "data/derived/edition_drift/pairs.json (imprint year of the period edition per pair)",
+   "published": "results/edition_drift.json (power tables, used only for the reproduction check)",
+   "detection_rule": "edition_drift.detected(cell, target): z >= 7.0 on either hyphen convention, or rank <= 3 and refinement gain >= 3.71 (B3) / 3.59 (B1 part 2), at the best start within +-12 of the true start; unchanged, imported"
+  },
+  "strata": {
+   "unit": "matched pair (period edition + Gutenberg copy); the pair is the cluster",
+   "imprint_period_of_the_period_edition": {
+    "to1749": "year <= 1749 (stored bin 1640-1749)",
+    "1750-1799": "1750-1799",
+    "1800-1849": "1800-1849",
+    "1850-1885": "1850-1885"
+   },
+   "year_source": "pairs.json period.year; must equal the stored period_bin or the run stops",
+   "aggregates": {
+    "to1799": "to1749 + 1750-1799",
+    "from1800": "1800-1849 + 1850-1885",
+    "to1849": "to1749 + 1750-1799 + 1800-1849",
+    "pooled_keyed": "all four = the published headline pool"
+   },
+   "stratum": "keyed pairs only (Evans-TCP, ECCO-TCP, DocSouth, Wright edited); the 137 uncorrected-OCR pairs are not an imprint-period stratum and are left out",
+   "trials_primary_arm_A": "units 0-3 of every pair and target (4 per pair; 256 per target for editions to 1799, 460 for the pool, 44 for 1800-1849). Same trials as the published pooled table",
+   "trials_sensitivity_arm_B": "1800-1849 only: all 12 units of its 11 pairs (132 per target), as the published by-period row"
+  },
+  "cells": {
+   "copy": [
+    "same",
+    "period"
+   ],
+   "plaintext": [
+    "prose",
+    "names"
+   ],
+   "slips": {
+    "0": 0.0,
+    "doi": 0.062
+   },
+   "headline_cell": "period/names/doi",
+   "targets": [
+    "B3",
+    "B1_part2"
+   ]
+  },
+  "statistics": {
+   "rate": "k/n pooled over the trials of the pairs in the group (aggregates weight pairs by their trials, as the published pool does)",
+   "interval_wilson": "Wilson score 95% interval on trials (the published treatment's intervals were exact binomial; the brief asks for Wilson), z = 1.959964",
+   "interval_clustered": {
+    "method": "pair-clustered percentile bootstrap, 95% = 2.5 and 97.5 percentiles of the resampled rates",
+    "draws": 10000,
+    "seed": 2026120649,
+    "resampling": "pairs with replacement within each of the four imprint strata (the design drew its pairs per stratum), all of a pair's trials kept together; one set of draws is shared by all cells and both targets (common random numbers), so differences between cells and strata are paired; an aggregate is recomputed from the same draws",
+    "rng": "numpy.random.default_rng(seed); for each draw set the strata are drawn in the order to1749, 1750-1799, 1800-1849, 1850-1885 as integers(0, n_pairs, size=(draws, n_pairs))"
+   },
+   "interval_conservative": "[min(clustered lower, Wilson lower), max(clustered upper, Wilson upper)]: stops a bootstrap that is degenerate near 0 or 1 from being narrower than the trial-level interval; every decision rule below uses this one",
+   "design_effect": "DEFF = bootstrap variance of the rate / (p(1-p)/n), reported where 0 < p < 1",
+   "pair_profile": "for the headline cell, pairs with 0 / 1-3 / all 4 of their trials detected",
+   "leave_one_pair_out": "headline cell, 1800-1849 and every other stratum: min and max rate when each pair in turn is dropped (descriptive)",
+   "differences": "paired clustered bootstrap (same draws) of rate(first) - rate(second) for 1800-1849 minus to1799, 1850-1885 minus to1799, 1850-1885 minus 1800-1849, per target and cell; 'differs' if the 95% percentile interval excludes 0; no multiplicity adjustment, descriptive"
+  },
+  "too_thin_rule": "a group with fewer than 10 pairs is 'too thin': its numbers are printed with the flag and are not used by any decision rule",
+  "bands": "acceptance_rule.md C on the rate: >= 0.80 closed, 0.50-0.80 evidence against, < 0.50 too weak to decide. A cell's band is 'determined' when the whole conservative interval sits inside one band; otherwise it is reported as 'straddles' with the bands it touches. The point-estimate band is shown beside it",
+  "decision_rules": {
+   "D1_headline_moves_materially": {
+    "reference": "the pooled_keyed headline cell rate for the target (published 0.443 for B3, about 0.07 for B1 part 2)",
+    "groups_tested": [
+     "to1749",
+     "1750-1799",
+     "1800-1849",
+     "1850-1885",
+     "to1799",
+     "from1800",
+     "to1849"
+    ],
+    "material_for_a_group": "not too thin AND |rate(group) - rate(pooled)| >= delta AND the pooled rate lies outside the group's conservative interval; delta = 0.10 for B3 and 0.04 for B1 part 2 (4 points is more than the half width of the published B1-part-2 interval, 0.025, and over half of that rate; chosen knowing the audit's 0.30 and 0.03, so it is not blind to them)",
+    "headline_moves_materially": "true for a target if at least one tested group is material; the answer is given per target and names the groups",
+    "band_change": "also reported: whether a group's point-estimate band, and its determined band, differ from the pooled headline cell's"
+   },
+   "D2_which_strata_the_claim_may_use": {
+    "figure_usable": "a group's headline-cell rate may be quoted as 'power for a key numbered on an edition of that period' iff the group is not too thin and its band is determined",
+    "pooled_sentence": "the pooled 0.44 / 0.07 sentence of the verdict and page may stay as written iff D1 is false for that target; if D1 is true it has to be restated by period, naming the groups above, and may say 'pooled over printings up to 1885' only with that qualification",
+    "key_printed_before_1822": "the figure to quote for a key numbered on a book printed before 1822 is the to1849 aggregate (to1799 and 1800-1849 are shown beside it); 1850-1885 is not relevant to a 1822 key"
+   }
+  },
+  "reproduction_check": {
+   "R1": "to1799, cell period/names/doi, arm A: 77/256 for B3 and 7/256 for B1 part 2 (the audit's figures, results/methods_audit.md section 3)",
+   "R2": "pooled_keyed, all 8 cells, both targets, arm A: k and n equal results/edition_drift.json power[target]['keyed']['cells'][cell]['detected']",
+   "R3": "each stored period row (keyed_1640-1749, 1750-1799, 1850-1885 with arm A; keyed_1800-1849 with arm B): all 8 cells, both targets, k and n equal the published ones",
+   "if_it_fails": "say so, list every cell that differs, and do not quote an audit figure"
+  },
+  "not_done": [
+   "no trial is rerun",
+   "no real cipher is scored",
+   "thresholds of the detection rule are not re-estimated (M8.52 does the gain threshold by book size)"
+  ]
+ }
+}

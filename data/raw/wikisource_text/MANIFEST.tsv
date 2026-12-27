@@ -1,0 +1,26 @@
+# Source: raw wikitext of https://en.wikisource.org/wiki/Page:Beale_Papers.djvu/NN (pageNN.txt), proofread level 4. Page revision ids not recorded; the main-namespace page used by stylometry is pinned at revid 11286472 in data/sources/beale_papers_text.json. Input to beale/ingest_wikisource.py.
+# Checksums computed 2026-12-05 from the files on disk. 'modified_utc' is the file's mtime, which for downloads is the retrieval time.
+path	bytes	sha256	modified_utc	source
+page01.txt	656	9ce0fb56a07a0884d54bf55d3072ee5fe5320a5b26e264de827345fe4815b503	2026-12-04T05:06:27Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/1&action=raw
+page02.txt	264	3eaac436dbd8b5541df40780721983c3a94505dddbb884b3cc6a90eec6a261fd	2026-12-04T05:06:27Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/2&action=raw
+page03.txt	2314	6b22d20285502efd0d80cb2fd37c2ad581dae876caa7afd56d160679adcfe25b	2026-12-04T05:06:28Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/3&action=raw
+page04.txt	2463	092ff442032e0f9bfb539da92fb1a05a3afaf3a706711956f0a302519e971562	2026-12-04T05:06:28Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/4&action=raw
+page05.txt	2730	bf61b443fe3dc97cbe25bfe556ab629bdddb9424fcf425844db163cfe98e15f6	2026-12-04T05:06:28Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/5&action=raw
+page06.txt	2932	dd13fbc9b3695d6c5d14168d84d30293b996a8ae5e0436ca1fbc3f56eff2907c	2026-12-04T05:06:28Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/6&action=raw
+page07.txt	2841	2e104773d74d32f16bd5cf86a101b6773818e2d547fa0d5df716edb3c4d1af2f	2026-12-04T05:06:28Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/7&action=raw
+page08.txt	2825	a0ab552a8a0bd90fad524f2cbd397ae35d3115d79826a5ed591fc915c095b8a6	2026-12-04T05:06:28Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/8&action=raw
+page09.txt	2765	6afe7b0b6efc8cdbe7706f6503bbcdc0de1a59cdb382606a853670ead25bba91	2026-12-04T05:06:28Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/9&action=raw
+page10.txt	2653	301b693b94fa771b4c60d59cc017a52d72c315e80c1548714e8c6e9b5c663b43	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/10&action=raw
+page11.txt	3313	a2f26a67123a5429ac3292e6cfd07b307a912f313f9ad2eaa1a489f57581d86c	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/11&action=raw
+page12.txt	2921	45c49480fe63b2567c4b0fbb0d8cd9e92833e216d8ed35de34a4d5e52b9d293e	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/12&action=raw
+page13.txt	3303	e6ebdfba9245e2c47abb99a14b45172d517f4a9450e0281ad2aadc15aabac144	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/13&action=raw
+page14.txt	3719	ce914ac68a614bad10b6335c33aa1ba7b1d8aea90c230f6b71ede7990885816a	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/14&action=raw
+page15.txt	3826	8bcda060d813d9b2976647f3d1b1f6713a779ee33ed8734cfc623993941228b4	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/15&action=raw
+page16.txt	3353	41d70f28758cf23cc75b91c4409215aa48a9d117fbfa256d3f0f1e87a76e6746	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/16&action=raw
+page17.txt	3552	b3b41de785cae4fb1f25f849c6a61f2fb17da0cb8cec7784a094ac150a23588f	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/17&action=raw
+page18.txt	3323	439683edf0a52ce398eaca05e15f3cbac3e03f6dfb3ec291ba72746a33372cf0	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/18&action=raw
+page19.txt	3398	1f88c40b384200ed63714171216fe681da7bc570f7e5bf5a936bb6078d3c5004	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/19&action=raw
+page20.txt	4446	50133deddbf80fd81a9664742c8526f5381f803416db80e207719434d4c2bee8	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/20&action=raw
+page21.txt	3812	3bb79b538019a61e15987c0969101e3db37b75634e323fbd2b89186b78a31381	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/21&action=raw
+page22.txt	3874	35498941ad7efe25db7092c1e2cf1664f76cdc21b510df3d6bb340e2d960c9f9	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/22&action=raw
+page23.txt	1932	0a5b1d63f7073f4a489183b31602a3273dd6e0ded2cb332d285dd9efa5788747	2026-12-04T05:06:39Z	https://en.wikisource.org/w/index.php?title=Page:Beale_Papers.djvu/23&action=raw

@@ -1,0 +1,207 @@
+{
+ "inputs": {
+  "k0_candidates": "results/drift_refine_candidates_english_k0.json",
+  "calibration": "results/drift_refine_calibration.json"
+ },
+ "family": {
+  "shortlist_size_stored": {
+   "B3": 369773,
+   "B1_part2": 361453
+  },
+  "shortlist_size_snapshot_count": {
+   "B3": 369773,
+   "B1_part2": 361453
+  },
+  "n_refined_stored": {
+   "B3": 348383,
+   "B1_part2": 340819
+  },
+  "stored_thresholds": {
+   "B3": {
+    "a0.01": 3.709,
+    "a0.05": 3.437
+   },
+   "B1_part2": {
+    "a0.01": 3.59,
+    "a0.05": 3.28
+   }
+  }
+ },
+ "audit_b3": {
+  "expected_above_2.5": 11.84,
+  "tail_model": {
+   "u": 1.264,
+   "beta": 0.16946017699115043,
+   "p_u": 0.050000000000000044,
+   "n": 2265
+  }
+ },
+ "counts": {
+  "B3": {
+   "n_ge_2.5": 48,
+   "of_which_under_1000_starts_own_stat": 39,
+   "of_which_under_1000_starts_quad_count": 39,
+   "n_flagged_at_stored_threshold": 0,
+   "stored_summary_n_flagged": 0
+  },
+  "B1_part2": {
+   "n_ge_2.5": 13,
+   "of_which_under_1000_starts_own_stat": 11,
+   "of_which_under_1000_starts_quad_count": 9,
+   "n_flagged_at_stored_threshold": 5,
+   "stored_summary_n_flagged": 5
+  }
+ },
+ "audit_reproduced": true,
+ "stored_power_pooled_thresholds": {
+  "B3": {
+   "same/prose/0": {
+    "k": 460,
+    "n": 460,
+    "p": 1.0,
+    "wilson95": [
+     0.9917,
+     1.0
+    ]
+   },
+   "same/prose/doi": {
+    "k": 346,
+    "n": 460,
+    "p": 0.7522,
+    "wilson95": [
+     0.7107,
+     0.7894
+    ]
+   },
+   "same/names/0": {
+    "k": 460,
+    "n": 460,
+    "p": 1.0,
+    "wilson95": [
+     0.9917,
+     1.0
+    ]
+   },
+   "same/names/doi": {
+    "k": 279,
+    "n": 460,
+    "p": 0.6065,
+    "wilson95": [
+     0.5612,
+     0.6501
+    ]
+   },
+   "period/prose/0": {
+    "k": 373,
+    "n": 460,
+    "p": 0.8109,
+    "wilson95": [
+     0.7726,
+     0.844
+    ]
+   },
+   "period/prose/doi": {
+    "k": 271,
+    "n": 460,
+    "p": 0.5891,
+    "wilson95": [
+     0.5436,
+     0.6332
+    ]
+   },
+   "period/names/0": {
+    "k": 351,
+    "n": 460,
+    "p": 0.763,
+    "wilson95": [
+     0.7221,
+     0.7996
+    ]
+   },
+   "period/names/doi": {
+    "k": 204,
+    "n": 460,
+    "p": 0.4435,
+    "wilson95": [
+     0.3987,
+     0.4892
+    ]
+   }
+  },
+  "B1_part2": {
+   "same/prose/0": {
+    "k": 460,
+    "n": 460,
+    "p": 1.0,
+    "wilson95": [
+     0.9917,
+     1.0
+    ]
+   },
+   "same/prose/doi": {
+    "k": 165,
+    "n": 460,
+    "p": 0.3587,
+    "wilson95": [
+     0.3162,
+     0.4035
+    ]
+   },
+   "same/names/0": {
+    "k": 460,
+    "n": 460,
+    "p": 1.0,
+    "wilson95": [
+     0.9917,
+     1.0
+    ]
+   },
+   "same/names/doi": {
+    "k": 57,
+    "n": 460,
+    "p": 0.1239,
+    "wilson95": [
+     0.0969,
+     0.1572
+    ]
+   },
+   "period/prose/0": {
+    "k": 305,
+    "n": 460,
+    "p": 0.663,
+    "wilson95": [
+     0.6187,
+     0.7047
+    ]
+   },
+   "period/prose/doi": {
+    "k": 99,
+    "n": 460,
+    "p": 0.2152,
+    "wilson95": [
+     0.1801,
+     0.2551
+    ]
+   },
+   "period/names/0": {
+    "k": 237,
+    "n": 460,
+    "p": 0.5152,
+    "wilson95": [
+     0.4696,
+     0.5606
+    ]
+   },
+   "period/names/doi": {
+    "k": 30,
+    "n": 460,
+    "p": 0.0652,
+    "wilson95": [
+     0.0461,
+     0.0916
+    ]
+   }
+  }
+ },
+ "power_reproduced": true
+}

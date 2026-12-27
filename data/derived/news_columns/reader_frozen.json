@@ -1,0 +1,107 @@
+{
+ "t": "2026-12-06 20:48:22",
+ "final_reader": "columns_fix",
+ "reader_sha256": "e958c6473255c2b1c9e09b7e188ed0a19337975d114797f93c8bd07e3ebfb17f",
+ "development": {
+  "archive": {
+   "issues": 68,
+   "stretches": 1234,
+   "reference_words_in_stretches": 18984,
+   "share_in_stretches_ge_150": 0.389,
+   "share_in_stretches_ge_975": 0.0,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 769,
+   "median_longest_stretch_per_issue": 63.0,
+   "issues_with_a_stretch_ge_975": 0,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 19528,
+    "share_in_runs_ge_975": 0.177,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 1233,
+    "median_longest_run_per_issue": 67.5,
+    "issues_with_a_run_ge_975": 2
+   },
+   "aligned_words": 6239,
+   "aligned_words_all_windows": 6991,
+   "event_rate": 0.09809,
+   "wrong_first_letter": 0.06697,
+   "words_read_exactly": 0.5995,
+   "mix": {
+    "split": 0.0319,
+    "merge": 0.03414,
+    "drop": 0.0125,
+    "insert": 0.00545,
+    "drop_run": 0.01138,
+    "insert_run": 0.00272
+   }
+  },
+  "columns": {
+   "issues": 68,
+   "stretches": 1039,
+   "reference_words_in_stretches": 23737,
+   "share_in_stretches_ge_150": 0.597,
+   "share_in_stretches_ge_975": 0.072,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 1702,
+   "median_longest_stretch_per_issue": 69.0,
+   "issues_with_a_stretch_ge_975": 1,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 24496,
+    "share_in_runs_ge_975": 0.266,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 2226,
+    "median_longest_run_per_issue": 84.0,
+    "issues_with_a_run_ge_975": 4
+   },
+   "aligned_words": 12384,
+   "aligned_words_all_windows": 13149,
+   "event_rate": 0.07922,
+   "wrong_first_letter": 0.07307,
+   "words_read_exactly": 0.6718,
+   "mix": {
+    "split": 0.04474,
+    "merge": 0.02834,
+    "drop": 0.00073,
+    "insert": 0.00339,
+    "drop_run": 0.0,
+    "insert_run": 0.00202
+   }
+  },
+  "columns_fix": {
+   "issues": 68,
+   "stretches": 1065,
+   "reference_words_in_stretches": 23877,
+   "share_in_stretches_ge_150": 0.593,
+   "share_in_stretches_ge_975": 0.071,
+   "share_in_stretches_ge_2906": 0.0,
+   "longest_stretch": 1691,
+   "median_longest_stretch_per_issue": 69.0,
+   "issues_with_a_stretch_ge_975": 1,
+   "issues_with_a_stretch_ge_2906": 0,
+   "runs": {
+    "reference_words_in_runs": 24574,
+    "share_in_runs_ge_975": 0.264,
+    "share_in_runs_ge_2906": 0.0,
+    "longest_run": 2226,
+    "median_longest_run_per_issue": 88.0,
+    "issues_with_a_run_ge_975": 4
+   },
+   "aligned_words": 12375,
+   "aligned_words_all_windows": 13138,
+   "event_rate": 0.07459,
+   "wrong_first_letter": 0.07282,
+   "words_read_exactly": 0.6751,
+   "mix": {
+    "split": 0.03984,
+    "merge": 0.02877,
+    "drop": 0.00073,
+    "insert": 0.00347,
+    "drop_run": 0.0,
+    "insert_run": 0.00178
+   }
+  }
+ },
+ "held_out_texts_built_before_freeze": []
+}

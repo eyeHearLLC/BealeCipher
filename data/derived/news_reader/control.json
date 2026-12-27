@@ -1,0 +1,127 @@
+{
+ "t": "2026-12-10 22:10:13",
+ "windows": 30,
+ "reproduced": 30,
+ "rows": [
+  {
+   "name": "w00_V0464",
+   "same": true
+  },
+  {
+   "name": "w01_V1141",
+   "same": true
+  },
+  {
+   "name": "w02_V1096",
+   "same": true
+  },
+  {
+   "name": "w03_V0709",
+   "same": true
+  },
+  {
+   "name": "w04_V1365",
+   "same": true
+  },
+  {
+   "name": "w05_V0464",
+   "same": true
+  },
+  {
+   "name": "w06_V1141",
+   "same": true
+  },
+  {
+   "name": "w07_V1096",
+   "same": true
+  },
+  {
+   "name": "w08_V0709",
+   "same": true
+  },
+  {
+   "name": "w09_V1365",
+   "same": true
+  },
+  {
+   "name": "w10_V1096",
+   "same": true
+  },
+  {
+   "name": "w11_V1365",
+   "same": true
+  },
+  {
+   "name": "w12_V1365",
+   "same": true
+  },
+  {
+   "name": "w13_V1096",
+   "same": true
+  },
+  {
+   "name": "w14_V1096",
+   "same": true
+  },
+  {
+   "name": "w15_V1096",
+   "same": true
+  },
+  {
+   "name": "w16_V1365",
+   "same": true
+  },
+  {
+   "name": "w17_V1365",
+   "same": true
+  },
+  {
+   "name": "w18_V1096",
+   "same": true
+  },
+  {
+   "name": "w19_V1096",
+   "same": true
+  },
+  {
+   "name": "w20_V1365",
+   "same": true
+  },
+  {
+   "name": "w21_V1365",
+   "same": true
+  },
+  {
+   "name": "w22_V1096",
+   "same": true
+  },
+  {
+   "name": "w23_V1141",
+   "same": true
+  },
+  {
+   "name": "w24_V1096",
+   "same": true
+  },
+  {
+   "name": "w25_V1096",
+   "same": true
+  },
+  {
+   "name": "w26_V1365",
+   "same": true
+  },
+  {
+   "name": "w27_V1365",
+   "same": true
+  },
+  {
+   "name": "w28_V1096",
+   "same": true
+  },
+  {
+   "name": "w29_V1096",
+   "same": true
+  }
+ ]
+}

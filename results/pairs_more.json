@@ -1,0 +1,8248 @@
+{
+ "phase": 2,
+ "date": "2026-12-08",
+ "analysis": {
+  "status": "done",
+  "written": "2026-12-08T11:15:33",
+  "plan_sha256": "94db01f1b5bd6de78e6619ba71edac59b83b04d6ee526833df73b4a0162f3f88",
+  "reproduction": {
+   "ok": true,
+   "checks": [
+    {
+     "target": "B3",
+     "row": "1800-1849 arm A",
+     "got": [
+      39,
+      68
+     ],
+     "want": [
+      39,
+      68
+     ],
+     "ok": true
+    },
+    {
+     "target": "B3",
+     "row": "1800-1849 arm B",
+     "got": [
+      103,
+      204
+     ],
+     "want": [
+      103,
+      204
+     ],
+     "ok": true
+    },
+    {
+     "target": "B3",
+     "row": "editions to 1849 arm A",
+     "got": [
+      116,
+      324
+     ],
+     "want": [
+      116,
+      324
+     ],
+     "ok": true
+    },
+    {
+     "target": "B1_part2",
+     "row": "1800-1849 arm A",
+     "got": [
+      3,
+      68
+     ],
+     "want": [
+      3,
+      68
+     ],
+     "ok": true
+    },
+    {
+     "target": "B1_part2",
+     "row": "1800-1849 arm B",
+     "got": [
+      10,
+      204
+     ],
+     "want": [
+      10,
+      204
+     ],
+     "ok": true
+    },
+    {
+     "target": "B1_part2",
+     "row": "editions to 1849 arm A",
+     "got": [
+      10,
+      324
+     ],
+     "want": [
+      10,
+      324
+     ],
+     "ok": true
+    }
+   ]
+  },
+  "verdicts": [
+   {
+    "pid": "P01",
+    "work": "Pride and Prejudice, by Jane Austen",
+    "year": 1813,
+    "share_in_runs": 0.9861,
+    "body_words": 122514,
+    "events_per_10_words_h1": 0.0534,
+    "events_per_10_words_hs": 0.0455,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P02",
+    "work": "Ivanhoe, by Walter Scott",
+    "year": 1820,
+    "share_in_runs": 0.9839,
+    "body_words": 180261,
+    "events_per_10_words_h1": 0.0459,
+    "events_per_10_words_hs": 0.0496,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P03",
+    "work": "The Wanderer, by Fanny Burney",
+    "year": 1814,
+    "share_in_runs": 0.9959,
+    "body_words": 325953,
+    "events_per_10_words_h1": 0.0113,
+    "events_per_10_words_hs": 0.0126,
+    "accepted": true,
+    "class": "same_printing_suspect"
+   },
+   {
+    "pid": "P04",
+    "work": "The Last of the Mohicans, by James Fenimore Cooper",
+    "year": 1826,
+    "share_in_runs": 0.9679,
+    "body_words": 147256,
+    "events_per_10_words_h1": 0.0958,
+    "events_per_10_words_hs": 0.1035,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P05",
+    "work": "The Private Memoirs and Confessions of a Justified Sinner, by James Hogg",
+    "year": 1824,
+    "share_in_runs": 0.9913,
+    "body_words": 84307,
+    "events_per_10_words_h1": 0.0312,
+    "events_per_10_words_hs": 0.0317,
+    "accepted": true,
+    "class": "same_printing_suspect"
+   },
+   {
+    "pid": "P06",
+    "work": "Nightmare Abbey, by Thomas Love Peacock",
+    "year": 1818,
+    "share_in_runs": 0.9872,
+    "body_words": 26834,
+    "events_per_10_words_h1": 0.0224,
+    "events_per_10_words_hs": 0.023,
+    "accepted": true,
+    "class": "same_printing_suspect"
+   },
+   {
+    "pid": "P07",
+    "work": "Table-Talk, by William Hazlitt",
+    "year": 1821,
+    "share_in_runs": 0.9728,
+    "body_words": 153084,
+    "events_per_10_words_h1": 0.0261,
+    "events_per_10_words_hs": 0.0258,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P08",
+    "work": "Confessions of an English Opium-Eater, by Thomas De Quincey",
+    "year": 1823,
+    "share_in_runs": 0.9902,
+    "body_words": 36497,
+    "events_per_10_words_h1": 0.0416,
+    "events_per_10_words_hs": 0.037,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P09",
+    "work": "The Pioneers, by James Fenimore Cooper",
+    "year": 1823,
+    "share_in_runs": 0.929,
+    "body_words": 80981,
+    "events_per_10_words_h1": 0.1558,
+    "events_per_10_words_hs": 0.1443,
+    "accepted": true,
+    "class": "own_row"
+   },
+   {
+    "pid": "P10",
+    "work": "Emma, by Jane Austen",
+    "year": 1816,
+    "share_in_runs": 0.9972,
+    "body_words": 160428,
+    "events_per_10_words_h1": 0.0105,
+    "events_per_10_words_hs": 0.009,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P11",
+    "work": "Mansfield Park, by Jane Austen",
+    "year": 1814,
+    "share_in_runs": 0.9885,
+    "body_words": 160596,
+    "events_per_10_words_h1": 0.0433,
+    "events_per_10_words_hs": 0.037,
+    "accepted": true,
+    "class": "same_printing_suspect"
+   },
+   {
+    "pid": "P12",
+    "work": "Persuasion, by Jane Austen",
+    "year": 1818,
+    "share_in_runs": 0.9909,
+    "body_words": 83433,
+    "events_per_10_words_h1": 0.0431,
+    "events_per_10_words_hs": 0.0291,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P13",
+    "work": "Northanger Abbey, by Jane Austen",
+    "year": 1818,
+    "share_in_runs": 0.9894,
+    "body_words": 77591,
+    "events_per_10_words_h1": 0.0492,
+    "events_per_10_words_hs": 0.0404,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P14",
+    "work": "Sense and Sensibility, by Jane Austen",
+    "year": 1811,
+    "share_in_runs": 0.9914,
+    "body_words": 118332,
+    "events_per_10_words_h1": 0.0293,
+    "events_per_10_words_hs": 0.0262,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P15",
+    "work": "The Lady of the Lake, by Walter Scott",
+    "year": 1810,
+    "share_in_runs": 0.7919,
+    "body_words": 59765,
+    "events_per_10_words_h1": 0.0686,
+    "events_per_10_words_hs": 0.0734,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P16",
+    "work": "Lalla Rookh, by Thomas Moore",
+    "year": 1817,
+    "share_in_runs": 0.9668,
+    "body_words": 56921,
+    "events_per_10_words_h1": 0.0755,
+    "events_per_10_words_hs": 0.0713,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P17",
+    "work": "Characters of Shakespear's Plays, by William Hazlitt",
+    "year": 1817,
+    "share_in_runs": 0.9854,
+    "body_words": 81154,
+    "events_per_10_words_h1": 0.0299,
+    "events_per_10_words_hs": 0.0354,
+    "accepted": true,
+    "class": "same_printing_suspect"
+   },
+   {
+    "pid": "P18",
+    "work": "Old Mortality, by Walter Scott",
+    "year": 1816,
+    "share_in_runs": 0.9783,
+    "body_words": 159910,
+    "events_per_10_words_h1": 0.0607,
+    "events_per_10_words_hs": 0.0617,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P19",
+    "work": "The Last Man, by Mary Shelley",
+    "year": 1826,
+    "share_in_runs": 0.9973,
+    "body_words": 175673,
+    "events_per_10_words_h1": 0.0083,
+    "events_per_10_words_hs": 0.0086,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "P20",
+    "work": "Headlong Hall, by Thomas Love Peacock",
+    "year": 1816,
+    "share_in_runs": 0.9803,
+    "body_words": 27168,
+    "events_per_10_words_h1": 0.0493,
+    "events_per_10_words_hs": 0.0427,
+    "accepted": true,
+    "class": "primary"
+   },
+   {
+    "pid": "H01",
+    "work": "Narrative of a Journey to the Shores of the Polar Sea, 1819-22, by John Franklin",
+    "year": 1824,
+    "share_in_runs": 0.982,
+    "body_words": 173247,
+    "events_per_10_words_h1": 0.0293,
+    "events_per_10_words_hs": 0.0381,
+    "accepted": true,
+    "class": "own_row"
+   }
+  ],
+  "accepted": [
+   "P01",
+   "P02",
+   "P03",
+   "P04",
+   "P05",
+   "P06",
+   "P07",
+   "P08",
+   "P09",
+   "P10",
+   "P11",
+   "P12",
+   "P13",
+   "P14",
+   "P15",
+   "P16",
+   "P17",
+   "P18",
+   "P19",
+   "P20",
+   "H01"
+  ],
+  "classes": {
+   "primary": [
+    "P01",
+    "P02",
+    "P04",
+    "P07",
+    "P08",
+    "P10",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P18",
+    "P19",
+    "P20"
+   ],
+   "suspect": [
+    "P03",
+    "P05",
+    "P06",
+    "P11",
+    "P17"
+   ],
+   "own": [
+    "P09",
+    "H01"
+   ]
+  },
+  "bootstrap": {
+   "draws": 10000,
+   "seed": 2026120870,
+   "seed_difference": 2026120871
+  },
+  "power": {
+   "new_primary": {
+    "arm_A": {
+     "B3": {
+      "pairs": 14,
+      "too_thin": false,
+      "cells": {
+       "same/prose/0": {
+        "k": 56,
+        "n": 56,
+        "p": 1.0,
+        "wilson95": [
+         0.9358,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9358,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 41,
+        "n": 56,
+        "p": 0.7321,
+        "wilson95": [
+         0.6041,
+         0.8304
+        ],
+        "clustered95": [
+         0.6429,
+         0.8214
+        ],
+        "conservative95": [
+         0.6041,
+         0.8304
+        ],
+        "deff": 0.62,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 56,
+        "n": 56,
+        "p": 1.0,
+        "wilson95": [
+         0.9358,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9358,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 28,
+        "n": 56,
+        "p": 0.5,
+        "wilson95": [
+         0.3733,
+         0.6267
+        ],
+        "clustered95": [
+         0.375,
+         0.625
+        ],
+        "conservative95": [
+         0.3733,
+         0.6267
+        ],
+        "deff": 0.99,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/0": {
+        "k": 40,
+        "n": 56,
+        "p": 0.7143,
+        "wilson95": [
+         0.5852,
+         0.8158
+        ],
+        "clustered95": [
+         0.6071,
+         0.8214
+        ],
+        "conservative95": [
+         0.5852,
+         0.8214
+        ],
+        "deff": 0.86,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 25,
+        "n": 56,
+        "p": 0.4464,
+        "wilson95": [
+         0.3239,
+         0.5759
+        ],
+        "clustered95": [
+         0.375,
+         0.5179
+        ],
+        "conservative95": [
+         0.3239,
+         0.5759
+        ],
+        "deff": 0.32,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/names/0": {
+        "k": 36,
+        "n": 56,
+        "p": 0.6429,
+        "wilson95": [
+         0.5119,
+         0.7554
+        ],
+        "clustered95": [
+         0.5,
+         0.7857
+        ],
+        "conservative95": [
+         0.5,
+         0.7857
+        ],
+        "deff": 1.36,
+        "band_point": "evidence against",
+        "band_interval": "evidence against",
+        "band_determined": true
+       },
+       "period/names/doi": {
+        "k": 13,
+        "n": 56,
+        "p": 0.2321,
+        "wilson95": [
+         0.141,
+         0.3577
+        ],
+        "clustered95": [
+         0.1429,
+         0.3214
+        ],
+        "conservative95": [
+         0.141,
+         0.3577
+        ],
+        "deff": 0.71,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       4,
+       10,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.212,
+       0.25
+      ],
+      "pair_rates": [
+       0.5,
+       0.25,
+       0.25,
+       0.0,
+       0.25,
+       0.5,
+       0.0,
+       0.25,
+       0.25,
+       0.0,
+       0.25,
+       0.0,
+       0.25,
+       0.5
+      ]
+     },
+     "B1_part2": {
+      "pairs": 14,
+      "too_thin": false,
+      "cells": {
+       "same/prose/0": {
+        "k": 56,
+        "n": 56,
+        "p": 1.0,
+        "wilson95": [
+         0.9358,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9358,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 19,
+        "n": 56,
+        "p": 0.3393,
+        "wilson95": [
+         0.2292,
+         0.47
+        ],
+        "clustered95": [
+         0.2321,
+         0.4643
+        ],
+        "conservative95": [
+         0.2292,
+         0.47
+        ],
+        "deff": 1.06,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "same/names/0": {
+        "k": 56,
+        "n": 56,
+        "p": 1.0,
+        "wilson95": [
+         0.9358,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9358,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 7,
+        "n": 56,
+        "p": 0.125,
+        "wilson95": [
+         0.0619,
+         0.2363
+        ],
+        "clustered95": [
+         0.0536,
+         0.2143
+        ],
+        "conservative95": [
+         0.0536,
+         0.2363
+        ],
+        "deff": 0.89,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/0": {
+        "k": 25,
+        "n": 56,
+        "p": 0.4464,
+        "wilson95": [
+         0.3239,
+         0.5759
+        ],
+        "clustered95": [
+         0.2679,
+         0.6429
+        ],
+        "conservative95": [
+         0.2679,
+         0.6429
+        ],
+        "deff": 2.07,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 13,
+        "n": 56,
+        "p": 0.2321,
+        "wilson95": [
+         0.141,
+         0.3577
+        ],
+        "clustered95": [
+         0.1071,
+         0.375
+        ],
+        "conservative95": [
+         0.1071,
+         0.375
+        ],
+        "deff": 1.49,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/0": {
+        "k": 15,
+        "n": 56,
+        "p": 0.2679,
+        "wilson95": [
+         0.1696,
+         0.3959
+        ],
+        "clustered95": [
+         0.0893,
+         0.4643
+        ],
+        "conservative95": [
+         0.0893,
+         0.4643
+        ],
+        "deff": 2.5,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/doi": {
+        "k": 4,
+        "n": 56,
+        "p": 0.0714,
+        "wilson95": [
+         0.0281,
+         0.1698
+        ],
+        "clustered95": [
+         0.0,
+         0.1607
+        ],
+        "conservative95": [
+         0.0,
+         0.1698
+        ],
+        "deff": 1.29,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       11,
+       3,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.038,
+       0.077
+      ],
+      "pair_rates": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.5,
+       0.25,
+       0.25,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "arm_B": {
+     "B3": {
+      "pairs": 14,
+      "too_thin": false,
+      "cells": {
+       "same/prose/0": {
+        "k": 168,
+        "n": 168,
+        "p": 1.0,
+        "wilson95": [
+         0.9776,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9776,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 127,
+        "n": 168,
+        "p": 0.756,
+        "wilson95": [
+         0.6858,
+         0.8147
+        ],
+        "clustered95": [
+         0.6845,
+         0.8274
+        ],
+        "conservative95": [
+         0.6845,
+         0.8274
+        ],
+        "deff": 1.14,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 168,
+        "n": 168,
+        "p": 1.0,
+        "wilson95": [
+         0.9776,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9776,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 95,
+        "n": 168,
+        "p": 0.5655,
+        "wilson95": [
+         0.4899,
+         0.6381
+        ],
+        "clustered95": [
+         0.494,
+         0.631
+        ],
+        "conservative95": [
+         0.4899,
+         0.6381
+        ],
+        "deff": 0.83,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/0": {
+        "k": 131,
+        "n": 168,
+        "p": 0.7798,
+        "wilson95": [
+         0.7112,
+         0.8358
+        ],
+        "clustered95": [
+         0.6845,
+         0.8631
+        ],
+        "conservative95": [
+         0.6845,
+         0.8631
+        ],
+        "deff": 2.08,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 89,
+        "n": 168,
+        "p": 0.5298,
+        "wilson95": [
+         0.4545,
+         0.6037
+        ],
+        "clustered95": [
+         0.4405,
+         0.6071
+        ],
+        "conservative95": [
+         0.4405,
+         0.6071
+        ],
+        "deff": 1.23,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/names/0": {
+        "k": 113,
+        "n": 168,
+        "p": 0.6726,
+        "wilson95": [
+         0.5985,
+         0.739
+        ],
+        "clustered95": [
+         0.5655,
+         0.7679
+        ],
+        "conservative95": [
+         0.5655,
+         0.7679
+        ],
+        "deff": 2.01,
+        "band_point": "evidence against",
+        "band_interval": "evidence against",
+        "band_determined": true
+       },
+       "period/names/doi": {
+        "k": 54,
+        "n": 168,
+        "p": 0.3214,
+        "wilson95": [
+         0.2555,
+         0.3954
+        ],
+        "clustered95": [
+         0.232,
+         0.4048
+        ],
+        "conservative95": [
+         0.232,
+         0.4048
+        ],
+        "deff": 1.58,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       1,
+       13,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.301,
+       0.346
+      ],
+      "pair_rates": [
+       0.417,
+       0.083,
+       0.25,
+       0.083,
+       0.417,
+       0.5,
+       0.25,
+       0.333,
+       0.5,
+       0.0,
+       0.417,
+       0.25,
+       0.417,
+       0.583
+      ]
+     },
+     "B1_part2": {
+      "pairs": 14,
+      "too_thin": false,
+      "cells": {
+       "same/prose/0": {
+        "k": 168,
+        "n": 168,
+        "p": 1.0,
+        "wilson95": [
+         0.9776,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9776,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 64,
+        "n": 168,
+        "p": 0.381,
+        "wilson95": [
+         0.311,
+         0.4563
+        ],
+        "clustered95": [
+         0.3155,
+         0.4583
+        ],
+        "conservative95": [
+         0.311,
+         0.4583
+        ],
+        "deff": 1.01,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "same/names/0": {
+        "k": 168,
+        "n": 168,
+        "p": 1.0,
+        "wilson95": [
+         0.9776,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9776,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 21,
+        "n": 168,
+        "p": 0.125,
+        "wilson95": [
+         0.0832,
+         0.1835
+        ],
+        "clustered95": [
+         0.0774,
+         0.1786
+        ],
+        "conservative95": [
+         0.0774,
+         0.1835
+        ],
+        "deff": 0.98,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/0": {
+        "k": 78,
+        "n": 168,
+        "p": 0.4643,
+        "wilson95": [
+         0.3905,
+         0.5397
+        ],
+        "clustered95": [
+         0.3333,
+         0.5952
+        ],
+        "conservative95": [
+         0.3333,
+         0.5952
+        ],
+        "deff": 3.06,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 34,
+        "n": 168,
+        "p": 0.2024,
+        "wilson95": [
+         0.1486,
+         0.2695
+        ],
+        "clustered95": [
+         0.1131,
+         0.3036
+        ],
+        "conservative95": [
+         0.1131,
+         0.3036
+        ],
+        "deff": 2.35,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/0": {
+        "k": 50,
+        "n": 168,
+        "p": 0.2976,
+        "wilson95": [
+         0.2336,
+         0.3707
+        ],
+        "clustered95": [
+         0.1548,
+         0.4524
+        ],
+        "conservative95": [
+         0.1548,
+         0.4524
+        ],
+        "deff": 4.65,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/doi": {
+        "k": 6,
+        "n": 168,
+        "p": 0.0357,
+        "wilson95": [
+         0.0165,
+         0.0757
+        ],
+        "clustered95": [
+         0.006,
+         0.0714
+        ],
+        "conservative95": [
+         0.006,
+         0.0757
+        ],
+        "deff": 1.28,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       10,
+       4,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.026,
+       0.038
+      ],
+      "pair_rates": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.167,
+       0.167,
+       0.083,
+       0.083,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "suspects": {
+    "arm_A": {
+     "B3": {
+      "pairs": 5,
+      "too_thin": true,
+      "cells": {
+       "same/prose/0": {
+        "k": 20,
+        "n": 20,
+        "p": 1.0,
+        "wilson95": [
+         0.8389,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.8389,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 14,
+        "n": 20,
+        "p": 0.7,
+        "wilson95": [
+         0.481,
+         0.8545
+        ],
+        "clustered95": [
+         0.45,
+         0.9
+        ],
+        "conservative95": [
+         0.45,
+         0.9
+        ],
+        "deff": 1.14,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 20,
+        "n": 20,
+        "p": 1.0,
+        "wilson95": [
+         0.8389,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.8389,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 12,
+        "n": 20,
+        "p": 0.6,
+        "wilson95": [
+         0.3866,
+         0.7812
+        ],
+        "clustered95": [
+         0.4,
+         0.75
+        ],
+        "conservative95": [
+         0.3866,
+         0.7812
+        ],
+        "deff": 0.67,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/0": {
+        "k": 19,
+        "n": 20,
+        "p": 0.95,
+        "wilson95": [
+         0.7639,
+         0.9911
+        ],
+        "clustered95": [
+         0.85,
+         1.0
+        ],
+        "conservative95": [
+         0.7639,
+         1.0
+        ],
+        "deff": 0.86,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 13,
+        "n": 20,
+        "p": 0.65,
+        "wilson95": [
+         0.4329,
+         0.8188
+        ],
+        "clustered95": [
+         0.55,
+         0.75
+        ],
+        "conservative95": [
+         0.4329,
+         0.8188
+        ],
+        "deff": 0.26,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against / closed",
+        "band_determined": false
+       },
+       "period/names/0": {
+        "k": 18,
+        "n": 20,
+        "p": 0.9,
+        "wilson95": [
+         0.699,
+         0.9721
+        ],
+        "clustered95": [
+         0.8,
+         1.0
+        ],
+        "conservative95": [
+         0.699,
+         1.0
+        ],
+        "deff": 0.67,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/names/doi": {
+        "k": 11,
+        "n": 20,
+        "p": 0.55,
+        "wilson95": [
+         0.3421,
+         0.7418
+        ],
+        "clustered95": [
+         0.4,
+         0.7
+        ],
+        "conservative95": [
+         0.3421,
+         0.7418
+        ],
+        "deff": 0.57,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       }
+      },
+      "pair_profile_zero_some_all": [
+       0,
+       5,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.5,
+       0.625
+      ],
+      "pair_rates": [
+       0.25,
+       0.5,
+       0.75,
+       0.5,
+       0.75
+      ]
+     },
+     "B1_part2": {
+      "pairs": 5,
+      "too_thin": true,
+      "cells": {
+       "same/prose/0": {
+        "k": 20,
+        "n": 20,
+        "p": 1.0,
+        "wilson95": [
+         0.8389,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.8389,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 8,
+        "n": 20,
+        "p": 0.4,
+        "wilson95": [
+         0.2188,
+         0.6134
+        ],
+        "clustered95": [
+         0.15,
+         0.75
+        ],
+        "conservative95": [
+         0.15,
+         0.75
+        ],
+        "deff": 2.0,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 20,
+        "n": 20,
+        "p": 1.0,
+        "wilson95": [
+         0.8389,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.8389,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 2,
+        "n": 20,
+        "p": 0.1,
+        "wilson95": [
+         0.0279,
+         0.301
+        ],
+        "clustered95": [
+         0.0,
+         0.2
+        ],
+        "conservative95": [
+         0.0,
+         0.301
+        ],
+        "deff": 0.67,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/0": {
+        "k": 15,
+        "n": 20,
+        "p": 0.75,
+        "wilson95": [
+         0.5313,
+         0.8881
+        ],
+        "clustered95": [
+         0.6,
+         0.9
+        ],
+        "conservative95": [
+         0.5313,
+         0.9
+        ],
+        "deff": 0.53,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 7,
+        "n": 20,
+        "p": 0.35,
+        "wilson95": [
+         0.1812,
+         0.5671
+        ],
+        "clustered95": [
+         0.25,
+         0.55
+        ],
+        "conservative95": [
+         0.1812,
+         0.5671
+        ],
+        "deff": 0.72,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/names/0": {
+        "k": 9,
+        "n": 20,
+        "p": 0.45,
+        "wilson95": [
+         0.2582,
+         0.6579
+        ],
+        "clustered95": [
+         0.15,
+         0.8
+        ],
+        "conservative95": [
+         0.15,
+         0.8
+        ],
+        "deff": 2.2,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against / closed",
+        "band_determined": false
+       },
+       "period/names/doi": {
+        "k": 2,
+        "n": 20,
+        "p": 0.1,
+        "wilson95": [
+         0.0279,
+         0.301
+        ],
+        "clustered95": [
+         0.0,
+         0.2
+        ],
+        "conservative95": [
+         0.0,
+         0.301
+        ],
+        "deff": 0.69,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       3,
+       2,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.062,
+       0.125
+      ],
+      "pair_rates": [
+       0.0,
+       0.25,
+       0.0,
+       0.25,
+       0.0
+      ]
+     }
+    },
+    "arm_B": {
+     "B3": {
+      "pairs": 5,
+      "too_thin": true,
+      "cells": {
+       "same/prose/0": {
+        "k": 60,
+        "n": 60,
+        "p": 1.0,
+        "wilson95": [
+         0.9398,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9398,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 46,
+        "n": 60,
+        "p": 0.7667,
+        "wilson95": [
+         0.6456,
+         0.8556
+        ],
+        "clustered95": [
+         0.6333,
+         0.8667
+        ],
+        "conservative95": [
+         0.6333,
+         0.8667
+        ],
+        "deff": 1.36,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 60,
+        "n": 60,
+        "p": 1.0,
+        "wilson95": [
+         0.9398,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9398,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 32,
+        "n": 60,
+        "p": 0.5333,
+        "wilson95": [
+         0.4089,
+         0.6537
+        ],
+        "clustered95": [
+         0.4667,
+         0.5833
+        ],
+        "conservative95": [
+         0.4089,
+         0.6537
+        ],
+        "deff": 0.22,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/0": {
+        "k": 57,
+        "n": 60,
+        "p": 0.95,
+        "wilson95": [
+         0.863,
+         0.9829
+        ],
+        "clustered95": [
+         0.9167,
+         0.9833
+        ],
+        "conservative95": [
+         0.863,
+         0.9833
+        ],
+        "deff": 0.42,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "period/prose/doi": {
+        "k": 38,
+        "n": 60,
+        "p": 0.6333,
+        "wilson95": [
+         0.5068,
+         0.7438
+        ],
+        "clustered95": [
+         0.5833,
+         0.7
+        ],
+        "conservative95": [
+         0.5068,
+         0.7438
+        ],
+        "deff": 0.24,
+        "band_point": "evidence against",
+        "band_interval": "evidence against",
+        "band_determined": true
+       },
+       "period/names/0": {
+        "k": 53,
+        "n": 60,
+        "p": 0.8833,
+        "wilson95": [
+         0.7782,
+         0.9423
+        ],
+        "clustered95": [
+         0.8333,
+         0.95
+        ],
+        "conservative95": [
+         0.7782,
+         0.95
+        ],
+        "deff": 0.51,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/names/doi": {
+        "k": 30,
+        "n": 60,
+        "p": 0.5,
+        "wilson95": [
+         0.3774,
+         0.6226
+        ],
+        "clustered95": [
+         0.4,
+         0.6333
+        ],
+        "conservative95": [
+         0.3774,
+         0.6333
+        ],
+        "deff": 0.94,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       }
+      },
+      "pair_profile_zero_some_all": [
+       0,
+       5,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.438,
+       0.542
+      ],
+      "pair_rates": [
+       0.333,
+       0.417,
+       0.5,
+       0.75,
+       0.5
+      ]
+     },
+     "B1_part2": {
+      "pairs": 5,
+      "too_thin": true,
+      "cells": {
+       "same/prose/0": {
+        "k": 60,
+        "n": 60,
+        "p": 1.0,
+        "wilson95": [
+         0.9398,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9398,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 20,
+        "n": 60,
+        "p": 0.3333,
+        "wilson95": [
+         0.2273,
+         0.4594
+        ],
+        "clustered95": [
+         0.2167,
+         0.45
+        ],
+        "conservative95": [
+         0.2167,
+         0.4594
+        ],
+        "deff": 1.08,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "same/names/0": {
+        "k": 60,
+        "n": 60,
+        "p": 1.0,
+        "wilson95": [
+         0.9398,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9398,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 8,
+        "n": 60,
+        "p": 0.1333,
+        "wilson95": [
+         0.0691,
+         0.2417
+        ],
+        "clustered95": [
+         0.1,
+         0.1667
+        ],
+        "conservative95": [
+         0.0691,
+         0.2417
+        ],
+        "deff": 0.18,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/0": {
+        "k": 44,
+        "n": 60,
+        "p": 0.7333,
+        "wilson95": [
+         0.6099,
+         0.8287
+        ],
+        "clustered95": [
+         0.6667,
+         0.8333
+        ],
+        "conservative95": [
+         0.6099,
+         0.8333
+        ],
+        "deff": 0.57,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 16,
+        "n": 60,
+        "p": 0.2667,
+        "wilson95": [
+         0.1713,
+         0.3901
+        ],
+        "clustered95": [
+         0.1833,
+         0.35
+        ],
+        "conservative95": [
+         0.1713,
+         0.3901
+        ],
+        "deff": 0.58,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/0": {
+        "k": 29,
+        "n": 60,
+        "p": 0.4833,
+        "wilson95": [
+         0.3618,
+         0.6069
+        ],
+        "clustered95": [
+         0.2333,
+         0.75
+        ],
+        "conservative95": [
+         0.2333,
+         0.75
+        ],
+        "deff": 4.22,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/names/doi": {
+        "k": 2,
+        "n": 60,
+        "p": 0.0333,
+        "wilson95": [
+         0.0092,
+         0.1136
+        ],
+        "clustered95": [
+         0.0,
+         0.0667
+        ],
+        "conservative95": [
+         0.0,
+         0.1136
+        ],
+        "deff": 0.64,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       3,
+       2,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.021,
+       0.042
+      ],
+      "pair_rates": [
+       0.0,
+       0.083,
+       0.0,
+       0.083,
+       0.0
+      ]
+     }
+    }
+   },
+   "primary_plus_suspects": {
+    "arm_A": {
+     "B3": {
+      "pairs": 19,
+      "too_thin": false,
+      "cells": {
+       "same/prose/0": {
+        "k": 76,
+        "n": 76,
+        "p": 1.0,
+        "wilson95": [
+         0.9519,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9519,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 55,
+        "n": 76,
+        "p": 0.7237,
+        "wilson95": [
+         0.6142,
+         0.8116
+        ],
+        "clustered95": [
+         0.6316,
+         0.8158
+        ],
+        "conservative95": [
+         0.6142,
+         0.8158
+        ],
+        "deff": 0.78,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 76,
+        "n": 76,
+        "p": 1.0,
+        "wilson95": [
+         0.9519,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9519,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 40,
+        "n": 76,
+        "p": 0.5263,
+        "wilson95": [
+         0.4155,
+         0.6346
+        ],
+        "clustered95": [
+         0.4079,
+         0.6316
+        ],
+        "conservative95": [
+         0.4079,
+         0.6346
+        ],
+        "deff": 0.95,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/0": {
+        "k": 59,
+        "n": 76,
+        "p": 0.7763,
+        "wilson95": [
+         0.6707,
+         0.8554
+        ],
+        "clustered95": [
+         0.6711,
+         0.8684
+        ],
+        "conservative95": [
+         0.6707,
+         0.8684
+        ],
+        "deff": 1.06,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 38,
+        "n": 76,
+        "p": 0.5,
+        "wilson95": [
+         0.3903,
+         0.6097
+        ],
+        "clustered95": [
+         0.4211,
+         0.5789
+        ],
+        "conservative95": [
+         0.3903,
+         0.6097
+        ],
+        "deff": 0.42,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/names/0": {
+        "k": 54,
+        "n": 76,
+        "p": 0.7105,
+        "wilson95": [
+         0.6004,
+         0.8004
+        ],
+        "clustered95": [
+         0.5789,
+         0.8289
+        ],
+        "conservative95": [
+         0.5789,
+         0.8289
+        ],
+        "deff": 1.44,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/names/doi": {
+        "k": 24,
+        "n": 76,
+        "p": 0.3158,
+        "wilson95": [
+         0.2223,
+         0.427
+        ],
+        "clustered95": [
+         0.2105,
+         0.4211
+        ],
+        "conservative95": [
+         0.2105,
+         0.427
+        ],
+        "deff": 0.93,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       4,
+       15,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.292,
+       0.333
+      ],
+      "pair_rates": [
+       0.5,
+       0.25,
+       0.25,
+       0.0,
+       0.25,
+       0.5,
+       0.0,
+       0.25,
+       0.25,
+       0.0,
+       0.25,
+       0.0,
+       0.25,
+       0.5,
+       0.25,
+       0.5,
+       0.75,
+       0.5,
+       0.75
+      ]
+     },
+     "B1_part2": {
+      "pairs": 19,
+      "too_thin": false,
+      "cells": {
+       "same/prose/0": {
+        "k": 76,
+        "n": 76,
+        "p": 1.0,
+        "wilson95": [
+         0.9519,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9519,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 27,
+        "n": 76,
+        "p": 0.3553,
+        "wilson95": [
+         0.257,
+         0.4674
+        ],
+        "clustered95": [
+         0.2368,
+         0.4868
+        ],
+        "conservative95": [
+         0.2368,
+         0.4868
+        ],
+        "deff": 1.31,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "same/names/0": {
+        "k": 76,
+        "n": 76,
+        "p": 1.0,
+        "wilson95": [
+         0.9519,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9519,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 9,
+        "n": 76,
+        "p": 0.1184,
+        "wilson95": [
+         0.0636,
+         0.21
+        ],
+        "clustered95": [
+         0.0526,
+         0.1842
+        ],
+        "conservative95": [
+         0.0526,
+         0.21
+        ],
+        "deff": 0.87,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/0": {
+        "k": 40,
+        "n": 76,
+        "p": 0.5263,
+        "wilson95": [
+         0.4155,
+         0.6346
+        ],
+        "clustered95": [
+         0.3684,
+         0.6842
+        ],
+        "conservative95": [
+         0.3684,
+         0.6842
+        ],
+        "deff": 1.9,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 20,
+        "n": 76,
+        "p": 0.2632,
+        "wilson95": [
+         0.1773,
+         0.3718
+        ],
+        "clustered95": [
+         0.1579,
+         0.3816
+        ],
+        "conservative95": [
+         0.1579,
+         0.3816
+        ],
+        "deff": 1.3,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/0": {
+        "k": 24,
+        "n": 76,
+        "p": 0.3158,
+        "wilson95": [
+         0.2223,
+         0.427
+        ],
+        "clustered95": [
+         0.1579,
+         0.4868
+        ],
+        "conservative95": [
+         0.1579,
+         0.4868
+        ],
+        "deff": 2.42,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/doi": {
+        "k": 6,
+        "n": 76,
+        "p": 0.0789,
+        "wilson95": [
+         0.0367,
+         0.1617
+        ],
+        "clustered95": [
+         0.0263,
+         0.1447
+        ],
+        "conservative95": [
+         0.0263,
+         0.1617
+        ],
+        "deff": 1.11,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       14,
+       5,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.056,
+       0.083
+      ],
+      "pair_rates": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.5,
+       0.25,
+       0.25,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.25,
+       0.0,
+       0.25,
+       0.0
+      ]
+     }
+    },
+    "arm_B": {
+     "B3": {
+      "pairs": 19,
+      "too_thin": false,
+      "cells": {
+       "same/prose/0": {
+        "k": 228,
+        "n": 228,
+        "p": 1.0,
+        "wilson95": [
+         0.9834,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9834,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 173,
+        "n": 228,
+        "p": 0.7588,
+        "wilson95": [
+         0.6992,
+         0.8097
+        ],
+        "clustered95": [
+         0.6974,
+         0.8202
+        ],
+        "conservative95": [
+         0.6974,
+         0.8202
+        ],
+        "deff": 1.2,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 228,
+        "n": 228,
+        "p": 1.0,
+        "wilson95": [
+         0.9834,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9834,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 127,
+        "n": 228,
+        "p": 0.557,
+        "wilson95": [
+         0.4921,
+         0.62
+        ],
+        "clustered95": [
+         0.5,
+         0.6096
+        ],
+        "conservative95": [
+         0.4921,
+         0.62
+        ],
+        "deff": 0.69,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/0": {
+        "k": 188,
+        "n": 228,
+        "p": 0.8246,
+        "wilson95": [
+         0.7699,
+         0.8684
+        ],
+        "clustered95": [
+         0.7412,
+         0.8947
+        ],
+        "conservative95": [
+         0.7412,
+         0.8947
+        ],
+        "deff": 2.34,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 127,
+        "n": 228,
+        "p": 0.557,
+        "wilson95": [
+         0.4921,
+         0.62
+        ],
+        "clustered95": [
+         0.4868,
+         0.6184
+        ],
+        "conservative95": [
+         0.4868,
+         0.62
+        ],
+        "deff": 1.08,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/names/0": {
+        "k": 166,
+        "n": 228,
+        "p": 0.7281,
+        "wilson95": [
+         0.6669,
+         0.7817
+        ],
+        "clustered95": [
+         0.636,
+         0.807
+        ],
+        "conservative95": [
+         0.636,
+         0.807
+        ],
+        "deff": 2.24,
+        "band_point": "evidence against",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/names/doi": {
+        "k": 84,
+        "n": 228,
+        "p": 0.3684,
+        "wilson95": [
+         0.3085,
+         0.4327
+        ],
+        "clustered95": [
+         0.2851,
+         0.4474
+        ],
+        "conservative95": [
+         0.2851,
+         0.4474
+        ],
+        "deff": 1.66,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       1,
+       18,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.347,
+       0.389
+      ],
+      "pair_rates": [
+       0.417,
+       0.083,
+       0.25,
+       0.083,
+       0.417,
+       0.5,
+       0.25,
+       0.333,
+       0.5,
+       0.0,
+       0.417,
+       0.25,
+       0.417,
+       0.583,
+       0.333,
+       0.417,
+       0.5,
+       0.75,
+       0.5
+      ]
+     },
+     "B1_part2": {
+      "pairs": 19,
+      "too_thin": false,
+      "cells": {
+       "same/prose/0": {
+        "k": 228,
+        "n": 228,
+        "p": 1.0,
+        "wilson95": [
+         0.9834,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9834,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/prose/doi": {
+        "k": 84,
+        "n": 228,
+        "p": 0.3684,
+        "wilson95": [
+         0.3085,
+         0.4327
+        ],
+        "clustered95": [
+         0.307,
+         0.4342
+        ],
+        "conservative95": [
+         0.307,
+         0.4342
+        ],
+        "deff": 1.02,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "same/names/0": {
+        "k": 228,
+        "n": 228,
+        "p": 1.0,
+        "wilson95": [
+         0.9834,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.9834,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "closed",
+        "band_determined": true
+       },
+       "same/names/doi": {
+        "k": 29,
+        "n": 228,
+        "p": 0.1272,
+        "wilson95": [
+         0.09,
+         0.1767
+        ],
+        "clustered95": [
+         0.0921,
+         0.1667
+        ],
+        "conservative95": [
+         0.09,
+         0.1767
+        ],
+        "deff": 0.73,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/0": {
+        "k": 122,
+        "n": 228,
+        "p": 0.5351,
+        "wilson95": [
+         0.4703,
+         0.5987
+        ],
+        "clustered95": [
+         0.4211,
+         0.6447
+        ],
+        "conservative95": [
+         0.4211,
+         0.6447
+        ],
+        "deff": 3.02,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 50,
+        "n": 228,
+        "p": 0.2193,
+        "wilson95": [
+         0.1705,
+         0.2774
+        ],
+        "clustered95": [
+         0.1491,
+         0.2939
+        ],
+        "conservative95": [
+         0.1491,
+         0.2939
+        ],
+        "deff": 1.87,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/0": {
+        "k": 79,
+        "n": 228,
+        "p": 0.3465,
+        "wilson95": [
+         0.2877,
+         0.4103
+        ],
+        "clustered95": [
+         0.2193,
+         0.4868
+        ],
+        "conservative95": [
+         0.2193,
+         0.4868
+        ],
+        "deff": 4.74,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/doi": {
+        "k": 8,
+        "n": 228,
+        "p": 0.0351,
+        "wilson95": [
+         0.0179,
+         0.0677
+        ],
+        "clustered95": [
+         0.0132,
+         0.0614
+        ],
+        "conservative95": [
+         0.0132,
+         0.0677
+        ],
+        "deff": 1.12,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       13,
+       6,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       0.028,
+       0.037
+      ],
+      "pair_rates": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.167,
+       0.167,
+       0.083,
+       0.083,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.083,
+       0.0,
+       0.083,
+       0.0
+      ]
+     }
+    }
+   },
+   "own_rows": {
+    "P09": {
+     "B3": {
+      "pairs": 1,
+      "too_thin": true,
+      "cells": {
+       "same/prose/0": {
+        "k": 12,
+        "n": 12,
+        "p": 1.0,
+        "wilson95": [
+         0.7575,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.7575,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/prose/doi": {
+        "k": 10,
+        "n": 12,
+        "p": 0.8333,
+        "wilson95": [
+         0.552,
+         0.953
+        ],
+        "clustered95": [
+         0.8333,
+         0.8333
+        ],
+        "conservative95": [
+         0.552,
+         0.953
+        ],
+        "deff": 0.0,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 12,
+        "n": 12,
+        "p": 1.0,
+        "wilson95": [
+         0.7575,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.7575,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/doi": {
+        "k": 6,
+        "n": 12,
+        "p": 0.5,
+        "wilson95": [
+         0.2538,
+         0.7462
+        ],
+        "clustered95": [
+         0.5,
+         0.5
+        ],
+        "conservative95": [
+         0.2538,
+         0.7462
+        ],
+        "deff": 0.0,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/0": {
+        "k": 2,
+        "n": 12,
+        "p": 0.1667,
+        "wilson95": [
+         0.047,
+         0.448
+        ],
+        "clustered95": [
+         0.1667,
+         0.1667
+        ],
+        "conservative95": [
+         0.047,
+         0.448
+        ],
+        "deff": 0.0,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/doi": {
+        "k": 2,
+        "n": 12,
+        "p": 0.1667,
+        "wilson95": [
+         0.047,
+         0.448
+        ],
+        "clustered95": [
+         0.1667,
+         0.1667
+        ],
+        "conservative95": [
+         0.047,
+         0.448
+        ],
+        "deff": 0.0,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/0": {
+        "k": 0,
+        "n": 12,
+        "p": 0.0,
+        "wilson95": [
+         0.0,
+         0.2425
+        ],
+        "clustered95": [
+         0.0,
+         0.0
+        ],
+        "conservative95": [
+         0.0,
+         0.2425
+        ],
+        "deff": null,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/doi": {
+        "k": 1,
+        "n": 12,
+        "p": 0.0833,
+        "wilson95": [
+         0.0149,
+         0.3539
+        ],
+        "clustered95": [
+         0.0833,
+         0.0833
+        ],
+        "conservative95": [
+         0.0149,
+         0.3539
+        ],
+        "deff": 0.0,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       0,
+       1,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       null,
+       null
+      ],
+      "pair_rates": [
+       0.083
+      ]
+     },
+     "B1_part2": {
+      "pairs": 1,
+      "too_thin": true,
+      "cells": {
+       "same/prose/0": {
+        "k": 12,
+        "n": 12,
+        "p": 1.0,
+        "wilson95": [
+         0.7575,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.7575,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/prose/doi": {
+        "k": 2,
+        "n": 12,
+        "p": 0.1667,
+        "wilson95": [
+         0.047,
+         0.448
+        ],
+        "clustered95": [
+         0.1667,
+         0.1667
+        ],
+        "conservative95": [
+         0.047,
+         0.448
+        ],
+        "deff": 0.0,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "same/names/0": {
+        "k": 12,
+        "n": 12,
+        "p": 1.0,
+        "wilson95": [
+         0.7575,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.7575,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/doi": {
+        "k": 0,
+        "n": 12,
+        "p": 0.0,
+        "wilson95": [
+         0.0,
+         0.2425
+        ],
+        "clustered95": [
+         0.0,
+         0.0
+        ],
+        "conservative95": [
+         0.0,
+         0.2425
+        ],
+        "deff": null,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/0": {
+        "k": 0,
+        "n": 12,
+        "p": 0.0,
+        "wilson95": [
+         0.0,
+         0.2425
+        ],
+        "clustered95": [
+         0.0,
+         0.0
+        ],
+        "conservative95": [
+         0.0,
+         0.2425
+        ],
+        "deff": null,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/doi": {
+        "k": 0,
+        "n": 12,
+        "p": 0.0,
+        "wilson95": [
+         0.0,
+         0.2425
+        ],
+        "clustered95": [
+         0.0,
+         0.0
+        ],
+        "conservative95": [
+         0.0,
+         0.2425
+        ],
+        "deff": null,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/0": {
+        "k": 0,
+        "n": 12,
+        "p": 0.0,
+        "wilson95": [
+         0.0,
+         0.2425
+        ],
+        "clustered95": [
+         0.0,
+         0.0
+        ],
+        "conservative95": [
+         0.0,
+         0.2425
+        ],
+        "deff": null,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/names/doi": {
+        "k": 0,
+        "n": 12,
+        "p": 0.0,
+        "wilson95": [
+         0.0,
+         0.2425
+        ],
+        "clustered95": [
+         0.0,
+         0.0
+        ],
+        "conservative95": [
+         0.0,
+         0.2425
+        ],
+        "deff": null,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       1,
+       0,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       null,
+       null
+      ],
+      "pair_rates": [
+       0.0
+      ]
+     }
+    },
+    "H01": {
+     "B3": {
+      "pairs": 1,
+      "too_thin": true,
+      "cells": {
+       "same/prose/0": {
+        "k": 12,
+        "n": 12,
+        "p": 1.0,
+        "wilson95": [
+         0.7575,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.7575,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/prose/doi": {
+        "k": 8,
+        "n": 12,
+        "p": 0.6667,
+        "wilson95": [
+         0.3906,
+         0.8619
+        ],
+        "clustered95": [
+         0.6667,
+         0.6667
+        ],
+        "conservative95": [
+         0.3906,
+         0.8619
+        ],
+        "deff": 0.0,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 12,
+        "n": 12,
+        "p": 1.0,
+        "wilson95": [
+         0.7575,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.7575,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/doi": {
+        "k": 8,
+        "n": 12,
+        "p": 0.6667,
+        "wilson95": [
+         0.3906,
+         0.8619
+        ],
+        "clustered95": [
+         0.6667,
+         0.6667
+        ],
+        "conservative95": [
+         0.3906,
+         0.8619
+        ],
+        "deff": 0.0,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against / closed",
+        "band_determined": false
+       },
+       "period/prose/0": {
+        "k": 11,
+        "n": 12,
+        "p": 0.9167,
+        "wilson95": [
+         0.6461,
+         0.9851
+        ],
+        "clustered95": [
+         0.9167,
+         0.9167
+        ],
+        "conservative95": [
+         0.6461,
+         0.9851
+        ],
+        "deff": 0.0,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 9,
+        "n": 12,
+        "p": 0.75,
+        "wilson95": [
+         0.4677,
+         0.9111
+        ],
+        "clustered95": [
+         0.75,
+         0.75
+        ],
+        "conservative95": [
+         0.4677,
+         0.9111
+        ],
+        "deff": 0.0,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against / closed",
+        "band_determined": false
+       },
+       "period/names/0": {
+        "k": 10,
+        "n": 12,
+        "p": 0.8333,
+        "wilson95": [
+         0.552,
+         0.953
+        ],
+        "clustered95": [
+         0.8333,
+         0.8333
+        ],
+        "conservative95": [
+         0.552,
+         0.953
+        ],
+        "deff": 0.0,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "period/names/doi": {
+        "k": 8,
+        "n": 12,
+        "p": 0.6667,
+        "wilson95": [
+         0.3906,
+         0.8619
+        ],
+        "clustered95": [
+         0.6667,
+         0.6667
+        ],
+        "conservative95": [
+         0.3906,
+         0.8619
+        ],
+        "deff": 0.0,
+        "band_point": "evidence against",
+        "band_interval": "straddles too weak to decide / evidence against / closed",
+        "band_determined": false
+       }
+      },
+      "pair_profile_zero_some_all": [
+       0,
+       1,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       null,
+       null
+      ],
+      "pair_rates": [
+       0.667
+      ]
+     },
+     "B1_part2": {
+      "pairs": 1,
+      "too_thin": true,
+      "cells": {
+       "same/prose/0": {
+        "k": 12,
+        "n": 12,
+        "p": 1.0,
+        "wilson95": [
+         0.7575,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.7575,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/prose/doi": {
+        "k": 4,
+        "n": 12,
+        "p": 0.3333,
+        "wilson95": [
+         0.1381,
+         0.6094
+        ],
+        "clustered95": [
+         0.3333,
+         0.3333
+        ],
+        "conservative95": [
+         0.1381,
+         0.6094
+        ],
+        "deff": 0.0,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "same/names/0": {
+        "k": 12,
+        "n": 12,
+        "p": 1.0,
+        "wilson95": [
+         0.7575,
+         1.0
+        ],
+        "clustered95": [
+         1.0,
+         1.0
+        ],
+        "conservative95": [
+         0.7575,
+         1.0
+        ],
+        "deff": null,
+        "band_point": "closed",
+        "band_interval": "straddles evidence against / closed",
+        "band_determined": false
+       },
+       "same/names/doi": {
+        "k": 0,
+        "n": 12,
+        "p": 0.0,
+        "wilson95": [
+         0.0,
+         0.2425
+        ],
+        "clustered95": [
+         0.0,
+         0.0
+        ],
+        "conservative95": [
+         0.0,
+         0.2425
+        ],
+        "deff": null,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       },
+       "period/prose/0": {
+        "k": 5,
+        "n": 12,
+        "p": 0.4167,
+        "wilson95": [
+         0.1933,
+         0.6805
+        ],
+        "clustered95": [
+         0.4167,
+         0.4167
+        ],
+        "conservative95": [
+         0.1933,
+         0.6805
+        ],
+        "deff": 0.0,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/prose/doi": {
+        "k": 3,
+        "n": 12,
+        "p": 0.25,
+        "wilson95": [
+         0.0889,
+         0.5323
+        ],
+        "clustered95": [
+         0.25,
+         0.25
+        ],
+        "conservative95": [
+         0.0889,
+         0.5323
+        ],
+        "deff": 0.0,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/names/0": {
+        "k": 4,
+        "n": 12,
+        "p": 0.3333,
+        "wilson95": [
+         0.1381,
+         0.6094
+        ],
+        "clustered95": [
+         0.3333,
+         0.3333
+        ],
+        "conservative95": [
+         0.1381,
+         0.6094
+        ],
+        "deff": 0.0,
+        "band_point": "too weak to decide",
+        "band_interval": "straddles too weak to decide / evidence against",
+        "band_determined": false
+       },
+       "period/names/doi": {
+        "k": 1,
+        "n": 12,
+        "p": 0.0833,
+        "wilson95": [
+         0.0149,
+         0.3539
+        ],
+        "clustered95": [
+         0.0833,
+         0.0833
+        ],
+        "conservative95": [
+         0.0149,
+         0.3539
+        ],
+        "deff": 0.0,
+        "band_point": "too weak to decide",
+        "band_interval": "too weak to decide",
+        "band_determined": true
+       }
+      },
+      "pair_profile_zero_some_all": [
+       0,
+       1,
+       0
+      ],
+      "leave_one_pair_out_range": [
+       null,
+       null
+      ],
+      "pair_rates": [
+       0.083
+      ]
+     }
+    }
+   },
+   "restated_primary": {
+    "arm_A": {
+     "B3": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 31,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 124,
+          "n": 124,
+          "p": 1.0,
+          "wilson95": [
+           0.97,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.97,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 97,
+          "n": 124,
+          "p": 0.7823,
+          "wilson95": [
+           0.7017,
+           0.8458
+          ],
+          "clustered95": [
+           0.7016,
+           0.8548
+          ],
+          "conservative95": [
+           0.7016,
+           0.8548
+          ],
+          "deff": 1.2,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "same/names/0": {
+          "k": 124,
+          "n": 124,
+          "p": 1.0,
+          "wilson95": [
+           0.97,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.97,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 78,
+          "n": 124,
+          "p": 0.629,
+          "wilson95": [
+           0.5413,
+           0.709
+          ],
+          "clustered95": [
+           0.5323,
+           0.7258
+          ],
+          "conservative95": [
+           0.5323,
+           0.7258
+          ],
+          "deff": 1.28,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 101,
+          "n": 124,
+          "p": 0.8145,
+          "wilson95": [
+           0.737,
+           0.8731
+          ],
+          "clustered95": [
+           0.7419,
+           0.8871
+          ],
+          "conservative95": [
+           0.737,
+           0.8871
+          ],
+          "deff": 1.16,
+          "band_point": "closed",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 71,
+          "n": 124,
+          "p": 0.5726,
+          "wilson95": [
+           0.4846,
+           0.6562
+          ],
+          "clustered95": [
+           0.4839,
+           0.6613
+          ],
+          "conservative95": [
+           0.4839,
+           0.6613
+          ],
+          "deff": 1.12,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/names/0": {
+          "k": 95,
+          "n": 124,
+          "p": 0.7661,
+          "wilson95": [
+           0.6843,
+           0.8319
+          ],
+          "clustered95": [
+           0.6694,
+           0.8548
+          ],
+          "conservative95": [
+           0.6694,
+           0.8548
+          ],
+          "deff": 1.59,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 52,
+          "n": 124,
+          "p": 0.4194,
+          "wilson95": [
+           0.3362,
+           0.5074
+          ],
+          "clustered95": [
+           0.3145,
+           0.5242
+          ],
+          "conservative95": [
+           0.3145,
+           0.5242
+          ],
+          "deff": 1.46,
+          "band_point": "too weak to decide",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false,
+          "pair_profile_zero_some_all": [
+           5,
+           22,
+           4
+          ],
+          "leave_one_pair_out_range": [
+           0.4,
+           0.433
+          ]
+         }
+        },
+        "too_thin": false
+       },
+       "to1849": {
+        "pairs": 95,
+        "members": [
+         "to1749",
+         "1750-1799",
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 380,
+          "n": 380,
+          "p": 1.0,
+          "wilson95": [
+           0.99,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.99,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 280,
+          "n": 380,
+          "p": 0.7368,
+          "wilson95": [
+           0.6904,
+           0.7786
+          ],
+          "clustered95": [
+           0.6895,
+           0.7816
+          ],
+          "conservative95": [
+           0.6895,
+           0.7816
+          ],
+          "deff": 1.06,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 380,
+          "n": 380,
+          "p": 1.0,
+          "wilson95": [
+           0.99,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.99,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 220,
+          "n": 380,
+          "p": 0.5789,
+          "wilson95": [
+           0.5288,
+           0.6276
+          ],
+          "clustered95": [
+           0.5263,
+           0.6342
+          ],
+          "conservative95": [
+           0.5263,
+           0.6342
+          ],
+          "deff": 1.16,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 279,
+          "n": 380,
+          "p": 0.7342,
+          "wilson95": [
+           0.6876,
+           0.7761
+          ],
+          "clustered95": [
+           0.6842,
+           0.7816
+          ],
+          "conservative95": [
+           0.6842,
+           0.7816
+          ],
+          "deff": 1.27,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/doi": {
+          "k": 188,
+          "n": 380,
+          "p": 0.4947,
+          "wilson95": [
+           0.4448,
+           0.5448
+          ],
+          "clustered95": [
+           0.4368,
+           0.5526
+          ],
+          "conservative95": [
+           0.4368,
+           0.5526
+          ],
+          "deff": 1.3,
+          "band_point": "too weak to decide",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/names/0": {
+          "k": 255,
+          "n": 380,
+          "p": 0.6711,
+          "wilson95": [
+           0.6223,
+           0.7164
+          ],
+          "clustered95": [
+           0.6132,
+           0.7263
+          ],
+          "conservative95": [
+           0.6132,
+           0.7263
+          ],
+          "deff": 1.43,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/names/doi": {
+          "k": 129,
+          "n": 380,
+          "p": 0.3395,
+          "wilson95": [
+           0.2937,
+           0.3885
+          ],
+          "clustered95": [
+           0.2842,
+           0.3974
+          ],
+          "conservative95": [
+           0.2842,
+           0.3974
+          ],
+          "deff": 1.4,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           25,
+           63,
+           7
+          ],
+          "leave_one_pair_out_range": [
+           0.332,
+           0.343
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     },
+     "B1_part2": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 31,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 124,
+          "n": 124,
+          "p": 1.0,
+          "wilson95": [
+           0.97,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.97,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 41,
+          "n": 124,
+          "p": 0.3306,
+          "wilson95": [
+           0.254,
+           0.4174
+          ],
+          "clustered95": [
+           0.25,
+           0.4194
+          ],
+          "conservative95": [
+           0.25,
+           0.4194
+          ],
+          "deff": 1.07,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 124,
+          "n": 124,
+          "p": 1.0,
+          "wilson95": [
+           0.97,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.97,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 17,
+          "n": 124,
+          "p": 0.1371,
+          "wilson95": [
+           0.0874,
+           0.2086
+          ],
+          "clustered95": [
+           0.0806,
+           0.2016
+          ],
+          "conservative95": [
+           0.0806,
+           0.2086
+          ],
+          "deff": 0.94,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 77,
+          "n": 124,
+          "p": 0.621,
+          "wilson95": [
+           0.5332,
+           0.7015
+          ],
+          "clustered95": [
+           0.4919,
+           0.7419
+          ],
+          "conservative95": [
+           0.4919,
+           0.7419
+          ],
+          "deff": 2.23,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 24,
+          "n": 124,
+          "p": 0.1935,
+          "wilson95": [
+           0.1337,
+           0.2719
+          ],
+          "clustered95": [
+           0.1129,
+           0.2823
+          ],
+          "conservative95": [
+           0.1129,
+           0.2823
+          ],
+          "deff": 1.38,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 60,
+          "n": 124,
+          "p": 0.4839,
+          "wilson95": [
+           0.3977,
+           0.571
+          ],
+          "clustered95": [
+           0.3387,
+           0.629
+          ],
+          "conservative95": [
+           0.3387,
+           0.629
+          ],
+          "deff": 2.64,
+          "band_point": "too weak to decide",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 7,
+          "n": 124,
+          "p": 0.0565,
+          "wilson95": [
+           0.0276,
+           0.1119
+          ],
+          "clustered95": [
+           0.0161,
+           0.1048
+          ],
+          "conservative95": [
+           0.0161,
+           0.1119
+          ],
+          "deff": 1.08,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           25,
+           6,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.042,
+           0.058
+          ]
+         }
+        },
+        "too_thin": false
+       },
+       "to1849": {
+        "pairs": 95,
+        "members": [
+         "to1749",
+         "1750-1799",
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 380,
+          "n": 380,
+          "p": 1.0,
+          "wilson95": [
+           0.99,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.99,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 129,
+          "n": 380,
+          "p": 0.3395,
+          "wilson95": [
+           0.2937,
+           0.3885
+          ],
+          "clustered95": [
+           0.2868,
+           0.3947
+          ],
+          "conservative95": [
+           0.2868,
+           0.3947
+          ],
+          "deff": 1.29,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 380,
+          "n": 380,
+          "p": 1.0,
+          "wilson95": [
+           0.99,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.99,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 45,
+          "n": 380,
+          "p": 0.1184,
+          "wilson95": [
+           0.0897,
+           0.1548
+          ],
+          "clustered95": [
+           0.0868,
+           0.1526
+          ],
+          "conservative95": [
+           0.0868,
+           0.1548
+          ],
+          "deff": 0.99,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 207,
+          "n": 380,
+          "p": 0.5447,
+          "wilson95": [
+           0.4945,
+           0.5941
+          ],
+          "clustered95": [
+           0.4789,
+           0.6079
+          ],
+          "conservative95": [
+           0.4789,
+           0.6079
+          ],
+          "deff": 1.69,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 62,
+          "n": 380,
+          "p": 0.1632,
+          "wilson95": [
+           0.1294,
+           0.2036
+          ],
+          "clustered95": [
+           0.1184,
+           0.2105
+          ],
+          "conservative95": [
+           0.1184,
+           0.2105
+          ],
+          "deff": 1.47,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 150,
+          "n": 380,
+          "p": 0.3947,
+          "wilson95": [
+           0.3469,
+           0.4447
+          ],
+          "clustered95": [
+           0.3237,
+           0.4658
+          ],
+          "conservative95": [
+           0.3237,
+           0.4658
+          ],
+          "deff": 2.08,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/doi": {
+          "k": 14,
+          "n": 380,
+          "p": 0.0368,
+          "wilson95": [
+           0.0221,
+           0.0609
+          ],
+          "clustered95": [
+           0.0184,
+           0.0553
+          ],
+          "conservative95": [
+           0.0184,
+           0.0609
+          ],
+          "deff": 1.0,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           82,
+           13,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.032,
+           0.037
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     }
+    },
+    "arm_B": {
+     "B3": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 31,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 372,
+          "n": 372,
+          "p": 1.0,
+          "wilson95": [
+           0.9898,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9898,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 291,
+          "n": 372,
+          "p": 0.7823,
+          "wilson95": [
+           0.7375,
+           0.8212
+          ],
+          "clustered95": [
+           0.7312,
+           0.828
+          ],
+          "conservative95": [
+           0.7312,
+           0.828
+          ],
+          "deff": 1.37,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "same/names/0": {
+          "k": 372,
+          "n": 372,
+          "p": 1.0,
+          "wilson95": [
+           0.9898,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9898,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 233,
+          "n": 372,
+          "p": 0.6263,
+          "wilson95": [
+           0.5761,
+           0.674
+          ],
+          "clustered95": [
+           0.5699,
+           0.6801
+          ],
+          "conservative95": [
+           0.5699,
+           0.6801
+          ],
+          "deff": 1.29,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 312,
+          "n": 372,
+          "p": 0.8387,
+          "wilson95": [
+           0.7979,
+           0.8726
+          ],
+          "clustered95": [
+           0.7715,
+           0.9005
+          ],
+          "conservative95": [
+           0.7715,
+           0.9005
+          ],
+          "deff": 2.98,
+          "band_point": "closed",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 225,
+          "n": 372,
+          "p": 0.6048,
+          "wilson95": [
+           0.5543,
+           0.6532
+          ],
+          "clustered95": [
+           0.5323,
+           0.6747
+          ],
+          "conservative95": [
+           0.5323,
+           0.6747
+          ],
+          "deff": 2.02,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 284,
+          "n": 372,
+          "p": 0.7634,
+          "wilson95": [
+           0.7177,
+           0.8038
+          ],
+          "clustered95": [
+           0.6855,
+           0.836
+          ],
+          "conservative95": [
+           0.6855,
+           0.836
+          ],
+          "deff": 3.05,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 157,
+          "n": 372,
+          "p": 0.422,
+          "wilson95": [
+           0.3729,
+           0.4728
+          ],
+          "clustered95": [
+           0.3468,
+           0.4973
+          ],
+          "conservative95": [
+           0.3468,
+           0.4973
+          ],
+          "deff": 2.27,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           2,
+           29,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.408,
+           0.436
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     },
+     "B1_part2": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 31,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 372,
+          "n": 372,
+          "p": 1.0,
+          "wilson95": [
+           0.9898,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9898,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 129,
+          "n": 372,
+          "p": 0.3468,
+          "wilson95": [
+           0.3002,
+           0.3965
+          ],
+          "clustered95": [
+           0.2903,
+           0.4032
+          ],
+          "conservative95": [
+           0.2903,
+           0.4032
+          ],
+          "deff": 1.35,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 372,
+          "n": 372,
+          "p": 1.0,
+          "wilson95": [
+           0.9898,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9898,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 50,
+          "n": 372,
+          "p": 0.1344,
+          "wilson95": [
+           0.1035,
+           0.1728
+          ],
+          "clustered95": [
+           0.1022,
+           0.1694
+          ],
+          "conservative95": [
+           0.1022,
+           0.1728
+          ],
+          "deff": 0.93,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 230,
+          "n": 372,
+          "p": 0.6183,
+          "wilson95": [
+           0.5679,
+           0.6662
+          ],
+          "clustered95": [
+           0.5134,
+           0.7204
+          ],
+          "conservative95": [
+           0.5134,
+           0.7204
+          ],
+          "deff": 4.39,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/doi": {
+          "k": 77,
+          "n": 372,
+          "p": 0.207,
+          "wilson95": [
+           0.1689,
+           0.2511
+          ],
+          "clustered95": [
+           0.1532,
+           0.2661
+          ],
+          "conservative95": [
+           0.1532,
+           0.2661
+          ],
+          "deff": 1.9,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 186,
+          "n": 372,
+          "p": 0.5,
+          "wilson95": [
+           0.4495,
+           0.5505
+          ],
+          "clustered95": [
+           0.379,
+           0.621
+          ],
+          "conservative95": [
+           0.379,
+           0.621
+          ],
+          "deff": 5.85,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 16,
+          "n": 372,
+          "p": 0.043,
+          "wilson95": [
+           0.0266,
+           0.0687
+          ],
+          "clustered95": [
+           0.0215,
+           0.0645
+          ],
+          "conservative95": [
+           0.0215,
+           0.0687
+          ],
+          "deff": 1.16,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           20,
+           11,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.039,
+           0.044
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     }
+    }
+   },
+   "restated_plus_suspects": {
+    "arm_A": {
+     "B3": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 36,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 144,
+          "n": 144,
+          "p": 1.0,
+          "wilson95": [
+           0.974,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.974,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 111,
+          "n": 144,
+          "p": 0.7708,
+          "wilson95": [
+           0.6957,
+           0.8319
+          ],
+          "clustered95": [
+           0.6944,
+           0.8403
+          ],
+          "conservative95": [
+           0.6944,
+           0.8403
+          ],
+          "deff": 1.2,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "same/names/0": {
+          "k": 144,
+          "n": 144,
+          "p": 1.0,
+          "wilson95": [
+           0.974,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.974,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 90,
+          "n": 144,
+          "p": 0.625,
+          "wilson95": [
+           0.5436,
+           0.6999
+          ],
+          "clustered95": [
+           0.5347,
+           0.7083
+          ],
+          "conservative95": [
+           0.5347,
+           0.7083
+          ],
+          "deff": 1.21,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 120,
+          "n": 144,
+          "p": 0.8333,
+          "wilson95": [
+           0.764,
+           0.8854
+          ],
+          "clustered95": [
+           0.7639,
+           0.8958
+          ],
+          "conservative95": [
+           0.7639,
+           0.8958
+          ],
+          "deff": 1.21,
+          "band_point": "closed",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 84,
+          "n": 144,
+          "p": 0.5833,
+          "wilson95": [
+           0.5017,
+           0.6607
+          ],
+          "clustered95": [
+           0.5,
+           0.6667
+          ],
+          "conservative95": [
+           0.5,
+           0.6667
+          ],
+          "deff": 1.0,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 113,
+          "n": 144,
+          "p": 0.7847,
+          "wilson95": [
+           0.7107,
+           0.844
+          ],
+          "clustered95": [
+           0.6944,
+           0.8681
+          ],
+          "conservative95": [
+           0.6944,
+           0.8681
+          ],
+          "deff": 1.59,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 63,
+          "n": 144,
+          "p": 0.4375,
+          "wilson95": [
+           0.3591,
+           0.5191
+          ],
+          "clustered95": [
+           0.3472,
+           0.5347
+          ],
+          "conservative95": [
+           0.3472,
+           0.5347
+          ],
+          "deff": 1.37,
+          "band_point": "too weak to decide",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false,
+          "pair_profile_zero_some_all": [
+           5,
+           27,
+           4
+          ],
+          "leave_one_pair_out_range": [
+           0.421,
+           0.45
+          ]
+         }
+        },
+        "too_thin": false
+       },
+       "to1849": {
+        "pairs": 100,
+        "members": [
+         "to1749",
+         "1750-1799",
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 400,
+          "n": 400,
+          "p": 1.0,
+          "wilson95": [
+           0.9905,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9905,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 294,
+          "n": 400,
+          "p": 0.735,
+          "wilson95": [
+           0.6897,
+           0.7759
+          ],
+          "clustered95": [
+           0.69,
+           0.7775
+          ],
+          "conservative95": [
+           0.6897,
+           0.7775
+          ],
+          "deff": 1.04,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 400,
+          "n": 400,
+          "p": 1.0,
+          "wilson95": [
+           0.9905,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9905,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 232,
+          "n": 400,
+          "p": 0.58,
+          "wilson95": [
+           0.5311,
+           0.6274
+          ],
+          "clustered95": [
+           0.53,
+           0.6325
+          ],
+          "conservative95": [
+           0.53,
+           0.6325
+          ],
+          "deff": 1.11,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 298,
+          "n": 400,
+          "p": 0.745,
+          "wilson95": [
+           0.7001,
+           0.7852
+          ],
+          "clustered95": [
+           0.695,
+           0.7925
+          ],
+          "conservative95": [
+           0.695,
+           0.7925
+          ],
+          "deff": 1.27,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/doi": {
+          "k": 201,
+          "n": 400,
+          "p": 0.5025,
+          "wilson95": [
+           0.4537,
+           0.5512
+          ],
+          "clustered95": [
+           0.4475,
+           0.5575
+          ],
+          "conservative95": [
+           0.4475,
+           0.5575
+          ],
+          "deff": 1.23,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/names/0": {
+          "k": 273,
+          "n": 400,
+          "p": 0.6825,
+          "wilson95": [
+           0.6353,
+           0.7262
+          ],
+          "clustered95": [
+           0.6275,
+           0.735
+          ],
+          "conservative95": [
+           0.6275,
+           0.735
+          ],
+          "deff": 1.4,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/names/doi": {
+          "k": 140,
+          "n": 400,
+          "p": 0.35,
+          "wilson95": [
+           0.3049,
+           0.398
+          ],
+          "clustered95": [
+           0.295,
+           0.405
+          ],
+          "conservative95": [
+           0.295,
+           0.405
+          ],
+          "deff": 1.35,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           25,
+           68,
+           7
+          ],
+          "leave_one_pair_out_range": [
+           0.343,
+           0.354
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     },
+     "B1_part2": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 36,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 144,
+          "n": 144,
+          "p": 1.0,
+          "wilson95": [
+           0.974,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.974,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 49,
+          "n": 144,
+          "p": 0.3403,
+          "wilson95": [
+           0.2679,
+           0.4209
+          ],
+          "clustered95": [
+           0.2569,
+           0.4236
+          ],
+          "conservative95": [
+           0.2569,
+           0.4236
+          ],
+          "deff": 1.2,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 144,
+          "n": 144,
+          "p": 1.0,
+          "wilson95": [
+           0.974,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.974,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 19,
+          "n": 144,
+          "p": 0.1319,
+          "wilson95": [
+           0.0861,
+           0.1969
+          ],
+          "clustered95": [
+           0.0833,
+           0.1875
+          ],
+          "conservative95": [
+           0.0833,
+           0.1969
+          ],
+          "deff": 0.92,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 92,
+          "n": 144,
+          "p": 0.6389,
+          "wilson95": [
+           0.5578,
+           0.7128
+          ],
+          "clustered95": [
+           0.5208,
+           0.75
+          ],
+          "conservative95": [
+           0.5208,
+           0.75
+          ],
+          "deff": 2.04,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/doi": {
+          "k": 31,
+          "n": 144,
+          "p": 0.2153,
+          "wilson95": [
+           0.156,
+           0.2893
+          ],
+          "clustered95": [
+           0.1458,
+           0.2986
+          ],
+          "conservative95": [
+           0.1458,
+           0.2986
+          ],
+          "deff": 1.29,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 69,
+          "n": 144,
+          "p": 0.4792,
+          "wilson95": [
+           0.3992,
+           0.5602
+          ],
+          "clustered95": [
+           0.3472,
+           0.6111
+          ],
+          "conservative95": [
+           0.3472,
+           0.6111
+          ],
+          "deff": 2.6,
+          "band_point": "too weak to decide",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 9,
+          "n": 144,
+          "p": 0.0625,
+          "wilson95": [
+           0.0332,
+           0.1145
+          ],
+          "clustered95": [
+           0.0278,
+           0.1042
+          ],
+          "conservative95": [
+           0.0278,
+           0.1145
+          ],
+          "deff": 1.04,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           28,
+           8,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.05,
+           0.064
+          ]
+         }
+        },
+        "too_thin": false
+       },
+       "to1849": {
+        "pairs": 100,
+        "members": [
+         "to1749",
+         "1750-1799",
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 400,
+          "n": 400,
+          "p": 1.0,
+          "wilson95": [
+           0.9905,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9905,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 137,
+          "n": 400,
+          "p": 0.3425,
+          "wilson95": [
+           0.2977,
+           0.3903
+          ],
+          "clustered95": [
+           0.29,
+           0.3975
+          ],
+          "conservative95": [
+           0.29,
+           0.3975
+          ],
+          "deff": 1.32,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 400,
+          "n": 400,
+          "p": 1.0,
+          "wilson95": [
+           0.9905,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9905,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 47,
+          "n": 400,
+          "p": 0.1175,
+          "wilson95": [
+           0.0895,
+           0.1528
+          ],
+          "clustered95": [
+           0.0875,
+           0.15
+          ],
+          "conservative95": [
+           0.0875,
+           0.1528
+          ],
+          "deff": 0.97,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 222,
+          "n": 400,
+          "p": 0.555,
+          "wilson95": [
+           0.506,
+           0.6029
+          ],
+          "clustered95": [
+           0.4925,
+           0.6175
+          ],
+          "conservative95": [
+           0.4925,
+           0.6175
+          ],
+          "deff": 1.65,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 69,
+          "n": 400,
+          "p": 0.1725,
+          "wilson95": [
+           0.1386,
+           0.2126
+          ],
+          "clustered95": [
+           0.13,
+           0.2175
+          ],
+          "conservative95": [
+           0.13,
+           0.2175
+          ],
+          "deff": 1.42,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 159,
+          "n": 400,
+          "p": 0.3975,
+          "wilson95": [
+           0.3507,
+           0.4462
+          ],
+          "clustered95": [
+           0.3275,
+           0.4675
+          ],
+          "conservative95": [
+           0.3275,
+           0.4675
+          ],
+          "deff": 2.13,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/doi": {
+          "k": 16,
+          "n": 400,
+          "p": 0.04,
+          "wilson95": [
+           0.0248,
+           0.064
+          ],
+          "clustered95": [
+           0.0225,
+           0.06
+          ],
+          "conservative95": [
+           0.0225,
+           0.064
+          ],
+          "deff": 0.99,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           85,
+           15,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.035,
+           0.04
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     }
+    },
+    "arm_B": {
+     "B3": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 36,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 432,
+          "n": 432,
+          "p": 1.0,
+          "wilson95": [
+           0.9912,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9912,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 337,
+          "n": 432,
+          "p": 0.7801,
+          "wilson95": [
+           0.7387,
+           0.8166
+          ],
+          "clustered95": [
+           0.7315,
+           0.8241
+          ],
+          "conservative95": [
+           0.7315,
+           0.8241
+          ],
+          "deff": 1.37,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "same/names/0": {
+          "k": 432,
+          "n": 432,
+          "p": 1.0,
+          "wilson95": [
+           0.9912,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9912,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 265,
+          "n": 432,
+          "p": 0.6134,
+          "wilson95": [
+           0.5667,
+           0.6582
+          ],
+          "clustered95": [
+           0.5624,
+           0.662
+          ],
+          "conservative95": [
+           0.5624,
+           0.662
+          ],
+          "deff": 1.19,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 369,
+          "n": 432,
+          "p": 0.8542,
+          "wilson95": [
+           0.8178,
+           0.8843
+          ],
+          "clustered95": [
+           0.794,
+           0.9074
+          ],
+          "conservative95": [
+           0.794,
+           0.9074
+          ],
+          "deff": 2.97,
+          "band_point": "closed",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 263,
+          "n": 432,
+          "p": 0.6088,
+          "wilson95": [
+           0.562,
+           0.6537
+          ],
+          "clustered95": [
+           0.5463,
+           0.669
+          ],
+          "conservative95": [
+           0.5463,
+           0.669
+          ],
+          "deff": 1.77,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 337,
+          "n": 432,
+          "p": 0.7801,
+          "wilson95": [
+           0.7387,
+           0.8166
+          ],
+          "clustered95": [
+           0.7106,
+           0.8449
+          ],
+          "conservative95": [
+           0.7106,
+           0.8449
+          ],
+          "deff": 2.96,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 187,
+          "n": 432,
+          "p": 0.4329,
+          "wilson95": [
+           0.3869,
+           0.48
+          ],
+          "clustered95": [
+           0.3634,
+           0.5023
+          ],
+          "conservative95": [
+           0.3634,
+           0.5023
+          ],
+          "deff": 2.1,
+          "band_point": "too weak to decide",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false,
+          "pair_profile_zero_some_all": [
+           2,
+           34,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.421,
+           0.445
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     },
+     "B1_part2": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 36,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 432,
+          "n": 432,
+          "p": 1.0,
+          "wilson95": [
+           0.9912,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9912,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 149,
+          "n": 432,
+          "p": 0.3449,
+          "wilson95": [
+           0.3016,
+           0.3909
+          ],
+          "clustered95": [
+           0.294,
+           0.3958
+          ],
+          "conservative95": [
+           0.294,
+           0.3958
+          ],
+          "deff": 1.33,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 432,
+          "n": 432,
+          "p": 1.0,
+          "wilson95": [
+           0.9912,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9912,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 58,
+          "n": 432,
+          "p": 0.1343,
+          "wilson95": [
+           0.1053,
+           0.1697
+          ],
+          "clustered95": [
+           0.1065,
+           0.1644
+          ],
+          "conservative95": [
+           0.1053,
+           0.1697
+          ],
+          "deff": 0.81,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 274,
+          "n": 432,
+          "p": 0.6343,
+          "wilson95": [
+           0.5878,
+           0.6783
+          ],
+          "clustered95": [
+           0.5394,
+           0.7245
+          ],
+          "conservative95": [
+           0.5394,
+           0.7245
+          ],
+          "deff": 4.08,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/doi": {
+          "k": 93,
+          "n": 432,
+          "p": 0.2153,
+          "wilson95": [
+           0.1791,
+           0.2565
+          ],
+          "clustered95": [
+           0.1667,
+           0.2662
+          ],
+          "conservative95": [
+           0.1667,
+           0.2662
+          ],
+          "deff": 1.7,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 215,
+          "n": 432,
+          "p": 0.4977,
+          "wilson95": [
+           0.4508,
+           0.5446
+          ],
+          "clustered95": [
+           0.3843,
+           0.6111
+          ],
+          "conservative95": [
+           0.3843,
+           0.6111
+          ],
+          "deff": 5.69,
+          "band_point": "too weak to decide",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 18,
+          "n": 432,
+          "p": 0.0417,
+          "wilson95": [
+           0.0265,
+           0.0649
+          ],
+          "clustered95": [
+           0.0231,
+           0.0625
+          ],
+          "conservative95": [
+           0.0231,
+           0.0649
+          ],
+          "deff": 1.12,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           23,
+           13,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.038,
+           0.043
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     }
+    }
+   },
+   "restated_M858_17": {
+    "arm_A": {
+     "B3": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 17,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 68,
+          "n": 68,
+          "p": 1.0,
+          "wilson95": [
+           0.9465,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9465,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 56,
+          "n": 68,
+          "p": 0.8235,
+          "wilson95": [
+           0.7164,
+           0.8961
+          ],
+          "clustered95": [
+           0.6912,
+           0.9265
+          ],
+          "conservative95": [
+           0.6912,
+           0.9265
+          ],
+          "deff": 1.77,
+          "band_point": "closed",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "same/names/0": {
+          "k": 68,
+          "n": 68,
+          "p": 1.0,
+          "wilson95": [
+           0.9465,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9465,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 50,
+          "n": 68,
+          "p": 0.7353,
+          "wilson95": [
+           0.6199,
+           0.8255
+          ],
+          "clustered95": [
+           0.6029,
+           0.8529
+          ],
+          "conservative95": [
+           0.6029,
+           0.8529
+          ],
+          "deff": 1.28,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/prose/0": {
+          "k": 61,
+          "n": 68,
+          "p": 0.8971,
+          "wilson95": [
+           0.8024,
+           0.9492
+          ],
+          "clustered95": [
+           0.8088,
+           0.9706
+          ],
+          "conservative95": [
+           0.8024,
+           0.9706
+          ],
+          "deff": 1.3,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "period/prose/doi": {
+          "k": 46,
+          "n": 68,
+          "p": 0.6765,
+          "wilson95": [
+           0.5584,
+           0.7756
+          ],
+          "clustered95": [
+           0.5294,
+           0.8088
+          ],
+          "conservative95": [
+           0.5294,
+           0.8088
+          ],
+          "deff": 1.6,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/names/0": {
+          "k": 59,
+          "n": 68,
+          "p": 0.8676,
+          "wilson95": [
+           0.7672,
+           0.9288
+          ],
+          "clustered95": [
+           0.7647,
+           0.9559
+          ],
+          "conservative95": [
+           0.7647,
+           0.9559
+          ],
+          "deff": 1.57,
+          "band_point": "closed",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 39,
+          "n": 68,
+          "p": 0.5735,
+          "wilson95": [
+           0.4552,
+           0.684
+          ],
+          "clustered95": [
+           0.4412,
+           0.7062
+          ],
+          "conservative95": [
+           0.4412,
+           0.7062
+          ],
+          "deff": 1.42,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false,
+          "pair_profile_zero_some_all": [
+           1,
+           12,
+           4
+          ],
+          "leave_one_pair_out_range": [
+           0.547,
+           0.609
+          ]
+         }
+        },
+        "too_thin": false
+       },
+       "to1849": {
+        "pairs": 81,
+        "members": [
+         "to1749",
+         "1750-1799",
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 324,
+          "n": 324,
+          "p": 1.0,
+          "wilson95": [
+           0.9883,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9883,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 239,
+          "n": 324,
+          "p": 0.7377,
+          "wilson95": [
+           0.6872,
+           0.7826
+          ],
+          "clustered95": [
+           0.6852,
+           0.787
+          ],
+          "conservative95": [
+           0.6852,
+           0.787
+          ],
+          "deff": 1.11,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 324,
+          "n": 324,
+          "p": 1.0,
+          "wilson95": [
+           0.9883,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9883,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 192,
+          "n": 324,
+          "p": 0.5926,
+          "wilson95": [
+           0.5383,
+           0.6447
+          ],
+          "clustered95": [
+           0.537,
+           0.6481
+          ],
+          "conservative95": [
+           0.537,
+           0.6481
+          ],
+          "deff": 1.1,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 239,
+          "n": 324,
+          "p": 0.7377,
+          "wilson95": [
+           0.6872,
+           0.7826
+          ],
+          "clustered95": [
+           0.6821,
+           0.7901
+          ],
+          "conservative95": [
+           0.6821,
+           0.7901
+          ],
+          "deff": 1.26,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/doi": {
+          "k": 163,
+          "n": 324,
+          "p": 0.5031,
+          "wilson95": [
+           0.4489,
+           0.5572
+          ],
+          "clustered95": [
+           0.4383,
+           0.5679
+          ],
+          "conservative95": [
+           0.4383,
+           0.5679
+          ],
+          "deff": 1.38,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/names/0": {
+          "k": 219,
+          "n": 324,
+          "p": 0.6759,
+          "wilson95": [
+           0.6232,
+           0.7246
+          ],
+          "clustered95": [
+           0.6173,
+           0.7346
+          ],
+          "conservative95": [
+           0.6173,
+           0.7346
+          ],
+          "deff": 1.32,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/names/doi": {
+          "k": 116,
+          "n": 324,
+          "p": 0.358,
+          "wilson95": [
+           0.3078,
+           0.4116
+          ],
+          "clustered95": [
+           0.2994,
+           0.4198
+          ],
+          "conservative95": [
+           0.2994,
+           0.4198
+          ],
+          "deff": 1.31,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           21,
+           53,
+           7
+          ],
+          "leave_one_pair_out_range": [
+           0.35,
+           0.362
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     },
+     "B1_part2": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 17,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 68,
+          "n": 68,
+          "p": 1.0,
+          "wilson95": [
+           0.9465,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9465,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 22,
+          "n": 68,
+          "p": 0.3235,
+          "wilson95": [
+           0.2244,
+           0.4416
+          ],
+          "clustered95": [
+           0.2059,
+           0.4412
+          ],
+          "conservative95": [
+           0.2059,
+           0.4416
+          ],
+          "deff": 1.04,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 68,
+          "n": 68,
+          "p": 1.0,
+          "wilson95": [
+           0.9465,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9465,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 10,
+          "n": 68,
+          "p": 0.1471,
+          "wilson95": [
+           0.0819,
+           0.25
+          ],
+          "clustered95": [
+           0.0735,
+           0.2353
+          ],
+          "conservative95": [
+           0.0735,
+           0.25
+          ],
+          "deff": 0.96,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 52,
+          "n": 68,
+          "p": 0.7647,
+          "wilson95": [
+           0.6514,
+           0.8497
+          ],
+          "clustered95": [
+           0.6176,
+           0.8971
+          ],
+          "conservative95": [
+           0.6176,
+           0.8971
+          ],
+          "deff": 2.04,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 11,
+          "n": 68,
+          "p": 0.1618,
+          "wilson95": [
+           0.0928,
+           0.2669
+          ],
+          "clustered95": [
+           0.0735,
+           0.2647
+          ],
+          "conservative95": [
+           0.0735,
+           0.2669
+          ],
+          "deff": 1.31,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 45,
+          "n": 68,
+          "p": 0.6618,
+          "wilson95": [
+           0.5434,
+           0.7629
+          ],
+          "clustered95": [
+           0.4853,
+           0.8235
+          ],
+          "conservative95": [
+           0.4853,
+           0.8235
+          ],
+          "deff": 2.35,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against / closed",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 3,
+          "n": 68,
+          "p": 0.0441,
+          "wilson95": [
+           0.0151,
+           0.1219
+          ],
+          "clustered95": [
+           0.0,
+           0.0882
+          ],
+          "conservative95": [
+           0.0,
+           0.1219
+          ],
+          "deff": 0.88,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           14,
+           3,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.031,
+           0.047
+          ]
+         }
+        },
+        "too_thin": false
+       },
+       "to1849": {
+        "pairs": 81,
+        "members": [
+         "to1749",
+         "1750-1799",
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 324,
+          "n": 324,
+          "p": 1.0,
+          "wilson95": [
+           0.9883,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9883,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 110,
+          "n": 324,
+          "p": 0.3395,
+          "wilson95": [
+           0.2901,
+           0.3927
+          ],
+          "clustered95": [
+           0.2809,
+           0.3981
+          ],
+          "conservative95": [
+           0.2809,
+           0.3981
+          ],
+          "deff": 1.31,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 324,
+          "n": 324,
+          "p": 1.0,
+          "wilson95": [
+           0.9883,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9883,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 38,
+          "n": 324,
+          "p": 0.1173,
+          "wilson95": [
+           0.0867,
+           0.1569
+          ],
+          "clustered95": [
+           0.0833,
+           0.1543
+          ],
+          "conservative95": [
+           0.0833,
+           0.1569
+          ],
+          "deff": 1.0,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 182,
+          "n": 324,
+          "p": 0.5617,
+          "wilson95": [
+           0.5073,
+           0.6147
+          ],
+          "clustered95": [
+           0.4938,
+           0.6265
+          ],
+          "conservative95": [
+           0.4938,
+           0.6265
+          ],
+          "deff": 1.49,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 49,
+          "n": 324,
+          "p": 0.1512,
+          "wilson95": [
+           0.1163,
+           0.1943
+          ],
+          "clustered95": [
+           0.1049,
+           0.2006
+          ],
+          "conservative95": [
+           0.1049,
+           0.2006
+          ],
+          "deff": 1.47,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 135,
+          "n": 324,
+          "p": 0.4167,
+          "wilson95": [
+           0.3643,
+           0.471
+          ],
+          "clustered95": [
+           0.3457,
+           0.4877
+          ],
+          "conservative95": [
+           0.3457,
+           0.4877
+          ],
+          "deff": 1.81,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/doi": {
+          "k": 10,
+          "n": 324,
+          "p": 0.0309,
+          "wilson95": [
+           0.0168,
+           0.0559
+          ],
+          "clustered95": [
+           0.0154,
+           0.0494
+          ],
+          "conservative95": [
+           0.0154,
+           0.0559
+          ],
+          "deff": 0.89,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           71,
+           10,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.028,
+           0.031
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     }
+    },
+    "arm_B": {
+     "B3": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 17,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 204,
+          "n": 204,
+          "p": 1.0,
+          "wilson95": [
+           0.9815,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9815,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 164,
+          "n": 204,
+          "p": 0.8039,
+          "wilson95": [
+           0.744,
+           0.8526
+          ],
+          "clustered95": [
+           0.7304,
+           0.8627
+          ],
+          "conservative95": [
+           0.7304,
+           0.8627
+          ],
+          "deff": 1.57,
+          "band_point": "closed",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "same/names/0": {
+          "k": 204,
+          "n": 204,
+          "p": 1.0,
+          "wilson95": [
+           0.9815,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9815,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 138,
+          "n": 204,
+          "p": 0.6765,
+          "wilson95": [
+           0.6095,
+           0.7369
+          ],
+          "clustered95": [
+           0.5931,
+           0.75
+          ],
+          "conservative95": [
+           0.5931,
+           0.75
+          ],
+          "deff": 1.47,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 181,
+          "n": 204,
+          "p": 0.8873,
+          "wilson95": [
+           0.8365,
+           0.9237
+          ],
+          "clustered95": [
+           0.7941,
+           0.9608
+          ],
+          "conservative95": [
+           0.7941,
+           0.9608
+          ],
+          "deff": 3.9,
+          "band_point": "closed",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 136,
+          "n": 204,
+          "p": 0.6667,
+          "wilson95": [
+           0.5994,
+           0.7277
+          ],
+          "clustered95": [
+           0.5588,
+           0.7598
+          ],
+          "conservative95": [
+           0.5588,
+           0.7598
+          ],
+          "deff": 2.44,
+          "band_point": "evidence against",
+          "band_interval": "evidence against",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 171,
+          "n": 204,
+          "p": 0.8382,
+          "wilson95": [
+           0.7815,
+           0.8824
+          ],
+          "clustered95": [
+           0.7352,
+           0.9265
+          ],
+          "conservative95": [
+           0.7352,
+           0.9265
+          ],
+          "deff": 3.77,
+          "band_point": "closed",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 103,
+          "n": 204,
+          "p": 0.5049,
+          "wilson95": [
+           0.4368,
+           0.5728
+          ],
+          "clustered95": [
+           0.3971,
+           0.6029
+          ],
+          "conservative95": [
+           0.3971,
+           0.6029
+          ],
+          "deff": 2.21,
+          "band_point": "evidence against",
+          "band_interval": "straddles too weak to decide / evidence against",
+          "band_determined": false,
+          "pair_profile_zero_some_all": [
+           1,
+           16,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.484,
+           0.536
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     },
+     "B1_part2": {
+      "groups": {
+       "1800-1849": {
+        "pairs": 17,
+        "members": [
+         "1800-1849"
+        ],
+        "cells": {
+         "same/prose/0": {
+          "k": 204,
+          "n": 204,
+          "p": 1.0,
+          "wilson95": [
+           0.9815,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9815,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/prose/doi": {
+          "k": 65,
+          "n": 204,
+          "p": 0.3186,
+          "wilson95": [
+           0.2585,
+           0.3854
+          ],
+          "clustered95": [
+           0.2402,
+           0.402
+          ],
+          "conservative95": [
+           0.2402,
+           0.402
+          ],
+          "deff": 1.55,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "same/names/0": {
+          "k": 204,
+          "n": 204,
+          "p": 1.0,
+          "wilson95": [
+           0.9815,
+           1.0
+          ],
+          "clustered95": [
+           1.0,
+           1.0
+          ],
+          "conservative95": [
+           0.9815,
+           1.0
+          ],
+          "deff": null,
+          "band_point": "closed",
+          "band_interval": "closed",
+          "band_determined": true
+         },
+         "same/names/doi": {
+          "k": 29,
+          "n": 204,
+          "p": 0.1422,
+          "wilson95": [
+           0.1008,
+           0.1967
+          ],
+          "clustered95": [
+           0.098,
+           0.1863
+          ],
+          "conservative95": [
+           0.098,
+           0.1967
+          ],
+          "deff": 0.86,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/prose/0": {
+          "k": 152,
+          "n": 204,
+          "p": 0.7451,
+          "wilson95": [
+           0.6811,
+           0.8
+          ],
+          "clustered95": [
+           0.6127,
+           0.8627
+          ],
+          "conservative95": [
+           0.6127,
+           0.8627
+          ],
+          "deff": 4.5,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/prose/doi": {
+          "k": 43,
+          "n": 204,
+          "p": 0.2108,
+          "wilson95": [
+           0.1604,
+           0.2718
+          ],
+          "clustered95": [
+           0.1471,
+           0.2794
+          ],
+          "conservative95": [
+           0.1471,
+           0.2794
+          ],
+          "deff": 1.51,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true
+         },
+         "period/names/0": {
+          "k": 136,
+          "n": 204,
+          "p": 0.6667,
+          "wilson95": [
+           0.5994,
+           0.7277
+          ],
+          "clustered95": [
+           0.5147,
+           0.8088
+          ],
+          "conservative95": [
+           0.5147,
+           0.8088
+          ],
+          "deff": 5.16,
+          "band_point": "evidence against",
+          "band_interval": "straddles evidence against / closed",
+          "band_determined": false
+         },
+         "period/names/doi": {
+          "k": 10,
+          "n": 204,
+          "p": 0.049,
+          "wilson95": [
+           0.0268,
+           0.0879
+          ],
+          "clustered95": [
+           0.0196,
+           0.0833
+          ],
+          "conservative95": [
+           0.0196,
+           0.0879
+          ],
+          "deff": 1.06,
+          "band_point": "too weak to decide",
+          "band_interval": "too weak to decide",
+          "band_determined": true,
+          "pair_profile_zero_some_all": [
+           10,
+           7,
+           0
+          ],
+          "leave_one_pair_out_range": [
+           0.042,
+           0.052
+          ]
+         }
+        },
+        "too_thin": false
+       }
+      },
+      "differences": {}
+     }
+    }
+   },
+   "new_primary_minus_restated17": {
+    "arm_A": {
+     "B3": {
+      "diff": -0.3414,
+      "clustered95": [
+       -0.5074,
+       -0.1733
+      ],
+      "differs": true
+     },
+     "B1_part2": {
+      "diff": 0.0273,
+      "clustered95": [
+       -0.0557,
+       0.125
+      ],
+      "differs": false
+     }
+    },
+    "arm_B": {
+     "B3": {
+      "diff": -0.1835,
+      "clustered95": [
+       -0.3165,
+       -0.0448
+      ],
+      "differs": true
+     },
+     "B1_part2": {
+      "diff": -0.0133,
+      "clustered95": [
+       -0.0557,
+       0.0312
+      ],
+      "differs": false
+     }
+    }
+   }
+  },
+  "drift": {
+   "h1": {
+    "new_primary": {
+     "n_pairs": 14,
+     "body_words": 1558833,
+     "events": 6789,
+     "events_per_10_words_pooled": 0.0436,
+     "events_per_10_words_median": 0.0476,
+     "events_per_10_words_iqr": [
+      0.0324,
+      0.0589
+     ],
+     "events_per_10_words_min_max": [
+      0.0083,
+      0.0958
+     ],
+     "small_events_per_10_words_pooled": 0.0352,
+     "size_mix_share": {
+      "+1": 0.217,
+      "-1": 0.511,
+      "+-2": 0.079,
+      "3..12": 0.117,
+      "13..42": 0.034,
+      ">42": 0.042
+     },
+     "first_letter_differs_pooled": 0.0149,
+     "first_letter_differs_respelt_or_substituted": 0.0013,
+     "share_words_in_runs_pooled": 0.9774,
+     "windows": {
+      "1000": {
+       "n_windows": 1552,
+       "0": 0.12,
+       "1": 0.124,
+       "2": 0.124,
+       "3+": 0.632
+      },
+      "3000": {
+       "n_windows": 513,
+       "0": 0.031,
+       "1": 0.037,
+       "2": 0.041,
+       "3+": 0.891
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.214,
+     "median_pair": 0.0476
+    },
+    "suspects": {
+     "n_pairs": 5,
+     "body_words": 678844,
+     "events": 1630,
+     "events_per_10_words_pooled": 0.024,
+     "events_per_10_words_median": 0.0299,
+     "events_per_10_words_iqr": [
+      0.0224,
+      0.0312
+     ],
+     "events_per_10_words_min_max": [
+      0.0113,
+      0.0433
+     ],
+     "small_events_per_10_words_pooled": 0.0229,
+     "size_mix_share": {
+      "+1": 0.137,
+      "-1": 0.777,
+      "+-2": 0.038,
+      "3..12": 0.027,
+      "13..42": 0.012,
+      ">42": 0.009
+     },
+     "first_letter_differs_pooled": 0.0029,
+     "first_letter_differs_respelt_or_substituted": 0.0004,
+     "share_words_in_runs_pooled": 0.9922,
+     "windows": {
+      "1000": {
+       "n_windows": 676,
+       "0": 0.189,
+       "1": 0.256,
+       "2": 0.189,
+       "3+": 0.365
+      },
+      "3000": {
+       "n_windows": 224,
+       "0": 0.022,
+       "1": 0.076,
+       "2": 0.103,
+       "3+": 0.799
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.0,
+     "median_pair": 0.0299
+    },
+    "own_rows": {
+     "n_pairs": 2,
+     "body_words": 254228,
+     "events": 1770,
+     "events_per_10_words_pooled": 0.0696,
+     "events_per_10_words_median": 0.0926,
+     "events_per_10_words_iqr": [
+      0.061,
+      0.1242
+     ],
+     "events_per_10_words_min_max": [
+      0.0293,
+      0.1558
+     ],
+     "small_events_per_10_words_pooled": 0.0565,
+     "size_mix_share": {
+      "+1": 0.213,
+      "-1": 0.498,
+      "+-2": 0.1,
+      "3..12": 0.158,
+      "13..42": 0.02,
+      ">42": 0.01
+     },
+     "first_letter_differs_pooled": 0.0216,
+     "first_letter_differs_respelt_or_substituted": 0.002,
+     "share_words_in_runs_pooled": 0.967,
+     "windows": {
+      "1000": {
+       "n_windows": 253,
+       "0": 0.063,
+       "1": 0.134,
+       "2": 0.162,
+       "3+": 0.64
+      },
+      "3000": {
+       "n_windows": 83,
+       "0": 0.0,
+       "1": 0.0,
+       "2": 0.036,
+       "3+": 0.964
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.5,
+     "median_pair": 0.0926
+    },
+    "M858_K": {
+     "n_pairs": 6,
+     "body_words": 749834,
+     "events": 10380,
+     "events_per_10_words_pooled": 0.1384,
+     "events_per_10_words_median": 0.0241,
+     "events_per_10_words_iqr": [
+      0.0179,
+      0.0391
+     ],
+     "events_per_10_words_min_max": [
+      0.0168,
+      0.2276
+     ],
+     "small_events_per_10_words_pooled": 0.1175,
+     "size_mix_share": {
+      "+1": 0.459,
+      "-1": 0.239,
+      "+-2": 0.151,
+      "3..12": 0.126,
+      "13..42": 0.01,
+      ">42": 0.015
+     },
+     "first_letter_differs_pooled": 0.0481,
+     "first_letter_differs_respelt_or_substituted": 0.0052,
+     "share_words_in_runs_pooled": 0.9343,
+     "windows": {
+      "1000": {
+       "n_windows": 747,
+       "0": 0.104,
+       "1": 0.112,
+       "2": 0.072,
+       "3+": 0.711
+      },
+      "3000": {
+       "n_windows": 247,
+       "0": 0.016,
+       "1": 0.032,
+       "2": 0.04,
+       "3+": 0.911
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.167,
+     "median_pair": 0.0241
+    },
+    "old_11": {
+     "n_pairs": 11,
+     "body_words": 691655,
+     "events": 1823,
+     "events_per_10_words_pooled": 0.0264,
+     "events_per_10_words_median": 0.0063,
+     "events_per_10_words_iqr": [
+      0.0046,
+      0.0194
+     ],
+     "events_per_10_words_min_max": [
+      0.0015,
+      0.0532
+     ],
+     "small_events_per_10_words_pooled": 0.0243,
+     "size_mix_share": {
+      "+1": 0.321,
+      "-1": 0.549,
+      "+-2": 0.053,
+      "3..12": 0.047,
+      "13..42": 0.016,
+      ">42": 0.014
+     },
+     "first_letter_differs_pooled": 0.0159,
+     "first_letter_differs_respelt_or_substituted": 0.0022,
+     "share_words_in_runs_pooled": 0.9753,
+     "windows": {
+      "1000": {
+       "n_windows": 686,
+       "0": 0.306,
+       "1": 0.162,
+       "2": 0.128,
+       "3+": 0.404
+      },
+      "3000": {
+       "n_windows": 223,
+       "0": 0.126,
+       "1": 0.13,
+       "2": 0.085,
+       "3+": 0.659
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.0,
+     "median_pair": 0.0063
+    },
+    "restated_17": {
+     "n_pairs": 17,
+     "body_words": 1441489,
+     "events": 12203,
+     "events_per_10_words_pooled": 0.0847,
+     "events_per_10_words_median": 0.0168,
+     "events_per_10_words_iqr": [
+      0.0059,
+      0.0301
+     ],
+     "events_per_10_words_min_max": [
+      0.0015,
+      0.2276
+     ],
+     "small_events_per_10_words_pooled": 0.0728,
+     "size_mix_share": {
+      "+1": 0.438,
+      "-1": 0.285,
+      "+-2": 0.136,
+      "3..12": 0.114,
+      "13..42": 0.011,
+      ">42": 0.015
+     },
+     "first_letter_differs_pooled": 0.0327,
+     "first_letter_differs_respelt_or_substituted": 0.0038,
+     "share_words_in_runs_pooled": 0.954,
+     "windows": {
+      "1000": {
+       "n_windows": 1433,
+       "0": 0.201,
+       "1": 0.136,
+       "2": 0.099,
+       "3+": 0.564
+      },
+      "3000": {
+       "n_windows": 470,
+       "0": 0.068,
+       "1": 0.079,
+       "2": 0.062,
+       "3+": 0.791
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.059,
+     "median_pair": 0.0168
+    },
+    "restated_17_plus_primary": {
+     "n_pairs": 31,
+     "body_words": 3000322,
+     "events": 18992,
+     "events_per_10_words_pooled": 0.0633,
+     "events_per_10_words_median": 0.0293,
+     "events_per_10_words_iqr": [
+      0.0115,
+      0.0496
+     ],
+     "events_per_10_words_min_max": [
+      0.0015,
+      0.2276
+     ],
+     "small_events_per_10_words_pooled": 0.0532,
+     "size_mix_share": {
+      "+1": 0.359,
+      "-1": 0.366,
+      "+-2": 0.116,
+      "3..12": 0.115,
+      "13..42": 0.019,
+      ">42": 0.025
+     },
+     "first_letter_differs_pooled": 0.0234,
+     "first_letter_differs_respelt_or_substituted": 0.0025,
+     "share_words_in_runs_pooled": 0.9662,
+     "windows": {
+      "1000": {
+       "n_windows": 2985,
+       "0": 0.159,
+       "1": 0.13,
+       "2": 0.112,
+       "3+": 0.599
+      },
+      "3000": {
+       "n_windows": 983,
+       "0": 0.049,
+       "1": 0.057,
+       "2": 0.051,
+       "3+": 0.843
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.129,
+     "median_pair": 0.0293
+    },
+    "restated_17_plus_primary_and_suspects": {
+     "n_pairs": 36,
+     "body_words": 3679166,
+     "events": 20622,
+     "events_per_10_words_pooled": 0.0561,
+     "events_per_10_words_median": 0.0296,
+     "events_per_10_words_iqr": [
+      0.0122,
+      0.0493
+     ],
+     "events_per_10_words_min_max": [
+      0.0015,
+      0.2276
+     ],
+     "small_events_per_10_words_pooled": 0.0476,
+     "size_mix_share": {
+      "+1": 0.342,
+      "-1": 0.398,
+      "+-2": 0.11,
+      "3..12": 0.108,
+      "13..42": 0.019,
+      ">42": 0.023
+     },
+     "first_letter_differs_pooled": 0.0197,
+     "first_letter_differs_respelt_or_substituted": 0.0021,
+     "share_words_in_runs_pooled": 0.971,
+     "windows": {
+      "1000": {
+       "n_windows": 3661,
+       "0": 0.165,
+       "1": 0.153,
+       "2": 0.126,
+       "3+": 0.556
+      },
+      "3000": {
+       "n_windows": 1207,
+       "0": 0.044,
+       "1": 0.06,
+       "2": 0.06,
+       "3+": 0.835
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.111,
+     "median_pair": 0.0296
+    }
+   },
+   "hs": {
+    "new_primary": {
+     "n_pairs": 14,
+     "body_words": 1567405,
+     "events": 6653,
+     "events_per_10_words_pooled": 0.0424,
+     "events_per_10_words_median": 0.0416,
+     "events_per_10_words_iqr": [
+      0.0269,
+      0.0587
+     ],
+     "events_per_10_words_min_max": [
+      0.0086,
+      0.1035
+     ],
+     "small_events_per_10_words_pooled": 0.034,
+     "size_mix_share": {
+      "+1": 0.155,
+      "-1": 0.574,
+      "+-2": 0.073,
+      "3..12": 0.12,
+      "13..42": 0.035,
+      ">42": 0.043
+     },
+     "first_letter_differs_pooled": 0.0151,
+     "first_letter_differs_respelt_or_substituted": 0.0012,
+     "share_words_in_runs_pooled": 0.9774,
+     "windows": {
+      "1000": {
+       "n_windows": 1558,
+       "0": 0.124,
+       "1": 0.151,
+       "2": 0.13,
+       "3+": 0.595
+      },
+      "3000": {
+       "n_windows": 515,
+       "0": 0.021,
+       "1": 0.041,
+       "2": 0.066,
+       "3+": 0.872
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.214,
+     "median_pair": 0.0416
+    },
+    "suspects": {
+     "n_pairs": 5,
+     "body_words": 681573,
+     "events": 1629,
+     "events_per_10_words_pooled": 0.0239,
+     "events_per_10_words_median": 0.0317,
+     "events_per_10_words_iqr": [
+      0.023,
+      0.0354
+     ],
+     "events_per_10_words_min_max": [
+      0.0126,
+      0.037
+     ],
+     "small_events_per_10_words_pooled": 0.0228,
+     "size_mix_share": {
+      "+1": 0.15,
+      "-1": 0.78,
+      "+-2": 0.024,
+      "3..12": 0.025,
+      "13..42": 0.012,
+      ">42": 0.008
+     },
+     "first_letter_differs_pooled": 0.0029,
+     "first_letter_differs_respelt_or_substituted": 0.0004,
+     "share_words_in_runs_pooled": 0.9923,
+     "windows": {
+      "1000": {
+       "n_windows": 679,
+       "0": 0.184,
+       "1": 0.219,
+       "2": 0.215,
+       "3+": 0.381
+      },
+      "3000": {
+       "n_windows": 225,
+       "0": 0.013,
+       "1": 0.049,
+       "2": 0.098,
+       "3+": 0.84
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.0,
+     "median_pair": 0.0317
+    },
+    "own_rows": {
+     "n_pairs": 2,
+     "body_words": 256160,
+     "events": 1843,
+     "events_per_10_words_pooled": 0.0719,
+     "events_per_10_words_median": 0.0912,
+     "events_per_10_words_iqr": [
+      0.0647,
+      0.1178
+     ],
+     "events_per_10_words_min_max": [
+      0.0381,
+      0.1443
+     ],
+     "small_events_per_10_words_pooled": 0.0591,
+     "size_mix_share": {
+      "+1": 0.148,
+      "-1": 0.583,
+      "+-2": 0.091,
+      "3..12": 0.149,
+      "13..42": 0.019,
+      ">42": 0.01
+     },
+     "first_letter_differs_pooled": 0.0222,
+     "first_letter_differs_respelt_or_substituted": 0.0019,
+     "share_words_in_runs_pooled": 0.9658,
+     "windows": {
+      "1000": {
+       "n_windows": 255,
+       "0": 0.031,
+       "1": 0.071,
+       "2": 0.169,
+       "3+": 0.729
+      },
+      "3000": {
+       "n_windows": 85,
+       "0": 0.0,
+       "1": 0.0,
+       "2": 0.0,
+       "3+": 1.0
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.5,
+     "median_pair": 0.0912
+    },
+    "M858_K": {
+     "n_pairs": 6,
+     "body_words": 752975,
+     "events": 10143,
+     "events_per_10_words_pooled": 0.1347,
+     "events_per_10_words_median": 0.0231,
+     "events_per_10_words_iqr": [
+      0.017,
+      0.0387
+     ],
+     "events_per_10_words_min_max": [
+      0.0121,
+      0.2227
+     ],
+     "small_events_per_10_words_pooled": 0.1141,
+     "size_mix_share": {
+      "+1": 0.444,
+      "-1": 0.25,
+      "+-2": 0.152,
+      "3..12": 0.127,
+      "13..42": 0.01,
+      ">42": 0.016
+     },
+     "first_letter_differs_pooled": 0.048,
+     "first_letter_differs_respelt_or_substituted": 0.0052,
+     "share_words_in_runs_pooled": 0.935,
+     "windows": {
+      "1000": {
+       "n_windows": 750,
+       "0": 0.128,
+       "1": 0.109,
+       "2": 0.072,
+       "3+": 0.691
+      },
+      "3000": {
+       "n_windows": 247,
+       "0": 0.04,
+       "1": 0.02,
+       "2": 0.036,
+       "3+": 0.903
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.167,
+     "median_pair": 0.0231
+    },
+    "old_11": {
+     "n_pairs": 11,
+     "body_words": 693435,
+     "events": 1574,
+     "events_per_10_words_pooled": 0.0227,
+     "events_per_10_words_median": 0.0069,
+     "events_per_10_words_iqr": [
+      0.0063,
+      0.0181
+     ],
+     "events_per_10_words_min_max": [
+      0.0019,
+      0.0488
+     ],
+     "small_events_per_10_words_pooled": 0.0207,
+     "size_mix_share": {
+      "+1": 0.378,
+      "-1": 0.483,
+      "+-2": 0.05,
+      "3..12": 0.055,
+      "13..42": 0.018,
+      ">42": 0.016
+     },
+     "first_letter_differs_pooled": 0.0155,
+     "first_letter_differs_respelt_or_substituted": 0.0021,
+     "share_words_in_runs_pooled": 0.9761,
+     "windows": {
+      "1000": {
+       "n_windows": 688,
+       "0": 0.282,
+       "1": 0.189,
+       "2": 0.16,
+       "3+": 0.369
+      },
+      "3000": {
+       "n_windows": 223,
+       "0": 0.09,
+       "1": 0.112,
+       "2": 0.099,
+       "3+": 0.7
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.0,
+     "median_pair": 0.0069
+    },
+    "restated_17": {
+     "n_pairs": 17,
+     "body_words": 1446410,
+     "events": 11717,
+     "events_per_10_words_pooled": 0.081,
+     "events_per_10_words_median": 0.0156,
+     "events_per_10_words_iqr": [
+      0.0068,
+      0.0249
+     ],
+     "events_per_10_words_min_max": [
+      0.0019,
+      0.2227
+     ],
+     "small_events_per_10_words_pooled": 0.0693,
+     "size_mix_share": {
+      "+1": 0.435,
+      "-1": 0.281,
+      "+-2": 0.139,
+      "3..12": 0.118,
+      "13..42": 0.011,
+      ">42": 0.016
+     },
+     "first_letter_differs_pooled": 0.0324,
+     "first_letter_differs_respelt_or_substituted": 0.0037,
+     "share_words_in_runs_pooled": 0.9547,
+     "windows": {
+      "1000": {
+       "n_windows": 1438,
+       "0": 0.202,
+       "1": 0.147,
+       "2": 0.114,
+       "3+": 0.537
+      },
+      "3000": {
+       "n_windows": 470,
+       "0": 0.064,
+       "1": 0.064,
+       "2": 0.066,
+       "3+": 0.806
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.059,
+     "median_pair": 0.0156
+    },
+    "restated_17_plus_primary": {
+     "n_pairs": 31,
+     "body_words": 3013815,
+     "events": 18370,
+     "events_per_10_words_pooled": 0.061,
+     "events_per_10_words_median": 0.0258,
+     "events_per_10_words_iqr": [
+      0.0105,
+      0.0444
+     ],
+     "events_per_10_words_min_max": [
+      0.0019,
+      0.2227
+     ],
+     "small_events_per_10_words_pooled": 0.051,
+     "size_mix_share": {
+      "+1": 0.334,
+      "-1": 0.387,
+      "+-2": 0.115,
+      "3..12": 0.118,
+      "13..42": 0.02,
+      ">42": 0.026
+     },
+     "first_letter_differs_pooled": 0.0234,
+     "first_letter_differs_respelt_or_substituted": 0.0024,
+     "share_words_in_runs_pooled": 0.9665,
+     "windows": {
+      "1000": {
+       "n_windows": 2996,
+       "0": 0.161,
+       "1": 0.149,
+       "2": 0.122,
+       "3+": 0.567
+      },
+      "3000": {
+       "n_windows": 985,
+       "0": 0.042,
+       "1": 0.052,
+       "2": 0.066,
+       "3+": 0.841
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.129,
+     "median_pair": 0.0258
+    },
+    "restated_17_plus_primary_and_suspects": {
+     "n_pairs": 36,
+     "body_words": 3695388,
+     "events": 19999,
+     "events_per_10_words_pooled": 0.0541,
+     "events_per_10_words_median": 0.026,
+     "events_per_10_words_iqr": [
+      0.0125,
+      0.0429
+     ],
+     "events_per_10_words_min_max": [
+      0.0019,
+      0.2227
+     ],
+     "small_events_per_10_words_pooled": 0.0458,
+     "size_mix_share": {
+      "+1": 0.319,
+      "-1": 0.419,
+      "+-2": 0.107,
+      "3..12": 0.111,
+      "13..42": 0.019,
+      ">42": 0.024
+     },
+     "first_letter_differs_pooled": 0.0196,
+     "first_letter_differs_respelt_or_substituted": 0.0021,
+     "share_words_in_runs_pooled": 0.9713,
+     "windows": {
+      "1000": {
+       "n_windows": 3675,
+       "0": 0.165,
+       "1": 0.162,
+       "2": 0.14,
+       "3+": 0.533
+      },
+      "3000": {
+       "n_windows": 1210,
+       "0": 0.036,
+       "1": 0.051,
+       "2": 0.072,
+       "3+": 0.84
+      }
+     },
+     "share_of_pairs_above_beale_0.062": 0.111,
+     "median_pair": 0.026
+    }
+   }
+  },
+  "per_pair": {
+   "events_per_10_words_h1": {
+    "P01": 0.0534,
+    "P02": 0.0459,
+    "P03": 0.0113,
+    "P04": 0.0958,
+    "P05": 0.0312,
+    "P06": 0.0224,
+    "P07": 0.0261,
+    "P08": 0.0416,
+    "P09": 0.1558,
+    "P10": 0.0105,
+    "P11": 0.0433,
+    "P12": 0.0431,
+    "P13": 0.0492,
+    "P14": 0.0293,
+    "P15": 0.0686,
+    "P16": 0.0755,
+    "P17": 0.0299,
+    "P18": 0.0607,
+    "P19": 0.0083,
+    "P20": 0.0493,
+    "H01": 0.0293
+   },
+   "B3_rate_arm_B": {
+    "P01": 0.417,
+    "P02": 0.083,
+    "P03": 0.333,
+    "P04": 0.25,
+    "P05": 0.417,
+    "P06": 0.5,
+    "P07": 0.083,
+    "P08": 0.417,
+    "P09": 0.083,
+    "P10": 0.5,
+    "P11": 0.75,
+    "P12": 0.25,
+    "P13": 0.333,
+    "P14": 0.5,
+    "P15": 0.0,
+    "P16": 0.417,
+    "P17": 0.5,
+    "P18": 0.25,
+    "P19": 0.417,
+    "P20": 0.583,
+    "H01": 0.667
+   },
+   "B1p2_rate_arm_B": {
+    "P01": 0.0,
+    "P02": 0.0,
+    "P03": 0.0,
+    "P04": 0.0,
+    "P05": 0.083,
+    "P06": 0.0,
+    "P07": 0.0,
+    "P08": 0.0,
+    "P09": 0.0,
+    "P10": 0.167,
+    "P11": 0.083,
+    "P12": 0.167,
+    "P13": 0.083,
+    "P14": 0.083,
+    "P15": 0.0,
+    "P16": 0.0,
+    "P17": 0.0,
+    "P18": 0.0,
+    "P19": 0.0,
+    "P20": 0.0,
+    "H01": 0.083
+   }
+  },
+  "decisions": {
+   "R1_reproduction_ok": true,
+   "B3": {
+    "pairs_in_row": 31,
+    "D1_usable_alone": false,
+    "arm_A": {
+     "rate": 0.4194,
+     "conservative95": [
+      0.3145,
+      0.5242
+     ],
+     "band_interval": "straddles too weak to decide / evidence against",
+     "determined": false,
+     "M858_rate": 0.57,
+     "difference": -0.1506,
+     "moves": true
+    },
+    "arm_B": {
+     "rate": 0.422,
+     "conservative95": [
+      0.3468,
+      0.4973
+     ],
+     "band_interval": "too weak to decide",
+     "determined": true,
+     "M858_rate": 0.5,
+     "difference": -0.078,
+     "moves": false
+    },
+    "pairs_needed_for_one_band_arm_A": {
+     "pairs_now": 31,
+     "rate": 0.419,
+     "pair_sd": 0.305,
+     "nearest_band_edge": 0.5,
+     "gap": 0.081,
+     "pairs_for_interval_clear_of_edge": 56
+    },
+    "pairs_needed_for_one_band_arm_B": {
+     "pairs_now": 31,
+     "rate": 0.422,
+     "pair_sd": 0.219,
+     "nearest_band_edge": 0.5,
+     "gap": 0.078,
+     "pairs_for_interval_clear_of_edge": 31
+    }
+   },
+   "B1_part2": {
+    "pairs_in_row": 31,
+    "D1_usable_alone": true,
+    "arm_A": {
+     "rate": 0.0565,
+     "conservative95": [
+      0.0161,
+      0.1119
+     ],
+     "band_interval": "too weak to decide",
+     "determined": true,
+     "M858_rate": 0.04,
+     "difference": 0.0165,
+     "moves": false
+    },
+    "arm_B": {
+     "rate": 0.043,
+     "conservative95": [
+      0.0215,
+      0.0687
+     ],
+     "band_interval": "too weak to decide",
+     "determined": true,
+     "M858_rate": 0.05,
+     "difference": -0.007,
+     "moves": false
+    },
+    "pairs_needed_for_one_band_arm_A": {
+     "pairs_now": 31,
+     "rate": 0.056,
+     "pair_sd": 0.124,
+     "nearest_band_edge": 0.5,
+     "gap": 0.444,
+     "pairs_for_interval_clear_of_edge": 1
+    },
+    "pairs_needed_for_one_band_arm_B": {
+     "pairs_now": 31,
+     "rate": 0.043,
+     "pair_sd": 0.064,
+     "nearest_band_edge": 0.5,
+     "gap": 0.457,
+     "pairs_for_interval_clear_of_edge": 1
+    }
+   }
+  }
+ },
+ "text_stats": {
+  "P01": {
+   "pages_expected": 906,
+   "pages_with_text": 906,
+   "missing": 0,
+   "pagequality_levels": {
+    "4": 369,
+    "0": 34,
+    "3": 503
+   }
+  },
+  "P02": {
+   "pages_expected": 1086,
+   "pages_with_text": 1086,
+   "missing": 0,
+   "pagequality_levels": {
+    "3": 937,
+    "0": 41,
+    "4": 105,
+    "1": 3
+   }
+  },
+  "P03": {
+   "pages_expected": 2190,
+   "pages_with_text": 2190,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 69,
+    "4": 698,
+    "3": 1423
+   }
+  },
+  "P04": {
+   "pages_expected": 898,
+   "pages_with_text": 898,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 25,
+    "4": 62,
+    "3": 811
+   }
+  },
+  "P05": {
+   "pages_expected": 406,
+   "pages_with_text": 406,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 14,
+    "3": 387,
+    "4": 5
+   }
+  },
+  "P06": {
+   "pages_expected": 235,
+   "pages_with_text": 235,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 14,
+    "4": 112,
+    "3": 109
+   }
+  },
+  "P07": {
+   "pages_expected": 836,
+   "pages_with_text": 836,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 73,
+    "4": 176,
+    "3": 587
+   }
+  },
+  "P08": {
+   "pages_expected": 222,
+   "pages_with_text": 222,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 13,
+    "4": 4,
+    "3": 205
+   }
+  },
+  "P09": {
+   "pages_expected": 294,
+   "pages_with_text": 294,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 11,
+    "4": 18,
+    "3": 265
+   }
+  },
+  "P10": {
+   "pages_expected": 1082,
+   "pages_with_text": 1082,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 40,
+    "4": 1042
+   }
+  },
+  "P11": {
+   "pages_expected": 1050,
+   "pages_with_text": 1050,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 39,
+    "4": 1011
+   }
+  },
+  "P12": {
+   "pages_expected": 608,
+   "pages_with_text": 608,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 16,
+    "4": 594
+   }
+  },
+  "P13": {
+   "pages_expected": 674,
+   "pages_with_text": 674,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 20,
+    "4": 655
+   }
+  },
+  "P14": {
+   "pages_expected": 934,
+   "pages_with_text": 934,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 35,
+    "4": 899
+   }
+  },
+  "P15": {
+   "pages_expected": 456,
+   "pages_with_text": 456,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 27,
+    "4": 57,
+    "3": 372
+   }
+  },
+  "P16": {
+   "pages_expected": 422,
+   "pages_with_text": 422,
+   "missing": 0,
+   "pagequality_levels": {
+    "4": 11,
+    "0": 15,
+    "3": 396
+   }
+  },
+  "P17": {
+   "pages_expected": 388,
+   "pages_with_text": 388,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 15,
+    "4": 22,
+    "3": 351
+   }
+  },
+  "P18": {
+   "pages_expected": 1082,
+   "pages_with_text": 1082,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 44,
+    "4": 35,
+    "3": 1003
+   }
+  },
+  "P19": {
+   "pages_expected": 1096,
+   "pages_with_text": 1096,
+   "missing": 0,
+   "pagequality_levels": {
+    "4": 817,
+    "0": 43,
+    "3": 236
+   }
+  },
+  "P20": {
+   "pages_expected": 230,
+   "pages_with_text": 230,
+   "missing": 0,
+   "pagequality_levels": {
+    "0": 13,
+    "3": 211,
+    "4": 6
+   }
+  }
+ },
+ "fetch_totals": [
+  [
+   "P01",
+   906,
+   906,
+   723200,
+   801815,
+   1075558
+  ],
+  [
+   "P02",
+   1086,
+   1086,
+   1061040,
+   1153867,
+   1433300
+  ],
+  [
+   "P03",
+   2190,
+   2190,
+   1936490,
+   2127448,
+   2675634
+  ],
+  [
+   "P04",
+   898,
+   898,
+   905829,
+   986136,
+   1234859
+  ],
+  [
+   "P05",
+   406,
+   406,
+   487315,
+   523443,
+   674486
+  ],
+  [
+   "P06",
+   235,
+   235,
+   174735,
+   195633,
+   252077
+  ],
+  [
+   "P07",
+   836,
+   836,
+   966096,
+   1036563,
+   1230892
+  ],
+  [
+   "P08",
+   222,
+   222,
+   237634,
+   257389,
+   329873
+  ],
+  [
+   "P09",
+   294,
+   294,
+   472316,
+   498954,
+   573313
+  ],
+  [
+   "P10",
+   1082,
+   1082,
+   926243,
+   1017910,
+   1290767
+  ],
+  [
+   "P11",
+   1050,
+   1050,
+   923245,
+   1014809,
+   1298460
+  ],
+  [
+   "P12",
+   608,
+   608,
+   478100,
+   532507,
+   713966
+  ],
+  [
+   "P13",
+   674,
+   674,
+   474870,
+   536506,
+   736709
+  ],
+  [
+   "P14",
+   934,
+   934,
+   727096,
+   809569,
+   1072415
+  ],
+  [
+   "P15",
+   456,
+   456,
+   431315,
+   471877,
+   597153
+  ],
+  [
+   "P16",
+   422,
+   422,
+   444768,
+   482329,
+   592288
+  ],
+  [
+   "P17",
+   388,
+   388,
+   531098,
+   563726,
+   686889
+  ],
+  [
+   "P18",
+   1082,
+   1082,
+   994858,
+   1087329,
+   1378298
+  ],
+  [
+   "P19",
+   1096,
+   1096,
+   1036996,
+   1133126,
+   1437080
+  ],
+  [
+   "P20",
+   230,
+   230,
+   181581,
+   202036,
+   260658
+  ]
+ ]
+}

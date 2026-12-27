@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-07 10:46:28",
+ "mirror_books": 3604,
+ "ok_books_in_snapshot": 61722,
+ "candidates_by_target": {
+  "B3": 21390,
+  "B1_part2": 20634
+ },
+ "candidate_list_sha256": "17da5f19412589900749f2aa8fdeeff1e1bebbddebb504c91e6922647991663c",
+ "stored_file_candidates_in_mirror_books": 0,
+ "family_check": {
+  "B3": {
+   "stored_refined": 348383,
+   "unrefined_listed": 21390,
+   "sum": 369773,
+   "family_K": 369773
+  },
+  "B1_part2": {
+   "stored_refined": 340819,
+   "unrefined_listed": 20634,
+   "sum": 361453,
+   "family_K": 361453
+  }
+ },
+ "snapshot_candidates_total": {
+  "B3": 369773,
+  "B1_part2": 361453
+ },
+ "text_status_by_book_and_stat": {
+  "quad|no stream": 2,
+  "quad|same length": 3332,
+  "quad|stream longer (truncated scan text)": 270,
+  "quad_hs|no stream": 2,
+  "quad_hs|same length": 3254,
+  "quad_hs|stream longer (truncated scan text)": 270
+ },
+ "candidates_by_target_stratum_text": {
+  "B1_part2|large|no stream": 12,
+  "B1_part2|large|same length": 12129,
+  "B1_part2|large|stream longer (truncated scan text)": 1536,
+  "B1_part2|mid|same length": 6423,
+  "B1_part2|mid|stream longer (truncated scan text)": 84,
+  "B1_part2|short|same length": 447,
+  "B1_part2|untestable|same length": 3,
+  "B3|large|no stream": 12,
+  "B3|large|same length": 12129,
+  "B3|large|stream longer (truncated scan text)": 1536,
+  "B3|mid|same length": 7359,
+  "B3|mid|stream longer (truncated scan text)": 84,
+  "B3|short|same length": 267,
+  "B3|untestable|same length": 3
+ },
+ "books_without_stream": [
+  3900,
+  23646
+ ],
+ "snapshot_sha256": "bb560e3101deeba7740b12b084084d56e6defa6a9c51cbb828b01c1939ff6280",
+ "k0_file_sha256": "9b4ce5852f5fc5d412078ecfb3e6cb5ddd0da4f30082ca2bb86573a8d8c801e9"
+}

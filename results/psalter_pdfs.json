@@ -1,0 +1,1398 @@
+{
+ "texts": {
+  "1795": {
+   "stats": {
+    "headings": 140,
+    "numerals": 2334,
+    "continuations": 4992,
+    "skipped_lines": 0,
+    "heads": [
+     "i.",
+     "in.",
+     "iv.",
+     "v.",
+     "vi.",
+     "vii.",
+     "vit.",
+     "ix.",
+     "x.",
+     "xi.",
+     "xiii.",
+     "xi.",
+     "xiv.",
+     "xv.",
+     "xvi.",
+     "xvii.",
+     "xviii.",
+     "xix.",
+     "xx.",
+     "xxi.",
+     "xxii.",
+     "xxiii,",
+     "xxiv.",
+     "xxv.",
+     "xxvi.",
+     "xxvil.",
+     "xxviii.",
+     "xxix.",
+     "xxx.",
+     "xxxi.",
+     "xxxit.",
+     "xxxii.",
+     "xxxiv.",
+     "xxxv.",
+     "xxxvi.",
+     "xxxvii.",
+     "xxxviit.",
+     "xxxix.",
+     "xl",
+     "xl.",
+     "xliii,",
+     "xliv.",
+     "xlv.",
+     "xlvi.",
+     "xvii.",
+     "xlviii.",
+     "xlix.",
+     "1.",
+     "lii.",
+     "li.",
+     "liv.",
+     "tv.",
+     "lvi.",
+     "Iviit.",
+     "Ix.",
+     "lx1.",
+     "Ixii.",
+     "Ixiii.",
+     "Ixiv.",
+     "Ixv.",
+     "Ixvi.",
+     "Ixvu.",
+     "Ixviii:",
+     "Ixix.",
+     "Ixx.",
+     "Ixxi.",
+     "Ixxit.",
+     "Ixxiii.",
+     "Ixxiv.",
+     "Ixxv.",
+     "Ixxvi.",
+     "Ixxvit.",
+     "Ixxviit.",
+     "Ixxix.",
+     "Ixxx.",
+     "Ixxxi.",
+     "Ixxxi1.",
+     "Ixxxiii.",
+     "Ixxxiv.",
+     "Ixxxv.",
+     "Ixxxvi.",
+     "Ixxxvii.",
+     "Ixxxvili.",
+     "Ixxxix.",
+     "xc.",
+     "xci.",
+     "xcii.",
+     "xciv.",
+     "xev.",
+     "xevi.",
+     "xevit.",
+     "xeviit.",
+     "ci.",
+     "citi.",
+     "citi.",
+     "civ.",
+     "cv.",
+     "evi.",
+     "cvii.",
+     "eviti.",
+     "cix.",
+     "cx.",
+     "cxi.",
+     "cxii.",
+     "cxiii.",
+     "cxiv.",
+     "cxv.",
+     "cxvi.",
+     "cxvit.",
+     "cxviit.",
+     "cxix.",
+     "cxx.",
+     "cxxi.",
+     "cxxii.",
+     "cxxili.",
+     "exxiv.",
+     "cxxv.",
+     "exxvi.",
+     "exxvii,",
+     "cxxix.",
+     "cxxx.",
+     "cxxxi.",
+     "cxxxit.",
+     "cxxxi.",
+     "cxxxiv.",
+     "cxxxv.",
+     "cxxxvi.",
+     "cxxxvit.",
+     "cxxxvitl.",
+     "cxxxix.",
+     "cxl.",
+     "cxli.",
+     "cxliti.",
+     "cxliv.",
+     "cxlv.",
+     "cxlvi.",
+     "cxlvii.",
+     "exlvui.",
+     "cxlix.",
+     "cl."
+    ]
+   },
+   "noise": {
+    "ref_words": 44625,
+    "ocr_words": 45005,
+    "match": 41021,
+    "ins": 1036,
+    "del": 716,
+    "sub": 2888,
+    "sub_wrong_initial": 1375,
+    "gap_ref_words": 0,
+    "gap_ocr_words": 60,
+    "gaps": [
+     {
+      "ocr_from": 2905,
+      "ocr_words": 60,
+      "ref_from": 2883,
+      "ref_words": 0
+     }
+    ],
+    "covered_ref_words": 44625,
+    "events": 4640,
+    "events_per_ref_word": 0.10398,
+    "word_match_rate": 0.9192,
+    "initial_error_rate": 0.0701,
+    "vocab_miss_rate": 0.0423,
+    "verses": 2452,
+    "ref_verses": 2508,
+    "psalms_found": 140
+   },
+   "variant_choice": {
+    "flat": 52,
+    "raw": 11
+   },
+   "words": {
+    "psalms": 140,
+    "verses": 2452,
+    "sidebars": 1799,
+    "words_hs1": 45005,
+    "words_hs2": 45115,
+    "verse_units": 2452,
+    "half_units": 3276,
+    "sidebar_per_word": 0.03997,
+    "targets_by_stream": {
+     "hs1": [
+      "B3",
+      "B1",
+      "B1_part2",
+      "B1_in_key"
+     ],
+     "hs2": [
+      "B3",
+      "B1",
+      "B1_part2",
+      "B1_in_key"
+     ],
+     "verse": [
+      "B3",
+      "B1_in_key"
+     ],
+     "half": [
+      "B3",
+      "B1",
+      "B1_part2",
+      "B1_in_key"
+     ]
+    }
+   }
+  },
+  "1845": {
+   "stats": {
+    "headings": 150,
+    "numerals": 2313,
+    "continuations": 3668,
+    "skipped_lines": 0,
+    "heads": [
+     "i.",
+     "ii.",
+     "ili.",
+     "iv.",
+     "v.",
+     "vi.",
+     "vii.",
+     "viii.",
+     "ix.",
+     "x.",
+     "xi.",
+     "xii.",
+     "xiii.",
+     "xiv.",
+     "xv.",
+     "xvi.",
+     "xvii.",
+     "xviii.",
+     "xix.",
+     "xx.",
+     "xxi.",
+     "xxii.",
+     "xxiii.",
+     "xxiv.",
+     "xxv.",
+     "xxvi.",
+     "xxvii.",
+     "xxviii.",
+     "xxix.",
+     "xxx.",
+     "xxxi.",
+     "xxxii.",
+     "xxxili.",
+     "xxxiv.",
+     "xxxv.",
+     "xxxvi.",
+     "xxxvii.",
+     "xxxviii.",
+     "xxxix.",
+     "xl.",
+     "xli.",
+     "xlii.",
+     "xliii.",
+     "xliv.",
+     "xlv.",
+     "xlvi.",
+     "xlvii.",
+     "xlviii.",
+     "xlix.",
+     "1.",
+     "li.",
+     "lii.",
+     "lili.",
+     "liv.",
+     "lv.",
+     "lvi.",
+     "Ivii.",
+     "lviii.",
+     "lix.",
+     "lx.",
+     "lxi.",
+     "Ixii.",
+     "Ixili.",
+     "lxiv.",
+     "Ixv.",
+     "Ixvi.",
+     "Ixvii.",
+     "Ixvili.",
+     "lxix.",
+     "Ixx.",
+     "Ixxi.",
+     "Ixxii.",
+     "Ixxiii.",
+     "Ixxiv.",
+     "Ixxv.",
+     "lxxvi.",
+     "Ixxvii.",
+     "Ixxviii.",
+     "Ixxix.",
+     "Ixxx.",
+     "Ixxxi.",
+     "Ixxxii.",
+     "Ixxxiii.",
+     "Ixxxiv.",
+     "Ixxxv.",
+     "Ixxxvi.",
+     "Ixxxvii.",
+     "Ixxxvili.",
+     "Ixxxix.",
+     "xe.",
+     "xci.",
+     "xcii.",
+     "xciil.",
+     "xciv.",
+     "xev.",
+     "xcvi.",
+     "xcvii.",
+     "xevilt.",
+     "xcix.",
+     "c.",
+     "ci.",
+     "cii.",
+     "citi.",
+     "civ.",
+     "cv.",
+     "cvi.",
+     "evii.",
+     "eviii.",
+     "cix.",
+     "cx.",
+     "exi.",
+     "exii.",
+     "cxiii.",
+     "exiv.",
+     "exv.",
+     "exvi.",
+     "exvii.",
+     "exvill.",
+     "cxix.",
+     "cxx.",
+     "ecxxi.",
+     "cxxii.",
+     "exxiii.",
+     "cxxiv.",
+     "cxxv.",
+     "exxvi.",
+     "exxvil.",
+     "exxvili.",
+     "cxxix.",
+     "cxxx.",
+     "cxxxi.",
+     "cxxxli.",
+     "cxxxiii.",
+     "cxxxiv.",
+     "cxxxv.",
+     "cxxxvi.",
+     "cxxxvii.",
+     "cxxxvill.",
+     "cxxxix.",
+     "cxl.",
+     "cxli.",
+     "ecxlii.",
+     "ecxliii.",
+     "cxliv.",
+     "clxv.",
+     "cxlvi.",
+     "ecxlvii.",
+     "cxlviii.",
+     "cxlix.",
+     "cl."
+    ]
+   },
+   "noise": {
+    "ref_words": 44625,
+    "ocr_words": 44797,
+    "match": 42587,
+    "ins": 471,
+    "del": 361,
+    "sub": 1677,
+    "sub_wrong_initial": 593,
+    "gap_ref_words": 0,
+    "gap_ocr_words": 62,
+    "gaps": [
+     {
+      "ocr_from": 2890,
+      "ocr_words": 62,
+      "ref_from": 2883,
+      "ref_words": 0
+     }
+    ],
+    "covered_ref_words": 44625,
+    "events": 2509,
+    "events_per_ref_word": 0.05622,
+    "word_match_rate": 0.9543,
+    "initial_error_rate": 0.0319,
+    "vocab_miss_rate": 0.0233,
+    "verses": 2429,
+    "ref_verses": 2508,
+    "psalms_found": 150
+   },
+   "variant_choice": {
+    "flat": 152,
+    "raw": 30
+   },
+   "words": {
+    "psalms": 150,
+    "verses": 2429,
+    "sidebars": 856,
+    "words_hs1": 44797,
+    "words_hs2": 44935,
+    "verse_units": 2429,
+    "half_units": 3571,
+    "sidebar_per_word": 0.01911,
+    "targets_by_stream": {
+     "hs1": [
+      "B3",
+      "B1",
+      "B1_part2",
+      "B1_in_key"
+     ],
+     "hs2": [
+      "B3",
+      "B1",
+      "B1_part2",
+      "B1_in_key"
+     ],
+     "verse": [
+      "B3",
+      "B1_in_key"
+     ],
+     "half": [
+      "B3",
+      "B1",
+      "B1_part2",
+      "B1_in_key"
+     ]
+    }
+   }
+  }
+ },
+ "frozen": {
+  "1795": {
+   "frozen_at": "2026-12-08 13:15:00",
+   "thresholds": {
+    "t": "2026-12-08 13:14:44",
+    "alpha_fw": 0.01,
+    "families": [
+     "word",
+     "verse",
+     "half",
+     "restart",
+     "gain"
+    ],
+    "alpha_group": 0.002,
+    "family_starts": {
+     "word": 344314,
+     "restart": 1120,
+     "verse": 2631,
+     "half": 5021
+    },
+    "null_starts": {
+     "hs1|B3": 6604650,
+     "hs1|B1": 6315000,
+     "hs1|B1_part2": 6315000,
+     "hs1|B1_in_key": 6555900,
+     "hs2|B3": 6621150,
+     "hs2|B1": 6331500,
+     "hs2|B1_part2": 6331500,
+     "hs2|B1_in_key": 6572400,
+     "verse|B3": 1773600,
+     "verse|B1_in_key": 1383600,
+     "half|B3": 1151000,
+     "half|B1": 185500,
+     "half|B1_part2": 185500,
+     "half|B1_in_key": 988500
+    },
+    "null_max": {
+     "hs1|B3": 5.516060971957264,
+     "hs1|B1": 5.848041429669998,
+     "hs1|B1_part2": 5.362902805508869,
+     "hs1|B1_in_key": 5.771995622246579,
+     "hs2|B3": 5.339874231834606,
+     "hs2|B1": 5.591606874489556,
+     "hs2|B1_part2": 5.09014178862061,
+     "hs2|B1_in_key": 5.5657311107244665,
+     "verse|B3": 4.647326814953809,
+     "verse|B1_in_key": 4.778240562688231,
+     "half|B3": 4.028178806655751,
+     "half|B1": 3.952086627225801,
+     "half|B1_part2": 3.9031281260614663,
+     "half|B1_in_key": 4.407512414573953
+    },
+    "thr": {
+     "word": {
+      "fit": {
+       "hs1|B3": 6.635,
+       "hs1|B1": 6.648,
+       "hs1|B1_part2": 6.18,
+       "hs1|B1_in_key": 6.703,
+       "hs2|B3": 6.49,
+       "hs2|B1": 6.858,
+       "hs2|B1_part2": 6.284,
+       "hs2|B1_in_key": 6.916
+      },
+      "threshold": 7.0,
+      "floor": 7.0
+     },
+     "verse": {
+      "fit": {
+       "verse|B3": 4.77,
+       "verse|B1_in_key": 4.903
+      },
+      "threshold": 4.903,
+      "floor": 4.0
+     },
+     "half": {
+      "fit": {
+       "half|B3": 4.199,
+       "half|B1": 4.794,
+       "half|B1_part2": 4.643,
+       "half|B1_in_key": 4.636
+      },
+      "threshold": 4.794,
+      "floor": 4.0
+     },
+     "restart": {
+      "fit": {
+       "hs1|B3": 5.195,
+       "hs1|B1": 5.119,
+       "hs1|B1_part2": 4.829,
+       "hs1|B1_in_key": 5.164,
+       "hs2|B3": 5.13,
+       "hs2|B1": 5.196,
+       "hs2|B1_part2": 4.884,
+       "hs2|B1_in_key": 5.201
+      },
+      "threshold": 5.201,
+      "floor": 4.0
+     }
+    },
+    "gain": {
+     "B3": 2.231,
+     "B1_part2": 1.913
+    },
+    "refine_candidates": {
+     "B3": 6,
+     "B1_part2": 6
+    }
+   },
+   "power": {
+    "hs1|slip|B3": {
+     "k": 32,
+     "n": 40,
+     "power": 0.8,
+     "wilson": [
+      0.652,
+      0.895
+     ]
+    },
+    "hs1|noisy|B3": {
+     "k": 2,
+     "n": 40,
+     "power": 0.05,
+     "wilson": [
+      0.014,
+      0.165
+     ]
+    },
+    "hs1|exact|B3": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "hs1|restart|B3": {
+     "k": 1,
+     "n": 40,
+     "power": 0.025,
+     "wilson": [
+      0.004,
+      0.129
+     ]
+    },
+    "hs1|slip|B1": {
+     "k": 12,
+     "n": 40,
+     "power": 0.3,
+     "wilson": [
+      0.181,
+      0.454
+     ]
+    },
+    "hs1|noisy|B1": {
+     "k": 0,
+     "n": 40,
+     "power": 0.0,
+     "wilson": [
+      0.0,
+      0.088
+     ]
+    },
+    "hs1|exact|B1": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "hs1|restart|B1": {
+     "k": 0,
+     "n": 40,
+     "power": 0.0,
+     "wilson": [
+      0.0,
+      0.088
+     ]
+    },
+    "hs1|slip|B1_part2": {
+     "k": 17,
+     "n": 40,
+     "power": 0.425,
+     "wilson": [
+      0.285,
+      0.578
+     ]
+    },
+    "hs1|noisy|B1_part2": {
+     "k": 1,
+     "n": 40,
+     "power": 0.025,
+     "wilson": [
+      0.004,
+      0.129
+     ]
+    },
+    "hs1|exact|B1_part2": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "hs1|restart|B1_part2": {
+     "k": 0,
+     "n": 40,
+     "power": 0.0,
+     "wilson": [
+      0.0,
+      0.088
+     ]
+    },
+    "half|slip|B3": {
+     "k": 21,
+     "n": 40,
+     "power": 0.525,
+     "wilson": [
+      0.375,
+      0.671
+     ]
+    },
+    "half|exact|B3": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "verse|slip|B3": {
+     "k": 25,
+     "n": 40,
+     "power": 0.625,
+     "wilson": [
+      0.47,
+      0.758
+     ]
+    },
+    "verse|exact|B3": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "verse|slip|B1_in_key": {
+     "k": 19,
+     "n": 40,
+     "power": 0.475,
+     "wilson": [
+      0.329,
+      0.625
+     ]
+    },
+    "verse|exact|B1_in_key": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    }
+   },
+   "bands": {
+    "words, sliding|B3": {
+     "power": 0.05,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "words, sliding|B1": {
+     "power": 0.0,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "words, sliding|B1_part2": {
+     "power": 0.025,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "restart at a psalm|B3": {
+     "power": 0.025,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "restart at a psalm|B1": {
+     "power": 0.0,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "restart at a psalm|B1_part2": {
+     "power": 0.0,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "half-verse initials, sliding|B3": {
+     "power": 0.525,
+     "band_if_nothing_crosses": "evidence against"
+    },
+    "verse initials, sliding|B3": {
+     "power": 0.625,
+     "band_if_nothing_crosses": "evidence against"
+    },
+    "verse initials, sliding|B1_in_key": {
+     "power": 0.475,
+     "band_if_nothing_crosses": "too weak to decide"
+    }
+   },
+   "noise": {
+    "sidebars": 1799,
+    "words": 45005,
+    "rate": 0.03997,
+    "use": "events per word and wrong-initial rate in the noisy arm: every sidebar footnote taken as one event and one wrong initial (an upper bound on the 1928-to-1789 drift)"
+   }
+  },
+  "1845": {
+   "frozen_at": "2026-12-08 13:17:03",
+   "thresholds": {
+    "t": "2026-12-08 13:16:48",
+    "alpha_fw": 0.01,
+    "families": [
+     "word",
+     "verse",
+     "half",
+     "restart",
+     "gain"
+    ],
+    "alpha_group": 0.002,
+    "family_starts": {
+     "word": 342762,
+     "restart": 1200,
+     "verse": 2585,
+     "half": 6201
+    },
+    "null_starts": {
+     "hs1|B3": 6573450,
+     "hs1|B1": 6283800,
+     "hs1|B1_part2": 6283800,
+     "hs1|B1_in_key": 6524700,
+     "hs2|B3": 6594150,
+     "hs2|B1": 6304500,
+     "hs2|B1_part2": 6304500,
+     "hs2|B1_in_key": 6545400,
+     "verse|B3": 1746000,
+     "verse|B1_in_key": 1356000,
+     "half|B3": 1298500,
+     "half|B1": 333000,
+     "half|B1_part2": 333000,
+     "half|B1_in_key": 1136000
+    },
+    "null_max": {
+     "hs1|B3": 5.5631107179577794,
+     "hs1|B1": 5.484528223976635,
+     "hs1|B1_part2": 5.2076348195219735,
+     "hs1|B1_in_key": 5.758855682402432,
+     "hs2|B3": 5.271263937142084,
+     "hs2|B1": 5.980375419244334,
+     "hs2|B1_part2": 5.679775082662611,
+     "hs2|B1_in_key": 5.709112976864784,
+     "verse|B3": 4.659732398866581,
+     "verse|B1_in_key": 4.594702295741808,
+     "half|B3": 4.602345519351855,
+     "half|B1": 4.660435723653427,
+     "half|B1_part2": 4.341370377326927,
+     "half|B1_in_key": 4.518295010819937
+    },
+    "thr": {
+     "word": {
+      "fit": {
+       "hs1|B3": 6.532,
+       "hs1|B1": 6.664,
+       "hs1|B1_part2": 6.505,
+       "hs1|B1_in_key": 6.691,
+       "hs2|B3": 6.674,
+       "hs2|B1": 6.75,
+       "hs2|B1_part2": 6.195,
+       "hs2|B1_in_key": 6.78
+      },
+      "threshold": 7.0,
+      "floor": 7.0
+     },
+     "verse": {
+      "fit": {
+       "verse|B3": 4.886,
+       "verse|B1_in_key": 4.874
+      },
+      "threshold": 4.886,
+      "floor": 4.0
+     },
+     "half": {
+      "fit": {
+       "half|B3": 4.562,
+       "half|B1": 4.884,
+       "half|B1_part2": 5.091,
+       "half|B1_in_key": 4.507
+      },
+      "threshold": 5.091,
+      "floor": 4.0
+     },
+     "restart": {
+      "fit": {
+       "hs1|B3": 5.089,
+       "hs1|B1": 5.12,
+       "hs1|B1_part2": 4.961,
+       "hs1|B1_in_key": 5.127,
+       "hs2|B3": 5.136,
+       "hs2|B1": 5.109,
+       "hs2|B1_part2": 4.838,
+       "hs2|B1_in_key": 5.14
+      },
+      "threshold": 5.14,
+      "floor": 4.0
+     }
+    },
+    "gain": {
+     "B3": 2.231,
+     "B1_part2": 1.913
+    },
+    "refine_candidates": {
+     "B3": 6,
+     "B1_part2": 6
+    }
+   },
+   "power": {
+    "hs1|slip|B3": {
+     "k": 32,
+     "n": 40,
+     "power": 0.8,
+     "wilson": [
+      0.652,
+      0.895
+     ]
+    },
+    "hs1|noisy|B3": {
+     "k": 8,
+     "n": 40,
+     "power": 0.2,
+     "wilson": [
+      0.105,
+      0.348
+     ]
+    },
+    "hs1|exact|B3": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "hs1|restart|B3": {
+     "k": 4,
+     "n": 40,
+     "power": 0.1,
+     "wilson": [
+      0.04,
+      0.231
+     ]
+    },
+    "hs1|slip|B1": {
+     "k": 12,
+     "n": 40,
+     "power": 0.3,
+     "wilson": [
+      0.181,
+      0.454
+     ]
+    },
+    "hs1|noisy|B1": {
+     "k": 0,
+     "n": 40,
+     "power": 0.0,
+     "wilson": [
+      0.0,
+      0.088
+     ]
+    },
+    "hs1|exact|B1": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "hs1|restart|B1": {
+     "k": 0,
+     "n": 40,
+     "power": 0.0,
+     "wilson": [
+      0.0,
+      0.088
+     ]
+    },
+    "hs1|slip|B1_part2": {
+     "k": 16,
+     "n": 40,
+     "power": 0.4,
+     "wilson": [
+      0.263,
+      0.554
+     ]
+    },
+    "hs1|noisy|B1_part2": {
+     "k": 0,
+     "n": 40,
+     "power": 0.0,
+     "wilson": [
+      0.0,
+      0.088
+     ]
+    },
+    "hs1|exact|B1_part2": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "hs1|restart|B1_part2": {
+     "k": 0,
+     "n": 40,
+     "power": 0.0,
+     "wilson": [
+      0.0,
+      0.088
+     ]
+    },
+    "half|slip|B3": {
+     "k": 21,
+     "n": 40,
+     "power": 0.525,
+     "wilson": [
+      0.375,
+      0.671
+     ]
+    },
+    "half|exact|B3": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "verse|slip|B3": {
+     "k": 23,
+     "n": 40,
+     "power": 0.575,
+     "wilson": [
+      0.422,
+      0.715
+     ]
+    },
+    "verse|exact|B3": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    },
+    "verse|slip|B1_in_key": {
+     "k": 13,
+     "n": 40,
+     "power": 0.325,
+     "wilson": [
+      0.201,
+      0.48
+     ]
+    },
+    "verse|exact|B1_in_key": {
+     "k": 8,
+     "n": 8,
+     "power": 1.0,
+     "wilson": [
+      0.676,
+      1.0
+     ]
+    }
+   },
+   "bands": {
+    "words, sliding|B3": {
+     "power": 0.2,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "words, sliding|B1": {
+     "power": 0.0,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "words, sliding|B1_part2": {
+     "power": 0.0,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "restart at a psalm|B3": {
+     "power": 0.1,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "restart at a psalm|B1": {
+     "power": 0.0,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "restart at a psalm|B1_part2": {
+     "power": 0.0,
+     "band_if_nothing_crosses": "too weak to decide"
+    },
+    "half-verse initials, sliding|B3": {
+     "power": 0.525,
+     "band_if_nothing_crosses": "evidence against"
+    },
+    "verse initials, sliding|B3": {
+     "power": 0.575,
+     "band_if_nothing_crosses": "evidence against"
+    },
+    "verse initials, sliding|B1_in_key": {
+     "power": 0.325,
+     "band_if_nothing_crosses": "too weak to decide"
+    }
+   },
+   "noise": {
+    "sidebars": 856,
+    "words": 44797,
+    "rate": 0.01911,
+    "use": "events per word and wrong-initial rate in the noisy arm: every sidebar footnote taken as one event and one wrong initial (an upper bound on the 1928-to-1789 drift)"
+   }
+  }
+ },
+ "freeze_commit": {
+  "1795": "c4d6692",
+  "1845": "c4d6692"
+ },
+ "scan": {
+  "1795": {
+   "cells": {
+    "hs1|B3": {
+     "n": 44031,
+     "z_top": 4.564,
+     "start": 27134,
+     "refine": {
+      "start": 27120,
+      "z_raw": 4.457,
+      "z_const": 4.457,
+      "z_ref": 5.982,
+      "gain": 1.524,
+      "slips": 8,
+      "decoded": "iootmhtwrataltliatshitethatiatittasilhtthorahtsalsoahtstirltsahhtmmsattatwstsersatswathetsistthbatavanhhclatasrreasahett",
+      "above_threshold": false
+     },
+     "restart": {
+      "z_top": 2.646,
+      "psalm_index": 77,
+      "n": 135
+     }
+    },
+    "hs1|B1": {
+     "n": 42100,
+     "z_top": 4.329,
+     "start": 27089,
+     "restart": {
+      "z_top": 3.038,
+      "psalm_index": 91,
+      "n": 129
+     }
+    },
+    "hs1|B1_part2": {
+     "n": 42100,
+     "z_top": 4.488,
+     "start": 27089,
+     "refine": {
+      "start": 27170,
+      "z_raw": 3.982,
+      "z_const": 3.982,
+      "z_ref": 4.394,
+      "gain": 0.412,
+      "slips": 2,
+      "decoded": "tpmeiarotithhaeentotcwhwiwdmiwbatthadiwtwsksthsbaheabstoswiataestowtisnhettatemhhittatasasiiftsmdtmhhowfawsiotlawicmmtah",
+      "above_threshold": false
+     },
+     "restart": {
+      "z_top": 3.524,
+      "psalm_index": 91,
+      "n": 129
+     }
+    },
+    "hs1|B1_in_key": {
+     "n": 43706,
+     "z_top": 4.411,
+     "start": 27155,
+     "restart": {
+      "z_top": 3.064,
+      "psalm_index": 91,
+      "n": 134
+     }
+    },
+    "hs2|B3": {
+     "n": 44141,
+     "z_top": 4.814,
+     "start": 27191,
+     "refine": {
+      "start": 18259,
+      "z_raw": 4.584,
+      "z_const": 4.584,
+      "z_ref": 5.209,
+      "gain": 0.626,
+      "slips": 6,
+      "decoded": "gosasimohtshwsospsittlsfbtttyatitseettitmshtamhutleaisaighttttmwdattyghtwattlthlasmassaafattgpittsttstmihtattehtttthttas",
+      "above_threshold": false
+     },
+     "restart": {
+      "z_top": 3.043,
+      "psalm_index": 60,
+      "n": 135
+     }
+    },
+    "hs2|B1": {
+     "n": 42210,
+     "z_top": 4.71,
+     "start": 27180,
+     "restart": {
+      "z_top": 2.757,
+      "psalm_index": 69,
+      "n": 129
+     }
+    },
+    "hs2|B1_part2": {
+     "n": 42210,
+     "z_top": 4.14,
+     "start": 4794,
+     "refine": {
+      "start": 27171,
+      "z_raw": 4.115,
+      "z_const": 4.115,
+      "z_ref": 4.628,
+      "gain": 0.512,
+      "slips": 1,
+      "decoded": "faalahiasnljowotoablitisittwatbatattwtgtaskwftnmullmsitlisttthootuswoituobtwaohaihafmsaitslhstihteohadtafachslesskrthtti",
+      "above_threshold": false
+     },
+     "restart": {
+      "z_top": 2.824,
+      "psalm_index": 125,
+      "n": 129
+     }
+    },
+    "hs2|B1_in_key": {
+     "n": 43816,
+     "z_top": 4.809,
+     "start": 27180,
+     "restart": {
+      "z_top": 2.824,
+      "psalm_index": 69,
+      "n": 134
+     }
+    },
+    "verse|B3": {
+     "n": 1478,
+     "z_top": 3.254,
+     "start": 964
+    },
+    "verse|B1_in_key": {
+     "n": 1153,
+     "z_top": 3.367,
+     "start": 166
+    },
+    "half|B3": {
+     "n": 2302,
+     "z_top": 3.647,
+     "start": 2034
+    },
+    "half|B1": {
+     "n": 371,
+     "z_top": 2.699,
+     "start": 308
+    },
+    "half|B1_part2": {
+     "n": 371,
+     "z_top": 2.717,
+     "start": 271
+    },
+    "half|B1_in_key": {
+     "n": 1977,
+     "z_top": 3.102,
+     "start": 1418
+    }
+   },
+   "hits": []
+  },
+  "1845": {
+   "cells": {
+    "hs1|B3": {
+     "n": 43823,
+     "z_top": 4.509,
+     "start": 26954,
+     "refine": {
+      "start": 26955,
+      "z_raw": 4.509,
+      "z_const": 4.509,
+      "z_ref": 5.514,
+      "gain": 1.005,
+      "slips": 4,
+      "decoded": "rehtotthssaiatbcstsstaiitfwmtshtohtolermhofsthialstetewrrsnssahdtotithsatsitshssttishattiwwrhutattsotahtantlststafsisaft",
+      "above_threshold": false
+     },
+     "restart": {
+      "z_top": 2.314,
+      "psalm_index": 40,
+      "n": 145
+     }
+    },
+    "hs1|B1": {
+     "n": 41892,
+     "z_top": 4.664,
+     "start": 26936,
+     "restart": {
+      "z_top": 2.67,
+      "psalm_index": 74,
+      "n": 138
+     }
+    },
+    "hs1|B1_part2": {
+     "n": 41892,
+     "z_top": 4.041,
+     "start": 26940,
+     "refine": {
+      "start": 26941,
+      "z_raw": 4.041,
+      "z_const": 4.041,
+      "z_ref": 4.435,
+      "gain": 0.393,
+      "slips": 1,
+      "decoded": "asntigratimttettoatmaihfthatthhgittottlushmtishmottthiiddftoeathcsfgpdstusshtththttfttelthohotfoasfmffhhwstthmotdsuaacth",
+      "above_threshold": false
+     },
+     "restart": {
+      "z_top": 2.227,
+      "psalm_index": 103,
+      "n": 138
+     }
+    },
+    "hs1|B1_in_key": {
+     "n": 43498,
+     "z_top": 4.668,
+     "start": 26936,
+     "restart": {
+      "z_top": 2.703,
+      "psalm_index": 74,
+      "n": 144
+     }
+    },
+    "hs2|B3": {
+     "n": 43961,
+     "z_top": 4.204,
+     "start": 18142,
+     "refine": {
+      "start": 18143,
+      "z_raw": 4.204,
+      "z_const": 4.204,
+      "z_ref": 5.257,
+      "gain": 1.052,
+      "slips": 5,
+      "decoded": "gotasimohthhlsoswatttisfbtttyatstseetgitmsrthmhutleaisaighttttmwdattyawtwattlthlaasashhafattapittsttstmistahtehittthttoa",
+      "above_threshold": false
+     },
+     "restart": {
+      "z_top": 2.593,
+      "psalm_index": 65,
+      "n": 145
+     }
+    },
+    "hs2|B1": {
+     "n": 42030,
+     "z_top": 4.789,
+     "start": 27012,
+     "restart": {
+      "z_top": 3.265,
+      "psalm_index": 74,
+      "n": 138
+     }
+    },
+    "hs2|B1_part2": {
+     "n": 42030,
+     "z_top": 4.248,
+     "start": 18384,
+     "refine": {
+      "start": 27026,
+      "z_raw": 4.038,
+      "z_const": 4.038,
+      "z_ref": 5.173,
+      "gain": 1.134,
+      "slips": 3,
+      "decoded": "tssnattoratwstofagttivaansowtswetiriulusosehtohftonthsdaealittobsoashetmihhtioghatiatstiahscthatoalnastatobiotateswibbaa",
+      "above_threshold": false
+     },
+     "restart": {
+      "z_top": 2.676,
+      "psalm_index": 74,
+      "n": 138
+     }
+    },
+    "hs2|B1_in_key": {
+     "n": 43636,
+     "z_top": 5.012,
+     "start": 27012,
+     "restart": {
+      "z_top": 3.436,
+      "psalm_index": 74,
+      "n": 144
+     }
+    },
+    "verse|B3": {
+     "n": 1455,
+     "z_top": 3.491,
+     "start": 1101
+    },
+    "verse|B1_in_key": {
+     "n": 1130,
+     "z_top": 3.204,
+     "start": 908
+    },
+    "half|B3": {
+     "n": 2597,
+     "z_top": 3.782,
+     "start": 1900
+    },
+    "half|B1": {
+     "n": 666,
+     "z_top": 3.249,
+     "start": 330
+    },
+    "half|B1_part2": {
+     "n": 666,
+     "z_top": 2.444,
+     "start": 337
+    },
+    "half|B1_in_key": {
+     "n": 2272,
+     "z_top": 3.575,
+     "start": 1434
+    }
+   },
+   "hits": []
+  }
+ }
+}

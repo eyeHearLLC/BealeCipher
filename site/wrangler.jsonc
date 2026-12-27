@@ -1,0 +1,19 @@
+{
+  // The Beale Ciphers on Cloudflare: one Worker, static files plus a video streamer. See README.md.
+  "name": "beale-ciphers",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  // One public address only: no workers.dev copy, no preview copies.
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  // The address bealecipher.com is connected to this Worker in Cloudflare and is deliberately not listed
+  // here: with "routes", every upload would need a key that can change the domain. See README.md.
+  "assets": {
+    "directory": "../data/derived/site/assets",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Only the videos run code. Everything else is a static file: free, unlimited, no code.
+    "run_worker_first": ["/video/*.mp4"]
+  }
+}

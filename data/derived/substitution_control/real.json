@@ -1,0 +1,102 @@
+{
+ "group": "main",
+ "scored_utc": "2026-12-06T05:33:11Z",
+ "targets": {
+  "B1": {
+   "m5_best_real": -4.842099189758301,
+   "m5_variant": "third",
+   "max_over_variants_from_all_real": -4.842099189758301,
+   "variant_from_all_real": "third",
+   "threshold": -4.7567219734191895,
+   "exceeds_threshold": false,
+   "margin": -0.08537721633911133,
+   "null_mean": -4.872098932266235,
+   "null_sd": 0.04019777351269555,
+   "z_vs_new_null": 0.7463035856565444,
+   "m5_z_n10": 1.3775028135126277,
+   "p_rank": 0.2376237623762376,
+   "n_null": 100,
+   "n_variants_scored": 69
+  },
+  "B3": {
+   "m5_best_real": -4.832024097442627,
+   "m5_variant": "from_end",
+   "max_over_variants_from_all_real": -4.832024097442627,
+   "variant_from_all_real": "from_end",
+   "threshold": -4.804745197296143,
+   "exceeds_threshold": false,
+   "margin": -0.027278900146484375,
+   "null_mean": -4.9232421350479125,
+   "null_sd": 0.03849733521396096,
+   "z_vs_new_null": 2.369463681013578,
+   "m5_z_n10": 1.8920107508681046,
+   "p_rank": 0.0297029702970297,
+   "n_null": 100,
+   "n_variants_scored": 69
+  }
+ },
+ "reproduction": {
+  "B1": {
+   "best_score": -4.855671405792236,
+   "best_variant": "first_offset-16",
+   "threshold": -4.7567219734191895,
+   "exceeds_threshold": false,
+   "text": "sssestsseaersasahheseesesaniisteiinsesrsetashresstetsetsiess",
+   "z_vs_null": 0.4086675713223408,
+   "p_rank": 0.297029702970297,
+   "top5": [
+    [
+     "first_offset-16",
+     -4.855671405792236
+    ],
+    [
+     "first_offset+3",
+     -4.885100364685059
+    ],
+    [
+     "first_offset-7",
+     -4.905055046081543
+    ],
+    [
+     "first_offset-11",
+     -4.918982028961182
+    ],
+    [
+     "first_offset-22",
+     -4.923084735870361
+    ]
+   ]
+  },
+  "B3": {
+   "best_score": -4.832024097442627,
+   "best_variant": "from_end",
+   "threshold": -4.804745197296143,
+   "exceeds_threshold": false,
+   "text": "esetssnteseeeserseessessisnessstsseeieseeessaereinsesisseesa",
+   "z_vs_null": 2.369463681013578,
+   "p_rank": 0.0297029702970297,
+   "top5": [
+    [
+     "from_end",
+     -4.832024097442627
+    ],
+    [
+     "first_offset-6",
+     -4.86499547958374
+    ],
+    [
+     "first_offset-1",
+     -4.882318019866943
+    ],
+    [
+     "first_offset-7",
+     -5.008153915405273
+    ],
+    [
+     "first_offset-23",
+     -5.012386798858643
+    ]
+   ]
+  }
+ }
+}

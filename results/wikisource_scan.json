@@ -1,0 +1,7477 @@
+{
+ "workstream": "M8.35",
+ "ledger": "H251",
+ "updated": "2026-12-06T04:34:27",
+ "selftest": {
+  "beale_papers": {
+   "pages": 23,
+   "pages_identical_tokens": 16,
+   "words_cleaner": 9081,
+   "words_rendered": 9129,
+   "whole_text_differences": 1,
+   "differences": [
+    [
+     "insert",
+     [],
+     [
+      "This",
+      "work",
+      "is",
+      "in",
+      "the",
+      "public",
+      "domain",
+      "in"
+     ]
+    ]
+   ],
+   "per_page_differences": [
+    [
+     6,
+     [
+      [
+       "delete",
+       [
+        "confi"
+       ],
+       []
+      ]
+     ]
+    ],
+    [
+     7,
+     [
+      [
+       "replace",
+       [
+        "dence"
+       ],
+       [
+        "confidence"
+       ]
+      ]
+     ]
+    ],
+    [
+     11,
+     [
+      [
+       "delete",
+       [
+        "dis"
+       ],
+       []
+      ]
+     ]
+    ],
+    [
+     12,
+     [
+      [
+       "replace",
+       [
+        "appointed"
+       ],
+       [
+        "disappointed"
+       ]
+      ]
+     ]
+    ],
+    [
+     13,
+     [
+      [
+       "delete",
+       [
+        "char"
+       ],
+       []
+      ]
+     ]
+    ],
+    [
+     14,
+     [
+      [
+       "replace",
+       [
+        "acter"
+       ],
+       [
+        "character"
+       ]
+      ]
+     ]
+    ],
+    [
+     23,
+     [
+      [
+       "insert",
+       [],
+       [
+        "This",
+        "work",
+        "is",
+        "in",
+        "the",
+        "public"
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  "passed": 34,
+  "failed": []
+ },
+ "inventory": {
+  "t": "2026-12-05T23:59:25",
+  "extract": {
+   "t": "2026-12-05T22:36:49",
+   "secs": 1604,
+   "dump": "enwikisource-20261201-pages-articles.xml.bz2",
+   "dump_bytes": 3453940263,
+   "counts": {
+    "ns0": 786704,
+    "ns4": 3779,
+    "ns102": 70126,
+    "ns100": 5439,
+    "ns114": 5466,
+    "ns0_redirect": 135309,
+    "ns102_redirect": 22000,
+    "ns10": 12666,
+    "ns14": 23723,
+    "ns12": 253,
+    "ns104": 3853892,
+    "page_level_3": 1618273,
+    "ns10_redirect": 1913,
+    "ns4_redirect": 1265,
+    "ns14_redirect": 168,
+    "ns114_redirect": 558,
+    "ns8": 402,
+    "ns6": 16774,
+    "page_level_4": 792694,
+    "page_loose": 8036,
+    "page_level_0": 305313,
+    "page_level_1": 1080201,
+    "page_level_2": 55316,
+    "ns12_redirect": 118,
+    "ns100_redirect": 593,
+    "ns106": 43733,
+    "ns104_redirect": 2095,
+    "ns106_redirect": 374,
+    "ns828": 1119,
+    "ns6_redirect": 17,
+    "ns8_redirect": 6,
+    "ns828_redirect": 13,
+    "ns1728": 1
+   }
+  },
+  "n_texts": 689534,
+  "by_kind_tier": {
+   "a_page": {
+    "later": {
+     "texts": 321008,
+     "words": 188981446,
+     "texts_too_short": 282434,
+     "words_too_short": 12552907,
+     "pages_transclusion_only": 227768,
+     "texts_ge975": 38574,
+     "words_ge975": 176428539,
+     "texts_ge975_not_in_gutenberg_scan": 23334,
+     "words_ge975_not_in_gutenberg_scan": 111397029
+    },
+    "unknown": {
+     "texts": 145993,
+     "words": 69582401,
+     "texts_too_short": 132339,
+     "words_too_short": 7946223,
+     "texts_ge975": 13654,
+     "words_ge975": 61636178,
+     "texts_ge975_not_in_gutenberg_scan": 11332,
+     "words_ge975_not_in_gutenberg_scan": 46605685,
+     "pages_transclusion_only": 24601
+    },
+    "t2_1823_1885": {
+     "texts": 154779,
+     "words": 64305313,
+     "texts_too_short": 140676,
+     "words_too_short": 7125821,
+     "pages_transclusion_only": 102225,
+     "texts_ge975": 14103,
+     "words_ge975": 57179492,
+     "texts_ge975_not_in_gutenberg_scan": 7779,
+     "words_ge975_not_in_gutenberg_scan": 32763609
+    },
+    "t1_to_1822": {
+     "texts": 29615,
+     "words": 25821308,
+     "texts_too_short": 26983,
+     "words_too_short": 976256,
+     "texts_ge975": 2632,
+     "words_ge975": 24845052,
+     "texts_ge975_not_in_gutenberg_scan": 1812,
+     "words_ge975_not_in_gutenberg_scan": 19019604,
+     "pages_transclusion_only": 23785
+    }
+   },
+   "a_work": {
+    "t2_1823_1885": {
+     "texts": 624,
+     "words": 59113769,
+     "texts_too_short": 134,
+     "words_too_short": 21532,
+     "texts_ge975": 490,
+     "words_ge975": 59092237,
+     "texts_ge975_not_in_gutenberg_scan": 243,
+     "words_ge975_not_in_gutenberg_scan": 35054116
+    },
+    "later": {
+     "texts": 3204,
+     "words": 148752193,
+     "texts_too_short": 623,
+     "words_too_short": 168859,
+     "texts_ge975": 2581,
+     "words_ge975": 148583334,
+     "texts_ge975_not_in_gutenberg_scan": 1742,
+     "words_ge975_not_in_gutenberg_scan": 85979215
+    },
+    "unknown": {
+     "texts": 4455,
+     "words": 51506868,
+     "texts_too_short": 414,
+     "words_too_short": 201634,
+     "texts_ge975": 4041,
+     "words_ge975": 51305234,
+     "texts_ge975_not_in_gutenberg_scan": 3863,
+     "words_ge975_not_in_gutenberg_scan": 37804368
+    },
+    "t1_to_1822": {
+     "texts": 197,
+     "words": 22005325,
+     "texts_too_short": 52,
+     "words_too_short": 7203,
+     "texts_ge975": 145,
+     "words_ge975": 21998122,
+     "texts_ge975_not_in_gutenberg_scan": 96,
+     "words_ge975_not_in_gutenberg_scan": 16813585
+    }
+   },
+   "b": {
+    "later": {
+     "texts": 18788,
+     "words": 479825342,
+     "texts_too_short": 5782,
+     "words_too_short": 2023014,
+     "texts_ge975": 13006,
+     "words_ge975": 477802328,
+     "texts_ge975_not_in_gutenberg_scan": 9753,
+     "words_ge975_not_in_gutenberg_scan": 327322078,
+     "pages": 1639364,
+     "lines": 17086594,
+     "print_like_line_texts": 8979
+    },
+    "t1_to_1822": {
+     "texts": 2995,
+     "words": 37233719,
+     "texts_too_short": 587,
+     "words_too_short": 256402,
+     "texts_ge975": 2408,
+     "words_ge975": 36977317,
+     "texts_ge975_not_in_gutenberg_scan": 2150,
+     "words_ge975_not_in_gutenberg_scan": 29401249,
+     "pages": 172106,
+     "lines": 1712168,
+     "print_like_line_texts": 2006
+    },
+    "t2_1823_1885": {
+     "texts": 5908,
+     "words": 171019659,
+     "texts_too_short": 1401,
+     "words_too_short": 498622,
+     "texts_ge975": 4507,
+     "words_ge975": 170521037,
+     "texts_ge975_not_in_gutenberg_scan": 3567,
+     "words_ge975_not_in_gutenberg_scan": 123175211,
+     "pages": 541848,
+     "lines": 5679744,
+     "print_like_line_texts": 3225
+    },
+    "unknown": {
+     "texts": 1968,
+     "words": 15838676,
+     "texts_too_short": 720,
+     "words_too_short": 241303,
+     "texts_ge975": 1248,
+     "words_ge975": 15597373,
+     "texts_ge975_not_in_gutenberg_scan": 1115,
+     "words_ge975_not_in_gutenberg_scan": 11822488,
+     "pages": 56872,
+     "lines": 619190,
+     "print_like_line_texts": 1224
+    }
+   }
+  },
+  "works_ge975": {
+   "a": {
+    "unknown": {
+     "works": 6643,
+     "words": 65101786,
+     "works_not_in_gutenberg_scan": 6339,
+     "words_not_in_gutenberg_scan": 49746088
+    },
+    "later": {
+     "works": 8511,
+     "words": 184930137,
+     "works_not_in_gutenberg_scan": 7324,
+     "words_not_in_gutenberg_scan": 118117802
+    },
+    "t2_1823_1885": {
+     "works": 1300,
+     "words": 65367276,
+     "works_not_in_gutenberg_scan": 977,
+     "words_not_in_gutenberg_scan": 40043615
+    },
+    "t1_to_1822": {
+     "works": 664,
+     "words": 25302826,
+     "works_not_in_gutenberg_scan": 589,
+     "words_not_in_gutenberg_scan": 19572943
+    }
+   },
+   "b": {
+    "later": {
+     "works": 13006,
+     "words": 477802328,
+     "works_not_in_gutenberg_scan": 9753,
+     "words_not_in_gutenberg_scan": 327322078
+    },
+    "t1_to_1822": {
+     "works": 2408,
+     "words": 36977317,
+     "works_not_in_gutenberg_scan": 2150,
+     "words_not_in_gutenberg_scan": 29401249
+    },
+    "t2_1823_1885": {
+     "works": 4507,
+     "words": 170521037,
+     "works_not_in_gutenberg_scan": 3567,
+     "words_not_in_gutenberg_scan": 123175211
+    },
+    "unknown": {
+     "works": 1248,
+     "words": 15597373,
+     "works_not_in_gutenberg_scan": 1115,
+     "words_not_in_gutenberg_scan": 11822488
+    }
+   }
+  },
+  "scan_set": {
+   "texts": 43228,
+   "words_sum_over_texts": 499152042,
+   "words_distinct": 366756449,
+   "letters": 2236122147,
+   "lines_b": 7910895,
+   "by_size_bin": {
+    "lt3k": {
+     "texts": 20379,
+     "words": 36461815,
+     "texts_b": 2380
+    },
+    "3k_20k": {
+     "texts": 19047,
+     "words": 125325936,
+     "texts_b": 3524
+    },
+    "20k_200k": {
+     "texts": 3554,
+     "words": 212819471,
+     "texts_b": 2111
+    },
+    "ge200k": {
+     "texts": 248,
+     "words": 124544820,
+     "texts_b": 148
+    }
+   },
+   "texts_refined": 3802
+  },
+  "N_family": {
+   "word": 2545481964,
+   "alpha": 159131,
+   "letters": 4304566891,
+   "refine": 45468,
+   "lines": 6940849,
+   "line_scans": 2458,
+   "page_restart": 30476
+  },
+  "null_plan": {
+   "f_word": 0.3606115669261351,
+   "f_alpha": 0.046266308873878045,
+   "f_lines": 1.0,
+   "control_frac": {
+    "lt3k": 0.005888414544383925,
+    "3k_20k": 0.006300204756654592,
+    "20k_200k": 0.03376477208778841,
+    "ge200k": 0.16129032258064516
+   },
+   "letters_control_frac": 0.016882386043894203,
+   "lines_control_frac": 0.17167381974248927,
+   "page_control_frac": 0.14184397163120568,
+   "f_letters": 0.09015289173153378
+  },
+  "doi_flagged": 45,
+  "doi_full": 25
+ },
+ "cleaner": {
+  "template_uses": 13959725,
+  "unknown_template_uses": 1913291,
+  "unknown_words_kept": 11185074,
+  "words_all": 1052607864,
+  "tables_dropped": 93292,
+  "table_chars_dropped": 83741748,
+  "top_templates": [
+   [
+    "sc",
+    1292655
+   ],
+   [
+    "ts",
+    1033420
+   ],
+   [
+    "c",
+    676270
+   ],
+   [
+    "gap",
+    643851
+   ],
+   [
+    "ls",
+    575986
+   ],
+   [
+    "nop",
+    477328
+   ],
+   [
+    "header",
+    383901
+   ],
+   [
+    "em",
+    377780
+   ],
+   [
+    "dhr",
+    354527
+   ],
+   [
+    "verse",
+    350485
+   ],
+   [
+    "anchor",
+    252778
+   ],
+   [
+    "smaller",
+    239156
+   ],
+   [
+    "rule",
+    238584
+   ],
+   [
+    "larger",
+    228913
+   ],
+   [
+    "center",
+    202542
+   ],
+   [
+    "ppoem",
+    112566
+   ],
+   [
+    "bar",
+    104949
+   ],
+   [
+    "right",
+    97687
+   ],
+   [
+    "asc",
+    96014
+   ],
+   [
+    "di",
+    90148
+   ],
+   [
+    "hi",
+    89294
+   ],
+   [
+    "...",
+    89039
+   ],
+   [
+    "pline",
+    88222
+   ],
+   [
+    "sic",
+    80438
+   ],
+   [
+    "smallrefs",
+    80013
+   ],
+   [
+    "hws",
+    79776
+   ],
+   [
+    "hwe",
+    79054
+   ],
+   [
+    "toc row 2dot-1",
+    76392
+   ],
+   [
+    "x-larger",
+    74234
+   ],
+   [
+    "uc",
+    73848
+   ],
+   [
+    "!",
+    72715
+   ],
+   [
+    "nw",
+    71357
+   ],
+   [
+    "smaller block",
+    69536
+   ],
+   [
+    "oxon",
+    68493
+   ],
+   [
+    "small-caps",
+    67193
+   ],
+   [
+    "asw",
+    66482
+   ],
+   [
+    "sup",
+    65838
+   ],
+   [
+    "ao2",
+    63193
+   ],
+   [
+    "anchor+",
+    61697
+   ],
+   [
+    "sm",
+    60480
+   ]
+  ],
+  "top_unknown": [
+   [
+    "oxon",
+    68493
+   ],
+   [
+    "asw",
+    66482
+   ],
+   [
+    "ao2",
+    63193
+   ],
+   [
+    "9link",
+    57970
+   ],
+   [
+    "dnb lkpl",
+    48310
+   ],
+   [
+    "djvu page link",
+    43580
+   ],
+   [
+    "eb1911",
+    37419
+   ],
+   [
+    "fqm",
+    32591
+   ],
+   [
+    "page",
+    29021
+   ],
+   [
+    "spl",
+    28222
+   ],
+   [
+    "dnb00",
+    28020
+   ],
+   [
+    "heading",
+    22574
+   ],
+   [
+    "ft/d",
+    20361
+   ],
+   [
+    "outdent",
+    20180
+   ],
+   [
+    "dfd entry",
+    20173
+   ],
+   [
+    "eb1911 article link",
+    20157
+   ],
+   [
+    "sfrac",
+    18622
+   ],
+   [
+    "left margin",
+    18273
+   ],
+   [
+    "usstatlink",
+    18115
+   ],
+   [
+    "inline-block",
+    18066
+   ],
+   [
+    "fsp",
+    17472
+   ],
+   [
+    "line",
+    17227
+   ],
+   [
+    "nsrw-link",
+    16257
+   ],
+   [
+    "statute table/chapter",
+    15497
+   ],
+   [
+    "tpp",
+    14586
+   ],
+   [
+    "subpage",
+    14329
+   ],
+   [
+    "sli",
+    14296
+   ],
+   [
+    "wdl",
+    12921
+   ],
+   [
+    "frac",
+    12915
+   ],
+   [
+    "*!/i",
+    12872
+   ],
+   [
+    "fs90",
+    12855
+   ],
+   [
+    "nie",
+    12195
+   ],
+   [
+    "ce lkpl",
+    11695
+   ],
+   [
+    "insular",
+    11639
+   ],
+   [
+    "ce13",
+    11626
+   ],
+   [
+    "eb1911 tfrac",
+    11294
+   ],
+   [
+    "xl",
+    11101
+   ],
+   [
+    "usstatsec",
+    11061
+   ],
+   [
+    "lawth",
+    10625
+   ],
+   [
+    "dotted cell",
+    10160
+   ]
+  ]
+ },
+ "doi_check": {
+  "t": "2026-12-06T01:10:18",
+  "n": 45,
+  "rows": [
+   {
+    "id": "I:Beale Papers.djvu",
+    "kind": "b",
+    "title": "Beale Papers",
+    "year": 1885,
+    "tier": "t2_1823_1885",
+    "n_words": 9081,
+    "h1": {
+     "z": 5.2951,
+     "start": 7048,
+     "n_starts": 8077,
+     "gain": 7.271,
+     "z_ref": 12.566,
+     "slips": 6
+    },
+    "hs": {
+     "z": 9.9841,
+     "start": 7051,
+     "n_starts": 8085,
+     "gain": 3.081,
+     "z_ref": 13.065,
+     "slips": 5
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1310,
+     "of": 1312,
+     "offset_changes": 5,
+     "net_offset_at_last_match": 12,
+     "max_abs_offset": 12,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.814,
+    "region_word_index_hs": 7051
+   },
+   {
+    "id": "P:New York Constitution of 1777",
+    "kind": "a_page",
+    "title": "New York Constitution of 1777",
+    "year": 1777,
+    "tier": "t1_to_1822",
+    "n_words": 8511,
+    "h1": {
+     "z": 4.3867,
+     "start": 949,
+     "n_starts": 7507,
+     "gain": 7.51,
+     "z_ref": 11.897,
+     "slips": 6
+    },
+    "hs": {
+     "z": 9.708,
+     "start": 950,
+     "n_starts": 7541,
+     "gain": 2.617,
+     "z_ref": 12.325,
+     "slips": 4
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1284,
+     "of": 1312,
+     "offset_changes": 10,
+     "net_offset_at_last_match": 11,
+     "max_abs_offset": 12,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.826,
+    "region_word_index_hs": 950
+   },
+   {
+    "id": "P:Strom Thurmond filibuster on the Civil Rights Act of 1957",
+    "kind": "a_page",
+    "title": "Strom Thurmond filibuster on the Civil Rights Act of 1957",
+    "year": 1957,
+    "tier": "later",
+    "n_words": 141747,
+    "h1": {
+     "z": 4.9932,
+     "start": 90540,
+     "n_starts": 140743,
+     "gain": 5.176,
+     "z_ref": 10.169,
+     "slips": 4
+    },
+    "hs": {
+     "z": 9.5823,
+     "start": 90866,
+     "n_starts": 141184,
+     "gain": 1.062,
+     "z_ref": 10.644,
+     "slips": 3
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 737,
+     "of": 1312,
+     "offset_changes": 8,
+     "net_offset_at_last_match": -116,
+     "max_abs_offset": 141,
+     "last_beale_word_matched": 1161
+    },
+    "b2_letters_same_as_beale_numbering": 0.828,
+    "region_word_index_hs": 90866
+   },
+   {
+    "id": "I:Constitution of the United States, 2009.djvu",
+    "kind": "b",
+    "title": "The Constitution of the United States of America and The Declaration of Independence",
+    "year": 2009,
+    "tier": "later",
+    "n_words": 9693,
+    "h1": {
+     "z": 4.7103,
+     "start": 8153,
+     "n_starts": 8689,
+     "gain": 6.319,
+     "z_ref": 11.029,
+     "slips": 7
+    },
+    "hs": {
+     "z": 9.1268,
+     "start": 8181,
+     "n_starts": 8720,
+     "gain": 2.567,
+     "z_ref": 11.694,
+     "slips": 5
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1286,
+     "of": 1312,
+     "offset_changes": 8,
+     "net_offset_at_last_match": 11,
+     "max_abs_offset": 12,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.843,
+    "region_word_index_hs": 8181
+   },
+   {
+    "id": "I:Yale Dunlap Broadside.jpg",
+    "kind": "b",
+    "title": "United States Declaration of Independence (Dunlap Broadside)",
+    "year": 1776,
+    "tier": "t1_to_1822",
+    "n_words": 1359,
+    "h1": {
+     "z": 5.0967,
+     "start": 19,
+     "n_starts": 355,
+     "gain": 7.32,
+     "z_ref": 12.417,
+     "slips": 7
+    },
+    "hs": {
+     "z": 9.0934,
+     "start": 19,
+     "n_starts": 358,
+     "gain": 2.84,
+     "z_ref": 11.933,
+     "slips": 5
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1287,
+     "of": 1312,
+     "offset_changes": 10,
+     "net_offset_at_last_match": 11,
+     "max_abs_offset": 12,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.828,
+    "region_word_index_hs": 19
+   },
+   {
+    "id": "I:The-Presidents-Advisory-1776-Commission-Final-Report.pdf",
+    "kind": "b",
+    "title": "The 1776 Report",
+    "year": 2021,
+    "tier": "later",
+    "n_words": 20972,
+    "h1": {
+     "z": 4.6957,
+     "start": 10939,
+     "n_starts": 19968,
+     "gain": 6.06,
+     "z_ref": 10.756,
+     "slips": 6
+    },
+    "hs": {
+     "z": 9.092,
+     "start": 10997,
+     "n_starts": 20099,
+     "gain": 2.174,
+     "z_ref": 11.266,
+     "slips": 5
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1291,
+     "of": 1312,
+     "offset_changes": 10,
+     "net_offset_at_last_match": 9,
+     "max_abs_offset": 11,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.824,
+    "region_word_index_hs": 10997
+   },
+   {
+    "id": "I:United States Declaration of Independence.jpg",
+    "kind": "b",
+    "title": "United States Declaration of Independence (engrossed copy)",
+    "year": 1776,
+    "tier": "t1_to_1822",
+    "n_words": 1453,
+    "h1": {
+     "z": 4.5938,
+     "start": 14,
+     "n_starts": 449,
+     "gain": 7.935,
+     "z_ref": 12.529,
+     "slips": 6
+    },
+    "hs": {
+     "z": 9.0084,
+     "start": 14,
+     "n_starts": 450,
+     "gain": 3.099,
+     "z_ref": 12.107,
+     "slips": 5
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1282,
+     "of": 1312,
+     "offset_changes": 10,
+     "net_offset_at_last_match": 9,
+     "max_abs_offset": 11,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.826,
+    "region_word_index_hs": 14
+   },
+   {
+    "id": "I:The Federal and state constitutions vol1.djvu",
+    "kind": "b",
+    "title": "The Federal and State Constitutions, Colonial Charters, and Other Organic Laws of the States, Territories, and Colonies ",
+    "year": 1909,
+    "tier": "later",
+    "n_words": 57267,
+    "h1": {
+     "z": 3.855,
+     "start": 1951,
+     "n_starts": 56263,
+     "gain": 6.575,
+     "z_ref": 10.43,
+     "slips": 5
+    },
+    "hs": {
+     "z": 8.5471,
+     "start": 1954,
+     "n_starts": 56576,
+     "gain": 2.317,
+     "z_ref": 10.864,
+     "slips": 5
+    },
+    "full_by_closing_words": false,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 899,
+     "of": 1312,
+     "offset_changes": 7,
+     "net_offset_at_last_match": -205,
+     "max_abs_offset": 205,
+     "last_beale_word_matched": 1164
+    },
+    "b2_letters_same_as_beale_numbering": 0.837,
+    "region_word_index_hs": 1954
+   },
+   {
+    "id": "P:Collier's New Encyclopedia (1921)/Declaration of Independence",
+    "kind": "a_page",
+    "title": "Collier's New Encyclopedia (1921)/Declaration of Independence",
+    "year": 1921,
+    "tier": "later",
+    "n_words": 1606,
+    "h1": {
+     "z": 4.758,
+     "start": 142,
+     "n_starts": 602,
+     "gain": 7.83,
+     "z_ref": 12.588,
+     "slips": 6
+    },
+    "hs": {
+     "z": 8.3831,
+     "start": 142,
+     "n_starts": 604,
+     "gain": 3.888,
+     "z_ref": 12.271,
+     "slips": 6
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1292,
+     "of": 1312,
+     "offset_changes": 7,
+     "net_offset_at_last_match": 14,
+     "max_abs_offset": 14,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.801,
+    "region_word_index_hs": 142
+   },
+   {
+    "id": "I:The New International Encyclopædia 1st ed. v. 06.djvu",
+    "kind": "b",
+    "title": "The New International Encyclopædia",
+    "year": 1905,
+    "tier": "later",
+    "n_words": 89746,
+    "h1": {
+     "z": 4.8798,
+     "start": 12765,
+     "n_starts": 88742,
+     "gain": 5.958,
+     "z_ref": 10.838,
+     "slips": 5
+    },
+    "hs": {
+     "z": 8.0888,
+     "start": 12832,
+     "n_starts": 89501,
+     "gain": 3.269,
+     "z_ref": 11.357,
+     "slips": 3
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1298,
+     "of": 1312,
+     "offset_changes": 7,
+     "net_offset_at_last_match": 14,
+     "max_abs_offset": 14,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.799,
+    "region_word_index_hs": 12832
+   },
+   {
+    "id": "I:1862 Territory of Dakota Session Laws.pdf",
+    "kind": "b",
+    "title": "1862 Territory of Dakota Session Laws",
+    "year": 1862,
+    "tier": "t2_1823_1885",
+    "n_words": 198764,
+    "h1": {
+     "z": 4.6896,
+     "start": 8672,
+     "n_starts": 197760,
+     "gain": 6.54,
+     "z_ref": 11.23,
+     "slips": 5
+    },
+    "hs": {
+     "z": 8.0832,
+     "start": 8712,
+     "n_starts": 198397,
+     "gain": 3.54,
+     "z_ref": 11.624,
+     "slips": 4
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1290,
+     "of": 1312,
+     "offset_changes": 5,
+     "net_offset_at_last_match": 12,
+     "max_abs_offset": 13,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.799,
+    "region_word_index_hs": 8712
+   },
+   {
+    "id": "I:Debates in the Several State Conventions, v1.djvu",
+    "kind": "b",
+    "title": "Debates in the Several State Conventions on the Adoption of the Federal Constitution (expanded 2nd edition, 1836)",
+    "year": 1907,
+    "tier": "later",
+    "n_words": 231748,
+    "h1": {
+     "z": 3.9703,
+     "start": 43581,
+     "n_starts": 230744,
+     "gain": 0.389,
+     "z_ref": 4.359,
+     "slips": 2
+    },
+    "hs": {
+     "z": 8.0268,
+     "start": 28561,
+     "n_starts": 231243,
+     "gain": 2.099,
+     "z_ref": 10.126,
+     "slips": 5
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1292,
+     "of": 1312,
+     "offset_changes": 7,
+     "net_offset_at_last_match": 12,
+     "max_abs_offset": 12,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.843,
+    "region_word_index_hs": 28561
+   },
+   {
+    "id": "W:The Encyclopedia Americana (1920)",
+    "kind": "a_work",
+    "title": "The Encyclopedia Americana (1920)",
+    "year": 1920,
+    "tier": "later",
+    "n_words": 1344533,
+    "h1": {
+     "z": 4.6299,
+     "start": 297431,
+     "n_starts": 1343529,
+     "gain": 5.475,
+     "z_ref": 10.105,
+     "slips": 5
+    },
+    "hs": {
+     "z": 7.5767,
+     "start": 299656,
+     "n_starts": 1353463,
+     "gain": 2.95,
+     "z_ref": 10.526,
+     "slips": 4
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1298,
+     "of": 1312,
+     "offset_changes": 6,
+     "net_offset_at_last_match": 13,
+     "max_abs_offset": 13,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.799,
+    "region_word_index_hs": 299656
+   },
+   {
+    "id": "I:The American Cyclopædia (1879) Volume XVI.djvu",
+    "kind": "b",
+    "title": "The American Cyclopædia",
+    "year": 1879,
+    "tier": "t2_1823_1885",
+    "n_words": 86181,
+    "h1": {
+     "z": 4.6619,
+     "start": 30245,
+     "n_starts": 85177,
+     "gain": 5.434,
+     "z_ref": 10.096,
+     "slips": 5
+    },
+    "hs": {
+     "z": 7.492,
+     "start": 30326,
+     "n_starts": 85358,
+     "gain": 2.966,
+     "z_ref": 10.458,
+     "slips": 4
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1298,
+     "of": 1312,
+     "offset_changes": 4,
+     "net_offset_at_last_match": 13,
+     "max_abs_offset": 13,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.799,
+    "region_word_index_hs": 30326
+   },
+   {
+    "id": "I:United States Statutes at Large Volume 1.djvu",
+    "kind": "b",
+    "title": "United States Statutes at Large",
+    "year": 1845,
+    "tier": "t2_1823_1885",
+    "n_words": 451864,
+    "h1": {
+     "z": 4.1795,
+     "start": 6418,
+     "n_starts": 450860,
+     "gain": 6.335,
+     "z_ref": 10.514,
+     "slips": 5
+    },
+    "hs": {
+     "z": 7.4869,
+     "start": 6423,
+     "n_starts": 453243,
+     "gain": 3.481,
+     "z_ref": 10.968,
+     "slips": 4
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1289,
+     "of": 1312,
+     "offset_changes": 7,
+     "net_offset_at_last_match": 12,
+     "max_abs_offset": 13,
+     "last_beale_word_matched": 1311
+    },
+    "b2_letters_same_as_beale_numbering": 0.799,
+    "region_word_index_hs": 6423
+   },
+   {
+    "id": "W:Collier's New Encyclopedia (1921)",
+    "kind": "a_work",
+    "title": "Collier's New Encyclopedia (1921)",
+    "year": 1921,
+    "tier": "later",
+    "n_words": 229581,
+    "h1": {
+     "z": 3.992,
+     "start": 41395,
+     "n_starts": 228577,
+     "gain": 5.281,
+     "z_ref": 9.273,
+     "slips": 6
+    },
+    "hs": {
+     "z": 6.8806,
+     "start": 41653,
+     "n_starts": 230209,
+     "gain": 2.811,
+     "z_ref": 9.692,
+     "slips": 6
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1292,
+     "of": 1312,
+     "offset_changes": 7,
+     "net_offset_at_last_match": 14,
+     "max_abs_offset": 14,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.801,
+    "region_word_index_hs": 41653
+   },
+   {
+    "id": "I:Criticism on the Declaration of independence, as a literary document (IA criticismondecla00seld).pdf",
+    "kind": "b",
+    "title": "Criticism on the Declaration of Independence, As a Literary Document",
+    "year": 1846,
+    "tier": "t2_1823_1885",
+    "n_words": 17465,
+    "h1": {
+     "z": 4.7143,
+     "start": 16381,
+     "n_starts": 16461,
+     "gain": 2.998,
+     "z_ref": 7.713,
+     "slips": 5
+    },
+    "hs": {
+     "z": 6.7653,
+     "start": 16477,
+     "n_starts": 16562,
+     "gain": 1.371,
+     "z_ref": 8.136,
+     "slips": 5
+    },
+    "full_by_closing_words": true,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 132,
+     "of": 1312,
+     "offset_changes": 2,
+     "net_offset_at_last_match": -696,
+     "max_abs_offset": 696,
+     "last_beale_word_matched": 1097
+    },
+    "b2_letters_same_as_beale_numbering": 0.692,
+    "region_word_index_hs": 16477
+   },
+   {
+    "id": "P:The Encyclopedia Americana (1920)/Declaration of Independence",
+    "kind": "a_page",
+    "title": "The Encyclopedia Americana (1920)/Declaration of Independence",
+    "year": 1920,
+    "tier": "later",
+    "n_words": 2752,
+    "h1": {
+     "z": 4.0989,
+     "start": 1430,
+     "n_starts": 1748,
+     "gain": 4.799,
+     "z_ref": 8.898,
+     "slips": 5
+    },
+    "hs": {
+     "z": 6.6398,
+     "start": 1436,
+     "n_starts": 1756,
+     "gain": 2.579,
+     "z_ref": 9.219,
+     "slips": 4
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1298,
+     "of": 1312,
+     "offset_changes": 6,
+     "net_offset_at_last_match": 13,
+     "max_abs_offset": 13,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.799,
+    "region_word_index_hs": 1436
+   },
+   {
+    "id": "I:History of the United States of America, Spencer, v1.djvu",
+    "kind": "b",
+    "title": "History of the United States of America",
+    "year": 1874,
+    "tier": "t2_1823_1885",
+    "n_words": 265083,
+    "h1": {
+     "z": 4.7664,
+     "start": 60553,
+     "n_starts": 264079,
+     "gain": 1.005,
+     "z_ref": 5.771,
+     "slips": 6
+    },
+    "hs": {
+     "z": 4.7364,
+     "start": 60720,
+     "n_starts": 265002,
+     "gain": 0.968,
+     "z_ref": 5.705,
+     "slips": 6
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1282,
+     "of": 1312,
+     "offset_changes": 13,
+     "net_offset_at_last_match": 8,
+     "max_abs_offset": 12,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.347,
+    "region_word_index_hs": 202485
+   },
+   {
+    "id": "W:History of the Rise, Progress, and Termination of the American Revolution",
+    "kind": "a_work",
+    "title": "History of the Rise, Progress, and Termination of the American Revolution",
+    "year": 1805,
+    "tier": "t1_to_1822",
+    "n_words": 286039,
+    "h1": {
+     "z": 4.4528,
+     "start": 138093,
+     "n_starts": 285035,
+     "gain": 0.133,
+     "z_ref": 4.586,
+     "slips": 2
+    },
+    "hs": {
+     "z": 4.3818,
+     "start": 138209,
+     "n_starts": 285282,
+     "gain": 0.265,
+     "z_ref": 4.647,
+     "slips": 3
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1275,
+     "of": 1312,
+     "offset_changes": 9,
+     "net_offset_at_last_match": 10,
+     "max_abs_offset": 11,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.343,
+    "region_word_index_hs": 48279
+   },
+   {
+    "id": "I:Southern Historical Society Papers volume 01.djvu",
+    "kind": "b",
+    "title": "Southern Historical Society Papers",
+    "year": 1876,
+    "tier": "t2_1823_1885",
+    "n_words": 209859,
+    "h1": {
+     "z": 4.2527,
+     "start": 138896,
+     "n_starts": 208855,
+     "gain": 0.27,
+     "z_ref": 4.523,
+     "slips": 4
+    },
+    "hs": {
+     "z": 4.3799,
+     "start": 16582,
+     "n_starts": 210065,
+     "gain": 0.371,
+     "z_ref": 4.751,
+     "slips": 4
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 79,
+     "of": 1312,
+     "offset_changes": 4,
+     "net_offset_at_last_match": 233,
+     "max_abs_offset": 304,
+     "last_beale_word_matched": 1225
+    },
+    "b2_letters_same_as_beale_numbering": 0.321,
+    "region_word_index_hs": 3956
+   },
+   {
+    "id": "I:Russell broadside of Declaration of Independence, 1776.jpg",
+    "kind": "b",
+    "title": "United States Declaration of Independence (Russell Broadside)",
+    "year": 1776,
+    "tier": "t1_to_1822",
+    "n_words": 1464,
+    "h1": {
+     "z": 4.3662,
+     "start": 15,
+     "n_starts": 460,
+     "gain": 1.97,
+     "z_ref": 6.336,
+     "slips": 8
+    },
+    "hs": {
+     "z": 4.2405,
+     "start": 15,
+     "n_starts": 465,
+     "gain": 2.675,
+     "z_ref": 6.915,
+     "slips": 9
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1258,
+     "of": 1312,
+     "offset_changes": 11,
+     "net_offset_at_last_match": -2,
+     "max_abs_offset": 13,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.552,
+    "region_word_index_hs": 15
+   },
+   {
+    "id": "I:Dorothy's spy; a story of the first \"fovrth of Jvly\" celebration, New York, 1776.djvu",
+    "kind": "b",
+    "title": "Dorothy's Spy; a story of the first \"fovrth of Jvly\" celebration, New York, 1776",
+    "year": 1904,
+    "tier": "later",
+    "n_words": 33790,
+    "h1": {
+     "z": 4.3431,
+     "start": 19694,
+     "n_starts": 32786,
+     "gain": 0.605,
+     "z_ref": 4.948,
+     "slips": 9
+    },
+    "hs": {
+     "z": 4.3299,
+     "start": 19742,
+     "n_starts": 32890,
+     "gain": 0.603,
+     "z_ref": 4.932,
+     "slips": 9
+    },
+    "full_by_closing_words": true,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 27,
+     "of": 1312,
+     "offset_changes": 1,
+     "net_offset_at_last_match": 724,
+     "max_abs_offset": 724,
+     "last_beale_word_matched": 528
+    },
+    "b2_letters_same_as_beale_numbering": 0.163,
+    "region_word_index_hs": 3254
+   },
+   {
+    "id": "W:The Prince and Betty",
+    "kind": "a_work",
+    "title": "The Prince and Betty",
+    "year": 1912,
+    "tier": "later",
+    "n_words": 67544,
+    "h1": {
+     "z": 4.2164,
+     "start": 2802,
+     "n_starts": 66540,
+     "gain": 0.918,
+     "z_ref": 5.135,
+     "slips": 4
+    },
+    "hs": {
+     "z": 4.3014,
+     "start": 26605,
+     "n_starts": 67038,
+     "gain": 0.362,
+     "z_ref": 4.663,
+     "slips": 2
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 10,
+     "of": 1312,
+     "offset_changes": 1,
+     "net_offset_at_last_match": 252,
+     "max_abs_offset": 252,
+     "last_beale_word_matched": 41
+    },
+    "b2_letters_same_as_beale_numbering": 0.105,
+    "region_word_index_hs": 1466
+   },
+   {
+    "id": "I:Landscape Painting by Birge Harrison.djvu",
+    "kind": "b",
+    "title": "Landscape Painting",
+    "year": 1909,
+    "tier": "later",
+    "n_words": 35406,
+    "h1": {
+     "z": 4.0506,
+     "start": 31964,
+     "n_starts": 34402,
+     "gain": 0.444,
+     "z_ref": 4.495,
+     "slips": 6
+    },
+    "hs": {
+     "z": 4.1805,
+     "start": 32197,
+     "n_starts": 34678,
+     "gain": 0.436,
+     "z_ref": 4.617,
+     "slips": 7
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 14,
+     "of": 1312,
+     "offset_changes": 2,
+     "net_offset_at_last_match": -241,
+     "max_abs_offset": 375,
+     "last_beale_word_matched": 982
+    },
+    "b2_letters_same_as_beale_numbering": 0.115,
+    "region_word_index_hs": 30866
+   },
+   {
+    "id": "P:History of the Rise, Progress, and Termination of the American Revolution/Chapter IX",
+    "kind": "a_page",
+    "title": "History of the Rise, Progress, and Termination of the American Revolution/Chapter IX",
+    "year": 1805,
+    "tier": "t1_to_1822",
+    "n_words": 15354,
+    "h1": {
+     "z": 3.6219,
+     "start": 5495,
+     "n_starts": 14350,
+     "gain": 1.309,
+     "z_ref": 4.931,
+     "slips": 8
+    },
+    "hs": {
+     "z": 4.1786,
+     "start": 12751,
+     "n_starts": 14362,
+     "gain": 6.576,
+     "z_ref": 10.754,
+     "slips": 6
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1275,
+     "of": 1312,
+     "offset_changes": 9,
+     "net_offset_at_last_match": 10,
+     "max_abs_offset": 11,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.343,
+    "region_word_index_hs": 12752
+   },
+   {
+    "id": "I:The Homes of the New World- Vol. II.djvu",
+    "kind": "b",
+    "title": "The Homes of the New World",
+    "year": 1853,
+    "tier": "t2_1823_1885",
+    "n_words": 150848,
+    "h1": {
+     "z": 4.0602,
+     "start": 108863,
+     "n_starts": 149844,
+     "gain": 0.925,
+     "z_ref": 4.985,
+     "slips": 9
+    },
+    "hs": {
+     "z": 3.9557,
+     "start": 19951,
+     "n_starts": 151204,
+     "gain": 0.435,
+     "z_ref": 4.391,
+     "slips": 7
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 177,
+     "of": 1312,
+     "offset_changes": 4,
+     "net_offset_at_last_match": 1002,
+     "max_abs_offset": 1002,
+     "last_beale_word_matched": 303
+    },
+    "b2_letters_same_as_beale_numbering": 0.246,
+    "region_word_index_hs": 9462
+   },
+   {
+    "id": "I:Uncle Tom's cabin, or, Life among the lowly (1852 Volume 2 Original).djvu",
+    "kind": "b",
+    "title": "Uncle Tom's Cabin",
+    "year": 1852,
+    "tier": "t2_1823_1885",
+    "n_words": 92578,
+    "h1": {
+     "z": 3.8079,
+     "start": 17080,
+     "n_starts": 91574,
+     "gain": 0.506,
+     "z_ref": 4.314,
+     "slips": 9
+    },
+    "hs": {
+     "z": 4.0584,
+     "start": 17808,
+     "n_starts": 92053,
+     "gain": 0.302,
+     "z_ref": 4.36,
+     "slips": 6
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 21,
+     "of": 1312,
+     "offset_changes": 3,
+     "net_offset_at_last_match": 11,
+     "max_abs_offset": 25,
+     "last_beale_word_matched": 674
+    },
+    "b2_letters_same_as_beale_numbering": 0.177,
+    "region_word_index_hs": 1638
+   },
+   {
+    "id": "I:History of Woman Suffrage Volume 1.djvu",
+    "kind": "b",
+    "title": "History of Woman Suffrage/Volume 1",
+    "year": 1887,
+    "tier": "later",
+    "n_words": 446599,
+    "h1": {
+     "z": 4.0126,
+     "start": 355274,
+     "n_starts": 445595,
+     "gain": 0.356,
+     "z_ref": 4.368,
+     "slips": 3
+    },
+    "hs": {
+     "z": 3.9944,
+     "start": 155790,
+     "n_starts": 447923,
+     "gain": 0.583,
+     "z_ref": 4.577,
+     "slips": 4
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 297,
+     "of": 1312,
+     "offset_changes": 19,
+     "net_offset_at_last_match": 11,
+     "max_abs_offset": 376,
+     "last_beale_word_matched": 1211
+    },
+    "b2_letters_same_as_beale_numbering": 0.347,
+    "region_word_index_hs": 24868
+   },
+   {
+    "id": "I:Dress-reform (IA dressreform00wool).pdf",
+    "kind": "b",
+    "title": "Dress-Reform (Woolson)",
+    "year": 1874,
+    "tier": "t2_1823_1885",
+    "n_words": 48718,
+    "h1": {
+     "z": 3.9006,
+     "start": 21076,
+     "n_starts": 47714,
+     "gain": 0.694,
+     "z_ref": 4.594,
+     "slips": 6
+    },
+    "hs": {
+     "z": 3.9576,
+     "start": 21231,
+     "n_starts": 48147,
+     "gain": 1.138,
+     "z_ref": 5.096,
+     "slips": 3
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 16,
+     "of": 1312,
+     "offset_changes": 3,
+     "net_offset_at_last_match": 564,
+     "max_abs_offset": 564,
+     "last_beale_word_matched": 782
+    },
+    "b2_letters_same_as_beale_numbering": 0.123,
+    "region_word_index_hs": 9164
+   },
+   {
+    "id": "W:History of the United States (Beard)",
+    "kind": "a_work",
+    "title": "History of the United States (Beard)",
+    "year": 1921,
+    "tier": "later",
+    "n_words": 191269,
+    "h1": {
+     "z": 3.9162,
+     "start": 197,
+     "n_starts": 190265,
+     "gain": 0.352,
+     "z_ref": 4.268,
+     "slips": 3
+    },
+    "hs": {
+     "z": 3.8697,
+     "start": 93281,
+     "n_starts": 190928,
+     "gain": 0.529,
+     "z_ref": 4.399,
+     "slips": 3
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 47,
+     "of": 1312,
+     "offset_changes": 7,
+     "net_offset_at_last_match": -108,
+     "max_abs_offset": 497,
+     "last_beale_word_matched": 925
+    },
+    "b2_letters_same_as_beale_numbering": 0.159,
+    "region_word_index_hs": 172450
+   },
+   {
+    "id": "W:The Devil's Dictionary",
+    "kind": "a_work",
+    "title": "The Devil's Dictionary",
+    "year": null,
+    "tier": "unknown",
+    "n_words": 60660,
+    "h1": {
+     "z": 3.8802,
+     "start": 48022,
+     "n_starts": 59656,
+     "gain": 0.346,
+     "z_ref": 4.226,
+     "slips": 4
+    },
+    "hs": {
+     "z": 3.6989,
+     "start": 50637,
+     "n_starts": 60002,
+     "gain": 0.979,
+     "z_ref": 4.678,
+     "slips": 6
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 31,
+     "of": 1312,
+     "offset_changes": 1,
+     "net_offset_at_last_match": -34,
+     "max_abs_offset": 34,
+     "last_beale_word_matched": 71
+    },
+    "b2_letters_same_as_beale_numbering": 0.121,
+    "region_word_index_hs": 1212
+   },
+   {
+    "id": "P:Dred Scott v. Sandford/Opinion of the Court",
+    "kind": "a_page",
+    "title": "Dred Scott v. Sandford/Opinion of the Court",
+    "year": 1857,
+    "tier": "t2_1823_1885",
+    "n_words": 25707,
+    "h1": {
+     "z": 3.4278,
+     "start": 7335,
+     "n_starts": 24703,
+     "gain": 1.105,
+     "z_ref": 4.533,
+     "slips": 5
+    },
+    "hs": {
+     "z": 3.8689,
+     "start": 7015,
+     "n_starts": 24761,
+     "gain": 0.447,
+     "z_ref": 4.316,
+     "slips": 8
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 138,
+     "of": 1312,
+     "offset_changes": 9,
+     "net_offset_at_last_match": 278,
+     "max_abs_offset": 705,
+     "last_beale_word_matched": 1161
+    },
+    "b2_letters_same_as_beale_numbering": 0.21,
+    "region_word_index_hs": 4793
+   },
+   {
+    "id": "W:Dred Scott v. Sandford",
+    "kind": "a_work",
+    "title": "Dred Scott v. Sandford",
+    "year": 1857,
+    "tier": "t2_1823_1885",
+    "n_words": 112961,
+    "h1": {
+     "z": 3.8313,
+     "start": 102769,
+     "n_starts": 111957,
+     "gain": 0.276,
+     "z_ref": 4.107,
+     "slips": 6
+    },
+    "hs": {
+     "z": 3.8274,
+     "start": 102950,
+     "n_starts": 112148,
+     "gain": 0.248,
+     "z_ref": 4.075,
+     "slips": 6
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 138,
+     "of": 1312,
+     "offset_changes": 9,
+     "net_offset_at_last_match": 278,
+     "max_abs_offset": 705,
+     "last_beale_word_matched": 1161
+    },
+    "b2_letters_same_as_beale_numbering": 0.21,
+    "region_word_index_hs": 70652
+   },
+   {
+    "id": "P:Draft of the Declaration of Independence",
+    "kind": "a_page",
+    "title": "Draft of the Declaration of Independence",
+    "year": 1776,
+    "tier": "t1_to_1822",
+    "n_words": 1734,
+    "h1": {
+     "z": 3.3416,
+     "start": 15,
+     "n_starts": 730,
+     "gain": 2.602,
+     "z_ref": 5.943,
+     "slips": 8
+    },
+    "hs": {
+     "z": 3.7471,
+     "start": 15,
+     "n_starts": 732,
+     "gain": 2.035,
+     "z_ref": 5.782,
+     "slips": 7
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 897,
+     "of": 1312,
+     "offset_changes": 35,
+     "net_offset_at_last_match": 347,
+     "max_abs_offset": 347,
+     "last_beale_word_matched": 1153
+    },
+    "b2_letters_same_as_beale_numbering": 0.396,
+    "region_word_index_hs": 15
+   },
+   {
+    "id": "I:Review of the Proclamation of President Jackson.djvu",
+    "kind": "b",
+    "title": "A Review of the Proclamation of President Jackson",
+    "year": 1888,
+    "tier": "later",
+    "n_words": 18894,
+    "h1": {
+     "z": 3.6344,
+     "start": 6605,
+     "n_starts": 17890,
+     "gain": 0.808,
+     "z_ref": 4.442,
+     "slips": 12
+    },
+    "hs": {
+     "z": 3.4876,
+     "start": 6617,
+     "n_starts": 17940,
+     "gain": 0.532,
+     "z_ref": 4.02,
+     "slips": 6
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 430,
+     "of": 1312,
+     "offset_changes": 21,
+     "net_offset_at_last_match": -427,
+     "max_abs_offset": 438,
+     "last_beale_word_matched": 1281
+    },
+    "b2_letters_same_as_beale_numbering": 0.471,
+    "region_word_index_hs": 11354
+   },
+   {
+    "id": "I:Hermione and her little group of serious thinkers (1923, c1916).djvu",
+    "kind": "b",
+    "title": "Hermione and her little group of serious thinkers (1923, c1916)",
+    "year": 1916,
+    "tier": "later",
+    "n_words": 30373,
+    "h1": {
+     "z": 3.5999,
+     "start": 15778,
+     "n_starts": 29369,
+     "gain": 0.878,
+     "z_ref": 4.478,
+     "slips": 6
+    },
+    "hs": {
+     "z": 3.6152,
+     "start": 15839,
+     "n_starts": 29477,
+     "gain": 0.878,
+     "z_ref": 4.493,
+     "slips": 6
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 14,
+     "of": 1312,
+     "offset_changes": 1,
+     "net_offset_at_last_match": -1057,
+     "max_abs_offset": 1057,
+     "last_beale_word_matched": 1161
+    },
+    "b2_letters_same_as_beale_numbering": 0.12,
+    "region_word_index_hs": 29859
+   },
+   {
+    "id": "I:The Rise and Fall of the Confederate Government, v1.djvu",
+    "kind": "b",
+    "title": "The Rise and Fall of the Confederate Government",
+    "year": 1881,
+    "tier": "t2_1823_1885",
+    "n_words": 7728,
+    "h1": {
+     "z": 3.5362,
+     "start": 3962,
+     "n_starts": 6724,
+     "gain": 1.299,
+     "z_ref": 4.835,
+     "slips": 6
+    },
+    "hs": {
+     "z": 3.3745,
+     "start": 3970,
+     "n_starts": 6748,
+     "gain": 1.259,
+     "z_ref": 4.633,
+     "slips": 5
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 31,
+     "of": 1312,
+     "offset_changes": 2,
+     "net_offset_at_last_match": -674,
+     "max_abs_offset": 674,
+     "last_beale_word_matched": 1161
+    },
+    "b2_letters_same_as_beale_numbering": 0.192,
+    "region_word_index_hs": 6775
+   },
+   {
+    "id": "P:The Devil's Dictionary/A",
+    "kind": "a_page",
+    "title": "The Devil's Dictionary/A",
+    "year": null,
+    "tier": "unknown",
+    "n_words": 3141,
+    "h1": {
+     "z": 3.1427,
+     "start": 668,
+     "n_starts": 2137,
+     "gain": 1.0,
+     "z_ref": 4.142,
+     "slips": 10
+    },
+    "hs": {
+     "z": 3.5062,
+     "start": 128,
+     "n_starts": 2152,
+     "gain": 0.615,
+     "z_ref": 4.122,
+     "slips": 8
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 31,
+     "of": 1312,
+     "offset_changes": 1,
+     "net_offset_at_last_match": -34,
+     "max_abs_offset": 34,
+     "last_beale_word_matched": 71
+    },
+    "b2_letters_same_as_beale_numbering": 0.121,
+    "region_word_index_hs": 882
+   },
+   {
+    "id": "P:History of the United States (Beard)/Chapter XXIII",
+    "kind": "a_page",
+    "title": "History of the United States (Beard)/Chapter XXIII",
+    "year": 1921,
+    "tier": "later",
+    "n_words": 4708,
+    "h1": {
+     "z": 3.3149,
+     "start": 2459,
+     "n_starts": 3704,
+     "gain": 1.253,
+     "z_ref": 4.568,
+     "slips": 9
+    },
+    "hs": {
+     "z": 3.3961,
+     "start": 195,
+     "n_starts": 3718,
+     "gain": 0.188,
+     "z_ref": 3.585,
+     "slips": 4
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 47,
+     "of": 1312,
+     "offset_changes": 7,
+     "net_offset_at_last_match": -108,
+     "max_abs_offset": 497,
+     "last_beale_word_matched": 925
+    },
+    "b2_letters_same_as_beale_numbering": 0.159,
+    "region_word_index_hs": 2143
+   },
+   {
+    "id": "P:The Prince and Betty/Chapter 1",
+    "kind": "a_page",
+    "title": "The Prince and Betty/Chapter 1",
+    "year": 1912,
+    "tier": "later",
+    "n_words": 1547,
+    "h1": {
+     "z": 2.9903,
+     "start": 238,
+     "n_starts": 543,
+     "gain": 1.088,
+     "z_ref": 4.078,
+     "slips": 8
+    },
+    "hs": {
+     "z": 3.3618,
+     "start": 212,
+     "n_starts": 561,
+     "gain": 0.709,
+     "z_ref": 4.071,
+     "slips": 5
+    },
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 7,
+     "of": 1312,
+     "offset_changes": 0,
+     "net_offset_at_last_match": 0,
+     "max_abs_offset": 0,
+     "last_beale_word_matched": 7
+    },
+    "b2_letters_same_as_beale_numbering": 0.148,
+    "region_word_index_hs": 1460
+   },
+   {
+    "id": "I:Declaration of Independence - John Holt Broadside.jpg",
+    "kind": "b",
+    "title": "United States Declaration of Independence (Holt Broadside)",
+    "year": 1776,
+    "tier": "t1_to_1822",
+    "n_words": 1321,
+    "h1": {
+     "z": 2.7363,
+     "start": 104,
+     "n_starts": 317,
+     "gain": 0.971,
+     "z_ref": 3.707,
+     "slips": 6
+    },
+    "hs": {
+     "z": 2.9815,
+     "start": 27,
+     "n_starts": 319,
+     "gain": 1.383,
+     "z_ref": 4.364,
+     "slips": 6
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1275,
+     "of": 1312,
+     "offset_changes": 14,
+     "net_offset_at_last_match": 11,
+     "max_abs_offset": 12,
+     "last_beale_word_matched": 1311
+    },
+    "b2_letters_same_as_beale_numbering": 0.422,
+    "region_word_index_hs": 1
+   },
+   {
+    "id": "P:\"Original Rough Draught\" of the Declaration of Independence",
+    "kind": "a_page",
+    "title": "\"Original Rough Draught\" of the Declaration of Independence",
+    "year": 1776,
+    "tier": "t1_to_1822",
+    "n_words": 1645,
+    "h1": {
+     "z": 2.8987,
+     "start": 409,
+     "n_starts": 641,
+     "gain": 0.468,
+     "z_ref": 3.367,
+     "slips": 8
+    },
+    "hs": {
+     "z": 2.9671,
+     "start": 167,
+     "n_starts": 645,
+     "gain": 0.709,
+     "z_ref": 3.676,
+     "slips": 6
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 843,
+     "of": 1312,
+     "offset_changes": 53,
+     "net_offset_at_last_match": 339,
+     "max_abs_offset": 339,
+     "last_beale_word_matched": 1161
+    },
+    "b2_letters_same_as_beale_numbering": 0.155,
+    "region_word_index_hs": 16
+   },
+   {
+    "id": "I:Stenotypy- or, Shorthand by the typewriter .. (IA stenotypyorshort00quin).pdf",
+    "kind": "b",
+    "title": "Stenotypy- or, Shorthand by the typewriter .. (IA stenotypyorshort00quin)",
+    "year": 1895,
+    "tier": "later",
+    "n_words": 16318,
+    "h1": {
+     "z": 2.4713,
+     "start": 726,
+     "n_starts": 15314,
+     "gain": 0.89,
+     "z_ref": 3.361,
+     "slips": 4
+    },
+    "hs": {
+     "z": 2.5553,
+     "start": 8313,
+     "n_starts": 15614,
+     "gain": 3.266,
+     "z_ref": 5.821,
+     "slips": 7
+    },
+    "full_by_closing_words": true,
+    "full": true,
+    "drift": {
+     "beale_words_matched": 1277,
+     "of": 1312,
+     "offset_changes": 14,
+     "net_offset_at_last_match": 8,
+     "max_abs_offset": 10,
+     "last_beale_word_matched": 1312
+    },
+    "b2_letters_same_as_beale_numbering": 0.363,
+    "region_word_index_hs": 8313
+   },
+   {
+    "id": "P:Declaration of Sentiments",
+    "kind": "a_page",
+    "title": "Declaration of Sentiments",
+    "year": 1848,
+    "tier": "t2_1823_1885",
+    "n_words": 996,
+    "h1": null,
+    "hs": null,
+    "full_by_closing_words": false,
+    "full": false,
+    "drift": {
+     "beale_words_matched": 290,
+     "of": 1312,
+     "offset_changes": 17,
+     "net_offset_at_last_match": 377,
+     "max_abs_offset": 377,
+     "last_beale_word_matched": 514
+    },
+    "b2_letters_same_as_beale_numbering": 0.349,
+    "region_word_index_hs": 1
+   }
+  ]
+ },
+ "frozen": {
+  "workstream": "M8.35",
+  "ledger": "H251",
+  "frozen_at": "2026-12-06T01:12:22",
+  "dump": "enwikisource-20261201-pages-articles.xml.bz2",
+  "rule": "One family: every scanned text x target x statistic x convention (x rule on Index: works), family-wise alpha 0.01 split equally over six statistic groups. A candidate is any of: word-scan quadgram z >= word.T (score_body: B3, B1, B1 within the key, B1 part 2; hyphenated = 1 and = 2 words); alphabet-walk z >= alpha.T; letter-count z >= letters.T; line-initial continuous z >= lines.T; restart per page (word count or line count from a page's first word or line) z >= page_restart.T; slip-refinement gain >= refine.T for one of the top 3 starts of a text of at least 20000 words (B3, B1 part 2). Scanned tiers: dated to 1822, 1823-1885, undated; texts of at least 975 words. The calibrated family is stratum A (stratum A = texts whose word-initial stream passes three checks that involve no real cipher: the largest z of 2 keyless synthetic ciphers per shape (B3, B1 part 2) is below sqrt(2 ln max(words, 1000)) + 1.0; the index of coincidence of the word initials is at most 0.12; at most 10% of the initials are not Latin letters). Stratum B (the rest: streams on which any cipher scores high) is scanned and reported apart; there a quadgram, letter, line or page candidate must also be 2.0 above the text's own keyless-cipher z, and a gain candidate 2.0 above refine.T (uncalibrated). A candidate is not a find: it goes through results/acceptance_rule.md A2-A7.",
+  "thresholds": {
+   "alpha_fw": 0.01,
+   "groups": 6,
+   "alpha_per_group": 0.0016666666666666668,
+   "N_family": {
+    "word": 2526895788,
+    "alpha": 158099,
+    "letters": 4279262233,
+    "refine": 44769,
+    "lines": 6930058,
+    "line_scans": 2453,
+    "page_restart": 30476
+   },
+   "N_family_all_strata": {
+    "word": 2545481964,
+    "alpha": 159131,
+    "letters": 4304566891,
+    "refine": 45468,
+    "lines": 6940849,
+    "line_scans": 2458,
+    "page_restart": 30476
+   },
+   "N_family_note": "stratum-A sizes estimated from the null sample; the scan reports the actual sizes",
+   "stratum_A": {
+    "rule": "stratum A = texts whose word-initial stream passes three checks that involve no real cipher: the largest z of 2 keyless synthetic ciphers per shape (B3, B1 part 2) is below sqrt(2 ln max(words, 1000)) + 1.0; the index of coincidence of the word initials is at most 0.12; at most 10% of the initials are not Latin letters",
+    "sample_texts": 15428,
+    "sample_words": 177596974,
+    "share_of_texts": 0.993,
+    "share_of_words": 0.9926,
+    "by_size_bin": {
+     "lt3k": {
+      "texts": 7202,
+      "words": 12865873,
+      "texts_b": 855
+     },
+     "3k_20k": {
+      "texts": 6813,
+      "words": 44346466,
+      "texts_b": 1311
+     },
+     "20k_200k": {
+      "texts": 1325,
+      "words": 79135201,
+      "texts_b": 774
+     },
+     "ge200k": {
+      "texts": 88,
+      "words": 41249434,
+      "texts_b": 50
+     }
+    }
+   },
+   "stratum_B": {
+    "sample_texts": 109,
+    "sample_words": 1332673,
+    "rule": "scanned and reported apart; not part of the calibrated family. A stratum-B candidate is listed only if its z is at least the stratum-A threshold and at least 2.0 above the text's own largest keyless-cipher z (uncalibrated; any such candidate goes to A2)."
+   },
+   "word": {
+    "per_target": {
+     "B3": {
+      "null_starts": 324746117,
+      "null_max_bin": 5.71,
+      "gauss": {
+       "m": 0.05,
+       "s": 0.935,
+       "z_at_1_over_N": 6.681
+      },
+      "exp": {
+       "a": 9.5394,
+       "b": -5.2053,
+       "z_at_1_over_N": 7.221
+      },
+      "fit_range": [
+       3.00999999999968,
+       5.059999999999636
+      ],
+      "empirical": {
+       "3.0": 0.0008434989231911277,
+       "3.5": 0.00011278348864753324,
+       "4.0": 1.1673734654693347e-05,
+       "4.5": 9.946231320142312e-07,
+       "5.0": 6.774522880592287e-08,
+       "5.5": 6.158657164174807e-09,
+       "6.0": 0.0
+      },
+      "z": 7.221
+     },
+     "B1": {
+      "null_starts": 141230942,
+      "null_max_bin": 5.28,
+      "gauss": {
+       "m": 0.15,
+       "s": 0.93,
+       "z_at_1_over_N": 6.746
+      },
+      "exp": {
+       "a": 10.6967,
+       "b": -5.3695,
+       "z_at_1_over_N": 7.216
+      },
+      "fit_range": [
+       3.00999999999968,
+       4.939999999999639
+      ],
+      "empirical": {
+       "3.0": 0.001040600578873148,
+       "3.5": 0.0001545624470875511,
+       "4.0": 1.8090936474813004e-05,
+       "4.5": 1.5789741032811351e-06,
+       "5.0": 1.0620902040007635e-07,
+       "5.5": 0.0,
+       "6.0": 0.0
+      },
+      "z": 7.216
+     },
+     "B1_in_key": {
+      "null_starts": 158097372,
+      "null_max_bin": 5.74,
+      "gauss": {
+       "m": 0.22,
+       "s": 0.91,
+       "z_at_1_over_N": 6.674
+      },
+      "exp": {
+       "a": 11.2988,
+       "b": -5.5373,
+       "z_at_1_over_N": 7.106
+      },
+      "fit_range": [
+       3.00999999999968,
+       4.88999999999964
+      ],
+      "empirical": {
+       "3.0": 0.00102421689843143,
+       "3.5": 0.0001512865122134984,
+       "4.0": 1.6951578423454124e-05,
+       "4.5": 1.4041979141816476e-06,
+       "5.0": 6.957737412611767e-08,
+       "5.5": 6.325215829647061e-09,
+       "6.0": 0.0
+      },
+      "z": 7.106
+     },
+     "B1_part2": {
+      "null_starts": 283040554,
+      "null_max_bin": 5.72,
+      "gauss": {
+       "m": 0.04,
+       "s": 0.975,
+       "z_at_1_over_N": 6.955
+      },
+      "exp": {
+       "a": 9.24,
+       "b": -4.9425,
+       "z_at_1_over_N": 7.544
+      },
+      "fit_range": [
+       3.00999999999968,
+       5.179999999999634
+      ],
+      "empirical": {
+       "3.0": 0.0011995913490191938,
+       "3.5": 0.0001917004444529175,
+       "4.0": 2.389410246843991e-05,
+       "4.5": 2.36008582713557e-06,
+       "5.0": 1.8018619338909293e-07,
+       "5.5": 1.0599187846417232e-08,
+       "6.0": 0.0
+      },
+      "z": 7.544
+     }
+    },
+    "T": 7.544,
+    "rule": "max over targets of max(Gaussian-tail, exponential-tail) z at alpha_g / N expected null exceedances",
+    "before_the_stream_filter": {
+     "B3": {
+      "null_starts": 327073615,
+      "null_max_bin": 15.99
+     },
+     "B1": {
+      "null_starts": 142308920,
+      "null_max_bin": 15.99
+     },
+     "B1_in_key": {
+      "null_starts": 159293156,
+      "null_max_bin": 15.99
+     },
+     "B1_part2": {
+      "null_starts": 285110271,
+      "null_max_bin": 15.99
+     }
+    }
+   },
+   "letters": {
+    "per_target": {
+     "B3": {
+      "null_starts": 173197951,
+      "null_max_bin": 5.32,
+      "gauss": {
+       "m": 0.1,
+       "s": 0.92,
+       "z_at_1_over_N": 6.692
+      },
+      "exp": {
+       "a": 9.119,
+       "b": -5.1376,
+       "z_at_1_over_N": 7.337
+      },
+      "fit_range": [
+       3.00999999999968,
+       4.839999999999641
+      ],
+      "empirical": {
+       "3.0": 0.0008225270517201442,
+       "3.5": 0.00010807864580337905,
+       "4.0": 1.0617908522485927e-05,
+       "4.5": 8.487398329556451e-07,
+       "5.0": 4.618992288193987e-08,
+       "5.5": 0.0,
+       "6.0": 0.0
+      },
+      "z": 7.337
+     },
+     "B1_part2": {
+      "null_starts": 166126366,
+      "null_max_bin": 5.57,
+      "gauss": {
+       "m": 0.1,
+       "s": 0.95,
+       "z_at_1_over_N": 6.907
+      },
+      "exp": {
+       "a": 9.7465,
+       "b": -5.1151,
+       "z_at_1_over_N": 7.492
+      },
+      "fit_range": [
+       3.00999999999968,
+       5.059999999999636
+      ],
+      "empirical": {
+       "3.0": 0.0011273947929493625,
+       "3.5": 0.00017285034694613136,
+       "4.0": 2.0345957606753404e-05,
+       "4.5": 1.7877956831969707e-06,
+       "5.0": 1.4446833803611884e-07,
+       "5.5": 1.203902816967657e-08,
+       "6.0": 0.0
+      },
+      "z": 7.492
+     }
+    },
+    "T": 7.492,
+    "rule": "max over targets of max(Gaussian-tail, exponential-tail) z at alpha_g / N expected null exceedances",
+    "before_the_stream_filter": {
+     "B3": {
+      "null_starts": 174841164,
+      "null_max_bin": 5.32
+     },
+     "B1_part2": {
+      "null_starts": 167694224,
+      "null_max_bin": 5.57
+     }
+    }
+   },
+   "lines": {
+    "line_scans": 2453,
+    "null_scan_maxima": 49120,
+    "tail_q99": {
+     "u": 4.328809999999997,
+     "beta": 0.33559243902439306,
+     "p_u": 0.010000000000000009,
+     "n": 49120
+    },
+    "null_max": 7.178,
+    "T": 7.549,
+    "rule": "per-scan maxima, exponential tail above q99, K = line scans in the family"
+   },
+   "page_restart": {
+    "per_target": {
+     "B3": 5.045,
+     "B1_part2": 5.253
+    },
+    "T": 5.253,
+    "null_from": "word",
+    "floor": 4.0
+   },
+   "alpha": {
+    "null_scans": 7010,
+    "tail": {
+     "u": 4.724549999999999,
+     "beta": 0.2812249287749298,
+     "p_u": 0.050000000000000044,
+     "n": 7010
+    },
+    "calibrated": 9.048,
+    "null_max": 6.4,
+    "T": 9.048,
+    "floor": 7.0
+   },
+   "refine": {
+    "K": 44769,
+    "per_target": {
+     "B3": {
+      "drift_refine_calibration": 3.538,
+      "dump_null": 3.462,
+      "dump_null_candidates": 6622,
+      "dump_null_max": 1.994,
+      "T": 3.538
+     },
+     "B1_part2": {
+      "drift_refine_calibration": 3.399,
+      "dump_null": 3.391,
+      "dump_null_candidates": 7799,
+      "dump_null_max": 1.638,
+      "T": 3.399
+     }
+    }
+   },
+   "null_summary": {
+    "texts_sampled": 16658,
+    "texts_sampled_stratum_A": 16538,
+    "word_scans": 68652,
+    "word_max_z_stratum_A": 5.75,
+    "word_max_z_all": 27.539,
+    "word_scans_all_ge7": 10,
+    "word_scans_A_ge6": 0
+   }
+  },
+  "power": {
+   "word": {
+    "B3": {
+     "names/doi/1750_1799_0.048": {
+      "by_bin": {
+       "lt3k": {
+        "found": 7,
+        "n": 103,
+        "power": 0.068,
+        "wilson95": [
+         0.033,
+         0.134
+        ]
+       },
+       "3k_20k": {
+        "found": 11,
+        "n": 122,
+        "power": 0.09,
+        "wilson95": [
+         0.051,
+         0.154
+        ]
+       },
+       "20k_200k": {
+        "found": 37,
+        "n": 120,
+        "power": 0.308,
+        "wilson95": [
+         0.233,
+         0.396
+        ]
+       },
+       "ge200k": {
+        "found": 10,
+        "n": 36,
+        "power": 0.278,
+        "wilson95": [
+         0.158,
+         0.44
+        ]
+       }
+      },
+      "power_words_weighted": 0.229,
+      "pooled_texts": 0.171,
+      "pooled_wilson95": [
+       0.136,
+       0.212
+      ],
+      "band": "too weak to decide"
+     },
+     "names/doi/keyed_all_0.033": {
+      "by_bin": {
+       "lt3k": {
+        "found": 16,
+        "n": 103,
+        "power": 0.155,
+        "wilson95": [
+         0.098,
+         0.238
+        ]
+       },
+       "3k_20k": {
+        "found": 13,
+        "n": 122,
+        "power": 0.107,
+        "wilson95": [
+         0.063,
+         0.174
+        ]
+       },
+       "20k_200k": {
+        "found": 51,
+        "n": 120,
+        "power": 0.425,
+        "wilson95": [
+         0.34,
+         0.514
+        ]
+       },
+       "ge200k": {
+        "found": 9,
+        "n": 36,
+        "power": 0.25,
+        "wilson95": [
+         0.138,
+         0.411
+        ]
+       }
+      },
+      "power_words_weighted": 0.285,
+      "pooled_texts": 0.234,
+      "pooled_wilson95": [
+       0.194,
+       0.279
+      ],
+      "band": "too weak to decide"
+     },
+     "names/doi/none": {
+      "by_bin": {
+       "lt3k": {
+        "found": 24,
+        "n": 103,
+        "power": 0.233,
+        "wilson95": [
+         0.162,
+         0.323
+        ]
+       },
+       "3k_20k": {
+        "found": 27,
+        "n": 122,
+        "power": 0.221,
+        "wilson95": [
+         0.157,
+         0.303
+        ]
+       },
+       "20k_200k": {
+        "found": 69,
+        "n": 120,
+        "power": 0.575,
+        "wilson95": [
+         0.486,
+         0.66
+        ]
+       },
+       "ge200k": {
+        "found": 20,
+        "n": 36,
+        "power": 0.556,
+        "wilson95": [
+         0.396,
+         0.705
+        ]
+       }
+      },
+      "power_words_weighted": 0.457,
+      "pooled_texts": 0.367,
+      "pooled_wilson95": [
+       0.321,
+       0.417
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/0/1750_1799_0.048": {
+      "by_bin": {
+       "lt3k": {
+        "found": 47,
+        "n": 103,
+        "power": 0.456,
+        "wilson95": [
+         0.363,
+         0.552
+        ]
+       },
+       "3k_20k": {
+        "found": 59,
+        "n": 122,
+        "power": 0.484,
+        "wilson95": [
+         0.397,
+         0.571
+        ]
+       },
+       "20k_200k": {
+        "found": 84,
+        "n": 120,
+        "power": 0.7,
+        "wilson95": [
+         0.613,
+         0.775
+        ]
+       },
+       "ge200k": {
+        "found": 24,
+        "n": 36,
+        "power": 0.667,
+        "wilson95": [
+         0.503,
+         0.798
+        ]
+       }
+      },
+      "power_words_weighted": 0.621,
+      "pooled_texts": 0.562,
+      "pooled_wilson95": [
+       0.511,
+       0.611
+      ],
+      "band": "evidence against"
+     },
+     "prose/0/keyed_all_0.033": {
+      "by_bin": {
+       "lt3k": {
+        "found": 56,
+        "n": 103,
+        "power": 0.544,
+        "wilson95": [
+         0.448,
+         0.637
+        ]
+       },
+       "3k_20k": {
+        "found": 72,
+        "n": 122,
+        "power": 0.59,
+        "wilson95": [
+         0.501,
+         0.673
+        ]
+       },
+       "20k_200k": {
+        "found": 102,
+        "n": 120,
+        "power": 0.85,
+        "wilson95": [
+         0.775,
+         0.903
+        ]
+       },
+       "ge200k": {
+        "found": 27,
+        "n": 36,
+        "power": 0.75,
+        "wilson95": [
+         0.589,
+         0.862
+        ]
+       }
+      },
+      "power_words_weighted": 0.74,
+      "pooled_texts": 0.675,
+      "pooled_wilson95": [
+       0.626,
+       0.72
+      ],
+      "band": "evidence against"
+     },
+     "prose/0/none": {
+      "by_bin": {
+       "lt3k": {
+        "found": 103,
+        "n": 103,
+        "power": 1.0,
+        "wilson95": [
+         0.964,
+         1.0
+        ]
+       },
+       "3k_20k": {
+        "found": 122,
+        "n": 122,
+        "power": 1.0,
+        "wilson95": [
+         0.969,
+         1.0
+        ]
+       },
+       "20k_200k": {
+        "found": 119,
+        "n": 120,
+        "power": 0.992,
+        "wilson95": [
+         0.954,
+         0.999
+        ]
+       },
+       "ge200k": {
+        "found": 36,
+        "n": 36,
+        "power": 1.0,
+        "wilson95": [
+         0.904,
+         1.0
+        ]
+       }
+      },
+      "power_words_weighted": 0.996,
+      "pooled_texts": 0.997,
+      "pooled_wilson95": [
+       0.985,
+       1.0
+      ],
+      "band": "closed"
+     },
+     "prose/doi/1750_1799_0.048": {
+      "by_bin": {
+       "lt3k": {
+        "found": 18,
+        "n": 103,
+        "power": 0.175,
+        "wilson95": [
+         0.113,
+         0.259
+        ]
+       },
+       "3k_20k": {
+        "found": 21,
+        "n": 122,
+        "power": 0.172,
+        "wilson95": [
+         0.115,
+         0.249
+        ]
+       },
+       "20k_200k": {
+        "found": 62,
+        "n": 120,
+        "power": 0.517,
+        "wilson95": [
+         0.428,
+         0.604
+        ]
+       },
+       "ge200k": {
+        "found": 20,
+        "n": 36,
+        "power": 0.556,
+        "wilson95": [
+         0.396,
+         0.705
+        ]
+       }
+      },
+      "power_words_weighted": 0.415,
+      "pooled_texts": 0.318,
+      "pooled_wilson95": [
+       0.273,
+       0.366
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/doi/keyed_all_0.033": {
+      "by_bin": {
+       "lt3k": {
+        "found": 21,
+        "n": 103,
+        "power": 0.204,
+        "wilson95": [
+         0.137,
+         0.292
+        ]
+       },
+       "3k_20k": {
+        "found": 31,
+        "n": 122,
+        "power": 0.254,
+        "wilson95": [
+         0.185,
+         0.338
+        ]
+       },
+       "20k_200k": {
+        "found": 75,
+        "n": 120,
+        "power": 0.625,
+        "wilson95": [
+         0.536,
+         0.706
+        ]
+       },
+       "ge200k": {
+        "found": 18,
+        "n": 36,
+        "power": 0.5,
+        "wilson95": [
+         0.345,
+         0.655
+        ]
+       }
+      },
+      "power_words_weighted": 0.473,
+      "pooled_texts": 0.381,
+      "pooled_wilson95": [
+       0.333,
+       0.43
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/doi/none": {
+      "by_bin": {
+       "lt3k": {
+        "found": 35,
+        "n": 103,
+        "power": 0.34,
+        "wilson95": [
+         0.256,
+         0.436
+        ]
+       },
+       "3k_20k": {
+        "found": 44,
+        "n": 122,
+        "power": 0.361,
+        "wilson95": [
+         0.281,
+         0.449
+        ]
+       },
+       "20k_200k": {
+        "found": 93,
+        "n": 120,
+        "power": 0.775,
+        "wilson95": [
+         0.692,
+         0.841
+        ]
+       },
+       "ge200k": {
+        "found": 28,
+        "n": 36,
+        "power": 0.778,
+        "wilson95": [
+         0.619,
+         0.883
+        ]
+       }
+      },
+      "power_words_weighted": 0.641,
+      "pooled_texts": 0.525,
+      "pooled_wilson95": [
+       0.475,
+       0.575
+      ],
+      "band": "evidence against"
+     }
+    },
+    "B1": {
+     "names/doi/1750_1799_0.048": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 1,
+        "n": 113,
+        "power": 0.009,
+        "wilson95": [
+         0.002,
+         0.048
+        ]
+       },
+       "20k_200k": {
+        "found": 1,
+        "n": 120,
+        "power": 0.008,
+        "wilson95": [
+         0.001,
+         0.046
+        ]
+       },
+       "ge200k": {
+        "found": 1,
+        "n": 36,
+        "power": 0.028,
+        "wilson95": [
+         0.005,
+         0.142
+        ]
+       }
+      },
+      "power_words_weighted": 0.013,
+      "pooled_texts": 0.011,
+      "pooled_wilson95": [
+       0.004,
+       0.032
+      ],
+      "band": "too weak to decide"
+     },
+     "names/doi/keyed_all_0.033": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 2,
+        "n": 113,
+        "power": 0.018,
+        "wilson95": [
+         0.005,
+         0.062
+        ]
+       },
+       "20k_200k": {
+        "found": 0,
+        "n": 120,
+        "power": 0.0,
+        "wilson95": [
+         0.0,
+         0.031
+        ]
+       },
+       "ge200k": {
+        "found": 1,
+        "n": 36,
+        "power": 0.028,
+        "wilson95": [
+         0.005,
+         0.142
+        ]
+       }
+      },
+      "power_words_weighted": 0.012,
+      "pooled_texts": 0.011,
+      "pooled_wilson95": [
+       0.004,
+       0.032
+      ],
+      "band": "too weak to decide"
+     },
+     "names/doi/none": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 4,
+        "n": 113,
+        "power": 0.035,
+        "wilson95": [
+         0.014,
+         0.087
+        ]
+       },
+       "20k_200k": {
+        "found": 2,
+        "n": 120,
+        "power": 0.017,
+        "wilson95": [
+         0.005,
+         0.059
+        ]
+       },
+       "ge200k": {
+        "found": 2,
+        "n": 36,
+        "power": 0.056,
+        "wilson95": [
+         0.015,
+         0.181
+        ]
+       }
+      },
+      "power_words_weighted": 0.031,
+      "pooled_texts": 0.03,
+      "pooled_wilson95": [
+       0.015,
+       0.058
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/0/1750_1799_0.048": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 13,
+        "n": 113,
+        "power": 0.115,
+        "wilson95": [
+         0.068,
+         0.187
+        ]
+       },
+       "20k_200k": {
+        "found": 22,
+        "n": 120,
+        "power": 0.183,
+        "wilson95": [
+         0.124,
+         0.262
+        ]
+       },
+       "ge200k": {
+        "found": 6,
+        "n": 36,
+        "power": 0.167,
+        "wilson95": [
+         0.079,
+         0.319
+        ]
+       }
+      },
+      "power_words_weighted": 0.161,
+      "pooled_texts": 0.152,
+      "pooled_wilson95": [
+       0.114,
+       0.2
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/0/keyed_all_0.033": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 30,
+        "n": 113,
+        "power": 0.265,
+        "wilson95": [
+         0.193,
+         0.354
+        ]
+       },
+       "20k_200k": {
+        "found": 23,
+        "n": 120,
+        "power": 0.192,
+        "wilson95": [
+         0.131,
+         0.271
+        ]
+       },
+       "ge200k": {
+        "found": 11,
+        "n": 36,
+        "power": 0.306,
+        "wilson95": [
+         0.18,
+         0.469
+        ]
+       }
+      },
+      "power_words_weighted": 0.24,
+      "pooled_texts": 0.238,
+      "pooled_wilson95": [
+       0.191,
+       0.292
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/0/none": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 79,
+        "n": 113,
+        "power": 0.699,
+        "wilson95": [
+         0.609,
+         0.776
+        ]
+       },
+       "20k_200k": {
+        "found": 87,
+        "n": 120,
+        "power": 0.725,
+        "wilson95": [
+         0.639,
+         0.797
+        ]
+       },
+       "ge200k": {
+        "found": 26,
+        "n": 36,
+        "power": 0.722,
+        "wilson95": [
+         0.56,
+         0.842
+        ]
+       }
+      },
+      "power_words_weighted": 0.717,
+      "pooled_texts": 0.714,
+      "pooled_wilson95": [
+       0.657,
+       0.764
+      ],
+      "band": "evidence against"
+     },
+     "prose/doi/1750_1799_0.048": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 4,
+        "n": 113,
+        "power": 0.035,
+        "wilson95": [
+         0.014,
+         0.087
+        ]
+       },
+       "20k_200k": {
+        "found": 8,
+        "n": 120,
+        "power": 0.067,
+        "wilson95": [
+         0.034,
+         0.126
+        ]
+       },
+       "ge200k": {
+        "found": 1,
+        "n": 36,
+        "power": 0.028,
+        "wilson95": [
+         0.005,
+         0.142
+        ]
+       }
+      },
+      "power_words_weighted": 0.049,
+      "pooled_texts": 0.048,
+      "pooled_wilson95": [
+       0.028,
+       0.081
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/doi/keyed_all_0.033": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 4,
+        "n": 113,
+        "power": 0.035,
+        "wilson95": [
+         0.014,
+         0.087
+        ]
+       },
+       "20k_200k": {
+        "found": 4,
+        "n": 120,
+        "power": 0.033,
+        "wilson95": [
+         0.013,
+         0.083
+        ]
+       },
+       "ge200k": {
+        "found": 2,
+        "n": 36,
+        "power": 0.056,
+        "wilson95": [
+         0.015,
+         0.181
+        ]
+       }
+      },
+      "power_words_weighted": 0.039,
+      "pooled_texts": 0.037,
+      "pooled_wilson95": [
+       0.02,
+       0.067
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/doi/none": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 13,
+        "n": 113,
+        "power": 0.115,
+        "wilson95": [
+         0.068,
+         0.187
+        ]
+       },
+       "20k_200k": {
+        "found": 19,
+        "n": 120,
+        "power": 0.158,
+        "wilson95": [
+         0.104,
+         0.234
+        ]
+       },
+       "ge200k": {
+        "found": 3,
+        "n": 36,
+        "power": 0.083,
+        "wilson95": [
+         0.029,
+         0.218
+        ]
+       }
+      },
+      "power_words_weighted": 0.128,
+      "pooled_texts": 0.13,
+      "pooled_wilson95": [
+       0.095,
+       0.176
+      ],
+      "band": "too weak to decide"
+     }
+    },
+    "B1_part2": {
+     "names/doi/1750_1799_0.048": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 1,
+        "n": 114,
+        "power": 0.009,
+        "wilson95": [
+         0.002,
+         0.048
+        ]
+       },
+       "20k_200k": {
+        "found": 3,
+        "n": 120,
+        "power": 0.025,
+        "wilson95": [
+         0.009,
+         0.071
+        ]
+       },
+       "ge200k": {
+        "found": 0,
+        "n": 36,
+        "power": 0.0,
+        "wilson95": [
+         0.0,
+         0.096
+        ]
+       }
+      },
+      "power_words_weighted": 0.014,
+      "pooled_texts": 0.015,
+      "pooled_wilson95": [
+       0.006,
+       0.037
+      ],
+      "band": "too weak to decide"
+     },
+     "names/doi/keyed_all_0.033": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 1,
+        "n": 114,
+        "power": 0.009,
+        "wilson95": [
+         0.002,
+         0.048
+        ]
+       },
+       "20k_200k": {
+        "found": 1,
+        "n": 120,
+        "power": 0.008,
+        "wilson95": [
+         0.001,
+         0.046
+        ]
+       },
+       "ge200k": {
+        "found": 0,
+        "n": 36,
+        "power": 0.0,
+        "wilson95": [
+         0.0,
+         0.096
+        ]
+       }
+      },
+      "power_words_weighted": 0.006,
+      "pooled_texts": 0.007,
+      "pooled_wilson95": [
+       0.002,
+       0.027
+      ],
+      "band": "too weak to decide"
+     },
+     "names/doi/none": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 4,
+        "n": 114,
+        "power": 0.035,
+        "wilson95": [
+         0.014,
+         0.087
+        ]
+       },
+       "20k_200k": {
+        "found": 14,
+        "n": 120,
+        "power": 0.117,
+        "wilson95": [
+         0.071,
+         0.186
+        ]
+       },
+       "ge200k": {
+        "found": 2,
+        "n": 36,
+        "power": 0.056,
+        "wilson95": [
+         0.015,
+         0.181
+        ]
+       }
+      },
+      "power_words_weighted": 0.079,
+      "pooled_texts": 0.074,
+      "pooled_wilson95": [
+       0.048,
+       0.112
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/0/1750_1799_0.048": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 20,
+        "n": 114,
+        "power": 0.175,
+        "wilson95": [
+         0.117,
+         0.256
+        ]
+       },
+       "20k_200k": {
+        "found": 63,
+        "n": 120,
+        "power": 0.525,
+        "wilson95": [
+         0.436,
+         0.612
+        ]
+       },
+       "ge200k": {
+        "found": 12,
+        "n": 36,
+        "power": 0.333,
+        "wilson95": [
+         0.202,
+         0.497
+        ]
+       }
+      },
+      "power_words_weighted": 0.383,
+      "pooled_texts": 0.352,
+      "pooled_wilson95": [
+       0.297,
+       0.411
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/0/keyed_all_0.033": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 27,
+        "n": 114,
+        "power": 0.237,
+        "wilson95": [
+         0.168,
+         0.323
+        ]
+       },
+       "20k_200k": {
+        "found": 53,
+        "n": 120,
+        "power": 0.442,
+        "wilson95": [
+         0.356,
+         0.531
+        ]
+       },
+       "ge200k": {
+        "found": 15,
+        "n": 36,
+        "power": 0.417,
+        "wilson95": [
+         0.271,
+         0.578
+        ]
+       }
+      },
+      "power_words_weighted": 0.38,
+      "pooled_texts": 0.352,
+      "pooled_wilson95": [
+       0.297,
+       0.411
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/0/none": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 114,
+        "n": 114,
+        "power": 1.0,
+        "wilson95": [
+         0.967,
+         1.0
+        ]
+       },
+       "20k_200k": {
+        "found": 120,
+        "n": 120,
+        "power": 1.0,
+        "wilson95": [
+         0.969,
+         1.0
+        ]
+       },
+       "ge200k": {
+        "found": 36,
+        "n": 36,
+        "power": 1.0,
+        "wilson95": [
+         0.904,
+         1.0
+        ]
+       }
+      },
+      "power_words_weighted": 1.0,
+      "pooled_texts": 1.0,
+      "pooled_wilson95": [
+       0.986,
+       1.0
+      ],
+      "band": "closed"
+     },
+     "prose/doi/1750_1799_0.048": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 2,
+        "n": 114,
+        "power": 0.018,
+        "wilson95": [
+         0.005,
+         0.062
+        ]
+       },
+       "20k_200k": {
+        "found": 18,
+        "n": 120,
+        "power": 0.15,
+        "wilson95": [
+         0.097,
+         0.225
+        ]
+       },
+       "ge200k": {
+        "found": 2,
+        "n": 36,
+        "power": 0.056,
+        "wilson95": [
+         0.015,
+         0.181
+        ]
+       }
+      },
+      "power_words_weighted": 0.091,
+      "pooled_texts": 0.081,
+      "pooled_wilson95": [
+       0.054,
+       0.12
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/doi/keyed_all_0.033": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 3,
+        "n": 114,
+        "power": 0.026,
+        "wilson95": [
+         0.009,
+         0.075
+        ]
+       },
+       "20k_200k": {
+        "found": 14,
+        "n": 120,
+        "power": 0.117,
+        "wilson95": [
+         0.071,
+         0.186
+        ]
+       },
+       "ge200k": {
+        "found": 2,
+        "n": 36,
+        "power": 0.056,
+        "wilson95": [
+         0.015,
+         0.181
+        ]
+       }
+      },
+      "power_words_weighted": 0.077,
+      "pooled_texts": 0.07,
+      "pooled_wilson95": [
+       0.046,
+       0.107
+      ],
+      "band": "too weak to decide"
+     },
+     "prose/doi/none": {
+      "by_bin": {
+       "lt3k": {
+        "found": 0,
+        "n": 0,
+        "power": null,
+        "wilson95": [
+         null,
+         null
+        ]
+       },
+       "3k_20k": {
+        "found": 10,
+        "n": 114,
+        "power": 0.088,
+        "wilson95": [
+         0.048,
+         0.154
+        ]
+       },
+       "20k_200k": {
+        "found": 33,
+        "n": 120,
+        "power": 0.275,
+        "wilson95": [
+         0.203,
+         0.361
+        ]
+       },
+       "ge200k": {
+        "found": 12,
+        "n": 36,
+        "power": 0.333,
+        "wilson95": [
+         0.202,
+         0.497
+        ]
+       }
+      },
+      "power_words_weighted": 0.239,
+      "pooled_texts": 0.204,
+      "pooled_wilson95": [
+       0.16,
+       0.256
+      ],
+      "band": "too weak to decide"
+     }
+    }
+   },
+   "weights_words_by_bin": {
+    "lt3k": 12865873,
+    "3k_20k": 44346466,
+    "20k_200k": 79135201,
+    "ge200k": 41249434
+   },
+   "n_rows": 1241,
+   "n_rows_dropped_stratum_B_hosts": 18,
+   "letters": {
+    "B3": {
+     "miscount_0_per_1000": {
+      "found": 63,
+      "n": 63,
+      "power": 1.0,
+      "wilson95": [
+       0.943,
+       1.0
+      ],
+      "median_z": 16.38,
+      "band": "closed"
+     },
+     "miscount_1_per_1000": {
+      "found": 54,
+      "n": 63,
+      "power": 0.857,
+      "wilson95": [
+       0.75,
+       0.923
+      ],
+      "median_z": 14.53,
+      "band": "closed"
+     },
+     "miscount_2_per_1000": {
+      "found": 44,
+      "n": 63,
+      "power": 0.698,
+      "wilson95": [
+       0.576,
+       0.798
+      ],
+      "median_z": 11.89,
+      "band": "evidence against"
+     }
+    },
+    "B1_part2": {
+     "miscount_0_per_1000": {
+      "found": 63,
+      "n": 63,
+      "power": 1.0,
+      "wilson95": [
+       0.943,
+       1.0
+      ],
+      "median_z": 13.73,
+      "band": "closed"
+     },
+     "miscount_1_per_1000": {
+      "found": 41,
+      "n": 63,
+      "power": 0.651,
+      "wilson95": [
+       0.528,
+       0.757
+      ],
+      "median_z": 10.06,
+      "band": "evidence against"
+     },
+     "miscount_2_per_1000": {
+      "found": 32,
+      "n": 63,
+      "power": 0.508,
+      "wilson95": [
+       0.388,
+       0.627
+      ],
+      "median_z": 7.57,
+      "band": "evidence against"
+     }
+    }
+   },
+   "lines": {
+    "B3": {
+     "replaced_0.0": {
+      "found": 67,
+      "n": 69,
+      "power": 0.971,
+      "wilson95": [
+       0.9,
+       0.992
+      ],
+      "median_z": 13.54,
+      "band": "closed"
+     },
+     "replaced_0.1": {
+      "found": 64,
+      "n": 69,
+      "power": 0.928,
+      "wilson95": [
+       0.841,
+       0.969
+      ],
+      "median_z": 11.41,
+      "band": "closed"
+     },
+     "replaced_0.2": {
+      "found": 57,
+      "n": 69,
+      "power": 0.826,
+      "wilson95": [
+       0.72,
+       0.898
+      ],
+      "median_z": 9.6,
+      "band": "closed"
+     }
+    },
+    "B1_part2": {
+     "replaced_0.0": {
+      "found": 69,
+      "n": 69,
+      "power": 1.0,
+      "wilson95": [
+       0.947,
+       1.0
+      ],
+      "median_z": 13.1,
+      "band": "closed"
+     },
+     "replaced_0.1": {
+      "found": 67,
+      "n": 69,
+      "power": 0.971,
+      "wilson95": [
+       0.9,
+       0.992
+      ],
+      "median_z": 11.12,
+      "band": "closed"
+     },
+     "replaced_0.2": {
+      "found": 59,
+      "n": 69,
+      "power": 0.855,
+      "wilson95": [
+       0.753,
+       0.919
+      ],
+      "median_z": 8.96,
+      "band": "closed"
+     }
+    }
+   },
+   "page_restart": {
+    "B3": {
+     "slips_0": {
+      "found": 56,
+      "n": 57,
+      "power": 0.982,
+      "wilson95": [
+       0.907,
+       0.997
+      ],
+      "median_z": 14.5,
+      "band": "closed"
+     },
+     "slips_doi": {
+      "found": 22,
+      "n": 56,
+      "power": 0.393,
+      "wilson95": [
+       0.276,
+       0.524
+      ],
+      "median_z": 2.98,
+      "band": "too weak to decide"
+     }
+    }
+   }
+  },
+  "headline_cells": {
+   "B3": "names/doi/keyed_all_0.033",
+   "B1": "prose/doi/keyed_all_0.033",
+   "B1_part2": "prose/doi/keyed_all_0.033"
+  },
+  "clean_cell": "prose/0/none",
+  "bands": {
+   "B3": {
+    "headline_cell": "names/doi/keyed_all_0.033",
+    "headline_power": 0.285,
+    "headline_band": "too weak to decide",
+    "clean_power": 0.996,
+    "clean_band": "closed"
+   },
+   "B1": {
+    "headline_cell": "prose/doi/keyed_all_0.033",
+    "headline_power": 0.039,
+    "headline_band": "too weak to decide",
+    "clean_power": 0.717,
+    "clean_band": "evidence against"
+   },
+   "B1_part2": {
+    "headline_cell": "prose/doi/keyed_all_0.033",
+    "headline_power": 0.077,
+    "headline_band": "too weak to decide",
+    "clean_power": 1.0,
+    "clean_band": "closed"
+   }
+  }
+ },
+ "scan": {
+  "t": "2026-12-06T04:29:58",
+  "shards_done": {
+   "t1_to_1822": 64,
+   "t2_1823_1885": 64,
+   "unknown": 64
+  },
+  "of": 64,
+  "texts_and_words_scanned": {
+   "texts": {
+    "texts|a_page|t1_to_1822": 2632,
+    "texts_stratum_A|t1_to_1822": 5096,
+    "scans|quad": 127007,
+    "starts|quad": 1668269479,
+    "scans|quad_hs": 63412,
+    "starts|quad_hs": 839524313,
+    "scans|alpha": 91407,
+    "starts|alpha": 1247045376,
+    "scans|alpha_hs": 61450,
+    "starts|alpha_hs": 837656624,
+    "scans|letters": 85816,
+    "starts|letters": 4261659240,
+    "refine_candidates": 44730,
+    "texts|a_work|t1_to_1822": 145,
+    "texts|b|t1_to_1822": 2408,
+    "line_starts": 6903170,
+    "texts|a_page|t2_1823_1885": 14103,
+    "texts_stratum_A|t2_1823_1885": 18941,
+    "texts|a_work|t2_1823_1885": 490,
+    "texts|b|t2_1823_1885": 4507,
+    "page_restart_hypotheses": 30604,
+    "texts|a_page|unknown": 13654,
+    "texts_stratum_A|unknown": 18871,
+    "texts|a_work|unknown": 4041,
+    "texts|b|unknown": 1248,
+    "texts_stratum_B|t2_1823_1885": 159,
+    "texts_stratum_B|unknown": 72,
+    "texts_stratum_B|t1_to_1822": 89
+   },
+   "words": {
+    "stratum_A|t1_to_1822": 81095044,
+    "a_page|t1_to_1822": 24845052,
+    "a_work|t1_to_1822": 21998122,
+    "b|t1_to_1822": 36977317,
+    "stratum_A|t2_1823_1885": 283104209,
+    "a_page|t2_1823_1885": 57179492,
+    "a_work|t2_1823_1885": 59092237,
+    "b|t2_1823_1885": 170521037,
+    "stratum_A|unknown": 128056139,
+    "a_page|unknown": 61636178,
+    "a_work|unknown": 51305234,
+    "b|unknown": 15597373,
+    "stratum_B|t2_1823_1885": 3688557,
+    "stratum_B|unknown": 482646,
+    "stratum_B|t1_to_1822": 2725447
+   }
+  },
+  "thresholds": {
+   "word": 7.544,
+   "alpha": 9.048,
+   "letters": 7.492,
+   "lines": 7.549,
+   "page_restart": 5.253,
+   "refine": {
+    "B3": {
+     "drift_refine_calibration": 3.538,
+     "dump_null": 3.462,
+     "dump_null_candidates": 6622,
+     "dump_null_max": 1.994,
+     "T": 3.538
+    },
+    "B1_part2": {
+     "drift_refine_calibration": 3.399,
+     "dump_null": 3.391,
+     "dump_null_candidates": 7799,
+     "dump_null_max": 1.638,
+     "T": 3.399
+    }
+   }
+  },
+  "best": {
+   "quad|B3": {
+    "z": 6.1092,
+    "id": "W:The Light of Asia",
+    "tier": "t2_1823_1885",
+    "kind": "a_work",
+    "start": 31687
+   },
+   "quad|B3|t1_to_1822": {
+    "z": 5.5841,
+    "id": "W:Bible (Wycliffe)",
+    "tier": "t1_to_1822",
+    "kind": "a_work",
+    "start": 333934
+   },
+   "quad|B1": {
+    "z": 6.1713,
+    "id": "W:Bible (King James)",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 574113
+   },
+   "quad|B1|t1_to_1822": {
+    "z": 5.5578,
+    "id": "P:Commentary and critical notes on the Bible/Psalms",
+    "tier": "t1_to_1822",
+    "kind": "a_page",
+    "start": 220678
+   },
+   "quad|B1_in_key": {
+    "z": 6.3142,
+    "id": "W:Bible (King James)",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 574113
+   },
+   "quad|B1_in_key|t1_to_1822": {
+    "z": 5.7736,
+    "id": "W:Commentary and critical notes on the Bible",
+    "tier": "t1_to_1822",
+    "kind": "a_work",
+    "start": 1066989
+   },
+   "quad|B1_part2": {
+    "z": 5.9283,
+    "id": "W:Alumni Oxonienses: the Members of the University of Oxford, 1715-1886",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 49186
+   },
+   "quad|B1_part2|t1_to_1822": {
+    "z": 5.4227,
+    "id": "I:The Works of the Rev. Jonathan Swift, Volume 13.djvu",
+    "tier": "t1_to_1822",
+    "kind": "b",
+    "start": 31026
+   },
+   "quad_hs|B3": {
+    "z": 6.177,
+    "id": "W:Alumni Oxonienses: the Members of the University of Oxford, 1715-1886",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 46772
+   },
+   "quad_hs|B3|t1_to_1822": {
+    "z": 5.6755,
+    "id": "W:Matthew Henry's Commentary on the Whole Bible",
+    "tier": "t1_to_1822",
+    "kind": "a_work",
+    "start": 958938
+   },
+   "quad_hs|B1_part2": {
+    "z": 5.8418,
+    "id": "W:Alumni Oxonienses: the Members of the University of Oxford, 1715-1886",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 49229
+   },
+   "quad_hs|B1_part2|t1_to_1822": {
+    "z": 5.8239,
+    "id": "P:Matthew Henry's Commentary on the Whole Bible/Volume 2/Joshua",
+    "tier": "t1_to_1822",
+    "kind": "a_page",
+    "start": 83549
+   },
+   "alpha|B3": {
+    "z": 6.815654469740336,
+    "id": "I:A Compendium of Irish Biography.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 2603
+   },
+   "alpha|B3|t1_to_1822": {
+    "z": 6.074750794901006,
+    "id": "I:The Queen-Like Closet, ed. 5.pdf",
+    "tier": "t1_to_1822",
+    "kind": "b",
+    "start": 63389
+   },
+   "alpha|B1_part1": {
+    "z": 6.489514880792656,
+    "id": "I:An Exposition of the Old and New Testament (1828) vol 1.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 428938
+   },
+   "alpha|B1_part1|t1_to_1822": {
+    "z": 6.242183430563343,
+    "id": "I:Monsieur Bossu's Treatise of the epick poem - Le Bossu (1695).djvu",
+    "tier": "t1_to_1822",
+    "kind": "b",
+    "start": 34773
+   },
+   "alpha_hs|B3": {
+    "z": 6.366070211910942,
+    "id": "I:A Naval Biographical Dictionary.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 1620081
+   },
+   "alpha_hs|B3|t1_to_1822": {
+    "z": 5.98280489702775,
+    "id": "W:Scofield Reference Bible Notes",
+    "tier": "t1_to_1822",
+    "kind": "a_work",
+    "start": 56729
+   },
+   "letters|B3": {
+    "z": 7.1821,
+    "id": "W:Scientific American",
+    "tier": "t2_1823_1885",
+    "kind": "a_work",
+    "start": 22911
+   },
+   "letters|B3|t1_to_1822": {
+    "z": 5.6473,
+    "id": "I:A New England Tale.djvu",
+    "tier": "t1_to_1822",
+    "kind": "b",
+    "start": 118470
+   },
+   "letters|B1_part2": {
+    "z": 5.9391,
+    "id": "W:Nicene and Post-Nicene Fathers: Series II",
+    "tier": "t2_1823_1885",
+    "kind": "a_work",
+    "start": 15315820
+   },
+   "letters|B1_part2|t1_to_1822": {
+    "z": 5.7688,
+    "id": "I:A Journey to the Western Islands of Scotland - Johnson (1775).djvu",
+    "tier": "t1_to_1822",
+    "kind": "b",
+    "start": 79263
+   },
+   "alpha|B1_part2": {
+    "z": 6.5803554634454064,
+    "id": "I:Notes upon Russia (volume 1, 1851).djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 68115
+   },
+   "alpha|B1_part2|t1_to_1822": {
+    "z": 5.864033291549383,
+    "id": "P:Matthew Henry's Commentary on the Whole Bible/Volume 5/Matthew/Matthew part1",
+    "tier": "t1_to_1822",
+    "kind": "a_page",
+    "start": 6407
+   },
+   "alpha_hs|B1_part2": {
+    "z": 6.2518002478896575,
+    "id": "W:Commentary and critical notes on the Bible",
+    "tier": "t1_to_1822",
+    "kind": "a_work",
+    "start": 3289777
+   },
+   "alpha_hs|B1_part2|t1_to_1822": {
+    "z": 6.2518002478896575,
+    "id": "W:Commentary and critical notes on the Bible",
+    "tier": "t1_to_1822",
+    "kind": "a_work",
+    "start": 3289777
+   },
+   "refine|quad_B3": {
+    "z": 1.998,
+    "id": "I:Aunt Jo's Scrap-Bag, Volume 1.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 22093,
+    "z_raw": 3.789,
+    "slips": 5
+   },
+   "refine|quad_B1_part2": {
+    "z": 1.826,
+    "id": "I:The life of Christopher Columbus.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 5585,
+    "z_raw": 3.703,
+    "slips": 2
+   },
+   "refine|quad_hs_B3": {
+    "z": 1.983,
+    "id": "I:Songs of the Sierras. (IA cu31924014324531).pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 30967,
+    "z_raw": 3.833,
+    "slips": 4
+   },
+   "refine|quad_hs_B1_part2": {
+    "z": 1.691,
+    "id": "P:Bible (King James)/2 Samuel",
+    "tier": "unknown",
+    "kind": "a_page",
+    "start": 2989,
+    "z_raw": 3.318,
+    "slips": 3
+   },
+   "units|cont_B3": {
+    "z": 5.3095,
+    "id": "I:The Book of Scottish Song.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 42644,
+    "n_starts": 42714
+   },
+   "units|cont_B1_part2": {
+    "z": 4.9977,
+    "id": "I:The Rebellion in the Cevennes (Volume 2).djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 51,
+    "n_starts": 1585
+   },
+   "quad|B3|t2_1823_1885": {
+    "z": 6.1092,
+    "id": "W:The Light of Asia",
+    "tier": "t2_1823_1885",
+    "kind": "a_work",
+    "start": 31687
+   },
+   "quad|B1|t2_1823_1885": {
+    "z": 5.5721,
+    "id": "I:Dwellings of working-people in London.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 216
+   },
+   "quad|B1_in_key|t2_1823_1885": {
+    "z": 5.5911,
+    "id": "W:Nicene and Post-Nicene Fathers: Series I",
+    "tier": "t2_1823_1885",
+    "kind": "a_work",
+    "start": 941153
+   },
+   "quad|B1_part2|t2_1823_1885": {
+    "z": 5.7946,
+    "id": "I:Seven Years in South Africa v2.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 90459
+   },
+   "quad_hs|B3|t2_1823_1885": {
+    "z": 5.5574,
+    "id": "I:Middlemarch (Second Edition).djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 282
+   },
+   "quad_hs|B1_part2|t2_1823_1885": {
+    "z": 5.7651,
+    "id": "I:Barnes (1879) Poems of rural life in the Dorset dialect (combined).djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 96162
+   },
+   "alpha|B3|t2_1823_1885": {
+    "z": 6.815654469740336,
+    "id": "I:A Compendium of Irish Biography.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 2603
+   },
+   "alpha|B1_part2|t2_1823_1885": {
+    "z": 6.5803554634454064,
+    "id": "I:Notes upon Russia (volume 1, 1851).djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 68115
+   },
+   "alpha|B1_part1|t2_1823_1885": {
+    "z": 6.489514880792656,
+    "id": "I:An Exposition of the Old and New Testament (1828) vol 1.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 428938
+   },
+   "alpha_hs|B3|t2_1823_1885": {
+    "z": 6.366070211910942,
+    "id": "I:A Naval Biographical Dictionary.djvu",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 1620081
+   },
+   "alpha_hs|B1_part2|t2_1823_1885": {
+    "z": 6.186535921700871,
+    "id": "W:Nicene and Post-Nicene Fathers: Series I",
+    "tier": "t2_1823_1885",
+    "kind": "a_work",
+    "start": 3394705
+   },
+   "letters|B3|t2_1823_1885": {
+    "z": 7.1821,
+    "id": "W:Scientific American",
+    "tier": "t2_1823_1885",
+    "kind": "a_work",
+    "start": 22911
+   },
+   "letters|B1_part2|t2_1823_1885": {
+    "z": 5.9391,
+    "id": "W:Nicene and Post-Nicene Fathers: Series II",
+    "tier": "t2_1823_1885",
+    "kind": "a_work",
+    "start": 15315820
+   },
+   "units|restart_words_h1_B3": {
+    "z": 4.095,
+    "id": "I:Imperialdictiona03eadi Brandeis Vol3a.pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "n_pages": 754,
+    "page": 719,
+    "start": 1036791
+   },
+   "units|restart_words_hs_B3": {
+    "z": 3.854,
+    "id": "I:Imperialdictiona03eadi Brandeis Vol3a.pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "n_pages": 754,
+    "page": 719,
+    "start": 1042008
+   },
+   "quad|B3|unknown": {
+    "z": 5.7162,
+    "id": "W:Bible (King James)",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 574059
+   },
+   "quad|B1|unknown": {
+    "z": 6.1713,
+    "id": "W:Bible (King James)",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 574113
+   },
+   "quad|B1_in_key|unknown": {
+    "z": 6.3142,
+    "id": "W:Bible (King James)",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 574113
+   },
+   "quad|B1_part2|unknown": {
+    "z": 5.9283,
+    "id": "W:Alumni Oxonienses: the Members of the University of Oxford, 1715-1886",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 49186
+   },
+   "quad_hs|B3|unknown": {
+    "z": 6.177,
+    "id": "W:Alumni Oxonienses: the Members of the University of Oxford, 1715-1886",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 46772
+   },
+   "quad_hs|B1_part2|unknown": {
+    "z": 5.8418,
+    "id": "W:Alumni Oxonienses: the Members of the University of Oxford, 1715-1886",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 49229
+   },
+   "alpha|B3|unknown": {
+    "z": 6.239402020665373,
+    "id": "I:Natural History Review (1861).djvu",
+    "tier": "unknown",
+    "kind": "b",
+    "start": 149242
+   },
+   "alpha|B1_part2|unknown": {
+    "z": 5.914590318970339,
+    "id": "I:Africa by Élisée Reclus, Volume 2.djvu",
+    "tier": "unknown",
+    "kind": "b",
+    "start": 20029
+   },
+   "alpha|B1_part1|unknown": {
+    "z": 5.965033357888516,
+    "id": "W:The American Cyclopædia (1879)",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 82692
+   },
+   "alpha_hs|B3|unknown": {
+    "z": 5.897985799364398,
+    "id": "W:Smith v. Turner",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 131619
+   },
+   "alpha_hs|B1_part2|unknown": {
+    "z": 6.096449196887254,
+    "id": "I:Steadfast Heart.djvu",
+    "tier": "unknown",
+    "kind": "b",
+    "start": 62279
+   },
+   "letters|B3|unknown": {
+    "z": 5.7825,
+    "id": "P:The Oak Openings/Chapter 5",
+    "tier": "unknown",
+    "kind": "a_page",
+    "start": 13980
+   },
+   "letters|B1_part2|unknown": {
+    "z": 5.5112,
+    "id": "W:Roxana: The Fortunate Mistress",
+    "tier": "unknown",
+    "kind": "a_work",
+    "start": 204949
+   },
+   "B|quad|B3": {
+    "z": 18.6843,
+    "id": "I:Book of Mormon. Deseret Alphabet (IA bookofmormdeseretalpha00).pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 209,
+    "flag_max": 31.484
+   },
+   "B|quad|B1": {
+    "z": 21.001,
+    "id": "I:Book of Mormon. Deseret Alphabet (IA bookofmormdeseretalpha00).pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 276,
+    "flag_max": 31.484
+   },
+   "B|quad|B1_in_key": {
+    "z": 21.5121,
+    "id": "I:Book of Mormon. Deseret Alphabet (IA bookofmormdeseretalpha00).pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 276,
+    "flag_max": 31.484
+   },
+   "B|quad|B1_part2": {
+    "z": 17.8723,
+    "id": "I:Book of Mormon. Deseret Alphabet (IA bookofmormdeseretalpha00).pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 78,
+    "flag_max": 31.484
+   },
+   "B|quad_hs|B3": {
+    "z": 18.6916,
+    "id": "I:Book of Mormon. Deseret Alphabet (IA bookofmormdeseretalpha00).pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 210,
+    "flag_max": 31.484
+   },
+   "B|quad_hs|B1_part2": {
+    "z": 16.5507,
+    "id": "I:Book of Mormon. Deseret Alphabet (IA bookofmormdeseretalpha00).pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "start": 276,
+    "flag_max": 31.484
+   },
+   "B|letters|B3": {
+    "z": 5.2828,
+    "id": "P:Illustrations of Exotic Entomology Index",
+    "tier": "unknown",
+    "kind": "a_page",
+    "start": 17477,
+    "flag_max": 6.616
+   },
+   "B|letters|B1_part2": {
+    "z": 5.8111,
+    "id": "W:United States Reports",
+    "tier": "t1_to_1822",
+    "kind": "a_work",
+    "start": 1049595,
+    "flag_max": 6.179
+   },
+   "B|refine|quad_B3": {
+    "z": 11.032,
+    "id": "P:Englishman's Concordance/19",
+    "tier": "t2_1823_1885",
+    "kind": "a_page",
+    "start": 5611,
+    "z_raw": 5.103
+   },
+   "B|refine|quad_B1_part2": {
+    "z": 1.402,
+    "id": "P:Bible (Early Wycliffe)/I. Machabeorum",
+    "tier": "t1_to_1822",
+    "kind": "a_page",
+    "start": 2327,
+    "z_raw": 4.081
+   },
+   "B|refine|quad_hs_B3": {
+    "z": 11.139,
+    "id": "P:Englishman's Concordance/19",
+    "tier": "t2_1823_1885",
+    "kind": "a_page",
+    "start": 5611,
+    "z_raw": 5.222
+   },
+   "B|refine|quad_hs_B1_part2": {
+    "z": 1.446,
+    "id": "P:United States Reports/Volume 537",
+    "tier": "t1_to_1822",
+    "kind": "a_page",
+    "start": 1040,
+    "z_raw": 5.268
+   },
+   "units|restart_words_h1_B1_part2": {
+    "z": 3.017,
+    "id": "I:Chicago Press and Tribune 1859-10-20.pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "n_pages": 1,
+    "page": 2,
+    "start": 1
+   },
+   "units|restart_words_hs_B1_part2": {
+    "z": 1.959,
+    "id": "I:Saturday Evening Gazette (June 7, 1856).pdf",
+    "tier": "t2_1823_1885",
+    "kind": "b",
+    "n_pages": 5,
+    "page": 4,
+    "start": 22673
+   }
+  },
+  "n_logged_near_threshold": 36,
+  "n_above_threshold": 31,
+  "above_threshold": [
+   {
+    "id": "P:Englishman's Concordance/2",
+    "title": "Englishman's Concordance/2",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.81,
+    "z_raw": 5.216,
+    "z_ref": 14.026,
+    "start": 56028,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "hatatonttoknooxntgogxhitthtawetothattaontttotahottatottohtasorthinshwxxitthitttthgxthktitttaxtoogoouostonahtoatxahtngaxg"
+   },
+   {
+    "id": "P:Englishman's Concordance/2",
+    "title": "Englishman's Concordance/2",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.809,
+    "z_raw": 5.217,
+    "z_ref": 14.026,
+    "start": 56032,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "hatatonttoknooxntgogxhitthtawetothattaontttotahottatottohtasorthinshwxxitthitttthgxthktitttaxtoogoouostonahtoatxahtngaxg"
+   },
+   {
+    "id": "P:Englishman's Concordance/3",
+    "title": "Englishman's Concordance/3",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.336,
+    "z_raw": 5.849,
+    "z_ref": 13.185,
+    "start": 35896,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "ohwahawhoholloxxaofxroaidtdehtsttansooowoephooosoohfaotooopanloawsorhtifsyrloaootowyaooaitsxttalxohtatoalptmhnonotolxoso"
+   },
+   {
+    "id": "P:Englishman's Concordance/3",
+    "title": "Englishman's Concordance/3",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.054,
+    "z_raw": 5.043,
+    "z_ref": 13.096,
+    "start": 8019,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "jtohsehasewaxtxwetexxhatetadoeewawheoethbahewaptocaietctjsatidboxmujocshasjeciscttsswwwatchxcaepateaarbetatiehswittaxiat"
+   },
+   {
+    "id": "P:Englishman's Concordance/4",
+    "title": "Englishman's Concordance/4",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.489,
+    "z_raw": 4.62,
+    "z_ref": 11.109,
+    "start": 625,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "wttratmptaikxtxtitagmawtmmnhthaogomootpitabahoxxownwthapwtgtxttoxswattxhohatwatwotthoihatawxtctoftaiiattcgoaamtrwmtkgwft"
+   },
+   {
+    "id": "P:Englishman's Concordance/5",
+    "title": "Englishman's Concordance/5",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 5.698,
+    "z_raw": 5.443,
+    "z_ref": 11.141,
+    "start": 96273,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 10,
+    "decoded": "stebelaahterxixxtttxxtficitoiititthoaicehthteosxattoltxcshwixihoxtmmibxmotmktthtttitteepixfxboltcittykhlewtxthhbfiirxfxt"
+   },
+   {
+    "id": "P:Englishman's Concordance/5",
+    "title": "Englishman's Concordance/5",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 5.698,
+    "z_raw": 5.444,
+    "z_ref": 11.142,
+    "start": 96277,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 10,
+    "decoded": "stebelaahterxixxtttxxtficitoiititthoaicehthteosxattoltxcshwixihoxtmmibxmotmktthtttitteepixfxboltcittykhlewtxthhbfiirxfxt"
+   },
+   {
+    "id": "P:Englishman's Concordance/6",
+    "title": "Englishman's Concordance/6",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.681,
+    "z_raw": 5.619,
+    "z_ref": 14.3,
+    "start": 10909,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "iaottttgwiabnoxiiaofssiowiskttafainasmottthiuoeysetttiaoiwwtuttxotaxttsxahxxetweiaxhiauioaaxtatwxoiucetttwifinwciiobfixa"
+   },
+   {
+    "id": "P:Englishman's Concordance/6",
+    "title": "Englishman's Concordance/6",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.68,
+    "z_raw": 5.619,
+    "z_ref": 14.3,
+    "start": 10911,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "iaottttgwiabnoxiiaofssiowiskttafainasmottthiuoeysetttiaoiwwtuttxotaxttsxahxxetweiaxhiauioaaxtatwxoiucetttwifinwciiobfixa"
+   },
+   {
+    "id": "P:Englishman's Concordance/9",
+    "title": "Englishman's Concordance/9",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.765,
+    "z_raw": 4.768,
+    "z_ref": 11.532,
+    "start": 17449,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "claltasawsahiwxxpwusxaawkwwabatauthtcuwsltusuoutcoasalawcwiacalubtmlbaxwatlkoswowwuttauawauxawadswssrdlariwushweuwohsuxw"
+   },
+   {
+    "id": "P:Englishman's Concordance/9",
+    "title": "Englishman's Concordance/9",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.764,
+    "z_raw": 4.767,
+    "z_ref": 11.532,
+    "start": 17449,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "claltasawsahiwxxpwusxaawkwwabatauthtcuwsltusuoutcoasalawcwiacalubtmlbaxwatlkoswowwuttauawauxawadswssrdlariwushweuwohsuxw"
+   },
+   {
+    "id": "P:Englishman's Concordance/10",
+    "title": "Englishman's Concordance/10",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 5.678,
+    "z_raw": 4.642,
+    "z_ref": 10.32,
+    "start": 15220,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 9,
+    "decoded": "ttxjaasgorhaxaxxhaugxhauwaecrosiwiusacasscwrabcrahtgaoxatoeablswxjboritwsboxhaohaambihaauxxxiaasaaresgsareaaruoatabagtxa"
+   },
+   {
+    "id": "P:Englishman's Concordance/10",
+    "title": "Englishman's Concordance/10",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 5.682,
+    "z_raw": 4.645,
+    "z_ref": 10.327,
+    "start": 15220,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 9,
+    "decoded": "ttxjaasgorhaxaxxhaugxhauwaecrosiwiusacasscwrabcrahtgaoxatoeablswxjboritwsboxhaohaambihaauxxxiaasaaresgsareaaruoatabagtxa"
+   },
+   {
+    "id": "P:Englishman's Concordance/11",
+    "title": "Englishman's Concordance/11",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.248,
+    "z_raw": 5.813,
+    "z_ref": 14.061,
+    "start": 17393,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "bgeessagweshotxxhucxgihtdtahahcastaeahdletsessthaaaustidbwstraeljowxawpotsxfaawatusstssatihxwcskktefshesxstheawbhtshxhhu"
+   },
+   {
+    "id": "P:Englishman's Concordance/11",
+    "title": "Englishman's Concordance/11",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.249,
+    "z_raw": 5.814,
+    "z_ref": 14.062,
+    "start": 17395,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "bgeessagweshotxxhucxgihtdtahahcastaeahdletsessthaaaustidbwstraeljowxawpotsxfaawatusstssatihxwcskktefshesxstheawbhtshxhhu"
+   },
+   {
+    "id": "P:Englishman's Concordance/12",
+    "title": "Englishman's Concordance/12",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.87,
+    "z_raw": 4.443,
+    "z_ref": 12.312,
+    "start": 6667,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "ftssthtiataabtxxatbxxtiiaoatatttoetthittshjtlajxhhsihuetfaaoxtsjxittaasaidthhtahotodealiieajaahttttabvshkaouttaeioiaxift"
+   },
+   {
+    "id": "P:Englishman's Concordance/13",
+    "title": "Englishman's Concordance/13",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.108,
+    "z_raw": 5.604,
+    "z_ref": 11.712,
+    "start": 49459,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "rstilaltaslcxixipttxssandttctichmsssattiicgsafxxaaacaaotratsxcitotattnexcwtkaiaaottwslannoixntassishikiactoassastttcxtbt"
+   },
+   {
+    "id": "P:Englishman's Concordance/13",
+    "title": "Englishman's Concordance/13",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.108,
+    "z_raw": 5.604,
+    "z_ref": 11.712,
+    "start": 49463,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "rstilaltaslcxixipttxssandttctichmsssattiicgsafxxaaacaaotratsxcitotattnexcwtkaiaaottwslannoixntassishikiactoassastttcxtbt"
+   },
+   {
+    "id": "P:Englishman's Concordance/16",
+    "title": "Englishman's Concordance/16",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.026,
+    "z_raw": 4.963,
+    "z_ref": 11.989,
+    "start": 12772,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "tactoitcaiptxcxxaptfxsrcehetacotthoopactitoipidppirfiaictaoiwaidbtsoafxanooeisaihpoohpprcitxfoibucitiaiitohaioaorhitfrtp"
+   },
+   {
+    "id": "P:Englishman's Concordance/16",
+    "title": "Englishman's Concordance/16",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.486,
+    "z_raw": 5.414,
+    "z_ref": 11.9,
+    "start": 7438,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "ociilaugstbocgxiwatoashauauhthosbohsinhtgaitsiwoiasoaithosoioigaxpiwtaixstwbacsatattobshatsxaaatggtaaogaaotathsstaoootea"
+   },
+   {
+    "id": "P:Englishman's Concordance/17",
+    "title": "Englishman's Concordance/17",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.567,
+    "z_raw": 5.092,
+    "z_ref": 13.659,
+    "start": 31893,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 11,
+    "decoded": "ogeessapweahktxahuchxihtdtahahcaftaeaudletsessxtaaaustidowstiaeuhfooawxxtsofaawatuestasatihxwxsgftelhhesxstheawahtshhhxu"
+   },
+   {
+    "id": "P:Englishman's Concordance/17",
+    "title": "Englishman's Concordance/17",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.568,
+    "z_raw": 5.093,
+    "z_ref": 13.661,
+    "start": 31894,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 11,
+    "decoded": "ogeessapweahktxahuchxihtdtahahcaftaeaudletsessxtaaaustidowstiaeuhfooawxxtsofaawatuestasatihxwxsgftelhhesxstheawahtshhhxu"
+   },
+   {
+    "id": "P:Englishman's Concordance/19",
+    "title": "Englishman's Concordance/19",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 11.032,
+    "z_raw": 5.103,
+    "z_ref": 16.135,
+    "start": 5611,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "nlastscasiisxsxkltakxthssosituhtatwtakitwititbasaatasstinsotttwtrwtttwtxuataausattgatitastexwwsbasisrswssotliwsahobskhjt"
+   },
+   {
+    "id": "P:Englishman's Concordance/19",
+    "title": "Englishman's Concordance/19",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 11.139,
+    "z_raw": 5.222,
+    "z_ref": 16.361,
+    "start": 5611,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "nlastscasiisxsxkltakxthssosituhtatwtakitwititbasaatasstinsotttwtrwtttwtxuataausattgatitastexwwsbasisrswssotliwsahobskhjt"
+   },
+   {
+    "id": "P:Englishman's Concordance/20",
+    "title": "Englishman's Concordance/20",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.224,
+    "z_raw": 5.157,
+    "z_ref": 13.361,
+    "start": 36162,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 9,
+    "decoded": "texasxfteeennaxxfkydxingtiaatittakcerfaffageetisranmxeiatexergfnxbictatletcaafeaekstkeeigiexatxodaetwsfxlxeneceutimndtlk"
+   },
+   {
+    "id": "P:Englishman's Concordance/20",
+    "title": "Englishman's Concordance/20",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.663,
+    "z_raw": 5.801,
+    "z_ref": 14.463,
+    "start": 36059,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 17,
+    "decoded": "htasmswnetotmixaaiixweaittthoatgatitstiwohttfiyistaasetiheiakootxroyosaxttyatsettiottofaitixsaswsitettosoitttietatitxali"
+   },
+   {
+    "id": "P:Englishman's Concordance/21",
+    "title": "Englishman's Concordance/21",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.388,
+    "z_raw": 5.106,
+    "z_ref": 12.494,
+    "start": 9196,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "sbtttisttsomxtmxttaxtsitcltaaeggactiltbotassitpolastibtbstwacatnxtomatdetrmcaatactarcoimttthtliostsanotitwcgstttiltmxiat"
+   },
+   {
+    "id": "P:Englishman's Concordance/23",
+    "title": "Englishman's Concordance/23",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.738,
+    "z_raw": 5.226,
+    "z_ref": 13.963,
+    "start": 8328,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "tasajonhtfinxoxttttxxoitthttwatsthatbgontttftaswbtttoetottasdrtsoshowooxttoitatthttthititttxonowhofoiwtorahgfatoahtnxatt"
+   },
+   {
+    "id": "P:Englishman's Concordance/23",
+    "title": "Englishman's Concordance/23",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.735,
+    "z_raw": 5.225,
+    "z_ref": 13.959,
+    "start": 8328,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "tasajonhtfinxoxttttxxoitthttwatsthatbgontttftaswbtttoetottasdrtsoshowooxttoitatthttthititttxonowhofoiwtorahgfatoahtnxatt"
+   },
+   {
+    "id": "W:Englishman's Concordance",
+    "title": "Englishman's Concordance",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.456,
+    "z_raw": 6.017,
+    "z_ref": 12.472,
+    "start": 1117945,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 8,
+    "decoded": "tixasxfseeennaxxfkydxingaiattottakcegfaffageetisgafmxeiatexergfnxbiatatletaxafeaekstkeeigiexatxtdaetwpfxlxeneceutimndtlk"
+   },
+   {
+    "id": "W:Englishman's Concordance",
+    "title": "Englishman's Concordance",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.456,
+    "z_raw": 6.017,
+    "z_ref": 12.473,
+    "start": 1118007,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 8,
+    "decoded": "tixasxfseeennaxxfkydxingaiattottakcegfaffageetisgafmxeiatexergfnxbiatatletaxafeaekstkeeigiexatxtdaetwpfxlxeneceutimndtlk"
+   }
+  ],
+  "near_threshold_top": [
+   {
+    "id": "P:Englishman's Concordance/19",
+    "title": "Englishman's Concordance/19",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 11.139,
+    "z_raw": 5.222,
+    "z_ref": 16.361,
+    "start": 5611,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "nlastscasiisxsxkltakxthssosituhtatwtakitwititbasaatasstinsotttwtrwtttwtxuataausattgatitastexwwsbasisrswssotliwsahobskhjt"
+   },
+   {
+    "id": "P:Englishman's Concordance/19",
+    "title": "Englishman's Concordance/19",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 11.032,
+    "z_raw": 5.103,
+    "z_ref": 16.135,
+    "start": 5611,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "nlastscasiisxsxkltakxthssosituhtatwtakitwititbasaatasstinsotttwtrwtttwtxuataausattgatitastexwwsbasisrswssotliwsahobskhjt"
+   },
+   {
+    "id": "P:Englishman's Concordance/2",
+    "title": "Englishman's Concordance/2",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.81,
+    "z_raw": 5.216,
+    "z_ref": 14.026,
+    "start": 56028,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "hatatonttoknooxntgogxhitthtawetothattaontttotahottatottohtasorthinshwxxitthitttthgxthktitttaxtoogoouostonahtoatxahtngaxg"
+   },
+   {
+    "id": "P:Englishman's Concordance/2",
+    "title": "Englishman's Concordance/2",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.809,
+    "z_raw": 5.217,
+    "z_ref": 14.026,
+    "start": 56032,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "hatatonttoknooxntgogxhitthtawetothattaontttotahottatottohtasorthinshwxxitthitttthgxthktitttaxtoogoouostonahtoatxahtngaxg"
+   },
+   {
+    "id": "P:Englishman's Concordance/23",
+    "title": "Englishman's Concordance/23",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.738,
+    "z_raw": 5.226,
+    "z_ref": 13.963,
+    "start": 8328,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "tasajonhtfinxoxttttxxoitthttwatsthatbgontttftaswbtttoetottasdrtsoshowooxttoitatthttthititttxonowhofoiwtorahgfatoahtnxatt"
+   },
+   {
+    "id": "P:Englishman's Concordance/23",
+    "title": "Englishman's Concordance/23",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.735,
+    "z_raw": 5.225,
+    "z_ref": 13.959,
+    "start": 8328,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "tasajonhtfinxoxttttxxoitthttwatsthatbgontttftaswbtttoetottasdrtsoshowooxttoitatthttthititttxonowhofoiwtorahgfatoahtnxatt"
+   },
+   {
+    "id": "P:Englishman's Concordance/6",
+    "title": "Englishman's Concordance/6",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.681,
+    "z_raw": 5.619,
+    "z_ref": 14.3,
+    "start": 10909,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "iaottttgwiabnoxiiaofssiowiskttafainasmottthiuoeysetttiaoiwwtuttxotaxttsxahxxetweiaxhiauioaaxtatwxoiucetttwifinwciiobfixa"
+   },
+   {
+    "id": "P:Englishman's Concordance/6",
+    "title": "Englishman's Concordance/6",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.68,
+    "z_raw": 5.619,
+    "z_ref": 14.3,
+    "start": 10911,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "iaottttgwiabnoxiiaofssiowiskttafainasmottthiuoeysetttiaoiwwtuttxotaxttsxahxxetweiaxhiauioaaxtatwxoiucetttwifinwciiobfixa"
+   },
+   {
+    "id": "P:Englishman's Concordance/20",
+    "title": "Englishman's Concordance/20",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.663,
+    "z_raw": 5.801,
+    "z_ref": 14.463,
+    "start": 36059,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 17,
+    "decoded": "htasmswnetotmixaaiixweaittthoatgatitstiwohttfiyistaasetiheiakootxroyosaxttyatsettiottofaitixsaswsitettosoitttietatitxali"
+   },
+   {
+    "id": "P:Englishman's Concordance/17",
+    "title": "Englishman's Concordance/17",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.568,
+    "z_raw": 5.093,
+    "z_ref": 13.661,
+    "start": 31894,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 11,
+    "decoded": "ogeessapweahktxahuchxihtdtahahcaftaeaudletsessxtaaaustidowstiaeuhfooawxxtsofaawatuestasatihxwxsgftelhhesxstheawahtshhhxu"
+   },
+   {
+    "id": "P:Englishman's Concordance/17",
+    "title": "Englishman's Concordance/17",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.567,
+    "z_raw": 5.092,
+    "z_ref": 13.659,
+    "start": 31893,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 11,
+    "decoded": "ogeessapweahktxahuchxihtdtahahcaftaeaudletsessxtaaaustidowstiaeuhfooawxxtsofaawatuestasatihxwxsgftelhhesxstheawahtshhhxu"
+   },
+   {
+    "id": "P:Englishman's Concordance/11",
+    "title": "Englishman's Concordance/11",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.249,
+    "z_raw": 5.814,
+    "z_ref": 14.062,
+    "start": 17395,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "bgeessagweshotxxhucxgihtdtahahcastaeahdletsessthaaaustidbwstraeljowxawpotsxfaawatusstssatihxwcskktefshesxstheawbhtshxhhu"
+   },
+   {
+    "id": "P:Englishman's Concordance/11",
+    "title": "Englishman's Concordance/11",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.248,
+    "z_raw": 5.813,
+    "z_ref": 14.061,
+    "start": 17393,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "bgeessagweshotxxhucxgihtdtahahcastaeahdletsessthaaaustidbwstraeljowxawpotsxfaawatusstssatihxwcskktefshesxstheawbhtshxhhu"
+   },
+   {
+    "id": "P:Englishman's Concordance/3",
+    "title": "Englishman's Concordance/3",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.054,
+    "z_raw": 5.043,
+    "z_ref": 13.096,
+    "start": 8019,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "jtohsehasewaxtxwetexxhatetadoeewawheoethbahewaptocaietctjsatidboxmujocshasjeciscttsswwwatchxcaepateaarbetatiehswittaxiat"
+   },
+   {
+    "id": "P:Englishman's Concordance/12",
+    "title": "Englishman's Concordance/12",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.87,
+    "z_raw": 4.443,
+    "z_ref": 12.312,
+    "start": 6667,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "ftssthtiataabtxxatbxxtiiaoatatttoetthittshjtlajxhhsihuetfaaoxtsjxittaasaidthhtahotodealiieajaahttttabvshkaouttaeioiaxift"
+   },
+   {
+    "id": "P:Englishman's Concordance/21",
+    "title": "Englishman's Concordance/21",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.388,
+    "z_raw": 5.106,
+    "z_ref": 12.494,
+    "start": 9196,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "sbtttisttsomxtmxttaxtsitcltaaeggactiltbotassitpolastibtbstwacatnxtomatdetrmcaatactarcoimttthtliostsanotitwcgstttiltmxiat"
+   },
+   {
+    "id": "P:Englishman's Concordance/3",
+    "title": "Englishman's Concordance/3",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.336,
+    "z_raw": 5.849,
+    "z_ref": 13.185,
+    "start": 35896,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "ohwahawhoholloxxaofxroaidtdehtsttansooowoephooosoohfaotooopanloawsorhtifsyrloaootowyaooaitsxttalxohtatoalptmhnonotolxoso"
+   },
+   {
+    "id": "P:Englishman's Concordance/20",
+    "title": "Englishman's Concordance/20",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.224,
+    "z_raw": 5.157,
+    "z_ref": 13.361,
+    "start": 36162,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 9,
+    "decoded": "texasxfteeennaxxfkydxingtiaatittakcerfaffageetisranmxeiatexergfnxbictatletcaafeaekstkeeigiexatxodaetwsfxlxeneceutimndtlk"
+   },
+   {
+    "id": "P:Englishman's Concordance/16",
+    "title": "Englishman's Concordance/16",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.026,
+    "z_raw": 4.963,
+    "z_ref": 11.989,
+    "start": 12772,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "tactoitcaiptxcxxaptfxsrcehetacotthoopactitoipidppirfiaictaoiwaidbtsoafxanooeisaihpoohpprcitxfoibucitiaiitohaioaorhitfrtp"
+   },
+   {
+    "id": "P:Englishman's Concordance/9",
+    "title": "Englishman's Concordance/9",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.765,
+    "z_raw": 4.768,
+    "z_ref": 11.532,
+    "start": 17449,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "claltasawsahiwxxpwusxaawkwwabatauthtcuwsltusuoutcoasalawcwiacalubtmlbaxwatlkoswowwuttauawauxawadswssrdlariwushweuwohsuxw"
+   },
+   {
+    "id": "P:Englishman's Concordance/9",
+    "title": "Englishman's Concordance/9",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.764,
+    "z_raw": 4.767,
+    "z_ref": 11.532,
+    "start": 17449,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "claltasawsahiwxxpwusxaawkwwabatauthtcuwsltusuoutcoasalawcwiacalubtmlbaxwatlkoswowwuttauawauxawadswssrdlariwushweuwohsuxw"
+   },
+   {
+    "id": "P:Englishman's Concordance/4",
+    "title": "Englishman's Concordance/4",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.489,
+    "z_raw": 4.62,
+    "z_ref": 11.109,
+    "start": 625,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "wttratmptaikxtxtitagmawtmmnhthaogomootpitabahoxxownwthapwtgtxttoxswattxhohatwatwotthoihatawxtctoftaiiattcgoaamtrwmtkgwft"
+   },
+   {
+    "id": "P:Englishman's Concordance/16",
+    "title": "Englishman's Concordance/16",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.486,
+    "z_raw": 5.414,
+    "z_ref": 11.9,
+    "start": 7438,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "ociilaugstbocgxiwatoashauauhthosbohsinhtgaitsiwoiasoaithosoioigaxpiwtaixstwbacsatattobshatsxaaatggtaaogaaotathsstaoootea"
+   },
+   {
+    "id": "W:Englishman's Concordance",
+    "title": "Englishman's Concordance",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.456,
+    "z_raw": 6.017,
+    "z_ref": 12.472,
+    "start": 1117945,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 8,
+    "decoded": "tixasxfseeennaxxfkydxingaiattottakcegfaffageetisgafmxeiatexergfnxbiatatletaxafeaekstkeeigiexatxtdaetwpfxlxeneceutimndtlk"
+   },
+   {
+    "id": "W:Englishman's Concordance",
+    "title": "Englishman's Concordance",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.456,
+    "z_raw": 6.017,
+    "z_ref": 12.473,
+    "start": 1118007,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 8,
+    "decoded": "tixasxfseeennaxxfkydxingaiattottakcegfaffageetisgafmxeiatexergfnxbiatatletaxafeaekstkeeigiexatxtdaetwpfxlxeneceutimndtlk"
+   }
+  ],
+  "errors": [],
+  "n_errors": 0
+ },
+ "triage": {
+  "t": "2026-12-06T04:32:01",
+  "keyless_n": 20,
+  "rows": [
+   {
+    "id": "P:Englishman's Concordance/2",
+    "title": "Englishman's Concordance/2",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.81,
+    "z_raw": 5.216,
+    "z_ref": 14.026,
+    "start": 56028,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "hatatonttoknooxntgogxhitthtawetothattaontttotahottatottohtasorthinshwxxitthitttthgxthktitttaxtoogoouostonahtoatxahtngaxg",
+    "a2": [
+     {
+      "start_fit": 85030,
+      "z_heldout": 0.43
+     },
+     {
+      "start_fit": 79826,
+      "z_heldout": -0.99
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1606,
+    "stream_flag": null,
+    "keyless": [
+     4.031,
+     3.789,
+     4.043,
+     4.815,
+     4.916,
+     2.285,
+     3.718,
+     4.127,
+     0.574,
+     2.758,
+     1.87,
+     1.485,
+     2.778,
+     2.811,
+     0.891,
+     5.556,
+     3.943,
+     2.483,
+     1.426,
+     2.626
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.556
+   },
+   {
+    "id": "P:Englishman's Concordance/2",
+    "title": "Englishman's Concordance/2",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.809,
+    "z_raw": 5.217,
+    "z_ref": 14.026,
+    "start": 56032,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "hatatonttoknooxntgogxhitthtawetothattaontttotahottatottohtasorthinshwxxitthitttthgxthktitttaxtoogoouostonahtoatxahtngaxg",
+    "a2": [
+     {
+      "start_fit": 85037,
+      "z_heldout": 0.69
+     },
+     {
+      "start_fit": 79832,
+      "z_heldout": -0.87
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1606,
+    "stream_flag": null,
+    "keyless": [
+     0.892,
+     3.873,
+     5.185,
+     1.508,
+     1.625,
+     3.456,
+     3.329,
+     2.917,
+     1.931,
+     4.6,
+     2.682,
+     1.534,
+     6.064,
+     2.906,
+     2.726,
+     5.215,
+     0.71,
+     4.643,
+     3.178,
+     4.82
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 6.064
+   },
+   {
+    "id": "P:Englishman's Concordance/3",
+    "title": "Englishman's Concordance/3",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.336,
+    "z_raw": 5.849,
+    "z_ref": 13.185,
+    "start": 35896,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "ohwahawhoholloxxaofxroaidtdehtsttansooowoephooosoohfaotooopanloawsorhtifsyrloaootowyaooaitsxttalxohtatoalptmhnonotolxoso",
+    "a2": [
+     {
+      "start_fit": 18655,
+      "z_heldout": 1.46
+     },
+     {
+      "start_fit": 36724,
+      "z_heldout": -0.38
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1227,
+    "stream_flag": null,
+    "keyless": [
+     5.915,
+     5.286,
+     2.804,
+     4.058,
+     3.042,
+     2.752,
+     4.899,
+     2.755,
+     3.099,
+     4.664,
+     1.694,
+     2.107,
+     1.523,
+     4.714,
+     4.968,
+     2.256,
+     1.57,
+     2.428,
+     5.463,
+     2.735
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.915
+   },
+   {
+    "id": "P:Englishman's Concordance/3",
+    "title": "Englishman's Concordance/3",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.054,
+    "z_raw": 5.043,
+    "z_ref": 13.096,
+    "start": 8019,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "jtohsehasewaxtxwetexxhatetadoeewawheoethbahewaptocaietctjsatidboxmujocshasjeciscttsswwwatchxcaepateaarbetatiehswittaxiat",
+    "a2": [
+     {
+      "start_fit": 18658,
+      "z_heldout": 1.54
+     },
+     {
+      "start_fit": 36730,
+      "z_heldout": -0.33
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0889,
+    "stream_flag": null,
+    "keyless": [
+     2.217,
+     1.545,
+     3.42,
+     3.606,
+     4.872,
+     2.114,
+     3.157,
+     3.156,
+     2.575,
+     4.786,
+     2.33,
+     5.186,
+     2.209,
+     3.755,
+     6.369,
+     2.153,
+     3.747,
+     1.561,
+     4.284,
+     4.829
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 6.369
+   },
+   {
+    "id": "P:Englishman's Concordance/4",
+    "title": "Englishman's Concordance/4",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.489,
+    "z_raw": 4.62,
+    "z_ref": 11.109,
+    "start": 625,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 16,
+    "decoded": "wttratmptaikxtxtitagmawtmmnhthaogomootpitabahoxxownwthapwtgtxttoxswattxhohatwatwotthoihatawxtctoftaiiattcgoaamtrwmtkgwft",
+    "a2": [
+     {
+      "start_fit": 33972,
+      "z_heldout": -1.88
+     },
+     {
+      "start_fit": 27683,
+      "z_heldout": -0.5
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1165,
+    "stream_flag": null,
+    "keyless": [
+     2.812,
+     1.538,
+     1.082,
+     3.896,
+     2.246,
+     1.034,
+     4.462,
+     4.032,
+     4.652,
+     1.06,
+     1.488,
+     1.791,
+     1.277,
+     1.856,
+     2.987,
+     0.688,
+     3.644,
+     7.491,
+     3.649,
+     1.282
+    ],
+    "keyless_at_or_above_real": 1,
+    "keyless_max": 7.491
+   },
+   {
+    "id": "P:Englishman's Concordance/5",
+    "title": "Englishman's Concordance/5",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 5.698,
+    "z_raw": 5.443,
+    "z_ref": 11.141,
+    "start": 96273,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 10,
+    "decoded": "stebelaahterxixxtttxxtficitoiititthoaicehthteosxattoltxcshwixihoxtmmibxmotmktthtttitteepixfxboltcittykhlewtxthhbfiirxfxt",
+    "a2": [
+     {
+      "start_fit": 75828,
+      "z_heldout": 0.98
+     },
+     {
+      "start_fit": 49727,
+      "z_heldout": -0.35
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1094,
+    "stream_flag": null,
+    "keyless": [
+     2.581,
+     3.207,
+     1.617,
+     3.135,
+     4.975,
+     0.942,
+     4.663,
+     4.926,
+     3.7,
+     4.838,
+     2.658,
+     1.926,
+     6.319,
+     4.409,
+     3.401,
+     1.91,
+     2.067,
+     2.303,
+     2.063,
+     2.142
+    ],
+    "keyless_at_or_above_real": 1,
+    "keyless_max": 6.319
+   },
+   {
+    "id": "P:Englishman's Concordance/5",
+    "title": "Englishman's Concordance/5",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 5.698,
+    "z_raw": 5.444,
+    "z_ref": 11.142,
+    "start": 96277,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 10,
+    "decoded": "stebelaahterxixxtttxxtficitoiititthoaicehthteosxattoltxcshwixihoxtmmibxmotmktthtttitteepixfxboltcittykhlewtxthhbfiirxfxt",
+    "a2": [
+     {
+      "start_fit": 75830,
+      "z_heldout": 0.86
+     },
+     {
+      "start_fit": 49727,
+      "z_heldout": -0.31
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1094,
+    "stream_flag": null,
+    "keyless": [
+     2.889,
+     4.637,
+     3.58,
+     1.736,
+     0.955,
+     2.342,
+     3.701,
+     3.452,
+     3.054,
+     2.478,
+     0.755,
+     2.636,
+     3.569,
+     3.935,
+     3.925,
+     1.269,
+     2.108,
+     3.086,
+     3.794,
+     3.144
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 4.637
+   },
+   {
+    "id": "P:Englishman's Concordance/6",
+    "title": "Englishman's Concordance/6",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.681,
+    "z_raw": 5.619,
+    "z_ref": 14.3,
+    "start": 10909,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "iaottttgwiabnoxiiaofssiowiskttafainasmottthiuoeysetttiaoiwwtuttxotaxttsxahxxetweiaxhiauioaaxtatwxoiucetttwifinwciiobfixa",
+    "a2": [
+     {
+      "start_fit": 131839,
+      "z_heldout": -0.79
+     },
+     {
+      "start_fit": 7886,
+      "z_heldout": 0.69
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1015,
+    "stream_flag": null,
+    "keyless": [
+     3.356,
+     3.284,
+     5.223,
+     3.204,
+     1.11,
+     3.768,
+     5.826,
+     4.046,
+     2.099,
+     1.93,
+     3.21,
+     4.306,
+     1.427,
+     2.763,
+     2.948,
+     4.626,
+     3.219,
+     2.735,
+     4.658,
+     3.857
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.826
+   },
+   {
+    "id": "P:Englishman's Concordance/6",
+    "title": "Englishman's Concordance/6",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.68,
+    "z_raw": 5.619,
+    "z_ref": 14.3,
+    "start": 10911,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "iaottttgwiabnoxiiaofssiowiskttafainasmottthiuoeysetttiaoiwwtuttxotaxttsxahxxetweiaxhiauioaaxtatwxoiucetttwifinwciiobfixa",
+    "a2": [
+     {
+      "start_fit": 131845,
+      "z_heldout": -0.71
+     },
+     {
+      "start_fit": 7886,
+      "z_heldout": 0.83
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1015,
+    "stream_flag": null,
+    "keyless": [
+     2.863,
+     2.286,
+     5.874,
+     2.473,
+     5.585,
+     0.409,
+     2.434,
+     3.425,
+     3.984,
+     3.724,
+     1.043,
+     2.739,
+     6.306,
+     4.059,
+     2.491,
+     0.981,
+     4.305,
+     2.391,
+     3.171,
+     4.734
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 6.306
+   },
+   {
+    "id": "P:Englishman's Concordance/9",
+    "title": "Englishman's Concordance/9",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.765,
+    "z_raw": 4.768,
+    "z_ref": 11.532,
+    "start": 17449,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "claltasawsahiwxxpwusxaawkwwabatauthtcuwsltusuoutcoasalawcwiacalubtmlbaxwatlkoswowwuttauawauxawadswssrdlariwushweuwohsuxw",
+    "a2": [
+     {
+      "start_fit": 17457,
+      "z_heldout": -1.17
+     },
+     {
+      "start_fit": 18277,
+      "z_heldout": -2.62
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0964,
+    "stream_flag": null,
+    "keyless": [
+     1.897,
+     1.114,
+     1.315,
+     1.152,
+     1.587,
+     1.878,
+     1.323,
+     2.087,
+     1.634,
+     2.16,
+     3.221,
+     2.841,
+     1.924,
+     3.714,
+     0.947,
+     2.207,
+     3.093,
+     1.151,
+     4.273,
+     3.027
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 4.273
+   },
+   {
+    "id": "P:Englishman's Concordance/9",
+    "title": "Englishman's Concordance/9",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.764,
+    "z_raw": 4.767,
+    "z_ref": 11.532,
+    "start": 17449,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "claltasawsahiwxxpwusxaawkwwabatauthtcuwsltusuoutcoasalawcwiacalubtmlbaxwatlkoswowwuttauawauxawadswssrdlariwushweuwohsuxw",
+    "a2": [
+     {
+      "start_fit": 17457,
+      "z_heldout": -1.02
+     },
+     {
+      "start_fit": 18277,
+      "z_heldout": -2.81
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0964,
+    "stream_flag": null,
+    "keyless": [
+     2.239,
+     2.508,
+     3.688,
+     2.381,
+     2.118,
+     2.332,
+     2.356,
+     1.561,
+     3.031,
+     4.812,
+     1.96,
+     6.823,
+     4.229,
+     4.264,
+     1.254,
+     2.618,
+     3.488,
+     3.962,
+     6.175,
+     4.461
+    ],
+    "keyless_at_or_above_real": 1,
+    "keyless_max": 6.823
+   },
+   {
+    "id": "P:Englishman's Concordance/10",
+    "title": "Englishman's Concordance/10",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 5.678,
+    "z_raw": 4.642,
+    "z_ref": 10.32,
+    "start": 15220,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 9,
+    "decoded": "ttxjaasgorhaxaxxhaugxhauwaecrosiwiusacasscwrabcrahtgaoxatoeablswxjboritwsboxhaohaambihaauxxxiaasaaresgsareaaruoatabagtxa",
+    "a2": [
+     {
+      "start_fit": 9819,
+      "z_heldout": 1.56
+     },
+     {
+      "start_fit": 15220,
+      "z_heldout": -0.39
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0997,
+    "stream_flag": null,
+    "keyless": [
+     3.223,
+     2.811,
+     3.622,
+     1.329,
+     2.802,
+     2.905,
+     2.463,
+     4.321,
+     3.229,
+     2.546,
+     2.221,
+     2.751,
+     4.58,
+     1.934,
+     2.317,
+     0.796,
+     3.791,
+     0.75,
+     3.075,
+     2.928
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 4.58
+   },
+   {
+    "id": "P:Englishman's Concordance/10",
+    "title": "Englishman's Concordance/10",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 5.682,
+    "z_raw": 4.645,
+    "z_ref": 10.327,
+    "start": 15220,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 9,
+    "decoded": "ttxjaasgorhaxaxxhaugxhauwaecrosiwiusacasscwrabcrahtgaoxatoeablswxjboritwsboxhaohaambihaauxxxiaasaaresgsareaaruoatabagtxa",
+    "a2": [
+     {
+      "start_fit": 9819,
+      "z_heldout": 1.62
+     },
+     {
+      "start_fit": 15220,
+      "z_heldout": -0.45
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0997,
+    "stream_flag": null,
+    "keyless": [
+     2.445,
+     4.921,
+     3.597,
+     3.782,
+     4.4,
+     3.389,
+     3.413,
+     1.099,
+     1.411,
+     2.796,
+     2.446,
+     3.64,
+     2.161,
+     1.801,
+     0.533,
+     0.892,
+     3.966,
+     4.122,
+     1.25,
+     2.02
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 4.921
+   },
+   {
+    "id": "P:Englishman's Concordance/11",
+    "title": "Englishman's Concordance/11",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.248,
+    "z_raw": 5.813,
+    "z_ref": 14.061,
+    "start": 17393,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "bgeessagweshotxxhucxgihtdtahahcastaeahdletsessthaaaustidbwstraeljowxawpotsxfaawatusstssatihxwcskktefshesxstheawbhtshxhhu",
+    "a2": [
+     {
+      "start_fit": 17804,
+      "z_heldout": 2.35
+     },
+     {
+      "start_fit": 48461,
+      "z_heldout": -0.79
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0852,
+    "stream_flag": null,
+    "keyless": [
+     3.798,
+     3.636,
+     2.98,
+     2.606,
+     2.576,
+     1.547,
+     1.244,
+     1.81,
+     3.748,
+     3.983,
+     4.02,
+     4.756,
+     3.751,
+     4.826,
+     3.725,
+     2.193,
+     5.17,
+     1.717,
+     6.675,
+     4.055
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 6.675
+   },
+   {
+    "id": "P:Englishman's Concordance/11",
+    "title": "Englishman's Concordance/11",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.249,
+    "z_raw": 5.814,
+    "z_ref": 14.062,
+    "start": 17395,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "bgeessagweshotxxhucxgihtdtahahcastaeahdletsessthaaaustidbwstraeljowxawpotsxfaawatusstssatihxwcskktefshesxstheawbhtshxhhu",
+    "a2": [
+     {
+      "start_fit": 17806,
+      "z_heldout": 2.27
+     },
+     {
+      "start_fit": 47580,
+      "z_heldout": -1.1
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0852,
+    "stream_flag": null,
+    "keyless": [
+     1.847,
+     2.875,
+     4.732,
+     2.997,
+     5.382,
+     3.871,
+     3.345,
+     3.727,
+     3.878,
+     4.06,
+     2.791,
+     2.948,
+     3.643,
+     3.114,
+     4.686,
+     1.527,
+     2.288,
+     1.368,
+     3.999,
+     1.99
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.382
+   },
+   {
+    "id": "P:Englishman's Concordance/12",
+    "title": "Englishman's Concordance/12",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.87,
+    "z_raw": 4.443,
+    "z_ref": 12.312,
+    "start": 6667,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "ftssthtiataabtxxatbxxtiiaoatatttoetthittshjtlajxhhsihuetfaaoxtsjxittaasaidthhtahotodealiieajaahttttabvshkaouttaeioiaxift",
+    "a2": [
+     {
+      "start_fit": 4460,
+      "z_heldout": 0.42
+     },
+     {
+      "start_fit": 20364,
+      "z_heldout": -0.54
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1235,
+    "stream_flag": null,
+    "keyless": [
+     4.293,
+     3.285,
+     1.646,
+     3.532,
+     1.771,
+     2.871,
+     2.832,
+     0.512,
+     2.66,
+     1.94,
+     4.435,
+     2.927,
+     5.067,
+     3.783,
+     1.897,
+     2.379,
+     5.909,
+     3.297,
+     3.238,
+     1.321
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.909
+   },
+   {
+    "id": "P:Englishman's Concordance/13",
+    "title": "Englishman's Concordance/13",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.108,
+    "z_raw": 5.604,
+    "z_ref": 11.712,
+    "start": 49459,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "rstilaltaslcxixipttxssandttctichmsssattiicgsafxxaaacaaotratsxcitotattnexcwtkaiaaottwslannoixntassishikiactoassastttcxtbt",
+    "a2": [
+     {
+      "start_fit": 53858,
+      "z_heldout": 0.07
+     },
+     {
+      "start_fit": 38239,
+      "z_heldout": 0.34
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.109,
+    "stream_flag": null,
+    "keyless": [
+     3.762,
+     2.392,
+     3.73,
+     4.172,
+     3.404,
+     4.328,
+     3.378,
+     0.919,
+     3.784,
+     2.528,
+     1.424,
+     3.439,
+     4.402,
+     3.65,
+     2.39,
+     1.557,
+     0.975,
+     3.657,
+     1.544,
+     5.362
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.362
+   },
+   {
+    "id": "P:Englishman's Concordance/13",
+    "title": "Englishman's Concordance/13",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.108,
+    "z_raw": 5.604,
+    "z_ref": 11.712,
+    "start": 49463,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "rstilaltaslcxixipttxssandttctichmsssattiicgsafxxaaacaaotratsxcitotattnexcwtkaiaaottwslannoixntassishikiactoassastttcxtbt",
+    "a2": [
+     {
+      "start_fit": 53862,
+      "z_heldout": 0.1
+     },
+     {
+      "start_fit": 38243,
+      "z_heldout": 0.37
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.109,
+    "stream_flag": null,
+    "keyless": [
+     2.007,
+     3.162,
+     2.183,
+     1.98,
+     1.341,
+     2.531,
+     3.028,
+     1.687,
+     1.645,
+     2.747,
+     3.405,
+     4.425,
+     2.502,
+     4.046,
+     1.129,
+     0.963,
+     3.066,
+     1.864,
+     4.839,
+     4.527
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 4.839
+   },
+   {
+    "id": "P:Englishman's Concordance/16",
+    "title": "Englishman's Concordance/16",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.026,
+    "z_raw": 4.963,
+    "z_ref": 11.989,
+    "start": 12772,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "tactoitcaiptxcxxaptfxsrcehetacotthoopactitoipidppirfiaictaoiwaidbtsoafxanooeisaihpoohpprcitxfoibucitiaiitohaioaorhitfrtp",
+    "a2": [
+     {
+      "start_fit": 19210,
+      "z_heldout": -1.52
+     },
+     {
+      "start_fit": 7437,
+      "z_heldout": -0.0
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0926,
+    "stream_flag": null,
+    "keyless": [
+     3.057,
+     3.425,
+     3.402,
+     1.637,
+     3.888,
+     3.768,
+     3.604,
+     2.164,
+     2.049,
+     2.419,
+     3.612,
+     2.37,
+     5.048,
+     1.527,
+     2.426,
+     4.731,
+     3.791,
+     0.856,
+     3.799,
+     4.719
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.048
+   },
+   {
+    "id": "P:Englishman's Concordance/16",
+    "title": "Englishman's Concordance/16",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.486,
+    "z_raw": 5.414,
+    "z_ref": 11.9,
+    "start": 7438,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "ociilaugstbocgxiwatoashauauhthosbohsinhtgaitsiwoiasoaithosoioigaxpiwtaixstwbacsatattobshatsxaaatggtaaogaaotathsstaoootea",
+    "a2": [
+     {
+      "start_fit": 19211,
+      "z_heldout": -1.69
+     },
+     {
+      "start_fit": 7437,
+      "z_heldout": 0.21
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1073,
+    "stream_flag": null,
+    "keyless": [
+     4.123,
+     3.774,
+     6.904,
+     3.17,
+     3.184,
+     4.664,
+     2.986,
+     1.862,
+     6.043,
+     4.508,
+     2.414,
+     4.334,
+     3.331,
+     3.435,
+     2.501,
+     4.683,
+     3.849,
+     2.457,
+     3.628,
+     4.451
+    ],
+    "keyless_at_or_above_real": 1,
+    "keyless_max": 6.904
+   },
+   {
+    "id": "P:Englishman's Concordance/17",
+    "title": "Englishman's Concordance/17",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.567,
+    "z_raw": 5.092,
+    "z_ref": 13.659,
+    "start": 31893,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 11,
+    "decoded": "ogeessapweahktxahuchxihtdtahahcaftaeaudletsessxtaaaustidowstiaeuhfooawxxtsofaawatuestasatihxwxsgftelhhesxstheawahtshhhxu",
+    "a2": [
+     {
+      "start_fit": 123402,
+      "z_heldout": -0.23
+     },
+     {
+      "start_fit": 116952,
+      "z_heldout": -0.92
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0896,
+    "stream_flag": null,
+    "keyless": [
+     3.765,
+     3.092,
+     1.833,
+     2.31,
+     4.14,
+     3.017,
+     2.272,
+     1.789,
+     4.158,
+     4.688,
+     2.248,
+     2.559,
+     3.137,
+     1.584,
+     3.151,
+     2.775,
+     3.352,
+     1.47,
+     4.616,
+     3.299
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 4.688
+   },
+   {
+    "id": "P:Englishman's Concordance/17",
+    "title": "Englishman's Concordance/17",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.568,
+    "z_raw": 5.093,
+    "z_ref": 13.661,
+    "start": 31894,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 11,
+    "decoded": "ogeessapweahktxahuchxihtdtahahcaftaeaudletsessxtaaaustidowstiaeuhfooawxxtsofaawatuestasatihxwxsgftelhhesxstheawahtshhhxu",
+    "a2": [
+     {
+      "start_fit": 123405,
+      "z_heldout": -0.28
+     },
+     {
+      "start_fit": 116955,
+      "z_heldout": -1.04
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0896,
+    "stream_flag": null,
+    "keyless": [
+     3.131,
+     3.74,
+     1.916,
+     2.346,
+     2.407,
+     4.264,
+     3.487,
+     3.331,
+     3.543,
+     2.272,
+     4.827,
+     3.624,
+     3.087,
+     4.0,
+     2.322,
+     2.203,
+     4.173,
+     1.997,
+     3.541,
+     2.089
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 4.827
+   },
+   {
+    "id": "P:Englishman's Concordance/19",
+    "title": "Englishman's Concordance/19",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 11.032,
+    "z_raw": 5.103,
+    "z_ref": 16.135,
+    "start": 5611,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 15,
+    "decoded": "nlastscasiisxsxkltakxthssosituhtatwtakitwititbasaatasstinsotttwtrwtttwtxuataausattgatitastexwwsbasisrswssotliwsahobskhjt",
+    "a2": [
+     {
+      "start_fit": 3110,
+      "z_heldout": -1.66
+     },
+     {
+      "start_fit": 27013,
+      "z_heldout": -0.07
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1211,
+    "stream_flag": null,
+    "keyless": [
+     2.378,
+     5.878,
+     4.842,
+     3.126,
+     2.844,
+     3.039,
+     5.385,
+     4.625,
+     4.803,
+     4.301,
+     1.771,
+     5.31,
+     2.78,
+     2.955,
+     5.211,
+     3.671,
+     1.395,
+     3.881,
+     2.593,
+     3.311
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.878
+   },
+   {
+    "id": "P:Englishman's Concordance/19",
+    "title": "Englishman's Concordance/19",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 11.139,
+    "z_raw": 5.222,
+    "z_ref": 16.361,
+    "start": 5611,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "nlastscasiisxsxkltakxthssosituhtatwtakitwititbasaatasstinsotttwtrwtttwtxuataausattgatitastexwwsbasisrswssotliwsahobskhjt",
+    "a2": [
+     {
+      "start_fit": 3110,
+      "z_heldout": -1.65
+     },
+     {
+      "start_fit": 27017,
+      "z_heldout": 0.01
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1211,
+    "stream_flag": null,
+    "keyless": [
+     4.751,
+     4.472,
+     2.532,
+     4.381,
+     4.719,
+     2.178,
+     2.886,
+     2.41,
+     4.443,
+     3.826,
+     3.611,
+     5.296,
+     4.125,
+     2.766,
+     5.601,
+     4.116,
+     1.64,
+     2.744,
+     1.694,
+     2.774
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.601
+   },
+   {
+    "id": "P:Englishman's Concordance/20",
+    "title": "Englishman's Concordance/20",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.224,
+    "z_raw": 5.157,
+    "z_ref": 13.361,
+    "start": 36162,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 9,
+    "decoded": "texasxfteeennaxxfkydxingtiaatittakcerfaffageetisranmxeiatexergfnxbictatletcaafeaekstkeeigiexatxodaetwsfxlxeneceutimndtlk",
+    "a2": [
+     {
+      "start_fit": 10216,
+      "z_heldout": 0.59
+     },
+     {
+      "start_fit": 36162,
+      "z_heldout": -0.1
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0846,
+    "stream_flag": null,
+    "keyless": [
+     3.678,
+     4.945,
+     4.182,
+     2.101,
+     2.955,
+     4.308,
+     4.608,
+     6.333,
+     5.832,
+     6.422,
+     4.279,
+     4.803,
+     2.915,
+     2.628,
+     3.619,
+     3.42,
+     4.375,
+     3.973,
+     5.113,
+     4.672
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 6.422
+   },
+   {
+    "id": "P:Englishman's Concordance/20",
+    "title": "Englishman's Concordance/20",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.663,
+    "z_raw": 5.801,
+    "z_ref": 14.463,
+    "start": 36059,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 17,
+    "decoded": "htasmswnetotmixaaiixweaittthoatgatitstiwohttfiyistaasetiheiakootxroyosaxttyatsettiottofaitixsaswsitettosoitttietatitxali",
+    "a2": [
+     {
+      "start_fit": 10216,
+      "z_heldout": 0.48
+     },
+     {
+      "start_fit": 36063,
+      "z_heldout": -0.07
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1284,
+    "stream_flag": null,
+    "keyless": [
+     1.217,
+     2.46,
+     3.074,
+     4.317,
+     3.039,
+     3.269,
+     6.333,
+     4.87,
+     4.375,
+     4.933,
+     1.271,
+     4.657,
+     3.935,
+     4.214,
+     2.818,
+     4.751,
+     4.184,
+     4.874,
+     5.313,
+     2.624
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 6.333
+   },
+   {
+    "id": "P:Englishman's Concordance/21",
+    "title": "Englishman's Concordance/21",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 7.388,
+    "z_raw": 5.106,
+    "z_ref": 12.494,
+    "start": 9196,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 13,
+    "decoded": "sbtttisttsomxtmxttaxtsitcltaaeggactiltbotassitpolastibtbstwacatnxtomatdetrmcaatactarcoimttthtliostsanotitwcgstttiltmxiat",
+    "a2": [
+     {
+      "start_fit": 15011,
+      "z_heldout": 0.88
+     },
+     {
+      "start_fit": 9156,
+      "z_heldout": -0.32
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1296,
+    "stream_flag": null,
+    "keyless": [
+     2.845,
+     2.35,
+     4.044,
+     5.245,
+     3.127,
+     3.107,
+     3.384,
+     2.012,
+     1.935,
+     2.121,
+     6.013,
+     5.823,
+     2.852,
+     4.172,
+     4.623,
+     7.51,
+     3.649,
+     3.855,
+     2.12,
+     2.931
+    ],
+    "keyless_at_or_above_real": 1,
+    "keyless_max": 7.51
+   },
+   {
+    "id": "P:Englishman's Concordance/23",
+    "title": "Englishman's Concordance/23",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 8.738,
+    "z_raw": 5.226,
+    "z_ref": 13.963,
+    "start": 8328,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "tasajonhtfinxoxttttxxoitthttwatsthatbgontttftaswbtttoetottasdrtsoshowooxttoitatthttthititttxonowhofoiwtorahgfatoahtnxatt",
+    "a2": [
+     {
+      "start_fit": 8328,
+      "z_heldout": -0.64
+     },
+     {
+      "start_fit": 18505,
+      "z_heldout": -0.44
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1578,
+    "stream_flag": null,
+    "keyless": [
+     2.66,
+     6.579,
+     3.049,
+     3.526,
+     3.202,
+     2.217,
+     1.733,
+     3.955,
+     3.324,
+     7.144,
+     1.098,
+     1.932,
+     4.351,
+     4.528,
+     1.539,
+     2.318,
+     3.406,
+     1.974,
+     4.809,
+     2.534
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 7.144
+   },
+   {
+    "id": "P:Englishman's Concordance/23",
+    "title": "Englishman's Concordance/23",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 8.735,
+    "z_raw": 5.225,
+    "z_ref": 13.959,
+    "start": 8328,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 14,
+    "decoded": "tasajonhtfinxoxttttxxoitthttwatsthatbgontttftaswbtttoetottasdrtsoshowooxttoitatthttthititttxonowhofoiwtorahgfatoahtnxatt",
+    "a2": [
+     {
+      "start_fit": 8328,
+      "z_heldout": -0.72
+     },
+     {
+      "start_fit": 18505,
+      "z_heldout": -0.43
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.1578,
+    "stream_flag": null,
+    "keyless": [
+     1.823,
+     5.184,
+     2.53,
+     6.092,
+     1.976,
+     3.241,
+     4.63,
+     3.939,
+     5.192,
+     0.906,
+     4.194,
+     1.292,
+     4.673,
+     3.681,
+     1.736,
+     2.546,
+     5.021,
+     1.167,
+     3.635,
+     4.055
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 6.092
+   },
+   {
+    "id": "W:Englishman's Concordance",
+    "title": "Englishman's Concordance",
+    "group": "refine",
+    "target": "B3",
+    "conv": "h1",
+    "gain": 6.456,
+    "z_raw": 6.017,
+    "z_ref": 12.472,
+    "start": 1117945,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 8,
+    "decoded": "tixasxfseeennaxxfkydxingaiattottakcegfaffageetisgafmxeiatexergfnxbiatatletaxafeaekstkeeigiexatxtdaetwpfxlxeneceutimndtlk",
+    "a2": [
+     {
+      "start_fit": 1003838,
+      "z_heldout": -1.53
+     },
+     {
+      "start_fit": 277097,
+      "z_heldout": -0.33
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0861,
+    "stream_flag": null,
+    "keyless": [
+     4.991,
+     2.789,
+     2.074,
+     4.24,
+     2.31,
+     2.885,
+     2.189,
+     4.205,
+     5.059,
+     3.602,
+     1.029,
+     3.48,
+     2.278,
+     3.404,
+     2.145,
+     2.354,
+     3.875,
+     3.505,
+     4.09,
+     1.48
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 5.059
+   },
+   {
+    "id": "W:Englishman's Concordance",
+    "title": "Englishman's Concordance",
+    "group": "refine",
+    "target": "B3",
+    "conv": "hs",
+    "gain": 6.456,
+    "z_raw": 6.017,
+    "z_ref": 12.473,
+    "start": 1118007,
+    "threshold": 3.538,
+    "stratum": "B",
+    "above": true,
+    "slips": 8,
+    "decoded": "tixasxfseeennaxxfkydxingaiattottakcegfaffageetisgafmxeiatexergfnxbiatatletaxafeaekstkeeigiexatxtdaetwpfxlxeneceutimndtlk",
+    "a2": [
+     {
+      "start_fit": 1003891,
+      "z_heldout": -1.5
+     },
+     {
+      "start_fit": 277121,
+      "z_heldout": -0.33
+     }
+    ],
+    "a2_pass": false,
+    "decode_ioc_first_120": 0.0861,
+    "stream_flag": null,
+    "keyless": [
+     6.209,
+     3.446,
+     3.759,
+     2.636,
+     3.01,
+     3.465,
+     2.702,
+     6.411,
+     1.735,
+     4.32,
+     2.771,
+     1.511,
+     2.701,
+     4.119,
+     3.171,
+     5.195,
+     2.615,
+     5.501,
+     3.022,
+     2.054
+    ],
+    "keyless_at_or_above_real": 0,
+    "keyless_max": 6.411
+   }
+  ]
+ },
+ "best_candidate": {
+  "t": "2026-12-06T04:32:57",
+  "note": "best stratum-A candidate; below the frozen letter threshold 7.492, shown for the record",
+  "hit": {
+   "id": "W:Scientific American",
+   "title": "Scientific American",
+   "group": "letters",
+   "target": "B3",
+   "z": 7.1821,
+   "start": 22911,
+   "threshold": 7.492,
+   "stratum": "A",
+   "above": false,
+   "decoded": "isisisisseiesseisssesessiuiseseeeuseussissieieeeuseessesisuiseseseusessueisissssusiiuiissesssusuesessesseuusessssueeesus"
+  },
+  "decode_full": "isisisisseiesseisssesessiuiseseeeuseussissieieeeuseessesisuiseseseusessueisissssusiiuiissesssusuesessesseuusessssueeesuseissesuuseuiseeeeesssuiiiessiiesussssiseeisuseeseesiusiisesusuisueiuiesiesseuiueseessieeesissessssieusssesseieussiseisseseisuusseiieisssiessiueesusiseisiesueeusesieuuseissuesieseusseueiisesssessesueussuuessiseiusueureusssusisssiseiseiseeeissieuseieisiueseiesessessuseisssissesguseesseuussesusesseusieeikssseeesuisiissessissisississssssuesesiueuesuseessnsgudisseeuiesiisiiiussiiseuessseesissikepesssiesiieussiseusseisssessinesssorekisseuiueusiuiuseseiiueessuiiisesisserisiaeauiseieesesessisebuieaken",
+  "key_text_at_start": "e 13,\nIssue 14,\nIssue 15,\nIssue 16,\nIssue 17,\nIssue 18,\nIssue 19,\nIssue 20,\nIssue 21,\nIssue 22,\nIssue 23,\nIssue 24,\nIssue 25,\nIssue 26,\nIssue 27,\nIssue 28,\nIssue 29,\nIssue 30,\nIssue 31,\nIssue 32,\nIssue 33,\nIssue 34,\nIssue 35,\nIssue 36,\nIssue 37,\nIssue 38,\nIssue 39,\nIssue 40,\nIssue 41,\nIssue 42,\nIssue 43,\nIssue 44,\nIssue 45,\nIssue 46,\nIssue 47,\nIssue 48,\nIssue 49,\nIssue 50,\nIssue 51,\nIssue 52,\n\nIssue 1,\nIssue 2,\nIssue 3,\nIssue 4,\nIssue 5,\nIssue 6,\nIssue 7,\nIssue 8,\nIssue 9,\nIssue 10,\nIssue 11,\nIssue 12,\nIssue 13,\nIssue 14,\nIssue 15,\nIssue 16,\nIssue 17,\nIssue 18,\nIssue 19,\nIssue 20,\nIssue 21,\nIs",
+  "a2": [
+   {
+    "start_fit": 23036,
+    "z_heldout": 0.6
+   },
+   {
+    "start_fit": 22911,
+    "z_heldout": 2.16
+   }
+  ],
+  "keyless_max_z_20": [
+   5.13,
+   5.334,
+   4.802,
+   5.673,
+   5.252,
+   5.1,
+   4.931,
+   5.69,
+   5.694,
+   5.229,
+   5.503,
+   5.543,
+   5.691,
+   4.553,
+   5.365,
+   5.232,
+   5.071,
+   5.195,
+   5.831,
+   5.798
+  ],
+  "flag": {
+   "z": [
+    3.152,
+    3.788,
+    3.317,
+    4.812
+   ],
+   "x": 0.0,
+   "ioc": 0.0749,
+   "nw": 13872
+  }
+ },
+ "triage_shuffle_check": {
+  "t": "2026-12-06T04:32:35",
+  "note": "post-hoc, after the scan: order-shuffled B3 through the same top-3 refinement on four stratum-B texts",
+  "rows": {
+   "P:Englishman's Concordance/19": {
+    "real_gain": 11.032,
+    "order_shuffled_B3_gains_max": 9.86,
+    "order_shuffled_at_or_above_real": 0,
+    "shuffled_median": 7.33,
+    "top_initials": "xtawsh",
+    "share_x": 0.413
+   },
+   "P:Englishman's Concordance/2": {
+    "real_gain": 8.81,
+    "order_shuffled_B3_gains_max": 9.29,
+    "order_shuffled_at_or_above_real": 1,
+    "shuffled_median": 7.025,
+    "top_initials": "xtawhs",
+    "share_x": 0.413
+   },
+   "P:Englishman's Concordance/6": {
+    "real_gain": 8.681,
+    "order_shuffled_B3_gains_max": 8.77,
+    "order_shuffled_at_or_above_real": 3,
+    "shuffled_median": 7.08,
+    "top_initials": "xtahws",
+    "share_x": 0.412
+   },
+   "P:Englishman's Concordance/23": {
+    "real_gain": 8.738,
+    "order_shuffled_B3_gains_max": 9.04,
+    "order_shuffled_at_or_above_real": 1,
+    "shuffled_median": 6.96,
+    "top_initials": "xtahwg",
+    "share_x": 0.416
+   }
+  }
+ }
+}

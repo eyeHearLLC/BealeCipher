@@ -1,0 +1,144 @@
+{
+ "null": [
+  {
+   "i": 0,
+   "t": "B1_part2",
+   "max_abs_diff": 0.0,
+   "same_key": true,
+   "s1_gt_o": 17,
+   "sec_unit": 3.25
+  },
+  {
+   "i": 0,
+   "t": "B1_207",
+   "max_abs_diff": 0.0,
+   "same_key": true,
+   "s1_gt_o": 14,
+   "sec_unit": 3.25
+  },
+  {
+   "i": 1,
+   "t": "B1_part2",
+   "max_abs_diff": 0.0,
+   "same_key": true,
+   "s1_gt_o": 8,
+   "sec_unit": 0.59
+  },
+  {
+   "i": 1,
+   "t": "B1_207",
+   "max_abs_diff": 0.0,
+   "same_key": true,
+   "s1_gt_o": 7,
+   "sec_unit": 0.59
+  },
+  {
+   "i": 2,
+   "t": "B1_part2",
+   "max_abs_diff": 0.0,
+   "same_key": true,
+   "s1_gt_o": 7,
+   "sec_unit": 0.55
+  },
+  {
+   "i": 2,
+   "t": "B1_207",
+   "max_abs_diff": 0.0,
+   "same_key": true,
+   "s1_gt_o": 6,
+   "sec_unit": 0.55
+  }
+ ],
+ "natural": [
+  {
+   "i": 0,
+   "t": "B1_part2",
+   "same_starts": true,
+   "max_abs_diff": 0.0,
+   "acc_same": true,
+   "zkey": {
+    "base16": 9.601,
+    "a16": 9.601,
+    "b64": 9.601,
+    "ab64": 9.601
+   },
+   "ref_zkey": 9.601,
+   "sec_trial": 1.92
+  },
+  {
+   "i": 0,
+   "t": "B1_207",
+   "same_starts": true,
+   "max_abs_diff": 0.0,
+   "acc_same": true,
+   "zkey": {
+    "base16": 9.485,
+    "a16": 9.485,
+    "b64": 9.485,
+    "ab64": 9.485
+   },
+   "ref_zkey": 9.485,
+   "sec_trial": 1.92
+  },
+  {
+   "i": 1,
+   "t": "B1_part2",
+   "same_starts": true,
+   "max_abs_diff": 0.0,
+   "acc_same": true,
+   "zkey": {
+    "base16": null,
+    "a16": null,
+    "b64": 6.757,
+    "ab64": 8.547
+   },
+   "ref_zkey": null,
+   "sec_trial": 2.62
+  },
+  {
+   "i": 1,
+   "t": "B1_207",
+   "same_starts": true,
+   "max_abs_diff": 0.0,
+   "acc_same": true,
+   "zkey": {
+    "base16": null,
+    "a16": null,
+    "b64": 6.716,
+    "ab64": 6.716
+   },
+   "ref_zkey": null,
+   "sec_trial": 2.62
+  },
+  {
+   "i": 2,
+   "t": "B1_part2",
+   "same_starts": true,
+   "max_abs_diff": 0.0,
+   "acc_same": true,
+   "zkey": {
+    "base16": 7.034,
+    "a16": 7.034,
+    "b64": 7.034,
+    "ab64": 7.034
+   },
+   "ref_zkey": 7.034,
+   "sec_trial": 3.96
+  },
+  {
+   "i": 2,
+   "t": "B1_207",
+   "same_starts": true,
+   "max_abs_diff": 0.0,
+   "acc_same": true,
+   "zkey": {
+    "base16": 7.001,
+    "a16": 7.001,
+    "b64": 7.001,
+    "ab64": 7.001
+   },
+   "ref_zkey": 7.001,
+   "sec_trial": 3.96
+  }
+ ]
+}

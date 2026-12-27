@@ -1,0 +1,3688 @@
+{
+ "status": "done",
+ "date": "2026-12-13",
+ "method": "beale/m882_coverage.py (M8.33's catalog-match rule, plus Internet Archive identifiers)",
+ "frames": {
+  "US_1801_1822": {
+   "n": 145,
+   "before_m882": 36,
+   "after_m882": 98,
+   "m882_id": 71,
+   "m882_title": 10,
+   "m882_only": 62
+  },
+  "US_1801_1822_b": {
+   "n": 119,
+   "before_m882": 17,
+   "after_m882": 76,
+   "m882_id": 62,
+   "m882_title": 5,
+   "m882_only": 59
+  },
+  "VA_1800_1820": {
+   "n": 200,
+   "before_m882": 1,
+   "after_m882": 2,
+   "m882_id": 0,
+   "m882_title": 1,
+   "m882_only": 1
+  }
+ },
+ "us_1801_1822": {
+  "n": 264,
+  "before_m882": 53,
+  "after_m882": 174,
+  "m882_id": 133,
+  "m882_title": 15,
+  "m882_only": 121
+ },
+ "share_before": {
+  "k": 53,
+  "n": 264,
+  "p": 0.201,
+  "wilson95": [
+   0.157,
+   0.253
+  ]
+ },
+ "share_after": {
+  "k": 174,
+  "n": 264,
+  "p": 0.659,
+  "wilson95": [
+   0.6,
+   0.714
+  ]
+ },
+ "records": [
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:asermondelivere00flingoog",
+   "title": "A Sermon, Delivered at the Ordination of the Rev. Josiah B. Andrews, to the ...",
+   "year": 1802,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:atreatiseonthat00hawegoog",
+   "title": "A Treatise on that Being Born Again, Without which No Man Can be Saved",
+   "year": 1802,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:b28123086_202009",
+   "title": "Crazy Jane : a favorite ballad",
+   "year": 1802,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:frugalhousewifeo00cart",
+   "title": "The frugal housewife: or, complete woman cook. Wherein the art of dressing all sorts of viands, with cleanliness, decenc",
+   "year": 1802,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:fullexpositionof00wood",
+   "title": "A full exposition of the Clintonian faction and the society of the Columbian illuminati : with an account of the writer ",
+   "year": 1802,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:outlinesofhistor00con",
+   "title": "Outlines of an historical view of the progress of the human mind:",
+   "year": 1802,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:lettertofriendon00chee",
+   "title": "A letter to a friend on the conduct of the adherents to Mr. Burr",
+   "year": 1803,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:lifelorenzodeme00roscgoog",
+   "title": "The life of Lorenzo de' Medici, called the Magnificent",
+   "year": 1803,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:lifelorenzodeme12roscgoog",
+   "title": "The life of Lorenzo de' Medici, called the Magnificent",
+   "year": 1803,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:lifeoflorenzodem01rosc",
+   "title": "The Life of Lorenzo de' Medici, called the Magnificent",
+   "year": 1803,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:lifeoflorenzodem02rosc",
+   "title": "The Life of Lorenzo de' Medici, called the Magnificent",
+   "year": 1803,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:lifeoflorenzodem03rosc",
+   "title": "The Life of Lorenzo de' Medici, called the Magnificent",
+   "year": 1803,
+   "searched_as": [
+    "M8.82 by title (lifeoflorenzodem02rosc)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:lifeposthumouswr00hay",
+   "title": "The life and posthumous writings of William Cowper, esq. With an introductory letter to the Right Honourable Earl Cowper",
+   "year": 1803,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by title (lifeposthumouswr01hayluoft)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:lifeposthumouswr00hayl",
+   "title": "The Life and posthumous writings of William Cowper, Esq. : with an introductory letter to the Right Honourable Earl Cowp",
+   "year": 1803,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:maritimelawofeur01azun",
+   "title": "The maritime law of Europe",
+   "year": 1806,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:maritimelawofeur01azuniala",
+   "title": "The maritime law of Europe",
+   "year": 1806,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:maritimelawofeur02azun",
+   "title": "The maritime law of Europe",
+   "year": 1806,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:massachusettsbap16bald",
+   "title": "Massachusetts Baptist missionary magazine",
+   "year": 1806,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:massachusettsbap17bald",
+   "title": "Massachusetts Baptist missionary magazine",
+   "year": 1806,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:massachusettsbap18bald",
+   "title": "Massachusetts Baptist missionary magazine",
+   "year": 1806,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:meansofpreservin00muns",
+   "title": "Means of preserving health, and preventing diseases : founded principally on an attention to air and climate, drink, foo",
+   "year": 1806,
+   "searched_as": [
+    "M8.82 by title (2568034R.nlm.nih.gov)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:meansofpreservin00rick",
+   "title": "Means of preserving health, and preventing diseases ...",
+   "year": 1806,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsofdeadtom00balt",
+   "title": "Memoirs of the dead, and tomb's remembrancer",
+   "year": 1806,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:ruralphilosophyo00bate",
+   "title": "Rural philosophy: or, Reflections on knowledge, virtue, and happiness; chiefly in reference to a life of retirement in t",
+   "year": 1807,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:catalogueofbooks00mass_0",
+   "title": "Catalogue of the books, pamphlets, newspapers, maps, charts, manuscripts &e. : in the library of the Massachusetts histo",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:catalogueofgreen00dcla",
+   "title": "Catalogue of green-house plants, hardy trees, evergreen shrubs, flowering shrubs, bulbous rooted, and herbaceous plants ",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:christianresear01horngoog",
+   "title": "Christian researches in Asia:",
+   "year": 1811,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:christianresearc00buch_0",
+   "title": "Christian researches in Asia : with notices of the translation of the Scriptures into the Oriental languages : to which ",
+   "year": 1811,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:gpl_1803681",
+   "title": "An address, part of which, only was delivered upon the opening of Baltimore college : but agreeably to promise, the whol",
+   "year": 1812,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:gpl_1821433",
+   "title": "A short and easy method of prayer: to which is prefixed the life of the author.",
+   "year": 1812,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:gpl_2697017",
+   "title": "Chesterfield travestie, or, School for modern manners: embellished with six caricatures, engraved from original drawings",
+   "year": 1812,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:livesofeminentch00john",
+   "title": "Lives of eminent characters",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:essaymedicalphi00trot",
+   "title": "An essay, medical, philosophical, and chemical, on drunkenness",
+   "year": 1813,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by title (0215466.nlm.nih.gov)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:essayonplanofsal00shin",
+   "title": "An Essay on the plan of salvation : in which the several sources of evidence are examined, and applied to the interestin",
+   "year": 1813,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:eulogiuminmemory00stau",
+   "title": "An eulogium in memory of the late Dr. Benjamin Rush",
+   "year": 1813,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by title (2573004R.nlm.nih.gov)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:eulogiumoncaptja00read",
+   "title": "Eulogium on Capt. James Lawrence and Lieut. A. C. Ludlow",
+   "year": 1813,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:defencebrigadier00hullrich",
+   "title": "Defence of Brigadier General W. Hull",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:defenceofbrigadi00hull",
+   "title": "Defence of Brigadier General W. Hull : delivered before the General Court Martial, of which Major General Dearborn was p",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:defenceofbrigadi00hullw",
+   "title": "Defence of Brigadier General W. Hull : delivered before the general court martial, of which Major General Dearborn was p",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by title (defenceofbrigadihw00hull)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:defenceofbrigadihw00hull",
+   "title": "Defence of Brigadier General W. Hull : delivered before the General Court Martial, of which Major General Dearborn was p",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:defenceofchristi00ever",
+   "title": "A defence of Christianity, against the work of George B. English, A. M., entitled The grounds of Christianity examined, ",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:defenceofchristi1814ever",
+   "title": "A defence of Christianity : against the work of George B. English, A.M., entitled The grounds of Christianity examined, ",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:delaware00fobe",
+   "title": "The Delaware harmony : a collection of Psalm and hymn tunes, from the most approved authors; together with several tunes",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:discoursedeliver00deho",
+   "title": "A discourse delivered before the General Convention of the Protestant Episcopal Church in the United States : in St. Jam",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:discoursedeliver00ingl",
+   "title": "A discourse delivered in the First Presbyterian church",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:discoursedeliver00long",
+   "title": "A discourse, delivered in Milford",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:foreignvisitantc00oliv",
+   "title": "The Foreign visitant: containing interesting observations and remarks, made by an inhabitant of Terra Incognita, on the ",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:funeralsermononi00aber",
+   "title": "Funeral sermon on the importance and the improvement of time : preached in St. Peter's Church, Philadelphia, November 13",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportofcommissi00newy_4",
+   "title": "Report of the commissioners appointed by the Legislature of New York, on the 8th of March, 1814, for the internal improv",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportoftrialofb00hull",
+   "title": "Report of the trial of Brig. Gen. Wm. Hull",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportoftrialofb00hulliala",
+   "title": "Report of the trial of Brig. General William Hull; commanding the north-western army of the United States",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportoftrialofb00inhull",
+   "title": "Report of the trial of Brig. General William Hull, commanding the North-Western Army of the United States : by a court m",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesadj02johngoog",
+   "title": "Reports of cases adjudged in the Court of Chancery of New York",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reporttrialbrig00goog",
+   "title": "Report of the trial of Brig. General William Hull, commanding the North-Western Army of the United States : by a court m",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:paulonmarshillor00worc",
+   "title": "Paul on Mars Hill : or, A Christian survey of the pagan world. A sermon, preached at Newburyport, June 21, 1815, at the ",
+   "year": 1815,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:pilgrimsofsunpoe00hogg",
+   "title": "The pilgrims of the sun; a poem",
+   "year": 1815,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:piousselectionco00wood",
+   "title": "A pious selection: containing A divine cordial..",
+   "year": 1815,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:pittsburghdirect00ridd",
+   "title": "The Pittsburgh directory for 1815 : containing the names, professions, and residence of the heads of families and person",
+   "year": 1815,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:pleaforpoorsermo00brod",
+   "title": "A plea for the poor. A sermon delivered in the Independent tabernacle, in Philadelphia, on Sabbath evening, the 18th Dec",
+   "year": 1815,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:vicissitudesorjo00dowp",
+   "title": "Vicissitudes, or, The journey of life",
+   "year": 1815,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:villageharmonyor00newb",
+   "title": "The Village harmony : or youth's assistant to sacred musick : consisting of Psalm tunes and occasional pieces selected f",
+   "year": 1815,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:visittoparisin1801scot",
+   "title": "A visit to Paris in 1814; being a review of the moral, political, intellectual, and social condition of the French capit",
+   "year": 1815,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.32 bookseller keys"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:catalogueoffores1816mich",
+   "title": "A catalogue of forest trees, flowering shrubs and evergreens herbaceous plants, bulbous roots and fruit trees, also, gar",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:centurysermondel01howe",
+   "title": "A century sermon delivered in Hopkinton on Lord's day",
+   "year": 1816,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:chemicalcatechi00parkgoog",
+   "title": "The chemical catechism : with notes, illustrations, and experiments",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:chemicalcatechi01parkgoog",
+   "title": "The chemical catechism : with notes, illustrations, and experiments",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:vindicationofpr00howt",
+   "title": "A Vindication of the Protestant Episcopal Church, in a series of letters addressed to the Rev. Samuel Miller, D.D. : in ",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:vindicationofpro00howt",
+   "title": "A vindication of the Protestant Episcopal church, in a series of letters addressed to the Rev. Samuel Miller. D. D., in ",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:vindicationofuni00yate",
+   "title": "A Vindication of Unitarianism : in reply to Mr. Wardlaw's discourses on the Socinian controversy",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:vindicationofuni00yaterich",
+   "title": "A vindication of Unitarianism : in reply to Mr. Wardlaw's Discourses on the Socinian controversy",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:visittoflandersi00simp",
+   "title": "A visit to Flanders, in July, 1815: being chiefly an account of the field of Waterloo",
+   "year": 1816,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:visittoflandersi01simp",
+   "title": "A visit to Flanders, in July, 1815: being chiefly an account of the field of Waterloo",
+   "year": 1816,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by title (visittoflandersi00simp)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:vocabularyorcoll00pick",
+   "title": "A vocabulary, or collection of words and phrases which have been supposed to be peculiar to the United States of America",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:vulgarerrorsanci00dyeriala",
+   "title": "Vulgar errors, ancient and modern, attributed as imports to the proper names of the globe ... investigating the origin a",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:wensleydale00maud",
+   "title": "Wensleydale;",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:winteroldagewint00newyiala",
+   "title": "Winter : old age, the winter of life",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:workslordbyron00ernlgoog",
+   "title": "Childe Harold's pilgrimage : a romaunt",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:worksofrobertbur10burnsro",
+   "title": "The works of Robert Burns; with an account of his life, and a criticism on his writings",
+   "year": 1816,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:worksofwilliamde00dell",
+   "title": "The works of William Dell, minister of the gospel and master of Gonvil and Caius college, in Cambridge",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:workswilliamdel00dellgoog",
+   "title": "The works of William Dell, minister of the gospel and master of Gonvil and Caius college, in Cambridge",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:worldtocomeord00watt",
+   "title": "The world to come : or, Discourses on the joys or sorrows of departed souls at death, and the glory or terror of the res",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:youthscompanion00sampgoog",
+   "title": "The Youth's Companion, Or, An Historical Dictionary: Consisting of Articles Chiefly Selected ...",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by title (youthscompaniono00samprich)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:youthscompaniono00samprich",
+   "title": "The Youth's companion, or, An historical dictionary : consisting of articles chiefly selected from natural and civil his",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:zembucaornetmake00poco",
+   "title": "Zembuca, or, The net-maker and his wife: a dramatic romance, in two acts;",
+   "year": 1816,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:inquiryintoeffec00sco",
+   "title": "An inquiry into the effect of baptism, according to the sense of Holy Scripture, and of the Church of England : in answe",
+   "year": 1817,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:introductiontoch01sutc",
+   "title": "An introduction to Christianity: designed to preserve young people from irreligion and vice",
+   "year": 1817,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:introductiontoen00inmurr",
+   "title": "Introduction to the English reader : or, A selection of pieces in prose and poetry ...",
+   "year": 1817,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:introductiontola00mair",
+   "title": "An introduction to Latin syntax;",
+   "year": 1817,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsofdoctors00cole",
+   "title": "Memoirs of Doctor Seth Coleman, A.M., of Amherst, (Mass.) ; containing I. A biographical sketch of his life and characte",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsofdukeofs01sull",
+   "title": "The memoirs of the Duke of Sully, prime-minister to Henry the Great",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsofdukeofs02sull",
+   "title": "The memoirs of the Duke of Sully, prime-minister to Henry the Great",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsofdukeofs03sull",
+   "title": "The memoirs of the Duke of Sully, prime-minister to Henry the Great",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsofdukeofs04sull",
+   "title": "The memoirs of the Duke of Sully, prime-minister to Henry the Great",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsofdukeofs05sull",
+   "title": "The memoirs of the Duke of Sully, prime-minister to Henry the Great",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsoflifeofa00vaux",
+   "title": "Memoirs of the life of Anthony Benezet",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsoflifeofa00vauxrich",
+   "title": "Memoirs of the life of Anthony Benezet",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsoflifew00pear",
+   "title": "Memoirs of the life and writings of the Rev. Claudius Buchanan",
+   "year": 1817,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsoflifewri00pear",
+   "title": "Memoirs of the life and writings of the Rev. Claudius Buchanan, D.D., late Vice-Provost of the College of Fort William i",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:memoirsofsirjosh00nort",
+   "title": "Memoirs of Sir Joshua Reynolds ... Comprising original anecdotes, of many distinguished persons, his contemporaries: and",
+   "year": 1817,
+   "searched_as": [
+    "M8.32 bookseller keys"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:sketchesoflifech00wirt9",
+   "title": "Sketches of the life and character of Patrick Henry.",
+   "year": 1817,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:sketchesoflifech1817wirt",
+   "title": "Sketches of the life and character of Patrick Henry",
+   "year": 1817,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:sketchesoflifechara00wirt",
+   "title": "Sketches of the life and character of Patrick Henry",
+   "year": 1817,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by title (sketchesoflifechwirt)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:sketchesoflifechwirt",
+   "title": "Sketches of the life and character of Patrick Henry",
+   "year": 1817,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:journalofvisitto01latr",
+   "title": "Journal of a visit to South Africa in 1815 and 1816, with some account of the missionary settlements of the United Breth",
+   "year": 1818,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.32 bookseller keys"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:journalproceedi03elligoog",
+   "title": "Journal of the proceedings of the late embassy to China",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:journeytoromenap00sass",
+   "title": "A journey to Rome and Naples, performed in 1817;",
+   "year": 1818,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:knightofrumbott00roge",
+   "title": "The knight of the rum bottle & co.; or, The speech-makers: a musical farce, in five acts. Respectfully dedicated to the ",
+   "year": 1818,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:knightofrumbottl00roge",
+   "title": "The knight of the rum bottle & co.; or, The speech-makers: a musical farce, in five acts. Respectfully dedicated to the ",
+   "year": 1818,
+   "searched_as": [
+    "M8.82 by title (knightofrumbott00roge)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1033amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1034amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1035amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1036amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1037amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1038amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1039amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1041amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1042amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1043amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1044amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1045amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1046amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1047amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1048amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1049amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1051amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1052amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1053amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1054amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1055amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1056amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1057amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1058amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:missionaryherald1059amer",
+   "title": "Missionary herald",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportonpenitent00soci_0",
+   "title": "Report on the penitentiary system in the United States,",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportrelativeto00penn",
+   "title": "Report relative to executive patronage, read in Senate, March 25, 1822",
+   "year": 1822,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg00ingrgoog",
+   "title": "Reports of cases argued and determined in the High court of chancery, in the time of Lord Chancellor Eldon ..",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg01ingrgoog",
+   "title": "Reports of cases argued and determined in the High court of chancery, in the time of Lord Chancellor Eldon ..",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg20courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg21courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg257courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg258courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg259courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg260courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg261courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822",
+   "sid": "IA:reportscasesarg262courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:bub_gb_vTJFAAAAYAAJ",
+   "title": "Regulations for the order and discipline of the troops of the United States : to which is added an appendix containing t",
+   "year": 1803,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:candidreasonsfor04edwa",
+   "title": "Candid reasons for renouncing the principles of antipaedobaptism : also an appendix containing A short method with the B",
+   "year": 1804,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:candidreasonsfor06edwa",
+   "title": "Candid reasons for renouncing the principles of antipaedobaptism : also an appendix containing A short method with the B",
+   "year": 1804,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:carefulstrictinq1804edwa",
+   "title": "A Careful and strict inquiry into the modern prevailing notions of freedom of the will : which is supposed to be essenti",
+   "year": 1804,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:lettersonreligio01kend",
+   "title": "Letters on religious subjects",
+   "year": 1805,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:anabridgmenthis01adamgoog",
+   "title": "An abridgment of the history of New-England, for the use of young persons ..",
+   "year": 1807,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:memoirsofwilliam00samp",
+   "title": "Memoirs of William Sampson: including particulars of his adventures in various parts of Europe; his confinement in the d",
+   "year": 1807,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:theologicald01buck",
+   "title": "A theological dictionary : containing definitions of all religious terms; a comprehensive view of every article in the s",
+   "year": 1807,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:theologicaldic02buck",
+   "title": "A theological dictionary : containing definitions of all religious terms; a comprehensive view of every article in the s",
+   "year": 1807,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:essaystodogoodad00math",
+   "title": "Essays to do good; addressed to all Christians, whether in public or private capacities",
+   "year": 1808,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:eulogiumonmarcu00wardgoog",
+   "title": "Eulogium on Marcus Aurelius",
+   "year": 1808,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:eulogiumonmarcus00thom",
+   "title": "Eulogium on Marcus Aurelius",
+   "year": 1808,
+   "searched_as": [
+    "M8.82 by title (eulogiumonmarcu00wardgoog)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:cu31924103991281",
+   "title": "Introduction to the English reader, or, A selection of pieces in prose and poetry : calculated to improve the younger cl",
+   "year": 1809,
+   "searched_as": [
+    "M8.82 by title (introductiontoen00murrrich)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:cu31924104014729",
+   "title": "A discourse, delivered before the lieutenant-governor, the Council, and two houses composing the legislature of the comm",
+   "year": 1809,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:elementsofmorals02beat",
+   "title": "Elements of moral science",
+   "year": 1809,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:elementsusefulk03websgoog",
+   "title": "Elements of Useful Knowledge. Volume I.: Containing a Historical and Geographical Account of the ...",
+   "year": 1809,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:essaysonmostimp00scot",
+   "title": "Essays on the most important subjects in religion",
+   "year": 1809,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:essaysonnaturea00beatgoog",
+   "title": "Essays: on the nature and immutability of truth, in opposition to sophistry and scepticism; on poetry and musick, as the",
+   "year": 1809,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:essaysonnaturea01beatgoog",
+   "title": "Essays: on the nature and immutability of truth, in opposition to sophistry and scepticism; on poetry and musick, as the",
+   "year": 1809,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:sketchesinverse00carygoog",
+   "title": "Sketches in verse",
+   "year": 1810,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:sketchesinverse00roserich",
+   "title": "Sketches in verse",
+   "year": 1810,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:sketchesoftourto00cumi",
+   "title": "Sketches of a tour to the western country : through the states of Ohio and Kentucky, a voyage down the Ohio and Mississi",
+   "year": 1810,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:nilesnationalreg64nile",
+   "title": "Niles' national register, containing political, historical, geographical, scientifical, statistical, economical, and bio",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:nilesnationalreg65nile",
+   "title": "Niles' national register, containing political, historical, geographical, scientifical, statistical, economical, and bio",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:nilesnationalreg66nile",
+   "title": "Niles' national register, containing political, historical, geographical, scientifical, statistical, economical, and bio",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:nilesnationalreg67nile",
+   "title": "Niles' national register, containing political, historical, geographical, scientifical, statistical, economical, and bio",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:nilesnationalreg68nile",
+   "title": "Niles' national register, containing political, historical, geographical, scientifical, statistical, economical, and bio",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:memoriesoflatter00trot",
+   "title": "Memories of the latter years of the Right Honourable Charles James Fox ..",
+   "year": 1812,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:speechesdelivere00bemi",
+   "title": "Speeches delivered by several Indian chiefs : also, an extract of a letter from an Indian chief",
+   "year": 1812,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:inauguraldissert00ande",
+   "title": "An inaugural dissertation on the Eupatorium perfoliatum of Linnaeus",
+   "year": 1813,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:medicalcommunica02mass",
+   "title": "Medical communications and dissertations of the Massachusetts Medical Society",
+   "year": 1813,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:meditationsconte12herv",
+   "title": "Meditations and contemplations",
+   "year": 1813,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:sermondeliveredb00bate",
+   "title": "Sermon delivered before the Society for Propagating the Gospel among the Indians and Others in North America : at their ",
+   "year": 1813,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:sermondeliveredi00dwig",
+   "title": "A sermon, delivered in Boston, Sept. 16, 1813 : before the American Board of Commissioners for Foreign Missions, at thei",
+   "year": 1813,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:choiceselectiono00phil",
+   "title": "Choice selection of hymns and spiritual songs : designed for the use of the pious.",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:choiceselectiono00poun",
+   "title": "A choice selection of hymns and spiritual songs : designed for the use of the pious",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:explanationofpri00kinn",
+   "title": "An explanation of the principal types, the prophecies of Daniel and Hosea, the Revelation, and other symbolical passages",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:fergusonslectur03ferggoog",
+   "title": "Ferguson's Lectures on select subjects : in mechanics, hydrostatics, hydraulics, pneumatics, optics, geography, astronom",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:fletchersappealt00king",
+   "title": "Fletcher's appeal to matter of fact & common sense : or a rational demonstration of man's corrupt and lost estate, with ",
+   "year": 1814,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:historyofexpeditu01lewi",
+   "title": "History of the expedition under the command of Captains Lewis and Clark, to the sources of the Missouri, thence across t",
+   "year": 1814,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:2573049R.nlm.nih.gov",
+   "title": "Continuation of the confidential communication, intended for the general benefit of the afflicted; and especially for th",
+   "year": 1815,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:2574001R.nlm.nih.gov",
+   "title": "An inaugural essay on hydrocele : for the degree of doctor of physick : submitted to the consideration of the Hon. Rober",
+   "year": 1815,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:2574007R.nlm.nih.gov",
+   "title": "Taplin improved, or A complete treatise on the art of farriery : wherein are fully explained the nature and structure of",
+   "year": 1815,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:2574032R.nlm.nih.gov",
+   "title": "The modern practice of physic : exhibiting the characters, causes, symptoms, prognostic, morbid appearances, and improve",
+   "year": 1815,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:lawoflandlordten00wood",
+   "title": "The law of landlord and tenant : to which is added, an appendix of precedents",
+   "year": 1816,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:orationpronounce00sull",
+   "title": "An oration, pronounced, on the Fourth July, 1816, before the inhabitants of the town of Boston, at the request of the se",
+   "year": 1816,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:addressofamerica03amer",
+   "title": "Address of the American Society for the Encouragement of Domestic Manufactures to the people of the United States",
+   "year": 1817,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:messagefrompresi00uni",
+   "title": "Message from the President of the United States",
+   "year": 1817,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg03whargoog",
+   "title": "Reports of cases argued and determined in the court of King's Bench, with tables of the names of the cases and principal",
+   "year": 1817,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg04cresgoog",
+   "title": "Reports of cases argued and determined in the court of King's Bench, with tables of the names of the cases and principal",
+   "year": 1817,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg04whargoog",
+   "title": "Reports of cases argued and determined in the court of King's Bench, with tables of the names of the cases and principal",
+   "year": 1817,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg05cresgoog",
+   "title": "Reports of cases argued and determined in the court of King's Bench, with tables of the names of the cases and principal",
+   "year": 1817,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg05whargoog",
+   "title": "Reports of cases argued and determined in the court of King's Bench, with tables of the names of the cases and principal",
+   "year": 1817,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon228offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon229offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon22conggoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon22offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon230offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon423offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon424offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon425offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon426offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon427offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon450offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon451offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon452offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon453offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon454offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon647offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon648offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon649offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon64offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:unitedstatescon650offigoog",
+   "title": "United States congressional serial set",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:baptistmagazinem111unse",
+   "title": "The Baptist magazine, and missionary intelligencer",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:baptistmagazinem112unse",
+   "title": "The Baptist magazine, and missionary intelligencer",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:baptistmagazinem17unse",
+   "title": "The Baptist magazine, and missionary intelligencer",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:baptistmagazinem18unse",
+   "title": "The Baptist magazine, and missionary intelligencer",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:baptistmagazinem19unse",
+   "title": "The Baptist magazine, and missionary intelligencer",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:discoursesonvari00ga",
+   "title": "Discourses on various points of Christian faith and practice..",
+   "year": 1818,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by title (discoursesonvari00gall)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:discoursesonvari00gal",
+   "title": "Discourses on various points of Christian faith and practice ..",
+   "year": 1818,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by title (discoursesonvari00gall)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:discoursesonvari00gall",
+   "title": "Discourses on various points of Christian faith and practice : most of which were delivered in the Chapel of the Oratoir",
+   "year": 1818,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:emigrantsguideor00cinc",
+   "title": "The Emigrant's guide, or, pocket geography of the western states and territories : containing a description of the sever",
+   "year": 1818,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:emigrantsguideto00darb",
+   "title": "The emigrant's guide to the western and southwestern states and territories : comprising a geographical and statistical ",
+   "year": 1818,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:lifeofgeorgewash03rams",
+   "title": "The life of George Washington, commander in chief of the armies of the United States of America, throughout the war whic",
+   "year": 1818,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:lifeofmarcustull181801midd",
+   "title": "The Life of Marcus Tullius Cicero",
+   "year": 1818,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:lifeofmarcustull181802midd",
+   "title": "The Life of Marcus Tullius Cicero",
+   "year": 1818,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:sermonpreachedin00colm",
+   "title": "A sermon preached in Hingham, 17 December, 1817 : at the ordination of the Rev. Daniel Kimball, A.M., Preceptor of Derby",
+   "year": 1818,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:christianspecta01unkngoog",
+   "title": "The Christian spectator",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:christianspecta02unkngoog",
+   "title": "The Christian spectator",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:christianspecta03unkngoog",
+   "title": "The Christian spectator",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:christianspecta04unkngoog",
+   "title": "The Christian spectator",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:christianspecta05unkngoog",
+   "title": "The Christian spectator",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:cu31924104035930",
+   "title": "A sermon delivered at the ordination of the Rev. Jared Sparks, to the pastoral care of the First Independent Church in B",
+   "year": 1819,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:americanjournalo501846newh",
+   "title": "The American journal of science and arts",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:americanjournalo51822newh",
+   "title": "The American journal of science and arts",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:americanjournalo61823newh",
+   "title": "The American journal of science and arts",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:americanjournalo71824newh",
+   "title": "The American journal of science and arts",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:americanjournalo81824newh",
+   "title": "The American journal of science and arts",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:devotionalexerci00flav",
+   "title": "Devotional exercises :",
+   "year": 1820,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:holybiblecontai29unkngoog",
+   "title": "The Holy Bible : containing the Old and New Testaments, according to the present authorized English version, with notes,",
+   "year": 1820,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:homesweethome00bish",
+   "title": "Home! sweet home!",
+   "year": 1820,
+   "searched_as": [
+    "M8.82 by title (homesweethome00bish_0)"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:lifeofwesleyrise12sout",
+   "title": "The life of Wesley; and the rise and progress of Methodism",
+   "year": 1820,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:liferighthonour01currgoog",
+   "title": "The life of the Right Honourable John Philpot Curran : late master of the rolls in Ireland",
+   "year": 1820,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:politicalstatei00lymagoog",
+   "title": "The political state of Italy",
+   "year": 1820,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:politicalstateof00lyma",
+   "title": "The political state of Italy [microform]",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:collectionofepis00inlond",
+   "title": "A collection of the epistles from the Yearly Meeting of Friends in London : to the Quarterly and Monthly meetings in Gre",
+   "year": 1821,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:collectionofepit00grah",
+   "title": "A collection of epitaphs and monumental inscriptions",
+   "year": 1821,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:collectionofhy00meth",
+   "title": "A collection of hymns for the use of the Methodist Episcopal Church",
+   "year": 1821,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:judgmentvision00hill",
+   "title": "The judgment, a vision",
+   "year": 1821,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:Accountexpediti00n",
+   "title": "Account of an expedition from Pittsburgh to the Rocky mountains : performed in the years 1819 and '20, by order of the H",
+   "year": 1822,
+   "searched_as": [
+    "M8.33 national libraries",
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:poems00tapp",
+   "title": "Poems",
+   "year": 1822,
+   "searched_as": []
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:poems01tappgoog",
+   "title": "Poems",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg307courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg308courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg309courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg310courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:reportscasesarg311courgoog",
+   "title": "Reports cases argued and determined in the English courts of common law : with tables of the cases and principal matters",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:sermonspreachedi00brad",
+   "title": "Sermons preached in the Parish Church of High Wycombe, Bucks",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "US_1801_1822_b",
+   "sid": "IA:tassosjerusalemd01tass",
+   "title": "Tasso's Jerusalem delivered : an heroic poem ; with notes and occasional illustrations",
+   "year": 1822,
+   "searched_as": [
+    "M8.82 by identifier"
+   ]
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.030",
+   "title": "A tour from Gibraltar to Tangier, Sallee, Mogodore, Santa Cruz, and Tarudant; and thence over Mount Atlas to Morocco. In",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.062",
+   "title": "A vindication of the general ticket law passed by the legislature of Virginia on the 18th day of January, 1800.",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.073",
+   "title": "A letter from Governor Monroe, to the General Assembly of the Commonwealth of Virginia.",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.024",
+   "title": "A discourse on the death of General Washington, late president of the United States; delivered on the 22d of February, 1",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.033",
+   "title": "An oration delivered in Richmond on the Fourth of July, 1800; the anniversary of American independence. By William Wirt.",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.003",
+   "title": "Instructions from the General Assembly of Virginia, to Stephens Thompson Mason, and Wilson Cary Nicholas, senators from ",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.010",
+   "title": "[Journal of the senate of the commonwealth of Virginia. Begun and held at the capitol in the city of Richmond, on Monday",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.036",
+   "title": "Richmond, September 3d, 1800. Sir, you are requested, in pursuance of the 39th section of the militia law to direct that",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.057",
+   "title": "Commemorative oration, delivered on the 22d of February, 1800, on the death of General George Washington, before a numer",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.071",
+   "title": "Petition in favour of a division of Berkeley County: to the General Assembly of Virginia ... inhabitants of the County o",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1800.056",
+   "title": "President's speech. Some time after our paper was at press, a gentleman who came in Capt. Butler's packet from Alexandri",
+   "year": 1800,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.011",
+   "title": "Circular: Richmond 23d March, 1801. Gentlemen, I have to request that you will send me a return of all the justices in t",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.033",
+   "title": "Norfolk, April 11th, 1801. The charges against me so long promised by the Washington Federalist, have at length appeared",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.009",
+   "title": "[Letter from R. Yancey, Richmond, January 22, 1801, to his constituents, recounting the results of the deliberations of ",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.015",
+   "title": "The memorial and claim of Amélie Eugénie Caron de Beaumarchais, wife of André Toussaint de la Rue, heir and representati",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.029",
+   "title": "Thursday, October 16, 1800. Minutes of the Baptist Association in the District of Goshen. Held at Bledsoe's Meeting-Hous",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.020",
+   "title": "Minutes of the Baptist Middle District Association, holden at Cedar Creek Meeting House, in Lunenburg County, the second",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.041",
+   "title": "Minutes of the Ketocton Baptist Association, held at Happy Creek Meeting-House, in Frederick County, Virginia, August, 1",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.045",
+   "title": "To the honorable speaker, and members of both houses of the General Assembly of Virginia : the petition of James Martin,",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.043",
+   "title": "Proposals for printing by subscription, A collection of all such acts of the General Assembly of Virginia of a public an",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.035",
+   "title": "The adventures of Joseph Pignata. Containing an interesting narrative of his sufferings in, and escape from the dungeons",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1801.008",
+   "title": "The Prospect Before Us. Volume II, pt. 2.",
+   "year": 1801,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1802.026",
+   "title": "In the Court of Appeals: the case of John Hook, appellant, vs. David Ross, appellee: on an appeal from the High Court of",
+   "year": 1802,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1802.009",
+   "title": "Reports of cases argued and adjudged in the court of appeals of Virginia. By Daniel Call. Volume second.",
+   "year": 1802,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1802.025",
+   "title": "Every man his own doctor, or, The poor planter's physician: prescribing plain and easy means for persons to cure themsel",
+   "year": 1802,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1802.070",
+   "title": "The communication of the executive to the legislature during their last session relative to the claim of the representat",
+   "year": 1802,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1802.042",
+   "title": "An oration, delivered in the Episcopal Church, on the Fourth of July, 1802.  By Alfred W. Grayson, a member of the Alexa",
+   "year": 1802,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1802.038",
+   "title": "Sir, we take the liberty of informing you that we have published certain acts of the Commonwealth of Virginia for regula",
+   "year": 1802,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1802.065",
+   "title": "To the honourable the General Assembly … petition of the …citizens for the most part of the county of Berkeley …",
+   "year": 1802,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1802.047",
+   "title": "The Olio: a collection of entertaining stories, maxims, anecdotes, epigrams, witticisms, scraps of poetry, &c. A dish fo",
+   "year": 1802,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1803.017",
+   "title": "Acts passed at the second session of the Seventh Congress of the United States of America, begun and held at the city of",
+   "year": 1803,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1803.069",
+   "title": "An oration, delivered on the fourth of March, 1803, at the Court-House in Petersburg: to celebrate the election of Thoma",
+   "year": 1803,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1803.032",
+   "title": "Circular: Richmond, October 17th, 1803. Sir, As the 30th section of the act \"Concerning Slaves, free Negroes and Mulatto",
+   "year": 1803,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1803.023",
+   "title": "Minutes of the Baptist Association in the District of Goshen. Held at Roundabout Meeting-House, beginning the third Satu",
+   "year": 1803,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1803.024",
+   "title": "Minutes of the Dover Baptist Association, holden at Nomony Meeting-House, Westmoreland County, Virginia. October 9th, 18",
+   "year": 1803,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1803.010",
+   "title": "Political truth; or, An examination of a law, told in plain English, concerning the laws of Virginia against gaming with",
+   "year": 1803,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1803.002",
+   "title": "[Report of committee in relation to the state of the public debt, and giving an estimate of expenses of civil government",
+   "year": 1803,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1803.068",
+   "title": "The American primer, calculated for the instruction of young children. Third edition.",
+   "year": 1803,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1803.043",
+   "title": "The sufferings of a man of letters; or The history of Hammel Clement by Mr. Brooke.",
+   "year": 1803,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1804.059",
+   "title": "An oration, on the late treaty with France, by which Louisiana was acquired: delivered in Staunton on the third of March",
+   "year": 1804,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1804.007",
+   "title": "Circular. Richmond, February 2d, 1804. Sir, Subjoined I forward to you an advice of the Council of State, to which I req",
+   "year": 1804,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1804.015",
+   "title": "(Circular) Richmond, January 31, 1804 by Thomas H. Wooding and Daniel Coleman.",
+   "year": 1804,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1804.044",
+   "title": "An Easy Introduction to the Knowledge of Nature, and the Holy Scriptures adapted to the capacities of children, and inte",
+   "year": 1804,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1804.053",
+   "title": "Justification of General Moreau, from a charge of conspiracy; exhibited against him by the imperial republick of France.",
+   "year": 1804,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1805.024",
+   "title": "Reports of cases argued and adjudged in the court of appeals of Virginia. By Daniel Call. Volume third.",
+   "year": 1805,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1805.014",
+   "title": "Canons for the government of the Protestant Episcopal church, in this state",
+   "year": 1805,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1805.005",
+   "title": "Journal of the House of Delegates of the commonwealth of Virginia, begun and held at the capitol, in the city of Richmon",
+   "year": 1805,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1805.023",
+   "title": "100,000 acres of land, on the waters of the Ohio River the subscriber offers for sale ... situated on Middle Island Cree",
+   "year": 1805,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1805.061",
+   "title": "To the honourable the Speaker and Members of the House of Delegates … petition … inhabitants of [blank] county …",
+   "year": 1805,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1805.063",
+   "title": "To the honourable, the General Assembly ... petition ... inhabitants of Monongalia County …",
+   "year": 1805,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1805.066",
+   "title": "To the Speaker and Members of the House of Delegates ... inhabitants of the county of Norfolk ...",
+   "year": 1805,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1805.028",
+   "title": "Road bill specifying the different stages from Abingdon, Va. to Nashville, Ten., Lexington, Ken... .",
+   "year": 1805,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1806.047",
+   "title": "A Discourse, delivered in the Protestant Episcopal Church, on Sunday, November 26, 1806, Martinsburg, Virginia.",
+   "year": 1806,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1806.065",
+   "title": "To the Speaker and Members of the House of Delegates ... inhabitants of the borough of Norfolk ...",
+   "year": 1806,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.014",
+   "title": "[Circular letter of executive respecting delinquent sheriffs].",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.056",
+   "title": "Die fromme Zwillinge: eine Geschichte von zween Christen-knaben, die von einem Juden in die Türkey verkauft wurden, und",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.057",
+   "title": "Die Unterredung: ueber die Feyertage, eines Schul-Lehrers und seiner Kindern. In Frag und Antwort. Das 2te deutsche Virg",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.047",
+   "title": "The Fredericksburg Almanack for the year of our Lord 1808. Being Bissextile, or Leap-Year; and the 32d of American Indep",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.080",
+   "title": "[General orders].",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.004",
+   "title": "Journal of the House of Delegates of the commonwealth of Virginia. Begun and held at the capitol, in the city of Richmon",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.065",
+   "title": "To the public. Viewing with no less astonishment than abhorrence, the hand-bill publication of Dr. Holmes together with ",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.019",
+   "title": "Minutes of the Baptist General Meeting, of Correspondence held at Buckingham Old Church, Buckingham County, beginning Sa",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.010",
+   "title": "The noted and much admired English horse Knowsley imported in 1801, by William Lightfoot ... We have annexed a statement",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.081",
+   "title": "[Report of John Clarke, superintendent, on the state of the manufactory of arms].",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.075",
+   "title": "The faithful preacher: a sermon, delivered before the Presbytery of Hanover, at Bethesda, October 23, 1807.",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.048",
+   "title": "The Town & Country Almanack for the year of our Lord 1808. Being Bissextile, or Leap-Year; and the 32d of American Indep",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.069",
+   "title": "Useful discovery: in a letter addressed to the Rev. Mr. C****** and Mr. M***. I never saw the like before.",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1807.033",
+   "title": "The Virginia farmer's almanac, for the year 1808; being bissextile or leap year. Adapted to the latitude and meridian of",
+   "year": 1807,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1808.083",
+   "title": "A concise history of the Ketocton Baptist Association: wherein a description is given of her constitution―progress and i",
+   "year": 1808,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1808.080",
+   "title": "Fellow-citizens, 1 have been informed that reports unfavorable to my political sentiments have been industriously circul",
+   "year": 1808,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1808.062",
+   "title": "The Alexandria Almanack for the year of our Lord, 1809. Being the 1st after Bissextile, or Leap-Year; and the 33d of Ame",
+   "year": 1808,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1808.098",
+   "title": "[An amendment to a bill to suspend the operation of executions during the continuance of the embargo, and ninety days af",
+   "year": 1808,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1808.018",
+   "title": "[Reports of cases argued and determined in the Supreme Court of Appeals of Virginia: with select cases, relating chiefly",
+   "year": 1808,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1808.019",
+   "title": "The two principal arguments of William Wirt, Esquire, on the trial of Aaron Burr, for high treason, and on the motion to",
+   "year": 1808,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1808.084",
+   "title": "A treatise on the art of fencing: taken from the best authorities. For the use of the officers of the U. States. Dedicat",
+   "year": 1808,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1808.071",
+   "title": "Das Erste ganz neue virginische A B C und Namen-Büchlein, für Kinder.",
+   "year": 1808,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1809.025",
+   "title": "[Advice of council respecting troops of cavalry].",
+   "year": 1809,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1809.038",
+   "title": "[Commentary on Samuel Southwick's Conduct].",
+   "year": 1809,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1809.044",
+   "title": "[Laws respecting the forfeiture of lands for non-payment of taxes].",
+   "year": 1809,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1809.023",
+   "title": "Regimental orders … Geo. W. Smith, It. gov. May 24, 1809.",
+   "year": 1809,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1809.042",
+   "title": "Sermon delivered at the capitol on Sabbath, April 30th, 1809. For the benefit of the Female Humane Association of the ci",
+   "year": 1809,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1809.050",
+   "title": "At a meeting of the Washington Society of Alexandria, at Canton's Hotel, the 22d February, 1809, it was resolved, that t",
+   "year": 1809,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1809.053",
+   "title": "The exile of Erin, a novel. Three volumes in one. By Mrs. Plunkett, late Miss Gunning.",
+   "year": 1809,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.023",
+   "title": "To the freeholders of New Kent ... John B. Clopton. Roslin, New Kent, February 20, 1810.",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.011",
+   "title": "[Bill to Amend the act, entitled, an act to organize and establish a Superior Court of Law in each County of this Common",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.037",
+   "title": "[Circular letter relating to escheators and county courts].",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.068",
+   "title": "Eine wahre Geschichte, oder, Eeine probirte Kunst, in Feuers-Gefahr wie auch in Pestilenz Zeiten zu gebrauchen : ist von",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.052",
+   "title": "Fenwick's arithmetical essay, or, A plain and concise mode of acquiring, in a short time, a complete knowledge of arithm",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.046",
+   "title": "Minutes of the Dover Baptist Association; : held in the city of Richmond, Virginia. October 13th, 14th and 15th. 1810.",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.050",
+   "title": "An oration, on the birth of Washington; delivered before the Washington Society of Alexandria, by Robert Goodloe Harper,",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.094",
+   "title": "To the honorable ... General Assembly ... memorial of planters ... merchants ... of Campbell, Buckingham [22 counties in",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.045",
+   "title": "A history of the rise and progress of the Baptists in Virginia, by Robert B. Semple, Minister of the Gospel in King and ",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.005",
+   "title": "[Substitute Bill to Suppress Duelling].",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1810.043",
+   "title": "The Virginia Almanack, for the year of our Lord 1811: being the third after bissextile or leap year and the thirty-fifth",
+   "year": 1810,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1811.069",
+   "title": "A solemn warning to all the dwellers upon earth, given forth in obedience to the express command of the Lord God, as com",
+   "year": 1811,
+   "searched_as": [
+    "M8.33 national libraries"
+   ]
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1811.008",
+   "title": "[Bill abolishing the superior courts of chancery and establishing superior circuit courts of chancery].",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1811.037",
+   "title": "[Communication from the governor to the several counties, respecting magistrates in commission].",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1811.030",
+   "title": "Michanico Microcosmico or the surprising and entertaining Temple of Industry … at the City Tavern … Waxwork …",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1811.015",
+   "title": "[Orders to militia officers in the different counties issued in consequence of an apprehension of an insurrection of the",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1811.046",
+   "title": "Minutes of the Baptist Dover Association, held at Nomony Meeting House, Westmoreland County, Virginia, October 12th, 13t",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1811.081",
+   "title": "Das neue allgemeine hoch-deutsche A B C- und Namen-Buch für Kinder welche anfangen zu lernen, : mit vielen Kupfer-Stich",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1811.064",
+   "title": "Public sale. In pursuance to the last will and testament of Robert McCullock deceased will be exposed to public sale on ",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1811.094",
+   "title": "Original poems, written by James Claypool, which were found among his papers after his decease; and published at the req",
+   "year": 1811,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.025",
+   "title": "An Act incorporating the Farmers’ Bank of Virginia.",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.101",
+   "title": "To the citizens of Augusta County. The undersigned feels it a duty he owes to himself and the gentlemen who have served ",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.007",
+   "title": "[Amendment proposed to the resolutions respecting the present crisis with Great Britain].",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.003",
+   "title": "[Bill concerning the distribution of public arms].",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.020",
+   "title": "Substitute, proposed by Mr. Mercer, of Loudoun : by way of amendment to the substitute proposed by Mr. Leigh, of Dinwidd",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.065",
+   "title": "Circular. [blank] Dear Sir, The members of Alexandria Washington Lodge ... having consented to the establishment of a mu",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.010",
+   "title": "[Report of committee on the reports of the treasurer, John Preston, Jan. 1, 1811 to Dec. 31, 1811].",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.059",
+   "title": "Historical letters; originally written for and published in the Virginia Argus: including a brief but general view of th",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.119",
+   "title": "[Letter from the accountant of the war department to the governor, and the statements relative to the account between th",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.089",
+   "title": "New Market races. Will be run for, on Wednesday the 4th day of November next ... New Market, October 10th, 1812.",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.110",
+   "title": "The petition of sundry inhabitants of the county of [blank] ...",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1812.097",
+   "title": "Ein Gespräch zwischen einem Pilger und Bürger, auf ihrer Reise nach- und in der Ewigkeit. Welchem noch hinzugefügt is",
+   "year": 1812,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.006",
+   "title": "[Act concerning slaves].",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.012",
+   "title": "[Act arranging counties into districts to choose representatives in congress].",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.044",
+   "title": "Address of the Managers of the Bible Society of Virginia to the Public",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.035",
+   "title": "(Circular.) Richmond, May 11, 1813. The master of Lodge no. [b;ank]. Worshipful sir and brother, at a meeting of Lodge n",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.028",
+   "title": "[Extracts from a law respecting the calling out the militia].",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.046",
+   "title": "[General orders of June 29, 1813].",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.026",
+   "title": "[General orders of March 16].",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.098",
+   "title": "A history of Virginia from its discovery till the year 1781. With biographical sketches of all the most distinguished ch",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.014",
+   "title": "[Substitute proposed by Mr. Johnson of Isle of Wight for the bill concerning taxes on lands].",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.057",
+   "title": "Speech of the Hon. Josiah Quincy, in the House of Representatives of the United States, delivered the 5th January, 1813.",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.085",
+   "title": "The mountain muse: comprising The adventures of Daniel Boone; and The power of virtuous and refined beauty. By Daniel Br",
+   "year": 1813,
+   "searched_as": [
+    "M8.82 by title (mountainmuse00bryarich)"
+   ]
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.040",
+   "title": "[Detailed account of all warrants paid at this office out of the fund appropriated for contingent expenses of government",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1813.054",
+   "title": "Virginia Argus Extra. Wednesday, October 13, 1813. Washington City, Oct. 11. The capture of Malden. Copy of a letter fro",
+   "year": 1813,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.006",
+   "title": "[The account between the United States and the state of Virginia].",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.090",
+   "title": "Bericht der Verrichtungen während des Synody des Luth. Ministeriums, gehalten im Staat Nord Carolina, im Jahr unsers He",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.126",
+   "title": "[Bill concerning executions and for other purposes. Printed by order of the senate].",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.010",
+   "title": "[Bill concerning the land tax].",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.131",
+   "title": "A bill to incorporate the real estate bank of Virginia.",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.048",
+   "title": "Human sorrow and divine comfort, or, A short narrative of the sufferings, travel, present feelings and situation of M. S",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.038",
+   "title": "Journal of a special convention, of the Protestant Episcopal Church, in Virginia : held at the Capitol, in the city of R",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.035",
+   "title": "Enquirer Extra. April 23, 1814. The tide turning …",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.057",
+   "title": "Speech delivered in the House of Representatives of the United States, on the [blank] day of January, 1814, on a bill ma",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.077",
+   "title": "The vagabond: or Practical infidelity. A novel. By George Walker. … Second American edition, from the fourth English edi",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.102",
+   "title": "To the militia officers of Virginia ... A Militia Officer.",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.052",
+   "title": "The Virginia and North Carolina pocket almanack and farmers' companion for the year of our Lord 1815 ... calculated by D",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.033",
+   "title": "Virginia Argus, Extra. Richmond, April 16, 1814. From the Georgia Journal Extra. Great victory over the Indians. Milledg",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1814.024",
+   "title": "Virginia Remembrancer, for the year of our Lord, 1814. Being the second after leap year. Calculated by Joshua Sharp. Con",
+   "year": 1814,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1815.036",
+   "title": "A thanksgiving sermon delivered April 13th, 1815, on occasion of the treaty of peace made and concluded at Ghent, Decemb",
+   "year": 1815,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1815.032",
+   "title": "Cottom’s New Virginia & North Carolina Almanack, for the year of Our Lord, 1816; being a bissextile or leap year; and 40",
+   "year": 1815,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1815.013",
+   "title": "Journal of the Senate of the commonwealth of Virginia, begun and held at the capitol, in the city of Richmond, the tenth",
+   "year": 1815,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1815.066",
+   "title": "To the honorable the General Assembly ... your petitioners, inhabitants of counties on the Roanoke River, and its waters",
+   "year": 1815,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1815.004",
+   "title": "[Amendments bv the senate to the bill to authorize the raising of regular troops for the defence of the commonwealth].",
+   "year": 1815,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1815.047",
+   "title": "The Virginia Almanack for the year of our Lord, 1816; being bissextile or leap year, and the fortieth year of American I",
+   "year": 1815,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.018",
+   "title": "[Bill to prevent the circulation of notes emitted by unchartered banks].",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.149",
+   "title": "[Bill to suspend the payment of specie]",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.104",
+   "title": "Die Stufen des Menschlichen-Lebens in Reimen gebracht nach dem Alphabet von W: Harms.",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.110",
+   "title": "A dissertation on the morbid effects induced on the mind and body, by grief and fear; submitted for the degree of Doctor",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.036",
+   "title": "Journal of the Senate of the commonwealth of Virginia, begun and held at the capitol, in the city of Richmond, the fourt",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.131",
+   "title": "Letters addressed to the people of Virginia showing the necessity of Immediately calling a convention for the revision a",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.074",
+   "title": "Minutes of the Baptist Association, in the District of Goshen: Held at Gold-mine Meeting-House, Louisa County, Virginia.",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.089",
+   "title": "Picking & carding machines. The subscribers are now adding new cards to their machines ... on Buffaloe or Tinker creek .",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.143",
+   "title": "To the honorable the Speaker and House of Delegates ... petition ... inhabitants of ... Dumfries ...",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.145",
+   "title": "To the honorable Speaker and Members of the Senate and House of Delegates ... petition ... of the county of Princess Ann",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.125",
+   "title": "A poetical descant on the primeval and present state of mankind; or, The pilgrim's muse. By Joseph Thomas, minister of t",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1816.049",
+   "title": "The rudiments of the Latin tongue, or, A plain and easy introduction to Latin grammar: wherein the principles of the lan",
+   "year": 1816,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.018",
+   "title": "[Amended Bill concerning arrearages of taxes on lands, houses, and lots].",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.032",
+   "title": "Proceedings of a grand annual communication of the Grand Lodge of Virginia, : begun and held in the Masons' Hall, in the",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.067",
+   "title": "A catalogue of books and stationary [sic], for sale by Gray & Cady, booksellers and stationers, Fredericksburg‒Va. Septe",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.034",
+   "title": "Sir, the building for the Virginia Museum, in this city is now nearly completed, and the establishment will, we flatter ",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.056",
+   "title": "No. 1. Important subjects for consideration.",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.035",
+   "title": "[Instructions of the auditor to the commissioners of the revenue].",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.039",
+   "title": "Journal of the proceedings of a convention of the Protestant Episcopal Church in Virginia, : which assembled in Frederic",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.068",
+   "title": "Minutes of the Shiloh Baptist Association, held at Robinson River Meeting-House, Madison County, September fifth and six",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.117",
+   "title": "To the honorable ... both Houses of Assembly ... The memorial of the citizens of Staunton ...",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.025",
+   "title": "[Report of the committee of finance, giving an estimate of expenses and receipts, Oct. 1, 1815 to Sept. 30, 1816].",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.098",
+   "title": "The Irish emigrant. An historical tale, founded on fact, by an Hibernian.",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1817.100",
+   "title": "The pilgrim's hymn book, offered as a companion to all Zion travellers, by Elder Joseph Thomas. Second edition.",
+   "year": 1817,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.046",
+   "title": "A drop of mercy, from the bright cloud of righteousness: containing, I. A view of the state of religion in the congregat",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.049",
+   "title": "Cottom’s North Carolina and Virginia Almanack, for the year of Our Lord 1819: being the 3d after bissextile or leap year",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.091",
+   "title": "Arator, being a series of agricultural essays, practical and political; in sixty-four numbers. By John Taylor. President",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.090",
+   "title": "Arator, being a series of agricultural essays, practical and political; in sixty-four numbers. By John Taylor. President",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.054",
+   "title": "Minutes of the Baptist Middle District Association, held at Liberty Meeting-House, Amelia County, the second Saturday in",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.100",
+   "title": "New theatre, on Friday evening, Oct. 30, will be presented (for the first time in Petersburg) the comic drama of The thr",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.126",
+   "title": "To the Legislature ... inhabitants of certain portions of Wood, Harrison, & Lewis counties …",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.130",
+   "title": "To the General Assembly ... petition of ... citizens of the counties between Roanoke and Appomattox Rivers ...",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.137",
+   "title": "Proceedings and report of the Commissioners for the University of Virginia. Presented December 8, 1818. Read and referre",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.023",
+   "title": "[Report of executive respecting existing contracts for repairing and improving  the capitol or public square in Richmond",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.011",
+   "title": "Report from the Committee of Roads and Internal Navigation, relative to so much of the report of the Board of Public Wor",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.041",
+   "title": "Rules and regulations of the Agricultural Society of Albemarle.",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.107",
+   "title": "The mountaineer, as published in numbers, from July 29, 1813, to July 18, 1816, in the \"Republican Farmer,\" a newspaper ",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1818.017",
+   "title": "[Amendments to the bill (one by Mr. Scott, and the other by Mr. Hill) providing for the endowment of primary schools, ac",
+   "year": 1818,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1819.034",
+   "title": "[An act to reduce into one, the several acts now in force concerning the inspection of Tobacco].",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1819.006",
+   "title": "[Annual report of the treasurer].",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1819.087",
+   "title": "The carrier’s address to the patrons of the Petersburg Republican. Christmas, 1819. …",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1819.062",
+   "title": "The evidence in the case of Commonwealth against Francis S. O'Reilly for stabbing James Madison Pleasants, on the 31st O",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1819.105",
+   "title": "Letter from the Governor of Maryland enclosing an act of the assembly of said state, respecting the boundary line betwee",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1819.059",
+   "title": "Minutes of the Dover Baptist Association, : held in the city of Richmond, Henrico County, Virginia, October 9th, 10th, 1",
+   "year": 1819,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1820.096",
+   "title": "Report and documents respecting the University of Virginia.",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1820.022",
+   "title": "Communication from Jerman Baker, treasurer of the commonwealth, to the house of delegates, February 7th, 1820; on the st",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1820.080",
+   "title": "Das kleine A B C-Buch, oder erste Anfangs-Büchlein mit schönen Bildern und deren Namen, nach dem A B C, um den Kindern",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1820.054",
+   "title": "Minutes of the Baptist Middle District Association, holden at Hephzibah Meeting House, Chesterfield County, the last Sat",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1820.089",
+   "title": "Rules and regulations of the Bremo Seminary ... By order of the Visitors. George Richardson, Principal. Bremo, Fluvanna ",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1820.037",
+   "title": "Acts passed at a general assembly of the commonwealth of Virginia, begun and held at the capitol, in the city of Richmon",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1820.046",
+   "title": "The Gospel, worthy of all acceptation. A sermon, preached in the Presbyterian Church, in the city of Richmond, May 1820.",
+   "year": 1820,
+   "searched_as": []
+  },
+  {
+   "frame": "VA_1800_1820",
+   "sid": "LVA1820.085",
+   "title": "Three orations delivered at the Buffaloe Seminary.",
+   "year": 1820,
+   "searched_as": []
+  }
+ ]
+}

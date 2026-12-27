@@ -1,0 +1,261 @@
+{
+ "control: 40% of B3 copied in order": {
+  "pairs_w1": {
+   "obs": 49,
+   "null_mean": 0.85,
+   "null_sd": 1.17,
+   "z": 41.03,
+   "null_max": 4
+  },
+  "pairs_w3": {
+   "obs": 163,
+   "null_mean": 11.07,
+   "null_sd": 3.65,
+   "z": 41.63,
+   "null_max": 19
+  },
+  "pairs_w3_rev": {
+   "obs": 26,
+   "null_mean": 11.65,
+   "null_sd": 3.5,
+   "z": 4.1,
+   "null_max": 18
+  },
+  "sw": {
+   "obs": 102,
+   "null_mean": 5.42,
+   "null_sd": 0.83,
+   "z": 115.9,
+   "null_max": 7
+  },
+  "sw_rev": {
+   "obs": 6,
+   "null_mean": 5.78,
+   "null_sd": 0.57,
+   "z": 0.4,
+   "null_max": 8
+  }
+ },
+ "B1_part2~B3": {
+  "pairs_w1": {
+   "obs": 5,
+   "null_mean": 3.02,
+   "null_sd": 1.54,
+   "z": 1.28,
+   "null_max": 6
+  },
+  "pairs_w3": {
+   "obs": 38,
+   "null_mean": 17.65,
+   "null_sd": 5.04,
+   "z": 4.04,
+   "null_max": 32
+  },
+  "pairs_w3_rev": {
+   "obs": 27,
+   "null_mean": 16.02,
+   "null_sd": 5.18,
+   "z": 2.12,
+   "null_max": 27
+  },
+  "sw": {
+   "obs": 6,
+   "null_mean": 6.17,
+   "null_sd": 0.67,
+   "z": -0.26,
+   "null_max": 9
+  },
+  "sw_rev": {
+   "obs": 6,
+   "null_mean": 5.9,
+   "null_sd": 0.66,
+   "z": 0.15,
+   "null_max": 8
+  }
+ },
+ "B1_part1~B3": {
+  "pairs_w1": {
+   "obs": 0,
+   "null_mean": 1.4,
+   "null_sd": 1.18,
+   "z": -1.19,
+   "null_max": 5
+  },
+  "pairs_w3": {
+   "obs": 16,
+   "null_mean": 10.5,
+   "null_sd": 2.88,
+   "z": 1.91,
+   "null_max": 18
+  },
+  "pairs_w3_rev": {
+   "obs": 15,
+   "null_mean": 10.65,
+   "null_sd": 3.22,
+   "z": 1.35,
+   "null_max": 17
+  },
+  "sw": {
+   "obs": 5,
+   "null_mean": 5.8,
+   "null_sd": 0.75,
+   "z": -1.07,
+   "null_max": 8
+  },
+  "sw_rev": {
+   "obs": 7,
+   "null_mean": 5.65,
+   "null_sd": 0.61,
+   "z": 2.2,
+   "null_max": 7
+  }
+ },
+ "B2~B3": {
+  "pairs_w1": {
+   "obs": 10,
+   "null_mean": 7.9,
+   "null_sd": 2.59,
+   "z": 0.81,
+   "null_max": 18
+  },
+  "pairs_w3": {
+   "obs": 53,
+   "null_mean": 53.23,
+   "null_sd": 9.45,
+   "z": -0.02,
+   "null_max": 81
+  },
+  "pairs_w3_rev": {
+   "obs": 68,
+   "null_mean": 55.77,
+   "null_sd": 8.71,
+   "z": 1.4,
+   "null_max": 77
+  },
+  "sw": {
+   "obs": 6,
+   "null_mean": 6.47,
+   "null_sd": 0.89,
+   "z": -0.53,
+   "null_max": 9
+  },
+  "sw_rev": {
+   "obs": 6,
+   "null_mean": 6.58,
+   "null_sd": 0.86,
+   "z": -0.67,
+   "null_max": 9
+  }
+ },
+ "B2~B1_part2": {
+  "pairs_w1": {
+   "obs": 1,
+   "null_mean": 2.2,
+   "null_sd": 1.54,
+   "z": -0.78,
+   "null_max": 6
+  },
+  "pairs_w3": {
+   "obs": 23,
+   "null_mean": 16.25,
+   "null_sd": 4.49,
+   "z": 1.5,
+   "null_max": 26
+  },
+  "pairs_w3_rev": {
+   "obs": 19,
+   "null_mean": 16.6,
+   "null_sd": 4.94,
+   "z": 0.49,
+   "null_max": 28
+  },
+  "sw": {
+   "obs": 6,
+   "null_mean": 5.95,
+   "null_sd": 0.31,
+   "z": 0.16,
+   "null_max": 7
+  },
+  "sw_rev": {
+   "obs": 6,
+   "null_mean": 6.03,
+   "null_sd": 0.42,
+   "z": -0.06,
+   "null_max": 8
+  }
+ },
+ "B2~B1_part1": {
+  "pairs_w1": {
+   "obs": 1,
+   "null_mean": 1.48,
+   "null_sd": 1.18,
+   "z": -0.4,
+   "null_max": 5
+  },
+  "pairs_w3": {
+   "obs": 14,
+   "null_mean": 11.62,
+   "null_sd": 4.45,
+   "z": 0.53,
+   "null_max": 25
+  },
+  "pairs_w3_rev": {
+   "obs": 23,
+   "null_mean": 11.93,
+   "null_sd": 4.14,
+   "z": 2.68,
+   "null_max": 26
+  },
+  "sw": {
+   "obs": 7,
+   "null_mean": 5.9,
+   "null_sd": 0.8,
+   "z": 1.37,
+   "null_max": 9
+  },
+  "sw_rev": {
+   "obs": 6,
+   "null_mean": 5.75,
+   "null_sd": 0.49,
+   "z": 0.51,
+   "null_max": 6
+  }
+ },
+ "edge_safe_pairs_w3": {
+  "B1_part2~B3": {
+   "obs": 19,
+   "rev": 11,
+   "null_mean": 10.075,
+   "null_sd": 3.4160466917183667,
+   "z": 2.612669206670146
+  },
+  "B1_part1~B3": {
+   "obs": 5,
+   "rev": 8,
+   "null_mean": 5.475,
+   "null_sd": 2.0370014727535177,
+   "z": -0.2331858893346396
+  },
+  "B2~B3": {
+   "obs": 32,
+   "rev": 40,
+   "null_mean": 27.8,
+   "null_sd": 7.798076685952761,
+   "z": 0.5385943443677289
+  },
+  "B2~B1_part2": {
+   "obs": 13,
+   "rev": 11,
+   "null_mean": 7.85,
+   "null_sd": 3.0458988821036064,
+   "z": 1.6907980859966127
+  },
+  "B2~B1_part1": {
+   "obs": 7,
+   "rev": 11,
+   "null_mean": 4.65,
+   "null_sd": 2.7345017827750633,
+   "z": 0.8593887247771846
+  }
+ }
+}

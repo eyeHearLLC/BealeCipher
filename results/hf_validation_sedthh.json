@@ -1,0 +1,912 @@
+{
+ "summary": {
+  "n_compared": 50,
+  "n_mirror_ok": 1610,
+  "word_count_identical": 0.1,
+  "word_count_within_1pct": 0.82,
+  "word_count_rel_diff_median": 0.0012828526992676999,
+  "word_count_rel_diff_p95": 0.06176186362560938,
+  "max_abs_dz_identical(<0.01)": 0.38,
+  "max_abs_dz_lt_0.5": 0.82,
+  "max_abs_dz_median": 0.0493,
+  "max_abs_dz_p95": 0.6988049999999999,
+  "worst": [
+   {
+    "id": 811,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 21340,
+    "n_words_hf": 2799,
+    "dz": {
+     "quad:B3": -0.6455,
+     "quad:B1_in_key": -0.2996,
+     "alpha:B3": -1.0058,
+     "alpha:B1_part1": -0.8833
+    }
+   },
+   {
+    "id": 805,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 81707,
+    "n_words_hf": 77347,
+    "dz": {
+     "quad:B3": -0.0193,
+     "quad:B1": 0.0976,
+     "quad:B1_in_key": 0.2425,
+     "quad:B1_part2": -0.7792,
+     "alpha:B3": -0.0041,
+     "alpha:B1_part2": -0.545,
+     "alpha:B1_part1": 0.4333
+    }
+   },
+   {
+    "id": 3292,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 182388,
+    "n_words_hf": 181589,
+    "dz": {
+     "quad:B3": -0.0118,
+     "quad:B1": -0.0208,
+     "quad:B1_in_key": -0.007,
+     "quad:B1_part2": -0.0048,
+     "alpha:B3": -0.7137,
+     "alpha:B1_part2": 0.2431,
+     "alpha:B1_part1": -0.5216
+    }
+   },
+   {
+    "id": 891,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 194020,
+    "n_words_hf": 193339,
+    "dz": {
+     "quad:B3": 0.0077,
+     "quad:B1": 0.0086,
+     "quad:B1_in_key": 0.342,
+     "quad:B1_part2": 0.1944,
+     "alpha:B3": -0.004,
+     "alpha:B1_part2": -0.0006,
+     "alpha:B1_part1": -0.6806
+    }
+   },
+   {
+    "id": 1753,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 5216,
+    "n_words_hf": 4858,
+    "dz": {
+     "quad:B3": 0.1468,
+     "quad:B1": -0.5765,
+     "quad:B1_in_key": -0.4229,
+     "quad:B1_part2": -0.3849,
+     "alpha:B3": -0.0335,
+     "alpha:B1_part2": -0.0644,
+     "alpha:B1_part1": -0.0083
+    }
+   },
+   {
+    "id": 2331,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 141656,
+    "n_words_hf": 138545,
+    "dz": {
+     "quad:B3": 0.5056,
+     "quad:B1": 0.4911,
+     "quad:B1_in_key": 0.5341,
+     "quad:B1_part2": 0.5697,
+     "alpha:B3": 0.0011,
+     "alpha:B1_part2": -0.0086,
+     "alpha:B1_part1": 0.1836
+    }
+   },
+   {
+    "id": 2892,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 66135,
+    "n_words_hf": 66378,
+    "dz": {
+     "quad:B3": -0.0874,
+     "quad:B1": -0.1577,
+     "quad:B1_in_key": 0.0543,
+     "quad:B1_part2": -0.1626,
+     "alpha:B3": -0.4411,
+     "alpha:B1_part2": -0.3411,
+     "alpha:B1_part1": -0.5668
+    }
+   },
+   {
+    "id": 340,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 17181,
+    "n_words_hf": 16869,
+    "dz": {
+     "quad:B3": 0.1895,
+     "quad:B1": 0.1717,
+     "quad:B1_in_key": 0.0589,
+     "quad:B1_part2": 0.5526,
+     "alpha:B3": -0.0135,
+     "alpha:B1_part2": 0.0816,
+     "alpha:B1_part1": -0.0231
+    }
+   },
+   {
+    "id": 967,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 324333,
+    "n_words_hf": 324423,
+    "dz": {
+     "quad:B3": -0.0014,
+     "quad:B1": 0.0888,
+     "quad:B1_in_key": 0.0092,
+     "quad:B1_part2": 0.0533,
+     "alpha:B3": -0.0017,
+     "alpha:B1_part2": -0.5115,
+     "alpha:B1_part1": -0.0031
+    }
+   },
+   {
+    "id": 3083,
+    "other_source": "hf:manu/project_gutenberg@164853d21406",
+    "n_words_mirror": 38912,
+    "n_words_hf": 38822,
+    "dz": {
+     "quad:B3": 0.0902,
+     "quad:B1": -0.0703,
+     "quad:B1_in_key": -0.0012,
+     "quad:B1_part2": 0.2471,
+     "alpha:B3": 0.0039,
+     "alpha:B1_part2": -0.0071,
+     "alpha:B1_part1": -0.4618
+    }
+   }
+  ]
+ },
+ "rows": [
+  {
+   "id": 165,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 113406,
+   "n_words_hf": 113335,
+   "dz": {
+    "quad:B3": -0.0022,
+    "quad:B1": -0.0011,
+    "quad:B1_in_key": -0.0018,
+    "quad:B1_part2": -0.0016,
+    "alpha:B3": 0.0018,
+    "alpha:B1_part2": -0.0034,
+    "alpha:B1_part1": -0.0021
+   }
+  },
+  {
+   "id": 267,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 26809,
+   "n_words_hf": 26808,
+   "dz": {
+    "quad:B3": -0.0018,
+    "quad:B1": -0.0031,
+    "quad:B1_in_key": -0.0018,
+    "quad:B1_part2": -0.0021,
+    "alpha:B3": -0.0007,
+    "alpha:B1_part2": 0.0007,
+    "alpha:B1_part1": 0.0002
+   }
+  },
+  {
+   "id": 327,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 25521,
+   "n_words_hf": 25516,
+   "dz": {
+    "quad:B3": 0.0001,
+    "quad:B1": -0.001,
+    "quad:B1_in_key": 0.0004,
+    "quad:B1_part2": -0.0007,
+    "alpha:B3": 0.0003,
+    "alpha:B1_part2": 0.0001,
+    "alpha:B1_part1": 0.0004
+   }
+  },
+  {
+   "id": 340,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 17181,
+   "n_words_hf": 16869,
+   "dz": {
+    "quad:B3": 0.1895,
+    "quad:B1": 0.1717,
+    "quad:B1_in_key": 0.0589,
+    "quad:B1_part2": 0.5526,
+    "alpha:B3": -0.0135,
+    "alpha:B1_part2": 0.0816,
+    "alpha:B1_part1": -0.0231
+   }
+  },
+  {
+   "id": 459,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 21498,
+   "n_words_hf": 21504,
+   "dz": {
+    "quad:B3": 0.0,
+    "quad:B1": -0.0008,
+    "quad:B1_in_key": -0.0006,
+    "quad:B1_part2": 0.0004,
+    "alpha:B3": 0.0003,
+    "alpha:B1_part2": -0.003,
+    "alpha:B1_part1": 0.0001
+   }
+  },
+  {
+   "id": 471,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 126954,
+   "n_words_hf": 126954,
+   "dz": {
+    "quad:B3": 0.0,
+    "quad:B1": 0.0,
+    "quad:B1_in_key": 0.0,
+    "quad:B1_part2": 0.0,
+    "alpha:B3": 0.0,
+    "alpha:B1_part2": 0.0,
+    "alpha:B1_part1": 0.0
+   }
+  },
+  {
+   "id": 501,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 27025,
+   "n_words_hf": 27150,
+   "dz": {
+    "quad:B3": 0.0788,
+    "quad:B1": 0.0927,
+    "quad:B1_in_key": 0.0735,
+    "quad:B1_part2": 0.0223,
+    "alpha:B3": 0.1914,
+    "alpha:B1_part2": -0.0653,
+    "alpha:B1_part1": -0.2112
+   }
+  },
+  {
+   "id": 558,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 41070,
+   "n_words_hf": 41070,
+   "dz": {
+    "quad:B3": 0.0,
+    "quad:B1": 0.0,
+    "quad:B1_in_key": 0.0,
+    "quad:B1_part2": 0.0,
+    "alpha:B3": 0.0,
+    "alpha:B1_part2": 0.0,
+    "alpha:B1_part1": 0.0
+   }
+  },
+  {
+   "id": 671,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 42641,
+   "n_words_hf": 42585,
+   "dz": {
+    "quad:B3": 0.4305,
+    "quad:B1": 0.1456,
+    "quad:B1_in_key": 0.0274,
+    "quad:B1_part2": 0.0724,
+    "alpha:B3": -0.0015,
+    "alpha:B1_part2": -0.0018,
+    "alpha:B1_part1": 0.0232
+   }
+  },
+  {
+   "id": 805,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 81707,
+   "n_words_hf": 77347,
+   "dz": {
+    "quad:B3": -0.0193,
+    "quad:B1": 0.0976,
+    "quad:B1_in_key": 0.2425,
+    "quad:B1_part2": -0.7792,
+    "alpha:B3": -0.0041,
+    "alpha:B1_part2": -0.545,
+    "alpha:B1_part1": 0.4333
+   }
+  },
+  {
+   "id": 810,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 11063,
+   "n_words_hf": 11061,
+   "dz": {
+    "quad:B3": -0.092,
+    "quad:B1": -0.0032,
+    "quad:B1_in_key": 0.1502,
+    "quad:B1_part2": 0.0041,
+    "alpha:B3": 0.0024,
+    "alpha:B1_part2": 0.0107,
+    "alpha:B1_part1": 0.0037
+   }
+  },
+  {
+   "id": 811,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 21340,
+   "n_words_hf": 2799,
+   "dz": {
+    "quad:B3": -0.6455,
+    "quad:B1_in_key": -0.2996,
+    "alpha:B3": -1.0058,
+    "alpha:B1_part1": -0.8833
+   }
+  },
+  {
+   "id": 891,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 194020,
+   "n_words_hf": 193339,
+   "dz": {
+    "quad:B3": 0.0077,
+    "quad:B1": 0.0086,
+    "quad:B1_in_key": 0.342,
+    "quad:B1_part2": 0.1944,
+    "alpha:B3": -0.004,
+    "alpha:B1_part2": -0.0006,
+    "alpha:B1_part1": -0.6806
+   }
+  },
+  {
+   "id": 967,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 324333,
+   "n_words_hf": 324423,
+   "dz": {
+    "quad:B3": -0.0014,
+    "quad:B1": 0.0888,
+    "quad:B1_in_key": 0.0092,
+    "quad:B1_part2": 0.0533,
+    "alpha:B3": -0.0017,
+    "alpha:B1_part2": -0.5115,
+    "alpha:B1_part1": -0.0031
+   }
+  },
+  {
+   "id": 1066,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 57158,
+   "n_words_hf": 57169,
+   "dz": {
+    "quad:B3": 0.0007,
+    "quad:B1": 0.0922,
+    "quad:B1_in_key": 0.0029,
+    "quad:B1_part2": 0.0032,
+    "alpha:B3": 0.0013,
+    "alpha:B1_part2": -0.0057,
+    "alpha:B1_part1": 0.011
+   }
+  },
+  {
+   "id": 1203,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 27946,
+   "n_words_hf": 27911,
+   "dz": {
+    "quad:B3": 0.0166,
+    "quad:B1": 0.0156,
+    "quad:B1_in_key": 0.0146,
+    "quad:B1_part2": 0.0103,
+    "alpha:B3": 0.0011,
+    "alpha:B1_part2": -0.0002,
+    "alpha:B1_part1": -0.0011
+   }
+  },
+  {
+   "id": 1223,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 82300,
+   "n_words_hf": 79965,
+   "dz": {
+    "quad:B3": -0.0258,
+    "quad:B1": -0.0929,
+    "quad:B1_in_key": -0.1384,
+    "quad:B1_part2": -0.0112,
+    "alpha:B3": -0.003,
+    "alpha:B1_part2": 0.0009,
+    "alpha:B1_part1": 0.0031
+   }
+  },
+  {
+   "id": 1253,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 12126,
+   "n_words_hf": 12116,
+   "dz": {
+    "quad:B3": 0.0034,
+    "quad:B1": -0.0014,
+    "quad:B1_in_key": -0.0016,
+    "quad:B1_part2": -0.0015,
+    "alpha:B3": 0.001,
+    "alpha:B1_part2": -0.0021,
+    "alpha:B1_part1": 0.0002
+   }
+  },
+  {
+   "id": 1292,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 28713,
+   "n_words_hf": 28713,
+   "dz": {
+    "quad:B3": -0.0007,
+    "quad:B1": -0.0012,
+    "quad:B1_in_key": -0.0006,
+    "quad:B1_part2": -0.0009,
+    "alpha:B3": 0.0012,
+    "alpha:B1_part2": 0.0007,
+    "alpha:B1_part1": -0.0005
+   }
+  },
+  {
+   "id": 1371,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 161730,
+   "n_words_hf": 161331,
+   "dz": {
+    "quad:B3": -0.0377,
+    "quad:B1": 0.0229,
+    "quad:B1_in_key": 0.3517,
+    "quad:B1_part2": 0.0579,
+    "alpha:B3": 0.1308,
+    "alpha:B1_part2": -0.2024,
+    "alpha:B1_part1": -0.1563
+   }
+  },
+  {
+   "id": 1378,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 96307,
+   "n_words_hf": 96027,
+   "dz": {
+    "quad:B3": 0.022,
+    "quad:B1": 0.1517,
+    "quad:B1_in_key": 0.1235,
+    "quad:B1_part2": -0.1504,
+    "alpha:B3": 0.0028,
+    "alpha:B1_part2": -0.0076,
+    "alpha:B1_part1": -0.0007
+   }
+  },
+  {
+   "id": 1400,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 185491,
+   "n_words_hf": 185479,
+   "dz": {
+    "quad:B3": 0.0001,
+    "quad:B1": -0.0018,
+    "quad:B1_in_key": -0.0008,
+    "quad:B1_part2": -0.0012,
+    "alpha:B3": 0.0005,
+    "alpha:B1_part2": 0.0005,
+    "alpha:B1_part1": -0.0011
+   }
+  },
+  {
+   "id": 1403,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 58575,
+   "n_words_hf": 56323,
+   "dz": {
+    "quad:B3": -0.1049,
+    "quad:B1": 0.0027,
+    "quad:B1_in_key": 0.0049,
+    "quad:B1_part2": 0.0011,
+    "alpha:B3": 0.0029,
+    "alpha:B1_part2": -0.013,
+    "alpha:B1_part1": 0.0007
+   }
+  },
+  {
+   "id": 1410,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 28061,
+   "n_words_hf": 27711,
+   "dz": {
+    "quad:B3": -0.0074,
+    "quad:B1": -0.0085,
+    "quad:B1_in_key": -0.0059,
+    "quad:B1_part2": -0.0027,
+    "alpha:B3": -0.0004,
+    "alpha:B1_part2": -0.0032,
+    "alpha:B1_part1": 0.0009
+   }
+  },
+  {
+   "id": 1556,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 49419,
+   "n_words_hf": 39720,
+   "dz": {
+    "quad:B3": -0.0464,
+    "quad:B1": -0.0769,
+    "quad:B1_in_key": -0.0465,
+    "quad:B1_part2": -0.0689,
+    "alpha:B3": -0.0088,
+    "alpha:B1_part2": -0.0062,
+    "alpha:B1_part1": -0.0081
+   }
+  },
+  {
+   "id": 1709,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 186554,
+   "n_words_hf": 186433,
+   "dz": {
+    "quad:B3": -0.002,
+    "quad:B1": -0.0007,
+    "quad:B1_in_key": 0.0051,
+    "quad:B1_part2": -0.0013,
+    "alpha:B3": -0.0017,
+    "alpha:B1_part2": 0.0012,
+    "alpha:B1_part1": -0.1097
+   }
+  },
+  {
+   "id": 1753,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 5216,
+   "n_words_hf": 4858,
+   "dz": {
+    "quad:B3": 0.1468,
+    "quad:B1": -0.5765,
+    "quad:B1_in_key": -0.4229,
+    "quad:B1_part2": -0.3849,
+    "alpha:B3": -0.0335,
+    "alpha:B1_part2": -0.0644,
+    "alpha:B1_part1": -0.0083
+   }
+  },
+  {
+   "id": 1821,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 4813,
+   "n_words_hf": 4795,
+   "dz": {
+    "quad:B3": -0.004,
+    "quad:B1": 0.0056,
+    "quad:B1_in_key": -0.0039,
+    "quad:B1_part2": 0.0015,
+    "alpha:B3": -0.0007,
+    "alpha:B1_part2": -0.0032,
+    "alpha:B1_part1": -0.0007
+   }
+  },
+  {
+   "id": 1965,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 113647,
+   "n_words_hf": 113605,
+   "dz": {
+    "quad:B3": -0.0115,
+    "quad:B1": -0.012,
+    "quad:B1_in_key": -0.0113,
+    "quad:B1_part2": -0.0082,
+    "alpha:B3": 0.0013,
+    "alpha:B1_part2": 0.0004,
+    "alpha:B1_part1": 0.0004
+   }
+  },
+  {
+   "id": 1966,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 85354,
+   "n_words_hf": 85132,
+   "dz": {
+    "quad:B3": -0.0019,
+    "quad:B1": 0.1346,
+    "quad:B1_in_key": -0.0025,
+    "quad:B1_part2": -0.0021,
+    "alpha:B3": 0.0019,
+    "alpha:B1_part2": -0.0025,
+    "alpha:B1_part1": -0.0009
+   }
+  },
+  {
+   "id": 2002,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 5549,
+   "n_words_hf": 5547,
+   "dz": {
+    "quad:B3": 0.0023,
+    "quad:B1": -0.0006,
+    "quad:B1_in_key": 0.0002,
+    "quad:B1_part2": -0.0014,
+    "alpha:B3": 0.0028,
+    "alpha:B1_part2": 0.0032,
+    "alpha:B1_part1": 0.0003
+   }
+  },
+  {
+   "id": 2014,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 78416,
+   "n_words_hf": 78415,
+   "dz": {
+    "quad:B3": 0.0004,
+    "quad:B1": 0.0002,
+    "quad:B1_in_key": 0.0008,
+    "quad:B1_part2": 0.0005,
+    "alpha:B3": 0.001,
+    "alpha:B1_part2": -0.0025,
+    "alpha:B1_part1": -0.0011
+   }
+  },
+  {
+   "id": 2028,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 90249,
+   "n_words_hf": 90062,
+   "dz": {
+    "quad:B3": 0.0217,
+    "quad:B1": 0.0134,
+    "quad:B1_in_key": 0.0133,
+    "quad:B1_part2": 0.0104,
+    "alpha:B3": 0.0011,
+    "alpha:B1_part2": 0.0001,
+    "alpha:B1_part1": 0.0011
+   }
+  },
+  {
+   "id": 2331,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 141656,
+   "n_words_hf": 138545,
+   "dz": {
+    "quad:B3": 0.5056,
+    "quad:B1": 0.4911,
+    "quad:B1_in_key": 0.5341,
+    "quad:B1_part2": 0.5697,
+    "alpha:B3": 0.0011,
+    "alpha:B1_part2": -0.0086,
+    "alpha:B1_part1": 0.1836
+   }
+  },
+  {
+   "id": 2365,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 10877,
+   "n_words_hf": 10861,
+   "dz": {
+    "quad:B3": -0.0019,
+    "quad:B1": 0.0053,
+    "quad:B1_in_key": 0.0031,
+    "quad:B1_part2": 0.0055,
+    "alpha:B3": 0.0003,
+    "alpha:B1_part2": 0.002,
+    "alpha:B1_part1": -0.0007
+   }
+  },
+  {
+   "id": 2417,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 88639,
+   "n_words_hf": 88639,
+   "dz": {
+    "quad:B3": 0.0,
+    "quad:B1": 0.0,
+    "quad:B1_in_key": 0.0,
+    "quad:B1_part2": 0.0,
+    "alpha:B3": 0.0,
+    "alpha:B1_part2": 0.0,
+    "alpha:B1_part1": 0.0
+   }
+  },
+  {
+   "id": 2544,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 61608,
+   "n_words_hf": 61526,
+   "dz": {
+    "quad:B3": -0.011,
+    "quad:B1": -0.0075,
+    "quad:B1_in_key": -0.0082,
+    "quad:B1_part2": -0.0051,
+    "alpha:B3": -0.0002,
+    "alpha:B1_part2": -0.001,
+    "alpha:B1_part1": -0.0005
+   }
+  },
+  {
+   "id": 2596,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 96472,
+   "n_words_hf": 96353,
+   "dz": {
+    "quad:B3": -0.0076,
+    "quad:B1": -0.0096,
+    "quad:B1_in_key": -0.011,
+    "quad:B1_part2": -0.0055,
+    "alpha:B3": 0.0017,
+    "alpha:B1_part2": -0.0015,
+    "alpha:B1_part1": -0.0011
+   }
+  },
+  {
+   "id": 2784,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 53539,
+   "n_words_hf": 53547,
+   "dz": {
+    "quad:B3": 0.0001,
+    "quad:B1": 0.0002,
+    "quad:B1_in_key": -0.0006,
+    "quad:B1_part2": 0.0007,
+    "alpha:B3": -0.0001,
+    "alpha:B1_part2": 0.0004,
+    "alpha:B1_part1": -0.0014
+   }
+  },
+  {
+   "id": 2793,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 15919,
+   "n_words_hf": 15917,
+   "dz": {
+    "quad:B3": 0.0003,
+    "quad:B1": -0.0004,
+    "quad:B1_in_key": 0.0002,
+    "quad:B1_part2": -0.0004,
+    "alpha:B3": -0.0009,
+    "alpha:B1_part2": -0.0001,
+    "alpha:B1_part1": -0.0007
+   }
+  },
+  {
+   "id": 2814,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 67613,
+   "n_words_hf": 67613,
+   "dz": {
+    "quad:B3": 0.0,
+    "quad:B1": 0.0,
+    "quad:B1_in_key": 0.0,
+    "quad:B1_part2": 0.0,
+    "alpha:B3": 0.0,
+    "alpha:B1_part2": 0.0,
+    "alpha:B1_part1": 0.0
+   }
+  },
+  {
+   "id": 2869,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 19925,
+   "n_words_hf": 19924,
+   "dz": {
+    "quad:B3": 0.0,
+    "quad:B1": 0.0001,
+    "quad:B1_in_key": 0.0002,
+    "quad:B1_part2": 0.0,
+    "alpha:B3": -0.0001,
+    "alpha:B1_part2": -0.0001,
+    "alpha:B1_part1": -0.0001
+   }
+  },
+  {
+   "id": 2892,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 66135,
+   "n_words_hf": 66378,
+   "dz": {
+    "quad:B3": -0.0874,
+    "quad:B1": -0.1577,
+    "quad:B1_in_key": 0.0543,
+    "quad:B1_part2": -0.1626,
+    "alpha:B3": -0.4411,
+    "alpha:B1_part2": -0.3411,
+    "alpha:B1_part1": -0.5668
+   }
+  },
+  {
+   "id": 2948,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 49897,
+   "n_words_hf": 49851,
+   "dz": {
+    "quad:B3": -0.0041,
+    "quad:B1": 0.0005,
+    "quad:B1_in_key": 0.0034,
+    "quad:B1_part2": 0.0017,
+    "alpha:B3": -0.0007,
+    "alpha:B1_part2": -0.1542,
+    "alpha:B1_part1": -0.004
+   }
+  },
+  {
+   "id": 3083,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 38912,
+   "n_words_hf": 38822,
+   "dz": {
+    "quad:B3": 0.0902,
+    "quad:B1": -0.0703,
+    "quad:B1_in_key": -0.0012,
+    "quad:B1_part2": 0.2471,
+    "alpha:B3": 0.0039,
+    "alpha:B1_part2": -0.0071,
+    "alpha:B1_part1": -0.4618
+   }
+  },
+  {
+   "id": 3130,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 75601,
+   "n_words_hf": 75453,
+   "dz": {
+    "quad:B3": 0.1261,
+    "quad:B1": -0.2173,
+    "quad:B1_in_key": -0.0009,
+    "quad:B1_part2": -0.018,
+    "alpha:B3": 0.0025,
+    "alpha:B1_part2": -0.0033,
+    "alpha:B1_part1": 0.0012
+   }
+  },
+  {
+   "id": 3245,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 56398,
+   "n_words_hf": 56140,
+   "dz": {
+    "quad:B3": -0.0441,
+    "quad:B1": -0.1802,
+    "quad:B1_in_key": 0.0018,
+    "quad:B1_part2": 0.0787,
+    "alpha:B3": -0.0031,
+    "alpha:B1_part2": 0.0058,
+    "alpha:B1_part1": -0.0472
+   }
+  },
+  {
+   "id": 3292,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 182388,
+   "n_words_hf": 181589,
+   "dz": {
+    "quad:B3": -0.0118,
+    "quad:B1": -0.0208,
+    "quad:B1_in_key": -0.007,
+    "quad:B1_part2": -0.0048,
+    "alpha:B3": -0.7137,
+    "alpha:B1_part2": 0.2431,
+    "alpha:B1_part1": -0.5216
+   }
+  },
+  {
+   "id": 3429,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 99866,
+   "n_words_hf": 99960,
+   "dz": {
+    "quad:B3": -0.0104,
+    "quad:B1": -0.0079,
+    "quad:B1_in_key": -0.0077,
+    "quad:B1_part2": -0.0045,
+    "alpha:B3": -0.001,
+    "alpha:B1_part2": -0.0003,
+    "alpha:B1_part1": 0.0011
+   }
+  },
+  {
+   "id": 3486,
+   "other_source": "hf:manu/project_gutenberg@164853d21406",
+   "n_words_mirror": 8267,
+   "n_words_hf": 8254,
+   "dz": {
+    "quad:B3": 0.0018,
+    "quad:B1": -0.0022,
+    "quad:B1_in_key": -0.0026,
+    "quad:B1_part2": -0.0025,
+    "alpha:B3": -0.0118,
+    "alpha:B1_part2": 0.0038,
+    "alpha:B1_part1": 0.3216
+   }
+  }
+ ]
+}

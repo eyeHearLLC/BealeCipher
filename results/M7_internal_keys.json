@@ -1,0 +1,1409 @@
+{
+ "control": {
+  "B2_vs_DoI": {
+   "z_max": 14.061388874624242,
+   "start_in_text": 1
+  }
+ },
+ "tests": [
+  {
+   "text": "pamphlet_full",
+   "rule": "initial",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 9088,
+   "n_starts": 8114,
+   "z_max": 3.448,
+   "start_in_text": 7257
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 9088,
+   "n_starts": 6183,
+   "z_max": 2.538,
+   "start_in_text": 5796
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 9088,
+   "n_starts": 6183,
+   "z_max": 2.536,
+   "start_in_text": 896
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 9096,
+   "n_starts": 8122,
+   "z_max": 3.235,
+   "start_in_text": 7261
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 9096,
+   "n_starts": 6191,
+   "z_max": 2.475,
+   "start_in_text": 277
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial_hsplit",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 9096,
+   "n_starts": 6191,
+   "z_max": 2.395,
+   "start_in_text": 896
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial_reversed",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 9088,
+   "n_starts": 8114,
+   "z_max": 3.6,
+   "start_in_text": 1407
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial_reversed",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 9088,
+   "n_starts": 6183,
+   "z_max": 2.858,
+   "start_in_text": 1038
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial_reversed",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 9088,
+   "n_starts": 6183,
+   "z_max": 3.434,
+   "start_in_text": 1406
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "letters",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 42117,
+   "n_starts": 41143,
+   "z_max": 3.685,
+   "start_in_text": 39983
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "letters",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 42117,
+   "n_starts": 39212,
+   "z_max": 4.013,
+   "start_in_text": 38096
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "letters",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 42117,
+   "n_starts": 39212,
+   "z_max": 3.903,
+   "start_in_text": 7804
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "last_letter",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 9088,
+   "n_starts": 8114,
+   "z_max": 3.004,
+   "start_in_text": 2620
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "last_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 9088,
+   "n_starts": 6183,
+   "z_max": 2.706,
+   "start_in_text": 4784
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "last_letter",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 9088,
+   "n_starts": 6183,
+   "z_max": 2.74,
+   "start_in_text": 4346
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "second_letter",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 9088,
+   "n_starts": 8114,
+   "z_max": 3.896,
+   "start_in_text": 5990
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "second_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 9088,
+   "n_starts": 6183,
+   "z_max": 4.148,
+   "start_in_text": 6056
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "second_letter",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 9088,
+   "n_starts": 6183,
+   "z_max": 4.266,
+   "start_in_text": 6007
+  },
+  {
+   "text": "narrator",
+   "rule": "initial",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 3965,
+   "n_starts": 2991,
+   "z_max": 2.776,
+   "start_in_text": 808
+  },
+  {
+   "text": "narrator",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 3965,
+   "n_starts": 1060,
+   "z_max": 2.366,
+   "start_in_text": 833
+  },
+  {
+   "text": "narrator",
+   "rule": "initial",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 3965,
+   "n_starts": 1060,
+   "z_max": 2.356,
+   "start_in_text": 108
+  },
+  {
+   "text": "narrator",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 3968,
+   "n_starts": 2994,
+   "z_max": 2.777,
+   "start_in_text": 808
+  },
+  {
+   "text": "narrator",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 3968,
+   "n_starts": 1063,
+   "z_max": 2.744,
+   "start_in_text": 833
+  },
+  {
+   "text": "narrator",
+   "rule": "initial_hsplit",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 3968,
+   "n_starts": 1063,
+   "z_max": 2.476,
+   "start_in_text": 833
+  },
+  {
+   "text": "narrator",
+   "rule": "initial_reversed",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 3965,
+   "n_starts": 2991,
+   "z_max": 2.204,
+   "start_in_text": 2965
+  },
+  {
+   "text": "narrator",
+   "rule": "initial_reversed",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 3965,
+   "n_starts": 1060,
+   "z_max": 2.485,
+   "start_in_text": 877
+  },
+  {
+   "text": "narrator",
+   "rule": "initial_reversed",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 3965,
+   "n_starts": 1060,
+   "z_max": 1.934,
+   "start_in_text": 242
+  },
+  {
+   "text": "narrator",
+   "rule": "letters",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 18407,
+   "n_starts": 17433,
+   "z_max": 3.462,
+   "start_in_text": 6446
+  },
+  {
+   "text": "narrator",
+   "rule": "letters",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 18407,
+   "n_starts": 15502,
+   "z_max": 3.807,
+   "start_in_text": 13808
+  },
+  {
+   "text": "narrator",
+   "rule": "letters",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 18407,
+   "n_starts": 15502,
+   "z_max": 3.886,
+   "start_in_text": 7490
+  },
+  {
+   "text": "narrator",
+   "rule": "last_letter",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 3965,
+   "n_starts": 2991,
+   "z_max": 2.503,
+   "start_in_text": 2957
+  },
+  {
+   "text": "narrator",
+   "rule": "last_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 3965,
+   "n_starts": 1060,
+   "z_max": 1.821,
+   "start_in_text": 324
+  },
+  {
+   "text": "narrator",
+   "rule": "last_letter",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 3965,
+   "n_starts": 1060,
+   "z_max": 2.007,
+   "start_in_text": 944
+  },
+  {
+   "text": "narrator",
+   "rule": "second_letter",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 3965,
+   "n_starts": 2991,
+   "z_max": 3.535,
+   "start_in_text": 130
+  },
+  {
+   "text": "narrator",
+   "rule": "second_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 3965,
+   "n_starts": 1060,
+   "z_max": 3.251,
+   "start_in_text": 193
+  },
+  {
+   "text": "narrator",
+   "rule": "second_letter",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 3965,
+   "n_starts": 1060,
+   "z_max": 3.249,
+   "start_in_text": 209
+  },
+  {
+   "text": "morriss",
+   "rule": "initial",
+   "cipher": "B3",
+   "n_numbers_used": 605,
+   "key_len": 859,
+   "n_starts": 4,
+   "z_max": -0.467,
+   "start_in_text": 2
+  },
+  {
+   "text": "morriss",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "n_numbers_used": 285,
+   "key_len": 859,
+   "n_starts": 20,
+   "z_max": 0.626,
+   "start_in_text": 18
+  },
+  {
+   "text": "morriss",
+   "rule": "initial",
+   "cipher": "B1",
+   "n_numbers_used": 478,
+   "key_len": 859,
+   "n_starts": 20,
+   "z_max": 0.044,
+   "start_in_text": 15
+  },
+  {
+   "text": "morriss",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "n_numbers_used": 605,
+   "key_len": 860,
+   "n_starts": 5,
+   "z_max": -0.687,
+   "start_in_text": 2
+  },
+  {
+   "text": "morriss",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "n_numbers_used": 285,
+   "key_len": 860,
+   "n_starts": 21,
+   "z_max": 0.178,
+   "start_in_text": 18
+  },
+  {
+   "text": "morriss",
+   "rule": "initial_hsplit",
+   "cipher": "B1",
+   "n_numbers_used": 478,
+   "key_len": 860,
+   "n_starts": 21,
+   "z_max": -0.025,
+   "start_in_text": 15
+  },
+  {
+   "text": "morriss",
+   "rule": "initial_reversed",
+   "cipher": "B3",
+   "n_numbers_used": 605,
+   "key_len": 859,
+   "n_starts": 4,
+   "z_max": 0.251,
+   "start_in_text": 3
+  },
+  {
+   "text": "morriss",
+   "rule": "initial_reversed",
+   "cipher": "B1_part2",
+   "n_numbers_used": 285,
+   "key_len": 859,
+   "n_starts": 20,
+   "z_max": 0.731,
+   "start_in_text": 11
+  },
+  {
+   "text": "morriss",
+   "rule": "initial_reversed",
+   "cipher": "B1",
+   "n_numbers_used": 478,
+   "key_len": 859,
+   "n_starts": 20,
+   "z_max": 0.453,
+   "start_in_text": 11
+  },
+  {
+   "text": "morriss",
+   "rule": "letters",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 3923,
+   "n_starts": 2949,
+   "z_max": 2.81,
+   "start_in_text": 597
+  },
+  {
+   "text": "morriss",
+   "rule": "letters",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 3923,
+   "n_starts": 1018,
+   "z_max": 3.803,
+   "start_in_text": 554
+  },
+  {
+   "text": "morriss",
+   "rule": "letters",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 3923,
+   "n_starts": 1018,
+   "z_max": 3.449,
+   "start_in_text": 554
+  },
+  {
+   "text": "morriss",
+   "rule": "last_letter",
+   "cipher": "B3",
+   "n_numbers_used": 605,
+   "key_len": 859,
+   "n_starts": 4,
+   "z_max": -1.369,
+   "start_in_text": 1
+  },
+  {
+   "text": "morriss",
+   "rule": "last_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 285,
+   "key_len": 859,
+   "n_starts": 20,
+   "z_max": -0.695,
+   "start_in_text": 4
+  },
+  {
+   "text": "morriss",
+   "rule": "last_letter",
+   "cipher": "B1",
+   "n_numbers_used": 478,
+   "key_len": 859,
+   "n_starts": 20,
+   "z_max": -0.648,
+   "start_in_text": 1
+  },
+  {
+   "text": "morriss",
+   "rule": "second_letter",
+   "cipher": "B3",
+   "n_numbers_used": 605,
+   "key_len": 859,
+   "n_starts": 4,
+   "z_max": 1.107,
+   "start_in_text": 3
+  },
+  {
+   "text": "morriss",
+   "rule": "second_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 285,
+   "key_len": 859,
+   "n_starts": 20,
+   "z_max": 3.203,
+   "start_in_text": 6
+  },
+  {
+   "text": "morriss",
+   "rule": "second_letter",
+   "cipher": "B1",
+   "n_numbers_used": 478,
+   "key_len": 859,
+   "n_starts": 20,
+   "z_max": 2.459,
+   "start_in_text": 6
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2144,
+   "n_starts": 1170,
+   "z_max": 2.609,
+   "start_in_text": 884
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2144,
+   "n_starts": 328,
+   "z_max": 1.81,
+   "start_in_text": 186
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial",
+   "cipher": "B1",
+   "n_numbers_used": 518,
+   "key_len": 2144,
+   "n_starts": 127,
+   "z_max": 1.187,
+   "start_in_text": 31
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2145,
+   "n_starts": 1171,
+   "z_max": 2.611,
+   "start_in_text": 884
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2145,
+   "n_starts": 329,
+   "z_max": 1.817,
+   "start_in_text": 267
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial_hsplit",
+   "cipher": "B1",
+   "n_numbers_used": 518,
+   "key_len": 2145,
+   "n_starts": 128,
+   "z_max": 1.143,
+   "start_in_text": 31
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial_reversed",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2144,
+   "n_starts": 1170,
+   "z_max": 2.258,
+   "start_in_text": 1145
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial_reversed",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2144,
+   "n_starts": 328,
+   "z_max": 1.559,
+   "start_in_text": 236
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial_reversed",
+   "cipher": "B1",
+   "n_numbers_used": 518,
+   "key_len": 2144,
+   "n_starts": 127,
+   "z_max": 0.95,
+   "start_in_text": 69
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "letters",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 9658,
+   "n_starts": 8684,
+   "z_max": 3.633,
+   "start_in_text": 5899
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "letters",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 9658,
+   "n_starts": 6753,
+   "z_max": 3.33,
+   "start_in_text": 6021
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "letters",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 9658,
+   "n_starts": 6753,
+   "z_max": 3.505,
+   "start_in_text": 4342
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "last_letter",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2144,
+   "n_starts": 1170,
+   "z_max": 2.248,
+   "start_in_text": 132
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "last_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2144,
+   "n_starts": 328,
+   "z_max": 2.694,
+   "start_in_text": 61
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "last_letter",
+   "cipher": "B1",
+   "n_numbers_used": 518,
+   "key_len": 2144,
+   "n_starts": 127,
+   "z_max": 2.194,
+   "start_in_text": 56
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "second_letter",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2144,
+   "n_starts": 1170,
+   "z_max": 2.95,
+   "start_in_text": 1005
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "second_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2144,
+   "n_starts": 328,
+   "z_max": 2.582,
+   "start_in_text": 266
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "second_letter",
+   "cipher": "B1",
+   "n_numbers_used": 518,
+   "key_len": 2144,
+   "n_starts": 127,
+   "z_max": 2.708,
+   "start_in_text": 49
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial",
+   "cipher": "B3",
+   "n_numbers_used": 586,
+   "key_len": 459,
+   "n_starts": 21,
+   "z_max": 0.32,
+   "start_in_text": 4
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "n_numbers_used": 249,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": 0.574,
+   "start_in_text": 5
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial",
+   "cipher": "B1",
+   "n_numbers_used": 418,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": -0.074,
+   "start_in_text": 10
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "n_numbers_used": 586,
+   "key_len": 459,
+   "n_starts": 21,
+   "z_max": 0.323,
+   "start_in_text": 4
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "n_numbers_used": 249,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": 0.576,
+   "start_in_text": 5
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial_hsplit",
+   "cipher": "B1",
+   "n_numbers_used": 418,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": -0.071,
+   "start_in_text": 10
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial_reversed",
+   "cipher": "B3",
+   "n_numbers_used": 586,
+   "key_len": 459,
+   "n_starts": 21,
+   "z_max": 0.258,
+   "start_in_text": 3
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial_reversed",
+   "cipher": "B1_part2",
+   "n_numbers_used": 249,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": 0.34,
+   "start_in_text": 4
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial_reversed",
+   "cipher": "B1",
+   "n_numbers_used": 418,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": 0.334,
+   "start_in_text": 2
+  },
+  {
+   "text": "beale_may9",
+   "rule": "letters",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2009,
+   "n_starts": 1035,
+   "z_max": 2.635,
+   "start_in_text": 148
+  },
+  {
+   "text": "beale_may9",
+   "rule": "letters",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2009,
+   "n_starts": 193,
+   "z_max": 2.053,
+   "start_in_text": 109
+  },
+  {
+   "text": "beale_may9",
+   "rule": "letters",
+   "cipher": "B1",
+   "n_numbers_used": 517,
+   "key_len": 2009,
+   "n_starts": 193,
+   "z_max": 1.981,
+   "start_in_text": 157
+  },
+  {
+   "text": "beale_may9",
+   "rule": "last_letter",
+   "cipher": "B3",
+   "n_numbers_used": 586,
+   "key_len": 459,
+   "n_starts": 21,
+   "z_max": 0.751,
+   "start_in_text": 10
+  },
+  {
+   "text": "beale_may9",
+   "rule": "last_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 249,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": 1.546,
+   "start_in_text": 10
+  },
+  {
+   "text": "beale_may9",
+   "rule": "last_letter",
+   "cipher": "B1",
+   "n_numbers_used": 418,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": 0.27,
+   "start_in_text": 10
+  },
+  {
+   "text": "beale_may9",
+   "rule": "second_letter",
+   "cipher": "B3",
+   "n_numbers_used": 586,
+   "key_len": 459,
+   "n_starts": 21,
+   "z_max": 2.357,
+   "start_in_text": 10
+  },
+  {
+   "text": "beale_may9",
+   "rule": "second_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 249,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": 3.02,
+   "start_in_text": 8
+  },
+  {
+   "text": "beale_may9",
+   "rule": "second_letter",
+   "cipher": "B1",
+   "n_numbers_used": 418,
+   "key_len": 459,
+   "n_starts": 13,
+   "z_max": 2.751,
+   "start_in_text": 8
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2700,
+   "n_starts": 1726,
+   "z_max": 2.608,
+   "start_in_text": 884
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2700,
+   "n_starts": 884,
+   "z_max": 2.547,
+   "start_in_text": 527
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial",
+   "cipher": "B1",
+   "n_numbers_used": 519,
+   "key_len": 2700,
+   "n_starts": 541,
+   "z_max": 1.925,
+   "start_in_text": 527
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2701,
+   "n_starts": 1727,
+   "z_max": 2.61,
+   "start_in_text": 884
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2701,
+   "n_starts": 885,
+   "z_max": 2.566,
+   "start_in_text": 527
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial_hsplit",
+   "cipher": "B1",
+   "n_numbers_used": 519,
+   "key_len": 2701,
+   "n_starts": 542,
+   "z_max": 2.132,
+   "start_in_text": 527
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial_reversed",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2700,
+   "n_starts": 1726,
+   "z_max": 2.257,
+   "start_in_text": 1701
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial_reversed",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2700,
+   "n_starts": 884,
+   "z_max": 1.844,
+   "start_in_text": 199
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial_reversed",
+   "cipher": "B1",
+   "n_numbers_used": 519,
+   "key_len": 2700,
+   "n_starts": 541,
+   "z_max": 1.112,
+   "start_in_text": 455
+  },
+  {
+   "text": "beale_all",
+   "rule": "letters",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 12085,
+   "n_starts": 11111,
+   "z_max": 3.633,
+   "start_in_text": 5899
+  },
+  {
+   "text": "beale_all",
+   "rule": "letters",
+   "cipher": "B1_part2",
+   "n_numbers_used": 314,
+   "key_len": 12085,
+   "n_starts": 9180,
+   "z_max": 3.452,
+   "start_in_text": 7149
+  },
+  {
+   "text": "beale_all",
+   "rule": "letters",
+   "cipher": "B1",
+   "n_numbers_used": 520,
+   "key_len": 12085,
+   "n_starts": 9180,
+   "z_max": 3.647,
+   "start_in_text": 7149
+  },
+  {
+   "text": "beale_all",
+   "rule": "last_letter",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2700,
+   "n_starts": 1726,
+   "z_max": 2.817,
+   "start_in_text": 1268
+  },
+  {
+   "text": "beale_all",
+   "rule": "last_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2700,
+   "n_starts": 884,
+   "z_max": 3.05,
+   "start_in_text": 757
+  },
+  {
+   "text": "beale_all",
+   "rule": "last_letter",
+   "cipher": "B1",
+   "n_numbers_used": 519,
+   "key_len": 2700,
+   "n_starts": 541,
+   "z_max": 2.167,
+   "start_in_text": 56
+  },
+  {
+   "text": "beale_all",
+   "rule": "second_letter",
+   "cipher": "B3",
+   "n_numbers_used": 618,
+   "key_len": 2700,
+   "n_starts": 1726,
+   "z_max": 4.015,
+   "start_in_text": 1267
+  },
+  {
+   "text": "beale_all",
+   "rule": "second_letter",
+   "cipher": "B1_part2",
+   "n_numbers_used": 313,
+   "key_len": 2700,
+   "n_starts": 884,
+   "z_max": 3.007,
+   "start_in_text": 651
+  },
+  {
+   "text": "beale_all",
+   "rule": "second_letter",
+   "cipher": "B1",
+   "n_numbers_used": 519,
+   "key_len": 2700,
+   "n_starts": 541,
+   "z_max": 2.819,
+   "start_in_text": 466
+  },
+  {
+   "text": "b2_plaintext",
+   "rule": "letters",
+   "cipher": "B3",
+   "n_numbers_used": 598,
+   "key_len": 732,
+   "n_starts": 16,
+   "z_max": 0.087,
+   "start_in_text": 15
+  },
+  {
+   "text": "b2_plaintext",
+   "rule": "letters",
+   "cipher": "B1_part2",
+   "n_numbers_used": 273,
+   "key_len": 732,
+   "n_starts": 5,
+   "z_max": 0.087,
+   "start_in_text": 3
+  },
+  {
+   "text": "b2_plaintext",
+   "rule": "letters",
+   "cipher": "B1",
+   "n_numbers_used": 462,
+   "key_len": 732,
+   "n_starts": 5,
+   "z_max": -0.484,
+   "start_in_text": 2
+  },
+  {
+   "text": "b2_plaintext",
+   "rule": "last_letter",
+   "cipher": "B3",
+   "n_numbers_used": 424,
+   "key_len": 153,
+   "n_starts": 4,
+   "z_max": -0.808,
+   "start_in_text": 4
+  },
+  {
+   "text": "b2_plaintext",
+   "rule": "last_letter",
+   "cipher": "B1",
+   "n_numbers_used": 288,
+   "key_len": 153,
+   "n_starts": 4,
+   "z_max": -1.556,
+   "start_in_text": 4
+  },
+  {
+   "text": "b2_plaintext",
+   "rule": "second_letter",
+   "cipher": "B3",
+   "n_numbers_used": 424,
+   "key_len": 153,
+   "n_starts": 4,
+   "z_max": 0.553,
+   "start_in_text": 2
+  },
+  {
+   "text": "b2_plaintext",
+   "rule": "second_letter",
+   "cipher": "B1",
+   "n_numbers_used": 288,
+   "key_len": 153,
+   "n_starts": 4,
+   "z_max": 0.844,
+   "start_in_text": 2
+  }
+ ],
+ "slips": [
+  {
+   "text": "pamphlet_full",
+   "rule": "initial",
+   "cipher": "B3",
+   "best_gain": 1.42,
+   "z_ref": 3.69,
+   "slips": 5,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "best_gain": 1.492,
+   "z_ref": 4.03,
+   "slips": 2,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "best_gain": 1.858,
+   "z_ref": 4.5,
+   "slips": 9,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "pamphlet_full",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "best_gain": 1.749,
+   "z_ref": 4.0,
+   "slips": 1,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "narrator",
+   "rule": "initial",
+   "cipher": "B3",
+   "best_gain": 1.781,
+   "z_ref": 3.66,
+   "slips": 9,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "narrator",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "best_gain": 0.861,
+   "z_ref": 2.19,
+   "slips": 2,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "narrator",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "best_gain": 1.78,
+   "z_ref": 3.66,
+   "slips": 9,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "narrator",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "best_gain": 0.803,
+   "z_ref": 2.45,
+   "slips": 2,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "morriss",
+   "rule": "initial",
+   "cipher": "B3",
+   "best_gain": 1.76,
+   "z_ref": 1.29,
+   "slips": 6,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "morriss",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "best_gain": 1.341,
+   "z_ref": 1.48,
+   "slips": 3,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "morriss",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "best_gain": 1.706,
+   "z_ref": 1.46,
+   "slips": 4,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "morriss",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "best_gain": 1.649,
+   "z_ref": 1.83,
+   "slips": 3,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial",
+   "cipher": "B3",
+   "best_gain": 1.944,
+   "z_ref": 3.56,
+   "slips": 4,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "best_gain": 1.615,
+   "z_ref": 2.86,
+   "slips": 1,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "best_gain": 1.943,
+   "z_ref": 3.57,
+   "slips": 4,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "beale_jan4",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "best_gain": 1.46,
+   "z_ref": 2.82,
+   "slips": 1,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial",
+   "cipher": "B3",
+   "best_gain": 0.913,
+   "z_ref": 1.23,
+   "slips": 5,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "best_gain": 0.25,
+   "z_ref": 0.82,
+   "slips": 2,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "best_gain": 1.352,
+   "z_ref": 1.55,
+   "slips": 6,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "beale_may9",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "best_gain": 0.25,
+   "z_ref": 0.83,
+   "slips": 2,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial",
+   "cipher": "B3",
+   "best_gain": 1.941,
+   "z_ref": 3.56,
+   "slips": 4,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial",
+   "cipher": "B1_part2",
+   "best_gain": 1.539,
+   "z_ref": 3.25,
+   "slips": 3,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial_hsplit",
+   "cipher": "B3",
+   "best_gain": 1.939,
+   "z_ref": 3.56,
+   "slips": 4,
+   "threshold_a0.01": 2.649,
+   "flag": false
+  },
+  {
+   "text": "beale_all",
+   "rule": "initial_hsplit",
+   "cipher": "B1_part2",
+   "best_gain": 1.517,
+   "z_ref": 3.19,
+   "slips": 3,
+   "threshold_a0.01": 2.341,
+   "flag": false
+  }
+ ],
+ "summary": {
+  "n_tests": 115,
+  "max_z": 4.266,
+  "n_z_ge_6": 0,
+  "max_slip_gain": 1.944,
+  "any_slip_flag": false
+ }
+}

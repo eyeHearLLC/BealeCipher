@@ -1,0 +1,24 @@
+{
+ "time": "2026-12-10 12:48:53",
+ "configs": {
+  "base16": {
+   "peaks": 16,
+   "stage1_chain": false
+  },
+  "a16": {
+   "peaks": 16,
+   "stage1_chain": true
+  },
+  "b64": {
+   "peaks": 64,
+   "stage1_chain": false
+  },
+  "ab64": {
+   "peaks": 64,
+   "stage1_chain": true
+  }
+ },
+ "pilot": "pilot seeds only ({'null': 881001, 'natural': 881002}); 500 null units (M8.62's null generator, both targets shuffled afresh) and 200 natural trials (M8.62's natural generator); no real cipher.",
+ "pilot_threshold": "per configuration: GPD tail (newspapers_scan.gpd_threshold, upper 95%) of the pooled pilot null candidates at alpha = 0.01 / 4 over K = pass units x peaks",
+ "choice": "the configuration with the most pilot natural trials found for B1 part 2 (a candidate whose decode matches >= 25% of the planted plaintext and whose z is at or above that configuration's pilot threshold); ties broken in the order base16, a16, b64, ab64 (cheaper first)"
+}

@@ -1,0 +1,156 @@
+2026-12-14T05:17:11Z FETCH START: 6282 approved T2 files, 7412530575 bytes
+2026-12-14T05:30:26Z 100/6282: 100 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T05:41:32Z 200/6282: 200 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T05:41:35Z T00201 try 1: size 0 vs 6763965 (curl 0, http 500: )
+2026-12-14T05:41:46Z T00201 try 2: size 0 vs 6763965 (curl 0, http 500: )
+2026-12-14T05:53:43Z 300/6282: 300 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T06:05:11Z 400/6282: 400 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T06:06:18Z T00415 try 1: size 0 vs 3565 (curl 0, http 500: )
+2026-12-14T06:13:19Z 500/6282: 500 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T06:15:17Z T00534 try 1: size 0 vs 2785775 (curl 0, http 500: )
+2026-12-14T06:24:45Z 600/6282: 600 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T06:38:04Z 700/6282: 700 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T06:41:59Z T00727 try 1: size 0 vs 176619 (curl 28, http 000: curl: (28) Proxy CONNECT aborted due to timeout)
+2026-12-14T06:54:25Z 800/6282: 800 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T07:05:15Z T00889 try 1: size 0 vs 65600 (curl 0, http 500: )
+2026-12-14T07:06:14Z 900/6282: 900 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T07:13:07Z T00952 try 1: size 0 vs 48798 (curl 0, http 500: )
+2026-12-14T07:20:46Z 1000/6282: 1000 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T07:22:09Z T01018 try 1: size 0 vs 179877 (curl 0, http 500: )
+2026-12-14T07:34:22Z 1100/6282: 1100 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T07:37:27Z T01124 try 1: size 0 vs 3413315 (curl 0, http 500: )
+2026-12-14T07:46:40Z 1200/6282: 1200 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T07:48:03Z T01221 try 1: size 0 vs 462874 (curl 0, http 500: )
+2026-12-14T07:54:33Z T01281 try 1: size 0 vs 1466818 (curl 0, http 500: )
+2026-12-14T07:58:52Z 1300/6282: 1300 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T08:01:53Z T01332 try 1: size 0 vs 615302 (curl 0, http 500: )
+2026-12-14T08:12:52Z 1400/6282: 1400 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T08:23:26Z T01489 try 1: size 0 vs 114040 (curl 0, http 500: )
+2026-12-14T08:24:58Z 1500/6282: 1500 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T08:25:06Z T01508 try 1: size 0 vs 1823943 (curl 0, http 500: )
+2026-12-14T08:25:22Z T01509 try 1: size 0 vs 986895 (curl 0, http 500: )
+2026-12-14T08:30:58Z T01547 try 1: size 0 vs 1722795 (curl 0, http 500: )
+2026-12-14T08:37:09Z T01574 try 1: size 0 vs 611374 (curl 0, http 500: )
+2026-12-14T08:42:12Z T01605 try 1: size 0 vs 1733893 (curl 0, http 500: )
+2026-12-14T08:42:43Z 1600/6282: 1600 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T08:56:23Z T01683 try 1: size 0 vs 3755021 (curl 0, http 500: )
+2026-12-14T09:00:55Z 1700/6282: 1700 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T09:16:11Z 1800/6282: 1800 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T09:27:43Z 1900/6282: 1900 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T09:39:19Z T01997 try 1: size 0 vs 36332 (curl 0, http 500: )
+2026-12-14T09:41:19Z 2000/6282: 2000 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T09:49:20Z T02080 try 1: size 0 vs 2585957 (curl 0, http 500: )
+2026-12-14T09:53:44Z T02104 try 1: size 0 vs 1282011 (curl 0, http 500: )
+2026-12-14T09:54:58Z T02112 try 1: size 0 vs 1780671 (curl 0, http 500: )
+2026-12-14T09:55:10Z T02112 try 2: size 0 vs 1780671 (curl 0, http 500: )
+2026-12-14T09:55:33Z 2100/6282: 2100 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T10:12:42Z 2200/6282: 2200 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T10:20:04Z T02257 try 1: size 0 vs 120265 (curl 0, http 500: )
+2026-12-14T10:28:12Z 2300/6282: 2300 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T10:31:55Z T02336 try 1: size 0 vs 115982 (curl 0, http 500: )
+2026-12-14T10:40:42Z T02404 try 1: size 0 vs 303164 (curl 0, http 500: )
+2026-12-14T10:41:46Z 2400/6282: 2400 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T10:56:12Z 2500/6282: 2500 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T10:58:55Z T02538 try 1: size 0 vs 804742 (curl 0, http 500: )
+2026-12-14T11:00:22Z T02551 try 1: size 0 vs 1141549 (curl 0, http 500: )
+2026-12-14T11:01:40Z T02559 try 1: size 0 vs 611319 (curl 0, http 500: )
+2026-12-14T11:05:38Z T02580 try 1: size 0 vs 968627 (curl 0, http 500: )
+2026-12-14T11:10:45Z 2600/6282: 2600 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T11:17:47Z T02651 try 1: size 0 vs 4678 (curl 0, http 500: )
+2026-12-14T11:19:27Z T02661 try 1: size 0 vs 30196 (curl 0, http 500: )
+2026-12-14T11:24:57Z T02707 try 1: size 0 vs 1957002 (curl 0, http 500: )
+2026-12-14T11:26:13Z T02711 try 1: size 0 vs 2382035 (curl 0, http 500: )
+2026-12-14T11:26:54Z 2700/6282: 2700 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T11:43:01Z 2800/6282: 2800 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T11:53:01Z 2900/6282: 2900 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T12:02:38Z 3000/6282: 3000 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T12:07:11Z T03062 try 1: size 0 vs 129276 (curl 0, http 500: )
+2026-12-14T12:10:33Z T03097 try 1: size 0 vs 219975 (curl 0, http 500: )
+2026-12-14T12:11:51Z 3100/6282: 3100 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T12:13:17Z T03131 try 1: size 0 vs 170203 (curl 0, http 500: )
+2026-12-14T12:13:30Z T03132 try 1: size 0 vs 157839 (curl 0, http 500: )
+2026-12-14T12:15:11Z T03151 try 1: size 0 vs 162108 (curl 0, http 500: )
+2026-12-14T12:22:47Z 3200/6282: 3200 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T12:24:59Z T03237 try 1: size 0 vs 245440 (curl 0, http 500: )
+2026-12-14T12:33:31Z 3300/6282: 3300 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T12:35:45Z T03347 try 1: size 0 vs 176305 (curl 0, http 500: )
+2026-12-14T12:36:05Z T03350 try 1: size 0 vs 177252 (curl 0, http 500: )
+2026-12-14T12:41:54Z 3400/6282: 3400 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T12:46:59Z T03465 try 1: size 0 vs 332190 (curl 0, http 500: )
+2026-12-14T12:48:52Z T03479 try 1: size 0 vs 203584 (curl 0, http 500: )
+2026-12-14T12:52:46Z 3500/6282: 3500 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T12:56:16Z T03546 try 1: size 0 vs 183662 (curl 0, http 500: )
+2026-12-14T13:01:39Z 3600/6282: 3600 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T13:03:11Z T03635 try 1: size 0 vs 178279 (curl 0, http 500: )
+2026-12-14T13:08:12Z T03670 try 1: size 0 vs 1059501 (curl 0, http 500: )
+2026-12-14T13:15:41Z T03722 try 1: size 0 vs 872918 (curl 0, http 500: )
+2026-12-14T13:15:59Z 3700/6282: 3700 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T13:18:00Z T03733 try 1: size 0 vs 930577 (curl 0, http 500: )
+2026-12-14T13:30:34Z 3800/6282: 3800 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T13:33:38Z T03841 try 1: size 0 vs 73402 (curl 0, http 500: )
+2026-12-14T13:37:53Z T03871 try 1: size 0 vs 2229251 (curl 0, http 500: )
+2026-12-14T13:42:44Z T03900 try 1: size 0 vs 3552018 (curl 0, http 500: )
+2026-12-14T13:50:14Z 3900/6282: 3900 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T13:53:43Z T03938 try 1: size 0 vs 6946963 (curl 0, http 500: )
+2026-12-14T13:54:16Z T03938 try 2: size 0 vs 6946963 (curl 0, http 500: )
+2026-12-14T14:16:44Z 4000/6282: 4000 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T14:21:02Z T04043 try 1: size 0 vs 1780964 (curl 0, http 500: )
+2026-12-14T14:30:45Z T04087 try 1: size 0 vs 1869176 (curl 0, http 500: )
+2026-12-14T14:39:15Z 4100/6282: 4100 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T14:40:19Z T04133 try 1: size 0 vs 1624995 (curl 0, http 500: )
+2026-12-14T14:48:36Z T04188 try 1: size 0 vs 1795463 (curl 0, http 500: )
+2026-12-14T14:51:37Z T04205 try 1: size 0 vs 2387976 (curl 0, http 500: )
+2026-12-14T14:56:54Z T04226 try 1: size 0 vs 1939315 (curl 0, http 500: )
+2026-12-14T14:57:07Z 4200/6282: 4200 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T15:05:08Z T04284 try 1: size 0 vs 1432942 (curl 0, http 500: )
+2026-12-14T15:12:57Z 4300/6282: 4300 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T15:30:29Z 4400/6282: 4400 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T15:30:44Z T04429 try 1: size 0 vs 1636680 (curl 0, http 500: )
+2026-12-14T15:34:35Z T04450 try 1: size 0 vs 1526064 (curl 0, http 500: )
+2026-12-14T15:45:55Z T04523 try 1: size 0 vs 2091895 (curl 0, http 500: )
+2026-12-14T15:47:02Z 4500/6282: 4500 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T15:51:45Z 4600/6282: 4600 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T15:57:42Z 4700/6282: 4700 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T16:03:06Z T04774 try 1: size 0 vs 1143710 (curl 0, http 500: )
+2026-12-14T16:10:16Z 4800/6282: 4800 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T16:13:08Z T04858 try 1: size 0 vs 1097674 (curl 0, http 500: )
+2026-12-14T16:20:41Z T04917 try 1: size 0 vs 14779 (curl 0, http 500: )
+2026-12-14T16:22:04Z 4900/6282: 4900 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T16:31:25Z T04989 try 1: size 0 vs 10529 (curl 0, http 500: )
+2026-12-14T16:35:36Z 5000/6282: 5000 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T16:37:53Z T05057 try 1: size 0 vs 11230 (curl 0, http 500: )
+2026-12-14T16:41:22Z T05079 try 1: size 0 vs 1097314 (curl 0, http 500: )
+2026-12-14T16:48:22Z 5100/6282: 5100 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T16:57:40Z T05194 try 1: size 0 vs 70113 (curl 0, http 500: )
+2026-12-14T17:00:29Z T05217 try 1: size 0 vs 982218 (curl 0, http 500: )
+2026-12-14T17:01:37Z 5200/6282: 5200 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T17:08:03Z T05276 try 1: size 0 vs 1589715 (curl 0, http 500: )
+2026-12-14T17:14:45Z 5300/6282: 5300 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T17:29:21Z 5400/6282: 5400 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T17:45:01Z T05514 try 1: size 0 vs 2157971 (curl 0, http 500: )
+2026-12-14T17:52:12Z 5500/6282: 5500 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T17:57:30Z T05586 try 1: size 0 vs 1090028 (curl 0, http 500: )
+2026-12-14T18:05:09Z T05632 try 1: size 0 vs 1473523 (curl 0, http 500: )
+2026-12-14T18:07:55Z 5600/6282: 5600 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T18:24:49Z T05736 try 1: size 0 vs 873293 (curl 0, http 500: )
+2026-12-14T18:28:33Z 5700/6282: 5700 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T18:42:15Z T05812 try 1: size 0 vs 3136855 (curl 0, http 500: )
+2026-12-14T18:47:08Z T05823 try 1: size 0 vs 2061453 (curl 0, http 500: )
+2026-12-14T18:56:41Z 5800/6282: 5800 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T18:58:33Z T05856 try 1: size 0 vs 4489940 (curl 0, http 500: )
+2026-12-14T19:00:39Z T05864 try 1: size 0 vs 2608476 (curl 0, http 500: )
+2026-12-14T19:00:50Z T05864 try 2: size 0 vs 2608476 (curl 0, http 500: )
+2026-12-14T19:01:23Z T05865 try 1: size 0 vs 402408 (curl 0, http 500: )
+2026-12-14T19:05:59Z T05881 try 1: size 0 vs 2536721 (curl 0, http 500: )
+2026-12-14T19:12:08Z T05920 try 1: size 0 vs 3151603 (curl 0, http 500: )
+2026-12-14T19:16:42Z 5900/6282: 5900 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T19:23:32Z T05997 try 1: size 0 vs 3905090 (curl 0, http 500: )
+2026-12-14T19:30:14Z T06038 try 1: size 0 vs 2821848 (curl 0, http 500: )
+2026-12-14T19:34:11Z T06050 try 1: size 0 vs 3015608 (curl 0, http 500: )
+2026-12-14T19:34:51Z 6000/6282: 6000 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T19:50:33Z 6100/6282: 6100 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T19:51:35Z T06162 try 1: size 0 vs 2114161 (curl 0, http 500: )
+2026-12-14T19:51:49Z T06162 try 2: size 0 vs 2114161 (curl 0, http 500: )
+2026-12-14T20:05:43Z 6200/6282: 6200 fetched, 0 already verified, 0 skipped or failed
+2026-12-14T20:20:32Z T06322 try 1: size 0 vs 656148 (curl 0, http 500: )
+2026-12-14T20:21:43Z FETCH COMPLETE: 6282 fetched this run, 0 already verified, 0 failed; 6282 of 6282 verified, 7412530575 of 7412530575 bytes

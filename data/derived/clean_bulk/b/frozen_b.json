@@ -1,0 +1,307 @@
+{
+ "frozen_at": "2026-12-23T13:12:26",
+ "plan": {
+  "workstream": "M8.84 phase 2, part B",
+  "ledger": "H302",
+  "approval": "approved 2026-12-13: tier A1 rows, 55 files, 36,311,329 bytes",
+  "texts": "the 55 A1 _djvu.txt files, cleaned as the Library of Congress books (m833_bulk_books.clean_text('loc', raw)); a file that serves two bulk books is one text",
+  "ocr_measure": {
+   "chosen_before_fetch": true,
+   "per_text": "M8.33's lexicon measure (m833_bulk_books.quality: share of tokens of 3+ letters in the project lexicon) on the second scan and on its bulk twin, same cleaning; the second scan is cleaner when its share is higher",
+   "pair_rate": "M8.71's two-scan method on the pair: edition_drift.align_pair(second scan, bulk twin); when at least 70% of the second scan's body words lie in aligned runs under both conventions and the body has 2,000+ words, m833_bulk_books.ocr_windows (seed 20261213) on the hs alignment -> window_rates -> rates_from_counts: pair rate r_pair, its event mix and wrong-initial rate g (both scans' errors together)",
+   "rate_for_controls": "r_pair itself (an upper bound on the second scan's own rate, since the pair rate counts both scans' errors; M8.71's own rule would halve it); where the pair does not align, the bulk twin's stratum rates from data/derived/bulk_books/ocr_rates.json",
+   "a2_rule": "tier A2 is not approved: if A1 shows cleaner OCR, the report says so and stops"
+  },
+  "cells": [
+   "quad|h1|B3",
+   "quad|hs|B3",
+   "gain|h1|B3",
+   "gain|hs|B3",
+   "quad|h1|B1_part2",
+   "quad|hs|B1_part2",
+   "gain|h1|B1_part2",
+   "gain|hs|B1_part2",
+   "ocr|both|B3",
+   "ocr|both|B1_part2",
+   "rz|hs|B3",
+   "rz|hs|B1_part2"
+  ],
+  "cells_note": "quad: sliding quadgram z at every start (m6 slide_scores, gutenberg_scan._stats); gain: drift_refine refinement of the text's top 3 starts (texts of 20,000+ words); ocr: M8.8's OCR matcher z_ref on the top 3 starts, both conventions pooled into one cell (texts of 5,000+ words); rz: the strided OCR matcher at stride 60 (M8.63's matcher; m833_bulk_books.rz_scan, the numba path, hs, texts of 10,000+ words). Targets B3 and B1 part 2 = B1[206:]; B1[207:] is scored in the real pass for the record against the B1[206:] thresholds",
+  "alpha": {
+   "family_wise": 0.01,
+   "cells": 12,
+   "per_cell": 0.0008333333333333334
+  },
+  "family_K": "quad: starts of the 55 texts per convention; gain: 3 x texts of 20,000+ words; ocr: 3 x texts of 5,000+ words x 2 conventions; rz: the texts' windows at stride 60",
+  "null": {
+   "design": "order-shuffled real ciphers (same numbers, no key can fit) on each of the 55 texts",
+   "reps": {
+    "quad_gain_ocr": 16,
+    "rz": 3
+   },
+   "seed": "numpy default_rng([20261213, text index, rep])"
+  },
+  "thresholds": {
+   "quad": "period_corpora._fit on the pooled per-start null z histogram at alpha_cell over the family's starts; threshold = max(7.0, the larger of the Gaussian and exponential tail values) (acceptance rule A1 floor)",
+   "gain": "drift_refine.tail_model above the null's 95th percentile, tail_threshold at alpha_cell over K",
+   "ocr": "max(generalized Pareto bootstrap upper 95% above the 99th percentile, exponential tail above the 99th) at alpha_cell over K",
+   "rz": "max(generalized Pareto bootstrap upper 95% above the 99th percentile, exponential tail above the 99.9th) at alpha_cell over K (M8.63's recipe)"
+  },
+  "controls": {
+   "design": "per text, target and slip arm, 3 planted keys: the key is numbered on the text's own word stream (as the printing Beale counted), the text is re-noised with newspapers.ocr_noise at its rate_for_controls (event mix and g as measured), and the noised stream is scanned with every cell; prose plaintext (m833 plain_letters)",
+   "numbering": "drift_refine.slipped_numbering at rate 0 (exact; then 1% of numbers off by one, as M8.33) and at Beale's rate 0.062 (DOI_SLIP_RATE, SLIP_MIX); drift_refine.encode with the target's number weights",
+   "key_convention": "h1 for even trials, hs for odd",
+   "found": "a cell reaches its frozen threshold and the decode there is the planted message (at least 25% of letters): quad at the text's best start; gain or ocr at one of its top 3 starts; rz at the best candidate whose decode is the message",
+   "seed": "numpy default_rng([20261214, text index, target index, slip arm, trial])",
+   "power": "found / trials per target and slip arm, Wilson 95%; also per OCR third of the bulk twins"
+  },
+  "band_rule": "results/acceptance_rule.md C on the exact-arm power (>= 0.80 closed, 0.50-0.80 evidence against, < 0.50 too weak), Beale-slip arm reported beside it; coverage: the 55 texts only",
+  "stop_rule": "any real value at or above its frozen threshold goes through acceptance rule A2 (Amendment 3's slip-tolerant check for slip-tolerant cells) and A4, is reported, and the workstream stops; nothing is called a find"
+ },
+ "thresholds": {
+  "K": {
+   "quad|h1|B3": 5083193,
+   "gain|h1|B3": 123,
+   "quad|hs|B3": 5113688,
+   "gain|hs|B3": 123,
+   "ocr|both|B3": 330,
+   "rz|hs|B3": 84601,
+   "quad|h1|B1_part2": 4976988,
+   "gain|h1|B1_part2": 123,
+   "quad|hs|B1_part2": 5007483,
+   "gain|hs|B1_part2": 123,
+   "ocr|both|B1_part2": 330,
+   "rz|hs|B1_part2": 83022
+  },
+  "alpha_cell": 0.0008333333333333334,
+  "cells": {
+   "quad|h1|B3": {
+    "null_starts": 81331088,
+    "null_text_max": 5.5048,
+    "fitted_z": 5.917,
+    "threshold": 7.0
+   },
+   "quad|hs|B3": {
+    "null_starts": 81819008,
+    "null_text_max": 5.2573,
+    "fitted_z": 5.809,
+    "threshold": 7.0
+   },
+   "gain|h1|B3": {
+    "n_null": 1968,
+    "null_max": 1.748,
+    "tail": {
+     "u": 0.9929499999999996,
+     "beta": 0.1688984848484853,
+     "p_u": 0.050000000000000044,
+     "n": 1968
+    },
+    "threshold": 2.497
+   },
+   "gain|hs|B3": {
+    "n_null": 1968,
+    "null_max": 1.778,
+    "tail": {
+     "u": 1.0609499999999996,
+     "beta": 0.19953484848484887,
+     "p_u": 0.050000000000000044,
+     "n": 1968
+    },
+    "threshold": 2.838
+   },
+   "quad|h1|B1_part2": {
+    "null_starts": 79631808,
+    "null_text_max": 5.3586,
+    "fitted_z": 6.352,
+    "threshold": 7.0
+   },
+   "quad|hs|B1_part2": {
+    "null_starts": 80119728,
+    "null_text_max": 5.398,
+    "fitted_z": 6.274,
+    "threshold": 7.0
+   },
+   "gain|h1|B1_part2": {
+    "n_null": 1968,
+    "null_max": 1.382,
+    "tail": {
+     "u": 0.6639499999999996,
+     "beta": 0.19037323232323275,
+     "p_u": 0.050000000000000044,
+     "n": 1968
+    },
+    "threshold": 2.36
+   },
+   "gain|hs|B1_part2": {
+    "n_null": 1968,
+    "null_max": 1.757,
+    "tail": {
+     "u": 0.6492999999999998,
+     "beta": 0.18042727272727296,
+     "p_u": 0.050000000000000044,
+     "n": 1968
+    },
+    "threshold": 2.256
+   },
+   "ocr|both|B3": {
+    "n_null": 5280,
+    "null_max": 8.366,
+    "gpd": {
+     "n": 5280,
+     "u": 6.28742,
+     "n_above_u": 53,
+     "xi": 0.03103386581469625,
+     "sigma": 0.4225193282256918,
+     "T_point": 10.280719506601072,
+     "T_up95": 13.913427037297891,
+     "K": 330,
+     "q999": 7.363071999999986,
+     "max": 8.366
+    },
+    "exp_tail": {
+     "u": 6.28742,
+     "beta": 0.43605169811320754,
+     "p_u": 0.010000000000000009,
+     "n": 5280
+    },
+    "exp_tail_threshold": 9.9,
+    "threshold": 13.913
+   },
+   "ocr|both|B1_part2": {
+    "n_null": 5280,
+    "null_max": 7.374,
+    "gpd": {
+     "n": 5280,
+     "u": 6.336200000000001,
+     "n_above_u": 53,
+     "xi": -0.4243798757145192,
+     "sigma": 0.43269973115007543,
+     "T_point": 7.325539393107045,
+     "T_up95": 7.810891907566725,
+     "K": 330,
+     "q999": 6.963676999999984,
+     "max": 7.374
+    },
+    "exp_tail": {
+     "u": 6.336200000000001,
+     "beta": 0.303781132075471,
+     "p_u": 0.010000000000000009,
+     "n": 5280
+    },
+    "exp_tail_threshold": 8.853,
+    "threshold": 8.853
+   },
+   "rz|hs|B3": {
+    "n_null": 253803,
+    "null_max": 5.278629597132939,
+    "gpd": {
+     "n": 253803,
+     "u": 2.6224214795954386,
+     "n_above_u": 2539,
+     "xi": -0.06115958951587874,
+     "sigma": 0.4455843383278498,
+     "T_point": 6.781246798216575,
+     "T_up95": 7.704052476641968,
+     "K": 84601,
+     "q999": 3.580731613292434,
+     "max": 5.278629597132939
+    },
+    "exp_tail": {
+     "u": 3.580731613292434,
+     "beta": 0.35070272975606626,
+     "p_u": 0.0010000000000000009,
+     "n": 253803
+    },
+    "exp_tail_threshold": 7.624,
+    "threshold": 7.704
+   },
+   "rz|hs|B1_part2": {
+    "n_null": 249066,
+    "null_max": 4.533753249442742,
+    "gpd": {
+     "n": 249066,
+     "u": 2.575570286110049,
+     "n_above_u": 2491,
+     "xi": -0.12010238691159447,
+     "sigma": 0.3852861757715178,
+     "T_point": 5.1728827028898685,
+     "T_up95": 5.6499906547482786,
+     "K": 83022,
+     "q999": 3.3655564621986,
+     "max": 4.533753249442742
+    },
+    "exp_tail": {
+     "u": 3.3655564621986,
+     "beta": 0.23853319119191416,
+     "p_u": 0.0010000000000000009,
+     "n": 249066
+    },
+    "exp_tail_threshold": 6.111,
+    "threshold": 6.111
+   }
+  }
+ },
+ "threshold": {
+  "quad|h1|B3": 7.0,
+  "quad|hs|B3": 7.0,
+  "gain|h1|B3": 2.497,
+  "gain|hs|B3": 2.838,
+  "quad|h1|B1_part2": 7.0,
+  "quad|hs|B1_part2": 7.0,
+  "gain|h1|B1_part2": 2.36,
+  "gain|hs|B1_part2": 2.256,
+  "ocr|both|B3": 13.913,
+  "ocr|both|B1_part2": 8.853,
+  "rz|hs|B3": 7.704,
+  "rz|hs|B1_part2": 6.111
+ },
+ "power": {
+  "B3|0": {
+   "k": 106,
+   "n": 165,
+   "power": 0.6424242424242425,
+   "wilson95": [
+    0.5668170249474099,
+    0.7115506242745938
+   ]
+  },
+  "B3|doi": {
+   "k": 81,
+   "n": 165,
+   "power": 0.4909090909090909,
+   "wilson95": [
+    0.41570949467122575,
+    0.566522357506093
+   ]
+  },
+  "B1_part2|0": {
+   "k": 73,
+   "n": 165,
+   "power": 0.44242424242424244,
+   "wilson95": [
+    0.3688058213855543,
+    0.5186625757374653
+   ]
+  },
+  "B1_part2|doi": {
+   "k": 29,
+   "n": 165,
+   "power": 0.17575757575757575,
+   "wilson95": [
+    0.12525193953790478,
+    0.24101745478646927
+   ]
+  }
+ },
+ "bands_if_null": {
+  "B3": {
+   "exact": "evidence against",
+   "beale_slips": "too weak to decide"
+  },
+  "B1_part2": {
+   "exact": "too weak to decide",
+   "beale_slips": "too weak to decide"
+  }
+ },
+ "module_sha256": "50c5046dc672fdbac112951394ee8aabed493779c2687671a087a084a5fc6863"
+}

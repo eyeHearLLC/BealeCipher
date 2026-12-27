@@ -1,0 +1,92 @@
+{
+ "t": "2026-12-08 00:07:19",
+ "final_variant": "rep_J20",
+ "text": "rep",
+ "matcher": {
+  "w": 12,
+  "pen": 8.0,
+  "pen_marker": 30.0,
+  "escale": 0.5,
+  "pen_us": [
+   6.0,
+   14.0
+  ],
+  "max_iter": 12,
+  "stride": 60,
+  "J": 20.0,
+  "R": 150,
+  "brk_window": 40
+ },
+ "gate": 0.5,
+ "code_sha256": "1c6928e927ed2dff105e5744e0651f49b812633a3255bbdacd4bfc70b0396c55",
+ "split": "M8.53's split (data/derived/news_columns/split.json), development and held-out halves unchanged",
+ "natural_trials_held": 200,
+ "natural_design": "M8.53's: same seeds, same ciphers, same starts, hyphen convention hs1",
+ "null": {
+  "half": "dev + held (all 135 pilot issues), both hyphen conventions, 3 synthetic ciphers per unit",
+  "threshold_rule": "the larger of the GPD upper 95% value at alpha = 0.01 over K and the null's own maximum (M8.53)",
+  "K_family": {
+   "issues": 2213,
+   "units": 4426,
+   "K": 744272
+  }
+ },
+ "decision_rule": "held-out natural B3 power (found at the threshold / 200) >= 0.5: stage B may start; otherwise stop, band too weak to decide",
+ "development_tuning": {
+  "raw_J0": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 51,
+   "rz_ge_6": 25,
+   "rz_ge_7": 19,
+   "rz_ge_8": 7
+  },
+  "rep_J0": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 52,
+   "rz_ge_6": 24,
+   "rz_ge_7": 16,
+   "rz_ge_8": 11,
+   "null_unit_scans": 408,
+   "null_threshold": 11.573,
+   "null_maximum": 6.577988731170857,
+   "natural_found_at_null_threshold": 1
+  },
+  "rep_J20": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 48,
+   "rz_ge_6": 29,
+   "rz_ge_7": 24,
+   "rz_ge_8": 17,
+   "null_unit_scans": 408,
+   "null_threshold": 8.072,
+   "null_maximum": 7.052241326104859,
+   "natural_found_at_null_threshold": 16
+  },
+  "rep_J30": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 46,
+   "rz_ge_6": 30,
+   "rz_ge_7": 20,
+   "rz_ge_8": 16,
+   "null_unit_scans": 408,
+   "null_threshold": 13.151,
+   "null_maximum": 6.923723977384139,
+   "natural_found_at_null_threshold": 0
+  },
+  "rep_J50": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 46,
+   "rz_ge_6": 28,
+   "rz_ge_7": 20,
+   "rz_ge_8": 13
+  },
+  "rep_J30_W120": {
+   "trials": 100,
+   "key_recovered_at_any_rz": 45,
+   "rz_ge_6": 28,
+   "rz_ge_7": 21,
+   "rz_ge_8": 15
+  }
+ },
+ "choice": "rep_J20: the variant with the most natural dev trials above its own null threshold and above rz 6, 7 and 8 among those with a jump; J30, J50 and the 120-word break window were no better, J0 (no jump) and raw text lower"
+}

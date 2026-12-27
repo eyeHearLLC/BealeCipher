@@ -1,0 +1,45 @@
+{
+ "t": "2026-12-07 23:26:10",
+ "alpha_fw": 0.01,
+ "groups": [
+  "sliding word counts",
+  "slip-refinement gain"
+ ],
+ "alpha_group": 0.005,
+ "family_starts": {
+  "B3": 34819177,
+  "all": 138837073,
+  "B1": 34616422,
+  "B1_part2": 34616422,
+  "B1_in_key": 34785052
+ },
+ "refine_candidates": {
+  "B3": 315,
+  "B1_part2": 315
+ },
+ "null_starts": {
+  "B3": 69638354,
+  "B1": 69232844,
+  "B1_part2": 69232844,
+  "B1_in_key": 69570104
+ },
+ "null_max_z": {
+  "B3": 4.826,
+  "B1": 4.807,
+  "B1_part2": 4.808,
+  "B1_in_key": 4.894
+ },
+ "z_at_alpha_by_target": {
+  "B3": 5.703,
+  "B1": 5.946,
+  "B1_part2": 6.015,
+  "B1_in_key": 5.947
+ },
+ "fitted": 6.015,
+ "word_threshold": 7.0,
+ "gain": {
+  "B3": 2.746,
+  "B1_part2": 2.5
+ },
+ "null_shuffles_per_stream_target": 2
+}

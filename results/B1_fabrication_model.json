@@ -1,0 +1,66 @@
+{
+ "fitted": {
+  "a_next_letter": 0.15000000000000002,
+  "s_same_letter": 0.12,
+  "q_b2_homophone": 0.6,
+  "r_big_number": 0.02912621359223301
+ },
+ "check": {
+  "next_letter": {
+   "observed": 0.18556701030927836,
+   "model_mean": 0.1667308392492592,
+   "model_sd": 0.027200466892407373,
+   "z": 0.6924943767337554,
+   "P_model_ge_obs": 0.253
+  },
+  "same_letter": {
+   "observed": 0.14948453608247422,
+   "model_mean": 0.17356762706418036,
+   "model_sd": 0.026273092463947184,
+   "z": -0.9166446659489776,
+   "P_model_ge_obs": 0.822
+  },
+  "on_b2_homophones": {
+   "observed": 0.605,
+   "model_mean": 0.6521869009623148,
+   "model_sd": 0.03419496026385553,
+   "z": -1.3799372544454938,
+   "P_model_ge_obs": 0.922
+  },
+  "runs_ge6": {
+   "observed": 5,
+   "model_mean": 4.254,
+   "model_sd": 1.9051204686318397,
+   "z": 0.3915762871122598,
+   "P_model_ge_obs": 0.42
+  },
+  "letters_in_runs": {
+   "observed": 51,
+   "model_mean": 28.646,
+   "model_sd": 12.975772963488534,
+   "z": 1.7227490077991763,
+   "P_model_ge_obs": 0.061
+  },
+  "longest_run": {
+   "observed": 17,
+   "model_mean": 7.787,
+   "model_sd": 1.5071930865021905,
+   "z": 6.112687270393688,
+   "P_model_ge_obs": 0.0
+  },
+  "distinct_ratio": {
+   "observed": 0.7572815533980582,
+   "model_mean": 0.7681504854368931,
+   "model_sd": 0.02645603411274342,
+   "z": -0.41082996724628246,
+   "P_model_ge_obs": 0.694
+  },
+  "serial_corr": {
+   "observed": 0.11941091945067779,
+   "model_mean": 0.0024192293577570377,
+   "model_sd": 0.06939290841856392,
+   "z": 1.6859314744572915,
+   "P_model_ge_obs": 0.053
+  }
+ }
+}

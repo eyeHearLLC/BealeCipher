@@ -1,0 +1,185 @@
+{
+ "workstream": "M8.85 phase 2",
+ "hypothesis": "H303",
+ "status": "done",
+ "date": "2026-12-26",
+ "family": {
+  "issues": 2213,
+  "conventions": [
+   "hs1",
+   "hs2"
+  ],
+  "units_per_cipher": 4426
+ },
+ "macos": "27.3 (26C62)",
+ "layout": "av_cols",
+ "error_rate_reference": {
+  "r": 0.03015,
+  "g": 0.04028,
+  "words": 27829,
+  "exact": 0.7903,
+  "issues_with_good_windows": 41
+ },
+ "error_rate_archive_same_issues": {
+  "r": 0.07366,
+  "g": 0.08257,
+  "mix": {
+   "split": 0.5255870775078051,
+   "merge": 0.3902538346681146,
+   "drop": 0.025858558436269854,
+   "insert": 0.05830052938781051
+  },
+  "words": 25984,
+  "exact": 0.6514,
+  "ci95_issues": [
+   0.06486,
+   0.08205
+  ],
+  "issues_with_good_windows": 43
+ },
+ "freeze": {
+  "commit": "f89f218",
+  "time_utc": "2026-12-26T02:45:58Z",
+  "thresholds": {
+   "B3": 7.831,
+   "B1_part2": 6.752,
+   "B1": 7.031
+  },
+  "power": {
+   "B3": {
+    "natural": {
+     "found": 63,
+     "trials": 200,
+     "power": 0.315,
+     "ci95": [
+      0.255,
+      0.382
+     ]
+    },
+    "synthetic": {
+     "found": 136,
+     "trials": 200,
+     "power": 0.68,
+     "ci95": [
+      0.612,
+      0.741
+     ]
+    },
+    "natural_at_7.34": {
+     "found": 72,
+     "trials": 200,
+     "power": 0.36,
+     "ci95": [
+      0.297,
+      0.429
+     ]
+    },
+    "synthetic_at_7.34": {
+     "found": 147,
+     "trials": 200,
+     "power": 0.735,
+     "ci95": [
+      0.67,
+      0.791
+     ]
+    },
+    "band_power": 0.315,
+    "band_if_no_find": "too weak to decide"
+   },
+   "B1_part2": {
+    "natural": {
+     "found": 1,
+     "trials": 200,
+     "power": 0.005,
+     "ci95": [
+      0.001,
+      0.028
+     ]
+    },
+    "synthetic": {
+     "found": 5,
+     "trials": 200,
+     "power": 0.025,
+     "ci95": [
+      0.011,
+      0.057
+     ]
+    },
+    "band_power": 0.005,
+    "band_if_no_find": "too weak to decide"
+   },
+   "B1": {
+    "natural": {
+     "found": 30,
+     "trials": 200,
+     "power": 0.15,
+     "ci95": [
+      0.107,
+      0.206
+     ]
+    },
+    "synthetic": {
+     "found": 69,
+     "trials": 200,
+     "power": 0.345,
+     "ci95": [
+      0.283,
+      0.413
+     ]
+    },
+    "band_power": 0.15,
+    "band_if_no_find": "too weak to decide"
+   }
+  }
+ },
+ "real": {
+  "units": {
+   "B3": 4426,
+   "B1_part2": 4426,
+   "B1": 4426
+  },
+  "best": {
+   "B3": {
+    "id": "V0325",
+    "conv": "hs1",
+    "rz_max": 6.498,
+    "z_ref": 6.589,
+    "window_start": 9629,
+    "slips": 280.0,
+    "hit": false
+   },
+   "B1_part2": {
+    "id": "V0661",
+    "conv": "hs2",
+    "rz_max": 5.269,
+    "z_ref": 6.19,
+    "window_start": 2023,
+    "slips": 96.0,
+    "hit": false
+   },
+   "B1": {
+    "id": "V0397",
+    "conv": "hs1",
+    "rz_max": 6.573,
+    "z_ref": 5.996,
+    "window_start": 6954,
+    "slips": 192.0,
+    "hit": false
+   }
+  },
+  "crossings": 0
+ },
+ "band": {
+  "B3": "too weak to decide",
+  "B1_part2": "too weak to decide",
+  "B1": "too weak to decide"
+ },
+ "result": "No find: no unit maximum reached its frozen threshold for any cipher; A2 and A4 had nothing to read.",
+ "deviations": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}

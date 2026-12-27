@@ -1,0 +1,86 @@
+{
+ "target": "B1",
+ "n": 520,
+ "k": 298,
+ "key_length_for_matching_k": 594,
+ "solver": {
+  "restarts": 6,
+  "iters": 3000000,
+  "lam": 1.0,
+  "beta": 0.15,
+  "t0": 0.03
+ },
+ "genuine_sims": [
+  {
+   "k": 300,
+   "acc": 0.08076923076923077,
+   "score": -4.056184659874733,
+   "shuffled_score": -4.042888641551578,
+   "text": "cheredandstoberedlypermingallinthousintersomehousaresofwitheprecaprotheconcersit"
+  },
+  {
+   "k": 300,
+   "acc": 0.06923076923076923,
+   "score": -4.0926532453806805,
+   "shuffled_score": -4.070797743496045,
+   "text": "tudealwaseventoisellyittleandabotheringingthereofhimerientoingamusthernorationof"
+  },
+  {
+   "k": 283,
+   "acc": 0.12692307692307692,
+   "score": -4.110981041626547,
+   "shuffled_score": -4.099958726677531,
+   "text": "bemageimmedtheititendofinedieditandtheardthearsenticallyinatwaspreverestheinhere"
+  },
+  {
+   "k": 299,
+   "acc": 0.06923076923076923,
+   "score": -4.0642655385137765,
+   "shuffled_score": -4.066225048968825,
+   "text": "ablerethatandofathisretherelwewasthinesaidhewasionallytherbythesetheeventhissand"
+  },
+  {
+   "k": 298,
+   "acc": 0.15,
+   "score": -4.01548275781506,
+   "shuffled_score": -4.079551972696144,
+   "text": "udesperpreatershewouldhatertallionofthentheirforetherelyoureatedandthesereethein"
+  },
+  {
+   "k": 306,
+   "acc": 0.1326923076923077,
+   "score": -4.044229758888218,
+   "shuffled_score": -4.0348785436917725,
+   "text": "ellowetothissofmyhadfounthescrierablewouldthesandthesitingbefordleavingtherewere"
+  },
+  {
+   "k": 290,
+   "acc": 0.17884615384615385,
+   "score": -4.084015246856673,
+   "shuffled_score": -4.101432606219301,
+   "text": "nglimbellethenandarethedonessesoleavedbythatedtotherepringswhicatitwardinoftheou"
+  },
+  {
+   "k": 283,
+   "acc": 0.16538461538461538,
+   "score": -4.051819089546391,
+   "shuffled_score": -4.115623067713492,
+   "text": "toalatthereofthostandandhathatarandsofthewillthemosteatheprodsandhavermightheres"
+  }
+ ],
+ "real": {
+  "score": -4.07751667904523,
+  "quadgram": -3.7381088733673096,
+  "text": "hohisitaresellimanonewhersenottetheraboutiwillinesplastheranderalastinthesancehelordbetrandinthistherelarenowandthespiredtheworthatimewhiscorneweagoveryouforeofhishatheenthemeacetheetherestingsprothedtherethestofthathishamontheinathestheprevertodofthereforthesofwatesfallyandwickincealancethegodonterthencebutoforethisityouldntingingasiningstandthithouldginthelleimsandtothermongsofithathehaverthetocomeablewhichedfortheredisattedwhilourstheconveratiswasandletisofalatlessandmostindedtomofthemandmatereshadamotinadvantom"
+ },
+ "real_shuffled_scores": [
+  -4.092854995095797,
+  -4.065317489878014,
+  -4.045756867320975,
+  -4.083161567358852,
+  -4.083517650846783,
+  -4.070274860482539,
+  -4.096969551430533,
+  -4.105655482430692
+ ]
+}

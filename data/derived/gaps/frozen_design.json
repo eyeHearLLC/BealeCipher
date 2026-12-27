@@ -1,0 +1,109 @@
+{
+ "workstream": "M8.66 (H284)",
+ "frozen_at": "2026-12-07 23:17:32 EST",
+ "alpha_family_wise": 0.01,
+ "wilson": "95%, z = 1.959964, on every control rate; band by table C on the point estimate; 'supported' = Wilson lower bound at or above the band's lower cutoff",
+ "gap_A": {
+  "what": "the 13 number rules M8.51 did not rerun, on B3, B1, B1 part 2 (39 cells), at M8.51's design",
+  "rules": [
+   "firstlast",
+   "stream2o0",
+   "stream2o1",
+   "stream3o0",
+   "stream3o1",
+   "div2",
+   "div3",
+   "div4",
+   "div5",
+   "div6",
+   "div7",
+   "div8",
+   "div9"
+  ],
+  "ciphers": [
+   "B3",
+   "B1",
+   "B1p2"
+  ],
+  "n_shuffles": 200,
+  "n_controls": 20,
+  "seed": 12345,
+  "reuse": "identical to M8.51's nm_cell: shuffles 0..23 and controls 0..9 are the stored ones (data/derived/number_maps); shuffles 24..199 use rng([12345, 7, cipher index, j]) and solver seed base + 17(j+1); new controls 10..19 use rng([12345, 851, cipher index, crc32(rule)]) and solver seeds base + 1000 + i, base + 5000 + 10i + j. Stage 1 runs the shuffles only, stage 2 the controls only.",
+  "family": "all 50 rules per cipher now have 200 shuffles (37 from data/derived/reband_alpha01/nm, 13 new), so R = 0",
+  "threshold": "T99 = smallest t on a 0.005 grid from 2.5 with (1 + #{max over 50 rules of the leave-one-out z of a shuffle >= t})/201 <= 0.01; computed and committed (frozen_nm_thresholds.json) after stage 1 and before any control is solved or scored",
+  "control_rate": "share of the cell's 20 controls with z > T99 (z against the pooled 40 control shuffles, ddof = 1), as M8.51",
+  "row_band": "the band of the row's weakest cell, over all 50 rules' cells (the 37 rerun rules' 20 controls are M8.51's, unchanged, re-banded against the new T99)",
+  "real_ciphers": "stored real scores compared with the new 200-shuffle nulls; corrected p = (1 + #{max >= z_real})/201, R = 0",
+  "solve_time_s": {
+   "firstlast__B3": 1.485,
+   "stream2o0__B3": 4.931,
+   "stream2o1__B3": 5.526,
+   "stream3o0__B3": 2.776,
+   "stream3o1__B3": 2.325,
+   "div2__B3": 3.572,
+   "div3__B3": 3.778,
+   "div4__B3": 2.605,
+   "div5__B3": 2.622,
+   "div6__B3": 7.723,
+   "div7__B3": 11.808,
+   "div8__B3": 4.929,
+   "div9__B3": 3.489,
+   "firstlast__B1": 3.711,
+   "stream2o0__B1": 5.918,
+   "stream2o1__B1": 4.584,
+   "stream3o0__B1": 2.863,
+   "stream3o1__B1": 2.637,
+   "div2__B1": 4.404,
+   "div3__B1": 4.79,
+   "div4__B1": 3.629,
+   "div5__B1": 2.956,
+   "div6__B1": 1.863,
+   "div7__B1": 1.749,
+   "div8__B1": 1.58,
+   "div9__B1": 1.469,
+   "firstlast__B1p2": 1.012,
+   "stream2o0__B1p2": 1.345,
+   "stream2o1__B1p2": 1.355,
+   "stream3o0__B1p2": 1.205,
+   "stream3o1__B1p2": 1.128,
+   "div2__B1p2": 1.152,
+   "div3__B1p2": 1.244,
+   "div4__B1p2": 1.188,
+   "div5__B1p2": 1.052,
+   "div6__B1p2": 0.987,
+   "div7__B1p2": 0.965,
+   "div8__B1p2": 0.914,
+   "div9__B1p2": 0.888
+  },
+  "not_done": "B2 and the drift-preserving nulls (24 sequences each), named in PLAN 'Owed from M8.51 (b)' as well; the brief lists only the 13 rules"
+ },
+ "gap_B": {
+  "rows": {
+   "H156": [
+    "de",
+    "B3",
+    "German, B3"
+   ],
+   "H160": [
+    "es",
+    "B1p2_B3",
+    "Spanish, B1 part 2 + B3"
+   ],
+   "H162": [
+    "de",
+    "B1p2_B3",
+    "German, B1 part 2 + B3"
+   ],
+   "H165": [
+    "nl",
+    "B1p2_B3",
+    "Dutch, B1 part 2 + B3"
+   ]
+  },
+  "design": "100 genuine simulations and 100 shuffles of the real cipher per row (the stored 20 and 20 plus 80 and 80 new); new simulations use the stored key length, English key text, held-out plaintext of the language, M4 solver settings, rng([ord(code+target)] + [866, 1]); new real shuffles rng(... + [866, 2]); solver seeds 1000+i (genuine), 2000+i (paired shuffle), 3000+i (real shuffle) for i = 20..99",
+  "statistic": "m851._ol_core: thr = z * sd_d, z = 2.3263 (family 1, one language per row; Bonferroni over 6 languages, z = 2.9352, as sensitivity); parametric power sets the band; the empirical count (lift = genuine - one shuffle > thr) gets the Wilson interval; 5,000-draw bootstrap on the parametric power",
+  "threshold": "from the 200 shuffled solves only (100 real shuffles, 100 paired sim shuffles); committed (frozen_ol_thresholds.json) after stage 1, before any genuine solve",
+  "what_closed_needs": "parametric power >= 0.80 AND the empirical Wilson lower bound >= 0.80 ('supported'); otherwise the point-estimate band is reported as unsupported"
+ },
+ "gap_C": "see results/gaps.md; frozen in its own file before any OCR rate is computed"
+}

@@ -1,0 +1,663 @@
+{
+ "status": "done, with one gap: Nickell 1982 and New Scientist 2011 were not read in full for this review; Nickell is cross-checked through Kruh 1988's summary",
+ "date": "2026-12-04",
+ "workstream": "M8.11",
+ "code": "beale/user_sources_checks.py",
+ "raw_checks": "data/derived/user_sources/checks.json",
+ "sources": [
+  {
+   "id": 1,
+   "source": "Nickell 1982, VMHB 90(3):310-324",
+   "read": false,
+   "reason": "full text not read",
+   "new_to_project": "content known via Kruh 1988 (NSA doc656729 pp. 243-246)",
+   "action": "rerun section 2 with Nickell's page numbers"
+  },
+  {
+   "id": 2,
+   "source": "Campbell, New Scientist 210(2813), 21 May 2011",
+   "read": false,
+   "reason": "not free on the web",
+   "new_to_project": "unlikely (one-paragraph popular summary)",
+   "action": "low priority"
+  },
+  {
+   "id": 3,
+   "source": "Smith, Alexis Tappendorf and the Search for Beale's Treasure (2012) .epub",
+   "read": "metadata and copyright page",
+   "new_to_project": false,
+   "note": "fiction (copyright page says so)"
+  },
+  {
+   "id": 4,
+   "source": "Facebook page 'Solving the Beale Papers' (J. W. Simpson), posts Oct 2015 - Nov 2024",
+   "read": true,
+   "new_to_project": "claimant identity for the 2023 'BREAKER' inventory entry; 2014-15 distance/inclination claim; Peralta Stones; Reavis authorship; 2024 Popular Mechanics coverage",
+   "action": "quick check U1; rows U3, U6, U8"
+  },
+  {
+   "id": 5,
+   "source": "Grambihler, 'The Beale Papers Hoax' (2002), Wayback copy 2021-03-03",
+   "read": true,
+   "new_to_project": "Innis's B2 re-numbered (807 -> 818)",
+   "action": "U4"
+  },
+  {
+   "id": 6,
+   "source": "bealetreasurecodes.com pp. 1-4 (Wayback Mar 2009; 'TJ Beale'/willsmith)",
+   "read": true,
+   "new_to_project": "the method (inventory row had 'not described')",
+   "action": "quick check U2 (closed)"
+  },
+  {
+   "id": 7,
+   "source": "angelfire 'Knights of the Golden Circle' (Simpson)",
+   "read": false,
+   "reason": "not found by web search; same claims on Facebook/TreasureNet/YouTube"
+  },
+  {
+   "id": 8,
+   "source": "YouTube GNfZCQQFCvI description (uploaded 2015-12-05, 62 min)",
+   "read": "description only",
+   "claim": "numbering sequences correlate to distances and degrees of inclination from a starting point (Superstition Mountains)",
+   "rule_given": false
+  },
+  {
+   "id": 9,
+   "source": "The Southern Blueprint, 6 Jan 2025",
+   "read": true,
+   "new_to_project": false
+  },
+  {
+   "id": 10,
+   "source": "Mental Floss, Reilly (2018, updated 2025)",
+   "read": true,
+   "new_to_project": "already cited; new details: Ward grandson of James Risque who dueled a Thomas Beale; Hammer printout dated 1965",
+   "action": "U7"
+  },
+  {
+   "id": 11,
+   "source": "NSA doc656779, doc656753",
+   "used_by_project": true,
+   "where": [
+    "results/M1_report.md section 2 (typescript lineage)",
+    "beale/ingest_typescript.py",
+    "research_notes/Prior Beale cipher research/academic_government_literature.md"
+   ]
+  }
+ ],
+ "nickell_cross_check": {
+  "primary_read": false,
+  "via": "Kruh 1988, Cryptologia 12(4) pp. 243-246 (NSA doc656729)",
+  "items": [
+   {
+    "item": "Washington Hotel 1823",
+    "verdict": "outside project methods; consistent (history notes)"
+   },
+   {
+    "item": "stampeding (Kruh: 1883)",
+    "project": "Ngram FA 1856; stampede 1837",
+    "verdict": "confirms late; earlier than 1883"
+   },
+   {
+    "item": "improvised (Kruh: 1837)",
+    "project": "FA 1824; improvise 1816",
+    "verdict": "weakens"
+   },
+   {
+    "item": "exhilarating/advent/appliances (secondary attribution)",
+    "verdict": "contradicts (in print before 1822)"
+   },
+   {
+    "item": "extra late words",
+    "project": "grizzlies 1853, reliable 1843, financially 1830, objective point 1849; LR ~2,057:1",
+    "verdict": "extends"
+   },
+   {
+    "item": "one hand (style vs Marshall, Randolph, Tucker)",
+    "project": "GI 0.85, 0/900 different-author pairs",
+    "verdict": "confirms and extends"
+   },
+   {
+    "item": "punctuation and sentence-initial words (Kruh Figs. 3-4)",
+    "replication": {
+     "letters (beale_all)": {
+      "words": 2704,
+      "sentences": 91,
+      "mean_sentence_len": 29.71,
+      "pct_first_the": 6.59,
+      "pct_first_of": 0.0,
+      "pct_first_and": 0.0,
+      "commas_per_sentence": 2.82,
+      "semicolons_per_sentence": 0.044,
+      "negatives_per_1000w": 8.88
+     },
+     "letters + B2 plaintext (Kruh's 'Beale')": {
+      "words": 2859,
+      "sentences": 96,
+      "mean_sentence_len": 29.78,
+      "pct_first_the": 9.38,
+      "pct_first_of": 0.0,
+      "pct_first_and": 0.0,
+      "commas_per_sentence": 2.89,
+      "semicolons_per_sentence": 0.052,
+      "negatives_per_1000w": 8.74
+     },
+     "narrator": {
+      "words": 3969,
+      "sentences": 109,
+      "mean_sentence_len": 36.41,
+      "pct_first_the": 11.93,
+      "pct_first_of": 0.0,
+      "pct_first_and": 0.0,
+      "commas_per_sentence": 3.46,
+      "semicolons_per_sentence": 0.257,
+      "negatives_per_1000w": 13.35
+     },
+     "narrator + Morriss (Kruh's 'Ward')": {
+      "words": 4829,
+      "sentences": 141,
+      "mean_sentence_len": 34.25,
+      "pct_first_the": 12.06,
+      "pct_first_of": 0.71,
+      "pct_first_and": 0.0,
+      "commas_per_sentence": 3.3,
+      "semicolons_per_sentence": 0.241,
+      "negatives_per_1000w": 13.67
+     },
+     "morriss": {
+      "words": 860,
+      "sentences": 32,
+      "mean_sentence_len": 26.88,
+      "pct_first_the": 12.5,
+      "pct_first_of": 3.12,
+      "pct_first_and": 0.0,
+      "commas_per_sentence": 2.75,
+      "semicolons_per_sentence": 0.188,
+      "negatives_per_1000w": 15.12
+     },
+     "nickell_kruh_published": {
+      "Beale": {
+       "pct_first_the": 6.8,
+       "pct_first_of": 0.0,
+       "pct_first_and": 0.0,
+       "commas_per_sentence": 2.6,
+       "semicolons_per_sentence": 0.06,
+       "negatives_raw": 24
+      },
+      "Ward": {
+       "pct_first_the": 6.12,
+       "pct_first_of": 0.0,
+       "pct_first_and": 0.0,
+       "commas_per_sentence": 2.4,
+       "semicolons_per_sentence": 0.06,
+       "negatives_raw": 36
+      },
+      "source": "Kruh 1988, Cryptologia 12(4), Figs. 3-5, pp. 245-246 (NSA doc656729), summarizing Nickell 1982"
+     }
+    },
+    "verdict": "letters reproduce Nickell's Beale; 1885 narrator does not reproduce his Ward (semicolons 0.257 vs 0.06 per sentence)"
+   },
+   {
+    "item": "Ward Master Mason 1863; secret-vault allegory",
+    "verdict": "missed by project; U9"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "claimant": "J. W. Simpson (Eldorado Enterprises)",
+   "cipher": "B1",
+   "statement": "letter = ALPH[(n-1) mod 26]; stennos read from boxes on the worksheet (23 phrases in SIMPSON_PHRASES)",
+   "covered_by": "results/number_maps.md rule mod26 (B1 z -0.1, power 1.0)",
+   "quick_check": {
+    "S_ord": {
+     "real": 119.22288540255184,
+     "null_mean": 119.70958912240636,
+     "null_sd": 1.7734890209581342,
+     "z": -0.27443289138129207,
+     "p_low": 0.4002998500749625
+    },
+    "S_bag": {
+     "real": 80.24642149883506,
+     "null_mean": 82.81462793820147,
+     "null_sd": 1.1823750861740068,
+     "z": -2.1720742168855636,
+     "p_low": 0.01249375312343828
+    },
+    "negative_control_B2": {
+     "S_ord_z": -0.35540747331206224,
+     "S_ord_p_low": 0.3812375249500998,
+     "S_bag_z": -2.3534594363793473,
+     "S_bag_p_low": 0.00998003992015968
+    },
+    "secondary_block10_null": {
+     "B1": {
+      "S_ord": {
+       "z": 0.21865910831971488,
+       "p_low": 0.5944055944055944
+      },
+      "S_bag": {
+       "z": -1.2906143491979114,
+       "p_low": 0.0959040959040959
+      }
+     },
+     "B2": {
+      "S_ord": {
+       "z": 0.1745386629149725,
+       "p_low": 0.5584415584415584
+      },
+      "S_bag": {
+       "z": -2.2672127113206484,
+       "p_low": 0.008991008991008992
+      }
+     }
+    },
+    "positive_control_power": {
+     "window_2x": {
+      "S_ord": 1.0,
+      "S_bag": 1.0,
+      "either": 1.0
+     },
+     "window_4x": {
+      "S_ord": 1.0,
+      "S_bag": 0.87,
+      "either": 1.0
+     }
+    },
+    "verdict": "readings no more compact than in shuffled B1 (not supported)"
+   },
+   "status": "closed"
+  },
+  {
+   "claimant": "J. W. Simpson",
+   "cipher": "B1/B2/B3",
+   "statement": "numbers = distances and degrees of inclination from a western start",
+   "rule_given": false,
+   "status": "proposed (untestable until a rule is stated)"
+  },
+  {
+   "claimant": "J. W. Simpson",
+   "statement": "Peralta Stones '2=3-mine-18=7' = Beale timeline (2-year contract, March, 18 months, 7 months)",
+   "note": "pamphlet has 'two years', 'Early in March', 'eighteen months or more'; no 7; free numerology",
+   "status": "not testable cryptographically"
+  },
+  {
+   "claimant": "'TJ Beale'/willsmith",
+   "cipher": "B1, B3",
+   "statement": "DoI chart, English+French code words; stated values 44->N, 19->T, 440->I, 17->E, 829->U, 118->O; B3 starts 'Luc'",
+   "quick_check": {
+    "stated_values": [
+     {
+      "n": 44,
+      "stated": "n",
+      "source": "p2: '# 44 is already an N'",
+      "in_B1": true,
+      "in_B3": true,
+      "used_in_B2": true,
+      "beale_word": "nature",
+      "beale_letter": "n",
+      "matches_beale_n": true,
+      "matches_beale_n_pm1": true,
+      "matches_sequential_n_pm1": true,
+      "letter_in_beale_word": true
+     },
+     {
+      "n": 19,
+      "stated": "t",
+      "source": "p2: 'Then 19 is a T'",
+      "in_B1": true,
+      "in_B3": true,
+      "used_in_B2": true,
+      "beale_word": "which",
+      "beale_letter": "w",
+      "matches_beale_n": false,
+      "matches_beale_n_pm1": false,
+      "matches_sequential_n_pm1": false,
+      "letter_in_beale_word": false
+     },
+     {
+      "n": 440,
+      "stated": "i",
+      "source": "p2: '440 becomes the I in the code word AID'",
+      "in_B1": true,
+      "in_B3": false,
+      "used_in_B2": true,
+      "beale_word": "uncomfortable",
+      "beale_letter": "u",
+      "matches_beale_n": false,
+      "matches_beale_n_pm1": false,
+      "matches_sequential_n_pm1": false,
+      "letter_in_beale_word": false
+     },
+     {
+      "n": 17,
+      "stated": "e",
+      "source": "p2: '17 ... is an E in the code word THE'",
+      "in_B1": true,
+      "in_B3": true,
+      "used_in_B2": true,
+      "beale_word": "political",
+      "beale_letter": "p",
+      "matches_beale_n": false,
+      "matches_beale_n_pm1": false,
+      "matches_sequential_n_pm1": false,
+      "letter_in_beale_word": false
+     },
+     {
+      "n": 829,
+      "stated": "u",
+      "source": "p3: 'the U or 829 I didn't solve! I made it a U'",
+      "in_B1": true,
+      "in_B3": false,
+      "used_in_B2": false,
+      "beale_word": "legislate",
+      "beale_letter": "l",
+      "matches_beale_n": false,
+      "matches_beale_n_pm1": false,
+      "matches_sequential_n_pm1": false,
+      "letter_in_beale_word": false
+     },
+     {
+      "n": 118,
+      "stated": "o",
+      "source": "p3: '118 in rotund helps to make the \"O\" in bedford'",
+      "in_B1": true,
+      "in_B3": true,
+      "used_in_B2": true,
+      "beale_word": "deriving",
+      "beale_letter": "d",
+      "matches_beale_n": false,
+      "matches_beale_n_pm1": false,
+      "matches_sequential_n_pm1": false,
+      "letter_in_beale_word": false
+     }
+    ],
+    "n_stated": 6,
+    "n_contradict_DoI": 5,
+    "B3_first3_under_Beale_DoI": "aic",
+    "claimed_B3_first3": "luc",
+    "verdict": "no fixed DoI key: stated letter values contradict the DoI"
+   },
+   "status": "closed (deterministic)"
+  },
+  {
+   "claimant": "R. Grambihler",
+   "statement": "hoax arguments",
+   "quick_check": {
+    "B2_as_printed": {
+     "top15": [
+      [
+       807,
+       18
+      ],
+      [
+       7,
+       15
+      ],
+      [
+       140,
+       15
+      ],
+      [
+       106,
+       15
+      ],
+      [
+       138,
+       15
+      ],
+      [
+       37,
+       13
+      ],
+      [
+       47,
+       13
+      ],
+      [
+       44,
+       13
+      ],
+      [
+       33,
+       13
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       85,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       63,
+       11
+      ],
+      [
+       110,
+       11
+      ],
+      [
+       52,
+       10
+      ]
+     ],
+     "max_top15": 807,
+     "share_of_numbers_in_top15": 0.257
+    },
+    "B1": {
+     "top15": [
+      [
+       18,
+       8
+      ],
+      [
+       216,
+       7
+      ],
+      [
+       19,
+       7
+      ],
+      [
+       16,
+       6
+      ],
+      [
+       84,
+       6
+      ],
+      [
+       81,
+       6
+      ],
+      [
+       88,
+       6
+      ],
+      [
+       71,
+       5
+      ],
+      [
+       38,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       63,
+       5
+      ],
+      [
+       64,
+       5
+      ],
+      [
+       10,
+       5
+      ],
+      [
+       36,
+       5
+      ],
+      [
+       34,
+       5
+      ]
+     ],
+     "max_top15": 216,
+     "share_of_numbers_in_top15": 0.165
+    },
+    "B3": {
+     "top15": [
+      [
+       96,
+       13
+      ],
+      [
+       18,
+       11
+      ],
+      [
+       89,
+       10
+      ],
+      [
+       19,
+       9
+      ],
+      [
+       66,
+       9
+      ],
+      [
+       81,
+       8
+      ],
+      [
+       28,
+       7
+      ],
+      [
+       77,
+       7
+      ],
+      [
+       44,
+       7
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       82,
+       7
+      ],
+      [
+       84,
+       7
+      ],
+      [
+       65,
+       6
+      ],
+      [
+       48,
+       6
+      ],
+      [
+       218,
+       6
+      ]
+     ],
+     "max_top15": 218,
+     "share_of_numbers_in_top15": 0.194
+    },
+    "claimed": {
+     "B2_top": [
+      807,
+      18
+     ],
+     "B1_top": [
+      18,
+      8
+     ],
+     "B3_top": [
+      96,
+      13
+     ]
+    }
+   },
+   "status": "covered; counts verified"
+  }
+ ],
+ "proposed_ledger_rows": [
+  {
+   "id": "U1",
+   "cipher": "B1",
+   "hypothesis": "Simpson stacked alphabets + stennos",
+   "status": "closed",
+   "power": "1.00 (2x), 1.00/0.87 (4x)",
+   "best": "S_ord p 0.40; S_bag p 0.012 (B2 p 0.010)"
+  },
+  {
+   "id": "U2",
+   "cipher": "B1, B3",
+   "hypothesis": "TJ Beale DoI chart code words",
+   "status": "closed (deterministic)",
+   "best": "5/6 stated values contradict DoI; B3[0:3] -> aic"
+  },
+  {
+   "id": "U3",
+   "cipher": "B1",
+   "hypothesis": "numbers = distances and inclinations (Simpson)",
+   "status": "proposed (no rule)"
+  },
+  {
+   "id": "U4",
+   "cipher": "B2 data",
+   "hypothesis": "Innis B2 re-numbered (807 -> 818); web copies inherit",
+   "status": "proposed (extends H003)"
+  },
+  {
+   "id": "U5",
+   "cipher": "n/a",
+   "hypothesis": "Nickell's punctuation match holds on the 1885 narrator",
+   "status": "evidence against (pending primary)"
+  },
+  {
+   "id": "U6",
+   "cipher": "n/a",
+   "hypothesis": "Reavis wrote the papers",
+   "status": "proposed (extends H205)"
+  },
+  {
+   "id": "U7",
+   "cipher": "n/a",
+   "hypothesis": "Ward's grandfather James Risque dueled a Thomas Beale",
+   "status": "proposed (archival)"
+  },
+  {
+   "id": "U8",
+   "cipher": "B1",
+   "hypothesis": "Simpson's map: 81 at both margins, descending line of 11s on printed B1",
+   "status": "proposed (low)"
+  },
+  {
+   "id": "U9",
+   "cipher": "n/a",
+   "hypothesis": "Ward Master Mason; Masonic secret-vault allegory",
+   "status": "proposed (low)"
+  }
+ ]
+}

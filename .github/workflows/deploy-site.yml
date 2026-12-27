@@ -1,0 +1,51 @@
+# A push to main that touches the website builds it, uploads it to Cloudflare and tests the live site.
+# How the pieces fit together: site/README.md.
+name: Deploy the website
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "reports/artifact/**", ".github/workflows/deploy-site.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: production
+      url: https://bealecipher.com
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Get the videos
+        run: python3 site/get_videos.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Build, and stop if the videos are not the recorded ones
+        run: python3 site/build.py && git diff --exit-code site/src/videos.json
+
+      - name: Install the upload tool (exact versions, no install scripts)
+        run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: site
+
+      - name: Upload to Cloudflare
+        run: npx --no-install wrangler deploy
+        working-directory: site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Test the live site
+        run: python3 -I site/check.py --wait --forward bealetreasure.com

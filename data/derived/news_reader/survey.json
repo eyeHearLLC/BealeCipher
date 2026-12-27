@@ -1,0 +1,1645 @@
+[
+ {
+  "name": "kraken 7.3 + CATMuS-Print Large",
+  "kind": "line-level HTR/OCR engine (PyTorch) with a diachronic print recognition model",
+  "source_url": "https://zenodo.org/records/10592716",
+  "files": [
+   {
+    "url": "https://zenodo.org/api/records/10592716/files/catmus-print-fondue-large.mlmodel/content",
+    "bytes": 22874456,
+    "md5": "9ed1ed4a6c34e1f4b292b380bf9c5543"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/mittagessen/kraken/main/kraken/blla.mlmodel",
+    "bytes": 5047641,
+    "note": "default baseline segmenter, Apache-2.0 with the code; whether the 7.3 wheel bundles it is not confirmed"
+   },
+   {
+    "url": "https://files.pythonhosted.org/packages/61/44/63c4105f5d5c4f30e7a4195b6400037f45cb2c9f50ff9bbd877e1c58b061/kraken-7.3-py3-none-any.whl",
+    "bytes": 5029906
+   },
+   {
+    "url": "https://files.pythonhosted.org/packages/ee/90/1241e7db5ccc2455f8735bd6b1becfad39916206ad18001c4c0014d139e2/torch-2.14.0-cp314-cp314-macosx_14_0_arm64.whl",
+    "bytes": 127321431,
+    "note": "kraken 7.3 requires torch>=2.9,<=2.14"
+   }
+  ],
+  "variants": [
+   {
+    "name": "CATMuS-Print Small",
+    "url": "https://zenodo.org/api/records/10602307/files/catmus-print-fondue-small-2024-01-31.mlmodel/content",
+    "bytes": 1705182
+   },
+   {
+    "name": "CATMuS-Print Tiny",
+    "url": "https://zenodo.org/api/records/10602357/files/catmus-print-fondue-tiny-2024-01-31.mlmodel/content",
+    "bytes": 1183001
+   },
+   {
+    "name": "seg_news_1.0 (two-column 1848-1851 German-language newspaper segmenter, CC BY 4.0)",
+    "url": "https://zenodo.org/api/records/10783346/files/seg_news_1.0.mlmodel/content",
+    "bytes": 5250514
+   }
+  ],
+  "license_weights": "CC BY 4.0 (Zenodo record)",
+  "license_code": "kraken: Apache-2.0 (GitHub API, PyPI classifier)",
+  "hardware": "CPU (PyTorch); MPS possible through torch but not confirmed for kraken 7.3. Python 3.14 blocker: kraken pins coremltools~=9.0, which has no cp314 wheel on PyPI (cp310-cp313 only); a separate Python 3.10 venv (Homebrew python3.10 is present) avoids a source build.",
+  "speed": "estimate: ~600-800 lines per page, ~6 M lines for 8,850 pages; 10-30 lines/s on CPU for recognition, plus blla segmentation of a downscaled page at ~20-60 s/page, so roughly 100-250 h on 2 workers. No published figure found.",
+  "segmentation": "needs line segmentation (kraken blla, or seg_news); recognizes line by line",
+  "suitability": "Trained on French, Spanish, German, English, Corsican, Catalan, Latin, Italian prints from the 16th to the 21st century; transcription keeps the long s as an allograph (CATMuS guidelines), keeps u/v and i/j. Strong fit for roman type with long s; English is a minority of its training data (Zenodo description). Explicit word spaces come from the model, so split/merge behavior must be measured.",
+  "rank": 1
+ },
+ {
+  "name": "kraken 7.3 + McCATMuS v1",
+  "kind": "line-level HTR model for handwritten, printed and typewritten text",
+  "source_url": "https://zenodo.org/records/13788177",
+  "files": [
+   {
+    "url": "https://zenodo.org/api/records/13788177/files/McCATMuS_nfd_nofix_V1.mlmodel/content",
+    "bytes": 16173802,
+    "md5": "e531463f631303c700750784b4f9ed63"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/mittagessen/kraken/main/kraken/blla.mlmodel",
+    "bytes": 5047641,
+    "note": "default baseline segmenter, Apache-2.0 with the code; whether the 7.3 wheel bundles it is not confirmed"
+   },
+   {
+    "url": "https://files.pythonhosted.org/packages/61/44/63c4105f5d5c4f30e7a4195b6400037f45cb2c9f50ff9bbd877e1c58b061/kraken-7.3-py3-none-any.whl",
+    "bytes": 5029906
+   },
+   {
+    "url": "https://files.pythonhosted.org/packages/ee/90/1241e7db5ccc2455f8735bd6b1becfad39916206ad18001c4c0014d139e2/torch-2.14.0-cp314-cp314-macosx_14_0_arm64.whl",
+    "bytes": 127321431,
+    "note": "kraken 7.3 requires torch>=2.9,<=2.14"
+   }
+  ],
+  "license_weights": "CC BY 4.0",
+  "license_code": "Apache-2.0",
+  "hardware": "as kraken row",
+  "speed": "estimate: as kraken row",
+  "segmentation": "needs line segmentation",
+  "suitability": "Trained on the McCATMuS dataset: 180+ documents, 118,000 lines, 7 languages including English, early 16th century to present, mixing manuscripts, prints and typescripts (Zenodo description). Broader but less print-specific than CATMuS-Print."
+ },
+ {
+  "name": "kraken 7.3 + Gallicorpora+",
+  "kind": "line-level print model",
+  "source_url": "https://zenodo.org/records/7410529",
+  "files": [
+   {
+    "url": "https://zenodo.org/api/records/7410529/files/Gallicorpora+_best.mlmodel/content",
+    "bytes": 16216786,
+    "md5": "ff22c621126e2db524eb0315cd5ae808"
+   }
+  ],
+  "license_weights": "CC BY 4.0",
+  "license_code": "Apache-2.0",
+  "hardware": "as kraken row",
+  "speed": "estimate: as kraken row",
+  "segmentation": "needs line segmentation",
+  "suitability": "French prints of the 16th-19th century only (OCR17, FONDUE, Gallicorpora); 98.66% test score on French. Weak fit for English; listed for completeness. No English 18th/19th-century kraken print model (ECCO/EEBO-trained) was found on Zenodo."
+ },
+ {
+  "name": "Calamari 2.3.1 + calamari_models 2.2 antiqua_historical",
+  "kind": "line-level OCR (TensorFlow), 5-model voting ensemble",
+  "source_url": "https://github.com/Calamari-OCR/calamari_models/releases/tag/2.2",
+  "files": [
+   {
+    "url": "https://github.com/Calamari-OCR/calamari_models/releases/download/2.2/antiqua_historical.tar.gz",
+    "bytes": 30633782
+   },
+   {
+    "url": "https://files.pythonhosted.org/packages/48/06/63b888ed6ff2ba4db2409a52c5920656d4a53e056bcdd9e498ec13eff3de/calamari_ocr-2.3.1-py3-none-any.whl",
+    "bytes": 182925
+   },
+   {
+    "url": "tensorflow-2.22.0-cp314-cp314-macosx_12_0_arm64.whl (PyPI)",
+    "bytes": 245575727
+   }
+  ],
+  "variants": [
+   {
+    "name": "uw3-modern-english",
+    "url": "https://github.com/Calamari-OCR/calamari_models/releases/download/2.2/uw3-modern-english.tar.gz",
+    "bytes": 29897473
+   },
+   {
+    "name": "gt4histocr",
+    "url": "https://github.com/Calamari-OCR/calamari_models/releases/download/2.2/gt4histocr.tar.gz",
+    "bytes": 31159925
+   },
+   {
+    "name": "antiqua_historical_ligs",
+    "url": "https://github.com/Calamari-OCR/calamari_models/releases/download/2.2/antiqua_historical_ligs.tar.gz",
+    "bytes": 30368087
+   },
+   {
+    "name": "historical_french",
+    "url": "https://github.com/Calamari-OCR/calamari_models/releases/download/2.2/historical_french.tar.gz",
+    "bytes": 30257238
+   },
+   {
+    "name": "idiotikon",
+    "url": "https://github.com/Calamari-OCR/calamari_models/releases/download/2.2/idiotikon.tar.gz",
+    "bytes": 30474392
+   }
+  ],
+  "license_weights": "MIT (calamari_models repo LICENSE)",
+  "license_code": "GPL-3.0 (calamari-ocr on PyPI)",
+  "hardware": "CPU (TensorFlow); tensorflow-metal not checked. Dependency ocrd-fork-tfaip compatibility with Python 3.14 not checked.",
+  "speed": "estimate: 5-voter ensemble, roughly 20-60 lines/s on CPU; ~30-90 h for 6 M lines plus segmentation. No published figure found.",
+  "segmentation": "needs line segmentation (from kraken, tesseract or OCR-D); trained on OCRopus nlbin binarized lines, so needs matching binarization",
+  "suitability": "antiqua_historical: Antiqua portion of GT4HistOCR (early modern German and Latin prints, with long s); uw3-modern-english: UW3 modern English (no long s). Neither is English 1800s print."
+ },
+ {
+  "name": "tesseract 5.5.5 + tessdata_best eng",
+  "kind": "tesseract LSTM model, float (best) variant",
+  "source_url": "https://github.com/tesseract-ocr/tessdata_best",
+  "files": [
+   {
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/eng.traineddata",
+    "bytes": 15400601
+   }
+  ],
+  "license_weights": "Apache-2.0 (repo license, GitHub API)",
+  "license_code": "Apache-2.0",
+  "hardware": "CPU; tesseract already installed (Homebrew 5.5.5). Note: the installed /opt/homebrew/share/tessdata/eng.traineddata is 4,113,088 bytes (the fast-size integer model), so the M8.83 baseline did not use the best model.",
+  "speed": "estimate: best models are typically 2-4x slower than fast ones on CPU; no measured baseline time found in news_reocr.md",
+  "segmentation": "reads whole pages (own layout analysis), or columns/lines",
+  "suitability": "Trained by Google on rendered modern text in many fonts; no long s in the eng unicharset expected (not checked). Cheapest test: 15 MB, no new software.",
+  "rank": 3
+ },
+ {
+  "name": "tesseract + tessdata_best script/Latin, enm, lat",
+  "kind": "alternative tesseract models",
+  "source_url": "https://github.com/tesseract-ocr/tessdata_best",
+  "files": [
+   {
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/script/Latin.traineddata",
+    "bytes": 101402885
+   },
+   {
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/enm.traineddata",
+    "bytes": 13281564
+   },
+   {
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/lat.traineddata",
+    "bytes": 9705145
+   }
+  ],
+  "license_weights": "Apache-2.0",
+  "license_code": "Apache-2.0",
+  "hardware": "CPU",
+  "speed": "estimate: Latin script model is larger and slower than eng",
+  "segmentation": "whole page",
+  "suitability": "Latin: all Latin-script languages; enm: Middle English (1100-1500). Whether either contains the long s is not confirmed."
+ },
+ {
+  "name": "tesseract + UB Mannheim german_print (tesstrain)",
+  "kind": "tesseract LSTM model trained on historical German and Latin prints",
+  "source_url": "https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/german_print/",
+  "files": [
+   {
+    "url": "https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/german_print/tessdata_best/german_print_0.877_1254744_7309067.traineddata",
+    "bytes": 3517018
+   }
+  ],
+  "variants": [
+   {
+    "name": "frak2021-0.905 (Fraktur only)",
+    "url": "https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/tessdata_best/frak2021-0.905.traineddata",
+    "bytes": 3421140
+   },
+   {
+    "name": "GT4HistOCR tesseract model",
+    "url": "https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/GT4HistOCR/ (403 Forbidden)",
+    "bytes": null
+   }
+  ],
+  "license_weights": "not confirmed (no license file found in the listing)",
+  "license_code": "Apache-2.0",
+  "hardware": "CPU",
+  "speed": "as tesseract",
+  "segmentation": "whole page",
+  "suitability": "Mostly German and Latin prints of several periods, Antiqua and Fraktur, long s in the character set (listing). Language model and dictionary are German, so English word splitting is unknown. GT4HistOCR tesseract model: size not found (403)."
+ },
+ {
+  "name": "TrOCR large-printed (and base-printed)",
+  "kind": "transformer line recognizer (ViT encoder + text decoder), PyTorch/transformers",
+  "source_url": "https://huggingface.co/microsoft/trocr-large-printed",
+  "files": [
+   {
+    "url": "https://huggingface.co/microsoft/trocr-large-printed/resolve/9ff792d8e7c22061f2ee67e1ed2246b1f9ef1e98/config.json",
+    "bytes": 4209
+   },
+   {
+    "url": "https://huggingface.co/microsoft/trocr-large-printed/resolve/9ff792d8e7c22061f2ee67e1ed2246b1f9ef1e98/generation_config.json",
+    "bytes": 190
+   },
+   {
+    "url": "https://huggingface.co/microsoft/trocr-large-printed/resolve/9ff792d8e7c22061f2ee67e1ed2246b1f9ef1e98/merges.txt",
+    "bytes": 456318
+   },
+   {
+    "url": "https://huggingface.co/microsoft/trocr-large-printed/resolve/9ff792d8e7c22061f2ee67e1ed2246b1f9ef1e98/model.safetensors",
+    "bytes": 2432558500
+   },
+   {
+    "url": "https://huggingface.co/microsoft/trocr-large-printed/resolve/9ff792d8e7c22061f2ee67e1ed2246b1f9ef1e98/preprocessor_config.json",
+    "bytes": 224
+   },
+   {
+    "url": "https://huggingface.co/microsoft/trocr-large-printed/resolve/9ff792d8e7c22061f2ee67e1ed2246b1f9ef1e98/special_tokens_map.json",
+    "bytes": 772
+   },
+   {
+    "url": "https://huggingface.co/microsoft/trocr-large-printed/resolve/9ff792d8e7c22061f2ee67e1ed2246b1f9ef1e98/tokenizer_config.json",
+    "bytes": 1118
+   },
+   {
+    "url": "https://huggingface.co/microsoft/trocr-large-printed/resolve/9ff792d8e7c22061f2ee67e1ed2246b1f9ef1e98/vocab.json",
+    "bytes": 898822
+   }
+  ],
+  "variants": [
+   {
+    "name": "trocr-base-printed",
+    "files": [
+     {
+      "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/config.json",
+      "bytes": 4126
+     },
+     {
+      "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/generation_config.json",
+      "bytes": 190
+     },
+     {
+      "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/merges.txt",
+      "bytes": 456318
+     },
+     {
+      "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/model.safetensors",
+      "bytes": 1333384464
+     },
+     {
+      "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/preprocessor_config.json",
+      "bytes": 224
+     },
+     {
+      "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/special_tokens_map.json",
+      "bytes": 772
+     },
+     {
+      "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/tokenizer_config.json",
+      "bytes": 1118
+     },
+     {
+      "url": "https://huggingface.co/microsoft/trocr-base-printed/resolve/93450be3f1ed40a930690d951ef3932687cc1892/vocab.json",
+      "bytes": 898822
+     }
+    ],
+    "bytes": 1334746034
+   }
+  ],
+  "license_weights": "not confirmed: the Hugging Face card has no license tag; the code repository (microsoft/unilm) is MIT",
+  "license_code": "MIT (unilm); transformers Apache-2.0",
+  "hardware": "PyTorch CPU or MPS; ~558 M params (large), ~334 M (base)",
+  "speed": "estimate: autoregressive per line, ~3-10 lines/s on MPS, so ~170-550 h for 6 M lines",
+  "segmentation": "needs line segmentation (single text-line images)",
+  "suitability": "Fine-tuned on SROIE (scanned receipts, model card). Modern print only; poor expected fit for 1800s type with long s without fine-tuning."
+ },
+ {
+  "name": "PERO-OCR 0.8.0 + pero_eu_cz_print_newspapers_2022-09-26",
+  "kind": "full pipeline: layout, line detection, line OCR, optional LM (PyTorch)",
+  "source_url": "https://github.com/DCGM/pero-ocr",
+  "files": [
+   {
+    "url": "https://nextcloud.fit.vutbr.cz/s/NtAbHTNkZFpapdJ/download",
+    "bytes": 363408419,
+    "filename": "pero_eu_cz_print_newspapers_2022-09-26.zip"
+   },
+   {
+    "url": "https://files.pythonhosted.org/packages/36/7e/a2b7384a900245eb0a051b0dc31df15e95cfb7b5fe94aebbac66e858a32b/pero_ocr-0.8.0-py3-none-any.whl",
+    "bytes": 123734
+   }
+  ],
+  "license_weights": "not stated on the README or share page (not confirmed)",
+  "license_code": "BSD-3-Clause",
+  "hardware": "PyTorch; README targets CUDA; CPU works; MPS not confirmed",
+  "speed": "estimate: page-level pipeline, several minutes per 150 MP page on CPU; 300+ h total",
+  "segmentation": "whole pages (own layout and line detection)",
+  "suitability": "General European print, specialized for low-quality Czech newspapers from microfilm (README). Newspaper layout is a plus; English and long s coverage not documented. Newer engines are only on the PERO web service (not usable here)."
+ },
+ {
+  "name": "olmOCR-2-7B-1025 (MLX 4-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit",
+  "original_repo": "https://huggingface.co/allenai/olmOCR-2-7B-1025",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/added_tokens.json",
+    "bytes": 605
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/chat_template.json",
+    "bytes": 1050
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/config.json",
+    "bytes": 3946
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/generation_config.json",
+    "bytes": 260
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/merges.txt",
+    "bytes": 1671853
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/model-00001-of-00002.safetensors",
+    "bytes": 5330941330
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/model-00002-of-00002.safetensors",
+    "bytes": 306561371
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/model.safetensors.index.json",
+    "bytes": 57655
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/preprocessor_config.json",
+    "bytes": 350
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/special_tokens_map.json",
+    "bytes": 613
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/tokenizer.json",
+    "bytes": 11421896
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/tokenizer_config.json",
+    "bytes": 5702
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/video_preprocessor_config.json",
+    "bytes": 907
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-4bit/resolve/900733d76231a468d908b785a3b23881b09d9adb/vocab.json",
+    "bytes": 2776833
+   }
+  ],
+  "total_bytes": 5653444371,
+  "variants": [
+   {
+    "repo": "mlx-community/olmOCR-2-7B-1025-8bit",
+    "bytes": 9461124964,
+    "files": [
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/added_tokens.json",
+      "bytes": 605
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/chat_template.jinja",
+      "bytes": 1017
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/chat_template.json",
+      "bytes": 1050
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/config.json",
+      "bytes": 9054
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/generation_config.json",
+      "bytes": 260
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/merges.txt",
+      "bytes": 1671853
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/model-00001-of-00002.safetensors",
+      "bytes": 5326987104
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/model-00002-of-00002.safetensors",
+      "bytes": 4118157240
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/model.safetensors.index.json",
+      "bytes": 57655
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/preprocessor_config.json",
+      "bytes": 829
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/special_tokens_map.json",
+      "bytes": 613
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/tokenizer.json",
+      "bytes": 11421896
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/tokenizer_config.json",
+      "bytes": 4730
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/video_preprocessor_config.json",
+      "bytes": 955
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/olmOCR-2-7B-1025-8bit/resolve/2c8072b3179f86df2090de9d511ec5b7ad72ed0a/vocab.json",
+      "bytes": 2776833
+     }
+    ]
+   }
+  ],
+  "license_weights": "Apache-2.0 (card; base Qwen2.5-VL-7B-Instruct Apache-2.0)",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). 7B 4-bit decode ~30-45 tok/s on M1 Max, so ~400-600 h plus image prefill; ~3-4 weeks continuous",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "Qwen2.5-VL-7B fine-tuned on olmOCR-mix-1025 (PDF pages) plus GRPO RL. olmOCR-bench 'Old Scans' 48.3 vs 82.3 overall (model card): weakest category is old scans. Expects a page rendered at 1288 px long edge (card), so needs tiling. Outputs Markdown; may normalize spelling."
+ },
+ {
+  "name": "Qwen3-VL-8B-Instruct (MLX 4-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit",
+  "original_repo": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/added_tokens.json",
+    "bytes": 707
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/chat_template.jinja",
+    "bytes": 5292
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/chat_template.json",
+    "bytes": 5499
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/config.json",
+    "bytes": 7140
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/generation_config.json",
+    "bytes": 269
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/merges.txt",
+    "bytes": 1671853
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/model-00001-of-00002.safetensors",
+    "bytes": 5353972197
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/model-00002-of-00002.safetensors",
+    "bytes": 406693049
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/model.safetensors.index.json",
+    "bytes": 67759
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/preprocessor_config.json",
+    "bytes": 782
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/special_tokens_map.json",
+    "bytes": 613
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/tokenizer.json",
+    "bytes": 11422654
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/tokenizer_config.json",
+    "bytes": 5445
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/video_preprocessor_config.json",
+    "bytes": 817
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-4bit/resolve/defcdea7cc7a4b0858fea563cbbce171d328e457/vocab.json",
+    "bytes": 2776833
+   }
+  ],
+  "total_bytes": 5776630909,
+  "variants": [
+   {
+    "repo": "mlx-community/Qwen3-VL-8B-Instruct-8bit",
+    "bytes": 9871844676,
+    "files": [
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/added_tokens.json",
+      "bytes": 707
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/chat_template.jinja",
+      "bytes": 5292
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/chat_template.json",
+      "bytes": 5499
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/config.json",
+      "bytes": 7140
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/generation_config.json",
+      "bytes": 269
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/merges.txt",
+      "bytes": 1671853
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/model-00001-of-00002.safetensors",
+      "bytes": 5343910279
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/model-00002-of-00002.safetensors",
+      "bytes": 4511968734
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/model.safetensors.index.json",
+      "bytes": 67759
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/preprocessor_config.json",
+      "bytes": 782
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/special_tokens_map.json",
+      "bytes": 613
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/tokenizer.json",
+      "bytes": 11422654
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/tokenizer_config.json",
+      "bytes": 5445
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/video_preprocessor_config.json",
+      "bytes": 817
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-8B-Instruct-8bit/resolve/a0093b9b5fda6f76ddd4a462c6830ae7c4fe47ec/vocab.json",
+      "bytes": 2776833
+     }
+    ]
+   },
+   {
+    "repo": "mlx-community/Qwen3-VL-4B-Instruct-4bit",
+    "bytes": 3109729929,
+    "files": [
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/added_tokens.json",
+      "bytes": 707
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/chat_template.jinja",
+      "bytes": 5292
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/chat_template.json",
+      "bytes": 5502
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/config.json",
+      "bytes": 7137
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/generation_config.json",
+      "bytes": 269
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/merges.txt",
+      "bytes": 1671853
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/model.safetensors",
+      "bytes": 3093767283
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/model.safetensors.index.json",
+      "bytes": 64742
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/preprocessor_config.json",
+      "bytes": 782
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/special_tokens_map.json",
+      "bytes": 613
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/tokenizer.json",
+      "bytes": 11422654
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/tokenizer_config.json",
+      "bytes": 5445
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/video_preprocessor_config.json",
+      "bytes": 817
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-4bit/resolve/2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b/vocab.json",
+      "bytes": 2776833
+     }
+    ]
+   },
+   {
+    "repo": "mlx-community/Qwen3-VL-4B-Instruct-8bit",
+    "bytes": 5120866453,
+    "files": [
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/added_tokens.json",
+      "bytes": 707
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/chat_template.jinja",
+      "bytes": 5292
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/chat_template.json",
+      "bytes": 5502
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/config.json",
+      "bytes": 7137
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/generation_config.json",
+      "bytes": 269
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/merges.txt",
+      "bytes": 1671853
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/model.safetensors",
+      "bytes": 5104903807
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/model.safetensors.index.json",
+      "bytes": 64742
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/preprocessor_config.json",
+      "bytes": 782
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/special_tokens_map.json",
+      "bytes": 613
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/tokenizer.json",
+      "bytes": 11422654
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/tokenizer_config.json",
+      "bytes": 5445
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/video_preprocessor_config.json",
+      "bytes": 817
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen3-VL-4B-Instruct-8bit/resolve/0943db6e15185b86be368d3cf0704aec740b142b/vocab.json",
+      "bytes": 2776833
+     }
+    ]
+   }
+  ],
+  "license_weights": "Apache-2.0",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). 8B 4-bit ~30-40 tok/s, ~450-600 h plus prefill",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "General VLM; card claims OCR in 32 languages, 'better with rare/ancient characters'. No specific 1800s English training data documented. Risk: silent modernization (ſ to s, spelling) and dropped or repeated lines.",
+  "rank": 2
+ },
+ {
+  "name": "Qwen2.5-VL-7B-Instruct (MLX 4-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+  "original_repo": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/added_tokens.json",
+    "bytes": 605
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/chat_template.json",
+    "bytes": 1050
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/config.json",
+    "bytes": 1660
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/merges.txt",
+    "bytes": 1671853
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/model-00001-of-00002.safetensors",
+    "bytes": 5330940405
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/model-00002-of-00002.safetensors",
+    "bytes": 306561369
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/model.safetensors.index.json",
+    "bytes": 107528
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/preprocessor_config.json",
+    "bytes": 350
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/special_tokens_map.json",
+    "bytes": 613
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/tokenizer.json",
+    "bytes": 11421896
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/tokenizer_config.json",
+    "bytes": 7256
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-4bit/resolve/fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b/vocab.json",
+    "bytes": 2776833
+   }
+  ],
+  "total_bytes": 5653491418,
+  "variants": [
+   {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-8bit",
+    "bytes": 8960142670,
+    "files": [
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/added_tokens.json",
+      "bytes": 605
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/chat_template.json",
+      "bytes": 1050
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/config.json",
+      "bytes": 1631
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/merges.txt",
+      "bytes": 1671853
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/model-00001-of-00002.safetensors",
+      "bytes": 5321249820
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/model-00002-of-00002.safetensors",
+      "bytes": 3622880403
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/model.safetensors.index.json",
+      "bytes": 130360
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/preprocessor_config.json",
+      "bytes": 350
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/special_tokens_map.json",
+      "bytes": 613
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/tokenizer.json",
+      "bytes": 11421896
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/tokenizer_config.json",
+      "bytes": 7256
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-7B-Instruct-8bit/resolve/cb8e0fbe4aa086c19a3d8aaa43e79919594611f9/vocab.json",
+      "bytes": 2776833
+     }
+    ]
+   }
+  ],
+  "license_weights": "Apache-2.0",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). similar to olmOCR-2",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "General VLM, predecessor of Qwen3-VL and base of olmOCR-2; no period-print training documented."
+ },
+ {
+  "name": "Qwen3.5-9B (MLX 4-bit, natively multimodal)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit",
+  "original_repo": "https://huggingface.co/Qwen/Qwen3.5-9B",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/chat_template.jinja",
+    "bytes": 7756
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/config.json",
+    "bytes": 3331
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/model-00001-of-00002.safetensors",
+    "bytes": 5349771222
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/model-00002-of-00002.safetensors",
+    "bytes": 600449850
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/model.safetensors.index.json",
+    "bytes": 123592
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/preprocessor_config.json",
+    "bytes": 390
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/processor_config.json",
+    "bytes": 1300
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/tokenizer.json",
+    "bytes": 19989343
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/tokenizer_config.json",
+    "bytes": 1139
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/video_preprocessor_config.json",
+    "bytes": 385
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit/resolve/8b2b98c00a6b4d291155e4890773ca8f769aee53/vocab.json",
+    "bytes": 6722759
+   }
+  ],
+  "total_bytes": 5977071067,
+  "variants": [],
+  "license_weights": "Apache-2.0",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). ~30-40 tok/s",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "Newer (2026-03) general multimodal model; pipeline tag image-text-to-text. mlx-vlm support assumed from the mlx-community conversion, not confirmed. No OCR-specific claims checked."
+ },
+ {
+  "name": "PaddleOCR-VL 1.8 (MLX 8-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit",
+  "original_repo": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/added_tokens.json",
+    "bytes": 25435
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/chat_template.jinja",
+    "bytes": 1474
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/config.json",
+    "bytes": 2701
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/configuration_paddleocr_vl.py",
+    "bytes": 8104
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/generation_config.json",
+    "bytes": 133
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/image_processing_paddleocr_vl.py",
+    "bytes": 25032
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/model.safetensors",
+    "bytes": 1088866630
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/model.safetensors.index.json",
+    "bytes": 69880
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/modeling_paddleocr_vl.py",
+    "bytes": 110957
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/preprocessor_config.json",
+    "bytes": 641
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/processing_paddleocr_vl.py",
+    "bytes": 12253
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/processor_config.json",
+    "bytes": 609
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/special_tokens_map.json",
+    "bytes": 1152
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/tokenizer.json",
+    "bytes": 11189060
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-8bit/resolve/4c7db27f2445ca044fd9fca33096ad1e1733e166/tokenizer_config.json",
+    "bytes": 950
+   }
+  ],
+  "total_bytes": 1100315011,
+  "variants": [
+   {
+    "repo": "mlx-community/PaddleOCR-VL-1.8-bf16",
+    "bytes": 1822687068,
+    "files": [
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/added_tokens.json",
+      "bytes": 25435
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/chat_template.jinja",
+      "bytes": 1474
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/config.json",
+      "bytes": 2496
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/configuration_paddleocr_vl.py",
+      "bytes": 8104
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/generation_config.json",
+      "bytes": 133
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/image_processing_paddleocr_vl.py",
+      "bytes": 25032
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/model.safetensors",
+      "bytes": 1811260812
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/model.safetensors.index.json",
+      "bytes": 36584
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/modeling_paddleocr_vl.py",
+      "bytes": 110957
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/preprocessor_config.json",
+      "bytes": 641
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/processing_paddleocr_vl.py",
+      "bytes": 12253
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/processor_config.json",
+      "bytes": 609
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/special_tokens_map.json",
+      "bytes": 1152
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/tokenizer.json",
+      "bytes": 11189060
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/PaddleOCR-VL-1.8-bf16/resolve/219fa00947a7e8b1af42acf87fe7ad0ab0c29198/tokenizer_config.json",
+      "bytes": 950
+     }
+    ]
+   }
+  ],
+  "license_weights": "Apache-2.0",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). ~100-150 tok/s, ~120-170 h plus prefill",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "0.9B document parser (NaViT encoder + ERNIE-4.5-0.3B); 109 languages per Paddle docs (not re-checked). Full pipeline also uses PP-DocLayout (212 MB in the original repo). No historical-print data documented."
+ },
+ {
+  "name": "GLM-OCR (MLX 8-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/GLM-OCR-8bit",
+  "original_repo": "https://huggingface.co/zai-org/GLM-OCR",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/GLM-OCR-8bit/resolve/350a346bea43468bcd202abb833f7d32e9a17237/chat_template.jinja",
+    "bytes": 4606
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GLM-OCR-8bit/resolve/350a346bea43468bcd202abb833f7d32e9a17237/config.json",
+    "bytes": 2080
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GLM-OCR-8bit/resolve/350a346bea43468bcd202abb833f7d32e9a17237/generation_config.json",
+    "bytes": 165
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GLM-OCR-8bit/resolve/350a346bea43468bcd202abb833f7d32e9a17237/model.safetensors",
+    "bytes": 1583785269
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GLM-OCR-8bit/resolve/350a346bea43468bcd202abb833f7d32e9a17237/model.safetensors.index.json",
+    "bytes": 55990
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GLM-OCR-8bit/resolve/350a346bea43468bcd202abb833f7d32e9a17237/preprocessor_config.json",
+    "bytes": 367
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GLM-OCR-8bit/resolve/350a346bea43468bcd202abb833f7d32e9a17237/processor_config.json",
+    "bytes": 597
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GLM-OCR-8bit/resolve/350a346bea43468bcd202abb833f7d32e9a17237/tokenizer.json",
+    "bytes": 6838609
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GLM-OCR-8bit/resolve/350a346bea43468bcd202abb833f7d32e9a17237/tokenizer_config.json",
+    "bytes": 1066
+   }
+  ],
+  "total_bytes": 1590688749,
+  "variants": [
+   {
+    "repo": "mlx-community/GLM-OCR-bf16",
+    "bytes": 2221758836,
+    "files": [
+     {
+      "url": "https://huggingface.co/mlx-community/GLM-OCR-bf16/resolve/24f15402e83baa0a80eeeaecf5480e172abc6f2e/chat_template.jinja",
+      "bytes": 4606
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/GLM-OCR-bf16/resolve/24f15402e83baa0a80eeeaecf5480e172abc6f2e/config.json",
+      "bytes": 1875
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/GLM-OCR-bf16/resolve/24f15402e83baa0a80eeeaecf5480e172abc6f2e/generation_config.json",
+      "bytes": 165
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/GLM-OCR-bf16/resolve/24f15402e83baa0a80eeeaecf5480e172abc6f2e/model.safetensors",
+      "bytes": 2214872319
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/GLM-OCR-bf16/resolve/24f15402e83baa0a80eeeaecf5480e172abc6f2e/model.safetensors.index.json",
+      "bytes": 39232
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/GLM-OCR-bf16/resolve/24f15402e83baa0a80eeeaecf5480e172abc6f2e/preprocessor_config.json",
+      "bytes": 367
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/GLM-OCR-bf16/resolve/24f15402e83baa0a80eeeaecf5480e172abc6f2e/processor_config.json",
+      "bytes": 597
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/GLM-OCR-bf16/resolve/24f15402e83baa0a80eeeaecf5480e172abc6f2e/tokenizer.json",
+      "bytes": 6838609
+     },
+     {
+      "url": "https://huggingface.co/mlx-community/GLM-OCR-bf16/resolve/24f15402e83baa0a80eeeaecf5480e172abc6f2e/tokenizer_config.json",
+      "bytes": 1066
+     }
+    ]
+   }
+  ],
+  "license_weights": "MIT (card); its layout stage PP-DocLayoutV3 is Apache-2.0",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "card: 0.67 images/s for images on server GPU (not M1). estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). estimate on M1 Max ~100-150 tok/s, ~120-170 h",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "0.9B document OCR, OmniDocBench v1.5 94.62 (card). Modern documents; no historical print data documented."
+ },
+ {
+  "name": "DeepSeek-OCR-2 (MLX 8-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit",
+  "original_repo": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/chat_template.jinja",
+    "bytes": 191
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/config.json",
+    "bytes": 3272
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/configuration_deepseek_v2.py",
+    "bytes": 10646
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/conversation.py",
+    "bytes": 9253
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/deepencoderv2.py",
+    "bytes": 36299
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/model.safetensors",
+    "bytes": 4026836549
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/model.safetensors.index.json",
+    "bytes": 74152
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/modeling_deepseekocr2.py",
+    "bytes": 39226
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/modeling_deepseekv2.py",
+    "bytes": 82224
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/processor_config.json",
+    "bytes": 460
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/special_tokens_map.json",
+    "bytes": 801
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/tokenizer.json",
+    "bytes": 9979544
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/DeepSeek-OCR-2-8bit/resolve/17e005594620469a9aca994d21834f9886cc0b69/tokenizer_config.json",
+    "bytes": 577
+   }
+  ],
+  "total_bytes": 4037073194,
+  "variants": [],
+  "license_weights": "Apache-2.0 (DeepSeek-OCR v1: MIT)",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). ~60-90 tok/s (MoE, ~0.6B active) estimate",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "Compressed vision-token document OCR (~3B MoE decoder). Modern documents; no period print documented."
+ },
+ {
+  "name": "dots.ocr (MLX 8-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/dots.ocr-8bit",
+  "original_repo": "https://huggingface.co/dots-studio/dots.ocr",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/chat_template.jinja",
+    "bytes": 1081
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/chat_template.json",
+    "bytes": 1109
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/config.json",
+    "bytes": 1704
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/configuration_dots.py",
+    "bytes": 3038
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/generation_config.json",
+    "bytes": 74
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/model.safetensors",
+    "bytes": 4412602873
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/model.safetensors.index.json",
+    "bytes": 83910
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/modeling_dots_ocr.py",
+    "bytes": 4981
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/modeling_dots_ocr_vllm.py",
+    "bytes": 17510
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/modeling_dots_vision.py",
+    "bytes": 20040
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/preprocessor_config.json",
+    "bytes": 432
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/processor_config.json",
+    "bytes": 724
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/special_tokens_map.json",
+    "bytes": 494
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/tokenizer.json",
+    "bytes": 11426251
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/tokenizer_config.json",
+    "bytes": 702
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/dots.ocr-8bit/resolve/40801dad7b2a24e5fe4f8fd8f4541708885d0454/vocab.json",
+    "bytes": 2776833
+   }
+  ],
+  "total_bytes": 4426941756,
+  "variants": [],
+  "license_weights": "MIT tag on card, but the original repo also ships a custom 'dots.ocr LICENSE AGREEMENT' file (not reviewed)",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). ~60-90 tok/s estimate",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "1.7B LLM + vision encoder layout-and-text parser; multilingual modern documents."
+ },
+ {
+  "name": "Nanonets-OCR2-3B (MLX 8-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit",
+  "original_repo": "https://huggingface.co/nanonets/Nanonets-OCR2-3B",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/added_tokens.json",
+    "bytes": 605
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/chat_template.jinja",
+    "bytes": 1017
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/config.json",
+    "bytes": 9293
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/generation_config.json",
+    "bytes": 214
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/merges.txt",
+    "bytes": 1671853
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/model.safetensors",
+    "bytes": 4616570154
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/model.safetensors.index.json",
+    "bytes": 65484
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/preprocessor_config.json",
+    "bytes": 829
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/special_tokens_map.json",
+    "bytes": 613
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/tokenizer.json",
+    "bytes": 11421896
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/tokenizer_config.json",
+    "bytes": 4756
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/video_preprocessor_config.json",
+    "bytes": 955
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/Nanonets-OCR2-3B-8bit/resolve/7244882aca624f48846f672e78f867024cda8707/vocab.json",
+    "bytes": 2776833
+   }
+  ],
+  "total_bytes": 4632524502,
+  "variants": [],
+  "license_weights": "not confirmed: no license tag on either card; base Qwen2.5-VL-3B-Instruct is under the Qwen Research License (non-commercial)",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). ~60-80 tok/s estimate",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "Qwen2.5-VL-3B fine-tune for Markdown document conversion; modern documents."
+ },
+ {
+  "name": "GOT-OCR 2.0 (MLX 8-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit",
+  "original_repo": "https://huggingface.co/stepfun-ai/GOT-OCR2_0",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/config.json",
+    "bytes": 1390
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/generation_config.json",
+    "bytes": 117
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/got_vision_b.py",
+    "bytes": 16106
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/model.safetensors",
+    "bytes": 686356645
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/model.safetensors.index.json",
+    "bytes": 65900
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/modeling_GOT.py",
+    "bytes": 33771
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/qwen.tiktoken",
+    "bytes": 2561218
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/render_tools.py",
+    "bytes": 1992
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/special_tokens_map.json",
+    "bytes": 149
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/tokenization_qwen.py",
+    "bytes": 9470
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/GOT-OCR2_0-8bit/resolve/e92459d41f90e353225329a5379f74dcadc25107/tokenizer_config.json",
+    "bytes": 372
+   }
+  ],
+  "total_bytes": 689047130,
+  "variants": [],
+  "license_weights": "Apache-2.0 (mlx card); original card license tag apache-2.0",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). ~150+ tok/s estimate",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "580M end-to-end OCR (2024); plain and formatted OCR, English and Chinese; older and weaker than 2025-26 models."
+ },
+ {
+  "name": "Chandra (MLX 8-bit)",
+  "kind": "vision-language model run locally with mlx-vlm 0.8.4 (MLX/Metal)",
+  "source_url": "https://huggingface.co/mlx-community/chandra-8bit",
+  "original_repo": "https://huggingface.co/datalab-to/chandra",
+  "files": [
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/added_tokens.json",
+    "bytes": 707
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/chat_template.jinja",
+    "bytes": 5292
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/config.json",
+    "bytes": 7343
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/generation_config.json",
+    "bytes": 213
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/merges.txt",
+    "bytes": 1671853
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/model-00001-of-00002.safetensors",
+    "bytes": 5343910279
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/model-00002-of-00002.safetensors",
+    "bytes": 4511968734
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/model.safetensors.index.json",
+    "bytes": 67795
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/preprocessor_config.json",
+    "bytes": 782
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/special_tokens_map.json",
+    "bytes": 613
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/tokenizer.json",
+    "bytes": 11422654
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/tokenizer_config.json",
+    "bytes": 5445
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/video_preprocessor_config.json",
+    "bytes": 817
+   },
+   {
+    "url": "https://huggingface.co/mlx-community/chandra-8bit/resolve/a4160435a5fd791b20e51dcc8aab895a61613c16/vocab.json",
+    "bytes": 2776833
+   }
+  ],
+  "total_bytes": 9871839360,
+  "variants": [],
+  "license_weights": "OpenRAIL (modified; repo LICENSE has use and revenue limits, not reviewed in full)",
+  "license_code": "mlx-vlm: MIT; mlx 0.32.5 and mlx-metal 0.32.5 already installed in .venv",
+  "hardware": "MLX on the M1 Max GPU (Metal); must run outside the command sandbox. mlx-vlm wheel 4,040,174 bytes, plus missing deps (transformers 5.27.0 wheel 14,023,720; opencv-python 25,824,349; datasets, mlx-audio, llguidance and others).",
+  "speed": "estimate: ~62 M output tokens for 2,213 issues (20,000 words/issue at ~1.4 tokens/word). as Qwen3-VL-8B 8-bit, ~20-25 tok/s",
+  "segmentation": "reads image regions; a 10,600 x 14,700 page must be cut into column tiles (model input is ~1-4 MP)",
+  "suitability": "Qwen3-VL-8B fine-tune for document OCR with layout (Datalab). Modern documents."
+ },
+ {
+  "name": "Anthropic Claude API (Opus 5.5, Sonnet 5.5, Haiku 5.5)",
+  "kind": "API vision model",
+  "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "files": [],
+  "license_weights": "proprietary API",
+  "license_code": "n/a",
+  "pricing": {
+   "read": "2026-12-10",
+   "per_MTok_input_output": {
+    "Opus 5.5": [
+     4,
+     20
+    ],
+    "Sonnet 5.5": [
+     2,
+     10
+    ],
+    "Haiku 5.5 (prompt <=100k)": [
+     0.1,
+     0.5
+    ],
+    "Haiku 4.5": [
+     1,
+     5
+    ]
+   },
+   "batch": "50% off: Opus 5.5 2/10, Sonnet 5.5 1/5, Haiku 5.5 0.05/0.25"
+  },
+  "image_tokens": "ceil(w/28) x ceil(h/28) visual tokens (28x28 patches). High-resolution tier (Claude 4.7 and later): max long edge 2,576 px, max 4,784 tokens per image; standard tier: 1,568 px / 1,568 tokens. Max 8000x8000 px; above 20 images per request, keep each side <= 3,000 px. Source: https://platform.claude.com/docs/en/build-with-claude/vision (read 2026-12-10)",
+  "cost_estimate": "estimate: ~7 tiles of 2576x1456 per page, ~33k input tokens/page, ~300 M input tokens total. Batch: Haiku 5.5 ~$35, Sonnet 5.5 ~$650, Opus 5.5 ~$1,300.",
+  "hardware": "remote",
+  "speed": "batch API, throughput bound by rate limits",
+  "segmentation": "regions/tiles",
+  "suitability": "Strong general reading of historical print; risk of silent normalization and dropped lines must be measured. No images may be sent in this phase. Cost estimate assumes each page read at ~300 dpi equivalent (~22 MP) cut into tiles, ~62-71 M output tokens in all (text ~20,000 words/issue), batch prices."
+ },
+ {
+  "name": "Google Gemini API (Gemini 4 Carbon/Neon/Hydrogen; Gemini 3.x Pro/Flash/Flash-Lite)",
+  "kind": "API vision model",
+  "source_url": "https://aistudio.google.com/docs/pricing",
+  "files": [],
+  "license_weights": "proprietary API",
+  "license_code": "n/a",
+  "pricing": {
+   "read": "2026-12-10",
+   "per_MTok_input_output": {
+    "Gemini 4 Carbon": [
+     4,
+     20
+    ],
+    "Gemini 4 Neon": [
+     3,
+     15
+    ],
+    "Gemini 4 Hydrogen": [
+     1.5,
+     7.5
+    ],
+    "Gemini 3.1 Pro Preview (<=200k)": [
+     2,
+     12
+    ],
+    "Gemini 3.8 Flash / 3.6 Flash (through 2026-12-31; doubles 2027-01-01)": [
+     0.75,
+     3.75
+    ],
+    "Gemini 3.5 Flash-Lite": [
+     0.3,
+     2.5
+    ],
+    "Gemini 2.5 Flash-Lite": [
+     0.1,
+     0.4
+    ]
+   },
+   "batch": "50% off"
+  },
+  "image_tokens": "Gemini 3 and 4: fixed per image by media_resolution: low 280, medium 560, high/default 1,120, ultra_high 2,240 tokens (https://aistudio.google.com/docs/media-resolution, read 2026-12-10). Resizing rule not documented, so small tiles are needed for dense newspaper text.",
+  "cost_estimate": "estimate: ~24 tiles/page at ultra_high, ~210 M input tokens. Batch: 3.6/3.8 Flash ~$200 (before 2027-01-01), Gemini 4 Hydrogen ~$400, Carbon ~$1,100.",
+  "hardware": "remote",
+  "speed": "batch API",
+  "segmentation": "tiles",
+  "suitability": "No images may be sent in this phase. Cost estimate assumes each page read at ~300 dpi equivalent (~22 MP) cut into tiles, ~62-71 M output tokens in all (text ~20,000 words/issue), batch prices."
+ },
+ {
+  "name": "OpenAI API (gpt-6.2-astra, gpt-6.2-sol, gpt-5.4-mini/nano)",
+  "kind": "API vision model",
+  "source_url": "https://developers.openai.com/api/docs/pricing",
+  "files": [],
+  "license_weights": "proprietary API",
+  "license_code": "n/a",
+  "pricing": {
+   "read": "2026-12-10",
+   "per_MTok_input_output": {
+    "gpt-6.2-astra": [
+     8,
+     40
+    ],
+    "gpt-6.2-sol": [
+     2,
+     10
+    ],
+    "gpt-5.4-mini": [
+     0.75,
+     4.5
+    ],
+    "gpt-5.4-nano": [
+     0.2,
+     1.25
+    ]
+   },
+   "batch": "50% off"
+  },
+  "image_tokens": "32x32 patches, tokens = ceil(patches x 1.2) for current models; 'high' detail caps at 2,500 patches (2048 px side); 'original' up to 10,000 patches/6000 px (gpt-5.4, 5.5) or native size (gpt-6-astra, gpt-5.6); reject above 30,000 patches (https://developers.openai.com/api/docs/guides/images-vision, read 2026-12-10)",
+  "cost_estimate": "estimate: ~26k input tokens/page, ~230 M total. Batch: gpt-5.4-nano ~$65, gpt-6.2-sol ~$570, gpt-6.2-astra ~$2,300.",
+  "hardware": "remote",
+  "speed": "batch API",
+  "segmentation": "tiles or full page at 'original'",
+  "suitability": "No images may be sent in this phase. Cost estimate assumes each page read at ~300 dpi equivalent (~22 MP) cut into tiles, ~62-71 M output tokens in all (text ~20,000 words/issue), batch prices."
+ },
+ {
+  "name": "Mistral OCR (OCR 4.1 / OCR 3)",
+  "kind": "API document OCR, priced per page",
+  "source_url": "https://docs.mistral.ai/inference/pricing",
+  "files": [],
+  "license_weights": "proprietary API",
+  "license_code": "n/a",
+  "pricing": {
+   "read": "2026-12-10",
+   "OCR 4.1": "$4 per 1,000 pages",
+   "OCR 3": "$2 per 1,000 pages",
+   "batch": "Mistral pricing page says batch is 50% off, not confirmed for OCR"
+  },
+  "image_tokens": "priced per page, not per token",
+  "cost_estimate": "8,852 pages: ~$35 (OCR 4.1) or ~$18 (OCR 3) if whole pages are accepted; internal resolution for a 150 MP page not documented, so tiling would multiply the page count.",
+  "hardware": "remote",
+  "speed": "not checked",
+  "segmentation": "whole page",
+  "suitability": "Modern document OCR; historical print performance not documented. No images may be sent in this phase. Cost estimate assumes each page read at ~300 dpi equivalent (~22 MP) cut into tiles, ~62-71 M output tokens in all (text ~20,000 words/issue), batch prices."
+ }
+]

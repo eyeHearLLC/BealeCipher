@@ -1,0 +1,176 @@
+{
+ "frozen": {
+  "frozen_at": "2026-12-07 00:32",
+  "alpha_fw": 0.01,
+  "alpha_test": 0.005,
+  "n_control": 16,
+  "n_decoy": 24,
+  "statistic": "S = order-7 LM per letter at positions 26..n-1",
+  "config": "keyless_b3 frozen 'base' (screen 32, keep 4, order 4 then 7, polish 3)",
+  "shapes": {
+   "B1": {
+    "threshold_z": 2.593032156644605,
+    "null_n": 384,
+    "null_max": 3.469814872594375,
+    "control_n": 16,
+    "control_z": [
+     0.824,
+     1.231,
+     2.427,
+     0.173,
+     4.261,
+     0.772,
+     1.781,
+     1.647,
+     1.484,
+     -0.895,
+     1.931,
+     -0.95,
+     -0.07,
+     2.691,
+     1.326,
+     1.637
+    ],
+    "control_rank_p": [
+     0.2,
+     0.12,
+     0.04,
+     0.48,
+     0.04,
+     0.28,
+     0.08,
+     0.04,
+     0.12,
+     0.84,
+     0.04,
+     0.8,
+     0.52,
+     0.04,
+     0.08,
+     0.04
+    ],
+    "power": 0.125,
+    "power_ci95": [
+     0.035,
+     0.36
+    ],
+    "band_if_null": "too weak to decide",
+    "ratio": 0.573
+   },
+   "B3": {
+    "threshold_z": 2.3720079136924395,
+    "null_n": 384,
+    "null_max": 2.884386811622199,
+    "control_n": 16,
+    "control_z": [
+     4.781,
+     2.191,
+     4.887,
+     13.108,
+     1.05,
+     10.633,
+     2.421,
+     7.011,
+     8.605,
+     6.016,
+     7.024,
+     1.978,
+     4.604,
+     6.146,
+     7.777,
+     2.139
+    ],
+    "control_rank_p": [
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.2,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.04,
+     0.08,
+     0.04,
+     0.04,
+     0.04,
+     0.08
+    ],
+    "power": 0.75,
+    "power_ci95": [
+     0.505,
+     0.898
+    ],
+    "band_if_null": "evidence against",
+    "ratio": 0.426
+   }
+  }
+ },
+ "real": {
+  "B1": {
+   "z": 1.2198455162735764,
+   "rank_p": 0.08,
+   "threshold_z": 2.593032156644605,
+   "passes": false,
+   "S_pilgrim": -1.8255870445344142,
+   "S_decoy_mean": -1.8660998650472347,
+   "n_decoys": 24,
+   "restart_agreement": 0.09832134292565947,
+   "text": "noesoonersedthandoneandeaddscausemakingrapptorevealstonelastseenwhendonlysecondattaineandofficedrunwiththewantofoldalmanurgentswhenonentinplatenestuneasymademegetdoorldnowtheetopulseofthehamilcareallglitteringsupportedonabayhemmedthemwhathessiiistablebaggesenorindischartadvancewitheachemerectoryofwholeworldasitroseabaltimoremattivmariottryittoitisheresaidshehemincaringatoncethathiswasnotmuchbesidetoldmeyoutheywhohadbeendisiodinetherasidemistakenwordofrotationadhemhecoverhimsignsifthatwhenarmsshehadnoisethatdoesanyo",
+   "band": "too weak to decide"
+  },
+  "B3": {
+   "z": 0.4888440131313286,
+   "rank_p": 0.44,
+   "threshold_z": 2.3720079136924395,
+   "passes": false,
+   "S_pilgrim": -2.29256756756757,
+   "S_decoy_mean": -2.320112612612613,
+   "n_decoys": 24,
+   "restart_agreement": 0.12757201646090535,
+   "text": "noesoonersedthandoneandarrashetrareaspeedmrsccrosetmoinenranksdulytoheraltoweareloftrectandbehoughsegedonallseretradethonandanusorneoctthiamilancfivelottesleeadhetaintheseasinfortwonotetallowtheipinallthatwastrueitmademapsaspywitharestleofcenserwarmoexcellineoficemrdandrectiuscritoecroisleepamoneybutwhoarenooldcraftwhochallengemightilywithreatdartspianistbesentonbutfitshowshissdadwasntstockbutvolodiatesvestswasosidealinghowartificingandleandfilialludesteaseballtoospiritofholmesbeadsetorsaminusrollofholeorchicalviewensmandownhisyouringupbythelionberttowardorniitintorelderbalestetouttosaybesimillibenyifgodallthat",
+   "band": "evidence against"
+  }
+ },
+ "control_true_anchor_accuracy_beyond_anchor": {
+  "B1": [
+   0.226,
+   0.28,
+   0.258,
+   0.156,
+   0.386,
+   0.208,
+   0.276,
+   0.256,
+   0.142,
+   0.166,
+   0.232,
+   0.114,
+   0.23,
+   0.312,
+   0.366,
+   0.218
+  ],
+  "B3": [
+   0.532,
+   0.483,
+   0.548,
+   0.819,
+   0.237,
+   0.813,
+   0.498,
+   0.679,
+   0.702,
+   0.615,
+   0.475,
+   0.39,
+   0.488,
+   0.527,
+   0.672,
+   0.375
+  ]
+ },
+ "secs_per_solve_median": 29.9
+}

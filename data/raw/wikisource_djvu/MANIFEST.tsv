@@ -1,0 +1,28 @@
+# Source: the 1885 pamphlet scan used by Wikisource (Viemeister 1997 facsimile, photocopied).
+# Checksums computed 2026-12-05 from the files on disk. 'modified_utc' is the file's mtime, which for downloads is the retrieval time.
+path	bytes	sha256	modified_utc	source
+Beale_Papers.djvu	1817291	2b8bdffb8cafd9ffed1032bb2f99dd79fd5b5efd0474f4aaee4cab574c68e870	2026-12-04T05:05:48Z	https://commons.wikimedia.org/wiki/File:Beale_Papers.djvu
+TheBealePapers.pdf	1315986	fca58149c67a665659e505c017d18fa78330d18900f108b3b0a07597d721a884	2026-12-04T05:05:59Z	PDF of the same ~500 px photocopy (creation date 2011-03-22; build_ciphers.py names cryptoclub.org as the Commons file's origin); URL not recorded
+pdf_pages/p01.png	18196	866e8910ceb8e8d385d1cbec0dbb235d1fcfa82437da1e9fde0960e220cf663e	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p02.png	43459	137972b94e3282a0253471c063831a59e63ce64a7cbb32cea19d7ff380d65dce	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p03.png	74128	450ea69061f18707b486182bcf915feca977dc5247bd87396bace937bd4a1241	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p04.png	70582	df8d348315fc3751259094116312ed9aeb5d9222f6c01777f54e36e5a0cff410	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p05.png	83450	f86f91312d79426f1a3cd460ef1e63844060a82bdd71021171b37016800d0cff	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p06.png	82021	5a3b6bcbfa13921e30e12b60b68f9f60037fe3470adf4c84a4ea46da08ef7af1	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p07.png	80812	86f9f407d209b6a952e60c468942ed16d264dce6cf22199ec41628473c26fb77	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p08.png	77592	c3ff2e6e4b90b7179539bfa6d24f450d15a7831b54e1aefb6b4f7e23d20a8644	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p09.png	82007	d1d3dfe139d7955ce46d629187181aa9fefa112e7218dbad293316ad278eff41	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p10.png	83014	268cb13272643919d25189be00f28d371c69cdbdea5e6a3be17558bf48a16534	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p11.png	72851	f42009e1b2549dda09e85d59309ff60a9a110ae9560ca3e68f4fdcc00260343d	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p12.png	81858	24cdd1aa9f4c17997c3e1a1595c0af54b92d7b703486bfbafec647d83b457482	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p13.png	73391	e3eb2681aef26516384153db0e48416c1a3fc0c28664b5e36615b695317b36ce	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p14.png	79286	a0c88422ebd97f8a242a1164d73c5727815ca36fa4586e21aaf097ba4f237ea8	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p15.png	81152	44fbc982617a4bdda555da36e0650ab80e81672420618a35c474ada3dcdc7d9b	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p16.png	80208	e5e4aca8a314d11bff3575752133201d54814c8d50eced89e281626ae2b96539	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p17.png	75273	cf12a9846588e06246ec93c965e7be3bcf8c6dfc3584548bfbf691b285a34658	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p18.png	78984	95a46b4e8b7d4aa3f10aaa2f30e6e78717c256ab6277228990d278768c2d0aa5	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p19.png	72051	5eb4cecc8cc1b97d835a3b995202d3d5ecbd308ba38e6b7ddf5a5447906b8d62	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p20.png	90741	6323447fcfb2f21e98ef26a0da72d1cdde5600ebd4e836f7564bdafd844f4ddc	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p21.png	80283	a7e8cbc3c6b6ae5dc7ee912c9e0a31e80232e3cc72e360e127bc35ca402a2164	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p22.png	84983	e9a87b271359f52f841ea3009772ffc2df60eebd601e4ea7998e53f5e996474a	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)
+pdf_pages/p23.png	73683	d7cb4667296d1327e9906237e50fe0db474f365c2947039b2327f877b3166c75	2026-12-04T05:06:07Z	page image rendered locally from the scan (unrecorded step, 2026-12-04)

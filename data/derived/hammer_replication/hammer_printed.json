@@ -1,0 +1,1771 @@
+{
+ "source": "NSA DOCID 656733 (data/raw/nsa_zip/Beale Papers/doc656733.pdf), 41 pp.",
+ "method": "re-OCR at 300 dpi (PyMuPDF render, tesseract 5 --psm 4 from the shell) and hand transcription from the page images; every table cell read by eye",
+ "table1": {
+  "page": 16,
+  "rows": [
+   {
+    "line": 1,
+    "runs": "1-21-41",
+    "language": "Latin",
+    "document": "Magna Carta",
+    "author": "John",
+    "date": "12[15]",
+    "source": "Encyclopaedia",
+    "words": 180,
+    "letters": 1253,
+    "description": "Preamble Only"
+   },
+   {
+    "line": 2,
+    "runs": "2-22-42",
+    "language": "Latin",
+    "document": "Magna Carta",
+    "author": "John",
+    "date": "121[5]",
+    "source": "Stubbs, p. 292",
+    "words": 363,
+    "letters": 2337,
+    "description": "Preamble and Text"
+   },
+   {
+    "line": 3,
+    "runs": "3-23-43",
+    "language": "Latin",
+    "document": "Magna Carta",
+    "author": "Henry",
+    "date": "1225",
+    "source": "Stubbs, p. 350",
+    "words": 284,
+    "letters": 1725,
+    "description": "Preamble and Text"
+   },
+   {
+    "line": 4,
+    "runs": "4-24-44",
+    "language": "Latin",
+    "document": "Magna Carta",
+    "author": "John",
+    "date": "1215",
+    "source": "Stubbs, p. 284",
+    "words": 344,
+    "letters": 1990,
+    "description": "Preamble Omitted"
+   },
+   {
+    "line": 5,
+    "runs": "5-25-45",
+    "language": "English",
+    "document": "Magna Carta",
+    "author": "John",
+    "date": "1215",
+    "source": "Encyclopaedia",
+    "words": 228,
+    "letters": 1140,
+    "description": "Preamble Only"
+   },
+   {
+    "line": 6,
+    "runs": "6-26-46",
+    "language": "English",
+    "document": "Magna Carta",
+    "author": "Henry",
+    "date": "1225",
+    "source": "Swindler",
+    "words": 676,
+    "letters": 2852,
+    "description": "Preamble and Text; Itali[cs], no brackets"
+   },
+   {
+    "line": 7,
+    "runs": "7-27-47",
+    "language": "English",
+    "document": "Magna Carta",
+    "author": "John",
+    "date": "1215",
+    "source": "Swindler",
+    "words": 692,
+    "letters": 3010,
+    "description": "Preamble and Text; Brack[ets], no italics"
+   },
+   {
+    "line": 8,
+    "runs": "8-28-48",
+    "language": "English",
+    "document": "Magna Carta",
+    "author": "Henry",
+    "date": "1225",
+    "source": "Swindler",
+    "words": 671,
+    "letters": 2806,
+    "description": "Preamble Omitted; Bold, italics"
+   },
+   {
+    "line": 9,
+    "runs": "9-29-49",
+    "language": "English",
+    "document": "Magna Carta",
+    "author": "Henry",
+    "date": "1225",
+    "source": "Swindler",
+    "words": 456,
+    "letters": 2280,
+    "description": "Preamble Omitted; no brackets"
+   },
+   {
+    "line": 10,
+    "runs": "10-30-50",
+    "language": "English",
+    "document": "Magna Carta",
+    "author": "John",
+    "date": "1215",
+    "source": "Swindler",
+    "words": 576,
+    "letters": 2390,
+    "description": "Preamble Omitted; Bold, no italics"
+   },
+   {
+    "line": 11,
+    "runs": "11-31-51",
+    "language": "English",
+    "document": "Magna Carta",
+    "author": "John",
+    "date": "1215",
+    "source": "Swindler",
+    "words": 355,
+    "letters": 1439,
+    "description": "Preamble Omitted; Bold, brackets, italics"
+   },
+   {
+    "line": 12,
+    "runs": "12-32-52",
+    "language": "English",
+    "document": "Magna Carta",
+    "author": "John",
+    "date": "1215",
+    "source": "Swindler",
+    "words": 269,
+    "letters": 1100,
+    "description": "Preamble Omitted; III O[...] 'Forever' one word; bra[ckets], italics; variation on r[un] 11-31-51 (right edge cut)"
+   },
+   {
+    "line": 13,
+    "runs": "13-33-53",
+    "language": "English",
+    "document": "Declaration of Independence",
+    "author": "Beale",
+    "date": "1789",
+    "source": "Committee",
+    "words": 1322,
+    "letters": 6527,
+    "description": "Beale's version; Declar[ation] of Independence"
+   },
+   {
+    "line": 14,
+    "runs": "14-34-54",
+    "language": "English",
+    "document": "Essay",
+    "author": "Hammer",
+    "date": "1968",
+    "source": "UNIVAC",
+    "words": 522,
+    "letters": 2656,
+    "description": "Modern Text; Calibratio[n]"
+   }
+  ],
+  "bibliography": {
+   "Encyclopaedia": "Encyclopaedia Britannica, 'Declaration of Independence and Magna Carta' (edition not given; ref. 3, p. 23)",
+   "Stubbs": "William Stubbs, Select Charters of English Constitutional History, Oxford, Clarendon Press (edition not given; ref. 10, p. 23)",
+   "Swindler": "William F. Swindler, Magna Carta - Legend and Legacy, Bobbs-Merrill, New York (ref. 11, p. 23; first published 1965)"
+  },
+  "text_p15": "four Latin and eight English versions ... used as keytexts in relevant decoding attempts of Beale Cyphers 1 and 3 ... two additional documents, the Declaration of Independence and a modern English text ... to establish further benchmarks"
+ },
+ "table2": {
+  "page": 18,
+  "title": "Comparative statistics: CRYPTA - signature analysis",
+  "N": {
+   "B1": 520,
+   "B2": 763,
+   "B3": 618,
+   "RS": 500,
+   "PS": 500,
+   "HS": 424,
+   "CS": 500,
+   "NS": 504,
+   "S1": 424,
+   "S2": 424,
+   "S3": 424
+  },
+  "mean": {
+   "B1": 273,
+   "B2": 162,
+   "B3": 153,
+   "RS": 270,
+   "PS": 285,
+   "HS": 430,
+   "CS": 928,
+   "NS": 433,
+   "S1": 39,
+   "S2": 295,
+   "S3": 630
+  },
+  "sigma": {
+   "B1": 356,
+   "B2": 202,
+   "B3": 177,
+   "RS": 157,
+   "PS": 298,
+   "HS": 353,
+   "CS": 624,
+   "NS": 492,
+   "S1": 1120,
+   "S2": 276,
+   "S3": 387
+  },
+  "range": {
+   "B1": "1-2906",
+   "B2": "1-994",
+   "B3": "1-975",
+   "RS": "1-546",
+   "PS": "1-1878",
+   "HS": "1-1291",
+   "CS": "1-2028",
+   "NS": "1-1999",
+   "S1": "1-818",
+   "S2": "1-1313",
+   "S3": "2-132"
+  },
+  "runs": {
+   "B1": [
+    "79/99",
+    "44/50",
+    "24/7",
+    "9/2",
+    "2/0",
+    "1/0",
+    null,
+    null,
+    null
+   ],
+   "B2": [
+    "135/156",
+    "70/69",
+    "30/13",
+    "7/5",
+    "2/0",
+    "0/1",
+    null,
+    null,
+    null
+   ],
+   "B3": [
+    "78/113",
+    "41/41",
+    "17/9",
+    "14/2",
+    "6/1",
+    "4/1",
+    "4/0",
+    "0/0",
+    "3/0"
+   ],
+   "RS": [
+    "115/116",
+    "39/46",
+    "14/9",
+    "4/2",
+    "1/0",
+    null,
+    null,
+    null,
+    null
+   ],
+   "PS": [
+    "116/115",
+    "45/39",
+    "11/14",
+    "1/4",
+    "0/1",
+    null,
+    null,
+    null,
+    null
+   ],
+   "HS": [
+    "58/67",
+    "28/29",
+    "17/8",
+    "5/7",
+    "3/2",
+    "1/1",
+    "0/0",
+    "2/1",
+    null
+   ],
+   "CS": [
+    "93/116",
+    "52/38",
+    "11/7",
+    "6/3",
+    "3/1",
+    null,
+    null,
+    null,
+    null
+   ],
+   "NS": [
+    "78/86",
+    "58/48",
+    "16/15",
+    "3/4",
+    "0/0",
+    "0/1",
+    null,
+    null,
+    null
+   ],
+   "S1": [
+    "76/98",
+    "46/32",
+    "12/7",
+    "4/1",
+    "2/0",
+    "0/1",
+    null,
+    null,
+    null
+   ],
+   "S2": [
+    "86/92",
+    "43/43",
+    "11/8",
+    "4/0",
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "S3": [
+    "89/96",
+    "46/33",
+    "6/11",
+    "3/3",
+    "0/1",
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "logsort_A": {
+   "B1": 0.108,
+   "B2": 0.074,
+   "B3": 0.327,
+   "RS": 0.603,
+   "PS": 0.228,
+   "HS": 0.147,
+   "CS": 0.872,
+   "NS": 0.061,
+   "S1": 0.041,
+   "S2": 0.435,
+   "S3": 1.989
+  },
+  "logsort_B": {
+   "B1": 1.34,
+   "B2": 1.236,
+   "B3": 1.035,
+   "RS": 1.105,
+   "PS": 1.255,
+   "HS": 1.456,
+   "CS": 1.251,
+   "NS": 1.528,
+   "S1": 1.117,
+   "S2": 1.188,
+   "S3": 1.071
+  },
+  "logsort_S": {
+   "B1": 0.462,
+   "B2": 0.453,
+   "B3": 0.37,
+   "RS": 0.107,
+   "PS": 0.266,
+   "HS": 0.195,
+   "CS": 0.063,
+   "NS": 0.495,
+   "S1": 0.761,
+   "S2": 0.236,
+   "S3": 0.063
+  },
+  "autoregression": {
+   "B1": [
+    16
+   ],
+   "B2": [
+    3,
+    5,
+    17
+   ],
+   "B3": [
+    3,
+    5,
+    11,
+    17
+   ],
+   "RS": [
+    2,
+    3
+   ],
+   "PS": [
+    3,
+    7,
+    23
+   ],
+   "HS": [
+    2,
+    3,
+    5,
+    17,
+    19
+   ],
+   "CS": [
+    18,
+    23
+   ],
+   "NS": [
+    3,
+    4,
+    13,
+    19
+   ],
+   "S1": [
+    5
+   ],
+   "S2": [
+    3,
+    11,
+    14,
+    16,
+    17
+   ],
+   "S3": [
+    3
+   ]
+  },
+  "kasiski": {
+   "B1": [],
+   "B2": [
+    7
+   ],
+   "B3": [
+    14,
+    19
+   ],
+   "RS": [],
+   "PS": [
+    20,
+    29,
+    33
+   ],
+   "HS": [
+    11,
+    31
+   ],
+   "CS": [
+    13
+   ],
+   "NS": [
+    29
+   ],
+   "S1": [],
+   "S2": [
+    28
+   ],
+   "S3": [
+    7
+   ]
+  },
+  "modulo": {
+   "B1": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    16,
+    20,
+    22,
+    24,
+    25
+   ],
+   "B2": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "B3": [
+    5,
+    10,
+    15,
+    20,
+    21,
+    25
+   ],
+   "RS": [
+    25
+   ],
+   "PS": [],
+   "HS": [
+    9,
+    25
+   ],
+   "CS": [
+    25
+   ],
+   "NS": [
+    9,
+    11,
+    15,
+    18,
+    20,
+    22,
+    25
+   ],
+   "S1": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "S2": [
+    25
+   ],
+   "S3": [
+    25
+   ]
+  },
+  "notes": [
+   "* Run Up/Down of Length 7 or greater indicate significant deviations from a controlled or random process.",
+   "** Known solution with Beale's version of 'Declaration of Independence' which has 1332 text words and 6527 letters. (Table 1 gives 1322 words.)"
+  ],
+  "transcription_notes": [
+   "S3 range printed '2-132' at the right page edge: the last digit(s) are cut off by the scan.",
+   "S1 sigma 1120 is impossible for data in 1-818 with mean 39: a misprint in the original.",
+   "B2 range printed 1-994: the B2 used by Hammer had no 1005 (Hart's 'minus eleven' correction of 1005; Cryptologia 1979, p. 40 of the file).",
+   "The counts in parentheses after each list (e.g. 25(12)) are Hammer's; the lists here are expanded."
+  ]
+ },
+ "table3": {
+  "page": 20,
+  "title": "Chi-square significance tests on letter frequencies for four decoding methods",
+  "rows": [
+   {
+    "line": "1",
+    "language": "L*",
+    "B1": {
+     "I": 346,
+     "II": 698,
+     "III": 175,
+     "IV": 177
+    },
+    "B2": {
+     "I": 555,
+     "II": 1082,
+     "III": 374,
+     "IV": 308
+    },
+    "B3": {
+     "I": 487,
+     "II": 970,
+     "III": 248,
+     "IV": 249
+    },
+    "PS": {
+     "I": 252,
+     "II": 451,
+     "III": 151,
+     "IV": "12?"
+    }
+   },
+   {
+    "line": "2",
+    "language": "L*",
+    "B1": {
+     "I": 380,
+     "II": 775,
+     "III": 173,
+     "IV": 142
+    },
+    "B2": {
+     "I": 590,
+     "II": 1213,
+     "III": 372,
+     "IV": 348
+    },
+    "B3": {
+     "I": 519,
+     "II": 1015,
+     "III": 237,
+     "IV": 240
+    },
+    "PS": {
+     "I": 321,
+     "II": 646,
+     "III": 145,
+     "IV": "15?"
+    }
+   },
+   {
+    "line": "3",
+    "language": "L*",
+    "B1": {
+     "I": 362,
+     "II": 658,
+     "III": 192,
+     "IV": 150
+    },
+    "B2": {
+     "I": 617,
+     "II": 1154,
+     "III": 368,
+     "IV": 386
+    },
+    "B3": {
+     "I": 571,
+     "II": 946,
+     "III": 248,
+     "IV": 245
+    },
+    "PS": {
+     "I": 333,
+     "II": 498,
+     "III": 153,
+     "IV": "16?"
+    }
+   },
+   {
+    "line": "4",
+    "language": "L",
+    "B1": {
+     "I": 721,
+     "II": 587,
+     "III": 165,
+     "IV": 171
+    },
+    "B2": {
+     "I": 1329,
+     "II": 905,
+     "III": 299,
+     "IV": 449
+    },
+    "B3": {
+     "I": 951,
+     "II": 826,
+     "III": 193,
+     "IV": 182
+    },
+    "PS": {
+     "I": 564,
+     "II": 558,
+     "III": 146,
+     "IV": "12?"
+    }
+   },
+   {
+    "line": "5",
+    "language": "E*",
+    "B1": {
+     "I": 370,
+     "II": 479,
+     "III": 128,
+     "IV": 103
+    },
+    "B2": {
+     "I": 676,
+     "II": 868,
+     "III": 302,
+     "IV": 190
+    },
+    "B3": {
+     "I": 545,
+     "II": 724,
+     "III": 193,
+     "IV": 146
+    },
+    "PS": {
+     "I": 285,
+     "II": 348,
+     "III": 93,
+     "IV": "8?"
+    }
+   },
+   {
+    "line": "6",
+    "language": "E*",
+    "B1": {
+     "I": 368,
+     "II": 511,
+     "III": 99,
+     "IV": 104
+    },
+    "B2": {
+     "I": 634,
+     "II": 757,
+     "III": 266,
+     "IV": 210
+    },
+    "B3": {
+     "I": 525,
+     "II": 659,
+     "III": 145,
+     "IV": 148
+    },
+    "PS": {
+     "I": 349,
+     "II": 416,
+     "III": 71,
+     "IV": "5?"
+    }
+   },
+   {
+    "line": "7",
+    "language": "E*",
+    "B1": {
+     "I": 461,
+     "II": 532,
+     "III": 126,
+     "IV": 118
+    },
+    "B2": {
+     "I": 810,
+     "II": 997,
+     "III": 297,
+     "IV": 209
+    },
+    "B3": {
+     "I": 614,
+     "II": 872,
+     "III": 192,
+     "IV": 180
+    },
+    "PS": {
+     "I": 405,
+     "II": 496,
+     "III": 88,
+     "IV": "6?"
+    }
+   },
+   {
+    "line": "8",
+    "language": "E",
+    "B1": {
+     "I": 289,
+     "II": 439,
+     "III": 74,
+     "IV": 61
+    },
+    "B2": {
+     "I": 461,
+     "II": 719,
+     "III": 160,
+     "IV": 172
+    },
+    "B3": {
+     "I": 341,
+     "II": 529,
+     "III": 106,
+     "IV": 91
+    },
+    "PS": {
+     "I": 270,
+     "II": 365,
+     "III": 65,
+     "IV": "5?"
+    }
+   },
+   {
+    "line": "9",
+    "language": "E",
+    "B1": {
+     "I": 338,
+     "II": 448,
+     "III": 81,
+     "IV": 77
+    },
+    "B2": {
+     "I": 644,
+     "II": 804,
+     "III": 172,
+     "IV": 195
+    },
+    "B3": {
+     "I": 491,
+     "II": 571,
+     "III": 113,
+     "IV": 93
+    },
+    "PS": {
+     "I": 302,
+     "II": 395,
+     "III": 71,
+     "IV": "6?"
+    }
+   },
+   {
+    "line": "10",
+    "language": "E",
+    "B1": {
+     "I": 269,
+     "II": 360,
+     "III": 79,
+     "IV": 68
+    },
+    "B2": {
+     "I": 465,
+     "II": 561,
+     "III": 180,
+     "IV": 138
+    },
+    "B3": {
+     "I": 368,
+     "II": 507,
+     "III": 120,
+     "IV": 105
+    },
+    "PS": {
+     "I": 278,
+     "II": 360,
+     "III": 67,
+     "IV": "6?"
+    }
+   },
+   {
+    "line": "11",
+    "language": "E",
+    "B1": {
+     "I": 367,
+     "II": 365,
+     "III": 74,
+     "IV": 62
+    },
+    "B2": {
+     "I": 725,
+     "II": 667,
+     "III": 165,
+     "IV": 183
+    },
+    "B3": {
+     "I": 549,
+     "II": 464,
+     "III": 92,
+     "IV": 84
+    },
+    "PS": {
+     "I": 310,
+     "II": 329,
+     "III": 55,
+     "IV": "4?"
+    }
+   },
+   {
+    "line": "12",
+    "language": "E",
+    "B1": {
+     "I": 346,
+     "II": 356,
+     "III": 75,
+     "IV": 62
+    },
+    "B2": {
+     "I": 730,
+     "II": 609,
+     "III": 168,
+     "IV": 184
+    },
+    "B3": {
+     "I": 539,
+     "II": 449,
+     "III": 93,
+     "IV": 82
+    },
+    "PS": {
+     "I": 301,
+     "II": 278,
+     "III": 54,
+     "IV": "4?"
+    }
+   },
+   {
+    "line": "13",
+    "language": "E",
+    "B1": {
+     "I": 355,
+     "II": 347,
+     "III": 54,
+     "IV": 62
+    },
+    "B2": {
+     "I": 514,
+     "II": 624,
+     "III": 147,
+     "IV": 147
+    },
+    "B3": {
+     "I": 462,
+     "II": 418,
+     "III": 71,
+     "IV": 68
+    },
+    "PS": {
+     "I": 278,
+     "II": 315,
+     "III": 50,
+     "IV": "5?"
+    }
+   },
+   {
+    "line": "14",
+    "language": "E",
+    "B1": {
+     "I": 305,
+     "II": 236,
+     "III": 61,
+     "IV": 45
+    },
+    "B2": {
+     "I": 532,
+     "II": 464,
+     "III": 166,
+     "IV": 149
+    },
+    "B3": {
+     "I": 416,
+     "II": 388,
+     "III": 92,
+     "IV": 84
+    },
+    "PS": {
+     "I": 286,
+     "II": 248,
+     "III": 43,
+     "IV": "4?"
+    }
+   },
+   {
+    "line": "1-3",
+    "language": "AV",
+    "B1": {
+     "I": 363,
+     "II": 710,
+     "III": 180,
+     "IV": 156
+    },
+    "B2": {
+     "I": 587,
+     "II": 1150,
+     "III": 371,
+     "IV": 347
+    },
+    "B3": {
+     "I": 526,
+     "II": 977,
+     "III": 244,
+     "IV": 245
+    },
+    "PS": {
+     "I": 302,
+     "II": 532,
+     "III": 150,
+     "IV": "14?"
+    }
+   },
+   {
+    "line": "5-7",
+    "language": "AV",
+    "B1": {
+     "I": 400,
+     "II": 507,
+     "III": 118,
+     "IV": 108
+    },
+    "B2": {
+     "I": 707,
+     "II": 874,
+     "III": 288,
+     "IV": 203
+    },
+    "B3": {
+     "I": 561,
+     "II": 752,
+     "III": 177,
+     "IV": 158
+    },
+    "PS": {
+     "I": 346,
+     "II": 420,
+     "III": 84,
+     "IV": "7?"
+    }
+   },
+   {
+    "line": "8-12",
+    "language": "AV",
+    "B1": {
+     "I": 322,
+     "II": 394,
+     "III": 77,
+     "IV": 66
+    },
+    "B2": {
+     "I": 605,
+     "II": 672,
+     "III": 171,
+     "IV": 174
+    },
+    "B3": {
+     "I": 458,
+     "II": 504,
+     "III": 105,
+     "IV": 91
+    },
+    "PS": {
+     "I": 292,
+     "II": 345,
+     "III": 62,
+     "IV": "5?"
+    }
+   },
+   {
+    "line": "13-14",
+    "language": "AV",
+    "B1": {
+     "I": 330,
+     "II": 292,
+     "III": 58,
+     "IV": 54
+    },
+    "B2": {
+     "I": 523,
+     "II": 544,
+     "III": 156,
+     "IV": 148
+    },
+    "B3": {
+     "I": 439,
+     "II": 403,
+     "III": 82,
+     "IV": 76
+    },
+    "PS": {
+     "I": 282,
+     "II": 282,
+     "III": 46,
+     "IV": "5?"
+    }
+   },
+   {
+    "line": "1-4",
+    "language": "AV",
+    "B1": {
+     "I": 452,
+     "II": 680,
+     "III": 176,
+     "IV": 160
+    },
+    "B2": {
+     "I": 773,
+     "II": 1088,
+     "III": 353,
+     "IV": 372
+    },
+    "B3": {
+     "I": 632,
+     "II": 939,
+     "III": 232,
+     "IV": 229
+    },
+    "PS": {
+     "I": 368,
+     "II": 538,
+     "III": 149,
+     "IV": "14?"
+    }
+   },
+   {
+    "line": "5-12",
+    "language": "AV",
+    "B1": {
+     "I": 347,
+     "II": 407,
+     "III": 85,
+     "IV": 76
+    },
+    "B2": {
+     "I": 619,
+     "II": 707,
+     "III": 203,
+     "IV": 178
+    },
+    "B3": {
+     "I": 485,
+     "II": 558,
+     "III": 122,
+     "IV": 108
+    },
+    "PS": {
+     "I": 306,
+     "II": 355,
+     "III": 66,
+     "IV": "5?"
+    }
+   },
+   {
+    "line": "1-14",
+    "language": "AV",
+    "B1": {
+     "I": 377,
+     "II": 485,
+     "III": 111,
+     "IV": 100
+    },
+    "B2": {
+     "I": 663,
+     "II": 816,
+     "III": 246,
+     "IV": 233
+    },
+    "B3": {
+     "I": 527,
+     "II": 667,
+     "III": 153,
+     "IV": 143
+    },
+    "PS": {
+     "I": 324,
+     "II": 407,
+     "III": 90,
+     "IV": "8?"
+    }
+   }
+  ],
+  "notes": [
+   "* With Preamble",
+   "** Known Solution in this Group with chi2 = 73 (marked at B2 line 13 Method I, 514**, and B2 line 13-14 AV 523*, line 1-14 AV 663**)"
+  ],
+  "transcription_notes": [
+   "Poisson Random Data, Method IV: the right page edge cuts the column; only the leading digit(s) are legible and are given with '?' for the lost digit(s)."
+  ],
+  "methods_p19": {
+   "I": "first letters, word count, lags -5..+5 (11 pseudotexts)",
+   "II": "last letters, leads 0..2 (3)",
+   "III": "letter count ignoring spaces and punctuation, lags -10..+10 (21)",
+   "IV": "letter count including spaces between words, lags -2..+2 (5)",
+   "averaging": "all entries in Table 3 reflect averages over the number of pseudotexts"
+  }
+ },
+ "text": {
+  "p10": {
+   "B1": {
+    "N": 520,
+    "mean": 273,
+    "range": "1-2906",
+    "autoregression": [
+     16
+    ],
+    "modulo_count": 12
+   },
+   "B2": {
+    "N": 763,
+    "range": "1-994",
+    "mean": 162,
+    "autoregression": [
+     3,
+     5,
+     17
+    ],
+    "modulo_count": 21
+   },
+   "B3": {
+    "N": 618,
+    "range": "1-975",
+    "mean": 153,
+    "runs_up_9": 3,
+    "autoregression": [
+     3,
+     5,
+     11,
+     17
+    ],
+    "modulo_count": 6
+   }
+  },
+  "p21_ratios_I_over_III": {
+   "AV 5-12": {
+    "B2": 3.05,
+    "B1": 4.09,
+    "B3": 3.97,
+    "PS": 4.64
+   },
+   "line 13 (Beale's DoI)": {
+    "B2": 3.5,
+    "B1": 6.58,
+    "B3": 6.5,
+    "PS": 5.55
+   },
+   "quote": "For at least one document (Beale's version of the Declaration of Independence) Method III produces significantly better letter frequencies ... than expected, for Beale Cyphers B1 and B3"
+  },
+  "p21_known_solution_chi2": 73,
+  "p12_B1_method_I_pseudotext": "SCS ETFA GSDOTTUCWOTWIAAIWDBIIDIT WITAABBPLAAABWCT",
+  "p13_B1_method_III_pseudotext": "EONECTONBO ESOOHCDELSCSTBOS SHWHEERSCLCSDEESTAILMCAREHD",
+  "p13_B1_lag_example": "71, 194, 38, 1701 -> words 70, 193, 37, 1700 or letters 73, 196, 40, 1703",
+  "p13_HS_cleartext": "COMPUTERSHAVESTARTEDTODOANAZINGTHINGSTHEYDESIGNAIRPLANESGUIDEMISSILES",
+  "p13_HS_lead_1": "AFIESOLEEIAXTRCEOXAOPIPNEMISEOOATHOAXNEVET",
+  "p14_CS_letter_count_unlagged": "BOMHHLOLNS T B WP PJITA TDA NDOFWN TAIPIAD T IPG RS",
+  "p14_NS_word_count_unlagged": "OTTSO SOWOC RTRNESAWAOTI THTBAATLAONIPAANR",
+  "p14_S_lag_1": "OFAENHVEEUNAVEHNEHVIHFIF",
+  "p17_text": "B3 has six significant moduli, namely 5, 10, 15, 20, 21 and 25; Nelson's data (NS) look very much like those of a real code, while Caldwell (CS) might have used a very efficient computer random number generator or good tables.",
+  "p22_conclusions": [
+   "(i) Beale Cyphers 1 and 3 are 'for real.' They are not random doodles but do contain intelligence and messages of some sort.",
+   "(ii) The method used for encoding cyphers 1 and 3 is similar to that used for cypher 2. It is very probable that a letter-counting, rather than a word-counting method was used. If it was indeed a letter-count, then spaces between letters and punctuation marks were not included in the count.",
+   "(iii) The basic text used for encoding cyphers 1 and 3 is not Latin. There is enough evidence to assume it was English."
+  ],
+  "p30_minutes": "He has used 3000 lags in the Declaration of Independence (DOI) out of a possible of some 6000 letters to determine a starting place without success."
+ },
+ "hand_sets": {
+  "verdict": "not printed",
+  "evidence": [
+   "p. 9, s. 3.3: HS was encoded by hand from 'a speech recently published by this writer' against a listing of Beale's DoI; only the first 68 letters of its cleartext are printed (p. 13), no numbers.",
+   "p. 9, s. 3.4: Caldwell's CS: 'Upon receipt of his manuscript, data cards were punched'; no numbers printed.",
+   "p. 9, s. 3.5: Nelson's NS 'was punched up and subjected to analysis'; no numbers printed.",
+   "pp. 13-14: only pseudotext fragments of HS (lead 1), CS (letter count) and NS (word count) are printed.",
+   "No appendix of data sets is in the file: the table of contents lists Appendix 9.1-9.4 (the three ciphers and Beale's DoI) only, and those pages are not in the NSA copy.",
+   "Memorandum #5 (p. 26) mailed a 'CRYPT Program Listing and Output'; it is not in the file."
+  ],
+  "consequence": "CS, NS and HS cannot join results/human_random.md's benchmarks; only their printed statistics (Table 2) are reported."
+ },
+ "cryptologia_1979": {
+  "pages": "35-41",
+  "citation": "C. Hammer, 'How did TJB encode B2?', Cryptologia 3(1):9-15, January 1979 (presented at the Beale Cypher Symposium, Washington DC, 15 April 1972)",
+  "table_I": {
+   "page": 36,
+   "DOI_n": {
+    "a": 167,
+    "b": 48,
+    "c": 53,
+    "d": 37,
+    "e": 36,
+    "f": 64,
+    "g": 19,
+    "h": 80,
+    "i": 68,
+    "j": 10,
+    "k": 4,
+    "l": 34,
+    "m": 29,
+    "n": 19,
+    "o": 144,
+    "p": 63,
+    "q": 1,
+    "r": 40,
+    "s": 64,
+    "t": 254,
+    "u": 28,
+    "v": 2,
+    "w": 59,
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "total": 1323
+   },
+   "B2C_n": {
+    "a": 43,
+    "b": 11,
+    "c": 17,
+    "d": 49,
+    "e": 105,
+    "f": 21,
+    "g": 15,
+    "h": 37,
+    "i": 55,
+    "j": 2,
+    "k": 1,
+    "l": 32,
+    "m": 6,
+    "n": 69,
+    "o": 63,
+    "p": 12,
+    "q": 0,
+    "r": 38,
+    "s": 48,
+    "t": 70,
+    "u": 25,
+    "v": 18,
+    "w": 13,
+    "x": 4,
+    "y": 9,
+    "z": 0,
+    "total": 763
+   },
+   "English_f": {
+    "a": 0.0781,
+    "b": 0.0128,
+    "c": 0.0293,
+    "d": 0.0411,
+    "e": 0.1305,
+    "f": 0.0288,
+    "g": 0.0139,
+    "h": 0.0585,
+    "i": 0.0677,
+    "j": 0.0023,
+    "k": 0.0042,
+    "l": 0.036,
+    "m": 0.0262,
+    "n": 0.0728,
+    "o": 0.0821,
+    "p": 0.0215,
+    "q": 0.0014,
+    "r": 0.0664,
+    "s": 0.0646,
+    "t": 0.0902,
+    "u": 0.0277,
+    "v": 0.01,
+    "w": 0.0149,
+    "x": 0.003,
+    "y": 0.0151,
+    "z": 0.0009
+   }
+  },
+  "table_II": {
+   "page": 38,
+   "title": "Order of elements by first occurrence in B2 (sorted lists and even/odd/total counts)",
+   "sorted": {
+    "a": [
+     24,
+     25,
+     27,
+     28,
+     36,
+     45,
+     51,
+     81,
+     83,
+     98,
+     147,
+     150,
+     152,
+     229,
+     284
+    ],
+    "b": [
+     9,
+     18,
+     77,
+     134,
+     193,
+     308,
+     495
+    ],
+    "c": [
+     4,
+     21,
+     63,
+     84,
+     92,
+     94,
+     199
+    ],
+    "d": [
+     15,
+     52,
+     63,
+     118,
+     135,
+     210,
+     246,
+     252,
+     320,
+     406,
+     591
+    ],
+    "e": [
+     7,
+     33,
+     37,
+     49,
+     79,
+     85,
+     138,
+     190,
+     496,
+     520,
+     557,
+     584,
+     612,
+     629
+    ],
+    "f": [
+     11,
+     122,
+     131,
+     159,
+     195,
+     273,
+     360,
+     676
+    ],
+    "g": [
+     48,
+     113,
+     133,
+     270
+    ],
+    "h": [
+     6,
+     20,
+     73,
+     107,
+     204,
+     301,
+     394,
+     466
+    ],
+    "i": [
+     2,
+     8,
+     67,
+     115,
+     140,
+     154,
+     158,
+     314,
+     657
+    ],
+    "j": [
+     120,
+     590
+    ],
+    "k": [
+     305
+    ],
+    "l": [
+     42,
+     101,
+     102,
+     137,
+     176,
+     196,
+     233,
+     400,
+     405,
+     420
+    ],
+    "m": [
+     58,
+     82,
+     117,
+     207
+    ],
+    "n": [
+     10,
+     44,
+     47,
+     287,
+     353,
+     549,
+     566,
+     616
+    ],
+    "o": [
+     5,
+     12,
+     31,
+     43,
+     46,
+     56,
+     57,
+     106,
+     125,
+     136,
+     143,
+     302
+    ],
+    "p": [
+     17,
+     30,
+     103,
+     121
+    ],
+    "r": [
+     53,
+     59,
+     96,
+     112,
+     219,
+     248,
+     344
+    ],
+    "s": [
+     35,
+     38,
+     62,
+     71,
+     78,
+     110,
+     216,
+     242,
+     275,
+     283,
+     297,
+     515,
+     609
+    ],
+    "t": [
+     3,
+     14,
+     16,
+     22,
+     26,
+     29,
+     32,
+     34,
+     39,
+     41,
+     50,
+     60,
+     61,
+     64,
+     288,
+     543,
+     653
+    ],
+    "u": [
+     95,
+     238,
+     250,
+     316,
+     371,
+     388,
+     409,
+     440
+    ],
+    "v": [
+     818
+    ],
+    "w": [
+     1,
+     19,
+     40,
+     66,
+     72,
+     290,
+     459
+    ],
+    "x": [
+     994
+    ],
+    "y": [
+     882
+    ]
+   },
+   "counts_EOT": {
+    "a": [
+     7,
+     8,
+     15
+    ],
+    "b": [
+     3,
+     4,
+     7
+    ],
+    "c": [
+     3,
+     4,
+     7
+    ],
+    "d": [
+     7,
+     4,
+     11
+    ],
+    "e": [
+     6,
+     7,
+     14
+    ],
+    "f": [
+     3,
+     5,
+     8
+    ],
+    "g": [
+     2,
+     2,
+     4
+    ],
+    "h": [
+     5,
+     3,
+     8
+    ],
+    "i": [
+     6,
+     3,
+     9
+    ],
+    "j": [
+     2,
+     0,
+     2
+    ],
+    "k": [
+     0,
+     1,
+     1
+    ],
+    "l": [
+     6,
+     4,
+     10
+    ],
+    "m": [
+     2,
+     2,
+     4
+    ],
+    "n": [
+     4,
+     4,
+     8
+    ],
+    "o": [
+     6,
+     6,
+     12
+    ],
+    "p": [
+     1,
+     3,
+     4
+    ],
+    "q": [
+     0,
+     0,
+     0
+    ],
+    "r": [
+     4,
+     3,
+     7
+    ],
+    "s": [
+     6,
+     7,
+     13
+    ],
+    "t": [
+     10,
+     7,
+     17
+    ],
+    "u": [
+     5,
+     3,
+     8
+    ],
+    "v": [
+     1,
+     0,
+     1
+    ],
+    "w": [
+     4,
+     3,
+     7
+    ],
+    "x": [
+     1,
+     0,
+     1
+    ],
+    "y": [
+     1,
+     0,
+     1
+    ],
+    "total": [
+     95,
+     84,
+     179
+    ]
+   },
+   "transcription_notes": [
+    "Row E prints 6 even, 7 odd, 14 total (6 + 7 = 13; its sorted list has 6 even and 8 odd numbers).",
+    "Row P in order of appearance reads 17 105 30 121 and sorted 17 30 103 121 (blurred; 103 or 105).",
+    "The text says Y = 822 ('fundamentally'); the table prints 882."
+   ]
+  },
+  "text": {
+   "distinct": 179,
+   "below_100": 80,
+   "100_200": 36,
+   "above_200": 63,
+   "even": 95,
+   "odd": 84,
+   "tokens_below": {
+    "100": 407,
+    "200": 574,
+    "300": 637,
+    "400": 673,
+    "500": 690,
+    "600": 718,
+    "700": 732
+   },
+   "none_between": "700-800",
+   "distant": {
+    "V": 818,
+    "Y": 882,
+    "X": 994
+   },
+   "hart_corrections": "+1 to 53, 84; -1 to 21 elements 96-241; +10 to 4 elements 449-505; +9 to 11 elements 511-620; +10 to 643, 647, 666; +11 to 807, 811; -11 to 1005 (p. 40)"
+  }
+ }
+}

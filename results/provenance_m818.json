@@ -1,0 +1,423 @@
+{
+ "status": "done 2026-12-04",
+ "workstream": "M8.18 provenance and authorship",
+ "rows": {
+  "H003": {
+   "proposed_status": "closed for reachable printings; canonical B1/B3 unchanged",
+   "witnesses": {
+    "saga1970:b1": {
+     "source": "Al Masters, 'Has the Beale Treasure Code Been Solved?', Saga (March 1970), NSA FOIA doc656743 p. 4",
+     "url": "https://www.nsa.gov/news-features/declassified-documents/beale-papers/assets/files/doc656743.pdf",
+     "span": [
+      0,
+      519
+     ],
+     "n_differences": 5,
+     "shared_with_hart": 4,
+     "hart_variants_in_span": 5,
+     "agrees_where_hart_differs": [
+      117,
+      309
+     ],
+     "own_differences": [
+      {
+       "idx": [
+        317,
+        318
+       ],
+       "canon": "49, 602",
+       "reads": "49602* (footnote: 'or 49 602 -- number is uncertain')"
+      }
+     ],
+     "ambiguous": [
+      9,
+      45,
+      46,
+      84,
+      171
+     ],
+     "notes": "Prints '139(130?)' at idx 57 (query only). Degraded halftone copy: 0/8 and 3/8 often indistinguishable. 49 OCR flag runs checked by eye."
+    },
+    "saga1970:b3": {
+     "source": "as above, p. 6",
+     "url": "https://www.nsa.gov/news-features/declassified-documents/beale-papers/assets/files/doc656743.pdf",
+     "span": [
+      0,
+      617
+     ],
+     "n_differences": 6,
+     "shared_with_hart": 5,
+     "hart_variants_in_span": 8,
+     "agrees_where_hart_differs": [
+      231,
+      365,
+      596
+     ],
+     "own_differences": [
+      {
+       "idx": 565,
+       "canon": 119,
+       "reads": 118,
+       "shared_with": null
+      }
+     ],
+     "ambiguous": [
+      169,
+      425,
+      480
+     ],
+     "notes": "Prints the 12-number line (idx 565-576) that the NSA copy of the typescript omits; prints '380(38?)' near the end (query only). 52 OCR flag runs checked by eye."
+    },
+    "smith1981:b1": {
+     "source": "Ruth Daniloff, 'A cipher's the key to the treasure in them thar hills', Smithsonian (April 1981), NSA FOIA doc656765 p. 1",
+     "url": "https://www.nsa.gov/news-features/declassified-documents/beale-papers/assets/files/doc656765.pdf",
+     "span": [
+      0,
+      519
+     ],
+     "n_differences": 4,
+     "shared_with_hart": 4,
+     "hart_variants_in_span": 5,
+     "agrees_where_hart_differs": [
+      117,
+      309
+     ],
+     "own_differences": [],
+     "ambiguous": [],
+     "notes": "Clean letterpress; all 32 OCR flag runs read by eye; 28 were OCR errors on old-style 3/8."
+    },
+    "wapo1979:b1": {
+     "source": "Hank Burchard, Washington Post 'Weekend', 7 Sep 1979, NSA FOIA doc656758 p. 2",
+     "url": "https://www.nsa.gov/news-features/declassified-documents/beale-papers/assets/files/doc656758.pdf",
+     "span": [
+      0,
+      519
+     ],
+     "n_differences": 4,
+     "shared_with_hart": 3,
+     "hart_variants_in_span": 5,
+     "agrees_where_hart_differs": [],
+     "own_differences": [
+      {
+       "idx": 416,
+       "canon": 39,
+       "reads": "36 (blurred)",
+       "shared_with": "hart1964"
+      }
+     ],
+     "ambiguous": [],
+     "notes": "Low-resolution newspaper image (1009 px wide); only the four Hart positions were read; not collated number by number. Prints 49, 602 separately."
+    }
+   },
+   "hart_annotator_1885_corrections_equal_canonical": {
+    "b1": [
+     259,
+     262,
+     461
+    ],
+    "b3": [
+     91,
+     400,
+     528,
+     553,
+     580
+    ]
+   },
+   "unresolved": [
+    {
+     "cipher": "b1",
+     "idx": 416,
+     "scan_lineage": 39,
+     "hart_lineage": 36,
+     "annotator": "unmarked"
+    }
+   ],
+   "b2_renumbering": "Hart 1964 typescript already renumbers B2 (807->818 etc.; annotator: 143 differ from 1885); also in Saga 1970 and Nelson 1970 -> predates Innis 1973",
+   "chronicling_america_1885_1963": "no printing found (phrase searches)",
+   "files": [
+    "data/derived/m818/h003_readings.json",
+    "data/derived/m818/h003_collation.json",
+    "data/derived/m818/h003/"
+   ]
+  },
+  "H205": {
+   "proposed_status": "too weak to decide (Sherman); untestable (Ward, Hutter: no texts)",
+   "sherman_text": {
+    "tokens": 9839,
+    "speeches": 301,
+    "dropped_dialect_speeches": 23,
+    "source": "https://archive.org/details/newmarketorboyhe00sher"
+   },
+   "decision": {
+    "beale_all": {
+     "gi_obs": 0.0197,
+     "gi_diff_p95": 0.11374999999999957,
+     "auc_same_vs_diff": 0.5771111111111111,
+     "share_same_ge_obs": 0.26,
+     "share_diff_ge_obs": 0.2,
+     "same_rank1": 0.02666666666666667,
+     "diff_rank1": 0.013333333333333334,
+     "sherman_rank1": 0.0,
+     "verdict": "too weak to decide",
+     "rank_auc_same_vs_diff": 0.6148444444444444,
+     "sherman_median_rank": 17.0,
+     "share_same_rank_le_obs": 0.25333333333333335,
+     "share_diff_rank_le_obs": 0.18666666666666668,
+     "dcos_auc_same_vs_diff": 0.6172888888888889,
+     "sherman_dcos": 0.9333868318118251,
+     "share_same_dcos_le_obs": 0.28,
+     "share_diff_dcos_le_obs": 0.18666666666666668
+    },
+    "narrator": {
+     "gi_obs": 0.02265,
+     "gi_diff_p95": 0.09274999999999992,
+     "auc_same_vs_diff": 0.5914444444444444,
+     "share_same_ge_obs": 0.22,
+     "share_diff_ge_obs": 0.10666666666666667,
+     "same_rank1": 0.02,
+     "diff_rank1": 0.013333333333333334,
+     "sherman_rank1": 0.0,
+     "verdict": "too weak to decide",
+     "rank_auc_same_vs_diff": 0.6351555555555556,
+     "sherman_median_rank": 15.0,
+     "share_same_rank_le_obs": 0.22666666666666666,
+     "share_diff_rank_le_obs": 0.10666666666666667,
+     "dcos_auc_same_vs_diff": 0.6393333333333333,
+     "sherman_dcos": 0.8844357868728511,
+     "share_same_dcos_le_obs": 0.18666666666666668,
+     "share_diff_dcos_le_obs": 0.07333333333333333
+    }
+   },
+   "real": {
+    "beale_all~sherman": {
+     "fw100": {
+      "p_rank1_cos": 0.0,
+      "median_rank_cos": 17.0,
+      "n_cand": 53,
+      "d_cos_mean": 0.9333868318118251,
+      "gi_mean": 0.0197,
+      "gi_sd": 0.017375557545011328
+     },
+     "fw100+pron": {
+      "p_rank1_cos": 0.0,
+      "median_rank_cos": 8.5,
+      "n_cand": 53,
+      "d_cos_mean": 0.8355470286063842
+     }
+    },
+    "narrator~sherman": {
+     "fw100": {
+      "p_rank1_cos": 0.0,
+      "median_rank_cos": 15.0,
+      "n_cand": 53,
+      "d_cos_mean": 0.8844357868728511,
+      "gi_mean": 0.02265,
+      "gi_sd": 0.018979660165556182
+     },
+     "fw100+pron": {
+      "p_rank1_cos": 0.0,
+      "median_rank_cos": 17.0,
+      "n_cand": 53,
+      "d_cos_mean": 0.8976191819686946
+     }
+    }
+   },
+   "calibration": {
+    "beale_all:same": {
+     "fw100": {
+      "p_rank1_cos": 0.02666666666666667,
+      "median_rank_cos": 29.0,
+      "n_cand": 53,
+      "d_cos_mean": 1.0187993805478923,
+      "gi_mean": 0.04643333333333333,
+      "gi_sd": 0.1304994721147263
+     },
+     "fw100+pron": {
+      "p_rank1_cos": 0.03333333333333333,
+      "median_rank_cos": 36.5,
+      "n_cand": 53,
+      "d_cos_mean": 1.068386610606433
+     }
+    },
+    "beale_all:diff": {
+     "fw100": {
+      "p_rank1_cos": 0.013333333333333334,
+      "median_rank_cos": 41.0,
+      "n_cand": 53,
+      "d_cos_mean": 1.0952491826218103,
+      "gi_mean": 0.0195,
+      "gi_sd": 0.06506855359285825
+     },
+     "fw100+pron": {
+      "p_rank1_cos": 0.006666666666666667,
+      "median_rank_cos": 44.0,
+      "n_cand": 53,
+      "d_cos_mean": 1.1377940763419527
+     }
+    },
+    "narrator:same": {
+     "fw100": {
+      "p_rank1_cos": 0.02,
+      "median_rank_cos": 32.0,
+      "n_cand": 53,
+      "d_cos_mean": 1.0318754682767413,
+      "gi_mean": 0.039799999999999995,
+      "gi_sd": 0.1022853524867238
+     },
+     "fw100+pron": {
+      "p_rank1_cos": 0.02666666666666667,
+      "median_rank_cos": 38.0,
+      "n_cand": 53,
+      "d_cos_mean": 1.0722210358479316
+     }
+    },
+    "narrator:diff": {
+     "fw100": {
+      "p_rank1_cos": 0.013333333333333334,
+      "median_rank_cos": 41.0,
+      "n_cand": 53,
+      "d_cos_mean": 1.120517080956118,
+      "gi_mean": 0.016466666666666664,
+      "gi_sd": 0.07040962686703826
+     },
+     "fw100+pron": {
+      "p_rank1_cos": 0.013333333333333334,
+      "median_rank_cos": 44.5,
+      "n_cand": 53,
+      "d_cos_mean": 1.1588203494402747
+     }
+    }
+   },
+   "provenance": {
+    "source": "https://archive.org/details/genealogyofbufor00bufo",
+    "facts": [
+     "Elizabeth Buford (sister of Paschal Buford) m. 1790 John Hopkins Otey",
+     "their daughter Harriet P. Otey m. 1817 William N. Sherman; grandson John William Sherman (son of Henry H. Sherman), Lynchburg",
+     "their son John Buford Otey's daughter Harriet m. 1842 James B. Ward",
+     "Ward's daughter Adeline V. m. 1869 Thomas E. McVeigh; another daughter named Annie Morris Ward"
+    ],
+    "virginian_publisher": "Jno. W. Sherman & Bro., 1885- (LoC sn84024648)"
+   },
+   "files": [
+    "data/derived/m818/h205_stylometry.json",
+    "beale/m818_h205.py"
+   ]
+  },
+  "H206": {
+   "proposed_status": "done: supports anachronism; strongest words now stampeding, objective point, improvised (sense), reliable; grizzlies and financially weakened",
+   "words": {
+    "stampeding": {
+     "verdict": "late (strengthened)",
+     "ned": "sb. a1834 stampedo, 1835 Irving, 1844 stampede; v.trans. 1847-48; stampeding 1884",
+     "thornton": "sb 1846, v 1860",
+     "bartlett1848": "noun only (Kendall 1844)",
+     "ia_fts_pre1823": "0 confirmed"
+    },
+    "objective point": {
+     "verdict": "late (strengthened)",
+     "ned": "1863 Spectator ('slang phrase'), 1864"
+    },
+    "improvised": {
+     "verdict": "late in sense (strengthened)",
+     "ned": "v. sense 1 1826; sense 2 (provide on spur of moment) a1854, 1859; ppl.a. 1837 Carlyle",
+     "webster1864": "adds 'to do any thing offhand'"
+    },
+    "reliable": {
+     "verdict": "rare before c.1850; late-typical (supported)",
+     "ned": "current only from about 1850; 1800 Coleridge, 1830 Irving",
+     "worcester1860": "very modern word",
+     "absent": [
+      "Webster 1828",
+      "Webster 1847",
+      "Worcester 1846"
+     ]
+    },
+    "grizzlies": {
+     "verdict": "weakened",
+     "ned": "sb. the grizzly bear: 1808 Pike (pub. 1810)",
+     "thornton_plural": "1854"
+    },
+    "financially": {
+     "verdict": "not anachronistic",
+     "ned": "1795 Burke",
+     "webster1828": "example under FINANCIAL"
+    }
+   },
+   "nickell_dates_explained": "improvised 1837 = NED first ppl.a. citation (Carlyle); stampeding '1883' ~ NED 1884 (Stanwood)",
+   "fts_hits_screened": 2013,
+   "hathitrust_fts": "HTTP 403",
+   "files": [
+    "data/derived/m818/h206/contexts.json",
+    "data/derived/m818/h206/fts_hits.json",
+    "data/derived/m818/h206/fts_early_review.txt"
+   ]
+  },
+  "H212": {
+   "proposed_status": "partly done (1 of 6 read; no conclusion changes)",
+   "wassmer2024": {
+    "access": "Wayback copy http://web.archive.org/web/20260907231724/https://eprint.iacr.org/2024/695.pdf",
+    "changes_conclusion": false,
+    "lead": "pamphlet DoI reads 'that when any form of government' (word 129); Wassmer found it in none of >200 printings 1776-1884 -> M8.6"
+   },
+   "mateer2013": "abstract only (closed)",
+   "king1993": "abstract only (closed); 1991 sci.crypt mention of a master's thesis",
+   "hammer1979": "closed, no abstract",
+   "campanelli2022": "abstract only (closed)",
+   "mccoy_bca": "not online"
+  },
+  "H214": {
+   "proposed_status": "evidence against the story",
+   "claims": [
+    {
+     "claim": "party >=30 outfitted at St. Louis, left 19 May 1817",
+     "verdict": "fits"
+    },
+    {
+     "claim": "elected captain and code of laws",
+     "verdict": "fits (post-1821 caravan custom, Gregg 1844)"
+    },
+    {
+     "claim": "St. Louis to Santa Fe in ~6.5 months",
+     "verdict": "fits loosely"
+    },
+    {
+     "claim": "open winter at Santa Fe 1817-18; supplies from Santa Fe for 18+ months",
+     "verdict": "does not fit (1817 arrests of Chouteau-De Mun; McKnight jailed 1812-21; Nelson's Spanish archives null)"
+    },
+    {
+     "claim": "'this little Mexican town'",
+     "verdict": "ambiguous"
+    },
+    {
+     "claim": "buffalo north of Santa Fe",
+     "verdict": "fits"
+    },
+    {
+     "claim": "gold and silver 250-300 mi north of Santa Fe, mined 18 months",
+     "verdict": "does not fit (first NM placer 1828; Colorado gold 1850s; Long 1820 saw no party); matches post-1858 knowledge"
+    },
+    {
+     "claim": "Spanish-held territory",
+     "verdict": "does not fit (no mention of Spanish authority)"
+    },
+    {
+     "claim": "second load east fall 1821",
+     "verdict": "does not fit (legal trade opened Nov 1821)"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/ebooks/43775",
+    "https://archive.org/details/commerceprairie01greggoog",
+    "https://archive.org/details/worksbancro17bancuoft",
+    "https://archive.org/details/minescolorado00hollgoog",
+    "https://archive.org/details/personalrecolle00darbgoog",
+    "https://media.defense.gov/2021/Jul/15/2002763571/-1/-1/0/DOC656726.PDF"
+   ]
+  }
+ },
+ "downloads": {
+  "log": "data/raw/m818/fetched.tsv",
+  "files": 136,
+  "bytes": 247106566
+ }
+}

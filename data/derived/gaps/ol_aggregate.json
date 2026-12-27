@@ -1,0 +1,202 @@
+{
+ "H156": {
+  "label": "German, B3",
+  "n_sims": 100,
+  "n_real_shuffles": 100,
+  "threshold_matches_frozen": true,
+  "alpha01_family1": {
+   "z": 2.3263478740408408,
+   "power_parametric": 0.7099,
+   "boot95": [
+    0.568,
+    0.848
+   ],
+   "band_parametric": "evidence against",
+   "empirical": {
+    "k": 66,
+    "n": 100,
+    "rate": 0.66,
+    "wilson95": [
+     0.563,
+     0.745
+    ],
+    "band": "evidence against",
+    "interval_supports_band": true
+   }
+  },
+  "alpha01_bonferroni6": {
+   "z": 2.9351994688666987,
+   "power_parametric": 0.4777,
+   "band_parametric": "too weak to decide",
+   "empirical": {
+    "k": 44,
+    "n": 100,
+    "rate": 0.44,
+    "wilson95": [
+     0.347,
+     0.538
+    ],
+    "band": "too weak to decide",
+    "interval_supports_band": true
+   }
+  },
+  "first20_only_check": {
+   "power_parametric": 0.8781,
+   "k": 17
+  },
+  "genuine_acc_mean": 0.336,
+  "real_z": -0.804,
+  "real_p_one_sided": 0.7893,
+  "exceeds_threshold": false
+ },
+ "H160": {
+  "label": "Spanish, B1 part 2 + B3",
+  "n_sims": 100,
+  "n_real_shuffles": 100,
+  "threshold_matches_frozen": true,
+  "alpha01_family1": {
+   "z": 2.3263478740408408,
+   "power_parametric": 0.8762,
+   "boot95": [
+    0.793,
+    0.948
+   ],
+   "band_parametric": "closed",
+   "empirical": {
+    "k": 85,
+    "n": 100,
+    "rate": 0.85,
+    "wilson95": [
+     0.767,
+     0.907
+    ],
+    "band": "closed",
+    "interval_supports_band": false
+   }
+  },
+  "alpha01_bonferroni6": {
+   "z": 2.9351994688666987,
+   "power_parametric": 0.7415,
+   "band_parametric": "evidence against",
+   "empirical": {
+    "k": 70,
+    "n": 100,
+    "rate": 0.7,
+    "wilson95": [
+     0.604,
+     0.781
+    ],
+    "band": "evidence against",
+    "interval_supports_band": true
+   }
+  },
+  "first20_only_check": {
+   "power_parametric": 0.9047,
+   "k": 18
+  },
+  "genuine_acc_mean": 0.237,
+  "real_z": -0.363,
+  "real_p_one_sided": 0.6415,
+  "exceeds_threshold": false
+ },
+ "H162": {
+  "label": "German, B1 part 2 + B3",
+  "n_sims": 100,
+  "n_real_shuffles": 100,
+  "threshold_matches_frozen": true,
+  "alpha01_family1": {
+   "z": 2.3263478740408408,
+   "power_parametric": 0.9284,
+   "boot95": [
+    0.854,
+    0.981
+   ],
+   "band_parametric": "closed",
+   "empirical": {
+    "k": 90,
+    "n": 100,
+    "rate": 0.9,
+    "wilson95": [
+     0.826,
+     0.945
+    ],
+    "band": "closed",
+    "interval_supports_band": true
+   }
+  },
+  "alpha01_bonferroni6": {
+   "z": 2.9351994688666987,
+   "power_parametric": 0.8232,
+   "band_parametric": "closed",
+   "empirical": {
+    "k": 80,
+    "n": 100,
+    "rate": 0.8,
+    "wilson95": [
+     0.711,
+     0.867
+    ],
+    "band": "closed",
+    "interval_supports_band": false
+   }
+  },
+  "first20_only_check": {
+   "power_parametric": 0.9488,
+   "k": 17
+  },
+  "genuine_acc_mean": 0.37,
+  "real_z": -0.048,
+  "real_p_one_sided": 0.5192,
+  "exceeds_threshold": false
+ },
+ "H165": {
+  "label": "Dutch, B1 part 2 + B3",
+  "n_sims": 100,
+  "n_real_shuffles": 100,
+  "threshold_matches_frozen": true,
+  "alpha01_family1": {
+   "z": 2.3263478740408408,
+   "power_parametric": 0.9196,
+   "boot95": [
+    0.794,
+    0.971
+   ],
+   "band_parametric": "closed",
+   "empirical": {
+    "k": 84,
+    "n": 100,
+    "rate": 0.84,
+    "wilson95": [
+     0.756,
+     0.899
+    ],
+    "band": "closed",
+    "interval_supports_band": false
+   }
+  },
+  "alpha01_bonferroni6": {
+   "z": 2.9351994688666987,
+   "power_parametric": 0.7906,
+   "band_parametric": "evidence against",
+   "empirical": {
+    "k": 72,
+    "n": 100,
+    "rate": 0.72,
+    "wilson95": [
+     0.625,
+     0.799
+    ],
+    "band": "evidence against",
+    "interval_supports_band": true
+   }
+  },
+  "first20_only_check": {
+   "power_parametric": 0.8995,
+   "k": 17
+  },
+  "genuine_acc_mean": 0.374,
+  "real_z": 1.173,
+  "real_p_one_sided": 0.1204,
+  "exceeds_threshold": false
+ }
+}

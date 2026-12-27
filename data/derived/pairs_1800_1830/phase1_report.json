@@ -1,0 +1,3069 @@
+{
+ "status": "phase 1; awaiting approval",
+ "date": "2026-12-07T14:02:23",
+ "counts": {
+  "keyed_held_unpaired": 3,
+  "ocr_held_unpaired": 86,
+  "gutenberg_transcription_proxies": 14,
+  "already_paired_1800_1830": 4,
+  "to_fetch_files": 18,
+  "to_fetch_bytes": 8902296
+ },
+ "keyed": [
+  {
+   "src": "evans",
+   "id": "N27804",
+   "doc": "N27804.p5",
+   "year": 1800,
+   "title": "Edgar Huntly; or, Memoirs of a sleep-walker. To which is annexed, The death of Cicero, a fragment. / By the author of Arthur Mervyn, Wieland, Ormond, &c. ; Vol. III.",
+   "n_words": 33002,
+   "gut_ids": [
+    8223
+   ],
+   "gut_n_words": 94635,
+   "containment": 0.741,
+   "note": "Edgar Huntly (the catalog spells it Huntley)"
+  },
+  {
+   "src": "ecco",
+   "id": "K104624",
+   "doc": "K104624.000.p5",
+   "year": 1800,
+   "title": "Ormond: or the secret witness. By the author of Wieland, Arthur Mervyn, &c. &c.",
+   "n_words": 95334,
+   "gut_ids": [
+    36289,
+    36290,
+    36291
+   ],
+   "gut_n_words": 95390,
+   "containment": 0.9153,
+   "note": "Ormond, three Gutenberg volumes"
+  },
+  {
+   "src": "evans",
+   "id": "N28090",
+   "doc": "N28090.p5",
+   "year": 1800,
+   "title": "A journal or historical account of the life, travels, sufferings, Christian experiences, and labor of love in the work of the ministry, of that ancient, eminent, and faithful servant of Jesus Christ,",
+   "n_words": 434703,
+   "gut_ids": [
+    75559,
+    75590
+   ],
+   "gut_n_words": 497384,
+   "containment": 0.793,
+   "note": "George Fox, Journal, two Gutenberg volumes"
+  }
+ ],
+ "ocr": [
+  {
+   "key": "ia:ia_virginia_1801_1822:V0042",
+   "class": "ocr",
+   "src": "ia:ia_virginia_1801_1822",
+   "id": "V0042",
+   "year": 1805,
+   "title": "Medical inquiries and observations",
+   "author": "Rush, Benjamin, 1746-1813; Royal College of Physicians of Edinburgh",
+   "n_words": 91704,
+   "checked": [
+    [
+     58860,
+     0.916,
+     90215
+    ],
+    [
+     58861,
+     0.0223,
+     87658
+    ],
+    [
+     58859,
+     0.0193,
+     80112
+    ],
+    [
+     58862,
+     0.0157,
+     75592
+    ]
+   ],
+   "gut_id": 58860,
+   "containment": 0.916,
+   "gut_title": "Medical Inquiries and Observations, Vol. 2 of 4 by Benjamin Rush",
+   "gut_n_words": 90215,
+   "opening_years": null,
+   "date_check": "n/a",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "ia:ia_virginia_1801_1822:V0055",
+   "class": "ocr",
+   "src": "ia:ia_virginia_1801_1822",
+   "id": "V0055",
+   "year": 1818,
+   "title": "Charlotte Temple : a tale of truth",
+   "author": "Rowson, Mrs., 1762-1824",
+   "n_words": 35386,
+   "checked": [
+    [
+     171,
+     0.8627,
+     36935
+    ]
+   ],
+   "gut_id": 171,
+   "containment": 0.8627,
+   "gut_title": "Charlotte Temple, by Susanna Rowson",
+   "gut_n_words": 36935,
+   "opening_years": null,
+   "date_check": "n/a",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "ia:ia_virginia_1801_1822:V3311",
+   "class": "ocr",
+   "src": "ia:ia_virginia_1801_1822",
+   "id": "V3311",
+   "year": 1807,
+   "title": "A tour through Holland, along the right and left banks of the Rhine, to the south of Germany, in the summer and autumn of 1806 ..",
+   "author": "Carr, John, Sir, 1772-1832; Duke University. Library. Jantz Collection. German Americana",
+   "n_words": 111364,
+   "checked": [
+    [
+     71259,
+     0.9447,
+     110308
+    ]
+   ],
+   "gut_id": 71259,
+   "containment": 0.9447,
+   "gut_title": "A tour through Holland, by John Carr",
+   "gut_n_words": 110308,
+   "opening_years": null,
+   "date_check": "n/a",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:notpaulbutjesus00bent_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "notpaulbutjesus00bent_djvu.txt",
+   "year": 1823,
+   "title": "Not Paul, but Jesus.",
+   "author": "Bentham, Jeremy",
+   "n_words": 140044,
+   "checked": [
+    [
+     42984,
+     0.8693,
+     141551
+    ]
+   ],
+   "gut_id": 42984,
+   "containment": 0.8693,
+   "gut_title": "Not Paul, But Jesus, by Jeremy Bentham",
+   "gut_n_words": 141551,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:strangerinfrance00carr_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "strangerinfrance00carr_djvu.txt",
+   "year": 1805,
+   "title": "The stranger in France; or, A tour from Devonshire to Paris.",
+   "author": "Carr, John",
+   "n_words": 70991,
+   "checked": [
+    [
+     20296,
+     0.8193,
+     68445
+    ]
+   ],
+   "gut_id": 20296,
+   "containment": 0.8193,
+   "gut_title": "The Stranger in France, by John Carr",
+   "gut_n_words": 68445,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:treatiseonsituat00taci_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "treatiseonsituat00taci_djvu.txt",
+   "year": 1823,
+   "title": "A treatise on the situation, manners, and inhabitants of Germany; and The life of Agricola;",
+   "author": "Tacitus, Cornelius",
+   "n_words": 49106,
+   "checked": [
+    [
+     7524,
+     0.5877,
+     47678
+    ]
+   ],
+   "gut_id": 7524,
+   "containment": 0.5877,
+   "gut_title": "The Germany and the Agricola of Tacitus, by Tacitus",
+   "gut_n_words": 47678,
+   "opening_years": [
+    1771
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:rasselasprinceof01john_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "rasselasprinceof01john_djvu.txt",
+   "year": 1826,
+   "title": "Rasselas, prince of Abyssinia.  A tale.",
+   "author": "Johnson, Samuel",
+   "n_words": 37877,
+   "checked": [
+    [
+     652,
+     0.901,
+     37989
+    ]
+   ],
+   "gut_id": 652,
+   "containment": 0.901,
+   "gut_title": "Rasselas, by Samuel Johnson",
+   "gut_n_words": 37989,
+   "opening_years": [
+    1575,
+    1709,
+    1727,
+    1732,
+    1737,
+    1749,
+    1750,
+    1755,
+    1758,
+    1759,
+    1762,
+    1765,
+    1767
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:anecdotesofsamue00pioz_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "anecdotesofsamue00pioz_djvu.txt",
+   "year": 1826,
+   "title": "Anecdotes of Samuel Johnson, LL. D.",
+   "author": "Piozzi, Hester Lynch",
+   "n_words": 49465,
+   "checked": [
+    [
+     2423,
+     0.9,
+     49638
+    ]
+   ],
+   "gut_id": 2423,
+   "containment": 0.9,
+   "gut_title": "Anecdotes of the late Samuel Johnson, LL.D., by Hesther Lynch Piozzi",
+   "gut_n_words": 49638,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:farmersboyruralp00bloo_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "farmersboyruralp00bloo_djvu.txt",
+   "year": 1804,
+   "title": "The farmer's boy; a rural poem",
+   "author": "Bloomfield, Robert",
+   "n_words": 23248,
+   "checked": [
+    [
+     9092,
+     0.684,
+     24469
+    ]
+   ],
+   "gut_id": 9092,
+   "containment": 0.684,
+   "gut_title": "The Farmer's Boy, by Robert Bloomfield",
+   "gut_n_words": 24469,
+   "opening_years": [
+    1784,
+    1786
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:generalhistoryof00peter_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "generalhistoryof00peter_djvu.txt",
+   "year": 1829,
+   "title": "A general history of Connecticut, from its first settlement under George Fenwick, to its latest period of amity with Great Britain prior to the revolution; including a description of the country, and ",
+   "author": "[Peters, Samuel]",
+   "n_words": 95963,
+   "checked": [
+    [
+     56619,
+     0.6573,
+     88592
+    ]
+   ],
+   "gut_id": 56619,
+   "containment": 0.6573,
+   "gut_title": "General History of Connecticut, from Its First Settlement Under George Fenwick to its Latest Period of Amity with Great Britain, by Samuel Peters",
+   "gut_n_words": 88592,
+   "opening_years": [
+    1829
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:substanceofjourn00west_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "substanceofjourn00west_djvu.txt",
+   "year": 1827,
+   "title": "The substance of a journal during a residence at the Red River colony, British North America: and frequent excursions among the North west American Indians in the years 1820, 1821, 1822, 1823.",
+   "author": "West, John",
+   "n_words": 71470,
+   "checked": [
+    [
+     22254,
+     0.6007,
+     45419
+    ]
+   ],
+   "gut_id": 22254,
+   "containment": 0.6007,
+   "gut_title": "The Substance of a Journal During a Residence at the Red River Colony, British North America, by John West",
+   "gut_n_words": 45419,
+   "opening_years": [
+    1820,
+    1821,
+    1822,
+    1823,
+    1824
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:narrativeofadven01jewi_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "narrativeofadven01jewi_djvu.txt",
+   "year": 1820,
+   "title": "A narrative of the adventures and sufferings of John R. Jewitt, only survivor of the crew of the ship Boston, during a captivity of nearly three years among the savages of Nootka sound: with an accoun",
+   "author": "Jewitt, John R. (John Rodgers)",
+   "n_words": 49904,
+   "checked": [
+    [
+     38010,
+     0.7967,
+     65832
+    ]
+   ],
+   "gut_id": 38010,
+   "containment": 0.7967,
+   "gut_title": "The Adventures of John Jewitt, by John Rodgers Jewitt",
+   "gut_n_words": 65832,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:journalofvoyagef00kohl_0_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "journalofvoyagef00kohl_0_djvu.txt",
+   "year": 1814,
+   "title": "Journal of a voyage from Okkak : on the coast of Labrador to Ungava Bay, westward of Cape Chudleigh; undertaken to explore the coast, and visit the Esquimaux in that unknown region",
+   "author": "Kmoch, Georg",
+   "n_words": 26311,
+   "checked": [
+    [
+     15436,
+     0.8743,
+     26832
+    ]
+   ],
+   "gut_id": 15436,
+   "containment": 0.8743,
+   "gut_title": "Journal of a Voyage from Okkak, on the Coast of Labrador, to Ungava Bay, Westward of Cape Chudleigh, by Benjamin Kohlmeister and George Kmoch",
+   "gut_n_words": 26832,
+   "opening_years": [
+    1771
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:fivepebblesfromb00engl_0_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "fivepebblesfromb00engl_0_djvu.txt",
+   "year": 1824,
+   "title": "Five pebbles from the brook. Being a reply to \"A defence of Christianity\" written by Edward Everett... In answer to \"The grounds of Christianity examined by comparing the New Testament with the Old\".",
+   "author": "English, George Bethune",
+   "n_words": 41563,
+   "checked": [
+    [
+     19879,
+     0.8887,
+     41359
+    ]
+   ],
+   "gut_id": 19879,
+   "containment": 0.8887,
+   "gut_title": "Five Pebbles from the Brook, by George Bethune English",
+   "gut_n_words": 41359,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:specimensofrus00bowr_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "specimensofrus00bowr_djvu.txt",
+   "year": 1822,
+   "title": "Specimens of the Russian poets",
+   "author": "Jones, J. H. (Joseph Huntington)",
+   "n_words": 29100,
+   "checked": [
+    [
+     78744,
+     0.8167,
+     29660
+    ],
+    [
+     78745,
+     0.0003,
+     27682
+    ]
+   ],
+   "gut_id": 78744,
+   "containment": 0.8167,
+   "gut_title": "Specimens of the Russian poets, vol. 1 (of 2)",
+   "gut_n_words": 29660,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:villageinmountai00wild_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "villageinmountai00wild_djvu.txt",
+   "year": 1827,
+   "title": "The village in the mountains, Conversion of Peter Bayssi\u00e8re, and History of a Bible.",
+   "author": "[Wilder, Sampson Vryling Stoddard]",
+   "n_words": 24372,
+   "checked": [
+    [
+     10831,
+     0.905,
+     23239
+    ]
+   ],
+   "gut_id": 10831,
+   "containment": 0.905,
+   "gut_title": "The Village in the Mountains; Conversion of Peter Bayssiere; and History of a Bible, by Anonymous",
+   "gut_n_words": 23239,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:lifeofcardinal00cave_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "lifeofcardinal00cave_djvu.txt",
+   "year": 1827,
+   "title": "The life of Cardinal Wolsey.",
+   "author": "Cavendish, George",
+   "n_words": 140962,
+   "checked": [
+    [
+     54043,
+     0.888,
+     140138
+    ],
+    [
+     53526,
+     0.015,
+     64393
+    ]
+   ],
+   "gut_id": 54043,
+   "containment": 0.888,
+   "gut_title": "The Life of Cardinal Wolsey, by George Cavendish",
+   "gut_n_words": 140138,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:livesofdrjohndo00walt_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "livesofdrjohndo00walt_djvu.txt",
+   "year": 1825,
+   "title": "The lives of Dr. John Donne, Sir Henry Wotton, Mr. Richard Hooker, Mr. George Herbert and Dr. Robert Sanderson:",
+   "author": "Walton, Izaak",
+   "n_words": 138972,
+   "checked": [
+    [
+     13139,
+     0.5027,
+     84219
+    ]
+   ],
+   "gut_id": 13139,
+   "containment": 0.5027,
+   "gut_title": "The Lives of John Donne, Henry Wotton, Rich'd Hooker, George Herbert, &C, Vol. 2, by Izaak Walton",
+   "gut_n_words": 84219,
+   "opening_years": [
+    1825
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:conversationsonn00marc_1_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "conversationsonn00marc_1_djvu.txt",
+   "year": 1827,
+   "title": "Conversations on natural philosophy, in which the elements of that science are familiarly explained, and adapted to the comprehension of young pupils.",
+   "author": "Marcet, (Jane Haldimand)",
+   "n_words": 117112,
+   "checked": [
+    [
+     36691,
+     0.5617,
+     104186
+    ]
+   ],
+   "gut_id": 36691,
+   "containment": 0.5617,
+   "gut_title": "Conversations on Natural Philosophy, in which the Elements of that Science are Familiarly Explained, by Jane Haldimand Marcet and Thomas P. Jones",
+   "gut_n_words": 104186,
+   "opening_years": [
+    1824
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:fatherdaughterta00opie_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "fatherdaughterta00opie_djvu.txt",
+   "year": 1812,
+   "title": "The father and daughter: a tale.",
+   "author": "Opie, Amelia",
+   "n_words": 34358,
+   "checked": [
+    [
+     49621,
+     0.8557,
+     34376
+    ],
+    [
+     904,
+     0.0007,
+     131125
+    ]
+   ],
+   "gut_id": 49621,
+   "containment": 0.8557,
+   "gut_title": "The Father and Daughter, by Amelia Opie",
+   "gut_n_words": 34376,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:classicaldiction02lemp_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "classicaldiction02lemp_djvu.txt",
+   "year": 1816,
+   "title": "A classical dictionary",
+   "author": "Lempri\u00e8re, John",
+   "n_words": 742874,
+   "checked": [
+    [
+     68769,
+     0.6477,
+     754470
+    ]
+   ],
+   "gut_id": 68769,
+   "containment": 0.6477,
+   "gut_title": "A classical dictionary, by John Lempriere",
+   "gut_n_words": 754470,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:wildoats01okee_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "wildoats01okee_djvu.txt",
+   "year": 1826,
+   "title": "Wild oats...",
+   "author": "O'keeffe, John",
+   "n_words": 21874,
+   "checked": [
+    [
+     39060,
+     0.624,
+     21517
+    ],
+    [
+     75552,
+     0.0,
+     40749
+    ],
+    [
+     20283,
+     0.0,
+     45524
+    ]
+   ],
+   "gut_id": 39060,
+   "containment": 0.624,
+   "gut_title": "Wild Oats, by John O'Keeffe",
+   "gut_n_words": 21517,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:funeralorgriefal00stee_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "funeralorgriefal00stee_djvu.txt",
+   "year": 1803,
+   "title": "The funeral; or, Grief a-la-mode. A comedy, by Sir Richard Steele, adapted for theatrical representation, as performed at the Theater-Royal, Covent-Garden, regulated from the prompt-book, by permissio",
+   "author": "Steele, Richard",
+   "n_words": 21180,
+   "checked": [
+    [
+     55922,
+     0.5357,
+     139525
+    ]
+   ],
+   "gut_id": 55922,
+   "containment": 0.5357,
+   "gut_title": "Richard Steele's Plays, by Richard Steele",
+   "gut_n_words": 139525,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:advicetoyoungm00cobb_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "advicetoyoungm00cobb_djvu.txt",
+   "year": 1829,
+   "title": "Advice to young men, and (incidentally) to young women",
+   "author": "Cobbett, William",
+   "n_words": 109019,
+   "checked": [
+    [
+     15510,
+     0.8223,
+     98017
+    ]
+   ],
+   "gut_id": 15510,
+   "containment": 0.8223,
+   "gut_title": "Advice to Young Men, by William Cobbett",
+   "gut_n_words": 98017,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:lettersfromspain00whit_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "lettersfromspain00whit_djvu.txt",
+   "year": 1825,
+   "title": "Letters from Spain.",
+   "author": "White, Joseph Blanco",
+   "n_words": 109367,
+   "checked": [
+    [
+     48203,
+     0.9397,
+     107599
+    ],
+    [
+     4210,
+     0.003,
+     187052
+    ],
+    [
+     56535,
+     0.0027,
+     78475
+    ],
+    [
+     56534,
+     0.0027,
+     80117
+    ],
+    [
+     50727,
+     0.002,
+     66510
+    ],
+    [
+     49962,
+     0.002,
+     73108
+    ]
+   ],
+   "gut_id": 48203,
+   "containment": 0.9397,
+   "gut_title": "Letters from Spain, by Joseph Blanco White",
+   "gut_n_words": 107599,
+   "opening_years": [
+    1825
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:travelsininterio00mawe_1_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "travelsininterio00mawe_1_djvu.txt",
+   "year": 1816,
+   "title": "Travels in the interior of Brazil, particularly in the gold and diamond districts of that country ... including a voyage to the Rio de la Plata, and an historical sketch of the revolution of Buenos Ay",
+   "author": "Mawe, John",
+   "n_words": 138741,
+   "checked": [
+    [
+     50653,
+     0.7353,
+     123222
+    ]
+   ],
+   "gut_id": 50653,
+   "containment": 0.7353,
+   "gut_title": "Travels in the interior of Brazil, by John Mawe",
+   "gut_n_words": 123222,
+   "opening_years": [
+    1799,
+    1804,
+    1813,
+    1814
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:nocrossnocrowndi01penn_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "nocrossnocrowndi01penn_djvu.txt",
+   "year": 1807,
+   "title": "No cross, no crown : a discourse shewing the nature and discipline of the holy cross of Christ, and that the  denial of self and daily bearing of Christ's cross is the alone way to the rest and kingdo",
+   "author": "Penn, William",
+   "n_words": 128888,
+   "checked": [
+    [
+     44895,
+     0.792,
+     120647
+    ]
+   ],
+   "gut_id": 44895,
+   "containment": 0.792,
+   "gut_title": "No Cross, No Crown, by William Penn",
+   "gut_n_words": 120647,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:apologyfortruech02barc_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "apologyfortruech02barc_djvu.txt",
+   "year": 1827,
+   "title": "An apology for the true Christian divinity:",
+   "author": "Barclay, Robert",
+   "n_words": 213800,
+   "checked": [
+    [
+     56487,
+     0.7707,
+     213363
+    ]
+   ],
+   "gut_id": 56487,
+   "containment": 0.7707,
+   "gut_title": "An Apology for the True Christian Divinity, by Robert Barclay",
+   "gut_n_words": 213363,
+   "opening_years": [
+    1677
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:vicarofwakefield00gold_6_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "vicarofwakefield00gold_6_djvu.txt",
+   "year": 1830,
+   "title": "The vicar of Wakefield: a tale.",
+   "author": "Johnson, Samuel",
+   "n_words": 68950,
+   "checked": [
+    [
+     2667,
+     0.7713,
+     63789
+    ]
+   ],
+   "gut_id": 2667,
+   "containment": 0.7713,
+   "gut_title": "The Vicar of Wakefield, by Oliver Goldsmith",
+   "gut_n_words": 63789,
+   "opening_years": [
+    1729,
+    1744,
+    1749,
+    1751,
+    1754
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:memorabilia00sava_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "memorabilia00sava_djvu.txt",
+   "year": 1820,
+   "title": "Memorabilia;",
+   "author": "Savage, James",
+   "n_words": 76777,
+   "checked": [
+    [
+     67755,
+     0.8897,
+     75318
+    ]
+   ],
+   "gut_id": 67755,
+   "containment": 0.8897,
+   "gut_title": "Memorabilia, by James Savage",
+   "gut_n_words": 75318,
+   "opening_years": [
+    1820
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:merchantofvenice21shak_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "merchantofvenice21shak_djvu.txt",
+   "year": 1823,
+   "title": "The merchant of Venice, a comedy;",
+   "author": "Shakespeare, William",
+   "n_words": 21299,
+   "checked": [
+    [
+     12578,
+     0.5473,
+     24089
+    ],
+    [
+     1779,
+     0.5173,
+     23991
+    ],
+    [
+     1515,
+     0.5143,
+     22412
+    ],
+    [
+     2243,
+     0.1953,
+     22588
+    ],
+    [
+     1114,
+     0.1953,
+     22588
+    ]
+   ],
+   "gut_id": 12578,
+   "containment": 0.5473,
+   "gut_title": "The Merchant of Venice, by William Shakespeare",
+   "gut_n_words": 24089,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:boroughpoe00crab_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "boroughpoe00crab_djvu.txt",
+   "year": 1810,
+   "title": "The borough: a poem",
+   "author": "Crabbe, George",
+   "n_words": 78479,
+   "checked": [
+    [
+     5210,
+     0.6977,
+     68496
+    ]
+   ],
+   "gut_id": 5210,
+   "containment": 0.6977,
+   "gut_title": "The Borough, by George Crabbe",
+   "gut_n_words": 68496,
+   "opening_years": [
+    1819
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:confessionsofe00dequ_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "confessionsofe00dequ_djvu.txt",
+   "year": 1823,
+   "title": "Confessions of an English opium-eater ...",
+   "author": "De Quincey, Thomas",
+   "n_words": 41584,
+   "checked": [
+    [
+     2040,
+     0.8637,
+     38566
+    ],
+    [
+     6881,
+     0.001,
+     82867
+    ]
+   ],
+   "gut_id": 2040,
+   "containment": 0.8637,
+   "gut_title": "Confessions of an English Opium-Eater, by Thomas De Quincey",
+   "gut_n_words": 38566,
+   "opening_years": [
+    1802,
+    1803,
+    1821
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:morningswalkfrom00phil_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "morningswalkfrom00phil_djvu.txt",
+   "year": 1817,
+   "title": "A morning's walk from London to Kew.",
+   "author": "Phillips, Richard",
+   "n_words": 73074,
+   "checked": [
+    [
+     31253,
+     0.8147,
+     70981
+    ]
+   ],
+   "gut_id": 31253,
+   "containment": 0.8147,
+   "gut_title": "A Morning's Walk from London to Kew, by Richard Phillips",
+   "gut_n_words": 70981,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:journalofyoungma00wate_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "journalofyoungma00wate_djvu.txt",
+   "year": 1816,
+   "title": "A journal, of a young man of Massachusetts, late a surgeon on board an American privateer, who was captured at sea by the British... and was confined first, at Melville Island, Halifax, then at Chatha",
+   "author": "Waterhouse, Benjamin",
+   "n_words": 100488,
+   "checked": [
+    [
+     27763,
+     0.5827,
+     105881
+    ]
+   ],
+   "gut_id": 27763,
+   "containment": 0.5827,
+   "gut_title": "Journal of a Young Man of Massachusetts, 2nd ed., by Benjamin Waterhouse",
+   "gut_n_words": 105881,
+   "opening_years": [
+    1813,
+    1815,
+    1816
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:tusculandisputat00cice_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "tusculandisputat00cice_djvu.txt",
+   "year": 1824,
+   "title": "The Tusculan disputations ...",
+   "author": "Cicero, Marcus Tullius",
+   "n_words": 70832,
+   "checked": [
+    [
+     14988,
+     0.5943,
+     181258
+    ]
+   ],
+   "gut_id": 14988,
+   "containment": 0.5943,
+   "gut_title": "Cicero's Tusculan Disputations, by Marcus Tullius Cicero",
+   "gut_n_words": 181258,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:domesticmedicine00buch_1_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "domesticmedicine00buch_1_djvu.txt",
+   "year": 1801,
+   "title": "Domestic medicine;",
+   "author": "Buchan, William",
+   "n_words": 251227,
+   "checked": [
+    [
+     74359,
+     0.6637,
+     237796
+    ]
+   ],
+   "gut_id": 74359,
+   "containment": 0.6637,
+   "gut_title": "Domestic medicine, by William Buchan",
+   "gut_n_words": 237796,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:juvenilelavater00brew_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "juvenilelavater00brew_djvu.txt",
+   "year": 1812,
+   "title": "The juvenile Lavater;",
+   "author": "Brewer, George",
+   "n_words": 22467,
+   "checked": [
+    [
+     48001,
+     0.885,
+     22330
+    ]
+   ],
+   "gut_id": 48001,
+   "containment": 0.885,
+   "gut_title": "The Juvenile Lavater, by George Brewer",
+   "gut_n_words": 22330,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:poweroffaithexe00grah_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "poweroffaithexe00grah_djvu.txt",
+   "year": 1822,
+   "title": "The power of faith, exemplified in the life and writings of the late Mrs. Isabella Graham, of New-York ...",
+   "author": "Graham, Isabella",
+   "n_words": 118164,
+   "checked": [
+    [
+     16276,
+     0.7033,
+     123998
+    ]
+   ],
+   "gut_id": 16276,
+   "containment": 0.7033,
+   "gut_title": "The Power of Faith, by Isabella Graham",
+   "gut_n_words": 123998,
+   "opening_years": [
+    1801,
+    1806,
+    1821
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:austria00shob_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "austria00shob_djvu.txt",
+   "year": 1828,
+   "title": "Austria:",
+   "author": "Shoberl, Frederic",
+   "n_words": 37963,
+   "checked": [
+    [
+     42826,
+     0.945,
+     37786
+    ]
+   ],
+   "gut_id": 42826,
+   "containment": 0.945,
+   "gut_title": "Austria, by Frederick Shoberl",
+   "gut_n_words": 37786,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:descentofdanubef00plan_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "descentofdanubef00plan_djvu.txt",
+   "year": 1828,
+   "title": "Descent of the Danube, from Ratisbon to Vienna, during the autumn of 1827.  With anecdotes and recollections, historical and legendary, of the towns, castles, monasteries, &c., upon the banks of the r",
+   "author": "Planch\u00e9, J. R. (James Robinson)",
+   "n_words": 61908,
+   "checked": [
+    [
+     78472,
+     0.924,
+     61384
+    ]
+   ],
+   "gut_id": 78472,
+   "containment": 0.924,
+   "gut_title": "Descent of the Danube, from Ratisbon to Vienna, during the autumn of 1827, by J. R. (James Robinson) Planch\u00e9",
+   "gut_n_words": 61384,
+   "opening_years": [
+    1827,
+    1828
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:essayonprinciple00wood_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "essayonprinciple00wood_djvu.txt",
+   "year": 1813,
+   "title": "Essay on the principles of translation",
+   "author": "Woodhouselee, Alexander Fraser Tytler",
+   "n_words": 69520,
+   "checked": [
+    [
+     64890,
+     0.588,
+     54632
+    ]
+   ],
+   "gut_id": 64890,
+   "containment": 0.588,
+   "gut_title": "Essay on the Principles of Translation, by Alexander Fraser Tytler",
+   "gut_n_words": 54632,
+   "opening_years": [
+    1812
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:novanglusmassach00adams_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "novanglusmassach00adams_djvu.txt",
+   "year": 1819,
+   "title": "Novanglus, and Massachusettensis; or, Political essays, published in the years 1774 and 1775, on the principal points of controversy, between Great Britain and her colonies. The former by John Adams..",
+   "author": "Adams, John",
+   "n_words": 154138,
+   "checked": [
+    [
+     45205,
+     0.9043,
+     153898
+    ]
+   ],
+   "gut_id": 45205,
+   "containment": 0.9043,
+   "gut_title": "Novanglus, and Massachusettensis, by John Adams and Jonathan Sewall",
+   "gut_n_words": 153898,
+   "opening_years": [
+    1774,
+    1775,
+    1819
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:travelsininterio00park_0_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "travelsininterio00park_0_djvu.txt",
+   "year": 1813,
+   "title": "Travels, in the interior districts of Africa: performed under the direction and patronage of the African association, in the years 1795, 1796, and 1797.",
+   "author": "Rennell, James",
+   "n_words": 139765,
+   "checked": [
+    [
+     74976,
+     0.865,
+     141039
+    ]
+   ],
+   "gut_id": 74976,
+   "containment": 0.865,
+   "gut_title": "Travels in the interior districts of Africa: performed under the direction and patronage of the African Association, in the years 1795, 1796, and 1797, by Mungo Park",
+   "gut_n_words": 141039,
+   "opening_years": [
+    1796,
+    1797,
+    1799
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:missionfromcapec00bowd_0_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "missionfromcapec00bowd_0_djvu.txt",
+   "year": 1819,
+   "title": "Mission from Cape Coast Castle to Ashantee, with a statistical account of that kingdom, and geographical notices of other parts of the interior of Africa.",
+   "author": "Bowdich, T. Edward (Thomas Edward)",
+   "n_words": 165298,
+   "checked": [
+    [
+     77375,
+     0.8817,
+     164277
+    ]
+   ],
+   "gut_id": 77375,
+   "containment": 0.8817,
+   "gut_title": "Mission from Cape Coast Castle to Ashantee, by T. Edward (Thomas Edward) Bowdich",
+   "gut_n_words": 164277,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:lifeoflordbyron00galt_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "lifeoflordbyron00galt_djvu.txt",
+   "year": 1830,
+   "title": "The life of Lord Byron",
+   "author": "Galt, John",
+   "n_words": 111927,
+   "checked": [
+    [
+     10421,
+     0.767,
+     94091
+    ],
+    [
+     25340,
+     0.0357,
+     151155
+    ],
+    [
+     25977,
+     0.021,
+     252702
+    ],
+    [
+     21811,
+     0.0203,
+     131159
+    ],
+    [
+     23475,
+     0.008,
+     184795
+    ],
+    [
+     27577,
+     0.0033,
+     122299
+    ]
+   ],
+   "gut_id": 10421,
+   "containment": 0.767,
+   "gut_title": "The Life of Lord Byron, by John Galt",
+   "gut_n_words": 94091,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:apparitionsormys00tayl_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "apparitionsormys00tayl_djvu.txt",
+   "year": 1815,
+   "title": "Apparitions; or, The mystery of ghosts, hobgoblins, and haunted houses developed.",
+   "author": "Taylor, Joseph",
+   "n_words": 49436,
+   "checked": [
+    [
+     31341,
+     0.9237,
+     48974
+    ]
+   ],
+   "gut_id": 31341,
+   "containment": 0.9237,
+   "gut_title": "Apparitions; or, The Mystery of Ghosts, Hobgoblins, and Haunted Houses Developed, by Joseph Taylor",
+   "gut_n_words": 48974,
+   "opening_years": [
+    1814
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:lettersondemonol00sco_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "lettersondemonol00sco_djvu.txt",
+   "year": 1830,
+   "title": "Letters on demonology and witchcraft.",
+   "author": "McManus-Young Collection (Library of Congress)",
+   "n_words": 117855,
+   "checked": [
+    [
+     14461,
+     0.847,
+     108762
+    ],
+    [
+     43651,
+     0.003,
+     48143
+    ],
+    [
+     77145,
+     0.0023,
+     145866
+    ]
+   ],
+   "gut_id": 14461,
+   "containment": 0.847,
+   "gut_title": "Letters On Demonology And Witchcraft, by Sir Walter Scott",
+   "gut_n_words": 108762,
+   "opening_years": [
+    1830
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:tenyearsexile00sta_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "tenyearsexile00sta_djvu.txt",
+   "year": 1821,
+   "title": "Ten years' exile;",
+   "author": "Sta\u00ebl, (Anne-Louise-Germaine)",
+   "n_words": 74875,
+   "checked": [
+    [
+     16245,
+     0.8607,
+     74095
+    ]
+   ],
+   "gut_id": 16245,
+   "containment": 0.8607,
+   "gut_title": "Ten Years' Exile, by Anne Louise Germaine Necker",
+   "gut_n_words": 74095,
+   "opening_years": [
+    1801,
+    1802,
+    1810,
+    1811,
+    1812,
+    1813
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:charactersofsh00hazl_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "charactersofsh00hazl_djvu.txt",
+   "year": 1817,
+   "title": "Characters of Shakespear's plays.",
+   "author": "Hazlitt, William",
+   "n_words": 82373,
+   "checked": [
+    [
+     5085,
+     0.9053,
+     85539
+    ]
+   ],
+   "gut_id": 5085,
+   "containment": 0.9053,
+   "gut_title": "Characters of Shakespeare's Plays, by William Hazlitt",
+   "gut_n_words": 85539,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:bookofcommonpray00epis_2_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "bookofcommonpray00epis_2_djvu.txt",
+   "year": 1828,
+   "title": "The Book of common prayer, and administration of the sacraments, and other rites and ceremonies of the church : according to the use of the Protestant Episcopal Church in the United States of America ",
+   "author": "Episcopal Church",
+   "n_words": 262463,
+   "checked": [
+    [
+     29622,
+     0.521,
+     192699
+    ]
+   ],
+   "gut_id": 29622,
+   "containment": 0.521,
+   "gut_title": "The Book of Common Prayer, by Church of England",
+   "gut_n_words": 192699,
+   "opening_years": [
+    1818
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:theoryofmoralsen00smit_2_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "theoryofmoralsen00smit_2_djvu.txt",
+   "year": 1809,
+   "title": "The theory of moral sentiments; or, An essay towards an analysis of the principles by which men naturally judge concerning the conduct and character, first of their neighbors, and afterward of themse",
+   "author": "Smith, Adam",
+   "n_words": 176531,
+   "checked": [
+    [
+     67363,
+     0.6133,
+     117464
+    ]
+   ],
+   "gut_id": 67363,
+   "containment": 0.6133,
+   "gut_title": "The Theory of Moral Sentiments, by Adam Smith",
+   "gut_n_words": 117464,
+   "opening_years": [
+    1759
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:tourthroughoutso00barb_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "tourthroughoutso00barb_djvu.txt",
+   "year": 1803,
+   "title": "A tour throughout South Wales and Monmouthshire.",
+   "author": "Barber, J. T., f.s.A.",
+   "n_words": 68832,
+   "checked": [
+    [
+     36643,
+     0.858,
+     66618
+    ]
+   ],
+   "gut_id": 36643,
+   "containment": 0.858,
+   "gut_title": "A Tour throughout South Wales and Monmouthshire, by J. T. Barber",
+   "gut_n_words": 66618,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:someaccountoflla00simp_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "someaccountoflla00simp_djvu.txt",
+   "year": 1827,
+   "title": "Some account of Llangollen and its vicinity; including a circuit of about seven miles.",
+   "author": "Simpson, W. T. (Wilfrid Tord)",
+   "n_words": 26427,
+   "checked": [
+    [
+     39590,
+     0.907,
+     26106
+    ],
+    [
+     39625,
+     0.8397,
+     24893
+    ]
+   ],
+   "gut_id": 39590,
+   "containment": 0.907,
+   "gut_title": "Some Account of Llangollen and its Vicinity, by W. T. Simpson",
+   "gut_n_words": 26106,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:tabletalk00hazl_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "tabletalk00hazl_djvu.txt",
+   "year": 1821,
+   "title": "Table talk;",
+   "author": "Hazlitt, William",
+   "n_words": 82829,
+   "checked": [
+    [
+     3020,
+     0.9087,
+     157309
+    ],
+    [
+     2353,
+     0.0007,
+     20187
+    ]
+   ],
+   "gut_id": 3020,
+   "containment": 0.9087,
+   "gut_title": "Table-Talk, William Hazlitt",
+   "gut_n_words": 157309,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:isleofpalmsother00wil_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "isleofpalmsother00wil_djvu.txt",
+   "year": 1812,
+   "title": "The isle of palms, and other poems.",
+   "author": "Wilson, John",
+   "n_words": 55226,
+   "checked": [
+    [
+     38741,
+     0.8613,
+     50185
+    ]
+   ],
+   "gut_id": 38741,
+   "containment": 0.8613,
+   "gut_title": "The Isle of Palms, by John Wilson",
+   "gut_n_words": 50185,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:terencesandrianc00tere_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "terencesandrianc00tere_djvu.txt",
+   "year": 1820,
+   "title": "Terence's Andrian, a comedy, in five acts",
+   "author": "Goodluck, W. R. Jr",
+   "n_words": 65039,
+   "checked": [
+    [
+     72921,
+     0.871,
+     64453
+    ]
+   ],
+   "gut_id": 72921,
+   "containment": 0.871,
+   "gut_title": "Terence's Andrian, a comedy, in five acts, by Terence",
+   "gut_n_words": 64453,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:historyofpersecu00cha_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "historyofpersecu00cha_djvu.txt",
+   "year": 1813,
+   "title": "The history of persecution, ...",
+   "author": "Chandler, Samuel",
+   "n_words": 182350,
+   "checked": [
+    [
+     61641,
+     0.9323,
+     182128
+    ]
+   ],
+   "gut_id": 61641,
+   "containment": 0.9323,
+   "gut_title": "The History of Persecution, by Samuel Chandler and Charles Atmore",
+   "gut_n_words": 182128,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:truerelationofh00buny_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "truerelationofh00buny_djvu.txt",
+   "year": 1806,
+   "title": "A true relation of the holy war, made by King Shaddai upon Diabolus, for the regaining of the metropolis of the world: or, The losing and taking again of the town of Mansoul.",
+   "author": "Bunyan, John",
+   "n_words": 107405,
+   "checked": [
+    [
+     395,
+     0.641,
+     99189
+    ]
+   ],
+   "gut_id": 395,
+   "containment": 0.641,
+   "gut_title": "The Holy War made by Shaddai upon Diabolus, by John Bunyan",
+   "gut_n_words": 99189,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:aidstoreflection01cole_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "aidstoreflection01cole_djvu.txt",
+   "year": 1829,
+   "title": "Aids to reflection in the formation of a manly character, on the several grounds of prudence, morality, and religion:",
+   "author": "Coleridge, Samuel Taylor",
+   "n_words": 181113,
+   "checked": [
+    [
+     44795,
+     0.5567,
+     159849
+    ]
+   ],
+   "gut_id": 44795,
+   "containment": 0.5567,
+   "gut_title": "Aids to Reflection, by Samuel Taylor Coleridge",
+   "gut_n_words": 159849,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:someremarkablepa01dodd_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "someremarkablepa01dodd_djvu.txt",
+   "year": 1811,
+   "title": "Some remarkable passages in the life of the Honorable Colonel James Gardiner, who was slain at the battle of Prestonpans, Sept. 21, 1745. With an appendix, relating to the ancient family of the Munro",
+   "author": "Doddridge, Philip",
+   "n_words": 69813,
+   "checked": [
+    [
+     11253,
+     0.5303,
+     48877
+    ]
+   ],
+   "gut_id": 11253,
+   "containment": 0.5303,
+   "gut_title": "The Life of Col. James Gardiner, by P. Doddridge",
+   "gut_n_words": 48877,
+   "opening_years": [
+    1745
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:guidetomountsbay00pari_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "guidetomountsbay00pari_djvu.txt",
+   "year": 1824,
+   "title": "A guide to the Mount's Bay and the Land's End; comprehending the topography, botany, agriculture, fisheries, antiquities, mining, mineralogy and geology of western Cornwall.",
+   "author": "[Paris, John Ayrton]",
+   "n_words": 63260,
+   "checked": [
+    [
+     48116,
+     0.9247,
+     62493
+    ]
+   ],
+   "gut_id": 48116,
+   "containment": 0.9247,
+   "gut_title": "A Guide to the Mount's Bay and the Land's End, by John Ayrton Paris",
+   "gut_n_words": 62493,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:commonsensebiddi00metc_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "commonsensebiddi00metc_djvu.txt",
+   "year": 1822,
+   "title": "Narrative of a private soldier in His Majesty's 92d regiment of foot.",
+   "author": "B., G.",
+   "n_words": 61584,
+   "checked": [
+    [
+     66990,
+     0.9387,
+     61535
+    ]
+   ],
+   "gut_id": 66990,
+   "containment": 0.9387,
+   "gut_title": "Narrative of a Private Soldier in His Majesty's 92d Regiment of Foot, by George Billany",
+   "gut_n_words": 61535,
+   "opening_years": [
+    1798,
+    1799,
+    1801,
+    1803
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:memoirsofgeneral00knap_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "memoirsofgeneral00knap_djvu.txt",
+   "year": 1824,
+   "title": "Memoirs of General Lafayette.",
+   "author": "Knapp, Samuel L. (Samuel Lorenzo)",
+   "n_words": 74056,
+   "checked": [
+    [
+     7449,
+     0.757,
+     70656
+    ],
+    [
+     8376,
+     0.0183,
+     168290
+    ]
+   ],
+   "gut_id": 7449,
+   "containment": 0.757,
+   "gut_title": "Memoirs of General Lafayette, by Lafayette",
+   "gut_n_words": 70656,
+   "opening_years": [
+    1824
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:tourthroughsomep00bern_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "tourthroughsomep00bern_djvu.txt",
+   "year": 1815,
+   "title": "A tour through some parts of France, Switzerland, Savoy, Germany and Belgium, during the summer and autumn of 1814.",
+   "author": "Bernard, Richard Boyle",
+   "n_words": 60087,
+   "checked": [
+    [
+     13377,
+     0.9157,
+     59770
+    ]
+   ],
+   "gut_id": 13377,
+   "containment": 0.9157,
+   "gut_title": "A tour through some parts of France, Switzerland, Savoy, Germany, and Belgium, During the Summer and Autumn of 1814, by Richard Boyle Bernard",
+   "gut_n_words": 59770,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:robinhoodcollect00rit_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "robinhoodcollect00rit_djvu.txt",
+   "year": 1820,
+   "title": "Robin Hood: a collection of all the ancient poems, songs, and ballads, now extant, relative to that celebrated English outlaw:",
+   "author": "Ritson, Joseph",
+   "n_words": 68788,
+   "checked": [
+    [
+     56926,
+     0.8173,
+     102472
+    ]
+   ],
+   "gut_id": 56926,
+   "containment": 0.8173,
+   "gut_title": "Robin Hood, by Joseph Ritson",
+   "gut_n_words": 102472,
+   "opening_years": [
+    1795,
+    1820
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:microcosmography00ear_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "microcosmography00ear_djvu.txt",
+   "year": 1811,
+   "title": "Microcosmography;",
+   "author": "Bliss, Philip",
+   "n_words": 60084,
+   "checked": [
+    [
+     26425,
+     0.8827,
+     76583
+    ]
+   ],
+   "gut_id": 26425,
+   "containment": 0.8827,
+   "gut_title": "Microcosmography, by John Earle",
+   "gut_n_words": 76583,
+   "opening_years": [
+    1628,
+    1633,
+    1664,
+    1732,
+    1811
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:conversationsonp00font_0_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "conversationsonp00font_0_djvu.txt",
+   "year": 1803,
+   "title": "Conversations on the plurality of worlds.",
+   "author": "Gunning, (Elizabeth)",
+   "n_words": 40336,
+   "checked": [
+    [
+     66559,
+     0.9157,
+     39743
+    ]
+   ],
+   "gut_id": 66559,
+   "containment": 0.9157,
+   "gut_title": "Conversations on the Plurality of Worlds, by Bernard de Fontenelle",
+   "gut_n_words": 39743,
+   "opening_years": [
+    1728,
+    1738,
+    1797,
+    1798
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:epicureantale00moor_1_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "epicureantale00moor_1_djvu.txt",
+   "year": 1827,
+   "title": "The Epicurean : a tale.",
+   "author": "Moore, Thomas",
+   "n_words": 55492,
+   "checked": [
+    [
+     49332,
+     0.9057,
+     55282
+    ]
+   ],
+   "gut_id": 49332,
+   "containment": 0.9057,
+   "gut_title": "The Epicurean, by Thomas Moore",
+   "gut_n_words": 55282,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:historyofbuccane00burn_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "historyofbuccane00burn_djvu.txt",
+   "year": 1816,
+   "title": "History of the buccaneers of America.",
+   "author": "Burney, James",
+   "n_words": 108999,
+   "checked": [
+    [
+     37116,
+     0.8343,
+     105784
+    ],
+    [
+     73564,
+     0.0047,
+     125034
+    ]
+   ],
+   "gut_id": 37116,
+   "containment": 0.8343,
+   "gut_title": "History of the Buccaneers of America, by James Burney",
+   "gut_n_words": 105784,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:nightthoughtsonl00youn4_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "nightthoughtsonl00youn4_djvu.txt",
+   "year": 1816,
+   "title": "Night thoughts on life, death & immortality",
+   "author": "Young, Edward",
+   "n_words": 83138,
+   "checked": [
+    [
+     33156,
+     0.508,
+     85776
+    ]
+   ],
+   "gut_id": 33156,
+   "containment": 0.508,
+   "gut_title": "Young's Night Thoughts, by Edward Young",
+   "gut_n_words": 85776,
+   "opening_years": [
+    1686,
+    1702,
+    1705,
+    1708,
+    1714
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:christiansguidet00gaha_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "christiansguidet00gaha_djvu.txt",
+   "year": 1824,
+   "title": "The Christian's guide to heaven; or, a complete manual of Catholic piety ...",
+   "author": "Gahan, William",
+   "n_words": 71193,
+   "checked": [
+    [
+     62988,
+     0.6653,
+     143729
+    ]
+   ],
+   "gut_id": 62988,
+   "containment": 0.6653,
+   "gut_title": "The Complete Manual Of Catholic Piety, by Rev. William Gahan",
+   "gut_n_words": 143729,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:politicalfragmen00stob_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "politicalfragmen00stob_djvu.txt",
+   "year": 1822,
+   "title": "Political fragments of Archytas, Charondas, Zaleucus, and other ancient Pythagoreans, preserved by Strob\u00e6us; and also, Ethical fragments of Hierocles...preserved by the same author",
+   "author": "Taylor, Thomas",
+   "n_words": 28898,
+   "checked": [
+    [
+     75184,
+     0.939,
+     29225
+    ]
+   ],
+   "gut_id": 75184,
+   "containment": 0.939,
+   "gut_title": "Political fragments of Archytas, Charondas, Zaleucus, and other ancient Pythagoreans, preserved by Stobaeus",
+   "gut_n_words": 29225,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:memoirsofladyfa00fans_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "memoirsofladyfa00fans_djvu.txt",
+   "year": 1829,
+   "title": "Memoirs of Lady Fanshawe, wife of the Right Hon. Sir Richard Fanshawe, bart., ambassador from Charles the Second to the court of Madrid in 1665.",
+   "author": "Fanshawe, Anne Harrison",
+   "n_words": 78231,
+   "checked": [
+    [
+     6064,
+     0.8027,
+     75391
+    ]
+   ],
+   "gut_id": 6064,
+   "containment": 0.8027,
+   "gut_title": "Memoirs of Lady Fanshawe, by Lady Fanshawe",
+   "gut_n_words": 75391,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:detailedaccounto00stut_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "detailedaccounto00stut_djvu.txt",
+   "year": 1807,
+   "title": "A detailed account of the battle of Austerlitz",
+   "author": "Pine-Coffin, John",
+   "n_words": 22146,
+   "checked": [
+    [
+     66641,
+     0.9087,
+     21369
+    ]
+   ],
+   "gut_id": 66641,
+   "containment": 0.9087,
+   "gut_title": "A Detailed Account of the Battle of Austerlitz, by Karl von Stutterhei",
+   "gut_n_words": 21369,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:subalternorsketc00glei_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "subalternorsketc00glei_djvu.txt",
+   "year": 1825,
+   "title": "The subaltern; or, Sketches of the peninsular war, during the campaigns of 1813-1814.",
+   "author": "Gleig, G. R. (George Robert)",
+   "n_words": 84707,
+   "checked": [
+    [
+     73476,
+     0.7917,
+     90980
+    ]
+   ],
+   "gut_id": 73476,
+   "containment": 0.7917,
+   "gut_title": "The subaltern, by George Robert Gleig",
+   "gut_n_words": 90980,
+   "opening_years": [
+    1813
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:hudibrasinthreep00bu_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "hudibrasinthreep00bu_djvu.txt",
+   "year": 1812,
+   "title": "Hudibras, in three parts.  Written in the time of the late wars.",
+   "author": "Butler, Samuel",
+   "n_words": 91418,
+   "checked": [
+    [
+     4937,
+     0.561,
+     87546
+    ]
+   ],
+   "gut_id": 4937,
+   "containment": 0.561,
+   "gut_title": "Hudibras, by Samuel Butler",
+   "gut_n_words": 87546,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:worksofmrschapon00chap_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "worksofmrschapon00chap_djvu.txt",
+   "year": 1818,
+   "title": "The works of Mrs. Chapone: now first collected containing I. Letters on the improvement of the mind. II. Miscellanies. III. Correspondance with Mr. Richardson. IV. Letters to Miss Carter. V. Fugitive ",
+   "author": "Chapone, (Hester)",
+   "n_words": 71899,
+   "checked": [
+    [
+     35890,
+     0.5277,
+     51105
+    ]
+   ],
+   "gut_id": 35890,
+   "containment": 0.5277,
+   "gut_title": "Letters on the Improvement of the Mind, by Hester Chapone",
+   "gut_n_words": 51105,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:botanicgardenpoe00darw_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "botanicgardenpoe00darw_djvu.txt",
+   "year": 1807,
+   "title": "The botanic garden; a poem, in two parts:",
+   "author": "Darwin, Erasmus",
+   "n_words": 178010,
+   "checked": [
+    [
+     9612,
+     0.539,
+     118156
+    ],
+    [
+     10671,
+     0.2573,
+     52501
+    ]
+   ],
+   "gut_id": 9612,
+   "containment": 0.539,
+   "gut_title": "The Botanic Garden, by Erasmus Darwin",
+   "gut_n_words": 118156,
+   "opening_years": [
+    1798
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:templeofnatureor00darw_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "templeofnatureor00darw_djvu.txt",
+   "year": 1803,
+   "title": "The temple of nature; or, The origin of society: a poem, with philosophical notes.",
+   "author": "Darwin, Erasmus",
+   "n_words": 77172,
+   "checked": [
+    [
+     26861,
+     0.9213,
+     75846
+    ]
+   ],
+   "gut_id": 26861,
+   "containment": 0.9213,
+   "gut_title": "The Temple of Nature; or, the Origin of Society, by Erasmus Darwin",
+   "gut_n_words": 75846,
+   "opening_years": [
+    1802
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:civilizationofin00jack_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "civilizationofin00jack_djvu.txt",
+   "year": 1830,
+   "title": "Civilization of the Indian natives : or, a brief view of the friendly conduct of William Penn towards them in the early settlement of Pennsylvania ; the subsequent care of the Society of Friends in en",
+   "author": "Jackson, Halliday",
+   "n_words": 54513,
+   "checked": [
+    [
+     55063,
+     0.97,
+     54565
+    ]
+   ],
+   "gut_id": 55063,
+   "containment": 0.97,
+   "gut_title": "Civilization of the Indian Natives, by Halliday Jackson",
+   "gut_n_words": 54565,
+   "opening_years": [
+    1795
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:criticalexamina00anne_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "criticalexamina00anne_djvu.txt",
+   "year": 1823,
+   "title": "Critical examination of the life of St. Paul",
+   "author": "Boulanger, Nicolas Antoine",
+   "n_words": 31549,
+   "checked": [
+    [
+     38102,
+     0.9107,
+     30702
+    ]
+   ],
+   "gut_id": 38102,
+   "containment": 0.9107,
+   "gut_title": "Critical Examination of the Life of St. Paul, by Boulanger",
+   "gut_n_words": 30702,
+   "opening_years": [],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:voyagetosouthame00frac_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "voyagetosouthame00frac_djvu.txt",
+   "year": 1826,
+   "title": "A voyage to South America, with an account of a shipwreck in the river La Plata, in the year 1817.",
+   "author": "Fracker, George",
+   "n_words": 31840,
+   "checked": [
+    [
+     74661,
+     0.9713,
+     31760
+    ]
+   ],
+   "gut_id": 74661,
+   "containment": 0.9713,
+   "gut_title": "A voyage to South America, with an account of a shipwreck in the river La Plata, in the year 1817, by George Fracker",
+   "gut_n_words": 31760,
+   "opening_years": [
+    1817
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:shipwreckpo00falc_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "shipwreckpo00falc_djvu.txt",
+   "year": 1804,
+   "title": "The shipwreck, a poem",
+   "author": "Falconer, William",
+   "n_words": 48483,
+   "checked": [
+    [
+     69336,
+     0.5003,
+     28146
+    ]
+   ],
+   "gut_id": 69336,
+   "containment": 0.5003,
+   "gut_title": "The shipwreck, by William Falconer",
+   "gut_n_words": 28146,
+   "opening_years": [
+    1764,
+    1803
+   ],
+   "date_check": "confirmed",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:poeticalworksofo00gold_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "poeticalworksofo00gold_djvu.txt",
+   "year": 1803,
+   "title": "The poetical works of Oliver Goldsmith, M.B. With an account of his life and writings.",
+   "author": "Goldsmith, Oliver",
+   "n_words": 21380,
+   "checked": [
+    [
+     49723,
+     0.5893,
+     26535
+    ]
+   ],
+   "gut_id": 49723,
+   "containment": 0.5893,
+   "gut_title": "The Poems of Oliver Goldsmith, by Oliver Goldsmith",
+   "gut_n_words": 26535,
+   "opening_years": [
+    1731,
+    1744,
+    1749,
+    1751,
+    1754
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  },
+  {
+   "key": "loc_pd_books:twobooksoffranci00bac_djvu.txt",
+   "class": "ocr",
+   "src": "loc_pd_books",
+   "id": "twobooksoffranci00bac_djvu.txt",
+   "year": 1825,
+   "title": "The two books of Francis, lord Verulam. Of the proficience and advancement of learning, divine and human.",
+   "author": "Bacon, Francis",
+   "n_words": 94997,
+   "checked": [
+    [
+     5500,
+     0.7607,
+     83527
+    ]
+   ],
+   "gut_id": 5500,
+   "containment": 0.7607,
+   "gut_title": "The Advancement of Learning, by Francis Bacon",
+   "gut_n_words": 83527,
+   "opening_years": [
+    1560,
+    1592
+   ],
+   "date_check": "not confirmed in opening",
+   "date_ok": true,
+   "already_paired": false
+  }
+ ],
+ "pg_proxies": [
+  {
+   "work": "Poems, by George Crabbe",
+   "period_gut_id": 57990,
+   "stated_year": 1808,
+   "n_words": 47600,
+   "checked": [
+    [
+     46858,
+     0.8837,
+     152938,
+     1754
+    ],
+    [
+     51003,
+     0.0043,
+     147532,
+     1754
+    ]
+   ]
+  },
+  {
+   "work": "Frankenstein, by Mary Shelley",
+   "period_gut_id": 41445,
+   "stated_year": 1818,
+   "n_words": 72663,
+   "checked": [
+    [
+     42324,
+     0.8807,
+     78098,
+     1831
+    ],
+    [
+     84,
+     0.8613,
+     75078,
+     null
+    ]
+   ]
+  },
+  {
+   "work": "The Cambrian Tourist [1828], by Anonymous",
+   "period_gut_id": 64127,
+   "stated_year": 1828,
+   "n_words": 88637,
+   "checked": [
+    [
+     64132,
+     0.9757,
+     89959,
+     1834
+    ]
+   ]
+  },
+  {
+   "work": "Bulfinch's Mythology, by Thomas Bulfinch",
+   "period_gut_id": 56644,
+   "stated_year": 1818,
+   "n_words": 332536,
+   "checked": [
+    [
+     4928,
+     0.9517,
+     329908,
+     1796
+    ]
+   ]
+  },
+  {
+   "work": "Toby Tyler, by James Otis",
+   "period_gut_id": 32393,
+   "stated_year": 1812,
+   "n_words": 51209,
+   "checked": [
+    [
+     7478,
+     0.952,
+     50506,
+     null
+    ]
+   ]
+  },
+  {
+   "work": "Pride and Prejudice, by Jane Austen",
+   "period_gut_id": 42671,
+   "stated_year": 1813,
+   "n_words": 122553,
+   "checked": [
+    [
+     1342,
+     0.9597,
+     127331,
+     1894
+    ]
+   ]
+  },
+  {
+   "work": "Getting Gold, by J. C. F. Johnson",
+   "period_gut_id": 43027,
+   "stated_year": 1820,
+   "n_words": 74453,
+   "checked": [
+    [
+     3679,
+     0.613,
+     51048,
+     1891
+    ]
+   ]
+  },
+  {
+   "work": "Queechy, Volume II, by Elizabeth Wetherell",
+   "period_gut_id": 18691,
+   "stated_year": 1819,
+   "n_words": 137379,
+   "checked": [
+    [
+     8874,
+     0.973,
+     278802,
+     null
+    ],
+    [
+     18690,
+     0.01,
+     142481,
+     1819
+    ]
+   ]
+  },
+  {
+   "work": "Queechy, Volume 1, by Elizabeth Wetherell",
+   "period_gut_id": 18690,
+   "stated_year": 1819,
+   "n_words": 142481,
+   "checked": [
+    [
+     8874,
+     0.9577,
+     278802,
+     null
+    ],
+    [
+     18691,
+     0.007,
+     137379,
+     1819
+    ]
+   ]
+  },
+  {
+   "work": "Two Years Before the Mast, by Richard Henry Dana",
+   "period_gut_id": 2055,
+   "stated_year": 1815,
+   "n_words": 168397,
+   "checked": [
+    [
+     4277,
+     0.833,
+     168868,
+     2000
+    ]
+   ]
+  },
+  {
+   "work": "Sense and Sensibility, by Jane Austen",
+   "period_gut_id": 161,
+   "stated_year": 1811,
+   "n_words": 119686,
+   "checked": [
+    [
+     21839,
+     0.996,
+     122508,
+     1902
+    ]
+   ]
+  },
+  {
+   "work": "Lady Byron Vindicated, by Harriet Beecher Stowe",
+   "period_gut_id": 44791,
+   "stated_year": 1816,
+   "n_words": 98884,
+   "checked": [
+    [
+     14061,
+     0.9907,
+     98869,
+     1816
+    ]
+   ]
+  },
+  {
+   "work": "Lady Byron Vindicated, by Harriet Beecher Stowe",
+   "period_gut_id": 14061,
+   "stated_year": 1816,
+   "n_words": 98869,
+   "checked": [
+    [
+     44791,
+     0.9933,
+     98884,
+     1816
+    ]
+   ]
+  },
+  {
+   "work": "Punicorum Libri Septemdecim, by Caius Silius Italicus",
+   "period_gut_id": 27219,
+   "stated_year": 1823,
+   "n_words": 88269,
+   "checked": [
+    [
+     27672,
+     0.903,
+     504471,
+     1823
+    ]
+   ]
+  }
+ ],
+ "fetch": [
+  {
+   "work": "Pride and Prejudice",
+   "surname": "Austen",
+   "gut_ids": [
+    1342,
+    42671
+   ],
+   "identifier": "JaneAusten-PrideandPrejudice-1sted-1813-vol1",
+   "item_title": "Pride and prejudice : a novel : in three volumes",
+   "creator": "Austen, Jane, 1775-1817",
+   "year": 1813,
+   "url": "https://archive.org/download/JaneAusten-PrideandPrejudice-1sted-1813-vol1/Jane%20Austen%2C%20Pride%20and%20Prejudice%20%281st%20ed%2C%201813%2C%20vol%201%29_djvu.txt",
+   "filename": "JaneAusten-PrideandPrejudice-1sted-1813-vol1/Jane Austen, Pride and Prejudice (1st ed, 1813, vol 1)_djvu.txt",
+   "size_metadata": 294627,
+   "size_head": 294627,
+   "head_status": 200,
+   "md5": "d3585aeeb848bb0d6a6fbaa2771e3da7",
+   "size": 294627
+  },
+  {
+   "work": "Emma",
+   "surname": "Austen",
+   "gut_ids": [
+    158
+   ],
+   "identifier": "emmanovelinthree131aust",
+   "item_title": "Emma : a novel : in three volumes",
+   "creator": "Austen, Jane, 1775-1817",
+   "year": 1816,
+   "url": "https://archive.org/download/emmanovelinthree131aust/emmanovelinthree131aust_djvu.txt",
+   "filename": "emmanovelinthree131aust/emmanovelinthree131aust_djvu.txt",
+   "size_metadata": 1100637,
+   "size_head": 1100637,
+   "head_status": 200,
+   "md5": "60e00e6601bb76d8a914c19f68015e0a",
+   "size": 1100637
+  },
+  {
+   "work": "Waverley",
+   "surname": "Scott",
+   "gut_ids": [
+    45697,
+    75933
+   ],
+   "identifier": "waverleyortissi10scotgoog",
+   "item_title": "Waverley; Or, 'Tis Sixty Years Since.: In Three Volumes",
+   "creator": "Walter Scott, Sir Walter Scott",
+   "year": 1814,
+   "url": "https://archive.org/download/waverleyortissi10scotgoog/waverleyortissi10scotgoog_djvu.txt",
+   "filename": "waverleyortissi10scotgoog/waverleyortissi10scotgoog_djvu.txt",
+   "size_metadata": 325713,
+   "size_head": 325713,
+   "head_status": 200,
+   "md5": "43d9d8d2ae472c124ed3b6ff397e1031",
+   "size": 325713
+  },
+  {
+   "work": "Guy Mannering",
+   "surname": "Scott",
+   "gut_ids": [
+    2590,
+    5999
+   ],
+   "identifier": "guymanneringoras01scot",
+   "item_title": "Guy Mannering; or, The astrologer",
+   "creator": "Scott, Walter, Sir, 1771-1832",
+   "year": 1815,
+   "url": "https://archive.org/download/guymanneringoras01scot/guymanneringoras01scot_djvu.txt",
+   "filename": "guymanneringoras01scot/guymanneringoras01scot_djvu.txt",
+   "size_metadata": 367374,
+   "size_head": 367374,
+   "head_status": 200,
+   "md5": "16e485c20329977374b3a792ca17f2ce",
+   "size": 367374
+  },
+  {
+   "work": "The Antiquary",
+   "surname": "Scott",
+   "gut_ids": [
+    7005
+   ],
+   "identifier": "antiquaryvoli029453mbp",
+   "item_title": "The Antiquary Vol.I",
+   "creator": "SCOTT, SIR WALTER",
+   "year": 1829,
+   "url": "https://archive.org/download/antiquaryvoli029453mbp/antiquaryvoli029453mbp_djvu.txt",
+   "filename": "antiquaryvoli029453mbp/antiquaryvoli029453mbp_djvu.txt",
+   "size_metadata": 507451,
+   "size_head": 507451,
+   "head_status": 200,
+   "md5": "86ac1cbec00c4656a53571a4b8dad308",
+   "size": 507451
+  },
+  {
+   "work": "Lady of the Lake",
+   "surname": "Scott",
+   "gut_ids": [
+    3011
+   ],
+   "identifier": "ladylake09scotgoog",
+   "item_title": "The Lady of the Lake",
+   "creator": "Walter Scott, Sir , Walter Scott",
+   "year": 1810,
+   "url": "https://archive.org/download/ladylake09scotgoog/ladylake09scotgoog_djvu.txt",
+   "filename": "ladylake09scotgoog/ladylake09scotgoog_djvu.txt",
+   "size_metadata": 427791,
+   "size_head": 427791,
+   "head_status": 200,
+   "md5": "466c118b48d6f7ff4be15f8a0d04ce39",
+   "size": 427791
+  },
+  {
+   "work": "Marmion",
+   "surname": "Scott",
+   "gut_ids": [
+    5077
+   ],
+   "identifier": "marmiontaleofflo00scot",
+   "item_title": "Marmion, a tale of Flodden Field",
+   "creator": "Scott, Walter, Sir, 1771-1832",
+   "year": 1808,
+   "url": "https://archive.org/download/marmiontaleofflo00scot/marmiontaleofflo00scot_djvu.txt",
+   "filename": "marmiontaleofflo00scot/marmiontaleofflo00scot_djvu.txt",
+   "size_metadata": 476774,
+   "size_head": 476774,
+   "head_status": 200,
+   "md5": "01f3c498addecbf158850693b09c28e4",
+   "size": 476774
+  },
+  {
+   "work": "Redgauntlet",
+   "surname": "Scott",
+   "gut_ids": [
+    2516
+   ],
+   "identifier": "redgauntlet04unkngoog",
+   "item_title": "Redgauntlet. A tale of the eighteenth century",
+   "creator": "Scott, Walter, Sir, 1771-1832",
+   "year": 1824,
+   "url": "https://archive.org/download/redgauntlet04unkngoog/redgauntlet04unkngoog_djvu.txt",
+   "filename": "redgauntlet04unkngoog/redgauntlet04unkngoog_djvu.txt",
+   "size_metadata": 361702,
+   "size_head": 361702,
+   "head_status": 200,
+   "md5": "c5832d9c5d8db9aec39dc4df7fe84f5c",
+   "size": 361702
+  },
+  {
+   "work": "Last of the Mohicans",
+   "surname": "Cooper",
+   "gut_ids": [
+    940,
+    27681
+   ],
+   "identifier": "lastofmohicansna01cooprich",
+   "item_title": "The last of the Mohicans; a narrative of 1757",
+   "creator": "Cooper, James Fenimore, 1789-1851",
+   "year": 1826,
+   "url": "https://archive.org/download/lastofmohicansna01cooprich/lastofmohicansna01cooprich_djvu.txt",
+   "filename": "lastofmohicansna01cooprich/lastofmohicansna01cooprich_djvu.txt",
+   "size_metadata": 353050,
+   "size_head": 353050,
+   "head_status": 200,
+   "md5": "849116c34cff5b1cff43e3c34f03c8a9",
+   "size": 353050
+  },
+  {
+   "work": "Castle Rackrent",
+   "surname": "Edgeworth",
+   "gut_ids": [
+    1424
+   ],
+   "identifier": "castlerackrentb01edgegoog",
+   "item_title": "Castle Rackrent [by M. Edgeworth].",
+   "creator": "Maria Edgeworth",
+   "year": 1801,
+   "url": "https://archive.org/download/castlerackrentb01edgegoog/castlerackrentb01edgegoog_djvu.txt",
+   "filename": "castlerackrentb01edgegoog/castlerackrentb01edgegoog_djvu.txt",
+   "size_metadata": 207863,
+   "size_head": 207863,
+   "head_status": 200,
+   "md5": "708a79803eda599374ea8d3da1218da3",
+   "size": 207863
+  },
+  {
+   "work": "Essay on the principle of population",
+   "surname": "Malthus",
+   "gut_ids": [
+    4239
+   ],
+   "identifier": "essayonprinciple01maltuoft",
+   "item_title": "An essay on the principle of population : or, a view of its past and present effects on human happiness : with an inquiry into our prospects respecting the future removal or mitigation of the evils which it occasions : in three volumes",
+   "creator": "Malthus, T. R. (Thomas Robert), 1766-1834",
+   "year": 1817,
+   "url": "https://archive.org/download/essayonprinciple01maltuoft/essayonprinciple01maltuoft_djvu.txt",
+   "filename": "essayonprinciple01maltuoft/essayonprinciple01maltuoft_djvu.txt",
+   "size_metadata": 649615,
+   "size_head": 649615,
+   "head_status": 200,
+   "md5": "b6cf9d18f75d35aeaeefa7b435868b55",
+   "size": 649615
+  },
+  {
+   "work": "Scottish chiefs",
+   "surname": "Porter",
+   "gut_ids": [
+    6086
+   ],
+   "identifier": "scottishchiefsa05portgoog",
+   "item_title": "The Scottish Chiefs, a Romance: In Three Volumes. ...",
+   "creator": "Jane Porter",
+   "year": 1827,
+   "url": "https://archive.org/download/scottishchiefsa05portgoog/scottishchiefsa05portgoog_djvu.txt",
+   "filename": "scottishchiefsa05portgoog/scottishchiefsa05portgoog_djvu.txt",
+   "size_metadata": 599936,
+   "size_head": 599936,
+   "head_status": 200,
+   "md5": "591d19e557387280a0b7ac871b147e6e",
+   "size": 599936
+  },
+  {
+   "work": "Caleb Williams",
+   "surname": "Godwin",
+   "gut_ids": [
+    11323
+   ],
+   "identifier": "thingsastheyare02godwgoog",
+   "item_title": "Things as They are: Or, The Adventures of Caleb Williams",
+   "creator": "William Godwin",
+   "year": 1816,
+   "url": "https://archive.org/download/thingsastheyare02godwgoog/thingsastheyare02godwgoog_djvu.txt",
+   "filename": "thingsastheyare02godwgoog/thingsastheyare02godwgoog_djvu.txt",
+   "size_metadata": 320153,
+   "size_head": 320153,
+   "head_status": 200,
+   "md5": "239e54b2ac747b7b2e42f1a6c9cf3001",
+   "size": 320153
+  },
+  {
+   "work": "Age of reason",
+   "surname": "Paine",
+   "gut_ids": [
+    3743
+   ],
+   "identifier": "agereasonintwop00paingoog",
+   "item_title": "The Age of Reason: In Two Parts",
+   "creator": "Thomas Paine",
+   "year": 1827,
+   "url": "https://archive.org/download/agereasonintwop00paingoog/agereasonintwop00paingoog_djvu.txt",
+   "filename": "agereasonintwop00paingoog/agereasonintwop00paingoog_djvu.txt",
+   "size_metadata": 159108,
+   "size_head": 159108,
+   "head_status": 200,
+   "md5": "93a9732ccb51ac18efa58891e1f6cd64",
+   "size": 159108
+  },
+  {
+   "work": "Lalla Rookh",
+   "surname": "Moore",
+   "gut_ids": [
+    76794
+   ],
+   "identifier": "orientlallarookh00moorrich",
+   "item_title": "Lalla Rookh : an oriental romance",
+   "creator": [
+    "Moore, Thomas, 1779-1852",
+    "Kohler Collection of British Poetry"
+   ],
+   "year": 1817,
+   "url": "https://archive.org/download/orientlallarookh00moorrich/orientlallarookh00moorrich_djvu.txt",
+   "filename": "orientlallarookh00moorrich/orientlallarookh00moorrich_djvu.txt",
+   "size_metadata": 480459,
+   "size_head": 480459,
+   "head_status": 200,
+   "md5": "8de6d510cb2a1bb86eca4a9fc5610268",
+   "size": 480459
+  },
+  {
+   "work": "Wieland",
+   "surname": "Brown",
+   "gut_ids": [
+    792
+   ],
+   "identifier": "wielandortransf00browgoog",
+   "item_title": "Wieland, or, The transformation",
+   "creator": "Charles Brockden Brown",
+   "year": 1811,
+   "url": "https://archive.org/download/wielandortransf00browgoog/wielandortransf00browgoog_djvu.txt",
+   "filename": "wielandortransf00browgoog/wielandortransf00browgoog_djvu.txt",
+   "size_metadata": 151898,
+   "size_head": 151898,
+   "head_status": 200,
+   "md5": "cfbb147b9979d613e0d0159556b74ebd",
+   "size": 151898
+  },
+  {
+   "work": "The Federalist",
+   "surname": "Hamilton",
+   "gut_ids": [
+    18,
+    1404
+   ],
+   "identifier": "federalistonnew04jaygoog",
+   "item_title": "The Federalist, on the new Contstiution",
+   "creator": [
+    "Hamilton, Alexander, 1757-1804",
+    "Madison, James, 1751-1836",
+    "Jay, John, 1745-1829"
+   ],
+   "year": 1818,
+   "url": "https://archive.org/download/federalistonnew04jaygoog/federalistonnew04jaygoog_djvu.txt",
+   "filename": "federalistonnew04jaygoog/federalistonnew04jaygoog_djvu.txt",
+   "size_metadata": 1722727,
+   "size_head": 1722727,
+   "head_status": 200,
+   "md5": "d42386f4cd2e0192bf742f4f6dc46d15",
+   "size": 1722727
+  },
+  {
+   "work": "The Wanderer",
+   "surname": "Burney",
+   "gut_ids": [
+    37438
+   ],
+   "identifier": "wandererorfemale04burn",
+   "item_title": "The wanderer, or, Female difficulties",
+   "creator": [
+    "Burney, Fanny, 1752-1840",
+    "Longman, Hurst, Rees, Orme, and Brown, publisher",
+    "Strahan and Preston, printer",
+    "Nickell, Lloyd Francis, 1884-1962, former owner. IU-R"
+   ],
+   "year": 1814,
+   "url": "https://archive.org/download/wandererorfemale04burn/wandererorfemale04burn_djvu.txt",
+   "filename": "wandererorfemale04burn/wandererorfemale04burn_djvu.txt",
+   "size_metadata": 395418,
+   "size_head": 395418,
+   "head_status": 200,
+   "md5": "49815a21c303e96de6126720901e6298",
+   "size": 395418
+  }
+ ]
+}

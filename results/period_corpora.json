@@ -1,0 +1,3835 @@
+{
+ "selftest": {
+  "n_tests": 26,
+  "n_passed": 26,
+  "failed": [],
+  "names": [
+   "P5 body tokens (eol=join, hyphenated=1 word)",
+   "P5 body tokens, hyphenated = 2 words",
+   "P5 front kept separately",
+   "P5 back kept separately",
+   "P5 whole text = front + body + back",
+   "P5 notes kept apart",
+   "P5 notes inline at their anchors",
+   "P5 header metadata",
+   "P5 markers: pages, verse label, unknown gap",
+   "P5 verse label number",
+   "P5 eol=hyphen: printed line-end hyphens count as pieces",
+   "P5 eol=hyphen: unhyphenated line break still joins",
+   "P5 eol=split (third convention): every encoded line-end break separates the pieces",
+   "eol=split on lb break=no, P4 bars and pb break=no",
+   "lb break=no, P4 bars, choice, orig, ligatures, entities, unknown element, apostrophes",
+   "unknown element counted",
+   "eol=auto keeps a line-end hyphen only for a word printed hyphenated elsewhere",
+   "verse units from labels and milestones",
+   "verse sections (book, chapter)",
+   "restart sections at book level",
+   "word restart starts: each book's first word, and its first word after the heading",
+   "line units (numeral-only line skipped, front excluded)",
+   "line units restart per book",
+   "djvu.xml pages and lines",
+   "OCR running text: furniture dropped, line-end hyphen joined",
+   "OCR line units"
+  ]
+ },
+ "updated": "2026-12-05T08:00:49",
+ "null": {
+  "n_shuffles": 300,
+  "streams": {
+   "kjv_verses": {
+    "n": 31102,
+    "top_initials": {
+     "a": 0.406,
+     "t": 0.17,
+     "b": 0.071,
+     "f": 0.058,
+     "i": 0.047
+    },
+    "ioc": 0.211
+   },
+   "paradise_lost_lines": {
+    "n": 10568,
+    "top_initials": {
+     "t": 0.182,
+     "a": 0.124,
+     "o": 0.097,
+     "w": 0.084,
+     "s": 0.07
+    },
+    "ioc": 0.0868
+   },
+   "war_and_peace_paragraphs": {
+    "n": 12107,
+    "top_initials": {
+     "t": 0.154,
+     "a": 0.111,
+     "w": 0.095,
+     "i": 0.092,
+     "c": 0.075
+    },
+    "ioc": 0.0785
+   }
+  },
+  "targets": {
+   "B3": {
+    "per_stream": {
+     "kjv_verses": {
+      "n_starts": 30128,
+      "pooled_starts": 9038400,
+      "max_z_median": 2.575,
+      "max_z_p95": 2.804,
+      "max_z_max": 3.16,
+      "sqrt_2lnN": 4.542,
+      "fit_range": [
+       2.5099999999996907,
+       2.769999999999685
+      ],
+      "empirical": {
+       "3.0": 2.2127810231899452e-07,
+       "3.5": 0.0,
+       "4.0": 0.0,
+       "4.5": 0.0,
+       "5.0": 0.0,
+       "5.5": 0.0,
+       "6.0": 0.0
+      },
+      "gauss_fit": {
+       "m": -0.5,
+       "s": 0.8,
+       "z_at_1_over_N": 4.0
+      },
+      "exp_fit": {
+       "a": 21.2295,
+       "b": -12.3723,
+       "z_at_1_over_N": 3.205
+      }
+     },
+     "paradise_lost_lines": {
+      "n_starts": 9594,
+      "pooled_starts": 2878200,
+      "max_z_median": 3.694,
+      "max_z_p95": 4.232,
+      "max_z_max": 4.683,
+      "sqrt_2lnN": 4.282,
+      "fit_range": [
+       3.00999999999968,
+       4.169999999999655
+      ],
+      "empirical": {
+       "3.0": 0.0009943714821763602,
+       "3.5": 0.00014661941491209783,
+       "4.0": 1.4245014245014244e-05,
+       "4.5": 3.474393718296157e-07,
+       "5.0": 0.0,
+       "5.5": 0.0,
+       "6.0": 0.0
+      },
+      "gauss_fit": {
+       "m": 0.15,
+       "s": 0.925,
+       "z_at_1_over_N": 5.341
+      },
+      "exp_fit": {
+       "a": 8.1869,
+       "b": -4.8195,
+       "z_at_1_over_N": 5.521
+      }
+     },
+     "war_and_peace_paragraphs": {
+      "n_starts": 11133,
+      "pooled_starts": 3339900,
+      "max_z_median": 3.318,
+      "max_z_p95": 3.703,
+      "max_z_max": 3.904,
+      "sqrt_2lnN": 4.317,
+      "fit_range": [
+       3.00999999999968,
+       3.659999999999666
+      ],
+      "empirical": {
+       "3.0": 0.00030719482619240095,
+       "3.5": 2.006048085272014e-05,
+       "4.0": 0.0,
+       "4.5": 0.0,
+       "5.0": 0.0,
+       "5.5": 0.0,
+       "6.0": 0.0
+      },
+      "gauss_fit": {
+       "m": 0.23,
+       "s": 0.8,
+       "z_at_1_over_N": 4.72
+      },
+      "exp_fit": {
+       "a": 14.8051,
+       "b": -7.3303,
+       "z_at_1_over_N": 4.533
+      }
+     }
+    },
+    "continuous_threshold_by_total_starts": {
+     "1e+05": 5.043,
+     "1e+06": 5.521,
+     "1e+07": 5.999,
+     "1e+08": 6.476,
+     "1e+09": 6.954
+    },
+    "restart_threshold_by_n_hypotheses": {
+     "10": 4.0,
+     "100": 4.0,
+     "1000": 4.095,
+     "10000": 4.565,
+     "100000": 5.043
+    }
+   },
+   "B1_part2": {
+    "per_stream": {
+     "kjv_verses": {
+      "n_starts": 28197,
+      "pooled_starts": 8459100,
+      "max_z_median": 3.079,
+      "max_z_p95": 3.421,
+      "max_z_max": 3.954,
+      "sqrt_2lnN": 4.527,
+      "fit_range": [
+       3.00999999999968,
+       3.379999999999672
+      ],
+      "empirical": {
+       "3.0": 4.468560485157996e-05,
+       "3.5": 8.275112009551843e-07,
+       "4.0": 0.0,
+       "4.5": 0.0,
+       "5.0": 0.0,
+       "5.5": 0.0,
+       "6.0": 0.0
+      },
+      "gauss_fit": {
+       "m": -0.19,
+       "s": 0.8,
+       "z_at_1_over_N": 4.3
+      },
+      "exp_fit": {
+       "a": 14.7671,
+       "b": -8.1848,
+       "z_at_1_over_N": 4.055
+      }
+     },
+     "paradise_lost_lines": {
+      "n_starts": 7663,
+      "pooled_starts": 2298900,
+      "max_z_median": 3.705,
+      "max_z_p95": 4.301,
+      "max_z_max": 4.722,
+      "sqrt_2lnN": 4.229,
+      "fit_range": [
+       3.00999999999968,
+       4.229999999999654
+      ],
+      "empirical": {
+       "3.0": 0.0013632606898951673,
+       "3.5": 0.00021706033320283613,
+       "4.0": 2.348949497585802e-05,
+       "4.5": 4.349906477010744e-07,
+       "5.0": 0.0,
+       "5.5": 0.0,
+       "6.0": 0.0
+      },
+      "gauss_fit": {
+       "m": 0.15,
+       "s": 0.95,
+       "z_at_1_over_N": 5.481
+      },
+      "exp_fit": {
+       "a": 7.579,
+       "b": -4.5524,
+       "z_at_1_over_N": 5.711
+      }
+     },
+     "war_and_peace_paragraphs": {
+      "n_starts": 9202,
+      "pooled_starts": 2760600,
+      "max_z_median": 3.328,
+      "max_z_p95": 3.823,
+      "max_z_max": 4.239,
+      "sqrt_2lnN": 4.273,
+      "fit_range": [
+       3.00999999999968,
+       3.7899999999996634
+      ],
+      "empirical": {
+       "3.0": 0.0003426791277258567,
+       "3.5": 3.477504890241252e-05,
+       "4.0": 2.5356806491342464e-06,
+       "4.5": 0.0,
+       "5.0": 0.0,
+       "5.5": 0.0,
+       "6.0": 0.0
+      },
+      "gauss_fit": {
+       "m": 0.24,
+       "s": 0.815,
+       "z_at_1_over_N": 4.814
+      },
+      "exp_fit": {
+       "a": 9.8293,
+       "b": -5.7479,
+       "z_at_1_over_N": 4.915
+      }
+     }
+    },
+    "continuous_threshold_by_total_starts": {
+     "1e+05": 5.205,
+     "1e+06": 5.711,
+     "1e+07": 6.217,
+     "1e+08": 6.723,
+     "1e+09": 7.229
+    },
+    "restart_threshold_by_n_hypotheses": {
+     "10": 4.0,
+     "100": 4.0,
+     "1000": 4.202,
+     "10000": 4.7,
+     "100000": 5.205
+    }
+   }
+  },
+  "secs": 70.7,
+  "rule": "Pre-registered before any real cipher is scored on a period corpus. Continuous unit scans (verse, line, paragraph, entry streams): threshold T = the largest, over the three null stream types, of the Gaussian- and exponential-tail z at which the expected number of null exceedances in N starts is 0.01, with N = all unit starts actually scanned in phase 2 (all streams, both targets). Restart scans (unit or word counts restarting per section): the same fit with N = the number of qualifying (section, target, convention) hypotheses; the fit grid starts at z = 4.0, which is therefore a floor. Word, letter and alpha scans keep the Gutenberg-scan threshold z >= 7.0; slip refinement keeps drift_refine's gain thresholds for the actual K. Hits must then pass the acceptance rule's A2-A7."
+ },
+ "controls": {
+  "doi_in_tcp": {
+   "host": "Federalist (pg1404, local)",
+   "noise": {
+    "eol_hyphen": 5408,
+    "eol_unhyphen": 1144,
+    "lb_break_no": 1078,
+    "gap_letter": 3315,
+    "abbr_stroke": 6,
+    "long_s": 16302,
+    "hi": 3908,
+    "punc": 684,
+    "pb": 2031,
+    "fw": 179,
+    "note": 213
+   },
+   "xml_bytes": 2044779,
+   "one_word_key": {
+    "n": 763,
+    "absent_letters": 13,
+    "max": 1001
+   },
+   "eol_join": {
+    "n_notes": 213,
+    "stats": {
+     "eol_hyphen": 5408,
+     "break_no_lb": 1078,
+     "gap_letters": 3315,
+     "eol_unhyphen": 1144,
+     "combining_marks_dropped": 6
+    },
+    "hyph2": {
+     "n_words_clean": 193652,
+     "n_words_plain": 193652,
+     "initials_identical": true,
+     "initials_agree_frac": 1.0,
+     "true_start": 50170,
+     "B2_beale_key": {
+      "z": 13.5464,
+      "start": 50170,
+      "found_at_true_start": true,
+      "found_at_z7": true,
+      "top3": [
+       [
+        50170,
+        13.546
+       ],
+       [
+        81694,
+        4.222
+       ],
+       [
+        166936,
+        4.009
+       ]
+      ]
+     },
+     "one_word_key": {
+      "z": 4.1479,
+      "start": 50171,
+      "found_at_true_start": false,
+      "found_at_z7": false,
+      "top3": [
+       [
+        50171,
+        4.148
+       ],
+       [
+        147026,
+        3.992
+       ],
+       [
+        84608,
+        3.862
+       ]
+      ]
+     }
+    },
+    "hyph1": {
+     "n_words_clean": 193375,
+     "n_words_plain": 193375,
+     "initials_identical": true,
+     "initials_agree_frac": 1.0,
+     "true_start": 50095,
+     "B2_beale_key": {
+      "z": 5.2452,
+      "start": 50095,
+      "found_at_true_start": true,
+      "found_at_z7": false,
+      "top3": [
+       [
+        50095,
+        5.245
+       ],
+       [
+        62558,
+        4.168
+       ],
+       [
+        166692,
+        4.015
+       ]
+      ]
+     },
+     "one_word_key": {
+      "z": 13.8825,
+      "start": 50095,
+      "found_at_true_start": true,
+      "found_at_z7": true,
+      "top3": [
+       [
+        50095,
+        13.883
+       ],
+       [
+        146834,
+        3.972
+       ],
+       [
+        119267,
+        3.674
+       ]
+      ]
+     }
+    }
+   },
+   "eol_hyphen": {
+    "n_notes": 213,
+    "stats": {
+     "eol_hyphen": 5408,
+     "break_no_lb": 1078,
+     "gap_letters": 3315,
+     "eol_unhyphen": 1144,
+     "combining_marks_dropped": 6
+    },
+    "hyph2": {
+     "n_words_clean": 200138,
+     "n_words_plain": 193652,
+     "initials_identical": false,
+     "initials_agree_frac": 0.086186,
+     "true_start": 50170,
+     "B2_beale_key": {
+      "z": 4.2646,
+      "start": 168678,
+      "found_at_true_start": false,
+      "found_at_z7": false,
+      "top3": [
+       [
+        168678,
+        4.265
+       ],
+       [
+        43421,
+        3.916
+       ],
+       [
+        122929,
+        3.88
+       ]
+      ]
+     },
+     "one_word_key": {
+      "z": 4.0892,
+      "start": 149923,
+      "found_at_true_start": false,
+      "found_at_z7": false,
+      "top3": [
+       [
+        149923,
+        4.089
+       ],
+       [
+        173801,
+        3.948
+       ],
+       [
+        67270,
+        3.932
+       ]
+      ]
+     }
+    },
+    "hyph1": {
+     "n_words_clean": 193375,
+     "n_words_plain": 193375,
+     "initials_identical": true,
+     "initials_agree_frac": 1.0,
+     "true_start": 50095,
+     "B2_beale_key": {
+      "z": 5.2452,
+      "start": 50095,
+      "found_at_true_start": true,
+      "found_at_z7": false,
+      "top3": [
+       [
+        50095,
+        5.245
+       ],
+       [
+        62558,
+        4.168
+       ],
+       [
+        166692,
+        4.015
+       ]
+      ]
+     },
+     "one_word_key": {
+      "z": 13.8825,
+      "start": 50095,
+      "found_at_true_start": true,
+      "found_at_z7": true,
+      "top3": [
+       [
+        50095,
+        13.883
+       ],
+       [
+        146834,
+        3.972
+       ],
+       [
+        119267,
+        3.674
+       ]
+      ]
+     }
+    }
+   },
+   "eol_auto": {
+    "n_notes": 213,
+    "stats": {
+     "eol_hyphen": 5408,
+     "break_no_lb": 1078,
+     "gap_letters": 3315,
+     "eol_unhyphen": 1144,
+     "combining_marks_dropped": 6
+    },
+    "hyph2": {
+     "n_words_clean": 193652,
+     "n_words_plain": 193652,
+     "initials_identical": true,
+     "initials_agree_frac": 1.0,
+     "true_start": 50170,
+     "B2_beale_key": {
+      "z": 13.5464,
+      "start": 50170,
+      "found_at_true_start": true,
+      "found_at_z7": true,
+      "top3": [
+       [
+        50170,
+        13.546
+       ],
+       [
+        81694,
+        4.222
+       ],
+       [
+        166936,
+        4.009
+       ]
+      ]
+     },
+     "one_word_key": {
+      "z": 4.1479,
+      "start": 50171,
+      "found_at_true_start": false,
+      "found_at_z7": false,
+      "top3": [
+       [
+        50171,
+        4.148
+       ],
+       [
+        147026,
+        3.992
+       ],
+       [
+        84608,
+        3.862
+       ]
+      ]
+     }
+    },
+    "hyph1": {
+     "n_words_clean": 193375,
+     "n_words_plain": 193375,
+     "initials_identical": true,
+     "initials_agree_frac": 1.0,
+     "true_start": 50095,
+     "B2_beale_key": {
+      "z": 5.2452,
+      "start": 50095,
+      "found_at_true_start": true,
+      "found_at_z7": false,
+      "top3": [
+       [
+        50095,
+        5.245
+       ],
+       [
+        62558,
+        4.168
+       ],
+       [
+        166692,
+        4.015
+       ]
+      ]
+     },
+     "one_word_key": {
+      "z": 13.8825,
+      "start": 50095,
+      "found_at_true_start": true,
+      "found_at_z7": true,
+      "top3": [
+       [
+        50095,
+        13.883
+       ],
+       [
+        146834,
+        3.972
+       ],
+       [
+        119267,
+        3.674
+       ]
+      ]
+     }
+    }
+   },
+   "via_scan_words_hyph1": {
+    "B2": {
+     "z": 5.2452,
+     "start": 50095
+    },
+    "one_word_key": {
+     "z": 13.8825,
+     "start": 50095
+    }
+   },
+   "via_scan_words_hyph2": {
+    "B2": {
+     "z": 13.5464,
+     "start": 50170
+    },
+    "one_word_key": {
+     "z": 4.1479,
+     "start": 50171
+    }
+   }
+  },
+  "units": {
+   "kjv_verse_family": {
+    "n_starts": 58325,
+    "thresholds": {
+     "B3": 4.0,
+     "B1_part2": 4.0
+    },
+    "rule": "null = shuffled targets on the KJV verse stream itself; floor 4.0"
+   },
+   "kjv_roundtrip": {
+    "n_source_verses": 31102,
+    "n_clean_verses": 31102,
+    "noise": {
+     "eol_hyphen": 20884,
+     "eol_unhyphen": 4203,
+     "lb_break_no": 4195,
+     "gap_letter": 18743,
+     "abbr_stroke": 19,
+     "long_s": 56523,
+     "hi": 15653,
+     "punc": 3511,
+     "pb": 7753,
+     "fw": 771,
+     "note": 841
+    },
+    "initials_identical": true,
+    "stream": {
+     "n": 31102,
+     "top_initials": {
+      "a": 0.406,
+      "t": 0.17,
+      "b": 0.071,
+      "f": 0.058,
+      "i": 0.047
+     },
+     "ioc": 0.211
+    }
+   },
+   "kjv_continuous": {
+    "B1_part2|replace=0.0": {
+     "n": 24,
+     "median_frac_correct": 0.994,
+     "median_z_true": 8.0,
+     "min_z_true": 6.73,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.958,
+     "detected_at_T_pooled_1e6": 1.0,
+     "detected_at_T_pooled_1e7": 1.0,
+     "detected_at_T_kjv_family": 1.0
+    },
+    "B1_part2|replace=0.1": {
+     "n": 24,
+     "median_frac_correct": 0.904,
+     "median_z_true": 6.5,
+     "min_z_true": 5.86,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.167,
+     "detected_at_T_pooled_1e6": 1.0,
+     "detected_at_T_pooled_1e7": 0.875,
+     "detected_at_T_kjv_family": 1.0
+    },
+    "B1_part2|replace=0.2": {
+     "n": 24,
+     "median_frac_correct": 0.804,
+     "median_z_true": 5.12,
+     "min_z_true": 4.39,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.0,
+     "detected_at_T_pooled_1e6": 0.25,
+     "detected_at_T_pooled_1e7": 0.083,
+     "detected_at_T_kjv_family": 1.0
+    },
+    "B1_part2|replace=0.3": {
+     "n": 24,
+     "median_frac_correct": 0.707,
+     "median_z_true": 3.98,
+     "min_z_true": 2.87,
+     "best_is_true": 0.917,
+     "detected_at_z7": 0.0,
+     "detected_at_T_pooled_1e6": 0.0,
+     "detected_at_T_pooled_1e7": 0.0,
+     "detected_at_T_kjv_family": 0.5
+    },
+    "B3|replace=0.0": {
+     "n": 24,
+     "median_frac_correct": 0.992,
+     "median_z_true": 6.92,
+     "min_z_true": 5.4,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.458,
+     "detected_at_T_pooled_1e6": 0.958,
+     "detected_at_T_pooled_1e7": 0.917,
+     "detected_at_T_kjv_family": 1.0
+    },
+    "B3|replace=0.1": {
+     "n": 24,
+     "median_frac_correct": 0.9,
+     "median_z_true": 5.65,
+     "min_z_true": 4.54,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.0,
+     "detected_at_T_pooled_1e6": 0.625,
+     "detected_at_T_pooled_1e7": 0.25,
+     "detected_at_T_kjv_family": 1.0
+    },
+    "B3|replace=0.2": {
+     "n": 24,
+     "median_frac_correct": 0.802,
+     "median_z_true": 4.63,
+     "min_z_true": 3.55,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.0,
+     "detected_at_T_pooled_1e6": 0.042,
+     "detected_at_T_pooled_1e7": 0.0,
+     "detected_at_T_kjv_family": 0.833
+    },
+    "B3|replace=0.3": {
+     "n": 24,
+     "median_frac_correct": 0.714,
+     "median_z_true": 3.55,
+     "min_z_true": 2.24,
+     "best_is_true": 0.917,
+     "detected_at_z7": 0.0,
+     "detected_at_T_pooled_1e6": 0.0,
+     "detected_at_T_pooled_1e7": 0.0,
+     "detected_at_T_kjv_family": 0.208
+    }
+   },
+   "kjv_restart_rows": [
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "1",
+     "frac_correct": 0.903,
+     "best_is_true": true,
+     "z_true": 5.38,
+     "best_z": 5.3805
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "1",
+     "frac_correct": 0.835,
+     "best_is_true": true,
+     "z_true": 4.957,
+     "best_z": 4.957
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "1",
+     "frac_correct": 0.709,
+     "best_is_true": true,
+     "z_true": 3.551,
+     "best_z": 3.5514
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "1",
+     "frac_correct": 0.61,
+     "best_is_true": true,
+     "z_true": 2.677,
+     "best_z": 2.6765
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "1",
+     "frac_correct": 0.914,
+     "best_is_true": true,
+     "z_true": 5.973,
+     "best_z": 5.9725
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "1",
+     "frac_correct": 0.824,
+     "best_is_true": true,
+     "z_true": 4.838,
+     "best_z": 4.8375
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "1",
+     "frac_correct": 0.751,
+     "best_is_true": true,
+     "z_true": 4.21,
+     "best_z": 4.2099
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "1",
+     "frac_correct": 0.65,
+     "best_is_true": true,
+     "z_true": 3.249,
+     "best_z": 3.2485
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "2",
+     "frac_correct": 0.968,
+     "best_is_true": true,
+     "z_true": 6.069,
+     "best_z": 6.0689
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "2",
+     "frac_correct": 0.861,
+     "best_is_true": true,
+     "z_true": 4.82,
+     "best_z": 4.82
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "2",
+     "frac_correct": 0.783,
+     "best_is_true": true,
+     "z_true": 4.418,
+     "best_z": 4.4183
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "2",
+     "frac_correct": 0.678,
+     "best_is_true": true,
+     "z_true": 3.717,
+     "best_z": 3.7172
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "2",
+     "frac_correct": 0.972,
+     "best_is_true": true,
+     "z_true": 6.808,
+     "best_z": 6.8079
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "2",
+     "frac_correct": 0.871,
+     "best_is_true": true,
+     "z_true": 5.711,
+     "best_z": 5.7111
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "2",
+     "frac_correct": 0.788,
+     "best_is_true": true,
+     "z_true": 4.766,
+     "best_z": 4.7664
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "2",
+     "frac_correct": 0.702,
+     "best_is_true": true,
+     "z_true": 3.725,
+     "best_z": 3.7248
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "4",
+     "frac_correct": 0.99,
+     "best_is_true": true,
+     "z_true": 6.872,
+     "best_z": 6.8716
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "4",
+     "frac_correct": 0.903,
+     "best_is_true": true,
+     "z_true": 5.693,
+     "best_z": 5.6927
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "4",
+     "frac_correct": 0.814,
+     "best_is_true": true,
+     "z_true": 4.921,
+     "best_z": 4.9211
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "4",
+     "frac_correct": 0.712,
+     "best_is_true": true,
+     "z_true": 3.421,
+     "best_z": 3.4207
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "4",
+     "frac_correct": 0.99,
+     "best_is_true": true,
+     "z_true": 7.046,
+     "best_z": 7.0456
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "4",
+     "frac_correct": 0.896,
+     "best_is_true": true,
+     "z_true": 5.989,
+     "best_z": 5.9888
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "4",
+     "frac_correct": 0.809,
+     "best_is_true": true,
+     "z_true": 5.035,
+     "best_z": 5.0354
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "4",
+     "frac_correct": 0.699,
+     "best_is_true": true,
+     "z_true": 3.94,
+     "best_z": 3.9405
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "18",
+     "frac_correct": 0.955,
+     "best_is_true": true,
+     "z_true": 7.162,
+     "best_z": 7.1623
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "18",
+     "frac_correct": 0.867,
+     "best_is_true": true,
+     "z_true": 5.431,
+     "best_z": 5.4308
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "18",
+     "frac_correct": 0.782,
+     "best_is_true": true,
+     "z_true": 4.789,
+     "best_z": 4.7887
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "18",
+     "frac_correct": 0.71,
+     "best_is_true": true,
+     "z_true": 3.401,
+     "best_z": 3.4014
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "18",
+     "frac_correct": 0.963,
+     "best_is_true": true,
+     "z_true": 7.466,
+     "best_z": 7.4664
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "18",
+     "frac_correct": 0.877,
+     "best_is_true": true,
+     "z_true": 6.259,
+     "best_z": 6.2586
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "18",
+     "frac_correct": 0.773,
+     "best_is_true": true,
+     "z_true": 4.089,
+     "best_z": 4.0892
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "18",
+     "frac_correct": 0.701,
+     "best_is_true": true,
+     "z_true": 3.746,
+     "best_z": 3.7459
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "19",
+     "frac_correct": 0.971,
+     "best_is_true": true,
+     "z_true": 6.798,
+     "best_z": 6.7975
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "19",
+     "frac_correct": 0.862,
+     "best_is_true": true,
+     "z_true": 5.291,
+     "best_z": 5.2908
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "19",
+     "frac_correct": 0.79,
+     "best_is_true": true,
+     "z_true": 4.306,
+     "best_z": 4.3064
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "19",
+     "frac_correct": 0.688,
+     "best_is_true": true,
+     "z_true": 2.836,
+     "best_z": 2.8364
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "19",
+     "frac_correct": 0.992,
+     "best_is_true": true,
+     "z_true": 7.61,
+     "best_z": 7.6101
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "19",
+     "frac_correct": 0.927,
+     "best_is_true": true,
+     "z_true": 6.377,
+     "best_z": 6.3766
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "19",
+     "frac_correct": 0.794,
+     "best_is_true": true,
+     "z_true": 4.299,
+     "best_z": 4.2994
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "19",
+     "frac_correct": 0.702,
+     "best_is_true": true,
+     "z_true": 3.644,
+     "best_z": 3.6442
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "23",
+     "frac_correct": 0.995,
+     "best_is_true": true,
+     "z_true": 7.092,
+     "best_z": 7.0917
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "23",
+     "frac_correct": 0.888,
+     "best_is_true": true,
+     "z_true": 5.716,
+     "best_z": 5.7161
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "23",
+     "frac_correct": 0.819,
+     "best_is_true": true,
+     "z_true": 4.63,
+     "best_z": 4.6301
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "23",
+     "frac_correct": 0.71,
+     "best_is_true": true,
+     "z_true": 3.102,
+     "best_z": 3.1021
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "23",
+     "frac_correct": 1.0,
+     "best_is_true": true,
+     "z_true": 7.652,
+     "best_z": 7.6515
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "23",
+     "frac_correct": 0.903,
+     "best_is_true": true,
+     "z_true": 6.127,
+     "best_z": 6.127
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "23",
+     "frac_correct": 0.816,
+     "best_is_true": true,
+     "z_true": 4.615,
+     "best_z": 4.6153
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "23",
+     "frac_correct": 0.699,
+     "best_is_true": true,
+     "z_true": 3.778,
+     "best_z": 3.7778
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "24",
+     "frac_correct": 0.971,
+     "best_is_true": true,
+     "z_true": 7.111,
+     "best_z": 7.1112
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "24",
+     "frac_correct": 0.872,
+     "best_is_true": true,
+     "z_true": 5.599,
+     "best_z": 5.5994
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "24",
+     "frac_correct": 0.775,
+     "best_is_true": true,
+     "z_true": 4.415,
+     "best_z": 4.4154
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "24",
+     "frac_correct": 0.702,
+     "best_is_true": true,
+     "z_true": 3.628,
+     "best_z": 3.6276
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "24",
+     "frac_correct": 0.987,
+     "best_is_true": true,
+     "z_true": 7.439,
+     "best_z": 7.4391
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "24",
+     "frac_correct": 0.893,
+     "best_is_true": true,
+     "z_true": 6.168,
+     "best_z": 6.1681
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "24",
+     "frac_correct": 0.816,
+     "best_is_true": true,
+     "z_true": 5.148,
+     "best_z": 5.1477
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "24",
+     "frac_correct": 0.686,
+     "best_is_true": true,
+     "z_true": 3.546,
+     "best_z": 3.5465
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "26",
+     "frac_correct": 0.942,
+     "best_is_true": true,
+     "z_true": 5.976,
+     "best_z": 5.9756
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "26",
+     "frac_correct": 0.851,
+     "best_is_true": true,
+     "z_true": 4.909,
+     "best_z": 4.9088
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "26",
+     "frac_correct": 0.749,
+     "best_is_true": true,
+     "z_true": 4.082,
+     "best_z": 4.082
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "26",
+     "frac_correct": 0.67,
+     "best_is_true": true,
+     "z_true": 3.376,
+     "best_z": 3.3757
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "26",
+     "frac_correct": 0.926,
+     "best_is_true": true,
+     "z_true": 5.925,
+     "best_z": 5.9246
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "26",
+     "frac_correct": 0.837,
+     "best_is_true": true,
+     "z_true": 4.65,
+     "best_z": 4.6502
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "26",
+     "frac_correct": 0.756,
+     "best_is_true": true,
+     "z_true": 3.994,
+     "best_z": 3.9939
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "26",
+     "frac_correct": 0.649,
+     "best_is_true": true,
+     "z_true": 3.225,
+     "best_z": 3.2249
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "40",
+     "frac_correct": 0.958,
+     "best_is_true": true,
+     "z_true": 6.523,
+     "best_z": 6.5231
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "40",
+     "frac_correct": 0.871,
+     "best_is_true": true,
+     "z_true": 5.198,
+     "best_z": 5.1979
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "40",
+     "frac_correct": 0.786,
+     "best_is_true": true,
+     "z_true": 4.394,
+     "best_z": 4.3939
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "40",
+     "frac_correct": 0.693,
+     "best_is_true": true,
+     "z_true": 3.406,
+     "best_z": 3.406
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "40",
+     "frac_correct": 0.976,
+     "best_is_true": true,
+     "z_true": 6.742,
+     "best_z": 6.7421
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "40",
+     "frac_correct": 0.892,
+     "best_is_true": true,
+     "z_true": 5.87,
+     "best_z": 5.8704
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "40",
+     "frac_correct": 0.791,
+     "best_is_true": true,
+     "z_true": 4.332,
+     "best_z": 4.3323
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "40",
+     "frac_correct": 0.689,
+     "best_is_true": true,
+     "z_true": 2.936,
+     "best_z": 2.9356
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "42",
+     "frac_correct": 0.942,
+     "best_is_true": true,
+     "z_true": 6.368,
+     "best_z": 6.3684
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "42",
+     "frac_correct": 0.856,
+     "best_is_true": true,
+     "z_true": 5.492,
+     "best_z": 5.4921
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "42",
+     "frac_correct": 0.761,
+     "best_is_true": true,
+     "z_true": 3.969,
+     "best_z": 3.9689
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "42",
+     "frac_correct": 0.683,
+     "best_is_true": true,
+     "z_true": 3.79,
+     "best_z": 3.7896
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "42",
+     "frac_correct": 0.961,
+     "best_is_true": true,
+     "z_true": 6.997,
+     "best_z": 6.9972
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "42",
+     "frac_correct": 0.862,
+     "best_is_true": true,
+     "z_true": 5.704,
+     "best_z": 5.7042
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "42",
+     "frac_correct": 0.786,
+     "best_is_true": true,
+     "z_true": 4.912,
+     "best_z": 4.9117
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "42",
+     "frac_correct": 0.725,
+     "best_is_true": true,
+     "z_true": 4.331,
+     "best_z": 4.3311
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "B2",
+     "book": "44",
+     "frac_correct": 0.968,
+     "best_is_true": true,
+     "z_true": 6.306,
+     "best_z": 6.306
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "B2",
+     "book": "44",
+     "frac_correct": 0.88,
+     "best_is_true": true,
+     "z_true": 5.403,
+     "best_z": 5.4028
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "B2",
+     "book": "44",
+     "frac_correct": 0.778,
+     "best_is_true": true,
+     "z_true": 4.548,
+     "best_z": 4.5485
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "B2",
+     "book": "44",
+     "frac_correct": 0.683,
+     "best_is_true": true,
+     "z_true": 3.119,
+     "best_z": 3.1192
+    },
+    {
+     "target": "B3",
+     "replace": 0.0,
+     "plain": "english",
+     "book": "44",
+     "frac_correct": 0.977,
+     "best_is_true": true,
+     "z_true": 6.879,
+     "best_z": 6.8787
+    },
+    {
+     "target": "B3",
+     "replace": 0.1,
+     "plain": "english",
+     "book": "44",
+     "frac_correct": 0.882,
+     "best_is_true": true,
+     "z_true": 5.738,
+     "best_z": 5.738
+    },
+    {
+     "target": "B3",
+     "replace": 0.2,
+     "plain": "english",
+     "book": "44",
+     "frac_correct": 0.832,
+     "best_is_true": true,
+     "z_true": 5.167,
+     "best_z": 5.1673
+    },
+    {
+     "target": "B3",
+     "replace": 0.3,
+     "plain": "english",
+     "book": "44",
+     "frac_correct": 0.722,
+     "best_is_true": true,
+     "z_true": 3.518,
+     "best_z": 3.5183
+    }
+   ],
+   "kjv_restart": {
+    "n_sections_qualifying": 11,
+    "threshold": 4.0,
+    "summary": {
+     "replace=0.0": {
+      "n": 22,
+      "median_frac_correct": 0.97,
+      "median_z_true": 6.84,
+      "min_z_true": 5.38,
+      "best_is_true": 1.0,
+      "detected": 1.0
+     },
+     "replace=0.1": {
+      "n": 22,
+      "median_frac_correct": 0.871,
+      "median_z_true": 5.65,
+      "min_z_true": 4.65,
+      "best_is_true": 1.0,
+      "detected": 1.0
+     },
+     "replace=0.2": {
+      "n": 22,
+      "median_frac_correct": 0.786,
+      "median_z_true": 4.42,
+      "min_z_true": 3.55,
+      "best_is_true": 1.0,
+      "detected": 0.864
+     },
+     "replace=0.3": {
+      "n": 22,
+      "median_frac_correct": 0.696,
+      "median_z_true": 3.47,
+      "min_z_true": 2.68,
+      "best_is_true": 1.0,
+      "detected": 0.045
+     }
+    }
+   },
+   "pl_roundtrip": {
+    "n_source_lines": 10568,
+    "n_clean_lines": 10568,
+    "noise": {
+     "eol_hyphen": 2442,
+     "eol_unhyphen": 506,
+     "lb_break_no": 505,
+     "gap_letter": 1495,
+     "abbr_stroke": 2,
+     "long_s": 6791,
+     "hi": 1579,
+     "punc": 513,
+     "pb": 854,
+     "fw": 83,
+     "note": 77
+    },
+    "initials_identical": true,
+    "stream": {
+     "n": 10568,
+     "top_initials": {
+      "t": 0.182,
+      "a": 0.124,
+      "o": 0.097,
+      "w": 0.084,
+      "s": 0.07
+     },
+     "ioc": 0.0868
+    }
+   },
+   "pl_continuous": {
+    "B1_part2|replace=0.0": {
+     "n": 24,
+     "median_frac_correct": 0.997,
+     "median_z_true": 12.88,
+     "min_z_true": 11.13,
+     "best_is_true": 1.0,
+     "detected_at_z7": 1.0,
+     "detected_at_T_pooled_1e6": 1.0,
+     "detected_at_T_pooled_1e7": 1.0
+    },
+    "B1_part2|replace=0.1": {
+     "n": 24,
+     "median_frac_correct": 0.909,
+     "median_z_true": 10.52,
+     "min_z_true": 9.03,
+     "best_is_true": 1.0,
+     "detected_at_z7": 1.0,
+     "detected_at_T_pooled_1e6": 1.0,
+     "detected_at_T_pooled_1e7": 1.0
+    },
+    "B1_part2|replace=0.2": {
+     "n": 24,
+     "median_frac_correct": 0.814,
+     "median_z_true": 8.32,
+     "min_z_true": 6.63,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.875,
+     "detected_at_T_pooled_1e6": 1.0,
+     "detected_at_T_pooled_1e7": 1.0
+    },
+    "B1_part2|replace=0.3": {
+     "n": 24,
+     "median_frac_correct": 0.718,
+     "median_z_true": 6.72,
+     "min_z_true": 5.09,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.333,
+     "detected_at_T_pooled_1e6": 0.833,
+     "detected_at_T_pooled_1e7": 0.75
+    },
+    "B3|replace=0.0": {
+     "n": 24,
+     "median_frac_correct": 0.995,
+     "median_z_true": 12.66,
+     "min_z_true": 10.39,
+     "best_is_true": 1.0,
+     "detected_at_z7": 1.0,
+     "detected_at_T_pooled_1e6": 1.0,
+     "detected_at_T_pooled_1e7": 1.0
+    },
+    "B3|replace=0.1": {
+     "n": 24,
+     "median_frac_correct": 0.901,
+     "median_z_true": 10.5,
+     "min_z_true": 8.19,
+     "best_is_true": 1.0,
+     "detected_at_z7": 1.0,
+     "detected_at_T_pooled_1e6": 1.0,
+     "detected_at_T_pooled_1e7": 1.0
+    },
+    "B3|replace=0.2": {
+     "n": 24,
+     "median_frac_correct": 0.811,
+     "median_z_true": 8.98,
+     "min_z_true": 6.83,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.917,
+     "detected_at_T_pooled_1e6": 1.0,
+     "detected_at_T_pooled_1e7": 1.0
+    },
+    "B3|replace=0.3": {
+     "n": 24,
+     "median_frac_correct": 0.714,
+     "median_z_true": 7.38,
+     "min_z_true": 5.55,
+     "best_is_true": 1.0,
+     "detected_at_z7": 0.667,
+     "detected_at_T_pooled_1e6": 1.0,
+     "detected_at_T_pooled_1e7": 0.958
+    }
+   },
+   "thresholds_used": {
+    "z7": 7.0,
+    "T_pooled_1e6": {
+     "B3": 5.521,
+     "B1_part2": 5.711
+    },
+    "T_pooled_1e7": {
+     "B3": 5.999,
+     "B1_part2": 6.217
+    },
+    "T_kjv_family": {
+     "B3": 4.0,
+     "B1_part2": 4.0
+    },
+    "T_restart": 4.0
+   }
+  },
+  "secs": 40.0
+ },
+ "smoke": {
+  "exit_codes": [
+   0,
+   0,
+   0
+  ],
+  "ia_records": [
+   {
+    "id": "fixtures_ia",
+    "status": "too_short",
+    "n_words": 8,
+    "units": {
+     "line": {
+      "n": 3
+     }
+    }
+   }
+  ],
+  "n_records": 4,
+  "errors": [],
+  "records": {
+   "control_doi_tcp": {
+    "n_words": 193375,
+    "n_words_hs": 193652,
+    "status": null,
+    "quad": {
+     "SYN_B2": 5.2452,
+     "SYN_B2_head": 4.6572
+    },
+    "quad_hs": {
+     "SYN_B2": [
+      13.5464,
+      50170
+     ],
+     "SYN_B2_head": [
+      12.2793,
+      50170
+     ]
+    },
+    "letters": {
+     "SYN_B2": 4.1104,
+     "SYN_B2_head": 4.7102
+    },
+    "units": {
+     "l": {
+      "n": 0,
+      "cont": {},
+      "restart": []
+     },
+     "p": {
+      "n": 1800,
+      "cont": {
+       "SYN_B2": 3.0289,
+       "SYN_B2_head": 3.1044
+      },
+      "restart": []
+     },
+     "verse": {
+      "n": 0,
+      "cont": {},
+      "restart": []
+     },
+     "item": {
+      "n": 0,
+      "cont": {},
+      "restart": []
+     }
+    },
+    "word_restart": 4,
+    "secs": 21.13
+   },
+   "control_pl_tcp": {
+    "n_words": 79848,
+    "n_words_hs": 80182,
+    "status": null,
+    "quad": {
+     "SYN_B2": 3.7675,
+     "SYN_B2_head": 3.8076
+    },
+    "quad_hs": {
+     "SYN_B2": [
+      3.9618,
+      46826
+     ],
+     "SYN_B2_head": [
+      4.4953,
+      46808
+     ]
+    },
+    "letters": {
+     "SYN_B2": 4.1885,
+     "SYN_B2_head": 4.1243
+    },
+    "units": {
+     "l": {
+      "n": 10568,
+      "cont": {
+       "SYN_B2": 3.495,
+       "SYN_B2_head": 3.3755
+      },
+      "restart": [
+       "L0_SYN_B2",
+       "L0_SYN_B2_head"
+      ]
+     },
+     "p": {
+      "n": 0,
+      "cont": {},
+      "restart": []
+     },
+     "verse": {
+      "n": 0,
+      "cont": {},
+      "restart": []
+     },
+     "item": {
+      "n": 0,
+      "cont": {},
+      "restart": []
+     }
+    },
+    "word_restart": 4,
+    "secs": 9.09
+   },
+   "sample_kjv_fragment": {
+    "n_words": 30,
+    "n_words_hs": null,
+    "status": "too_short",
+    "quad": {},
+    "quad_hs": {},
+    "letters": {},
+    "units": {
+     "l": {
+      "n": 0,
+      "cont": {},
+      "restart": []
+     },
+     "p": {
+      "n": 3,
+      "cont": {},
+      "restart": []
+     },
+     "verse": {
+      "n": 6,
+      "cont": {},
+      "restart": []
+     },
+     "item": {
+      "n": 0,
+      "cont": {},
+      "restart": []
+     }
+    },
+    "word_restart": 0,
+    "secs": 0.0
+   },
+   "sample_p5_sermon": {
+    "n_words": 65,
+    "n_words_hs": null,
+    "status": "too_short",
+    "quad": {},
+    "quad_hs": {},
+    "letters": {},
+    "units": {
+     "l": {
+      "n": 2,
+      "cont": {},
+      "restart": []
+     },
+     "p": {
+      "n": 4,
+      "cont": {},
+      "restart": []
+     },
+     "verse": {
+      "n": 1,
+      "cont": {},
+      "restart": []
+     },
+     "item": {
+      "n": 0,
+      "cont": {},
+      "restart": []
+     }
+    },
+    "word_restart": 0,
+    "secs": 0.0
+   }
+  },
+  "n_hits": 6,
+  "hit_stats": [
+   "quad/SYN_B2",
+   "quad/SYN_B2_head",
+   "word_restart/SYN_B2",
+   "word_restart/SYN_B2_head"
+  ],
+  "thresholds": {
+   "unit_p_cont": {
+    "N": 1592,
+    "T": {
+     "SYN_B2": 4.0,
+     "SYN_B2_head": 4.0
+    }
+   },
+   "unit_p_restart": {
+    "N": 0,
+    "T": {
+     "SYN_B2": null,
+     "SYN_B2_head": null
+    }
+   },
+   "word_restart": {
+    "N": 104,
+    "T": {
+     "SYN_B2": 4.0,
+     "SYN_B2_head": 4.0
+    }
+   },
+   "unit_l_cont": {
+    "N": 19128,
+    "T": {
+     "SYN_B2": 4.418,
+     "SYN_B2_head": 5.054
+    }
+   },
+   "unit_l_restart": {
+    "N": 8,
+    "T": {
+     "SYN_B2": 4.0,
+     "SYN_B2_head": 4.0
+    }
+   }
+  }
+ },
+ "manifest": {
+  "path": "data/raw/period_corpora.planned_manifest.tsv",
+  "rows": 123,
+  "totals": {
+   "by_rec": {
+    "fetch-1": {
+     "files": 8,
+     "bytes": 254295927,
+     "unknown_size": 0
+    },
+    "skip": {
+     "files": 21,
+     "bytes": 7193476831,
+     "unknown_size": 1
+    },
+    "fetch-2": {
+     "files": 88,
+     "bytes": 501514760,
+     "unknown_size": 0
+    },
+    "fetch-3": {
+     "files": 3,
+     "bytes": 559496499,
+     "unknown_size": 0
+    },
+    "use-local": {
+     "files": 1,
+     "bytes": 4436268,
+     "unknown_size": 0
+    },
+    "blocked": {
+     "files": 2,
+     "bytes": 0,
+     "unknown_size": 2
+    }
+   },
+   "by_source": {
+    "Evans-TCP | fetch-1": {
+     "files": 8,
+     "bytes": 254295927
+    },
+    "Evans-TCP | skip": {
+     "files": 5,
+     "bytes": 233745785
+    },
+    "ECCO-TCP | fetch-2": {
+     "files": 2,
+     "bytes": 184893613
+    },
+    "EEBO-TCP phase 1 | skip": {
+     "files": 13,
+     "bytes": 1842358201
+    },
+    "EEBO-TCP phase 2 | skip": {
+     "files": 1,
+     "bytes": 4584892912
+    },
+    "Wright American Fiction 1851-1875 | fetch-3": {
+     "files": 1,
+     "bytes": 547845755
+    },
+    "Wright American Fiction 1851-1875 | skip": {
+     "files": 1,
+     "bytes": 532479933
+    },
+    "Documenting the American South (UNC) | fetch-2": {
+     "files": 4,
+     "bytes": 154399427
+    },
+    "KJV (exact, verse-structured) | fetch-2": {
+     "files": 1,
+     "bytes": 5227895
+    },
+    "KJV (exact, verse-structured) | use-local": {
+     "files": 1,
+     "bytes": 4436268
+    },
+    "Internet Archive (targeted) | fetch-2": {
+     "files": 81,
+     "bytes": 156993825
+    },
+    "Internet Archive (targeted) | fetch-3": {
+     "files": 2,
+     "bytes": 11650744
+    },
+    "Making of America (Michigan) | blocked": {
+     "files": 1,
+     "bytes": 0
+    },
+    "Making of America (Cornell) | blocked": {
+     "files": 1,
+     "bytes": 0
+    },
+    "VEP SimpleText (TCP derivative) | skip": {
+     "files": 1,
+     "bytes": 0
+    }
+   }
+  },
+  "recommended": {
+   "fetch-1": "Evans-TCP P5 (4 zips) + 4 metadata files",
+   "fetch-2": "ECCO-TCP P5 + metadata; DocSouth 4 zips; eBible KJV VPL; 81 Internet Archive files (Revised Code, Webb, Ahiman Rezon, almanacs: _djvu.txt + _djvu.xml; 45 Lynchburg imprints: _djvu.txt)",
+   "fetch-3": "Wright TEI zip; 2 OCR Bibles (1813 Carey, 1816 Collins)",
+   "skip": "EEBO-TCP phases 1-2, Evans P4 duplicates, Wright plain text, VEP SimpleText (404)",
+   "blocked": "Making of America (Michigan, Cornell): HathiTrust dataset request only"
+  },
+  "hosts_for_phase2": [
+   "app.box.com",
+   "public.boxcloud.com",
+   "docsouth.unc.edu",
+   "ebible.org",
+   "archive.org",
+   "*.us.archive.org",
+   "media.githubusercontent.com"
+  ]
+ },
+ "preregistration": {
+  "date": "2026-12-04",
+  "word_letter_alpha_scans": "Gutenberg-scan families: z >= 7.0 (acceptance rule A1); slip refinement: drift_refine gain thresholds for the actual K",
+  "unit_and_restart_families": "per source and unit kind (unit_<kind>_cont, unit_<kind>_restart, word_restart): threshold = max(4.0, max over Gaussian/exponential tail fits of the z at which expected null exceedances over the family's N = 0.01); null = shuffled B3 / B1 part 2 on the family's own streams; written to data/derived/period_corpora/<source>/thresholds.json by `null-family` before `scan` (the scan refuses to run without it)",
+  "fixed_now": {
+   "kjv_verse_continuous (pg10 canon)": {
+    "N_starts": 58325,
+    "threshold": {
+     "B3": 4.0,
+     "B1_part2": 4.0
+    },
+    "null_check": "300 shuffles per target on the KJV verse stream itself: max z 3.16 (B3, 9.0M null starts) and 3.95 (B1 part 2, 8.5M)"
+   },
+   "kjv_verse_restart_per_book": {
+    "N_hypotheses": 11,
+    "threshold": {
+     "B3": 4.0
+    },
+    "note": "no KJV book has the 2,906 verses B1 part 2 needs"
+   }
+  },
+  "then": "every hit above its family threshold goes through acceptance-rule triage: tags (unit_triage for unit streams), A4, by-eye, A2 held-out halves, A3, A5 second copy, A6-A7"
+ },
+ "status": "done (2026-12-05 08:00): phase 2 complete, no find",
+ "control_real_evans": {
+  "n_files": 10,
+  "found": {
+   "join_hyph2": 10,
+   "join_hyph1": 10,
+   "split_hyph2": 10
+  },
+  "host_unchanged_all": true,
+  "block_equals_beale_numbering_all": true,
+  "z_range": {
+   "join_hyph2": [
+    12.5018,
+    14.1571
+   ],
+   "join_hyph1": [
+    12.9472,
+    14.4997
+   ],
+   "split_hyph2": [
+    12.8197,
+    15.0448
+   ]
+  },
+  "files": [
+   {
+    "file": "N1.zip:N12088.p5.xml",
+    "insert_at_char": 23586,
+    "noise_in_block": {
+     "eol_hyphen": 42,
+     "eol_unhyphen": 10,
+     "lb_break_no": 9,
+     "gap_letter": 30,
+     "abbr_stroke": 0,
+     "long_s": 113,
+     "hi": 24,
+     "punc": 10,
+     "pb": 15,
+     "fw": 1,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 1619,
+     "key": "B2_beale_key",
+     "z": 12.5018,
+     "start": 1619,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 1607,
+     "key": "re_keyed_join_hyph1",
+     "z": 12.9472,
+     "start": 1607,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1373,
+     "true_start": 1637,
+     "key": "re_keyed_split_hyph2",
+     "z": 12.9467,
+     "start": 1637,
+     "found": true
+    }
+   },
+   {
+    "file": "N0.zip:N00642.p5.xml",
+    "insert_at_char": 78236,
+    "noise_in_block": {
+     "eol_hyphen": 26,
+     "eol_unhyphen": 7,
+     "lb_break_no": 11,
+     "gap_letter": 23,
+     "abbr_stroke": 1,
+     "long_s": 123,
+     "hi": 29,
+     "punc": 3,
+     "pb": 13,
+     "fw": 1,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 7093,
+     "key": "B2_beale_key",
+     "z": 13.3379,
+     "start": 7093,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 7079,
+     "key": "re_keyed_join_hyph1",
+     "z": 13.9039,
+     "start": 7079,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1356,
+     "true_start": 7247,
+     "key": "re_keyed_split_hyph2",
+     "z": 13.9054,
+     "start": 7247,
+     "found": true
+    }
+   },
+   {
+    "file": "N1.zip:N18482.p5.xml",
+    "insert_at_char": 1142993,
+    "noise_in_block": {
+     "eol_hyphen": 39,
+     "eol_unhyphen": 7,
+     "lb_break_no": 12,
+     "gap_letter": 22,
+     "abbr_stroke": 0,
+     "long_s": 130,
+     "hi": 25,
+     "punc": 6,
+     "pb": 17,
+     "fw": 1,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 100638,
+     "key": "B2_beale_key",
+     "z": 12.7454,
+     "start": 100638,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 100376,
+     "key": "re_keyed_join_hyph1",
+     "z": 13.1942,
+     "start": 100376,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1370,
+     "true_start": 101774,
+     "key": "re_keyed_split_hyph2",
+     "z": 12.8197,
+     "start": 101774,
+     "found": true
+    }
+   },
+   {
+    "file": "N1.zip:N19315.p5.xml",
+    "insert_at_char": 192306,
+    "noise_in_block": {
+     "eol_hyphen": 34,
+     "eol_unhyphen": 10,
+     "lb_break_no": 5,
+     "gap_letter": 25,
+     "abbr_stroke": 1,
+     "long_s": 107,
+     "hi": 34,
+     "punc": 6,
+     "pb": 14,
+     "fw": 2,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 19326,
+     "key": "B2_beale_key",
+     "z": 13.2133,
+     "start": 19326,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 19285,
+     "key": "re_keyed_join_hyph1",
+     "z": 13.5831,
+     "start": 19285,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1361,
+     "true_start": 19700,
+     "key": "re_keyed_split_hyph2",
+     "z": 13.4182,
+     "start": 19700,
+     "found": true
+    }
+   },
+   {
+    "file": "N0.zip:N05035.p5.xml",
+    "insert_at_char": 328261,
+    "noise_in_block": {
+     "eol_hyphen": 39,
+     "eol_unhyphen": 10,
+     "lb_break_no": 3,
+     "gap_letter": 25,
+     "abbr_stroke": 0,
+     "long_s": 118,
+     "hi": 24,
+     "punc": 5,
+     "pb": 12,
+     "fw": 2,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 46100,
+     "key": "B2_beale_key",
+     "z": 12.7292,
+     "start": 46100,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 45991,
+     "key": "re_keyed_join_hyph1",
+     "z": 13.0971,
+     "start": 45991,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1364,
+     "true_start": 46619,
+     "key": "re_keyed_split_hyph2",
+     "z": 13.186,
+     "start": 46619,
+     "found": true
+    }
+   },
+   {
+    "file": "N2.zip:N21607.p5.xml",
+    "insert_at_char": 88172,
+    "noise_in_block": {
+     "eol_hyphen": 36,
+     "eol_unhyphen": 9,
+     "lb_break_no": 7,
+     "gap_letter": 26,
+     "abbr_stroke": 0,
+     "long_s": 113,
+     "hi": 28,
+     "punc": 4,
+     "pb": 10,
+     "fw": 2,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 11082,
+     "key": "B2_beale_key",
+     "z": 13.5798,
+     "start": 11082,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 11069,
+     "key": "re_keyed_join_hyph1",
+     "z": 14.0584,
+     "start": 11069,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1364,
+     "true_start": 11410,
+     "key": "re_keyed_split_hyph2",
+     "z": 14.3912,
+     "start": 11410,
+     "found": true
+    }
+   },
+   {
+    "file": "N0.zip:N08498.p5.xml",
+    "insert_at_char": 50000,
+    "noise_in_block": {
+     "eol_hyphen": 42,
+     "eol_unhyphen": 12,
+     "lb_break_no": 6,
+     "gap_letter": 24,
+     "abbr_stroke": 0,
+     "long_s": 118,
+     "hi": 22,
+     "punc": 3,
+     "pb": 15,
+     "fw": 2,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 6900,
+     "key": "B2_beale_key",
+     "z": 14.1571,
+     "start": 6900,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 6890,
+     "key": "re_keyed_join_hyph1",
+     "z": 14.4997,
+     "start": 6890,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1372,
+     "true_start": 6998,
+     "key": "re_keyed_split_hyph2",
+     "z": 14.2002,
+     "start": 6998,
+     "found": true
+    }
+   },
+   {
+    "file": "N2.zip:N23124.p5.xml",
+    "insert_at_char": 190365,
+    "noise_in_block": {
+     "eol_hyphen": 32,
+     "eol_unhyphen": 6,
+     "lb_break_no": 8,
+     "gap_letter": 18,
+     "abbr_stroke": 0,
+     "long_s": 126,
+     "hi": 32,
+     "punc": 7,
+     "pb": 13,
+     "fw": 2,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 23694,
+     "key": "B2_beale_key",
+     "z": 13.617,
+     "start": 23694,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 23693,
+     "key": "re_keyed_join_hyph1",
+     "z": 14.1129,
+     "start": 23693,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1358,
+     "true_start": 24251,
+     "key": "re_keyed_split_hyph2",
+     "z": 14.091,
+     "start": 24251,
+     "found": true
+    }
+   },
+   {
+    "file": "N0.zip:N04927.p5.xml",
+    "insert_at_char": 75611,
+    "noise_in_block": {
+     "eol_hyphen": 43,
+     "eol_unhyphen": 5,
+     "lb_break_no": 13,
+     "gap_letter": 29,
+     "abbr_stroke": 0,
+     "long_s": 116,
+     "hi": 23,
+     "punc": 6,
+     "pb": 10,
+     "fw": 2,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 9667,
+     "key": "B2_beale_key",
+     "z": 13.8033,
+     "start": 9667,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 9647,
+     "key": "re_keyed_join_hyph1",
+     "z": 14.1564,
+     "start": 9647,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1373,
+     "true_start": 9860,
+     "key": "re_keyed_split_hyph2",
+     "z": 14.5782,
+     "start": 9860,
+     "found": true
+    }
+   },
+   {
+    "file": "N0.zip:N06978.p5.xml",
+    "insert_at_char": 212589,
+    "noise_in_block": {
+     "eol_hyphen": 32,
+     "eol_unhyphen": 8,
+     "lb_break_no": 9,
+     "gap_letter": 24,
+     "abbr_stroke": 0,
+     "long_s": 131,
+     "hi": 25,
+     "punc": 9,
+     "pb": 14,
+     "fw": 2,
+     "note": 1
+    },
+    "join_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": true,
+     "n_block_words": 1312,
+     "true_start": 25607,
+     "key": "B2_beale_key",
+     "z": 14.0645,
+     "start": 25607,
+     "found": true
+    },
+    "join_hyph1": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1310,
+     "true_start": 25566,
+     "key": "re_keyed_join_hyph1",
+     "z": 14.4276,
+     "start": 25566,
+     "found": true
+    },
+    "split_hyph2": {
+     "host_unchanged": true,
+     "block_equals_beale_numbering": null,
+     "n_block_words": 1361,
+     "true_start": 26155,
+     "key": "re_keyed_split_hyph2",
+     "z": 15.0448,
+     "start": 26155,
+     "found": true
+    }
+   }
+  ]
+ },
+ "phase2_summary": {
+  "sources": {
+   "evans": {
+    "docs": {
+     "ok": 4692,
+     "too_short": 320
+    },
+    "groups": {
+     "english": 4606,
+     "other_latin": 86
+    },
+    "words": {
+     "n_words": 98426026,
+     "n_words_hs": 98738485,
+     "n_words_eol": 100563886
+    },
+    "families": {
+     "unit_l_cont": {
+      "N": 558905,
+      "T": {
+       "B3": 5.066,
+       "B1_part2": 5.487
+      }
+     },
+     "unit_l_restart": {
+      "N": 211,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     },
+     "unit_verse_cont": {
+      "N": 5478,
+      "T": {
+       "B3": 4.34,
+       "B1_part2": 5.036
+      }
+     },
+     "unit_verse_restart": {
+      "N": 1,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     },
+     "word_restart": {
+      "N": 140388,
+      "T": {
+       "B3": 5.412,
+       "B1_part2": 5.529
+      }
+     },
+     "unit_p_cont": {
+      "N": 146199,
+      "T": {
+       "B3": 8.82,
+       "B1_part2": 5.001
+      }
+     },
+     "unit_p_restart": {
+      "N": 85,
+      "T": {
+       "B3": 4.281,
+       "B1_part2": 4.0
+      }
+     },
+     "unit_item_cont": {
+      "N": 18206,
+      "T": {
+       "B3": 5.579,
+       "B1_part2": 5.658
+      }
+     },
+     "unit_item_restart": {
+      "N": 21,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     }
+    }
+   },
+   "kjv_pg": {
+    "docs": {
+     "ok": 1
+    },
+    "groups": {
+     "english": 1
+    },
+    "words": {
+     "n_words": 790393,
+     "n_words_hs": 790412,
+     "n_words_eol": 790393
+    },
+    "families": {
+     "unit_verse_cont": {
+      "N": 58325,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     },
+     "unit_verse_restart": {
+      "N": 11,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     }
+    }
+   },
+   "kjv_vpl": {
+    "docs": {
+     "ok": 1
+    },
+    "groups": {
+     "english": 1
+    },
+    "words": {
+     "n_words": 931320,
+     "n_words_hs": 932132,
+     "n_words_eol": 931320
+    },
+    "families": {
+     "unit_verse_cont": {
+      "N": 69765,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.006
+      }
+     },
+     "unit_verse_restart": {
+      "N": 12,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     }
+    }
+   },
+   "ia_xml": {
+    "docs": {
+     "ok": 18
+    },
+    "groups": {
+     "english": 15,
+     "other_latin": 3
+    },
+    "words": {
+     "n_words": 1564026,
+     "n_words_hs": 1572102,
+     "n_words_eol": 1590849
+    },
+    "families": {
+     "unit_line_cont": {
+      "N": 428978,
+      "T": {
+       "B3": 4.96,
+       "B1_part2": 5.215
+      }
+     },
+     "unit_line_restart": {
+      "N": 2,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     }
+    }
+   },
+   "ia_txt": {
+    "docs": {
+     "ok": 43,
+     "too_short": 1
+    },
+    "groups": {
+     "english": 42,
+     "other_latin": 1
+    },
+    "words": {
+     "n_words": 3162960,
+     "n_words_hs": 3177398,
+     "n_words_eol": 3207793
+    },
+    "families": {
+     "unit_line_cont": {
+      "N": 731819,
+      "T": {
+       "B3": 5.672,
+       "B1_part2": 5.499
+      }
+     },
+     "unit_line_restart": {
+      "N": 56,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     }
+    }
+   },
+   "h097_ia": {
+    "docs": {
+     "ok": 18
+    },
+    "groups": {
+     "english": 18
+    },
+    "words": {
+     "n_words": 2762974,
+     "n_words_hs": 2773460,
+     "n_words_eol": 2818594
+    },
+    "families": {
+     "unit_line_cont": {
+      "N": 633830,
+      "T": {
+       "B3": 5.131,
+       "B1_part2": 5.731
+      }
+     },
+     "unit_line_restart": {
+      "N": 36,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     }
+    }
+   },
+   "h097_avalon": {
+    "docs": {
+     "ok": 218,
+     "too_short": 120
+    },
+    "groups": {
+     "english": 218
+    },
+    "words": {
+     "n_words": 1190725,
+     "n_words_hs": 1196618,
+     "n_words_eol": 1190725
+    },
+    "families": {
+     "unit_p_cont": {
+      "N": 456,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": null
+      }
+     },
+     "unit_p_restart": {
+      "N": 0,
+      "T": {
+       "B3": null,
+       "B1_part2": null
+      }
+     }
+    }
+   },
+   "docsouth": {
+    "docs": {
+     "ok": 702,
+     "too_short": 1
+    },
+    "groups": {
+     "english": 695,
+     "other_latin": 7
+    },
+    "words": {
+     "n_words": 35131112,
+     "n_words_hs": 35307822,
+     "n_words_eol": 35131112
+    },
+    "families": {
+     "unit_l_cont": {
+      "N": 103151,
+      "T": {
+       "B3": 4.845,
+       "B1_part2": 5.134
+      }
+     },
+     "unit_l_restart": {
+      "N": 41,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     },
+     "unit_line_cont": {
+      "N": 3207038,
+      "T": {
+       "B3": 6.085,
+       "B1_part2": 6.118
+      }
+     },
+     "unit_line_restart": {
+      "N": 0,
+      "T": {
+       "B3": null,
+       "B1_part2": null
+      }
+     },
+     "word_restart": {
+      "N": 64864,
+      "T": {
+       "B3": 4.61,
+       "B1_part2": 4.949
+      }
+     },
+     "unit_p_cont": {
+      "N": 90748,
+      "T": {
+       "B3": 8.858,
+       "B1_part2": 5.3
+      }
+     },
+     "unit_p_restart": {
+      "N": 91,
+      "T": {
+       "B3": 4.973,
+       "B1_part2": 4.0
+      }
+     },
+     "unit_item_cont": {
+      "N": 13969,
+      "T": {
+       "B3": 4.983,
+       "B1_part2": 5.634
+      }
+     },
+     "unit_item_restart": {
+      "N": 9,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     }
+    }
+   },
+   "ecco": {
+    "docs": {
+     "ok": 2376,
+     "too_short": 97
+    },
+    "groups": {
+     "english": 2280,
+     "other_latin": 96
+    },
+    "words": {
+     "n_words": 70582852,
+     "n_words_hs": 70878122,
+     "n_words_eol": 72131154
+    },
+    "families": {
+     "word_restart": {
+      "N": 117544,
+      "T": {
+       "B3": 5.189,
+       "B1_part2": 5.458
+      }
+     },
+     "unit_l_cont": {
+      "N": 891880,
+      "T": {
+       "B3": 5.454,
+       "B1_part2": 5.508
+      }
+     },
+     "unit_l_restart": {
+      "N": 267,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     },
+     "unit_p_cont": {
+      "N": 113572,
+      "T": {
+       "B3": 9.905,
+       "B1_part2": 7.147
+      }
+     },
+     "unit_p_restart": {
+      "N": 87,
+      "T": {
+       "B3": 5.44,
+       "B1_part2": 4.397
+      }
+     },
+     "unit_item_cont": {
+      "N": 29546,
+      "T": {
+       "B3": 4.772,
+       "B1_part2": 4.0
+      }
+     },
+     "unit_item_restart": {
+      "N": 30,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     }
+    }
+   },
+   "wright": {
+    "docs": {
+     "ok": 2876
+    },
+    "groups": {
+     "english": 2874,
+     "other_latin": 2
+    },
+    "words": {
+     "n_words": 234630341,
+     "n_words_hs": 236402023,
+     "n_words_eol": 234630341
+    },
+    "families": {
+     "word_restart": {
+      "N": 202867,
+      "T": {
+       "B3": 5.205,
+       "B1_part2": 5.429
+      }
+     },
+     "unit_p_cont": {
+      "N": 899203,
+      "T": {
+       "B3": 5.422,
+       "B1_part2": 6.303
+      }
+     },
+     "unit_p_restart": {
+      "N": 980,
+      "T": {
+       "B3": 4.093,
+       "B1_part2": 4.379
+      }
+     },
+     "unit_l_cont": {
+      "N": 9950,
+      "T": {
+       "B3": 4.544,
+       "B1_part2": 4.446
+      }
+     },
+     "unit_l_restart": {
+      "N": 19,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": 4.0
+      }
+     },
+     "unit_item_cont": {
+      "N": 3420,
+      "T": {
+       "B3": 4.881,
+       "B1_part2": null
+      }
+     },
+     "unit_item_restart": {
+      "N": 13,
+      "T": {
+       "B3": 4.0,
+       "B1_part2": null
+      }
+     }
+    }
+   }
+  },
+  "t": "2026-12-05T07:59:15",
+  "h235": {
+   "n_tests": 76,
+   "p_star": 0.00013157894736842105,
+   "n_flagged": 2,
+   "best": [
+    {
+     "source": "evans",
+     "id": "N09616",
+     "test": "same_line:B3",
+     "n_items": 333,
+     "z": 6.654,
+     "p": 1.4249712521063884e-11,
+     "decode": "t......a......s...ta...................."
+    },
+    {
+     "source": "evans",
+     "id": "N09616",
+     "test": "first_text_line:B3",
+     "n_items": 333,
+     "z": 4.906,
+     "p": 4.6443424150943713e-07,
+     "decode": "t......c......t...tn...................."
+    },
+    {
+     "source": "evans",
+     "id": "N17473",
+     "test": "same_line:B3",
+     "n_items": 623,
+     "z": 2.692,
+     "p": 0.00355381374986119,
+     "decode": "swwmadtktdwtatwwwbwhnwt.htlwhaawthictsth"
+    },
+    {
+     "source": "evans",
+     "id": "N17473",
+     "test": "first_text_line:B3",
+     "n_items": 623,
+     "z": 2.289,
+     "p": 0.011047206771802598,
+     "decode": "swwmadtktdwtatwwwbwhnwt.htlwhaawthictsth"
+    },
+    {
+     "source": "evans",
+     "id": "N24207",
+     "test": "first_text_line:B1_part2",
+     "n_items": 433,
+     "z": 1.647,
+     "p": 0.04974257104329949,
+     "decode": "rsl.l....ls.l..g..krg..sgm.......atlllsl"
+    },
+    {
+     "source": "evans",
+     "id": "N20600",
+     "test": "same_line:B3",
+     "n_items": 502,
+     "z": 1.612,
+     "p": 0.05342893196695031,
+     "decode": "itttteamjttt.wwoewtwntsfnjmwwimpwpattilm"
+    },
+    {
+     "source": "evans",
+     "id": "N01618",
+     "test": "same_line:B1_part2",
+     "n_items": 333,
+     "z": 0.92,
+     "p": 0.17885613450819704,
+     "decode": "clspwlgtltrgldshtchhicgbtlwfsgoatm.lvhma"
+    },
+    {
+     "source": "evans",
+     "id": "N24207",
+     "test": "first_text_line:B3",
+     "n_items": 433,
+     "z": 0.565,
+     "p": 0.28618811391010657,
+     "decode": "l.t.gs.u.us..bcwf.ia..l.......gl....n..."
+    },
+    {
+     "source": "docsouth",
+     "id": "church-haley-haley",
+     "test": "first_text_line:B1_part2",
+     "n_items": 303,
+     "z": 0.425,
+     "p": 0.33543729615130413,
+     "decode": "lts.tnt.tsttt.otttv.ttctt..ilts.tatdsttt"
+    },
+    {
+     "source": "evans",
+     "id": "N18963",
+     "test": "same_line:B1_part2",
+     "n_items": 556,
+     "z": 0.393,
+     "p": 0.34716484522160473,
+     "decode": "sctihiiwiwsniiiimtiopaiipwtlibitlodcitbt"
+    }
+   ]
+  },
+  "hits": {
+   "n_logged": 21,
+   "n_above_threshold": 0,
+   "above_by_family_group": {},
+   "above_untagged": []
+  },
+  "best_by_group": {
+   "english|alpha|B1_part1": {
+    "z": 6.433844746015619,
+    "id": "VAC5915",
+    "source": "wright",
+    "start": 46590
+   },
+   "english|alpha|B1_part2": {
+    "z": 6.274189861149346,
+    "id": "VAC7173",
+    "source": "wright",
+    "start": 82675
+   },
+   "english|alpha|B3": {
+    "z": 6.8030487208541395,
+    "id": "southlit-smith-smith",
+    "source": "docsouth",
+    "start": 89892
+   },
+   "english|alpha_eol|B1_part2": {
+    "z": 6.25094843972761,
+    "id": "K102523",
+    "source": "ecco",
+    "start": 54744
+   },
+   "english|alpha_eol|B3": {
+    "z": 6.681266883506777,
+    "id": "N17326",
+    "source": "evans",
+    "start": 53490
+   },
+   "english|alpha_hs|B1_part2": {
+    "z": 6.396925084666387,
+    "id": "church-armstrong-armstrong",
+    "source": "docsouth",
+    "start": 45753
+   },
+   "english|alpha_hs|B3": {
+    "z": 6.838722010910571,
+    "id": "southlit-smith-smith",
+    "source": "docsouth",
+    "start": 90028
+   },
+   "english|letters|B1_part2": {
+    "z": 5.9321,
+    "id": "VAC5838",
+    "source": "wright",
+    "start": 51257
+   },
+   "english|letters|B3": {
+    "z": 5.8771,
+    "id": "VAC7726",
+    "source": "wright",
+    "start": 120358
+   },
+   "english|quad|B1": {
+    "z": 6.0811,
+    "id": "eng-kjv_vpl",
+    "source": "kjv_vpl",
+    "start": 723533
+   },
+   "english|quad|B1_in_key": {
+    "z": 6.2171,
+    "id": "eng-kjv_vpl",
+    "source": "kjv_vpl",
+    "start": 723533
+   },
+   "english|quad|B1_part2": {
+    "z": 5.7891,
+    "id": "VAC6877",
+    "source": "wright",
+    "start": 10230
+   },
+   "english|quad|B3": {
+    "z": 6.0418,
+    "id": "fpn-merrick-merrick",
+    "source": "docsouth",
+    "start": 55912
+   },
+   "english|quad_eol|B1_part2": {
+    "z": 5.5341,
+    "id": "K111411",
+    "source": "ecco",
+    "start": 29647
+   },
+   "english|quad_eol|B3": {
+    "z": 5.6525,
+    "id": "N22989",
+    "source": "evans",
+    "start": 67532
+   },
+   "english|quad_hs|B1_part2": {
+    "z": 5.7266,
+    "id": "southlit-twainold-twain",
+    "source": "docsouth",
+    "start": 17340
+   },
+   "english|quad_hs|B3": {
+    "z": 5.7458,
+    "id": "VAC7482",
+    "source": "wright",
+    "start": 18445
+   },
+   "other_latin|alpha|B1_part1": {
+    "z": 5.398195928215826,
+    "id": "warrockrichardso1892unse",
+    "source": "ia_xml",
+    "start": 132165
+   },
+   "other_latin|alpha|B1_part2": {
+    "z": 5.897378706246828,
+    "id": "N00012",
+    "source": "evans",
+    "start": 18405
+   },
+   "other_latin|alpha|B3": {
+    "z": 5.513061035137827,
+    "id": "K075501",
+    "source": "ecco",
+    "start": 26724
+   },
+   "other_latin|alpha_eol|B1_part2": {
+    "z": 5.479059044617441,
+    "id": "K098362",
+    "source": "ecco",
+    "start": 68512
+   },
+   "other_latin|alpha_eol|B3": {
+    "z": 5.324254522635248,
+    "id": "warrockrichardso1892unse",
+    "source": "ia_xml",
+    "start": 93420
+   },
+   "other_latin|alpha_hs|B1_part2": {
+    "z": 6.3039501708741215,
+    "id": "K037725",
+    "source": "ecco",
+    "start": 4178
+   },
+   "other_latin|alpha_hs|B3": {
+    "z": 5.303836639092187,
+    "id": "K019851",
+    "source": "ecco",
+    "start": 100232
+   },
+   "other_latin|letters|B1_part2": {
+    "z": 5.4234,
+    "id": "K105564",
+    "source": "ecco",
+    "start": 68526
+   },
+   "other_latin|letters|B3": {
+    "z": 4.8926,
+    "id": "K050786",
+    "source": "ecco",
+    "start": 31770
+   },
+   "other_latin|quad|B1": {
+    "z": 5.4362,
+    "id": "K125722",
+    "source": "ecco",
+    "start": 69
+   },
+   "other_latin|quad|B1_in_key": {
+    "z": 5.0412,
+    "id": "N08638",
+    "source": "evans",
+    "start": 1875
+   },
+   "other_latin|quad|B1_part2": {
+    "z": 5.628,
+    "id": "K125722",
+    "source": "ecco",
+    "start": 69
+   },
+   "other_latin|quad|B3": {
+    "z": 5.1631,
+    "id": "N05785",
+    "source": "evans",
+    "start": 4
+   },
+   "other_latin|quad_eol|B1_part2": {
+    "z": 6.4989,
+    "id": "K125722",
+    "source": "ecco",
+    "start": 5
+   },
+   "other_latin|quad_eol|B3": {
+    "z": 4.8299,
+    "id": "N05785",
+    "source": "evans",
+    "start": 3
+   },
+   "other_latin|quad_hs|B1_part2": {
+    "z": 5.5982,
+    "id": "K125722",
+    "source": "ecco",
+    "start": 10
+   },
+   "other_latin|quad_hs|B3": {
+    "z": 4.9347,
+    "id": "southlit-harris-harris",
+    "source": "docsouth",
+    "start": 1150
+   },
+   "None|letters|B1_part2": {
+    "z": 4.3312,
+    "id": "N07054",
+    "source": "evans",
+    "start": 1299
+   },
+   "None|letters|B3": {
+    "z": 4.549,
+    "id": "K000379",
+    "source": "ecco",
+    "start": 1426
+   }
+  }
+ },
+ "refine": {
+  "english|B3": {
+   "n_docs": 10750,
+   "K": 300,
+   "gain_threshold_a0.01": 2.503,
+   "n_flagged": 0,
+   "word_count_mismatches": 13,
+   "top": [
+    {
+     "source": "ecco",
+     "id": "K016527",
+     "stat": "quad_hs",
+     "start": 36457,
+     "z_scan": 5.0791,
+     "n_words_now": 134591,
+     "n_words_scan": 96581,
+     "gain": 1.571,
+     "z_ref": 2.448,
+     "slips": 6,
+     "decode": "sybyofhiesyalydfywstwooymiyostcbfikitiaofoysatthtatyfinasemtgsfitwsrsfedworcaheaiwmoiyaiynakfoffsysa",
+     "flag": false
+    },
+    {
+     "source": "wright",
+     "id": "VAC7305",
+     "stat": "quad_hs",
+     "start": 60895,
+     "z_scan": 4.7788,
+     "n_words_now": 91029,
+     "n_words_scan": 91029,
+     "gain": 1.517,
+     "z_ref": 6.296,
+     "slips": 3,
+     "decode": "ftoallfoltatwvwvwthissinoatttalsofdslftamoatistrlaceltotfltsssmiotmmttscspmfahlaitopfairnothtilpavtt",
+     "flag": false
+    },
+    {
+     "source": "ecco",
+     "id": "K062748",
+     "stat": "quad_eol",
+     "start": 65132,
+     "z_scan": 4.8271,
+     "n_words_now": 130743,
+     "n_words_scan": 136543,
+     "gain": 1.509,
+     "z_ref": 2.498,
+     "slips": 5,
+     "decode": "tlpyopmniristicmauwatuenoalosntubcatadawuitriotdatawpasatiataoutslsostsmitontfitwuttciiinsfatspxnira",
+     "flag": false
+    },
+    {
+     "source": "ecco",
+     "id": "K070362",
+     "stat": "quad_eol",
+     "start": 46998,
+     "z_scan": 4.8293,
+     "n_words_now": 75029,
+     "n_words_scan": 76701,
+     "gain": 1.485,
+     "z_ref": 2.682,
+     "slips": 5,
+     "decode": "wndbotcpisacionmatnittspaiattkpwtovtitsoabwsseiaicsftohswisstmardavattoocnatcsicitdnoassphmattttnoss",
+     "flag": false
+    },
+    {
+     "source": "wright",
+     "id": "VAC7040",
+     "stat": "quad_hs",
+     "start": 25790,
+     "z_scan": 5.3652,
+     "n_words_now": 51574,
+     "n_words_scan": 51574,
+     "gain": 1.455,
+     "z_ref": 6.82,
+     "slips": 4,
+     "decode": "lddeeedaedecrestdedaledehddadedetdedwdedeeddeehuweneeereleddsdesccwwdewmdewweeeedeeedeeeerdbeleswedo",
+     "flag": false
+    }
+   ]
+  },
+  "english|B1_part2": {
+   "n_docs": 10004,
+   "K": 300,
+   "gain_threshold_a0.01": 2.223,
+   "n_flagged": 0,
+   "word_count_mismatches": 14,
+   "top": [
+    {
+     "source": "ecco",
+     "id": "K093080",
+     "stat": "quad_hs",
+     "start": 11894,
+     "z_scan": 5.3658,
+     "n_words_now": 60632,
+     "n_words_scan": 60204,
+     "gain": 1.642,
+     "z_ref": 3.429,
+     "slips": 2,
+     "decode": "ssishihactncsbernrdniofeawmcawtewtaldntbdhocsdowltsmftugwenletesstetawtsshtaterafbtomcitfatfadrdmlfi",
+     "flag": false
+    },
+    {
+     "source": "ecco",
+     "id": "K008295",
+     "stat": "quad_eol",
+     "start": 52756,
+     "z_scan": 5.1346,
+     "n_words_now": 60971,
+     "n_words_scan": 56642,
+     "gain": 1.207,
+     "z_ref": 2.4,
+     "slips": 4,
+     "decode": "nobecwitantppctynnstncdomolaroasdesmnawtsahclocrifendtnsdoamactgboowmdfpnlstetoddteantsawmatoedslina",
+     "flag": false
+    },
+    {
+     "source": "ia_txt",
+     "id": "holybiblecontain1816newy",
+     "stat": "quad",
+     "start": 734970,
+     "z_scan": 5.4363,
+     "n_words_now": 1153577,
+     "n_words_scan": 1153577,
+     "gain": 1.101,
+     "z_ref": 6.537,
+     "slips": 3,
+     "decode": "ctoouttaasehottloamettbhotatttoitaftfisfatossatattotsstothitstttcthaatoosgjoatiabtasttoottalgalsasst",
+     "flag": false
+    },
+    {
+     "source": "ecco",
+     "id": "K051638",
+     "stat": "quad_eol",
+     "start": 92412,
+     "z_scan": 5.1548,
+     "n_words_now": 165388,
+     "n_words_scan": 151157,
+     "gain": 1.039,
+     "z_ref": 2.398,
+     "slips": 4,
+     "decode": "cofimacitaplbwihtdapnsoatifasiosaitidiptahgbeeutociwtomhiaiitwiyfdalditomttiiimcositwmiafamlfimwfssm",
+     "flag": false
+    },
+    {
+     "source": "ecco",
+     "id": "K103915",
+     "stat": "quad_eol",
+     "start": 42637,
+     "z_scan": 4.9717,
+     "n_words_now": 56880,
+     "n_words_scan": 74251,
+     "gain": 1.016,
+     "z_ref": 2.418,
+     "slips": 2,
+     "decode": "aitiyanhtwsoissiwassaylotdisfdoybfdoawthyhesnsvhflihbtilsowotaswstofastwwitbfsahlofchadrirhawshhipti",
+     "flag": false
+    }
+   ]
+  },
+  "other_latin|B3": {
+   "n_docs": 195,
+   "K": 195,
+   "gain_threshold_a0.01": 2.43,
+   "n_flagged": 1,
+   "word_count_mismatches": 1,
+   "top": [
+    {
+     "source": "evans",
+     "id": "N29444",
+     "stat": "quad_hs",
+     "start": 18,
+     "z_scan": 1.8178,
+     "n_words_now": 998,
+     "n_words_scan": 998,
+     "gain": 2.536,
+     "z_ref": 4.354,
+     "slips": 6,
+     "decode": "ioteroimwshibpxfiautimoaatolltmitttmtcpisbassmxctsloooepiwatdfsodxwoloahmtoasmwstaitthsoaeahoxoobpsa",
+     "flag": true
+    },
+    {
+     "source": "evans",
+     "id": "N11929",
+     "stat": "quad_hs",
+     "start": 176,
+     "z_scan": 2.7221,
+     "n_words_now": 1192,
+     "n_words_scan": 1192,
+     "gain": 2.074,
+     "z_ref": 4.797,
+     "slips": 4,
+     "decode": "pcbmresttafminhathattdanxiodystabbtamobsmrwarnssmotmeidbpttrntmssstsywmufashomtofhdabfrcndacwhettnat",
+     "flag": false
+    },
+    {
+     "source": "evans",
+     "id": "N30422",
+     "stat": "quad",
+     "start": 2153,
+     "z_scan": 3.6549,
+     "n_words_now": 3471,
+     "n_words_scan": 3471,
+     "gain": 1.99,
+     "z_ref": 5.644,
+     "slips": 9,
+     "decode": "tiaphtittssadhhfctptoattaaafttagsaatatwaaffsttatatamtttwttwogtanigaathattmattattdtamastttttehotsnhss",
+     "flag": false
+    },
+    {
+     "source": "ecco",
+     "id": "K082740",
+     "stat": "quad",
+     "start": 15,
+     "z_scan": 3.647,
+     "n_words_now": 1248,
+     "n_words_scan": 1248,
+     "gain": 1.954,
+     "z_ref": 5.601,
+     "slips": 6,
+     "decode": "wotptptdolsartlgrtthcatyessasoatwofostdosadltnotsvetpoidwohmpasayptrsshshorivvovstcoosttyimnstplttlt",
+     "flag": false
+    },
+    {
+     "source": "ecco",
+     "id": "K027505",
+     "stat": "quad_eol",
+     "start": 101,
+     "z_scan": 3.5799,
+     "n_words_now": 1609,
+     "n_words_scan": 1609,
+     "gain": 1.933,
+     "z_ref": 5.513,
+     "slips": 3,
+     "decode": "tbsithcctamtftoshahwzshpmftoaarstoitecoawivaotsremathdaottithhwwtpltastciftammtmpalfomolpaoasbheatad",
+     "flag": false
+    }
+   ]
+  },
+  "other_latin|B1_part2": {
+   "n_docs": 114,
+   "K": 114,
+   "gain_threshold_a0.01": 2.037,
+   "n_flagged": 0,
+   "word_count_mismatches": 1,
+   "top": [
+    {
+     "source": "ecco",
+     "id": "K086231",
+     "stat": "quad_eol",
+     "start": 445,
+     "z_scan": 4.1211,
+     "n_words_now": 16447,
+     "n_words_scan": 16447,
+     "gain": 1.508,
+     "z_ref": 5.629,
+     "slips": 1,
+     "decode": "asacagawteabthtasmaapgtapsmststtasapahtbushatimwhtcsitppdahpththdaastdaianlsstsatmsasesontgttthamfss",
+     "flag": false
+    },
+    {
+     "source": "ecco",
+     "id": "K047685",
+     "stat": "quad_hs",
+     "start": 123,
+     "z_scan": 2.3691,
+     "n_words_now": 3048,
+     "n_words_scan": 3048,
+     "gain": 1.228,
+     "z_ref": 3.597,
+     "slips": 2,
+     "decode": "vgwsptzxvgomhttsmdtowsowlafttaohwmmdastoishhskygcssnhaftawsdsbtwaswblatagcahmtvsoemanapwitthelclfmvt",
+     "flag": false
+    },
+    {
+     "source": "evans",
+     "id": "N37087",
+     "stat": "quad_eol",
+     "start": 1797,
+     "z_scan": 3.5022,
+     "n_words_now": 4851,
+     "n_words_scan": 4851,
+     "gain": 1.171,
+     "z_ref": 4.673,
+     "slips": 1,
+     "decode": "hhamdtmgwtsspbteytasayerytymttdiihpmaabmaslstpuftimebobiaramnatfstrspamdacuthtamethwehsfbctoiytaymaj",
+     "flag": false
+    },
+    {
+     "source": "evans",
+     "id": "N33700",
+     "stat": "quad",
+     "start": 58,
+     "z_scan": 2.9682,
+     "n_words_now": 3125,
+     "n_words_scan": 3125,
+     "gain": 1.155,
+     "z_ref": 4.123,
+     "slips": 3,
+     "decode": "btshpturlmhtbdeasamhyhotttdwathtthtatahhttbtattdphhtigstttaaaheatmtabtmgtptahecmoshfttbshhwthomidstt",
+     "flag": false
+    },
+    {
+     "source": "ecco",
+     "id": "K109093",
+     "stat": "quad",
+     "start": 2977,
+     "z_scan": 3.7547,
+     "n_words_now": 12082,
+     "n_words_scan": 9632,
+     "gain": 1.117,
+     "z_ref": 2.459,
+     "slips": 2,
+     "decode": "srsarthyephahystdashttraawsotwehwhtlawnwshohffitbfalhoaieawlsisacoatlepfaiwshssorahhlsspdmrtowmcshng",
+     "flag": false
+    }
+   ]
+  }
+ },
+ "triage_a2": [],
+ "triage_phaseA": {
+  "hits_above_family_thresholds": 0,
+  "logged_candidates": 13,
+  "h235": {
+   "n_tests": 68,
+   "p_star": 0.00014705882352941178,
+   "flagged": "Evans N09616 (Tissot, Advice to the People, 1771; sections 236-590), same_line:B3 z 6.65 and first_text_line:B3 z 4.91",
+   "verdict": "artifact: the run starts at section 236, so 87% of B3's numbers hit empty items; the same empty pattern filled with random letters gives median z 5.9 (max 21.1 over 20 draws); halves z -6.2 / +14.3 (A2 fails); decode 't......a......s...ta' has no English. The shuffle null of h235 is invalid when most numbers fall outside the run (B3's serial order clusters the empty items)."
+  },
+  "refine": {
+   "flagged": "other_latin|B3: Evans N29444, gain 2.536 vs 2.429, 998 words",
+   "verdict": "not a find: decode not English; A2 halves z -1.31 / +1.21 (needs >= 3); the document is 998 words (z over ~23 starts), outside the refinement calibration's >= 20,000-word texts"
+  },
+  "english_refine_best_gain": {
+   "B3": "2.008 (K113952) vs 2.503",
+   "B1_part2": "1.664 (K035616) vs 2.223"
+  }
+ }
+}

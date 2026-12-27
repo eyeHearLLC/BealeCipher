@@ -1,0 +1,829 @@
+{
+ "status": "done",
+ "written": "2026-12-07 11:00:45",
+ "plan_hash": "f791e1c80e3832b157fc8734263a3ea66bdedf0c973514c14493653371add108",
+ "frozen": "2026-12-07 10:46:41",
+ "table": {
+  "B3": {
+   "short": {
+    "listed": 267,
+    "no_stream_or_shorter": 0,
+    "refined": 267,
+    "reproduced": 267,
+    "not_reproduced": 0,
+    "books": 54,
+    "threshold": 6.512,
+    "null_q99": 2.416,
+    "null_q999": 3.153,
+    "null_max": 4.394,
+    "secondary_threshold": 5.042,
+    "gain_q50": 0.98,
+    "gain_q99": 2.616,
+    "gain_q999": 2.806,
+    "max_gain": 2.8061,
+    "ge_2.5": 4,
+    "ge_threshold": 0,
+    "ge_secondary": 0,
+    "expected_flags_primary": 1e-05,
+    "max_gain_over_threshold": 0.431
+   },
+   "mid": {
+    "listed": 7443,
+    "no_stream_or_shorter": 0,
+    "refined": 7443,
+    "reproduced": 7443,
+    "not_reproduced": 0,
+    "books": 1270,
+    "threshold": 4.548,
+    "null_q99": 1.707,
+    "null_q999": 2.111,
+    "null_max": 2.917,
+    "secondary_threshold": 4.238,
+    "gain_q50": 0.634,
+    "gain_q99": 1.662,
+    "gain_q999": 2.332,
+    "max_gain": 2.8693,
+    "ge_2.5": 4,
+    "ge_threshold": 0,
+    "ge_secondary": 0,
+    "expected_flags_primary": 0.0002,
+    "max_gain_over_threshold": 0.631
+   },
+   "large": {
+    "listed": 13677,
+    "no_stream_or_shorter": 12,
+    "refined": 13665,
+    "reproduced": 13659,
+    "not_reproduced": 6,
+    "books": 2290,
+    "threshold": 3.873,
+    "null_q99": 1.466,
+    "null_q999": 1.811,
+    "null_max": 2.55,
+    "secondary_threshold": 3.817,
+    "gain_q50": 0.503,
+    "gain_q99": 1.51,
+    "gain_q999": 1.844,
+    "max_gain": 2.2858,
+    "ge_2.5": 0,
+    "ge_threshold": 0,
+    "ge_secondary": 0,
+    "expected_flags_primary": 0.00037,
+    "max_gain_over_threshold": 0.59
+   },
+   "untestable": {
+    "listed": 3,
+    "no_stream_or_shorter": 0,
+    "refined": 3,
+    "reproduced": 3,
+    "not_reproduced": 0,
+    "books": 1,
+    "max_gain_reported_only": 2.5331
+   }
+  },
+  "B1_part2": {
+   "short": {
+    "listed": 447,
+    "no_stream_or_shorter": 0,
+    "refined": 447,
+    "reproduced": 447,
+    "not_reproduced": 0,
+    "books": 77,
+    "threshold": 5.503,
+    "null_q99": 1.803,
+    "null_q999": 2.409,
+    "null_max": 3.458,
+    "secondary_threshold": 4.289,
+    "gain_q50": 0.415,
+    "gain_q99": 1.81,
+    "gain_q999": 2.236,
+    "max_gain": 2.4536,
+    "ge_2.5": 0,
+    "ge_threshold": 0,
+    "ge_secondary": 0,
+    "expected_flags_primary": 1e-05,
+    "max_gain_over_threshold": 0.446
+   },
+   "mid": {
+    "listed": 6507,
+    "no_stream_or_shorter": 0,
+    "refined": 6507,
+    "reproduced": 6507,
+    "not_reproduced": 0,
+    "books": 1105,
+    "threshold": 4.102,
+    "null_q99": 1.271,
+    "null_q999": 1.712,
+    "null_max": 2.414,
+    "secondary_threshold": 3.771,
+    "gain_q50": 0.188,
+    "gain_q99": 1.264,
+    "gain_q999": 1.698,
+    "max_gain": 2.2684,
+    "ge_2.5": 0,
+    "ge_threshold": 0,
+    "ge_secondary": 0,
+    "expected_flags_primary": 0.00018,
+    "max_gain_over_threshold": 0.553
+   },
+   "large": {
+    "listed": 13677,
+    "no_stream_or_shorter": 12,
+    "refined": 13665,
+    "reproduced": 13659,
+    "not_reproduced": 6,
+    "books": 2290,
+    "threshold": 3.549,
+    "null_q99": 1.028,
+    "null_q999": 1.447,
+    "null_max": 1.993,
+    "secondary_threshold": 3.495,
+    "gain_q50": 0.096,
+    "gain_q99": 1.057,
+    "gain_q999": 1.418,
+    "max_gain": 1.7019,
+    "ge_2.5": 0,
+    "ge_threshold": 0,
+    "ge_secondary": 0,
+    "expected_flags_primary": 0.00038,
+    "max_gain_over_threshold": 0.48
+   },
+   "untestable": {
+    "listed": 3,
+    "no_stream_or_shorter": 0,
+    "refined": 3,
+    "reproduced": 3,
+    "not_reproduced": 0,
+    "books": 1,
+    "max_gain_reported_only": 0.8998
+   }
+  }
+ },
+ "coverage": {
+  "B3": {
+   "family_K": 369773,
+   "stored_refined": 348383,
+   "unrefined_listed": 21390,
+   "refined_here": 21378,
+   "scored_here_reproduced": 21369,
+   "untestable_here": 3,
+   "not_reproduced": 6,
+   "no_stream_or_shorter": 12,
+   "reproduced_here_all_strata": 21372,
+   "refined_total": 369761,
+   "covered_total": 369755,
+   "covered_share": 0.999951,
+   "uncovered": 18
+  },
+  "B1_part2": {
+   "family_K": 361453,
+   "stored_refined": 340819,
+   "unrefined_listed": 20634,
+   "refined_here": 20622,
+   "scored_here_reproduced": 20613,
+   "untestable_here": 3,
+   "not_reproduced": 6,
+   "no_stream_or_shorter": 12,
+   "reproduced_here_all_strata": 20616,
+   "refined_total": 361441,
+   "covered_total": 361435,
+   "covered_share": 0.99995,
+   "uncovered": 18
+  }
+ },
+ "n_flagged": 0,
+ "flagged": [],
+ "n_secondary_only": 0,
+ "secondary_only": [],
+ "n_between_rounded_and_stored": 0,
+ "between": [],
+ "n_not_reproduced": 12,
+ "not_reproduced": [
+  {
+   "id": 79252,
+   "stat": "quad",
+   "target": "B3",
+   "start": 7739,
+   "z_scan": 3.336,
+   "n_starts": 23673,
+   "n_words": 24647,
+   "stratum": "large",
+   "sd": 0.21186108158376293,
+   "z_raw": -1.342110906649461,
+   "z_const": 0.47838978424774,
+   "z_ref": 1.767849718026112,
+   "gain": 1.2894599337783719,
+   "slips": 5,
+   "n_changes": 3,
+   "best_const_offset": -1,
+   "profile": [
+    [
+     1,
+     -11
+    ],
+    [
+     41,
+     -2
+    ],
+    [
+     81,
+     -1
+    ],
+    [
+     221,
+     -10
+    ]
+   ],
+   "decode": "ahawnimsatoticwtmfswaftcmobsmaagicstsmatamotightstpniltaaatoahalftbbmthtawbwthatpfiwcoitcttitiirtctiewaittpstsabaoftwasffbettsbshgttihpumnawlpioimskwh",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad",
+   "target": "B3",
+   "start": 20831,
+   "z_scan": 3.295,
+   "n_starts": 23673,
+   "n_words": 24647,
+   "stratum": "large",
+   "sd": 0.21186108158376293,
+   "z_raw": 0.5431763824243507,
+   "z_const": 0.6091141457199623,
+   "z_ref": 1.5848089581080091,
+   "gain": 0.9756948123880469,
+   "slips": 7,
+   "n_changes": 6,
+   "best_const_offset": 3,
+   "profile": [
+    [
+     1,
+     3
+    ],
+    [
+     21,
+     4
+    ],
+    [
+     61,
+     -6
+    ],
+    [
+     81,
+     -5
+    ],
+    [
+     101,
+     4
+    ],
+    [
+     111,
+     3
+    ],
+    [
+     411,
+     -7
+    ]
+   ],
+   "decode": "shmitshsmstlowhorabfohithcksowatmgaotveisabshtbutsmgsohesmmswbsstmmtofpoostssomsfadsgthttharfismwwsilassumfasamsncwlfnoahktiotsthttisamhoathofoshhmbah",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad",
+   "target": "B3",
+   "start": 22673,
+   "z_scan": 3.294,
+   "n_starts": 23673,
+   "n_words": 24647,
+   "stratum": "large",
+   "sd": 0.21186108158376293,
+   "z_raw": -2.631621120849801,
+   "z_const": -1.1326180280849494,
+   "z_ref": 0.20850613167728138,
+   "gain": 1.3411241597622308,
+   "slips": 5,
+   "n_changes": 4,
+   "best_const_offset": -9,
+   "profile": [
+    [
+     1,
+     11
+    ],
+    [
+     11,
+     21
+    ],
+    [
+     41,
+     1
+    ],
+    [
+     61,
+     -9
+    ],
+    [
+     191,
+     -19
+    ]
+   ],
+   "decode": "ttsswttooashmtdfhaswtltlhapttkhwsvtlhtmssttanlwbhthjtahmtohswgsvamautpasltutttotwantvsnglhospwtshtaftlstshwsatowsajhwswalphtlhthtwostshttinhawpsnbhstm",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad_hs",
+   "target": "B3",
+   "start": 21011,
+   "z_scan": 3.612,
+   "n_starts": 23863,
+   "n_words": 24837,
+   "stratum": "large",
+   "sd": 0.21307658656001105,
+   "z_raw": -1.4328350733696322,
+   "z_const": 0.30748213857537626,
+   "z_ref": 2.2813793677451093,
+   "gain": 1.973897229169733,
+   "slips": 6,
+   "n_changes": 6,
+   "best_const_offset": -7,
+   "profile": [
+    [
+     1,
+     4
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     41,
+     4
+    ],
+    [
+     111,
+     -6
+    ],
+    [
+     241,
+     -16
+    ],
+    [
+     291,
+     -6
+    ],
+    [
+     341,
+     -5
+    ]
+   ],
+   "decode": "stwitagstehuhshortboohmfawswfabtwahnhrltotbehadwhtboashlsthwasoftmesfvhoalsstittwttlahhsfherviatasepamoabhwaehthkwwuoksthssmnbchttktasbhfptaswewhylmmm",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad_hs",
+   "target": "B3",
+   "start": 20122,
+   "z_scan": 3.23,
+   "n_starts": 23863,
+   "n_words": 24837,
+   "stratum": "large",
+   "sd": 0.21307658656001105,
+   "z_raw": -0.8482639966177644,
+   "z_const": 0.39529830987991643,
+   "z_ref": 2.971805417637541,
+   "gain": 2.5765071077576245,
+   "slips": 10,
+   "n_changes": 8,
+   "best_const_offset": -6,
+   "profile": [
+    [
+     1,
+     5
+    ],
+    [
+     21,
+     -5
+    ],
+    [
+     31,
+     -15
+    ],
+    [
+     41,
+     -25
+    ],
+    [
+     71,
+     -17
+    ],
+    [
+     81,
+     -16
+    ],
+    [
+     91,
+     -6
+    ],
+    [
+     221,
+     4
+    ],
+    [
+     311,
+     -6
+    ]
+   ],
+   "decode": "ynaonwuwatfifamtthtsntimasaihisoostsubabtiytltlauiitwatayaaitcthscashshcohscihainhohsflamtagsawliatafatwsandttayastisahhtatishaunosbwiiththiantilmitch",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad_hs",
+   "target": "B3",
+   "start": 20028,
+   "z_scan": 3.207,
+   "n_starts": 23863,
+   "n_words": 24837,
+   "stratum": "large",
+   "sd": 0.21307658656001105,
+   "z_raw": -1.6427245181160122,
+   "z_const": 0.8396509453319094,
+   "z_ref": 2.1031481933008944,
+   "gain": 1.263497247968985,
+   "slips": 7,
+   "n_changes": 7,
+   "best_const_offset": 9,
+   "profile": [
+    [
+     1,
+     9
+    ],
+    [
+     61,
+     19
+    ],
+    [
+     71,
+     9
+    ],
+    [
+     91,
+     19
+    ],
+    [
+     111,
+     9
+    ],
+    [
+     191,
+     8
+    ],
+    [
+     221,
+     9
+    ],
+    [
+     381,
+     10
+    ]
+   ],
+   "decode": "agahthtasthoisashalawoatosycshrhthprthstvtfthhsmtofahahsasaaatvitthrsifitmrmoasosatmhhhathhsithhtstgatvhtasatpshsstoastaoymarcotghlthcfoshpfascahoahhg",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad",
+   "target": "B1_part2",
+   "start": 19887,
+   "z_scan": 3.801,
+   "n_starts": 21742,
+   "n_words": 24647,
+   "stratum": "large",
+   "sd": 0.22347465333959252,
+   "z_raw": 0.2095244087427437,
+   "z_const": 1.8142308365426816,
+   "z_ref": 2.003418542501865,
+   "gain": 0.18918770595918355,
+   "slips": 2,
+   "n_changes": 2,
+   "best_const_offset": -11,
+   "profile": [
+    [
+     1,
+     -11
+    ],
+    [
+     81,
+     -21
+    ],
+    [
+     91,
+     -11
+    ]
+   ],
+   "decode": "hohctssaouomaatmatdoatsaiawhoahtgawttiohtamfskymsmcatcwstaitsstprsawtttnasayatstswadaritswcaattcwbcsstwaatwsfoocsnbmfdsstltimtrtmmgalbgitlpiomcanbhhdo",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad",
+   "target": "B1_part2",
+   "start": 20907,
+   "z_scan": 3.673,
+   "n_starts": 21742,
+   "n_words": 24647,
+   "stratum": "large",
+   "sd": 0.22347465333959252,
+   "z_raw": -1.7745615244775486,
+   "z_const": 1.1882537850376178,
+   "z_ref": 2.7835625117100484,
+   "gain": 1.5953087266724306,
+   "slips": 4,
+   "n_changes": 4,
+   "best_const_offset": -12,
+   "profile": [
+    [
+     1,
+     -11
+    ],
+    [
+     21,
+     -12
+    ],
+    [
+     81,
+     -2
+    ],
+    [
+     91,
+     -12
+    ],
+    [
+     411,
+     -13
+    ]
+   ],
+   "decode": "warsbwwhakatnsstcbiastntwtthttadamavastksitwisthtoslfbsbhtsvarsmastbdhhitraamsbanwmiltoththnbtfwtbttosasssistawmcwmchbhnmamowiisiawbotwsmbssawsthhmkla",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad",
+   "target": "B1_part2",
+   "start": 18267,
+   "z_scan": 3.558,
+   "n_starts": 21742,
+   "n_words": 24647,
+   "stratum": "large",
+   "sd": 0.22347465333959252,
+   "z_raw": 0.5098421612723022,
+   "z_const": 2.3299508745343798,
+   "z_ref": 3.1068537657640953,
+   "gain": 0.7769028912297156,
+   "slips": 2,
+   "n_changes": 2,
+   "best_const_offset": 2,
+   "profile": [
+    [
+     1,
+     2
+    ],
+    [
+     221,
+     3
+    ],
+    [
+     231,
+     4
+    ]
+   ],
+   "decode": "aawpiyghsgpciwarttipswhasaitbaasetihattdgclstnttatpabsghaathdfatitaksakwssiatatthttsasitaccoatalishshsihsgttophatphhalahbolittaaahimrtstiaatstpalgfdad",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad_hs",
+   "target": "B1_part2",
+   "start": 4721,
+   "z_scan": 4.211,
+   "n_starts": 21932,
+   "n_words": 24837,
+   "stratum": "large",
+   "sd": 0.22219388089844108,
+   "z_raw": -0.5160425033420349,
+   "z_const": 1.6545567803491328,
+   "z_ref": 2.236790241313146,
+   "gain": 0.5822334609640132,
+   "slips": 1,
+   "n_changes": 1,
+   "best_const_offset": -3,
+   "profile": [
+    [
+     1,
+     7
+    ],
+    [
+     141,
+     -3
+    ]
+   ],
+   "decode": "tatisansioleuwnnrutlgbshhstrasthohiatowattowtmgyaaidtbewwhoaagnfithdkwwtbbfmhnihslhodlsttblowwjltsschpotwtrtwltwabwisttshjsshsondssthinotttodhistmhats",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad_hs",
+   "target": "B1_part2",
+   "start": 20167,
+   "z_scan": 3.943,
+   "n_starts": 21932,
+   "n_words": 24837,
+   "stratum": "large",
+   "sd": 0.22219388089844108,
+   "z_raw": -1.3383165951006508,
+   "z_const": 0.9380686182564617,
+   "z_ref": 1.5660350425019471,
+   "gain": 0.6279664242454854,
+   "slips": 2,
+   "n_changes": 2,
+   "best_const_offset": 4,
+   "profile": [
+    [
+     1,
+     5
+    ],
+    [
+     71,
+     4
+    ],
+    [
+     281,
+     14
+    ]
+   ],
+   "decode": "itsyswhtsttsfacstchtcaytsnahtntshtwhdscybsabthohsiyahaaoltshstcyawtoilcahhtvtcmaystsaftfmthtoachaltbclotsboyottkhatftumywohttgwckaammclsmswsytynftdyum",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  },
+  {
+   "id": 79252,
+   "stat": "quad_hs",
+   "target": "B1_part2",
+   "start": 13778,
+   "z_scan": 3.777,
+   "n_starts": 21932,
+   "n_words": 24837,
+   "stratum": "large",
+   "sd": 0.22219388089844108,
+   "z_raw": -0.09765458039432874,
+   "z_const": 2.0525661748403863,
+   "z_ref": 2.0525661748403863,
+   "gain": 0.0,
+   "slips": 0,
+   "n_changes": 0,
+   "best_const_offset": -5,
+   "profile": [
+    [
+     1,
+     -5
+    ]
+   ],
+   "decode": "wshiahmsotsfbhecshhsmthdtfwsifwrinakichhwaotacthgtihsohsmdcktneftwdofmctpwhtnewwhhnchbotmiansaftwvtwawvahwhbrsasorffahmhafwostseeihfomscshscksiftchhth",
+   "reproduced": false,
+   "status": "ok",
+   "title": "Doorways in Drumorty, by Lorna Moon"
+  }
+ ],
+ "untestable_books": [
+  {
+   "id": 79705,
+   "title": "Chambers's Journal of Popular Literature, Science, and Art, index for 1886",
+   "target": "B1_part2",
+   "stat": "quad_hs",
+   "n_starts": 19,
+   "n_words": 2924,
+   "n_candidates": 3
+  },
+  {
+   "id": 25738,
+   "title": "Timeline, by Ann Wilson",
+   "target": "B3",
+   "stat": "quad",
+   "n_starts": 24,
+   "n_words": 998,
+   "n_candidates": 3
+  }
+ ],
+ "locate": {
+  "family_check": {
+   "B3": {
+    "stored_refined": 348383,
+    "unrefined_listed": 21390,
+    "sum": 369773,
+    "family_K": 369773
+   },
+   "B1_part2": {
+    "stored_refined": 340819,
+    "unrefined_listed": 20634,
+    "sum": 361453,
+    "family_K": 361453
+   }
+  },
+  "text_status_by_book_and_stat": {
+   "quad|no stream": 2,
+   "quad|same length": 3332,
+   "quad|stream longer (truncated scan text)": 270,
+   "quad_hs|no stream": 2,
+   "quad_hs|same length": 3254,
+   "quad_hs|stream longer (truncated scan text)": 270
+  },
+  "books_without_stream": [
+   3900,
+   23646
+  ]
+ },
+ "timing_estimate": {
+  "written": "2026-12-07 10:46:32",
+  "n_timed": 200,
+  "seconds": 1.07,
+  "seconds_per_candidate": 0.00535,
+  "candidates_to_refine": 42000,
+  "estimated_total_seconds": 225.0,
+  "estimated_total_minutes": 3.7,
+  "note": "outputs discarded unseen; timing includes opening the memory-mapped streams"
+ },
+ "progress": {
+  "done_shards": [
+   "ids_000000",
+   "ids_000001",
+   "ids_000002",
+   "ids_000003",
+   "ids_000004",
+   "ids_000005",
+   "ids_000006",
+   "ids_000007",
+   "ids_000008",
+   "ids_000009",
+   "ids_000010",
+   "ids_000011",
+   "ids_000012",
+   "ids_000013",
+   "ids_000014",
+   "ids_000015",
+   "ids_000016",
+   "ids_000017",
+   "ids_000018",
+   "ids_000019",
+   "ids_000020",
+   "ids_000021",
+   "ids_000022",
+   "ids_000023",
+   "ids_000024",
+   "ids_000025",
+   "ids_000026",
+   "ids_000027",
+   "ids_000028",
+   "ids_000029",
+   "ids_000030",
+   "ids_000031",
+   "ids_000032",
+   "ids_000033",
+   "ids_000034",
+   "ids_000035",
+   "ids_000036",
+   "ids_000037",
+   "ids_000038",
+   "ids_000039",
+   "ids_000057",
+   "ids_000058",
+   "ids_000059",
+   "ids_000078",
+   "ids_000079"
+  ],
+  "n_refined": 42000,
+  "last": "2026-12-07 10:49:30",
+  "finished": "2026-12-07 10:49:30"
+ }
+}

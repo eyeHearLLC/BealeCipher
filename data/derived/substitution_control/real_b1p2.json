@@ -1,0 +1,38 @@
+{
+ "group": "b1p2",
+ "scored_utc": "2026-12-06T05:33:12Z",
+ "targets": {},
+ "reproduction": {
+  "B1p2": {
+   "best_score": -4.6923065185546875,
+   "best_variant": "first_offset+26",
+   "threshold": -4.593956470489502,
+   "exceeds_threshold": false,
+   "text": "sessstssessdissettesesneedrendhnthestedsenedeshennsetiashees",
+   "z_vs_null": 0.21028018812315818,
+   "p_rank": 0.36633663366336633,
+   "top5": [
+    [
+     "first_offset+26",
+     -4.6923065185546875
+    ],
+    [
+     "first_wrap",
+     -4.703602313995361
+    ],
+    [
+     "first",
+     -4.726672649383545
+    ],
+    [
+     "first_drop_big",
+     -4.726672649383545
+    ],
+    [
+     "first_offset-22",
+     -4.7799763679504395
+    ]
+   ]
+  }
+ }
+}

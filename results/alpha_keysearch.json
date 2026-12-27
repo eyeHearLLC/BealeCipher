@@ -1,0 +1,3277 @@
+[
+ {
+  "text": "pg10.txt",
+  "words": 790393,
+  "B3": {
+   "best_rate": 0.18638573743922204,
+   "best_excess": 0.06523500810372772,
+   "start": 465447,
+   "z": 5.013486609518294,
+   "n_starts": 785769,
+   "excluded_starts": 3650
+  },
+  "B1_part2": {
+   "best_rate": 0.23961661341853036,
+   "best_excess": 0.09624600638977637,
+   "start": 127207,
+   "z": 5.193696666066634,
+   "n_starts": 783902,
+   "excluded_starts": 3586
+  },
+  "B1_part1": {
+   "best_rate": 0.23414634146341465,
+   "best_excess": 0.12560975609756098,
+   "start": 381578,
+   "z": 5.492029811710519,
+   "n_starts": 784268,
+   "excluded_starts": 3966
+  },
+  "B1": {
+   "best_rate": 0.2003853564547206,
+   "best_excess": 0.07369942196531792,
+   "start": 349328,
+   "z": 5.206916146908844,
+   "n_starts": 783884,
+   "excluded_starts": 3604
+  }
+ },
+ {
+  "text": "pg1260.txt",
+  "words": 187184,
+  "B3": {
+   "best_rate": 0.1458670988654781,
+   "best_excess": 0.06118314424635331,
+   "start": 56234,
+   "z": 5.0475335998830095,
+   "n_starts": 186210,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.0850638977635783,
+   "start": 74365,
+   "z": 4.8478249018000525,
+   "n_starts": 184279,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22439024390243903,
+   "best_excess": 0.1201219512195122,
+   "start": 6605,
+   "z": 5.547564740621684,
+   "n_starts": 185025,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17726396917148363,
+   "best_excess": 0.060934489402697495,
+   "start": 83952,
+   "z": 4.589497637033917,
+   "n_starts": 184279,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg13.txt",
+  "words": 5204,
+  "B3": {
+   "best_rate": 0.17990275526742303,
+   "best_excess": 0.053484602917342,
+   "start": 1228,
+   "z": 4.324937005019491,
+   "n_starts": 4230,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.16293929712460065,
+   "best_excess": 0.06030351437699684,
+   "start": 578,
+   "z": 3.4049782677707556,
+   "n_starts": 2299,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.07560975609756096,
+   "start": 2844,
+   "z": 3.403650079864491,
+   "n_starts": 3045,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16377649325626203,
+   "best_excess": 0.04359344894026976,
+   "start": 1466,
+   "z": 3.303669953983593,
+   "n_starts": 2299,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1342.txt",
+  "words": 127332,
+  "B3": {
+   "best_rate": 0.15559157212317667,
+   "best_excess": 0.05409238249594815,
+   "start": 18907,
+   "z": 4.485418731478996,
+   "n_starts": 126358,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.08945686900958465,
+   "start": 4083,
+   "z": 5.08480106267173,
+   "n_starts": 124427,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22439024390243903,
+   "best_excess": 0.12560975609756098,
+   "start": 14201,
+   "z": 5.765530224895773,
+   "n_starts": 125173,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1791907514450867,
+   "best_excess": 0.06141618497109827,
+   "start": 99555,
+   "z": 4.613055865437209,
+   "n_starts": 124427,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1400.txt",
+  "words": 185475,
+  "B3": {
+   "best_rate": 0.19448946515397084,
+   "best_excess": 0.06260129659643437,
+   "start": 162564,
+   "z": 5.0927156196221635,
+   "n_starts": 184402,
+   "excluded_starts": 99
+  },
+  "B1_part2": {
+   "best_rate": 0.19169329073482427,
+   "best_excess": 0.08506389776357827,
+   "start": 3454,
+   "z": 4.796745552256217,
+   "n_starts": 182469,
+   "excluded_starts": 101
+  },
+  "B1_part1": {
+   "best_rate": 0.2146341463414634,
+   "best_excess": 0.10609756097560975,
+   "start": 135601,
+   "z": 4.863185753656383,
+   "n_starts": 183216,
+   "excluded_starts": 100
+  },
+  "B1": {
+   "best_rate": 0.1676300578034682,
+   "best_excess": 0.066233140655106,
+   "start": 44134,
+   "z": 4.917571801575292,
+   "n_starts": 182470,
+   "excluded_starts": 100
+  }
+ },
+ {
+  "text": "pg1404.txt",
+  "words": 192026,
+  "B3": {
+   "best_rate": 0.18638573743922204,
+   "best_excess": 0.05814424635332252,
+   "start": 185490,
+   "z": 4.605961579318028,
+   "n_starts": 191052,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.08586261980830673,
+   "start": 108841,
+   "z": 4.679496599745166,
+   "n_starts": 189121,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22926829268292684,
+   "best_excess": 0.11219512195121953,
+   "start": 76098,
+   "z": 4.928647151881714,
+   "n_starts": 189867,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18304431599229287,
+   "best_excess": 0.06382466281310213,
+   "start": 108841,
+   "z": 4.5636184787140675,
+   "n_starts": 189121,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg15.txt",
+  "words": 214211,
+  "B3": {
+   "best_rate": 0.1912479740680713,
+   "best_excess": 0.06280388978930307,
+   "start": 152838,
+   "z": 5.0440904306984695,
+   "n_starts": 213237,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.08945686900958466,
+   "start": 59015,
+   "z": 4.960969710864043,
+   "n_starts": 211306,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.23902439024390243,
+   "best_excess": 0.1146341463414634,
+   "start": 143704,
+   "z": 5.141517259093413,
+   "n_starts": 212052,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.20616570327552985,
+   "best_excess": 0.07105009633911366,
+   "start": 76477,
+   "z": 5.181534618176033,
+   "n_starts": 211306,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1661.txt",
+  "words": 104691,
+  "B3": {
+   "best_rate": 0.15235008103727715,
+   "best_excess": 0.053687196110210694,
+   "start": 3374,
+   "z": 4.411024869498926,
+   "n_starts": 103717,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19488817891373802,
+   "best_excess": 0.07867412140575082,
+   "start": 6066,
+   "z": 4.44680073705917,
+   "n_starts": 101786,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.1902439024390244,
+   "best_excess": 0.0975609756097561,
+   "start": 30160,
+   "z": 4.47033565490292,
+   "n_starts": 102532,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17341040462427745,
+   "best_excess": 0.06165703275529866,
+   "start": 62832,
+   "z": 4.592296729905966,
+   "n_starts": 101786,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1837.txt",
+  "words": 70726,
+  "B3": {
+   "best_rate": 0.19448946515397084,
+   "best_excess": 0.06179092382495949,
+   "start": 4124,
+   "z": 4.95818933563646,
+   "n_starts": 69752,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.22364217252396165,
+   "best_excess": 0.09664536741214055,
+   "start": 18426,
+   "z": 5.351020204562341,
+   "n_starts": 67821,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.09451219512195122,
+   "start": 64949,
+   "z": 4.272752584980769,
+   "n_starts": 68567,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1791907514450867,
+   "best_excess": 0.057803468208092484,
+   "start": 61526,
+   "z": 4.251895926556602,
+   "n_starts": 67821,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg20203.txt",
+  "words": 75109,
+  "B3": {
+   "best_rate": 0.1685575364667747,
+   "best_excess": 0.05713128038897894,
+   "start": 58319,
+   "z": 4.653916451461255,
+   "n_starts": 74135,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.08865814696485622,
+   "start": 31445,
+   "z": 4.97788556357527,
+   "n_starts": 72204,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.1951219512195122,
+   "best_excess": 0.09573170731707319,
+   "start": 65650,
+   "z": 4.364181412464461,
+   "n_starts": 72950,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18304431599229287,
+   "best_excess": 0.06647398843930635,
+   "start": 67384,
+   "z": 4.907623131190084,
+   "n_starts": 72204,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg203.txt",
+  "words": 182668,
+  "B3": {
+   "best_rate": 0.1847649918962723,
+   "best_excess": 0.05530794165316047,
+   "start": 110437,
+   "z": 4.531881020626107,
+   "n_starts": 181694,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.0966453674121406,
+   "start": 137127,
+   "z": 5.429705968190983,
+   "n_starts": 179763,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22439024390243903,
+   "best_excess": 0.10060975609756098,
+   "start": 72200,
+   "z": 4.603260493542741,
+   "n_starts": 180509,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16955684007707128,
+   "best_excess": 0.07779383429672446,
+   "start": 70904,
+   "z": 5.723362919393629,
+   "n_starts": 179763,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2048.txt",
+  "words": 128751,
+  "B3": {
+   "best_rate": 0.17990275526742303,
+   "best_excess": 0.06098055105348463,
+   "start": 19890,
+   "z": 4.900055205805221,
+   "n_starts": 127777,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.18849840255591055,
+   "best_excess": 0.07667731629392971,
+   "start": 125239,
+   "z": 4.267233487881639,
+   "n_starts": 125846,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.1,
+   "start": 120053,
+   "z": 4.505856903724717,
+   "n_starts": 126592,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1811175337186898,
+   "best_excess": 0.06093448940269751,
+   "start": 125159,
+   "z": 4.467169377663654,
+   "n_starts": 125846,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2147.txt",
+  "words": 90834,
+  "B3": {
+   "best_rate": 0.16369529983792544,
+   "best_excess": 0.0538897893030794,
+   "start": 80367,
+   "z": 4.399951012776854,
+   "n_starts": 89860,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.07507987220447285,
+   "start": 67698,
+   "z": 4.202333554750984,
+   "n_starts": 87929,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.10182926829268293,
+   "start": 64261,
+   "z": 4.607394198654702,
+   "n_starts": 88675,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16377649325626203,
+   "best_excess": 0.06189788053949903,
+   "start": 69453,
+   "z": 4.537990423911246,
+   "n_starts": 87929,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2148.txt",
+  "words": 96287,
+  "B3": {
+   "best_rate": 0.16531604538087522,
+   "best_excess": 0.05652350081037279,
+   "start": 27988,
+   "z": 4.605131566025058,
+   "n_starts": 95313,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.1853035143769968,
+   "best_excess": 0.0838658146964856,
+   "start": 47425,
+   "z": 4.688932017015986,
+   "n_starts": 93382,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.1951219512195122,
+   "best_excess": 0.10243902439024392,
+   "start": 30476,
+   "z": 4.639582382818419,
+   "n_starts": 94128,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17726396917148363,
+   "best_excess": 0.061657032755298644,
+   "start": 63606,
+   "z": 4.5297115030655215,
+   "n_starts": 93382,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2149.txt",
+  "words": 100226,
+  "B3": {
+   "best_rate": 0.16369529983792544,
+   "best_excess": 0.05591572123176661,
+   "start": 43707,
+   "z": 4.5891250259998415,
+   "n_starts": 99252,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.07787539936102236,
+   "start": 34776,
+   "z": 4.340977036758371,
+   "n_starts": 97321,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22439024390243903,
+   "best_excess": 0.11585365853658537,
+   "start": 76754,
+   "z": 5.257118875036917,
+   "n_starts": 98067,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18304431599229287,
+   "best_excess": 0.06575144508670522,
+   "start": 85521,
+   "z": 4.823519997417619,
+   "n_starts": 97321,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2150.txt",
+  "words": 87552,
+  "B3": {
+   "best_rate": 0.1847649918962723,
+   "best_excess": 0.06260129659643437,
+   "start": 53148,
+   "z": 5.035508823716682,
+   "n_starts": 86578,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.08905750798722045,
+   "start": 78853,
+   "z": 4.972351462455491,
+   "n_starts": 84647,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.10426829268292682,
+   "start": 69744,
+   "z": 4.724668557404267,
+   "n_starts": 85393,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1599229287090559,
+   "best_excess": 0.05659922928709056,
+   "start": 71304,
+   "z": 4.196183768202197,
+   "n_starts": 84647,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg245.txt",
+  "words": 145772,
+  "B3": {
+   "best_rate": 0.17504051863857376,
+   "best_excess": 0.05551053484602919,
+   "start": 8631,
+   "z": 4.480952394071491,
+   "n_starts": 144798,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.0858626198083067,
+   "start": 71398,
+   "z": 4.792440888033395,
+   "n_starts": 142867,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.09634146341463415,
+   "start": 62620,
+   "z": 4.371176755200718,
+   "n_starts": 143613,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1926782273603083,
+   "best_excess": 0.0691233140655106,
+   "start": 142230,
+   "z": 5.06430250063031,
+   "n_starts": 142867,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg25344.txt",
+  "words": 84480,
+  "B3": {
+   "best_rate": 0.17017828200972449,
+   "best_excess": 0.053484602917342,
+   "start": 55422,
+   "z": 4.368600464920721,
+   "n_starts": 83506,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19488817891373802,
+   "best_excess": 0.08027156549520768,
+   "start": 19000,
+   "z": 4.482203525810448,
+   "n_starts": 81575,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.24878048780487805,
+   "best_excess": 0.11402439024390243,
+   "start": 20553,
+   "z": 5.127269142170767,
+   "n_starts": 82321,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18497109826589594,
+   "best_excess": 0.0638246628131021,
+   "start": 41568,
+   "z": 4.685566715424766,
+   "n_starts": 81575,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2701.txt",
+  "words": 214030,
+  "B3": {
+   "best_rate": 0.1685575364667747,
+   "best_excess": 0.061993517017828195,
+   "start": 147835,
+   "z": 4.985397291096381,
+   "n_starts": 212994,
+   "excluded_starts": 62
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.08746006389776359,
+   "start": 192947,
+   "z": 4.856563206513282,
+   "n_starts": 211080,
+   "excluded_starts": 45
+  },
+  "B1_part1": {
+   "best_rate": 0.24390243902439024,
+   "best_excess": 0.11402439024390243,
+   "start": 143621,
+   "z": 5.1270106602039345,
+   "n_starts": 211824,
+   "excluded_starts": 47
+  },
+  "B1": {
+   "best_rate": 0.20423892100192678,
+   "best_excess": 0.06984585741811175,
+   "start": 76444,
+   "z": 5.096494820991854,
+   "n_starts": 211078,
+   "excluded_starts": 47
+  }
+ },
+ {
+  "text": "pg30.txt",
+  "words": 789998,
+  "B3": {
+   "best_rate": 0.18638573743922204,
+   "best_excess": 0.06523500810372772,
+   "start": 465210,
+   "z": 5.013162000212503,
+   "n_starts": 785462,
+   "excluded_starts": 3562
+  },
+  "B1_part2": {
+   "best_rate": 0.2523961661341853,
+   "best_excess": 0.09384984025559107,
+   "start": 250311,
+   "z": 5.066264371876408,
+   "n_starts": 783601,
+   "excluded_starts": 3492
+  },
+  "B1_part1": {
+   "best_rate": 0.23414634146341465,
+   "best_excess": 0.12560975609756098,
+   "start": 381347,
+   "z": 5.492929879201365,
+   "n_starts": 783961,
+   "excluded_starts": 3878
+  },
+  "B1": {
+   "best_rate": 0.2003853564547206,
+   "best_excess": 0.07369942196531792,
+   "start": 349103,
+   "z": 5.20765525515941,
+   "n_starts": 783577,
+   "excluded_starts": 3516
+  }
+ },
+ {
+  "text": "pg300.txt",
+  "words": 1587,
+  "B3": {
+   "best_rate": 0.16531604538087522,
+   "best_excess": 0.0421393841166937,
+   "start": 551,
+   "z": 3.300081907219357,
+   "n_starts": 613,
+   "excluded_starts": 0
+  },
+  "B1_part2": null,
+  "B1_part1": null,
+  "B1": null
+ },
+ {
+  "text": "pg3176.txt",
+  "words": 195448,
+  "B3": {
+   "best_rate": 0.1766612641815235,
+   "best_excess": 0.05652350081037277,
+   "start": 31030,
+   "z": 4.537629888657111,
+   "n_starts": 194474,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.09345047923322682,
+   "start": 87407,
+   "z": 5.147146305953135,
+   "n_starts": 192543,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2146341463414634,
+   "best_excess": 0.10365853658536585,
+   "start": 107322,
+   "z": 4.669209197154726,
+   "n_starts": 193289,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.20423892100192678,
+   "best_excess": 0.07273603082851637,
+   "start": 87407,
+   "z": 5.270089512833115,
+   "n_starts": 192543,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg33.txt",
+  "words": 83814,
+  "B3": {
+   "best_rate": 0.17341977309562398,
+   "best_excess": 0.05672609400324148,
+   "start": 54889,
+   "z": 4.619088774570858,
+   "n_starts": 82840,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.07627795527156549,
+   "start": 10218,
+   "z": 4.269775014975178,
+   "n_starts": 80909,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22926829268292684,
+   "best_excess": 0.09939024390243903,
+   "start": 3724,
+   "z": 4.486351858606703,
+   "n_starts": 81655,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17148362235067438,
+   "best_excess": 0.05659922928709056,
+   "start": 17003,
+   "z": 4.180572521520225,
+   "n_starts": 80909,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg3300.txt",
+  "words": 378606,
+  "B3": {
+   "best_rate": 0.18314424635332252,
+   "best_excess": 0.059967585089141004,
+   "start": 289293,
+   "z": 4.732691909999098,
+   "n_starts": 377632,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.24281150159744408,
+   "best_excess": 0.10463258785942492,
+   "start": 47386,
+   "z": 5.707186620383519,
+   "n_starts": 375701,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22439024390243903,
+   "best_excess": 0.1079268292682927,
+   "start": 157402,
+   "z": 4.769012996857656,
+   "n_starts": 376447,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17726396917148363,
+   "best_excess": 0.06478805394990367,
+   "start": 136622,
+   "z": 4.657299573973764,
+   "n_starts": 375701,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg41.txt",
+  "words": 12235,
+  "B3": {
+   "best_rate": 0.1539708265802269,
+   "best_excess": 0.04781199351701783,
+   "start": 121,
+   "z": 3.887979937929392,
+   "n_starts": 11261,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.18210862619808307,
+   "best_excess": 0.07068690095846647,
+   "start": 1270,
+   "z": 3.882409861633868,
+   "n_starts": 9330,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2097560975609756,
+   "best_excess": 0.09999999999999999,
+   "start": 1154,
+   "z": 4.480744326948278,
+   "n_starts": 10076,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1676300578034682,
+   "best_excess": 0.052263969171483626,
+   "start": 6655,
+   "z": 3.84666658539957,
+   "n_starts": 9330,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg4300.txt",
+  "words": 264284,
+  "B3": {
+   "best_rate": 0.16369529983792544,
+   "best_excess": 0.05632090761750404,
+   "start": 80162,
+   "z": 4.619546338505463,
+   "n_starts": 262749,
+   "excluded_starts": 561
+  },
+  "B1_part2": {
+   "best_rate": 0.1757188498402556,
+   "best_excess": 0.08386581469648563,
+   "start": 109136,
+   "z": 4.747756595649262,
+   "n_starts": 260869,
+   "excluded_starts": 510
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.11646341463414635,
+   "start": 77975,
+   "z": 5.359629969721504,
+   "n_starts": 261600,
+   "excluded_starts": 525
+  },
+  "B1": {
+   "best_rate": 0.17533718689788053,
+   "best_excess": 0.0655105973025048,
+   "start": 218304,
+   "z": 4.878739270292446,
+   "n_starts": 260883,
+   "excluded_starts": 496
+  }
+ },
+ {
+  "text": "pg6593.txt",
+  "words": 351636,
+  "B3": {
+   "best_rate": 0.18314424635332252,
+   "best_excess": 0.05591572123176661,
+   "start": 62541,
+   "z": 4.590413471675373,
+   "n_starts": 350662,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19488817891373802,
+   "best_excess": 0.08905750798722044,
+   "start": 37966,
+   "z": 5.033847693105042,
+   "n_starts": 348731,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.10548780487804876,
+   "start": 164816,
+   "z": 4.829616134224572,
+   "n_starts": 349477,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1579961464354528,
+   "best_excess": 0.061416184971098256,
+   "start": 199714,
+   "z": 4.563380513289465,
+   "n_starts": 348731,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg7.txt",
+  "words": 299,
+  "B3": null,
+  "B1_part2": null,
+  "B1_part1": null,
+  "B1": null
+ },
+ {
+  "text": "pg74.txt",
+  "words": 71650,
+  "B3": {
+   "best_rate": 0.1685575364667747,
+   "best_excess": 0.0569286871961102,
+   "start": 47783,
+   "z": 4.547507766387267,
+   "n_starts": 70676,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.0810702875399361,
+   "start": 21861,
+   "z": 4.484954252958206,
+   "n_starts": 68745,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.23414634146341465,
+   "best_excess": 0.10060975609756098,
+   "start": 32680,
+   "z": 4.510201009453583,
+   "n_starts": 69491,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1676300578034682,
+   "best_excess": 0.05900770712909442,
+   "start": 62861,
+   "z": 4.291205600686395,
+   "n_starts": 68745,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg76.txt",
+  "words": 112144,
+  "B3": {
+   "best_rate": 0.18152350081037277,
+   "best_excess": 0.053889789303079416,
+   "start": 98055,
+   "z": 4.301637916862718,
+   "n_starts": 111170,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.1853035143769968,
+   "best_excess": 0.09025559105431309,
+   "start": 89275,
+   "z": 5.005186126127429,
+   "n_starts": 109239,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22439024390243903,
+   "best_excess": 0.10182926829268293,
+   "start": 3723,
+   "z": 4.595860560806978,
+   "n_starts": 109985,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18882466281310212,
+   "best_excess": 0.06189788053949902,
+   "start": 78261,
+   "z": 4.535303055626206,
+   "n_starts": 109239,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg940.txt",
+  "words": 148562,
+  "B3": {
+   "best_rate": 0.20097244732576985,
+   "best_excess": 0.05632090761750405,
+   "start": 54880,
+   "z": 4.598686055399153,
+   "n_starts": 147588,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.21405750798722045,
+   "best_excess": 0.08546325878594249,
+   "start": 139011,
+   "z": 4.775173134343805,
+   "n_starts": 145657,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22926829268292684,
+   "best_excess": 0.10243902439024391,
+   "start": 116362,
+   "z": 4.610082138543028,
+   "n_starts": 146403,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1907514450867052,
+   "best_excess": 0.06189788053949902,
+   "start": 27655,
+   "z": 4.552315611677527,
+   "n_starts": 145657,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg98.txt",
+  "words": 136524,
+  "B3": {
+   "best_rate": 0.15235008103727715,
+   "best_excess": 0.05611831442463534,
+   "start": 28394,
+   "z": 4.575589488215839,
+   "n_starts": 135550,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.08226837060702878,
+   "start": 34031,
+   "z": 4.61127674104373,
+   "n_starts": 133619,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22926829268292684,
+   "best_excess": 0.10609756097560977,
+   "start": 14582,
+   "z": 4.825642962270277,
+   "n_starts": 134365,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17726396917148363,
+   "best_excess": 0.060211946050096346,
+   "start": 111287,
+   "z": 4.444593880197942,
+   "n_starts": 133619,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1.txt",
+  "words": 1721,
+  "B3": {
+   "best_rate": 0.16693679092382496,
+   "best_excess": 0.04477309562398704,
+   "start": 52,
+   "z": 3.483541176847961,
+   "n_starts": 747,
+   "excluded_starts": 0
+  },
+  "B1_part2": null,
+  "B1_part1": null,
+  "B1": null
+ },
+ {
+  "text": "pg100.txt",
+  "words": 964208,
+  "B3": {
+   "best_rate": 0.16531604538087522,
+   "best_excess": 0.060575364667747156,
+   "start": 844696,
+   "z": 4.990184108493498,
+   "n_starts": 963234,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.10423322683706071,
+   "start": 555164,
+   "z": 5.945642034362296,
+   "n_starts": 961303,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22439024390243903,
+   "best_excess": 0.12134146341463417,
+   "start": 86094,
+   "z": 5.629121926672273,
+   "n_starts": 962049,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.19460500963391136,
+   "best_excess": 0.07466281310211946,
+   "start": 129089,
+   "z": 5.596532168228277,
+   "n_starts": 961303,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg105.txt",
+  "words": 83380,
+  "B3": {
+   "best_rate": 0.1685575364667747,
+   "best_excess": 0.05632090761750405,
+   "start": 20564,
+   "z": 4.623287630855326,
+   "n_starts": 82406,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.1853035143769968,
+   "best_excess": 0.08146964856230031,
+   "start": 8186,
+   "z": 4.598753273298761,
+   "n_starts": 80475,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.1902439024390244,
+   "best_excess": 0.0975609756097561,
+   "start": 4717,
+   "z": 4.472123723433176,
+   "n_starts": 81221,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16184971098265896,
+   "best_excess": 0.05491329479768786,
+   "start": 25813,
+   "z": 4.104575963453802,
+   "n_starts": 80475,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1065.txt",
+  "words": 1092,
+  "B3": {
+   "best_rate": 0.14424635332252836,
+   "best_excess": 0.029983792544570495,
+   "start": 57,
+   "z": 2.957908572945401,
+   "n_starts": 118,
+   "excluded_starts": 0
+  },
+  "B1_part2": null,
+  "B1_part1": null,
+  "B1": null
+ },
+ {
+  "text": "pg10676.txt",
+  "words": 115486,
+  "B3": {
+   "best_rate": 0.19286871961102106,
+   "best_excess": 0.0609805510534846,
+   "start": 14197,
+   "z": 4.943194268547029,
+   "n_starts": 114512,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19169329073482427,
+   "best_excess": 0.07987220447284343,
+   "start": 39983,
+   "z": 4.485389168798841,
+   "n_starts": 112581,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2097560975609756,
+   "best_excess": 0.10060975609756098,
+   "start": 21976,
+   "z": 4.575338100510895,
+   "n_starts": 113327,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16955684007707128,
+   "best_excess": 0.06069364161849711,
+   "start": 5461,
+   "z": 4.479013811760732,
+   "n_starts": 112581,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1184.txt",
+  "words": 462461,
+  "B3": {
+   "best_rate": 0.17828200972447325,
+   "best_excess": 0.06645056726094002,
+   "start": 134027,
+   "z": 5.455741723611012,
+   "n_starts": 461487,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.21725239616613418,
+   "best_excess": 0.08706070287539935,
+   "start": 429221,
+   "z": 4.960501855152846,
+   "n_starts": 459556,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2097560975609756,
+   "best_excess": 0.11646341463414635,
+   "start": 143152,
+   "z": 5.375682194286477,
+   "n_starts": 460302,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17148362235067438,
+   "best_excess": 0.06310211946050097,
+   "start": 451184,
+   "z": 4.735215538916201,
+   "n_starts": 459556,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg12242.txt",
+  "words": 30812,
+  "B3": {
+   "best_rate": 0.16369529983792544,
+   "best_excess": 0.047609400324149106,
+   "start": 12672,
+   "z": 3.9426296154263065,
+   "n_starts": 29838,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19169329073482427,
+   "best_excess": 0.07787539936102238,
+   "start": 2574,
+   "z": 4.395102252697991,
+   "n_starts": 27907,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.0951219512195122,
+   "start": 20935,
+   "z": 4.393874307142216,
+   "n_starts": 28653,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.15414258188824662,
+   "best_excess": 0.052745664739884374,
+   "start": 27645,
+   "z": 3.9646642314490697,
+   "n_starts": 27907,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1232.txt",
+  "words": 49763,
+  "B3": {
+   "best_rate": 0.1620745542949757,
+   "best_excess": 0.05409238249594814,
+   "start": 41065,
+   "z": 4.370265565377338,
+   "n_starts": 48789,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.09424920127795527,
+   "start": 7382,
+   "z": 5.223094048168281,
+   "n_starts": 46858,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.09329268292682928,
+   "start": 42637,
+   "z": 4.197617981019935,
+   "n_starts": 47604,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1811175337186898,
+   "best_excess": 0.05804431599229287,
+   "start": 10855,
+   "z": 4.2210599632355486,
+   "n_starts": 46858,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1250.txt",
+  "words": 19088,
+  "B3": {
+   "best_rate": 0.1880064829821718,
+   "best_excess": 0.05814424635332252,
+   "start": 6811,
+   "z": 4.543400443839575,
+   "n_starts": 18114,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.07707667731629395,
+   "start": 13373,
+   "z": 4.199959074010557,
+   "n_starts": 16183,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.10731707317073172,
+   "start": 9614,
+   "z": 4.707436756618197,
+   "n_starts": 16929,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18304431599229287,
+   "best_excess": 0.06767822736030829,
+   "start": 9614,
+   "z": 4.820396077003142,
+   "n_starts": 16183,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1279.txt",
+  "words": 127917,
+  "B3": {
+   "best_rate": 0.2025931928687196,
+   "best_excess": 0.06462722852512157,
+   "start": 124653,
+   "z": 5.189273949488334,
+   "n_starts": 120899,
+   "excluded_starts": 6044
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.08146964856230032,
+   "start": 77621,
+   "z": 4.608896049340445,
+   "n_starts": 120299,
+   "excluded_starts": 4713
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.10914634146341462,
+   "start": 77966,
+   "z": 5.029315475887871,
+   "n_starts": 120437,
+   "excluded_starts": 5321
+  },
+  "B1": {
+   "best_rate": 0.16377649325626203,
+   "best_excess": 0.0674373795761079,
+   "start": 39641,
+   "z": 5.017036580348426,
+   "n_starts": 120326,
+   "excluded_starts": 4686
+  }
+ },
+ {
+  "text": "pg131.txt",
+  "words": 57185,
+  "B3": {
+   "best_rate": 0.16693679092382496,
+   "best_excess": 0.05692868719611022,
+   "start": 18565,
+   "z": 4.492880187173125,
+   "n_starts": 55879,
+   "excluded_starts": 332
+  },
+  "B1_part2": {
+   "best_rate": 0.1757188498402556,
+   "best_excess": 0.07747603833865817,
+   "start": 34840,
+   "z": 4.258648551006433,
+   "n_starts": 53977,
+   "excluded_starts": 303
+  },
+  "B1_part1": {
+   "best_rate": 0.23902439024390243,
+   "best_excess": 0.099390243902439,
+   "start": 53587,
+   "z": 4.422837149057101,
+   "n_starts": 54682,
+   "excluded_starts": 344
+  },
+  "B1": {
+   "best_rate": 0.19845857418111754,
+   "best_excess": 0.05924855491329481,
+   "start": 40437,
+   "z": 4.285714571331581,
+   "n_starts": 53986,
+   "excluded_starts": 294
+  }
+ },
+ {
+  "text": "pg1322.txt",
+  "words": 122266,
+  "B3": {
+   "best_rate": 0.18152350081037277,
+   "best_excess": 0.05348460291734197,
+   "start": 39469,
+   "z": 4.253983241756224,
+   "n_starts": 121292,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.08266773162939296,
+   "start": 98907,
+   "z": 4.622626279641984,
+   "n_starts": 119361,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2097560975609756,
+   "best_excess": 0.09756097560975609,
+   "start": 11166,
+   "z": 4.439185856654328,
+   "n_starts": 120107,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18689788053949905,
+   "best_excess": 0.06310211946050098,
+   "start": 44105,
+   "z": 4.640250134047736,
+   "n_starts": 119361,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg13415.txt",
+  "words": 71649,
+  "B3": {
+   "best_rate": 0.17990275526742303,
+   "best_excess": 0.051053484602917365,
+   "start": 70212,
+   "z": 4.179014546526485,
+   "n_starts": 70675,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.1853035143769968,
+   "best_excess": 0.079073482428115,
+   "start": 57306,
+   "z": 4.46521432146157,
+   "n_starts": 68744,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.09207317073170734,
+   "start": 46535,
+   "z": 4.233892825626803,
+   "n_starts": 69490,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.15606936416184972,
+   "best_excess": 0.05900770712909441,
+   "start": 23272,
+   "z": 4.3810200178639915,
+   "n_starts": 68744,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg145.txt",
+  "words": 318497,
+  "B3": {
+   "best_rate": 0.17504051863857376,
+   "best_excess": 0.05814424635332255,
+   "start": 267890,
+   "z": 4.7928907455945575,
+   "n_starts": 317313,
+   "excluded_starts": 210
+  },
+  "B1_part2": {
+   "best_rate": 0.18210862619808307,
+   "best_excess": 0.08945686900958469,
+   "start": 203210,
+   "z": 5.079424165703168,
+   "n_starts": 315380,
+   "excluded_starts": 212
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.10670731707317073,
+   "start": 310203,
+   "z": 4.902992902565539,
+   "n_starts": 316127,
+   "excluded_starts": 211
+  },
+  "B1": {
+   "best_rate": 0.16184971098265896,
+   "best_excess": 0.06526974951830443,
+   "start": 61586,
+   "z": 4.874334005857457,
+   "n_starts": 315381,
+   "excluded_starts": 211
+  }
+ },
+ {
+  "text": "pg147.txt",
+  "words": 21952,
+  "B3": {
+   "best_rate": 0.17017828200972449,
+   "best_excess": 0.0482171799027553,
+   "start": 5539,
+   "z": 3.961287478521713,
+   "n_starts": 20978,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.1853035143769968,
+   "best_excess": 0.06829073482428116,
+   "start": 14317,
+   "z": 3.8315758833491596,
+   "n_starts": 19047,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22926829268292684,
+   "best_excess": 0.13048780487804879,
+   "start": 13057,
+   "z": 5.874011382623719,
+   "n_starts": 19793,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17341040462427745,
+   "best_excess": 0.06695568400770711,
+   "start": 13057,
+   "z": 4.917762358469989,
+   "n_starts": 19047,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1497.txt",
+  "words": 216797,
+  "B3": {
+   "best_rate": 0.17990275526742303,
+   "best_excess": 0.06442463533225286,
+   "start": 170921,
+   "z": 5.091540734560226,
+   "n_starts": 215823,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.21725239616613418,
+   "best_excess": 0.09424920127795527,
+   "start": 113423,
+   "z": 5.156416201864389,
+   "n_starts": 213892,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.10731707317073172,
+   "start": 202216,
+   "z": 4.776168043730268,
+   "n_starts": 214638,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1791907514450867,
+   "best_excess": 0.06189788053949903,
+   "start": 65036,
+   "z": 4.475824465913116,
+   "n_starts": 213892,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg158.txt",
+  "words": 160537,
+  "B3": {
+   "best_rate": 0.18962722852512157,
+   "best_excess": 0.05834683954619127,
+   "start": 136642,
+   "z": 4.831429582104464,
+   "n_starts": 159476,
+   "excluded_starts": 87
+  },
+  "B1_part2": {
+   "best_rate": 0.16613418530351437,
+   "best_excess": 0.08666134185303515,
+   "start": 10491,
+   "z": 4.926593427721446,
+   "n_starts": 157543,
+   "excluded_starts": 89
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.10914634146341466,
+   "start": 71770,
+   "z": 5.0257791804918694,
+   "n_starts": 158290,
+   "excluded_starts": 88
+  },
+  "B1": {
+   "best_rate": 0.19653179190751446,
+   "best_excess": 0.06310211946050098,
+   "start": 60581,
+   "z": 4.718574012276814,
+   "n_starts": 157544,
+   "excluded_starts": 88
+  }
+ },
+ {
+  "text": "pg16.txt",
+  "words": 47320,
+  "B3": {
+   "best_rate": 0.15235008103727715,
+   "best_excess": 0.049027552674230146,
+   "start": 36704,
+   "z": 3.9963790577212435,
+   "n_starts": 46346,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.1853035143769968,
+   "best_excess": 0.08067092651757189,
+   "start": 10564,
+   "z": 4.483435378536844,
+   "n_starts": 44415,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.10914634146341463,
+   "start": 25351,
+   "z": 4.9107968632413295,
+   "n_starts": 45161,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1676300578034682,
+   "best_excess": 0.06237957610789979,
+   "start": 9126,
+   "z": 4.568504839130794,
+   "n_starts": 44415,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg161.txt",
+  "words": 119686,
+  "B3": {
+   "best_rate": 0.1685575364667747,
+   "best_excess": 0.05307941653160453,
+   "start": 104383,
+   "z": 4.395425614698494,
+   "n_starts": 118628,
+   "excluded_starts": 84
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.08626198083067092,
+   "start": 48742,
+   "z": 4.888526860736667,
+   "n_starts": 116695,
+   "excluded_starts": 86
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.09512195121951221,
+   "start": 102428,
+   "z": 4.379987009658105,
+   "n_starts": 117442,
+   "excluded_starts": 85
+  },
+  "B1": {
+   "best_rate": 0.16184971098265896,
+   "best_excess": 0.060934489402697495,
+   "start": 77085,
+   "z": 4.551626171045415,
+   "n_starts": 116696,
+   "excluded_starts": 85
+  }
+ },
+ {
+  "text": "pg16643.txt",
+  "words": 91189,
+  "B3": {
+   "best_rate": 0.18638573743922204,
+   "best_excess": 0.054700162074554304,
+   "start": 17541,
+   "z": 4.423741956948194,
+   "n_starts": 90215,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.08785942492012781,
+   "start": 28439,
+   "z": 4.897903781111902,
+   "n_starts": 88284,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.23414634146341465,
+   "best_excess": 0.10853658536585367,
+   "start": 28783,
+   "z": 4.902705727791279,
+   "n_starts": 89030,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1791907514450867,
+   "best_excess": 0.06165703275529866,
+   "start": 3212,
+   "z": 4.540337440073314,
+   "n_starts": 88284,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg16780.txt",
+  "words": 1481,
+  "B3": {
+   "best_rate": 0.16693679092382496,
+   "best_excess": 0.0399108589951378,
+   "start": 157,
+   "z": 3.1536500149425004,
+   "n_starts": 507,
+   "excluded_starts": 0
+  },
+  "B1_part2": null,
+  "B1_part1": null,
+  "B1": null
+ },
+ {
+  "text": "pg17.txt",
+  "words": 269108,
+  "B3": {
+   "best_rate": 0.18152350081037277,
+   "best_excess": 0.06219611021069693,
+   "start": 254207,
+   "z": 4.862940280457543,
+   "n_starts": 268134,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.18849840255591055,
+   "best_excess": 0.08466453674121406,
+   "start": 78222,
+   "z": 4.647087065213628,
+   "n_starts": 266203,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.10914634146341462,
+   "start": 82870,
+   "z": 4.841730544193423,
+   "n_starts": 266949,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17148362235067438,
+   "best_excess": 0.0659922928709056,
+   "start": 109677,
+   "z": 4.7483084870984476,
+   "n_starts": 266203,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1727.txt",
+  "words": 129393,
+  "B3": {
+   "best_rate": 0.1685575364667747,
+   "best_excess": 0.05814424635332252,
+   "start": 83563,
+   "z": 4.706770196691994,
+   "n_starts": 128038,
+   "excluded_starts": 381
+  },
+  "B1_part2": {
+   "best_rate": 0.21725239616613418,
+   "best_excess": 0.09384984025559104,
+   "start": 64301,
+   "z": 5.202418797213222,
+   "n_starts": 126123,
+   "excluded_starts": 365
+  },
+  "B1_part1": {
+   "best_rate": 0.2146341463414634,
+   "best_excess": 0.10121951219512196,
+   "start": 61085,
+   "z": 4.588936072393963,
+   "n_starts": 126781,
+   "excluded_starts": 453
+  },
+  "B1": {
+   "best_rate": 0.1676300578034682,
+   "best_excess": 0.05948940269749518,
+   "start": 60786,
+   "z": 4.368705462955022,
+   "n_starts": 126104,
+   "excluded_starts": 384
+  }
+ },
+ {
+  "text": "pg19.txt",
+  "words": 32127,
+  "B3": {
+   "best_rate": 0.1685575364667747,
+   "best_excess": 0.05125607779578606,
+   "start": 14764,
+   "z": 4.0501711939202965,
+   "n_starts": 31153,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2268370607028754,
+   "best_excess": 0.09185303514377,
+   "start": 1826,
+   "z": 5.059894913687529,
+   "n_starts": 29222,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.09390243902439026,
+   "start": 21763,
+   "z": 4.230342021809808,
+   "n_starts": 29968,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17341040462427745,
+   "best_excess": 0.05804431599229287,
+   "start": 2652,
+   "z": 4.23724817870715,
+   "n_starts": 29222,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg1998.txt",
+  "words": 111933,
+  "B3": {
+   "best_rate": 0.18314424635332252,
+   "best_excess": 0.059359805510534866,
+   "start": 41074,
+   "z": 4.7302228164246785,
+   "n_starts": 110959,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.07667731629392971,
+   "start": 95345,
+   "z": 4.28415128291355,
+   "n_starts": 109028,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.1951219512195122,
+   "best_excess": 0.09695121951219514,
+   "start": 6251,
+   "z": 4.418579765702228,
+   "n_starts": 109774,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17726396917148363,
+   "best_excess": 0.06213872832369942,
+   "start": 6251,
+   "z": 4.577065402051281,
+   "n_starts": 109028,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2.txt",
+  "words": 494,
+  "B3": null,
+  "B1_part2": null,
+  "B1_part1": null,
+  "B1": null
+ },
+ {
+  "text": "pg20.txt",
+  "words": 79987,
+  "B3": {
+   "best_rate": 0.15883306320907617,
+   "best_excess": 0.055510534846029164,
+   "start": 20974,
+   "z": 4.53792486813583,
+   "n_starts": 79013,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.18210862619808307,
+   "best_excess": 0.07468051118210862,
+   "start": 18665,
+   "z": 4.21557307168792,
+   "n_starts": 77082,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.18536585365853658,
+   "best_excess": 0.10121951219512194,
+   "start": 14123,
+   "z": 4.652045750067097,
+   "n_starts": 77828,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18882466281310212,
+   "best_excess": 0.07008670520231214,
+   "start": 43892,
+   "z": 5.170434112626402,
+   "n_starts": 77082,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg205.txt",
+  "words": 116103,
+  "B3": {
+   "best_rate": 0.18962722852512157,
+   "best_excess": 0.07354132901134525,
+   "start": 87125,
+   "z": 5.858547764582405,
+   "n_starts": 115129,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19169329073482427,
+   "best_excess": 0.09305111821086261,
+   "start": 26515,
+   "z": 5.174382867758721,
+   "n_starts": 113198,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.10548780487804879,
+   "start": 44321,
+   "z": 4.766070987701393,
+   "n_starts": 113944,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17726396917148363,
+   "best_excess": 0.05756262042389211,
+   "start": 39484,
+   "z": 4.227904874065765,
+   "n_starts": 113198,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2083.txt",
+  "words": 155434,
+  "B3": {
+   "best_rate": 0.1685575364667747,
+   "best_excess": 0.05652350081037277,
+   "start": 53203,
+   "z": 4.609320592054562,
+   "n_starts": 154460,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19169329073482427,
+   "best_excess": 0.0834664536741214,
+   "start": 6262,
+   "z": 4.694478987566833,
+   "n_starts": 152529,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.1902439024390244,
+   "best_excess": 0.10426829268292684,
+   "start": 65962,
+   "z": 4.764983495607934,
+   "n_starts": 153275,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1811175337186898,
+   "best_excess": 0.06286127167630058,
+   "start": 68573,
+   "z": 4.642303653360687,
+   "n_starts": 152529,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg21.txt",
+  "words": 44809,
+  "B3": {
+   "best_rate": 0.19286871961102106,
+   "best_excess": 0.058752025931928686,
+   "start": 35495,
+   "z": 4.707531822610303,
+   "n_starts": 41524,
+   "excluded_starts": 2311
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.08546325878594248,
+   "start": 21609,
+   "z": 4.748193866551985,
+   "n_starts": 40429,
+   "excluded_starts": 1475
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.09756097560975609,
+   "start": 34769,
+   "z": 4.389184414579163,
+   "n_starts": 40976,
+   "excluded_starts": 1674
+  },
+  "B1": {
+   "best_rate": 0.18689788053949905,
+   "best_excess": 0.05997109826589597,
+   "start": 28720,
+   "z": 4.388242155581113,
+   "n_starts": 40430,
+   "excluded_starts": 1474
+  }
+ },
+ {
+  "text": "pg23.txt",
+  "words": 40917,
+  "B3": {
+   "best_rate": 0.17828200972447325,
+   "best_excess": 0.06037277147487845,
+   "start": 37193,
+   "z": 4.833917181711194,
+   "n_starts": 39943,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.18210862619808307,
+   "best_excess": 0.07188498402555911,
+   "start": 6580,
+   "z": 4.033646351169926,
+   "n_starts": 38012,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.09878048780487805,
+   "start": 32382,
+   "z": 4.475517552714277,
+   "n_starts": 38758,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17148362235067438,
+   "best_excess": 0.05732177263969172,
+   "start": 37573,
+   "z": 4.221805446833194,
+   "n_starts": 38012,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg24022.txt",
+  "words": 29425,
+  "B3": {
+   "best_rate": 0.1912479740680713,
+   "best_excess": 0.0516612641815235,
+   "start": 18548,
+   "z": 4.1734783221565666,
+   "n_starts": 28451,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.21725239616613418,
+   "best_excess": 0.09904153354632586,
+   "start": 24206,
+   "z": 5.476683114216819,
+   "n_starts": 26520,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.1902439024390244,
+   "best_excess": 0.08780487804878048,
+   "start": 22903,
+   "z": 4.013905303250138,
+   "n_starts": 27266,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17148362235067438,
+   "best_excess": 0.052504816955684014,
+   "start": 16017,
+   "z": 3.8961122086006275,
+   "n_starts": 26520,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2591.txt",
+  "words": 101178,
+  "B3": {
+   "best_rate": 0.18638573743922204,
+   "best_excess": 0.05287682333873581,
+   "start": 41802,
+   "z": 4.215139302050866,
+   "n_starts": 100204,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.18849840255591055,
+   "best_excess": 0.08386581469648563,
+   "start": 64465,
+   "z": 4.6023769825032215,
+   "n_starts": 98273,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2146341463414634,
+   "best_excess": 0.09695121951219512,
+   "start": 74063,
+   "z": 4.324516748401195,
+   "n_starts": 99019,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1811175337186898,
+   "best_excess": 0.06984585741811175,
+   "start": 74859,
+   "z": 5.039298449361627,
+   "n_starts": 98273,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg26.txt",
+  "words": 80348,
+  "B3": {
+   "best_rate": 0.15883306320907617,
+   "best_excess": 0.059967585089141004,
+   "start": 23903,
+   "z": 4.899162541175695,
+   "n_starts": 79374,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.17252396166134185,
+   "best_excess": 0.08027156549520767,
+   "start": 50677,
+   "z": 4.522978460834461,
+   "n_starts": 77443,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.23902439024390243,
+   "best_excess": 0.1018292682926829,
+   "start": 74956,
+   "z": 4.67201448234271,
+   "n_starts": 78189,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16570327552986513,
+   "best_excess": 0.06478805394990368,
+   "start": 60133,
+   "z": 4.791627238861857,
+   "n_starts": 77443,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2600.txt",
+  "words": 564771,
+  "B3": {
+   "best_rate": 0.1912479740680713,
+   "best_excess": 0.06543760129659643,
+   "start": 92430,
+   "z": 5.250037301891997,
+   "n_starts": 563065,
+   "excluded_starts": 732
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.09704472843450479,
+   "start": 117908,
+   "z": 5.389359847579685,
+   "n_starts": 561132,
+   "excluded_starts": 734
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.10914634146341463,
+   "start": 256737,
+   "z": 4.941094246191738,
+   "n_starts": 561879,
+   "excluded_starts": 733
+  },
+  "B1": {
+   "best_rate": 0.1599229287090559,
+   "best_excess": 0.06358381502890176,
+   "start": 310781,
+   "z": 4.674008015445521,
+   "n_starts": 561133,
+   "excluded_starts": 733
+  }
+ },
+ {
+  "text": "pg2610.txt",
+  "words": 184862,
+  "B3": {
+   "best_rate": 0.19286871961102106,
+   "best_excess": 0.05713128038897891,
+   "start": 40051,
+   "z": 4.646957541807622,
+   "n_starts": 183888,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.0806709265175719,
+   "start": 154853,
+   "z": 4.530154111484382,
+   "n_starts": 181957,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22439024390243903,
+   "best_excess": 0.10670731707317074,
+   "start": 156059,
+   "z": 4.8334613796415695,
+   "n_starts": 182703,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1579961464354528,
+   "best_excess": 0.05973025048169557,
+   "start": 115900,
+   "z": 4.4092059559606405,
+   "n_starts": 181957,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg26184.txt",
+  "words": 8933,
+  "B3": {
+   "best_rate": 0.15559157212317667,
+   "best_excess": 0.05328200972447328,
+   "start": 3344,
+   "z": 4.340366517343163,
+   "n_starts": 7959,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19488817891373802,
+   "best_excess": 0.07228434504792336,
+   "start": 5837,
+   "z": 4.149315434374596,
+   "n_starts": 6028,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.07804878048780489,
+   "start": 3026,
+   "z": 3.57916701840347,
+   "n_starts": 6774,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1791907514450867,
+   "best_excess": 0.05587668593448941,
+   "start": 5679,
+   "z": 4.218093541121926,
+   "n_starts": 6028,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2667.txt",
+  "words": 63789,
+  "B3": {
+   "best_rate": 0.1507293354943274,
+   "best_excess": 0.054902755267423026,
+   "start": 21816,
+   "z": 4.519463179698932,
+   "n_starts": 62815,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19488817891373802,
+   "best_excess": 0.07348242811501599,
+   "start": 53577,
+   "z": 4.19632005491787,
+   "n_starts": 60884,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.09573170731707316,
+   "start": 38284,
+   "z": 4.4027616649075405,
+   "n_starts": 61630,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16184971098265896,
+   "best_excess": 0.05852601156069365,
+   "start": 60273,
+   "z": 4.4021760198753555,
+   "n_starts": 60884,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg2852.txt",
+  "words": 59364,
+  "B3": {
+   "best_rate": 0.16369529983792544,
+   "best_excess": 0.052876823338735834,
+   "start": 27665,
+   "z": 4.348127507946,
+   "n_starts": 58390,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.18849840255591055,
+   "best_excess": 0.07907348242811502,
+   "start": 35843,
+   "z": 4.469522493765867,
+   "n_starts": 56459,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.09085365853658539,
+   "start": 49433,
+   "z": 4.187626167290854,
+   "n_starts": 57205,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.15414258188824662,
+   "best_excess": 0.05467244701348746,
+   "start": 19075,
+   "z": 4.10029225325154,
+   "n_starts": 56459,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg3011.txt",
+  "words": 76929,
+  "B3": {
+   "best_rate": 0.1766612641815235,
+   "best_excess": 0.057333873581847675,
+   "start": 60159,
+   "z": 4.64865274924975,
+   "n_starts": 75955,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.1757188498402556,
+   "best_excess": 0.07428115015974442,
+   "start": 7317,
+   "z": 4.176335179408515,
+   "n_starts": 74024,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2146341463414634,
+   "best_excess": 0.11097560975609756,
+   "start": 46454,
+   "z": 5.05508604097282,
+   "n_starts": 74770,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17148362235067438,
+   "best_excess": 0.06286127167630058,
+   "start": 38899,
+   "z": 4.651264849195425,
+   "n_starts": 74024,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg32.txt",
+  "words": 53068,
+  "B3": {
+   "best_rate": 0.15883306320907617,
+   "best_excess": 0.05834683954619123,
+   "start": 30207,
+   "z": 4.785962946989411,
+   "n_starts": 52094,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19169329073482427,
+   "best_excess": 0.0834664536741214,
+   "start": 31354,
+   "z": 4.689014842915158,
+   "n_starts": 50163,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.10365853658536586,
+   "start": 16669,
+   "z": 4.732495462222014,
+   "n_starts": 50909,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16184971098265896,
+   "best_excess": 0.056117533718689785,
+   "start": 29151,
+   "z": 4.168980501805086,
+   "n_starts": 50163,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg3207.txt",
+  "words": 212264,
+  "B3": {
+   "best_rate": 0.19448946515397084,
+   "best_excess": 0.06219611021069693,
+   "start": 51865,
+   "z": 4.84327615393357,
+   "n_starts": 211290,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2268370607028754,
+   "best_excess": 0.09664536741214058,
+   "start": 110450,
+   "z": 5.221276623118213,
+   "n_starts": 209359,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.25365853658536586,
+   "best_excess": 0.1378048780487805,
+   "start": 135037,
+   "z": 6.009096770668201,
+   "n_starts": 210105,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18497109826589594,
+   "best_excess": 0.06310211946050095,
+   "start": 180577,
+   "z": 4.495376102838743,
+   "n_starts": 209359,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg3600.txt",
+  "words": 525633,
+  "B3": {
+   "best_rate": 0.18638573743922204,
+   "best_excess": 0.06239870340356564,
+   "start": 10496,
+   "z": 4.99237789306253,
+   "n_starts": 524659,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.09544728434504793,
+   "start": 72884,
+   "z": 5.295412682482312,
+   "n_starts": 522728,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2146341463414634,
+   "best_excess": 0.11097560975609756,
+   "start": 88426,
+   "z": 5.003849357337197,
+   "n_starts": 523474,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.19653179190751446,
+   "best_excess": 0.06406551059730253,
+   "start": 97684,
+   "z": 4.6899946950711,
+   "n_starts": 522728,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg3742.txt",
+  "words": 92812,
+  "B3": {
+   "best_rate": 0.17504051863857376,
+   "best_excess": 0.057333873581847675,
+   "start": 36810,
+   "z": 4.543105247926107,
+   "n_starts": 91535,
+   "excluded_starts": 303
+  },
+  "B1_part2": {
+   "best_rate": 0.19488817891373802,
+   "best_excess": 0.09544728434504793,
+   "start": 45552,
+   "z": 5.220236578391914,
+   "n_starts": 89673,
+   "excluded_starts": 234
+  },
+  "B1_part1": {
+   "best_rate": 0.2097560975609756,
+   "best_excess": 0.10426829268292684,
+   "start": 16281,
+   "z": 4.624274766593601,
+   "n_starts": 90378,
+   "excluded_starts": 275
+  },
+  "B1": {
+   "best_rate": 0.16955684007707128,
+   "best_excess": 0.05948940269749517,
+   "start": 40174,
+   "z": 4.307949762101782,
+   "n_starts": 89665,
+   "excluded_starts": 242
+  }
+ },
+ {
+  "text": "pg3743.txt",
+  "words": 72252,
+  "B3": {
+   "best_rate": 0.1912479740680713,
+   "best_excess": 0.053889789303079416,
+   "start": 33253,
+   "z": 4.228436492785284,
+   "n_starts": 71278,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.22364217252396165,
+   "best_excess": 0.0858626198083067,
+   "start": 8105,
+   "z": 4.6612909877365825,
+   "n_starts": 69347,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22926829268292684,
+   "best_excess": 0.1,
+   "start": 31163,
+   "z": 4.405500708370031,
+   "n_starts": 70093,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.19845857418111754,
+   "best_excess": 0.05708092485549132,
+   "start": 17393,
+   "z": 4.0936340262849535,
+   "n_starts": 69347,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg4280.txt",
+  "words": 210011,
+  "B3": {
+   "best_rate": 0.17179902755267423,
+   "best_excess": 0.05409238249594815,
+   "start": 71564,
+   "z": 4.282328885126508,
+   "n_starts": 209037,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.23961661341853036,
+   "best_excess": 0.09065495207667734,
+   "start": 429,
+   "z": 4.909481176014645,
+   "n_starts": 207106,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.23414634146341465,
+   "best_excess": 0.11402439024390246,
+   "start": 27820,
+   "z": 4.989652692703981,
+   "n_starts": 207852,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.2119460500963391,
+   "best_excess": 0.0703275529865125,
+   "start": 157079,
+   "z": 4.9936870768905335,
+   "n_starts": 207106,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg46.txt",
+  "words": 28615,
+  "B3": {
+   "best_rate": 0.16045380875202594,
+   "best_excess": 0.05085089141004863,
+   "start": 26742,
+   "z": 4.104807226579235,
+   "n_starts": 27641,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.07947284345047922,
+   "start": 10345,
+   "z": 4.434287832232185,
+   "n_starts": 25710,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2,
+   "best_excess": 0.08841463414634149,
+   "start": 10337,
+   "z": 4.02711667696249,
+   "n_starts": 26456,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16377649325626203,
+   "best_excess": 0.05900770712909441,
+   "start": 3239,
+   "z": 4.342923782873057,
+   "n_starts": 25710,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg4705.txt",
+  "words": 225591,
+  "B3": {
+   "best_rate": 0.18314424635332252,
+   "best_excess": 0.059967585089141004,
+   "start": 92482,
+   "z": 4.747419135735588,
+   "n_starts": 224617,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.20766773162939298,
+   "best_excess": 0.08905750798722047,
+   "start": 122879,
+   "z": 4.858200532522667,
+   "n_starts": 222686,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.23414634146341465,
+   "best_excess": 0.11341463414634148,
+   "start": 178810,
+   "z": 4.99431260017854,
+   "n_starts": 223432,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18304431599229287,
+   "best_excess": 0.06647398843930635,
+   "start": 32709,
+   "z": 4.7645693952991515,
+   "n_starts": 222686,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg5.txt",
+  "words": 4700,
+  "B3": {
+   "best_rate": 0.18152350081037277,
+   "best_excess": 0.0474068071312804,
+   "start": 2379,
+   "z": 3.6717665512273716,
+   "n_starts": 3726,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.0603035143769968,
+   "start": 763,
+   "z": 3.1886712697823554,
+   "n_starts": 1795,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.23414634146341465,
+   "best_excess": 0.10731707317073172,
+   "start": 193,
+   "z": 4.632303697262863,
+   "n_starts": 2541,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1676300578034682,
+   "best_excess": 0.056117533718689785,
+   "start": 955,
+   "z": 3.971497118066502,
+   "n_starts": 1795,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg5131.txt",
+  "words": 37766,
+  "B3": {
+   "best_rate": 0.17341977309562398,
+   "best_excess": 0.05611831442463534,
+   "start": 19849,
+   "z": 4.612321659510633,
+   "n_starts": 36792,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19488817891373802,
+   "best_excess": 0.07987220447284345,
+   "start": 21556,
+   "z": 4.539148892864051,
+   "n_starts": 34861,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.1902439024390244,
+   "best_excess": 0.100609756097561,
+   "start": 21314,
+   "z": 4.621544550868938,
+   "n_starts": 35607,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.16184971098265896,
+   "best_excess": 0.05997109826589597,
+   "start": 7296,
+   "z": 4.457899167637573,
+   "n_starts": 34861,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg521.txt",
+  "words": 121195,
+  "B3": {
+   "best_rate": 0.1766612641815235,
+   "best_excess": 0.05490275526742301,
+   "start": 94088,
+   "z": 4.416224596319999,
+   "n_starts": 120221,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.2012779552715655,
+   "best_excess": 0.0898562300319489,
+   "start": 96160,
+   "z": 4.947940645800616,
+   "n_starts": 118290,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.22439024390243903,
+   "best_excess": 0.11463414634146342,
+   "start": 116914,
+   "z": 5.121894493856956,
+   "n_starts": 119036,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17341040462427745,
+   "best_excess": 0.06478805394990365,
+   "start": 5879,
+   "z": 4.70701569099661,
+   "n_starts": 118290,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg6.txt",
+  "words": 1224,
+  "B3": {
+   "best_rate": 0.16045380875202594,
+   "best_excess": 0.03585899513776336,
+   "start": 12,
+   "z": 2.89007393582072,
+   "n_starts": 250,
+   "excluded_starts": 0
+  },
+  "B1_part2": null,
+  "B1_part1": null,
+  "B1": null
+ },
+ {
+  "text": "pg6130.txt",
+  "words": 188710,
+  "B3": {
+   "best_rate": 0.1685575364667747,
+   "best_excess": 0.0569286871961102,
+   "start": 71456,
+   "z": 4.611337326227197,
+   "n_starts": 187396,
+   "excluded_starts": 340
+  },
+  "B1_part2": {
+   "best_rate": 0.20447284345047922,
+   "best_excess": 0.08905750798722045,
+   "start": 108383,
+   "z": 4.941612459254802,
+   "n_starts": 185492,
+   "excluded_starts": 313
+  },
+  "B1_part1": {
+   "best_rate": 0.2097560975609756,
+   "best_excess": 0.09939024390243902,
+   "start": 136762,
+   "z": 4.4780183111330345,
+   "n_starts": 186174,
+   "excluded_starts": 377
+  },
+  "B1": {
+   "best_rate": 0.17726396917148363,
+   "best_excess": 0.06310211946050097,
+   "start": 15487,
+   "z": 4.608641250167072,
+   "n_starts": 185494,
+   "excluded_starts": 311
+  }
+ },
+ {
+  "text": "pg674.txt",
+  "words": 740381,
+  "B3": {
+   "best_rate": 0.17179902755267423,
+   "best_excess": 0.05915721231766613,
+   "start": 334204,
+   "z": 4.720235499183383,
+   "n_starts": 739407,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.21725239616613418,
+   "best_excess": 0.09664536741214058,
+   "start": 430319,
+   "z": 5.284384247342149,
+   "n_starts": 737476,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.24390243902439024,
+   "best_excess": 0.12134146341463414,
+   "start": 373055,
+   "z": 5.374988193064283,
+   "n_starts": 738222,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.20423892100192678,
+   "best_excess": 0.06767822736030829,
+   "start": 203890,
+   "z": 4.864156685228449,
+   "n_starts": 737476,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg7.txt",
+  "words": 299,
+  "B3": null,
+  "B1_part2": null,
+  "B1_part1": null,
+  "B1": null
+ },
+ {
+  "text": "pg730.txt",
+  "words": 158589,
+  "B3": {
+   "best_rate": 0.16045380875202594,
+   "best_excess": 0.05571312803889791,
+   "start": 58907,
+   "z": 4.568345949665618,
+   "n_starts": 157615,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.08426517571884984,
+   "start": 70526,
+   "z": 4.7374906873248035,
+   "n_starts": 155684,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.23414634146341465,
+   "best_excess": 0.11890243902439025,
+   "start": 64144,
+   "z": 5.420374498207603,
+   "n_starts": 156430,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17533718689788053,
+   "best_excess": 0.06743737957610788,
+   "start": 8495,
+   "z": 4.985205604501579,
+   "n_starts": 155684,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg7841.txt",
+  "words": 8357,
+  "B3": {
+   "best_rate": 0.15559157212317667,
+   "best_excess": 0.046596434359805525,
+   "start": 7355,
+   "z": 3.774997999535842,
+   "n_starts": 7383,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.18210862619808307,
+   "best_excess": 0.07148562300319491,
+   "start": 116,
+   "z": 3.9752475884602325,
+   "n_starts": 5452,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.17560975609756097,
+   "best_excess": 0.08170731707317072,
+   "start": 1422,
+   "z": 3.7506387137631254,
+   "n_starts": 6198,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.18689788053949905,
+   "best_excess": 0.061897880539499045,
+   "start": 1118,
+   "z": 4.562344955372866,
+   "n_starts": 5452,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg8.txt",
+  "words": 734,
+  "B3": null,
+  "B1_part2": null,
+  "B1_part1": null,
+  "B1": null
+ },
+ {
+  "text": "pg8118.txt",
+  "words": 118938,
+  "B3": {
+   "best_rate": 0.17828200972447325,
+   "best_excess": 0.05226904376012967,
+   "start": 73201,
+   "z": 4.253763402811012,
+   "n_starts": 117964,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19808306709265175,
+   "best_excess": 0.08905750798722045,
+   "start": 94031,
+   "z": 4.96081481628757,
+   "n_starts": 116033,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.25365853658536586,
+   "best_excess": 0.10914634146341462,
+   "start": 9932,
+   "z": 4.907049912919187,
+   "n_starts": 116779,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1791907514450867,
+   "best_excess": 0.06045279383429672,
+   "start": 79684,
+   "z": 4.4447325396853765,
+   "n_starts": 116033,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg82.txt",
+  "words": 193369,
+  "B3": {
+   "best_rate": 0.18152350081037277,
+   "best_excess": 0.05733387358184766,
+   "start": 144328,
+   "z": 4.666396103248944,
+   "n_starts": 192294,
+   "excluded_starts": 101
+  },
+  "B1_part2": {
+   "best_rate": 0.2108626198083067,
+   "best_excess": 0.09345047923322683,
+   "start": 188497,
+   "z": 5.210049162026459,
+   "n_starts": 190361,
+   "excluded_starts": 103
+  },
+  "B1_part1": {
+   "best_rate": 0.2097560975609756,
+   "best_excess": 0.11158536585365854,
+   "start": 169456,
+   "z": 5.0464855731013,
+   "n_starts": 191108,
+   "excluded_starts": 102
+  },
+  "B1": {
+   "best_rate": 0.18882466281310212,
+   "best_excess": 0.06262042389210021,
+   "start": 188497,
+   "z": 4.6034512241737895,
+   "n_starts": 190362,
+   "excluded_starts": 102
+  }
+ },
+ {
+  "text": "pg829.txt",
+  "words": 105034,
+  "B3": {
+   "best_rate": 0.17341977309562398,
+   "best_excess": 0.05773905996758509,
+   "start": 23182,
+   "z": 4.72032859288513,
+   "n_starts": 104060,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.19488817891373802,
+   "best_excess": 0.08067092651757189,
+   "start": 167,
+   "z": 4.5191324260653545,
+   "n_starts": 102129,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.10426829268292684,
+   "start": 99058,
+   "z": 4.706773839370969,
+   "n_starts": 102875,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.1599229287090559,
+   "best_excess": 0.05852601156069366,
+   "start": 83355,
+   "z": 4.309464147583712,
+   "n_starts": 102129,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg8800.txt",
+  "words": 108588,
+  "B3": {
+   "best_rate": 0.17341977309562398,
+   "best_excess": 0.05976499189627228,
+   "start": 82356,
+   "z": 4.891302188115633,
+   "n_starts": 107482,
+   "excluded_starts": 132
+  },
+  "B1_part2": {
+   "best_rate": 0.2108626198083067,
+   "best_excess": 0.09664536741214055,
+   "start": 81492,
+   "z": 5.430269117293778,
+   "n_starts": 105549,
+   "excluded_starts": 134
+  },
+  "B1_part1": {
+   "best_rate": 0.21951219512195122,
+   "best_excess": 0.09634146341463415,
+   "start": 69701,
+   "z": 4.399123808194443,
+   "n_starts": 106296,
+   "excluded_starts": 133
+  },
+  "B1": {
+   "best_rate": 0.17341040462427745,
+   "best_excess": 0.06189788053949902,
+   "start": 35097,
+   "z": 4.591595369665068,
+   "n_starts": 105550,
+   "excluded_starts": 133
+  }
+ },
+ {
+  "text": "pg9.txt",
+  "words": 3629,
+  "B3": {
+   "best_rate": 0.16369529983792544,
+   "best_excess": 0.047001620745542955,
+   "start": 2059,
+   "z": 3.8024245075457737,
+   "n_starts": 2655,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.18210862619808307,
+   "best_excess": 0.05071884984025557,
+   "start": 469,
+   "z": 2.957276547089146,
+   "n_starts": 724,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.17073170731707318,
+   "best_excess": 0.07012195121951222,
+   "start": 1008,
+   "z": 3.2920568271936066,
+   "n_starts": 1470,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17148362235067438,
+   "best_excess": 0.05033718689788054,
+   "start": 40,
+   "z": 3.7732020798904506,
+   "n_starts": 724,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg932.txt",
+  "words": 7182,
+  "B3": {
+   "best_rate": 0.16693679092382496,
+   "best_excess": 0.04376012965964343,
+   "start": 934,
+   "z": 3.716333925591471,
+   "n_starts": 6208,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.16932907348242812,
+   "best_excess": 0.06230031948881791,
+   "start": 975,
+   "z": 3.5378467214824085,
+   "n_starts": 4277,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.2048780487804878,
+   "best_excess": 0.09085365853658535,
+   "start": 1766,
+   "z": 4.086378654756641,
+   "n_starts": 5023,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17533718689788053,
+   "best_excess": 0.05611753371868977,
+   "start": 1766,
+   "z": 4.178894252898997,
+   "n_starts": 4277,
+   "excluded_starts": 0
+  }
+ },
+ {
+  "text": "pg996.txt",
+  "words": 428261,
+  "B3": {
+   "best_rate": 0.15883306320907617,
+   "best_excess": 0.05571312803889787,
+   "start": 92372,
+   "z": 4.515580445954095,
+   "n_starts": 427287,
+   "excluded_starts": 0
+  },
+  "B1_part2": {
+   "best_rate": 0.1853035143769968,
+   "best_excess": 0.08666134185303515,
+   "start": 180837,
+   "z": 4.828536938712463,
+   "n_starts": 425356,
+   "excluded_starts": 0
+  },
+  "B1_part1": {
+   "best_rate": 0.23414634146341465,
+   "best_excess": 0.11768292682926831,
+   "start": 206425,
+   "z": 5.314010873045845,
+   "n_starts": 426102,
+   "excluded_starts": 0
+  },
+  "B1": {
+   "best_rate": 0.17341040462427745,
+   "best_excess": 0.06526974951830444,
+   "start": 373793,
+   "z": 4.7912166737403625,
+   "n_starts": 425356,
+   "excluded_starts": 0
+  }
+ }
+]

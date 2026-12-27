@@ -1,0 +1,994 @@
+{
+ "scan": {
+  "books_scanned": null,
+  "texts_searched": 143,
+  "books_with_15_or_more_sampled_hits": 426,
+  "min_aligned_words_to_count_as_measured": 1000
+ },
+ "groups": {
+  "W005 American State Papers": {
+   "texts": 38,
+   "unmeasured_before": 21,
+   "newly_measured": 9,
+   "still_unmeasured": 12,
+   "pooled_before": {
+    "texts": 17,
+    "aligned_words": 225247,
+    "r": 0.01136,
+    "g": 0.0252
+   },
+   "pooled_after": {
+    "texts": 26,
+    "aligned_words": 303467,
+    "r": 0.01232,
+    "g": 0.02782
+   },
+   "range_r_before": [
+    0.00356,
+    0.02267
+   ],
+   "range_r_new": [
+    0.00637,
+    0.02005
+   ],
+   "share_of_words_in_measured_texts_before": 0.488,
+   "share_of_words_in_measured_texts_after": 0.722,
+   "share_of_words_in_texts_measured_at_1.25pct_or_less_after": 0.407,
+   "share_of_words_in_texts_measured_at_1.25pct_or_less_before": 0.258,
+   "closure_rule": "OCR-tolerant matcher: >= 80% of the row's words in texts measured on a clean reprint and the row's rate <= 1.25%"
+  },
+  "SHSP vols. 1-13": {
+   "texts": 13,
+   "unmeasured_before": 13,
+   "newly_measured": 8,
+   "pooled_after": {
+    "texts": 8,
+    "aligned_words": 20538,
+    "r": 0.01685,
+    "g": 0.05127
+   },
+   "share_of_words_in_measured_texts_after": 0.598
+  },
+  "Virginia books, group 'books'": {
+   "items": 76,
+   "unmeasured_before": 55,
+   "newly_measured": 7,
+   "still_unmeasured": 48,
+   "pooled_before": {
+    "texts": 21,
+    "aligned_words": 893544,
+    "r": 0.00793,
+    "g": 0.01967
+   },
+   "pooled_after": {
+    "texts": 28,
+    "aligned_words": 921424,
+    "r": 0.00839,
+    "g": 0.02058
+   },
+   "share_of_words_in_measured_items_before": 0.287,
+   "share_of_words_in_measured_items_after": 0.464,
+   "share_of_words_in_items_at_1.25pct_or_less_before": 0.113,
+   "share_of_words_in_items_at_1.25pct_or_less_after": 0.113,
+   "closure_rule": "book group closed only if >= 80% of its words lie in items whose own measured rate is <= 1.25%"
+  },
+  "Virginia books, group 'unsure'": {
+   "items": 97,
+   "unmeasured_before": 52,
+   "newly_measured": 12,
+   "still_unmeasured": 40,
+   "pooled_before": {
+    "texts": 45,
+    "aligned_words": 6825285,
+    "r": 0.01405,
+    "g": 0.0494
+   },
+   "pooled_after": {
+    "texts": 57,
+    "aligned_words": 7005863,
+    "r": 0.01396,
+    "g": 0.0487
+   },
+   "share_of_words_in_measured_items_before": 0.582,
+   "share_of_words_in_measured_items_after": 0.733,
+   "share_of_words_in_items_at_1.25pct_or_less_before": 0.27,
+   "share_of_words_in_items_at_1.25pct_or_less_after": 0.291,
+   "closure_rule": "book group closed only if >= 80% of its words lie in items whose own measured rate is <= 1.25%"
+  },
+  "Virginia books, group 'laws'": {
+   "items": 10,
+   "unmeasured_before": 2,
+   "newly_measured": 1,
+   "still_unmeasured": 1,
+   "pooled_before": {
+    "texts": 8,
+    "aligned_words": 544574,
+    "r": 0.02182,
+    "g": 0.10935
+   },
+   "pooled_after": {
+    "texts": 9,
+    "aligned_words": 547174,
+    "r": 0.02192,
+    "g": 0.10938
+   },
+   "share_of_words_in_measured_items_before": 0.945,
+   "share_of_words_in_measured_items_after": 0.971,
+   "share_of_words_in_items_at_1.25pct_or_less_before": 0.0,
+   "share_of_words_in_items_at_1.25pct_or_less_after": 0.0,
+   "closure_rule": "book group closed only if >= 80% of its words lie in items whose own measured rate is <= 1.25%"
+  }
+ },
+ "texts": {
+  "T068": {
+   "group": "shsp",
+   "n_words": 223408,
+   "aligned_words": 6615,
+   "events_per_word": 0.02434,
+   "wrong_initial": 0.07407,
+   "copies": [
+    "pg:3072",
+    "pg:42315",
+    "pg:43329",
+    "pg:66470"
+   ],
+   "share_of_text_aligned": 0.0296
+  },
+  "T070": {
+   "group": "shsp",
+   "n_words": 134302,
+   "aligned_words": 2235,
+   "events_per_word": 0.01208,
+   "wrong_initial": 0.0613,
+   "copies": [
+    "pg:42315",
+    "pg:58632"
+   ],
+   "share_of_text_aligned": 0.0166
+  },
+  "T071": {
+   "group": "shsp",
+   "n_words": 125254,
+   "aligned_words": 1018,
+   "events_per_word": 0.01572,
+   "wrong_initial": 0.03536,
+   "copies": [
+    "pg:44459"
+   ],
+   "share_of_text_aligned": 0.0081
+  },
+  "T072": {
+   "group": "shsp",
+   "n_words": 139073,
+   "aligned_words": 2622,
+   "events_per_word": 0.0122,
+   "wrong_initial": 0.03432,
+   "copies": [
+    "pg:44459"
+   ],
+   "share_of_text_aligned": 0.0189
+  },
+  "T074": {
+   "group": "shsp",
+   "n_words": 251896,
+   "aligned_words": 1991,
+   "events_per_word": 0.01657,
+   "wrong_initial": 0.03968,
+   "copies": [
+    "pg:3253",
+    "pg:42315",
+    "pg:4361"
+   ],
+   "share_of_text_aligned": 0.0079
+  },
+  "T078": {
+   "group": "shsp",
+   "n_words": 247608,
+   "aligned_words": 1414,
+   "events_per_word": 0.00424,
+   "wrong_initial": 0.01202,
+   "copies": [
+    "pg:10692",
+    "pg:2323",
+    "pg:42315"
+   ],
+   "share_of_text_aligned": 0.0057
+  },
+  "T079": {
+   "group": "shsp",
+   "n_words": 238868,
+   "aligned_words": 1890,
+   "events_per_word": 0.01481,
+   "wrong_initial": 0.04392,
+   "copies": [
+    "pg:42315"
+   ],
+   "share_of_text_aligned": 0.0079
+  },
+  "T080": {
+   "group": "shsp",
+   "n_words": 246383,
+   "aligned_words": 2753,
+   "events_per_word": 0.01562,
+   "wrong_initial": 0.04395,
+   "copies": [
+    "pg:41548"
+   ],
+   "share_of_text_aligned": 0.0112
+  },
+  "V0013": {
+   "group": "va_unsure",
+   "n_words": 38563,
+   "aligned_words": 3162,
+   "events_per_word": 0.01107,
+   "wrong_initial": 0.03163,
+   "copies": [
+    "pg:41983"
+   ],
+   "share_of_text_aligned": 0.082
+  },
+  "V0014": {
+   "group": "va_laws",
+   "n_words": 75203,
+   "aligned_words": 2600,
+   "events_per_word": 0.04308,
+   "wrong_initial": 0.115,
+   "copies": [
+    "pg:74739"
+   ],
+   "share_of_text_aligned": 0.0346
+  },
+  "V0019": {
+   "group": "va_books",
+   "n_words": 67922,
+   "aligned_words": 4210,
+   "events_per_word": 0.01663,
+   "wrong_initial": 0.03492,
+   "copies": [
+    "pg:11089",
+    "pg:54812"
+   ],
+   "share_of_text_aligned": 0.062
+  },
+  "V0059": {
+   "group": "va_books",
+   "n_words": 12239,
+   "aligned_words": 4562,
+   "events_per_word": 0.02784,
+   "wrong_initial": 0.04998,
+   "copies": [
+    "pg:47289"
+   ],
+   "share_of_text_aligned": 0.3727
+  },
+  "V0074": {
+   "group": "va_unsure",
+   "n_words": 44708,
+   "aligned_words": 31519,
+   "events_per_word": 0.01326,
+   "wrong_initial": 0.02757,
+   "copies": [
+    "pg:35508",
+    "pg:40236",
+    "pg:48137",
+    "pg:48138"
+   ],
+   "share_of_text_aligned": 0.705
+  },
+  "V0076": {
+   "group": "va_unsure",
+   "n_words": 214321,
+   "aligned_words": 14531,
+   "events_per_word": 0.02684,
+   "wrong_initial": 0.03792,
+   "copies": [
+    "pg:46995",
+    "pg:48741",
+    "pg:49800",
+    "pg:73863"
+   ],
+   "share_of_text_aligned": 0.0678
+  },
+  "V0096": {
+   "group": "va_books",
+   "n_words": 139431,
+   "aligned_words": 3282,
+   "events_per_word": 0.02834,
+   "wrong_initial": 0.07313,
+   "copies": [
+    "pg:45757",
+    "pg:56313",
+    "pg:70427"
+   ],
+   "share_of_text_aligned": 0.0235
+  },
+  "V0114": {
+   "group": "va_unsure",
+   "n_words": 79034,
+   "aligned_words": 2121,
+   "events_per_word": 0.02546,
+   "wrong_initial": 0.10702,
+   "copies": [
+    "pg:40276"
+   ],
+   "share_of_text_aligned": 0.0268
+  },
+  "V0115": {
+   "group": "va_unsure",
+   "n_words": 105827,
+   "aligned_words": 2068,
+   "events_per_word": 0.02611,
+   "wrong_initial": 0.07157,
+   "copies": [
+    "pg:40276",
+    "pg:51645"
+   ],
+   "share_of_text_aligned": 0.0195
+  },
+  "V0125": {
+   "group": "va_books",
+   "n_words": 440101,
+   "aligned_words": 2361,
+   "events_per_word": 0.02922,
+   "wrong_initial": 0.06057,
+   "copies": [
+    "pg:37240",
+    "pg:5083"
+   ],
+   "share_of_text_aligned": 0.0054
+  },
+  "V0129": {
+   "group": "va_unsure",
+   "n_words": 321354,
+   "aligned_words": 3191,
+   "events_per_word": 0.01442,
+   "wrong_initial": 0.04199,
+   "copies": [
+    "pg:44729",
+    "pg:52442",
+    "pg:54531",
+    "pg:74976"
+   ],
+   "share_of_text_aligned": 0.0099
+  },
+  "V0135": {
+   "group": "va_books",
+   "n_words": 219383,
+   "aligned_words": 1642,
+   "events_per_word": 0.02741,
+   "wrong_initial": 0.05968,
+   "copies": [
+    "pg:47289"
+   ],
+   "share_of_text_aligned": 0.0075
+  },
+  "V0136": {
+   "group": "va_books",
+   "n_words": 216823,
+   "aligned_words": 10760,
+   "events_per_word": 0.02026,
+   "wrong_initial": 0.04526,
+   "copies": [
+    "pg:47289",
+    "pg:54345"
+   ],
+   "share_of_text_aligned": 0.0496
+  },
+  "V3255": {
+   "group": "va_unsure",
+   "n_words": 158873,
+   "aligned_words": 3144,
+   "events_per_word": 0.02163,
+   "wrong_initial": 0.0423,
+   "copies": [
+    "pg:62908"
+   ],
+   "share_of_text_aligned": 0.0198
+  },
+  "V3277": {
+   "group": "va_unsure",
+   "n_words": 160943,
+   "aligned_words": 1848,
+   "events_per_word": 0.01894,
+   "wrong_initial": 0.06061,
+   "copies": [
+    "pg:15679",
+    "pg:15701"
+   ],
+   "share_of_text_aligned": 0.0115
+  },
+  "V3287": {
+   "group": "va_books",
+   "n_words": 35736,
+   "aligned_words": 1063,
+   "events_per_word": 0.01976,
+   "wrong_initial": 0.04139,
+   "copies": [
+    "pg:47289"
+   ],
+   "share_of_text_aligned": 0.0297
+  },
+  "V3311": {
+   "group": "va_unsure",
+   "n_words": 111364,
+   "aligned_words": 111353,
+   "events_per_word": 0.0056,
+   "wrong_initial": 0.01204,
+   "copies": [
+    "pg:71259"
+   ],
+   "share_of_text_aligned": 0.9999
+  },
+  "V3312": {
+   "group": "va_unsure",
+   "n_words": 257382,
+   "aligned_words": 3144,
+   "events_per_word": 0.0299,
+   "wrong_initial": 0.0652,
+   "copies": [
+    "pg:10893",
+    "pg:54345"
+   ],
+   "share_of_text_aligned": 0.0122
+  },
+  "V3313": {
+   "group": "va_unsure",
+   "n_words": 259773,
+   "aligned_words": 3190,
+   "events_per_word": 0.02288,
+   "wrong_initial": 0.07649,
+   "copies": [
+    "pg:40445",
+    "pg:55073"
+   ],
+   "share_of_text_aligned": 0.0123
+  },
+  "V3325": {
+   "group": "va_unsure",
+   "n_words": 113488,
+   "aligned_words": 1307,
+   "events_per_word": 0.00306,
+   "wrong_initial": 0.0023,
+   "copies": [
+    "pg:65981"
+   ],
+   "share_of_text_aligned": 0.0115
+  },
+  "W005.llsp009": {
+   "group": "asp",
+   "n_words": 666160,
+   "aligned_words": 4682,
+   "events_per_word": 0.01965,
+   "wrong_initial": 0.03887,
+   "copies": [
+    "pg:40851",
+    "pg:42413"
+   ],
+   "share_of_text_aligned": 0.007
+  },
+  "W005.llsp014": {
+   "group": "asp",
+   "n_words": 415147,
+   "aligned_words": 6134,
+   "events_per_word": 0.02005,
+   "wrong_initial": 0.03,
+   "copies": [
+    "pg:56035"
+   ],
+   "share_of_text_aligned": 0.0148
+  },
+  "W005.llsp016": {
+   "group": "asp",
+   "n_words": 852228,
+   "aligned_words": 3024,
+   "events_per_word": 0.01687,
+   "wrong_initial": 0.02712,
+   "copies": [
+    "pg:10919",
+    "pg:40851",
+    "pg:47289"
+   ],
+   "share_of_text_aligned": 0.0035
+  },
+  "W005.llsp022": {
+   "group": "asp",
+   "n_words": 1023644,
+   "aligned_words": 1860,
+   "events_per_word": 0.01183,
+   "wrong_initial": 0.02581,
+   "copies": [
+    "pg:11202",
+    "pg:14584"
+   ],
+   "share_of_text_aligned": 0.0018
+  },
+  "W005.llsp029": {
+   "group": "asp",
+   "n_words": 927532,
+   "aligned_words": 33789,
+   "events_per_word": 0.01927,
+   "wrong_initial": 0.04525,
+   "copies": [
+    "pg:47289",
+    "pg:56313"
+   ],
+   "share_of_text_aligned": 0.0364
+  },
+  "W005.llsp030": {
+   "group": "asp",
+   "n_words": 987034,
+   "aligned_words": 7019,
+   "events_per_word": 0.01054,
+   "wrong_initial": 0.06226,
+   "copies": [
+    "pg:43693"
+   ],
+   "share_of_text_aligned": 0.0071
+  },
+  "W005.llsp033": {
+   "group": "asp",
+   "n_words": 958158,
+   "aligned_words": 11301,
+   "events_per_word": 0.00637,
+   "wrong_initial": 0.01088,
+   "copies": [
+    "pg:11202",
+    "pg:44851",
+    "pg:59290"
+   ],
+   "share_of_text_aligned": 0.0118
+  },
+  "W005.llsp035": {
+   "group": "asp",
+   "n_words": 1010441,
+   "aligned_words": 2544,
+   "events_per_word": 0.01101,
+   "wrong_initial": 0.0169,
+   "copies": [
+    "pg:5050",
+    "pg:59290"
+   ],
+   "share_of_text_aligned": 0.0025
+  },
+  "W005.llsp036": {
+   "group": "asp",
+   "n_words": 952684,
+   "aligned_words": 7867,
+   "events_per_word": 0.00877,
+   "wrong_initial": 0.01741,
+   "copies": [
+    "pg:16783",
+    "pg:40499",
+    "pg:40851",
+    "pg:47289"
+   ],
+   "share_of_text_aligned": 0.0083
+  }
+ },
+ "not_measured": {
+  "W005.llsp011": {
+   "group": "asp",
+   "n_words": 796829
+  },
+  "W005.llsp012": {
+   "group": "asp",
+   "n_words": 864362
+  },
+  "W005.llsp013": {
+   "group": "asp",
+   "n_words": 1104540
+  },
+  "W005.llsp015": {
+   "group": "asp",
+   "n_words": 539043
+  },
+  "W005.llsp019": {
+   "group": "asp",
+   "n_words": 888320
+  },
+  "W005.llsp020": {
+   "group": "asp",
+   "n_words": 820571
+  },
+  "W005.llsp021": {
+   "group": "asp",
+   "n_words": 1076451
+  },
+  "W005.llsp025": {
+   "group": "asp",
+   "n_words": 943789
+  },
+  "W005.llsp026": {
+   "group": "asp",
+   "n_words": 961430
+  },
+  "W005.llsp027": {
+   "group": "asp",
+   "n_words": 412295
+  },
+  "W005.llsp031": {
+   "group": "asp",
+   "n_words": 957573
+  },
+  "W005.llsp034": {
+   "group": "asp",
+   "n_words": 829143
+  },
+  "T069": {
+   "group": "shsp",
+   "n_words": 161647
+  },
+  "T073": {
+   "group": "shsp",
+   "n_words": 130132
+  },
+  "T075": {
+   "group": "shsp",
+   "n_words": 248097
+  },
+  "T076": {
+   "group": "shsp",
+   "n_words": 253710
+  },
+  "T077": {
+   "group": "shsp",
+   "n_words": 260424
+  },
+  "V0001": {
+   "group": "va_unsure",
+   "n_words": 69421
+  },
+  "V0002": {
+   "group": "va_unsure",
+   "n_words": 93599
+  },
+  "V0003": {
+   "group": "va_unsure",
+   "n_words": 49073
+  },
+  "V0004": {
+   "group": "va_books",
+   "n_words": 23931
+  },
+  "V0005": {
+   "group": "va_books",
+   "n_words": 52821
+  },
+  "V0006": {
+   "group": "va_books",
+   "n_words": 22978
+  },
+  "V0011": {
+   "group": "va_unsure",
+   "n_words": 23005
+  },
+  "V0012": {
+   "group": "va_books",
+   "n_words": 45741
+  },
+  "V0015": {
+   "group": "va_books",
+   "n_words": 2306
+  },
+  "V0024": {
+   "group": "va_laws",
+   "n_words": 87526
+  },
+  "V0026": {
+   "group": "va_books",
+   "n_words": 13529
+  },
+  "V0027": {
+   "group": "va_unsure",
+   "n_words": 206249
+  },
+  "V0028": {
+   "group": "va_unsure",
+   "n_words": 187772
+  },
+  "V0029": {
+   "group": "va_unsure",
+   "n_words": 210170
+  },
+  "V0030": {
+   "group": "va_unsure",
+   "n_words": 158980
+  },
+  "V0031": {
+   "group": "va_unsure",
+   "n_words": 175574
+  },
+  "V0033": {
+   "group": "va_unsure",
+   "n_words": 157484
+  },
+  "V0035": {
+   "group": "va_books",
+   "n_words": 154456
+  },
+  "V0037": {
+   "group": "va_books",
+   "n_words": 164409
+  },
+  "V0038": {
+   "group": "va_books",
+   "n_words": 9627
+  },
+  "V0039": {
+   "group": "va_books",
+   "n_words": 25818
+  },
+  "V0040": {
+   "group": "va_books",
+   "n_words": 38663
+  },
+  "V0045": {
+   "group": "va_books",
+   "n_words": 18392
+  },
+  "V0046": {
+   "group": "va_unsure",
+   "n_words": 20077
+  },
+  "V0050": {
+   "group": "va_unsure",
+   "n_words": 19175
+  },
+  "V0052": {
+   "group": "va_unsure",
+   "n_words": 92490
+  },
+  "V0057": {
+   "group": "va_books",
+   "n_words": 6247
+  },
+  "V0058": {
+   "group": "va_unsure",
+   "n_words": 2246
+  },
+  "V0060": {
+   "group": "va_books",
+   "n_words": 40291
+  },
+  "V0061": {
+   "group": "va_books",
+   "n_words": 26889
+  },
+  "V0062": {
+   "group": "va_unsure",
+   "n_words": 1909
+  },
+  "V0065": {
+   "group": "va_books",
+   "n_words": 131579
+  },
+  "V0066": {
+   "group": "va_books",
+   "n_words": 290981
+  },
+  "V0067": {
+   "group": "va_unsure",
+   "n_words": 5832
+  },
+  "V0068": {
+   "group": "va_books",
+   "n_words": 128489
+  },
+  "V0069": {
+   "group": "va_books",
+   "n_words": 9557
+  },
+  "V0073": {
+   "group": "va_books",
+   "n_words": 37218
+  },
+  "V0075": {
+   "group": "va_books",
+   "n_words": 33018
+  },
+  "V0079": {
+   "group": "va_books",
+   "n_words": 9907
+  },
+  "V0080": {
+   "group": "va_books",
+   "n_words": 273687
+  },
+  "V0083": {
+   "group": "va_books",
+   "n_words": 81662
+  },
+  "V0084": {
+   "group": "va_books",
+   "n_words": 145159
+  },
+  "V0088": {
+   "group": "va_books",
+   "n_words": 135850
+  },
+  "V0097": {
+   "group": "va_books",
+   "n_words": 131375
+  },
+  "V0098": {
+   "group": "va_unsure",
+   "n_words": 85630
+  },
+  "V0100": {
+   "group": "va_unsure",
+   "n_words": 204857
+  },
+  "V0101": {
+   "group": "va_unsure",
+   "n_words": 184147
+  },
+  "V0102": {
+   "group": "va_unsure",
+   "n_words": 190666
+  },
+  "V0106": {
+   "group": "va_books",
+   "n_words": 42064
+  },
+  "V0107": {
+   "group": "va_books",
+   "n_words": 50122
+  },
+  "V0108": {
+   "group": "va_books",
+   "n_words": 24620
+  },
+  "V0109": {
+   "group": "va_unsure",
+   "n_words": 9396
+  },
+  "V0111": {
+   "group": "va_unsure",
+   "n_words": 3114
+  },
+  "V0112": {
+   "group": "va_books",
+   "n_words": 1603
+  },
+  "V0113": {
+   "group": "va_books",
+   "n_words": 16819
+  },
+  "V0116": {
+   "group": "va_books",
+   "n_words": 33645
+  },
+  "V0124": {
+   "group": "va_books",
+   "n_words": 69559
+  },
+  "V0126": {
+   "group": "va_unsure",
+   "n_words": 108300
+  },
+  "V0127": {
+   "group": "va_books",
+   "n_words": 44617
+  },
+  "V0128": {
+   "group": "va_unsure",
+   "n_words": 348963
+  },
+  "V0131": {
+   "group": "va_books",
+   "n_words": 353963
+  },
+  "V0132": {
+   "group": "va_books",
+   "n_words": 33708
+  },
+  "V0138": {
+   "group": "va_unsure",
+   "n_words": 6542
+  },
+  "V0139": {
+   "group": "va_unsure",
+   "n_words": 14128
+  },
+  "V0140": {
+   "group": "va_unsure",
+   "n_words": 17481
+  },
+  "V0141": {
+   "group": "va_unsure",
+   "n_words": 21380
+  },
+  "V3250": {
+   "group": "va_unsure",
+   "n_words": 25431
+  },
+  "V3253": {
+   "group": "va_books",
+   "n_words": 29077
+  },
+  "V3254": {
+   "group": "va_books",
+   "n_words": 26947
+  },
+  "V3256": {
+   "group": "va_unsure",
+   "n_words": 11805
+  },
+  "V3257": {
+   "group": "va_unsure",
+   "n_words": 2611
+  },
+  "V3258": {
+   "group": "va_books",
+   "n_words": 15923
+  },
+  "V3259": {
+   "group": "va_unsure",
+   "n_words": 13282
+  },
+  "V3261": {
+   "group": "va_unsure",
+   "n_words": 243107
+  },
+  "V3262": {
+   "group": "va_unsure",
+   "n_words": 196389
+  },
+  "V3263": {
+   "group": "va_books",
+   "n_words": 208715
+  },
+  "V3267": {
+   "group": "va_books",
+   "n_words": 212106
+  },
+  "V3278": {
+   "group": "va_unsure",
+   "n_words": 3978
+  },
+  "V3279": {
+   "group": "va_unsure",
+   "n_words": 4006
+  },
+  "V3280": {
+   "group": "va_books",
+   "n_words": 6620
+  },
+  "V3281": {
+   "group": "va_unsure",
+   "n_words": 11072
+  },
+  "V3282": {
+   "group": "va_books",
+   "n_words": 117464
+  },
+  "V3286": {
+   "group": "va_books",
+   "n_words": 6537
+  },
+  "V3306": {
+   "group": "va_books",
+   "n_words": 6764
+  },
+  "V3307": {
+   "group": "va_books",
+   "n_words": 28359
+  },
+  "V3308": {
+   "group": "va_unsure",
+   "n_words": 9463
+  },
+  "V3309": {
+   "group": "va_books",
+   "n_words": 138857
+  },
+  "V3314": {
+   "group": "va_unsure",
+   "n_words": 153389
+  },
+  "V3326": {
+   "group": "va_unsure",
+   "n_words": 16733
+  }
+ }
+}

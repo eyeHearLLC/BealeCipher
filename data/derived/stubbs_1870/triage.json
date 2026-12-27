@@ -1,0 +1,165 @@
+{
+ "target": "B1p2_207",
+ "phrase": "ipsi diligenter, studiose et corditer laborent",
+ "copies": {
+  "onb": {
+   "w1": {
+    "word": 181170,
+    "start": 181170,
+    "z": 5.998,
+    "step_rate": 0.2244,
+    "excess": 0.109,
+    "prose_ok": true,
+    "halves": [
+     {
+      "start": 181170,
+      "z": 3.227,
+      "step_rate": 0.2065,
+      "excess": 0.079,
+      "prose_ok": true
+     },
+     {
+      "start": 181170,
+      "z": 4.66,
+      "step_rate": 0.2436,
+      "excess": 0.1194,
+      "prose_ok": true
+     }
+    ]
+   },
+   "ws": {
+    "word": 181364,
+    "start": 181364,
+    "z": 5.475,
+    "step_rate": 0.2147,
+    "excess": 0.0994,
+    "prose_ok": true,
+    "halves": [
+     {
+      "start": 181370,
+      "z": 2.887,
+      "step_rate": 0.2,
+      "excess": 0.0702,
+      "prose_ok": true
+     },
+     {
+      "start": 181364,
+      "z": 4.535,
+      "step_rate": 0.2436,
+      "excess": 0.1162,
+      "prose_ok": true
+     }
+    ]
+   },
+   "page": [
+    518,
+    500
+   ]
+  },
+  "bsb": {
+   "w1": {
+    "word": 181137,
+    "start": 181137,
+    "z": 5.522,
+    "step_rate": 0.2179,
+    "excess": 0.1006,
+    "prose_ok": true,
+    "halves": [
+     {
+      "start": 181137,
+      "z": 3.221,
+      "step_rate": 0.2065,
+      "excess": 0.079,
+      "prose_ok": true
+     },
+     {
+      "start": 181137,
+      "z": 4.129,
+      "step_rate": 0.2308,
+      "excess": 0.1058,
+      "prose_ok": true
+     }
+    ]
+   },
+   "ws": {
+    "word": 181368,
+    "start": 181368,
+    "z": 5.899,
+    "step_rate": 0.2212,
+    "excess": 0.1074,
+    "prose_ok": true,
+    "halves": [
+     {
+      "start": 181374,
+      "z": 2.853,
+      "step_rate": 0.2,
+      "excess": 0.0694,
+      "prose_ok": true
+     },
+     {
+      "start": 181368,
+      "z": 5.006,
+      "step_rate": 0.2564,
+      "excess": 0.1282,
+      "prose_ok": true
+     }
+    ]
+   },
+   "page": [
+    518,
+    500
+   ]
+  },
+  "1881": {
+   "w1": {
+    "word": 184767,
+    "start": 184767,
+    "z": 5.074,
+    "step_rate": 0.2147,
+    "excess": 0.0921,
+    "prose_ok": true,
+    "halves": [
+     {
+      "start": 184767,
+      "z": 2.951,
+      "step_rate": 0.1935,
+      "excess": 0.0718,
+      "prose_ok": true
+     },
+     {
+      "start": 184767,
+      "z": 3.901,
+      "step_rate": 0.2372,
+      "excess": 0.1002,
+      "prose_ok": true
+     }
+    ]
+   },
+   "ws": {
+    "word": 184976,
+    "start": 184976,
+    "z": 5.395,
+    "step_rate": 0.2212,
+    "excess": 0.0982,
+    "prose_ok": true,
+    "halves": [
+     {
+      "start": 184976,
+      "z": 2.948,
+      "step_rate": 0.1935,
+      "excess": 0.0718,
+      "prose_ok": true
+     },
+     {
+      "start": 184976,
+      "z": 4.517,
+      "step_rate": 0.25,
+      "excess": 0.1162,
+      "prose_ok": true
+     }
+    ]
+   }
+  }
+ },
+ "threshold": 5.96739142461233
+}

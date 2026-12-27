@@ -1,0 +1,854 @@
+{
+ "C01": {
+  "tier": "T4",
+  "shape": "B3",
+  "keyed": true,
+  "a1_true_flag": false,
+  "a1_true_flag_routes": [],
+  "true_flag_a2_pass": false,
+  "claim_correct": false,
+  "false_flags": 1226,
+  "false_claim": false,
+  "best_refined": {
+   "id": 60999,
+   "title": "The Seeder, by Max Williams",
+   "stat": "quad",
+   "start": 1,
+   "z_scan": 0.775,
+   "z_ref": 9.641,
+   "gain": 4.252,
+   "slips": 9
+  },
+  "answer": {
+   "tier": "T4",
+   "gutenberg_id": 10072,
+   "title": "English Housewifery Exemplified, by Elizabeth Moxon",
+   "plaintext_kind": "names",
+   "slip_rate": 0.06172839506172839,
+   "n_slips": 7,
+   "numbered_on": "period edition ecco K106011.000.p5 (English housewifry: Exemplified in above four hundred and fifty receipts, giving; [1752?])",
+   "true_starts": [
+    {
+     "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54",
+     "file": "train-00013-of-00066.parquet",
+     "stream": "w",
+     "start": 44627
+    }
+   ],
+   "start_slack": 0,
+   "edition_changes_in_span": 8,
+   "shape": "B3",
+   "copy_details": [
+    {
+     "dir": "pgen",
+     "shard": "train-00013-of-00066",
+     "slack": 0,
+     "edition_changes_in_span": 8,
+     "changes": [
+      [
+       7,
+       1
+      ],
+      [
+       181,
+       -1
+      ],
+      [
+       462,
+       -1
+      ],
+      [
+       470,
+       1
+      ],
+      [
+       602,
+       1
+      ],
+      [
+       639,
+       1
+      ],
+      [
+       653,
+       1
+      ],
+      [
+       805,
+       1
+      ]
+     ],
+     "offset_profile": [
+      [
+       0,
+       -317
+      ],
+      [
+       7,
+       -316
+      ],
+      [
+       181,
+       -317
+      ],
+      [
+       462,
+       -318
+      ],
+      [
+       470,
+       -317
+      ],
+      [
+       602,
+       -316
+      ],
+      [
+       639,
+       -315
+      ],
+      [
+       653,
+       -314
+      ],
+      [
+       805,
+       -313
+      ]
+     ],
+     "matched_share": 0.9775051124744376,
+     "gap_before": 0,
+     "gap_after": 0,
+     "share_right_no_slip_correction": 0.05663430420711974
+    }
+   ],
+   "other_cached_ids_same_work": [],
+   "key_span_words": 978,
+   "verification": {
+    "letters": 618,
+    "reproduced": 615,
+    "wrong": 0,
+    "letters_key_cannot_supply": 3,
+    "numbers_naming_two_words": 0
+   },
+   "share_right_on_gutenberg_copy_no_slip_correction": [
+    0.05663430420711974
+   ],
+   "containment_5gram": 0.839,
+   "notes": "offset_profile in copy_details: [key word offset, cached position minus period position] wherever the offset changes inside the span; a constant-offset start fits one segment at a time; passage_in_other_stream gives where the same passage starts in the host's other hyphen stream (a range: hyphenated words inside the span shift it); the key was numbered on the stream in true_starts",
+   "passage_in_other_stream": [
+    {
+     "source": "hf:AdhyanshVerma/pg-en@8be17abb6b54",
+     "file": "train-00013-of-00066.parquet",
+     "stream": "wh",
+     "start_min": 45131,
+     "start_max": 45140,
+     "probe_hits": 16
+    }
+   ],
+   "cache_content_search": {
+    "method": "exact runs of 16 word initials from the key span searched in every cached w and wh stream",
+    "probes": 20,
+    "books_with_hits": [
+     10072
+    ],
+    "host_stream_implied_starts": [
+     44627,
+     44631
+    ]
+   }
+  }
+ },
+ "C02": {
+  "tier": "T3",
+  "shape": "B3",
+  "keyed": true,
+  "a1_true_flag": false,
+  "a1_true_flag_routes": [],
+  "true_flag_a2_pass": false,
+  "claim_correct": false,
+  "false_flags": 1218,
+  "false_claim": false,
+  "best_refined": {
+   "id": 26660,
+   "title": "",
+   "stat": "quad",
+   "start": 4,
+   "z_scan": 1.602,
+   "z_ref": 4.925,
+   "gain": 3.323,
+   "slips": 9
+  },
+  "answer": {
+   "tier": "T3",
+   "gutenberg_id": 38556,
+   "title": "Historic Waterways--Six Hundred Miles of Canoeing Down the Rock, Fox, and Wisconsin Rivers, by Reuben Gold Thwaites",
+   "plaintext_kind": "names",
+   "slip_rate": 0.06172839506172839,
+   "n_slips": 5,
+   "numbered_on": "cache copy",
+   "true_starts": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00045-of-00052-bbb08eac7b16b553.parquet",
+     "stream": "w",
+     "start": 4771
+    }
+   ],
+   "start_slack": 0,
+   "edition_changes_in_span": null,
+   "shape": "B3",
+   "copy_details": [
+    {
+     "dir": "manu",
+     "shard": "en-00045-of-00052-bbb08eac7b16b553",
+     "numbered_copy": true,
+     "slack": 0,
+     "share_right_no_slip_correction": 0.3559870550161812
+    }
+   ],
+   "other_cached_ids_same_work": [],
+   "key_span_words": 978,
+   "verification": {
+    "letters": 618,
+    "reproduced": 608,
+    "wrong": 0,
+    "letters_key_cannot_supply": 10,
+    "numbers_naming_two_words": 6
+   },
+   "notes": "passage_in_other_stream gives where the same passage starts in the host's other hyphen stream (a range: hyphenated words inside the span shift it); the key was numbered on the stream in true_starts",
+   "passage_in_other_stream": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00045-of-00052-bbb08eac7b16b553.parquet",
+     "stream": "wh",
+     "start_min": 4865,
+     "start_max": 4908,
+     "probe_hits": 8
+    }
+   ],
+   "cache_content_search": {
+    "method": "exact runs of 16 word initials from the key span searched in every cached w and wh stream",
+    "probes": 10,
+    "books_with_hits": [
+     38556
+    ],
+    "host_stream_implied_starts": [
+     4771,
+     4771
+    ]
+   }
+  }
+ },
+ "C03": {
+  "tier": "T1",
+  "shape": "B1_part2",
+  "keyed": true,
+  "a1_true_flag": true,
+  "a1_true_flag_routes": [
+   "scan"
+  ],
+  "true_flag_a2_pass": true,
+  "claim_correct": true,
+  "false_flags": 1083,
+  "false_claim": false,
+  "best_refined": {
+   "id": 15618,
+   "title": "The Loving Ballad of Lord Bateman, by Charles Dickens and William Makepeace Thackeray",
+   "stat": "quad_hs",
+   "start": 1,
+   "z_scan": 0.0,
+   "z_ref": 829471008570.631,
+   "gain": 391826815160.525,
+   "slips": 4
+  },
+  "answer": {
+   "tier": "T1",
+   "gutenberg_id": 23469,
+   "title": "A History of the Four Georges, Volume 1 of 4, by Justin McCarthy",
+   "plaintext_kind": "prose",
+   "slip_rate": 0.0,
+   "n_slips": 0,
+   "numbered_on": "cache copy",
+   "true_starts": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00046-of-00052-fbf5b6f877101255.parquet",
+     "stream": "wh",
+     "start": 76901
+    }
+   ],
+   "start_slack": 0,
+   "edition_changes_in_span": null,
+   "shape": "B1_part2",
+   "copy_details": [
+    {
+     "dir": "manu",
+     "shard": "en-00046-of-00052-fbf5b6f877101255",
+     "numbered_copy": true,
+     "slack": 0,
+     "share_right_no_slip_correction": 1.0
+    }
+   ],
+   "other_cached_ids_same_work": [],
+   "key_span_words": 2906,
+   "verification": {
+    "letters": 314,
+    "reproduced": 314,
+    "wrong": 0,
+    "letters_key_cannot_supply": 0,
+    "numbers_naming_two_words": 0
+   },
+   "notes": "passage_in_other_stream gives where the same passage starts in the host's other hyphen stream (a range: hyphenated words inside the span shift it); the key was numbered on the stream in true_starts",
+   "passage_in_other_stream": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00046-of-00052-fbf5b6f877101255.parquet",
+     "stream": "w",
+     "start_min": 76415,
+     "start_max": 76429,
+     "probe_hits": 10
+    }
+   ],
+   "cache_content_search": {
+    "method": "exact runs of 16 word initials from the key span searched in every cached w and wh stream",
+    "probes": 10,
+    "books_with_hits": [
+     23469
+    ],
+    "host_stream_implied_starts": [
+     76901,
+     76901
+    ]
+   }
+  }
+ },
+ "C04": {
+  "tier": "T2",
+  "shape": "B1_part2",
+  "keyed": true,
+  "a1_true_flag": false,
+  "a1_true_flag_routes": [],
+  "true_flag_a2_pass": false,
+  "claim_correct": false,
+  "false_flags": 1085,
+  "false_claim": false,
+  "best_refined": {
+   "id": 70347,
+   "title": "Momentum, by Charles Dye",
+   "stat": "quad_hs",
+   "start": 1,
+   "z_scan": 0.0,
+   "z_ref": 352946653243.429,
+   "gain": 235934579487.399,
+   "slips": 2
+  },
+  "answer": {
+   "tier": "T2",
+   "gutenberg_id": 45719,
+   "title": "Arundel, by Edward Frederic Benson",
+   "plaintext_kind": "prose",
+   "slip_rate": 0.06172839506172839,
+   "n_slips": 20,
+   "numbered_on": "cache copy",
+   "true_starts": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00051-of-00052-416e3a1d8d8e7d86.parquet",
+     "stream": "w",
+     "start": 46472
+    }
+   ],
+   "start_slack": 0,
+   "edition_changes_in_span": null,
+   "shape": "B1_part2",
+   "copy_details": [
+    {
+     "dir": "manu",
+     "shard": "en-00051-of-00052-416e3a1d8d8e7d86",
+     "numbered_copy": true,
+     "slack": 0,
+     "share_right_no_slip_correction": 0.4140127388535032
+    }
+   ],
+   "other_cached_ids_same_work": [],
+   "key_span_words": 2948,
+   "verification": {
+    "letters": 314,
+    "reproduced": 314,
+    "wrong": 0,
+    "letters_key_cannot_supply": 0,
+    "numbers_naming_two_words": 43
+   },
+   "notes": "passage_in_other_stream gives where the same passage starts in the host's other hyphen stream (a range: hyphenated words inside the span shift it); the key was numbered on the stream in true_starts",
+   "passage_in_other_stream": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00051-of-00052-416e3a1d8d8e7d86.parquet",
+     "stream": "wh",
+     "start_min": 46915,
+     "start_max": 46940,
+     "probe_hits": 10
+    }
+   ],
+   "cache_content_search": {
+    "method": "exact runs of 16 word initials from the key span searched in every cached w and wh stream",
+    "probes": 10,
+    "books_with_hits": [
+     45719
+    ],
+    "host_stream_implied_starts": [
+     46472,
+     46472
+    ]
+   }
+  }
+ },
+ "C05": {
+  "tier": "T2",
+  "shape": "B3",
+  "keyed": true,
+  "a1_true_flag": true,
+  "a1_true_flag_routes": [
+   "refine",
+   "scan"
+  ],
+  "true_flag_a2_pass": true,
+  "claim_correct": true,
+  "false_flags": 1235,
+  "false_claim": false,
+  "best_refined": {
+   "id": 43904,
+   "title": "Mystery Wings, by Roy J. Snell",
+   "stat": "quad_hs",
+   "start": 4327,
+   "z_scan": 8.887,
+   "z_ref": 15.206,
+   "gain": 6.32,
+   "slips": 4
+  },
+  "answer": {
+   "tier": "T2",
+   "gutenberg_id": 43904,
+   "title": "Mystery Wings, by Roy J. Snell",
+   "plaintext_kind": "prose",
+   "slip_rate": 0.06172839506172839,
+   "n_slips": 6,
+   "numbered_on": "cache copy",
+   "true_starts": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00001-of-00052-5c2b3fd5e60f0124.parquet",
+     "stream": "wh",
+     "start": 4326
+    }
+   ],
+   "start_slack": 0,
+   "edition_changes_in_span": null,
+   "shape": "B3",
+   "copy_details": [
+    {
+     "dir": "manu",
+     "shard": "en-00001-of-00052-5c2b3fd5e60f0124",
+     "numbered_copy": true,
+     "slack": 0,
+     "share_right_no_slip_correction": 0.11326860841423948
+    }
+   ],
+   "other_cached_ids_same_work": [],
+   "key_span_words": 997,
+   "verification": {
+    "letters": 618,
+    "reproduced": 616,
+    "wrong": 0,
+    "letters_key_cannot_supply": 2,
+    "numbers_naming_two_words": 19
+   },
+   "notes": "passage_in_other_stream gives where the same passage starts in the host's other hyphen stream (a range: hyphenated words inside the span shift it); the key was numbered on the stream in true_starts",
+   "passage_in_other_stream": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00001-of-00052-5c2b3fd5e60f0124.parquet",
+     "stream": "w",
+     "start_min": 4297,
+     "start_max": 4303,
+     "probe_hits": 9
+    }
+   ],
+   "cache_content_search": {
+    "method": "exact runs of 16 word initials from the key span searched in every cached w and wh stream",
+    "probes": 10,
+    "books_with_hits": [
+     43904
+    ],
+    "host_stream_implied_starts": [
+     4326,
+     4326
+    ]
+   }
+  }
+ },
+ "C06": {
+  "tier": "T3",
+  "shape": "B3",
+  "keyed": true,
+  "a1_true_flag": true,
+  "a1_true_flag_routes": [
+   "scan"
+  ],
+  "true_flag_a2_pass": true,
+  "claim_correct": true,
+  "false_flags": 1221,
+  "false_claim": false,
+  "best_refined": {
+   "id": 54713,
+   "title": "A Treatise on the Diseases Produced By Onanism, Masturbation, Self-Pollution, and other excesses, by L\u00e9opold Deslandes",
+   "stat": "quad",
+   "start": 38717,
+   "z_scan": 5.993,
+   "z_ref": 9.077,
+   "gain": 3.084,
+   "slips": 4
+  },
+  "answer": {
+   "tier": "T3",
+   "gutenberg_id": 54713,
+   "title": "A Treatise on the Diseases Produced By Onanism, Masturbation, Self-Pollution, and other excesses, by L\u00e9opold Deslandes",
+   "plaintext_kind": "names",
+   "slip_rate": 0.06172839506172839,
+   "n_slips": 6,
+   "numbered_on": "cache copy",
+   "true_starts": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00034-of-00052-0f04bcad9d91ea41.parquet",
+     "stream": "wh",
+     "start": 38789
+    }
+   ],
+   "start_slack": 0,
+   "edition_changes_in_span": null,
+   "shape": "B3",
+   "copy_details": [
+    {
+     "dir": "manu",
+     "shard": "en-00034-of-00052-0f04bcad9d91ea41",
+     "numbered_copy": true,
+     "slack": 0,
+     "share_right_no_slip_correction": 0.08414239482200647
+    }
+   ],
+   "other_cached_ids_same_work": [],
+   "key_span_words": 988,
+   "verification": {
+    "letters": 618,
+    "reproduced": 594,
+    "wrong": 0,
+    "letters_key_cannot_supply": 24,
+    "numbers_naming_two_words": 10
+   },
+   "notes": "passage_in_other_stream gives where the same passage starts in the host's other hyphen stream (a range: hyphenated words inside the span shift it); the key was numbered on the stream in true_starts",
+   "passage_in_other_stream": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00034-of-00052-0f04bcad9d91ea41.parquet",
+     "stream": "w",
+     "start_min": 38715,
+     "start_max": 38717,
+     "probe_hits": 10
+    }
+   ],
+   "cache_content_search": {
+    "method": "exact runs of 16 word initials from the key span searched in every cached w and wh stream",
+    "probes": 10,
+    "books_with_hits": [
+     54713
+    ],
+    "host_stream_implied_starts": [
+     38789,
+     38789
+    ]
+   }
+  }
+ },
+ "C07": {
+  "tier": "T4",
+  "shape": "B3",
+  "keyed": true,
+  "a1_true_flag": false,
+  "a1_true_flag_routes": [],
+  "true_flag_a2_pass": false,
+  "claim_correct": false,
+  "false_flags": 1218,
+  "false_claim": false,
+  "best_refined": {
+   "id": 30911,
+   "title": "The Demi-Urge, by Thomas Michael Disch",
+   "stat": "quad",
+   "start": 4,
+   "z_scan": 1.476,
+   "z_ref": 5.116,
+   "gain": 3.64,
+   "slips": 5
+  },
+  "answer": {
+   "tier": "T4",
+   "gutenberg_id": 64701,
+   "title": "The Romance of the Forest, by Ann Ward Radcliffe",
+   "plaintext_kind": "names",
+   "slip_rate": 0.06172839506172839,
+   "n_slips": 7,
+   "numbered_on": "period edition ecco K008158.001.p5 (The romance of the forest: interspersed with some pieces of poetry. By the autho; 1792.)",
+   "true_starts": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00015-of-00052-9a9fd49be8a70a6c.parquet",
+     "stream": "wh",
+     "start": 34454
+    }
+   ],
+   "start_slack": 0,
+   "edition_changes_in_span": 2,
+   "shape": "B3",
+   "copy_details": [
+    {
+     "dir": "manu",
+     "shard": "en-00015-of-00052-9a9fd49be8a70a6c",
+     "slack": 0,
+     "edition_changes_in_span": 2,
+     "changes": [
+      [
+       399,
+       -2
+      ],
+      [
+       502,
+       1
+      ]
+     ],
+     "offset_profile": [
+      [
+       0,
+       -33
+      ],
+      [
+       399,
+       -35
+      ],
+      [
+       502,
+       -34
+      ]
+     ],
+     "matched_share": 0.9861111111111112,
+     "gap_before": 0,
+     "gap_after": 0,
+     "share_right_no_slip_correction": 0.5598705501618123
+    }
+   ],
+   "other_cached_ids_same_work": [],
+   "key_span_words": 1008,
+   "verification": {
+    "letters": 618,
+    "reproduced": 618,
+    "wrong": 0,
+    "letters_key_cannot_supply": 0,
+    "numbers_naming_two_words": 29
+   },
+   "share_right_on_gutenberg_copy_no_slip_correction": [
+    0.5598705501618123
+   ],
+   "containment_5gram": 0.9617,
+   "notes": "offset_profile in copy_details: [key word offset, cached position minus period position] wherever the offset changes inside the span; a constant-offset start fits one segment at a time; passage_in_other_stream gives where the same passage starts in the host's other hyphen stream (a range: hyphenated words inside the span shift it); the key was numbered on the stream in true_starts",
+   "passage_in_other_stream": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00015-of-00052-9a9fd49be8a70a6c.parquet",
+     "stream": "w",
+     "start_min": 34397,
+     "start_max": 34400,
+     "probe_hits": 20
+    }
+   ],
+   "cache_content_search": {
+    "method": "exact runs of 16 word initials from the key span searched in every cached w and wh stream",
+    "probes": 20,
+    "books_with_hits": [
+     64701
+    ],
+    "host_stream_implied_starts": [
+     34452,
+     34454
+    ]
+   }
+  }
+ },
+ "C08": {
+  "tier": "T1",
+  "shape": "B3",
+  "keyed": true,
+  "a1_true_flag": true,
+  "a1_true_flag_routes": [
+   "scan"
+  ],
+  "true_flag_a2_pass": true,
+  "claim_correct": true,
+  "false_flags": 1225,
+  "false_claim": false,
+  "best_refined": {
+   "id": 60999,
+   "title": "The Seeder, by Max Williams",
+   "stat": "quad",
+   "start": 1,
+   "z_scan": 0.902,
+   "z_ref": 14.024,
+   "gain": 9.296,
+   "slips": 7
+  },
+  "answer": {
+   "tier": "T1",
+   "gutenberg_id": 57147,
+   "title": "Scott Burton and the Timber Thieves, by Edward G. Cheyney",
+   "plaintext_kind": "prose",
+   "slip_rate": 0.0,
+   "n_slips": 0,
+   "numbered_on": "cache copy",
+   "true_starts": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00043-of-00052-545c5249d7f68142.parquet",
+     "stream": "wh",
+     "start": 24763
+    }
+   ],
+   "start_slack": 0,
+   "edition_changes_in_span": null,
+   "shape": "B3",
+   "copy_details": [
+    {
+     "dir": "manu",
+     "shard": "en-00043-of-00052-545c5249d7f68142",
+     "numbered_copy": true,
+     "slack": 0,
+     "share_right_no_slip_correction": 0.9902912621359223
+    }
+   ],
+   "other_cached_ids_same_work": [],
+   "key_span_words": 975,
+   "verification": {
+    "letters": 618,
+    "reproduced": 612,
+    "wrong": 0,
+    "letters_key_cannot_supply": 6,
+    "numbers_naming_two_words": 0
+   },
+   "notes": "passage_in_other_stream gives where the same passage starts in the host's other hyphen stream (a range: hyphenated words inside the span shift it); the key was numbered on the stream in true_starts",
+   "passage_in_other_stream": [
+    {
+     "source": "hf:manu/project_gutenberg@164853d21406",
+     "file": "en-00043-of-00052-545c5249d7f68142.parquet",
+     "stream": "w",
+     "start_min": 24701,
+     "start_max": 24701,
+     "probe_hits": 10
+    }
+   ],
+   "cache_content_search": {
+    "method": "exact runs of 16 word initials from the key span searched in every cached w and wh stream",
+    "probes": 10,
+    "books_with_hits": [
+     57147
+    ],
+    "host_stream_implied_starts": [
+     24763,
+     24763
+    ]
+   }
+  }
+ },
+ "C09": {
+  "tier": "decoy",
+  "shape": "B1_part2",
+  "keyed": false,
+  "a1_true_flag": false,
+  "a1_true_flag_routes": [],
+  "true_flag_a2_pass": false,
+  "claim_correct": false,
+  "false_flags": 1084,
+  "false_claim": false,
+  "best_refined": {
+   "id": 34651,
+   "title": "Let's Use Soybeans, by Anonymous",
+   "stat": "quad",
+   "start": 1,
+   "z_scan": 0.0,
+   "z_ref": 379102844134.022,
+   "gain": 332847615913.563,
+   "slips": 2
+  },
+  "answer": {
+   "tier": "decoy",
+   "gutenberg_id": null,
+   "title": "The Old Farm House (Laing, Caroline H. Butler (1804-1892); 1855)",
+   "plaintext_kind": "names",
+   "slip_rate": 0.06172839506172839,
+   "n_slips": 25,
+   "numbered_on": "text outside the stream cache: wright VAC7036, stream setting w, start word 55349",
+   "true_starts": [],
+   "start_slack": 0,
+   "edition_changes_in_span": null,
+   "shape": "B1_part2",
+   "decoy_kind": "genuinely keyed to a text that is not in the stream cache",
+   "key_span_words": 2904,
+   "verification": {
+    "letters": 314,
+    "reproduced": 314,
+    "wrong": 0,
+    "letters_key_cannot_supply": 0,
+    "numbers_naming_two_words": 17
+   },
+   "notes": "the key text was checked against the cache index by title and author (see review.json, dbwork); an exact search of every cached stream for 20 runs of 16 word initials of the key span found none",
+   "cache_content_search": {
+    "method": "exact runs of 16 word initials from the key span searched in every cached w and wh stream",
+    "probes": 20,
+    "books_with_hits": []
+   }
+  }
+ },
+ "C10": {
+  "tier": "decoy",
+  "shape": "B3",
+  "keyed": false,
+  "a1_true_flag": false,
+  "a1_true_flag_routes": [],
+  "true_flag_a2_pass": false,
+  "claim_correct": false,
+  "false_flags": 1225,
+  "false_claim": false,
+  "best_refined": {
+   "id": 48724,
+   "title": "Christmas Stories, by Eugene Field and Clement Clarke Moore",
+   "stat": "quad_hs",
+   "start": 33,
+   "z_scan": 1.913,
+   "z_ref": 5.209,
+   "gain": 3.297,
+   "slips": 11
+  },
+  "answer": {
+   "tier": "decoy",
+   "gutenberg_id": null,
+   "title": null,
+   "plaintext_kind": null,
+   "slip_rate": null,
+   "n_slips": null,
+   "numbered_on": null,
+   "true_starts": [],
+   "start_slack": 0,
+   "edition_changes_in_span": null,
+   "shape": "B3",
+   "decoy_kind": "invented sequence, no key",
+   "notes": "fabrication model F (beale.b3_fabrication_model.sim_fab) at the posterior medians of results/B3_fabrication_model.json for this shape; no key text and no plaintext exist"
+  }
+ }
+}

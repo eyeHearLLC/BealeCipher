@@ -1,0 +1,66 @@
+2026-12-06 10:09:06 IS posterior B3: F eps 2.5 n 977 ESS 213, G_table_E eps 2.5 n 255 ESS 145, G_table_N eps 2.5 n 195 ESS 120
+2026-12-06 10:12:00 pinned refit B3 G_table_E: nearest 500 of 1000000, distance 0/50/100% = 2.51 3.58 3.80; gamma median 0.243
+2026-12-06 10:15:15 pinned refit B3 G_table_N: nearest 500 of 1000000, distance 0/50/100% = 2.82 3.96 4.14; gamma median 0.290
+2026-12-06 10:15:18 IS posterior B1P2: F eps 2.5 n 811 ESS 166, G_table_E eps 2.75 n 475 ESS 158, G_table_N eps 2.75 n 512 ESS 128
+2026-12-06 10:17:00 pinned refit B1P2 G_table_E: nearest 500 of 1000000, distance 0/50/100% = 2.81 4.16 4.37; gamma median 0.072
+2026-12-06 10:18:43 pinned refit B1P2 G_table_N: nearest 500 of 1000000, distance 0/50/100% = 2.76 4.22 4.45; gamma median 0.081
+2026-12-06 10:20:18 B2 habits: nearest 1000 of 400000; distance 6.66 .. 9.29; gamma median 0.203, dmin 5, a_rec 0.36, a10 0.06
+2026-12-06 10:23:01 B2 habits (with marker weight mu): nearest 1000 of 400000; distance 2.56 .. 4.65; gamma median 0.235, mu 4.51, dmin 5, a_rec 0.33, a10 0.38
+2026-12-06 10:26:01 design N1: 200000 pairs done (149s)
+2026-12-06 10:26:11 design N2: 200000 pairs done (158s)
+2026-12-06 10:26:43 design N2E: 50000 pairs done (41s)
+2026-12-06 10:26:51 design N2N: 50000 pairs done (40s)
+2026-12-06 10:27:24 design N2o: 50000 pairs done (41s)
+2026-12-06 10:28:02 design N1_E6.5: 50000 pairs done (71s)
+2026-12-06 10:28:51 design N1_E13: 50000 pairs done (87s)
+2026-12-06 10:29:58 design N2_E6.5: 50000 pairs done (66s)
+2026-12-06 10:30:03 design N1_E26: 50000 pairs done (121s)
+2026-12-06 10:31:23 design N2_E13: 50000 pairs done (80s)
+2026-12-06 10:31:41 design N2_E26: 50000 pairs done (103s)
+2026-12-06 10:31:53 design N2E_E13: 20000 pairs done (30s)
+2026-12-06 10:32:11 design N2N_E13: 20000 pairs done (30s)
+2026-12-06 10:32:25 design N2o_E13: 20000 pairs done (31s)
+2026-12-06 10:32:51 design R207_N1: 50000 pairs done (40s)
+2026-12-06 10:33:05 design R207_N2: 50000 pairs done (40s)
+2026-12-06 10:33:21 design Rp1B3_N1: 50000 pairs done (30s)
+2026-12-06 10:33:41 design Rp1B3_N2: 50000 pairs done (36s)
+2026-12-06 10:34:09 design RB2B3_N1: 50000 pairs done (48s)
+2026-12-06 10:34:25 design RB2B3_N2: 50000 pairs done (44s)
+2026-12-06 10:34:45 design RB2p1_N1: 50000 pairs done (37s)
+2026-12-06 10:35:03 design RB2p1_N2: 50000 pairs done (38s)
+2026-12-06 10:36:46 design W0: 50000 pairs done (121s)
+2026-12-06 10:37:08 design W: 50000 pairs done (125s)
+2026-12-06 10:37:23 adequacy B3/F: FIT p<0.05 0/10, held p<0.05 1/23, distinct sim 258+-27 real 263
+2026-12-06 10:37:23 adequacy B3/G_table_pinned_mix: FIT p<0.05 2/10, held p<0.05 5/23, distinct sim 227+-18 real 263
+2026-12-06 10:37:23 adequacy B3/G_table_override_mix: FIT p<0.05 0/10, held p<0.05 6/23, distinct sim 231+-23 real 263
+2026-12-06 10:37:23 adequacy B1P2/F: FIT p<0.05 0/10, held p<0.05 4/23, distinct sim 206+-14 real 215
+2026-12-06 10:37:23 adequacy B1P2/G_table_pinned_mix: FIT p<0.05 2/10, held p<0.05 8/23, distinct sim 217+-13 real 215
+2026-12-06 10:37:23 adequacy B1P2/G_table_override_mix: FIT p<0.05 1/10, held p<0.05 7/23, distinct sim 203+-14 real 215
+2026-12-06 10:37:23 adequacy B2/table_with_marker_weight: FIT p<0.05 2/10, held p<0.05 6/23, distinct sim 216+-22 real 180
+2026-12-06 10:38:41 controls rerun with secondary statistic S1L added (chunks deleted; no real pair scored)
+2026-12-06 10:42:36 design N1: 200000 pairs done (234s)
+2026-12-06 10:42:49 design N2: 200000 pairs done (245s)
+2026-12-06 10:43:34 design N2E: 50000 pairs done (58s)
+2026-12-06 10:43:45 design N2N: 50000 pairs done (56s)
+2026-12-06 10:44:21 design N2o: 50000 pairs done (47s)
+2026-12-06 10:44:53 design N1_E6.5: 50000 pairs done (68s)
+2026-12-06 10:47:19 design N1_E13: 50000 pairs done (178s)
+2026-12-06 10:48:31 design N1_E26: 50000 pairs done (217s)
+2026-12-06 10:48:41 design N2_E6.5: 50000 pairs done (82s)
+2026-12-06 10:50:07 design N2_E13: 50000 pairs done (97s)
+2026-12-06 10:50:44 design N2_E26: 50000 pairs done (123s)
+2026-12-06 10:50:48 design N2E_E13: 20000 pairs done (41s)
+2026-12-06 10:51:20 design N2N_E13: 20000 pairs done (37s)
+2026-12-06 10:51:25 design N2o_E13: 20000 pairs done (37s)
+2026-12-06 10:52:18 design R207_N1: 50000 pairs done (58s)
+2026-12-06 10:52:26 design R207_N2: 50000 pairs done (61s)
+2026-12-06 10:53:02 design Rp1B3_N1: 50000 pairs done (44s)
+2026-12-06 10:53:13 design Rp1B3_N2: 50000 pairs done (47s)
+2026-12-06 10:54:05 design RB2B3_N1: 50000 pairs done (63s)
+2026-12-06 10:54:18 design RB2B3_N2: 50000 pairs done (65s)
+2026-12-06 10:55:02 design RB2p1_N1: 50000 pairs done (56s)
+2026-12-06 10:55:12 design RB2p1_N2: 50000 pairs done (53s)
+2026-12-06 10:56:33 design W0: 50000 pairs done (91s)
+2026-12-06 10:56:44 design W: 50000 pairs done (93s)
+2026-12-06 10:57:11 froze data/derived/shared_pool_null/frozen.json sha 603281ac30bbb09a8bd297c38e6d9f8fba55cb76
+2026-12-06 10:57:50 real pass done; H264 band: too weak to decide

@@ -1,0 +1,1396 @@
+{
+ "workstream": "M8.83 (H301) phase 2",
+ "t": "2026-12-10 20:37:39",
+ "preregistration": {
+  "workstream": "M8.83 (H301) phase 2",
+  "written_utc": "2026-12-10",
+  "ocr": {
+   "tesseract": "5.5.5",
+   "leptonica": "1.87.0",
+   "openjp2": "2.5.4",
+   "model": "/opt/homebrew/share/tessdata/eng.traineddata",
+   "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+   "args": [
+    "--oem",
+    "1",
+    "--psm",
+    "3",
+    "-l",
+    "eng",
+    "-c",
+    "hocr_char_boxes=1",
+    "hocr"
+   ],
+   "preprocessing": "none",
+   "parallel": 2,
+   "allowed_change": "one change of resolution or psm, decided by eye on the two Petersburg issues only, recorded before any reference measurement"
+  },
+  "reader": "m853_news_columns columns_fix (imported unchanged); baseline tesseract block order",
+  "measure": "m844 _news_index/_news_hits/_news_windows + m853 rate_summary; archive OCR from m853 stored windows (columns_fix, archive); bootstrap over issues 2000, seed 883",
+  "hand_check": {
+   "windows": 10,
+   "max_per_issue": 1,
+   "seed": 883,
+   "second_projection_if_hand_vs_auto_differs_by": 0.25
+  },
+  "projection": {
+   "arm": "m844 cmd_controls m_syn, noise parameters replaced by measured pooled tesseract (r, g, mix)",
+   "conv": "hs1",
+   "pool_shard": -6,
+   "B3": {
+    "trials": 200,
+    "trials_at_interval_ends": 100,
+    "threshold": 7.34,
+    "also": [
+     6.52,
+     8.385
+    ]
+   },
+   "B1_part2": {
+    "trials": 200,
+    "threshold": 7.77
+   },
+   "calibration": {
+    "target": "B3",
+    "trials": 100,
+    "rate": "archive columns_fix measured on the same 20 issues"
+   },
+   "curve": {
+    "target": "B3",
+    "trials": 60,
+    "r": [
+     0.005,
+     0.01,
+     0.015,
+     0.02,
+     0.03,
+     0.04,
+     0.06
+    ]
+   },
+   "natural_check": "m853 held-out natural trials with id in {V1096, V1365} (27), same seeds, on tesseract columns_fix text"
+  },
+  "gate": {
+   "statistic": "projected pooled B3 power, point estimate, rz >= 7.34",
+   "value": 0.5,
+   "if_met": "bulk-fetch proposal with exact sizes and a subset option for the coordinator; nothing fetched",
+   "if_not": "no proposal; too weak to decide"
+  }
+ },
+ "measure": {
+  "issues_measured": [
+   "V0236",
+   "V0264",
+   "V0424",
+   "V0464",
+   "V0661",
+   "V0663",
+   "V0707",
+   "V0709",
+   "V0799",
+   "V0840",
+   "V1096",
+   "V1113",
+   "V1141",
+   "V1143",
+   "V1365",
+   "V1366",
+   "V1704",
+   "V1866",
+   "V2027",
+   "V2239"
+  ],
+  "pooled": {
+   "tess_cols": {
+    "r": 0.078,
+    "g": 0.10539,
+    "mix": {
+     "split": 0.5735350685985382,
+     "merge": 0.37466341838697265,
+     "drop": 0.014360815489165275,
+     "insert": 0.03744069752532376
+    },
+    "words": 4449,
+    "summary": {
+     "aligned_words": 4449,
+     "aligned_words_all_windows": 4713,
+     "event_rate": 0.078,
+     "wrong_first_letter": 0.10539,
+     "words_read_exactly": 0.6116,
+     "mix": {
+      "split": 0.04473,
+      "merge": 0.02922,
+      "drop": 0.00112,
+      "insert": 0.00292,
+      "drop_run": 0.0,
+      "insert_run": 0.0
+     }
+    }
+   },
+   "tess_plain": {
+    "r": 0.0774,
+    "g": 0.08085,
+    "mix": {
+     "split": 0.47338501291989665,
+     "merge": 0.3666666666666667,
+     "drop": 0.1,
+     "insert": 0.059948320413436694
+    },
+    "words": 1938,
+    "summary": {
+     "aligned_words": 1938,
+     "aligned_words_all_windows": 2204,
+     "event_rate": 0.0774,
+     "wrong_first_letter": 0.08085,
+     "words_read_exactly": 0.6362,
+     "mix": {
+      "split": 0.03664,
+      "merge": 0.02838,
+      "drop": 0.00671,
+      "insert": 0.00361,
+      "drop_run": 0.0,
+      "insert_run": 0.00206
+     }
+    }
+   },
+   "columns_fix": {
+    "r": 0.08046,
+    "g": 0.0987,
+    "mix": {
+     "split": 0.5300770569226945,
+     "merge": 0.3759632115336813,
+     "drop": 0.022557792692020878,
+     "insert": 0.07140193885160329
+    },
+    "words": 3306,
+    "summary": {
+     "aligned_words": 3306,
+     "aligned_words_all_windows": 3667,
+     "event_rate": 0.08046,
+     "wrong_first_letter": 0.0987,
+     "words_read_exactly": 0.6044,
+     "mix": {
+      "split": 0.04265,
+      "merge": 0.03025,
+      "drop": 0.00091,
+      "insert": 0.00484,
+      "drop_run": 0.0,
+      "insert_run": 0.00181
+     }
+    }
+   },
+   "archive": {
+    "r": 0.09502,
+    "g": 0.06777,
+    "mix": {
+     "split": 0.34147368421052626,
+     "merge": 0.3903157894736842,
+     "drop": 0.12189473684210526,
+     "insert": 0.1463157894736842
+    },
+    "words": 1726,
+    "summary": {
+     "aligned_words": 1726,
+     "aligned_words_all_windows": 1877,
+     "event_rate": 0.09502,
+     "wrong_first_letter": 0.06777,
+     "words_read_exactly": 0.6304,
+     "mix": {
+      "split": 0.03244,
+      "merge": 0.03708,
+      "drop": 0.00579,
+      "insert": 0.00811,
+      "drop_run": 0.00463,
+      "insert_run": 0.00695
+     }
+    }
+   },
+   "columns_fix_recomputed": {
+    "r": 0.08046,
+    "g": 0.0987,
+    "mix": {
+     "split": 0.5300770569226945,
+     "merge": 0.3759632115336813,
+     "drop": 0.022557792692020878,
+     "insert": 0.07140193885160329
+    },
+    "words": 3306,
+    "summary": {
+     "aligned_words": 3306,
+     "aligned_words_all_windows": 3667,
+     "event_rate": 0.08046,
+     "wrong_first_letter": 0.0987,
+     "words_read_exactly": 0.6044,
+     "mix": {
+      "split": 0.04265,
+      "merge": 0.03025,
+      "drop": 0.00091,
+      "insert": 0.00484,
+      "drop_run": 0.0,
+      "insert_run": 0.00181
+     }
+    }
+   }
+  },
+  "pooled_ci": {
+   "tess_cols": [
+    0.06919,
+    0.09001
+   ],
+   "tess_plain": [
+    0.07329,
+    0.09825
+   ],
+   "columns_fix": [
+    0.0745,
+    0.09756
+   ],
+   "archive": [
+    0.07192,
+    0.09972
+   ],
+   "columns_fix_recomputed": [
+    0.0745,
+    0.09756
+   ]
+  },
+  "by_title": {
+   "tess_cols": {
+    "AACI": {
+     "r": 0.02564,
+     "g": 0.05376,
+     "words": 117
+    },
+    "ADA": {
+     "r": 0.07941,
+     "g": 0.10677,
+     "words": 4332
+    }
+   },
+   "tess_plain": {
+    "AACI": {
+     "r": 0.05556,
+     "g": 0.02941,
+     "words": 36
+    },
+    "ADA": {
+     "r": 0.07781,
+     "g": 0.08201,
+     "words": 1902
+    }
+   },
+   "columns_fix": {
+    "AACI": {
+     "r": 0.10112,
+     "g": 0.07792,
+     "words": 178
+    },
+    "ADA": {
+     "r": 0.07928,
+     "g": 0.1,
+     "words": 3128
+    }
+   },
+   "archive": {
+    "AACI": {
+     "r": 0.07192,
+     "g": 0.06911,
+     "words": 292
+    },
+    "ADA": {
+     "r": 0.09972,
+     "g": 0.06747,
+     "words": 1434
+    }
+   },
+   "columns_fix_recomputed": {
+    "AACI": {
+     "r": 0.10112,
+     "g": 0.07792,
+     "words": 178
+    },
+    "ADA": {
+     "r": 0.07928,
+     "g": 0.1,
+     "words": 3128
+    }
+   }
+  },
+  "by_title_year": {
+   "tess_cols": {
+    "AACI/1803": {
+     "r": 0.02564,
+     "g": 0.05376,
+     "words": 117
+    },
+    "ADA/1803": {
+     "r": 0.09,
+     "g": 0.03488,
+     "words": 200
+    },
+    "ADA/1805": {
+     "r": 0.07172,
+     "g": 0.08368,
+     "words": 1994
+    },
+    "ADA/1806": {
+     "r": 0.10333,
+     "g": 0.12775,
+     "words": 300
+    },
+    "ADA/1807": {
+     "r": 0.0827,
+     "g": 0.1386,
+     "words": 1838
+    }
+   },
+   "tess_plain": {
+    "AACI/1803": {
+     "r": 0.05556,
+     "g": 0.02941,
+     "words": 36
+    },
+    "ADA/1803": {
+     "r": 0.09333,
+     "g": 0.02703,
+     "words": 150
+    },
+    "ADA/1805": {
+     "r": 0.0737,
+     "g": 0.07577,
+     "words": 1574
+    },
+    "ADA/1807": {
+     "r": 0.10112,
+     "g": 0.18657,
+     "words": 178
+    }
+   },
+   "columns_fix": {
+    "AACI/1803": {
+     "r": 0.10112,
+     "g": 0.07792,
+     "words": 178
+    },
+    "ADA/1805": {
+     "r": 0.07352,
+     "g": 0.06626,
+     "words": 1605
+    },
+    "ADA/1806": {
+     "r": 0.09333,
+     "g": 0.12389,
+     "words": 150
+    },
+    "ADA/1807": {
+     "r": 0.08449,
+     "g": 0.14023,
+     "words": 1373
+    }
+   },
+   "archive": {
+    "AACI/1803": {
+     "r": 0.07192,
+     "g": 0.06911,
+     "words": 292
+    },
+    "ADA/1805": {
+     "r": 0.09972,
+     "g": 0.06747,
+     "words": 1434
+    }
+   },
+   "columns_fix_recomputed": {
+    "AACI/1803": {
+     "r": 0.10112,
+     "g": 0.07792,
+     "words": 178
+    },
+    "ADA/1805": {
+     "r": 0.07352,
+     "g": 0.06626,
+     "words": 1605
+    },
+    "ADA/1806": {
+     "r": 0.09333,
+     "g": 0.12389,
+     "words": 150
+    },
+    "ADA/1807": {
+     "r": 0.08449,
+     "g": 0.14023,
+     "words": 1373
+    }
+   }
+  },
+  "by_issue": {
+   "tess_cols": {
+    "V0464": {
+     "r": 0.02564,
+     "g": 0.05376,
+     "words": 117
+    },
+    "V0709": {
+     "r": 0.09,
+     "g": 0.03488,
+     "words": 200
+    },
+    "V1096": {
+     "r": 0.07172,
+     "g": 0.08368,
+     "words": 1994
+    },
+    "V1141": {
+     "r": 0.10333,
+     "g": 0.12775,
+     "words": 300
+    },
+    "V1365": {
+     "r": 0.0827,
+     "g": 0.1386,
+     "words": 1838
+    }
+   },
+   "tess_plain": {
+    "V0464": {
+     "r": 0.05556,
+     "g": 0.02941,
+     "words": 36
+    },
+    "V0709": {
+     "r": 0.09333,
+     "g": 0.02703,
+     "words": 150
+    },
+    "V1096": {
+     "r": 0.0737,
+     "g": 0.07577,
+     "words": 1574
+    },
+    "V1365": {
+     "r": 0.10112,
+     "g": 0.18657,
+     "words": 178
+    }
+   },
+   "columns_fix": {
+    "V0464": {
+     "r": 0.10112,
+     "g": 0.07792,
+     "words": 178
+    },
+    "V1096": {
+     "r": 0.07352,
+     "g": 0.06626,
+     "words": 1605
+    },
+    "V1143": {
+     "r": 0.09333,
+     "g": 0.12389,
+     "words": 150
+    },
+    "V1365": {
+     "r": 0.08449,
+     "g": 0.14023,
+     "words": 1373
+    }
+   },
+   "archive": {
+    "V0464": {
+     "r": 0.07192,
+     "g": 0.06911,
+     "words": 292
+    },
+    "V1096": {
+     "r": 0.09972,
+     "g": 0.06747,
+     "words": 1434
+    }
+   },
+   "columns_fix_recomputed": {
+    "V0464": {
+     "r": 0.10112,
+     "g": 0.07792,
+     "words": 178
+    },
+    "V1096": {
+     "r": 0.07352,
+     "g": 0.06626,
+     "words": 1605
+    },
+    "V1143": {
+     "r": 0.09333,
+     "g": 0.12389,
+     "words": 150
+    },
+    "V1365": {
+     "r": 0.08449,
+     "g": 0.14023,
+     "words": 1373
+    }
+   }
+  },
+  "order": {
+   "tess_cols": {
+    "issues": 20,
+    "stretches": 237,
+    "reference_words_in_stretches": 8123,
+    "share_in_stretches_ge_150": 0.627,
+    "share_in_stretches_ge_975": 0.331,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 1538,
+    "median_longest_stretch_per_issue": 83.0,
+    "issues_with_a_stretch_ge_975": 2,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 8293,
+     "share_in_runs_ge_975": 0.419,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 1934,
+     "median_longest_run_per_issue": 91.5,
+     "issues_with_a_run_ge_975": 2
+    }
+   },
+   "tess_plain": {
+    "issues": 20,
+    "stretches": 239,
+    "reference_words_in_stretches": 5992,
+    "share_in_stretches_ge_150": 0.399,
+    "share_in_stretches_ge_975": 0.0,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 626,
+    "median_longest_stretch_per_issue": 44.5,
+    "issues_with_a_stretch_ge_975": 0,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 6180,
+     "share_in_runs_ge_975": 0.198,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 1224,
+     "median_longest_run_per_issue": 55.0,
+     "issues_with_a_run_ge_975": 1
+    }
+   },
+   "columns_fix": {
+    "issues": 20,
+    "stretches": 262,
+    "reference_words_in_stretches": 8150,
+    "share_in_stretches_ge_150": 0.588,
+    "share_in_stretches_ge_975": 0.181,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 1473,
+    "median_longest_stretch_per_issue": 89.0,
+    "issues_with_a_stretch_ge_975": 1,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 8367,
+     "share_in_runs_ge_975": 0.499,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 2701,
+     "median_longest_run_per_issue": 89.0,
+     "issues_with_a_run_ge_975": 2
+    }
+   },
+   "columns_fix_m853_stored": {
+    "issues": 20,
+    "stretches": 262,
+    "reference_words_in_stretches": 8150,
+    "share_in_stretches_ge_150": 0.588,
+    "share_in_stretches_ge_975": 0.181,
+    "share_in_stretches_ge_2906": 0.0,
+    "longest_stretch": 1473,
+    "median_longest_stretch_per_issue": 89.0,
+    "issues_with_a_stretch_ge_975": 1,
+    "issues_with_a_stretch_ge_2906": 0,
+    "runs": {
+     "reference_words_in_runs": 8367,
+     "share_in_runs_ge_975": 0.499,
+     "share_in_runs_ge_2906": 0.0,
+     "longest_run": 2701,
+     "median_longest_run_per_issue": 89.0,
+     "issues_with_a_run_ge_975": 2
+    }
+   }
+  },
+  "hand_check": {
+   "windows": 10,
+   "printed_ref_words": 474,
+   "auto_words": 500,
+   "hand_tess_events": 51,
+   "hand_archive_events": 78,
+   "auto_tess_events": 33,
+   "ref_vs_print_words": 30,
+   "hand_tess_rate": 0.10759,
+   "hand_archive_rate": 0.16456,
+   "auto_tess_rate_same_windows": 0.066,
+   "ratio_hand_over_auto": 1.63
+  },
+  "hand_scaled": {
+   "r": 0.12714,
+   "ratio": 1.63
+  }
+ },
+ "projection": {
+  "b1p2_point": {
+   "target": "B1_part2",
+   "r": 0.078,
+   "g": 0.10539,
+   "trials": 200,
+   "at": {
+    "7.77": {
+     "found": 0,
+     "trials": 200,
+     "power": 0.0,
+     "ci95": [
+      0.0,
+      0.019
+     ]
+    },
+    "7.0": {
+     "found": 0,
+     "trials": 200,
+     "power": 0.0,
+     "ci95": [
+      0.0,
+      0.019
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 70,
+   "median_rz_recovered": 1.046
+  },
+  "b3_hand": {
+   "target": "B3",
+   "r": 0.12714,
+   "g": 0.10539,
+   "trials": 200,
+   "at": {
+    "7.34": {
+     "found": 1,
+     "trials": 200,
+     "power": 0.005,
+     "ci95": [
+      0.001,
+      0.028
+     ]
+    },
+    "6.52": {
+     "found": 7,
+     "trials": 200,
+     "power": 0.035,
+     "ci95": [
+      0.017,
+      0.07
+     ]
+    },
+    "8.385": {
+     "found": 1,
+     "trials": 200,
+     "power": 0.005,
+     "ci95": [
+      0.001,
+      0.028
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 127,
+   "median_rz_recovered": 3.155
+  },
+  "b3_hi": {
+   "target": "B3",
+   "r": 0.09001,
+   "g": 0.10539,
+   "trials": 100,
+   "at": {
+    "7.34": {
+     "found": 6,
+     "trials": 100,
+     "power": 0.06,
+     "ci95": [
+      0.028,
+      0.125
+     ]
+    },
+    "6.52": {
+     "found": 15,
+     "trials": 100,
+     "power": 0.15,
+     "ci95": [
+      0.093,
+      0.233
+     ]
+    },
+    "8.385": {
+     "found": 1,
+     "trials": 100,
+     "power": 0.01,
+     "ci95": [
+      0.002,
+      0.054
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 78,
+   "median_rz_recovered": 4.59
+  },
+  "b3_lo": {
+   "target": "B3",
+   "r": 0.06919,
+   "g": 0.10539,
+   "trials": 100,
+   "at": {
+    "7.34": {
+     "found": 19,
+     "trials": 100,
+     "power": 0.19,
+     "ci95": [
+      0.125,
+      0.278
+     ]
+    },
+    "6.52": {
+     "found": 29,
+     "trials": 100,
+     "power": 0.29,
+     "ci95": [
+      0.21,
+      0.385
+     ]
+    },
+    "8.385": {
+     "found": 6,
+     "trials": 100,
+     "power": 0.06,
+     "ci95": [
+      0.028,
+      0.125
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 87,
+   "median_rz_recovered": 5.925
+  },
+  "b3_point": {
+   "target": "B3",
+   "r": 0.078,
+   "g": 0.10539,
+   "trials": 200,
+   "at": {
+    "7.34": {
+     "found": 17,
+     "trials": 200,
+     "power": 0.085,
+     "ci95": [
+      0.054,
+      0.132
+     ]
+    },
+    "6.52": {
+     "found": 44,
+     "trials": 200,
+     "power": 0.22,
+     "ci95": [
+      0.168,
+      0.282
+     ]
+    },
+    "8.385": {
+     "found": 4,
+     "trials": 200,
+     "power": 0.02,
+     "ci95": [
+      0.008,
+      0.05
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 164,
+   "median_rz_recovered": 5.109
+  },
+  "calib_archive": {
+   "target": "B3",
+   "r": 0.08046,
+   "g": 0.0987,
+   "trials": 100,
+   "at": {
+    "7.34": {
+     "found": 9,
+     "trials": 100,
+     "power": 0.09,
+     "ci95": [
+      0.048,
+      0.162
+     ]
+    },
+    "6.52": {
+     "found": 15,
+     "trials": 100,
+     "power": 0.15,
+     "ci95": [
+      0.093,
+      0.233
+     ]
+    },
+    "8.385": {
+     "found": 1,
+     "trials": 100,
+     "power": 0.01,
+     "ci95": [
+      0.002,
+      0.054
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 86,
+   "median_rz_recovered": 5.133
+  },
+  "curve_0.005": {
+   "target": "B3",
+   "r": 0.005,
+   "g": 0.10539,
+   "trials": 60,
+   "at": {
+    "7.34": {
+     "found": 38,
+     "trials": 60,
+     "power": 0.633,
+     "ci95": [
+      0.507,
+      0.744
+     ]
+    },
+    "6.52": {
+     "found": 50,
+     "trials": 60,
+     "power": 0.833,
+     "ci95": [
+      0.72,
+      0.907
+     ]
+    },
+    "8.385": {
+     "found": 22,
+     "trials": 60,
+     "power": 0.367,
+     "ci95": [
+      0.256,
+      0.493
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 60,
+   "median_rz_recovered": 7.77
+  },
+  "curve_0.01": {
+   "target": "B3",
+   "r": 0.01,
+   "g": 0.10539,
+   "trials": 60,
+   "at": {
+    "7.34": {
+     "found": 37,
+     "trials": 60,
+     "power": 0.617,
+     "ci95": [
+      0.49,
+      0.729
+     ]
+    },
+    "6.52": {
+     "found": 46,
+     "trials": 60,
+     "power": 0.767,
+     "ci95": [
+      0.646,
+      0.856
+     ]
+    },
+    "8.385": {
+     "found": 24,
+     "trials": 60,
+     "power": 0.4,
+     "ci95": [
+      0.286,
+      0.526
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 59,
+   "median_rz_recovered": 8.095
+  },
+  "curve_0.015": {
+   "target": "B3",
+   "r": 0.015,
+   "g": 0.10539,
+   "trials": 60,
+   "at": {
+    "7.34": {
+     "found": 29,
+     "trials": 60,
+     "power": 0.483,
+     "ci95": [
+      0.362,
+      0.607
+     ]
+    },
+    "6.52": {
+     "found": 38,
+     "trials": 60,
+     "power": 0.633,
+     "ci95": [
+      0.507,
+      0.744
+     ]
+    },
+    "8.385": {
+     "found": 17,
+     "trials": 60,
+     "power": 0.283,
+     "ci95": [
+      0.185,
+      0.408
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 59,
+   "median_rz_recovered": 7.22
+  },
+  "curve_0.02": {
+   "target": "B3",
+   "r": 0.02,
+   "g": 0.10539,
+   "trials": 60,
+   "at": {
+    "7.34": {
+     "found": 36,
+     "trials": 60,
+     "power": 0.6,
+     "ci95": [
+      0.474,
+      0.714
+     ]
+    },
+    "6.52": {
+     "found": 39,
+     "trials": 60,
+     "power": 0.65,
+     "ci95": [
+      0.524,
+      0.758
+     ]
+    },
+    "8.385": {
+     "found": 22,
+     "trials": 60,
+     "power": 0.367,
+     "ci95": [
+      0.256,
+      0.493
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 60,
+   "median_rz_recovered": 7.925
+  },
+  "curve_0.03": {
+   "target": "B3",
+   "r": 0.03,
+   "g": 0.10539,
+   "trials": 60,
+   "at": {
+    "7.34": {
+     "found": 31,
+     "trials": 60,
+     "power": 0.517,
+     "ci95": [
+      0.393,
+      0.638
+     ]
+    },
+    "6.52": {
+     "found": 37,
+     "trials": 60,
+     "power": 0.617,
+     "ci95": [
+      0.49,
+      0.729
+     ]
+    },
+    "8.385": {
+     "found": 19,
+     "trials": 60,
+     "power": 0.317,
+     "ci95": [
+      0.213,
+      0.442
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 58,
+   "median_rz_recovered": 7.569
+  },
+  "curve_0.04": {
+   "target": "B3",
+   "r": 0.04,
+   "g": 0.10539,
+   "trials": 60,
+   "at": {
+    "7.34": {
+     "found": 15,
+     "trials": 60,
+     "power": 0.25,
+     "ci95": [
+      0.158,
+      0.372
+     ]
+    },
+    "6.52": {
+     "found": 28,
+     "trials": 60,
+     "power": 0.467,
+     "ci95": [
+      0.346,
+      0.591
+     ]
+    },
+    "8.385": {
+     "found": 8,
+     "trials": 60,
+     "power": 0.133,
+     "ci95": [
+      0.069,
+      0.242
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 56,
+   "median_rz_recovered": 6.465
+  },
+  "curve_0.06": {
+   "target": "B3",
+   "r": 0.06,
+   "g": 0.10539,
+   "trials": 60,
+   "at": {
+    "7.34": {
+     "found": 13,
+     "trials": 60,
+     "power": 0.217,
+     "ci95": [
+      0.131,
+      0.336
+     ]
+    },
+    "6.52": {
+     "found": 22,
+     "trials": 60,
+     "power": 0.367,
+     "ci95": [
+      0.256,
+      0.493
+     ]
+    },
+    "8.385": {
+     "found": 0,
+     "trials": 60,
+     "power": 0.0,
+     "ci95": [
+      0.0,
+      0.06
+     ]
+    }
+   },
+   "key_recovered_at_any_rz": 53,
+   "median_rz_recovered": 5.938
+  }
+ },
+ "natural_check": {
+  "trials": 27,
+  "tess_cols": {
+   "7.34": 0,
+   "6.52": 1,
+   "8.385": 0,
+   "recovered_at_any_rz": 11,
+   "median_rz_recovered": 4.217
+  },
+  "m853_columns_fix": {
+   "7.34": 2,
+   "6.52": 3,
+   "8.385": 0,
+   "recovered_at_any_rz": 12,
+   "median_rz_recovered": 3.817
+  }
+ },
+ "dictionary_share": {
+  "V0661": {
+   "paper": "alexandria-advertiser-and-commercial-int",
+   "year": "1801",
+   "tess_cols": [
+    0.783,
+    4917
+   ],
+   "archive_plain_layer": [
+    0.764,
+    5090
+   ]
+  },
+  "V0264": {
+   "paper": "alexandria-advertiser-and-commercial-int",
+   "year": "1802",
+   "tess_cols": [
+    0.8057,
+    8025
+   ],
+   "archive_plain_layer": [
+    0.7858,
+    8100
+   ]
+  },
+  "V0464": {
+   "paper": "alexandria-advertiser-and-commercial-int",
+   "year": "1803",
+   "tess_cols": [
+    0.7334,
+    7822
+   ],
+   "archive_plain_layer": [
+    0.7396,
+    7332
+   ]
+  },
+  "V0707": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1803",
+   "tess_cols": [
+    0.8226,
+    9259
+   ],
+   "archive_plain_layer": [
+    0.7938,
+    9257
+   ]
+  },
+  "V0799": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1804",
+   "tess_cols": [
+    0.773,
+    9442
+   ],
+   "archive_plain_layer": [
+    0.746,
+    9331
+   ]
+  },
+  "V1096": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1805",
+   "tess_cols": [
+    0.6848,
+    8143
+   ],
+   "archive_plain_layer": [
+    0.6748,
+    8140
+   ]
+  },
+  "V1143": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1806",
+   "tess_cols": [
+    0.6391,
+    8792
+   ],
+   "archive_plain_layer": [
+    0.6495,
+    8262
+   ]
+  },
+  "V1366": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1807",
+   "tess_cols": [
+    0.6719,
+    7879
+   ],
+   "archive_plain_layer": [
+    0.6603,
+    8716
+   ]
+  },
+  "V1704": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1808",
+   "tess_cols": [
+    0.725,
+    8172
+   ],
+   "archive_plain_layer": [
+    0.7205,
+    7573
+   ]
+  },
+  "V2027": {
+   "paper": "alexandria-daily-gazette-commercial-poli",
+   "year": "1808",
+   "tess_cols": [
+    0.735,
+    3215
+   ],
+   "archive_plain_layer": [
+    0.7456,
+    3196
+   ]
+  },
+  "V2239": {
+   "paper": "alexandria-daily-gazette-commercial-poli",
+   "year": "1809",
+   "tess_cols": [
+    0.7602,
+    7739
+   ],
+   "archive_plain_layer": [
+    0.7436,
+    7753
+   ]
+  },
+  "V1866": {
+   "paper": "alexandria-daily-gazette-commercial-poli",
+   "year": "1810",
+   "tess_cols": [
+    0.7432,
+    4739
+   ],
+   "archive_plain_layer": [
+    0.8035,
+    4076
+   ]
+  },
+  "V0663": {
+   "paper": "alexandria-advertiser-and-commercial-int",
+   "year": "1801",
+   "tess_cols": [
+    0.8301,
+    5590
+   ],
+   "archive_plain_layer": [
+    0.8085,
+    5628
+   ]
+  },
+  "V0236": {
+   "paper": "alexandria-advertiser-and-commercial-int",
+   "year": "1802",
+   "tess_cols": [
+    0.7987,
+    8064
+   ],
+   "archive_plain_layer": [
+    0.787,
+    8194
+   ]
+  },
+  "V0424": {
+   "paper": "alexandria-advertiser-and-commercial-int",
+   "year": "1803",
+   "tess_cols": [
+    0.7351,
+    8079
+   ],
+   "archive_plain_layer": [
+    0.7632,
+    8135
+   ]
+  },
+  "V0709": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1803",
+   "tess_cols": [
+    0.7435,
+    9666
+   ],
+   "archive_plain_layer": [
+    0.7136,
+    9540
+   ]
+  },
+  "V0840": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1804",
+   "tess_cols": [
+    0.7257,
+    8600
+   ],
+   "archive_plain_layer": [
+    0.7104,
+    8603
+   ]
+  },
+  "V1113": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1805",
+   "tess_cols": [
+    0.7537,
+    7393
+   ],
+   "archive_plain_layer": [
+    0.7399,
+    7563
+   ]
+  },
+  "V1141": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1806",
+   "tess_cols": [
+    0.6621,
+    8673
+   ],
+   "archive_plain_layer": [
+    0.6453,
+    8425
+   ]
+  },
+  "V1365": {
+   "paper": "alexandria-daily-advertiser",
+   "year": "1807",
+   "tess_cols": [
+    0.7079,
+    8039
+   ],
+   "archive_plain_layer": [
+    0.6803,
+    8245
+   ]
+  },
+  "V3244": {
+   "paper": "petersburg-intelligencer",
+   "year": "1803",
+   "tess_cols": [
+    0.7058,
+    9200
+   ],
+   "archive_plain_layer": [
+    0.6991,
+    9330
+   ]
+  },
+  "V3246": {
+   "paper": "petersburg-intelligencer",
+   "year": "1804",
+   "tess_cols": [
+    0.7256,
+    10152
+   ],
+   "archive_plain_layer": [
+    0.7112,
+    10441
+   ]
+  }
+ },
+ "gate": {
+  "statistic": "projected B3 power at rz >= 7.34",
+  "value": 0.085,
+  "needed": 0.5,
+  "met": false
+ }
+}

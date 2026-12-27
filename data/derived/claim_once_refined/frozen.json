@@ -1,0 +1,115 @@
+{
+ "frozen_at": "2026-12-07T10:41:30",
+ "workstream": "M8.54 (H272)",
+ "question": "of planted B3- and B1-part-2-shaped keys at the Declaration's slip rate that are 'found once refined' (0.93 and 0.82), how many are also claimed, i.e. pass acceptance rule A2 (held-out halves)?",
+ "origin_of_0.93_and_0.82": {
+  "stored": "results/drift_refine_calibration.json synthetic.by_target.<target>.rates['0.062'].power_refined_at_true_start_K300 (60 trials per case; aggregates only)",
+  "stored_values": {
+   "B3": {
+    "0.000": 1.0,
+    "0.030": 0.9833333333333333,
+    "0.062": 0.9333333333333333,
+    "0.090": 0.9666666666666667,
+    "0.120": 0.9166666666666666,
+    "0.180": 0.85,
+    "0.062_hyphen_mismatch": 0.9166666666666666
+   },
+   "B1_part2": {
+    "0.000": 1.0,
+    "0.030": 0.9666666666666667,
+    "0.062": 0.8166666666666667,
+    "0.090": 0.6166666666666667,
+    "0.120": 0.55,
+    "0.180": 0.2833333333333333,
+    "0.062_hyphen_mismatch": 0.5666666666666667
+   }
+  },
+  "code": "beale/drift_refine.py cal_synth(seed=2026, n_trials=60, n_hf=60): candidate = best raw start within +-12 words of the true start, refinement started there (pen 30); found = (z0 >= 7.0) or (gain >= thresholds_used.K300_a0.01); no rank condition"
+ },
+ "cells": {
+  "targets": [
+   "B3",
+   "B1_part2"
+  ],
+  "cases": [
+   "0.000",
+   "0.030",
+   "0.062",
+   "0.090",
+   "0.120",
+   "0.180",
+   "0.062_hyphen_mismatch"
+  ],
+  "trials_per_case": 60,
+  "seed": 2026,
+  "hosts": "drift_refine._hosts(60): corpus texts of 20,000+ words plus 60 Hugging Face books (140 hosts)",
+  "primary_cells": [
+   "B3 / 0.062",
+   "B1_part2 / 0.062"
+  ],
+  "secondary_cells": "the other 12 cases, descriptive"
+ },
+ "thresholds": {
+  "primary_K300_gain": {
+   "B3": 2.503,
+   "B1_part2": 2.223
+  },
+  "scan_hit_z": 7.0,
+  "rows": {
+   "H018": "B3 gain >= 2.81",
+   "H019": "B1 part 2 gain >= 2.19",
+   "H089": "gain >= 2.65 (B3 and B1 part 2; whole B1 not covered)"
+  },
+  "row_gain_thresholds": {
+   "H018": {
+    "B3": 2.81
+   },
+   "H019": {
+    "B1_part2": 2.19
+   },
+   "H089": {
+    "B3": 2.65,
+    "B1_part2": 2.65
+   }
+  },
+  "refinement_A2_run_on": "every trial with gain >= the lowest threshold of any rule for its target (B3 2.503, B1 part 2 2.19); scan A2 on every trial with z0 >= 7.0"
+ },
+ "regeneration_check": {
+  "against_calibration": [
+   "power_refined_at_true_start_K300",
+   "power_scan_alone",
+   "gain_median",
+   "z_raw_median",
+   "cand_is_true_start",
+   "true_start_in_own_book_top3"
+  ],
+  "tolerance": 1e-09,
+  "against_M8.50_trials": "z0, rank, gain of every trial vs data/derived/power_to_claim/synth_trials.jsonl (read only); a2_scan / a2_ref values of trials both runs scored (same seeds) must be identical",
+  "on_failure": "report which values differ and stop at what is reproduced"
+ },
+ "A2_as_applied": {
+  "rule": "results/acceptance_rule.md A2: fix every free parameter on one half of the numbers (first n//2, the rest), decode the other half unchanged, quadgram z >= 3.0 against 400 shuffles, both directions, both must pass",
+  "scan_route": "beale.m850_power_to_claim._a2_scan (beale.scan_triage.a2)",
+  "refine_route": "beale.m850_power_to_claim._a2_refined (beale.blind_challenge.a2_refined: top-3 starts of the fit half refined, best penalized score)",
+  "seeds": "[2026, target index, trial, round(1000*rate), hyphen_mismatch, route (0 scan, 1 refine)], as M8.50",
+  "claimed": "flagged and at least one flagged route passes A2",
+  "claim_with_tag": "claimed and the same route's decode index of coincidence <= 0.12"
+ },
+ "statistics": {
+  "flag_rate": "flagged / 60",
+  "claim_rate": "claimed / 60",
+  "a2_miss_rate": "(flagged - claimed) / flagged",
+  "interval": "95% Wilson score, z = 1.959964, no continuity correction; miss rate on flagged trials",
+  "by_route": "scan-flagged trials; refinement-only trials (gain flag, z0 < 7); flagged with true start outside the book's top 3 raw starts"
+ },
+ "decision_rules": {
+  "band": "acceptance_rule.md C on the point estimate of the claim rate: >= 0.80 closed, 0.50-0.80 evidence against, < 0.50 too weak to decide",
+  "bands_reported_for": "the primary rule (K = 300 thresholds) and each row's own threshold; both shown where they differ",
+  "could_move": "flag band equals claim band but the lower Wilson bound of the claim rate is below that band's lower edge",
+  "A2_miss_is_material": "point estimate >= 0.10 or upper Wilson bound >= 0.25",
+  "nobody_rebands": "the report states the band each row would carry; the coordinator rebands",
+  "nothing_tuned_after_looking": "thresholds, A2 settings, seeds and cells are fixed here"
+ },
+ "budget": "one process, NUMBA_NUM_THREADS=2; > 2 h on one process -> stored-data-only report",
+ "no_real_cipher_scored": true
+}

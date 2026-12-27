@@ -1,0 +1,700 @@
+[
+ {
+  "who": "James J. Gillogly",
+  "year": "1980",
+  "concluded": "Decoding Cipher 1 with the Declaration gives long near-alphabetical runs, far beyond chance, so Cipher 1 is probably a hoax.",
+  "used": "His alphabet strings were the starting point for my work on Cipher 1. With Beale's own numbering the run becomes a clean a to o (at most about 1 in 230 trillion by chance), it appears only under that exact numbering, and Cipher 1 changes character where the walks stop.",
+  "outcome": "confirmed",
+  "src": [
+   "https://web.archive.org/web/20060126085231/http://members.fortunecity.com/jpeschel/gillog3.htm",
+   "https://ciphermysteries.com/2010/06/18/the-beale-papers-paradox"
+  ],
+  "evidence": "results/M5_report.md §2 (point 1, Gillogly string; point 2, chance bound) and §2b (change point at 207); results/M3_report.md (Gillogly run row); the strategy note §0",
+  "group": "beale"
+ },
+ {
+  "who": "ashtonwallen",
+  "year": "2026",
+  "concluded": "Rebuilt Beale's numbering of the Declaration from its printed markers, decoding 759 of Cipher 2's 763 numbers, and found no key in 7,391 texts searched under a protocol registered in advance.",
+  "used": "I reached the same 759 of 763 with the same four misses, which makes Beale's numbering the best-established fact in the problem. I also followed it in counting hyphenated words as two, and scanned the Avalon Project documents it had named as candidate keys.",
+  "outcome": "confirmed",
+  "src": [
+   "https://github.com/ashtonwallen/ciphers/blob/main/beale/results/REPORT.md",
+   "https://github.com/ashtonwallen/ciphers"
+  ],
+  "evidence": "reports/Prior Beale cipher research.md ('The project independently reproduces the consensus'); results/M1_report.md §3; results/M6_report.md (v3, 'Prior work'); results/hypothesis_ledger.md H004, H097; results/period_corpora.md (H097 Avalon row)",
+  "group": "beale"
+ },
+ {
+  "who": "Joe Nickell",
+  "year": "1982",
+  "concluded": "Argued that the pamphlet's author wrote Beale's letters: Robert Morriss was not tied to the Washington Hotel until 1823, and words such as ‘stampeding’ and ‘improvised’ are too late for 1822.",
+  "used": "His anachronism argument led to my calibrated test of the letters' vocabulary, which fits the 1880s rather than 1822, and dated dictionaries confirm ‘stampeding’ and the letters' sense of ‘improvised’ as late. My newspaper search found Morriss keeping the Washington Hotel in 1823–25, consistent with his date.",
+  "outcome": "confirmed",
+  "src": [
+   "https://www.jstor.org/stable/4248566",
+   "https://centerforinquiry.org/blog/is-the-beale-treasure-haunted/"
+  ],
+  "evidence": "results/anachronism.md (verdict); results/provenance_m818.md H206; results/newspapers.md H211; results/user_sources_review.md §2 (Nickell cross-check); results/hypothesis_ledger.md H204, H211",
+  "group": "beale"
+ },
+ {
+  "who": "holarchic",
+  "year": "2026",
+  "concluded": "Searched about 9,500 Project Gutenberg books with no key found, and fitted a ‘forward-scan’ hoax model giving odds of about 120 to 1 (Cipher 1) and 890 to 1 (Cipher 3) in favor of a hoax.",
+  "used": "Its number statistics were my first cross-check (they reproduce exactly) and its transcription one of my witnesses. I took its hoax model as one of four model families: tested directly it misses by 6 to 79 standard deviations, and the number statistics alone favor a hoax only about 1 to 1 for Cipher 1 and 2 to 1 for Cipher 3.",
+  "outcome": "corrected",
+  "src": [
+   "https://github.com/holarchic/beale-ciphers"
+  ],
+  "evidence": "results/M2_report.md (holarchic comparison and mechanism tests); results/M3_report.md (H_doi model family; comparison with holarchic); results/M1_report.md §2b (witness); results/M5_report.md §2 point 5; results/hypothesis_ledger.md H172, H120",
+  "group": "beale"
+ },
+ {
+  "who": "Nick Pelling",
+  "year": "2010–2018",
+  "concluded": "Argued that Cipher 1 was made with Cipher 2's own table of numbers, and showed that Cipher 2's numbering cleans up Gillogly's alphabet run.",
+  "used": "I tested his ‘same table’ idea against a shifted-number control and confirmed it for the first part of Cipher 1, but not for Cipher 3. I also tested his ‘third way’ (Ciphers 1 and 3 sharing one genuine system) and his keyword-alphabet idea, which did not hold.",
+  "outcome": "extended",
+  "src": [
+   "https://ciphermysteries.com/2013/11/21/beale-ciphers-gillogly-strings-revisited",
+   "https://ciphermysteries.com/2018/11/15/refining-beale-cipher-b1s-cipher-table"
+  ],
+  "evidence": "results/M5_report.md §2 (point 1 'Prior work'; point 3 homophone-table test); reports/Prior Beale cipher research.md ('Seven conflicts', fourth); results/hypothesis_ledger.md H023, H198; results/closures_m816.md (H198)",
+  "group": "beale"
+ },
+ {
+  "who": "William F. Friedman and Solomon Kullback",
+  "year": "1940s",
+  "concluded": "Judged the ciphers a hoax, and from a comparison of style concluded that one person wrote both Beale's letters and the pamphlet's narrative.",
+  "used": "Their one-writer finding is the claim my stylometry was built to test. Calibrated against 54 period authors, the letters sit closer to the narrator than almost any pair of different authors in my pool (1 of 900 as close).",
+  "outcome": "confirmed",
+  "src": [
+   "https://media.defense.gov/2021/Jul/15/2002763561/-1/-1/0/DOC656729.PDF",
+   "https://archive.org/details/41733399077263"
+  ],
+  "evidence": "reports/Prior Beale cipher research.md (consensus table, 'Letters and narrator are one writer'); results/stylometry.md (verdict); results/M7_report.md §13",
+  "group": "beale"
+ },
+ {
+  "who": "Louis Kruh",
+  "year": "1982, 1988",
+  "concluded": "Argued the story is a clever hoax, probably by James B. Ward: Cipher 3 is too short for what it claims to hold, and the letters and the narrative read alike.",
+  "used": "His 1988 article was my route to Nickell's and to Friedman and Kullback's evidence, which I checked point by point. His ‘too short’ objection became my capacity test of Cipher 3.",
+  "outcome": "confirmed",
+  "src": [
+   "https://doi.org/10.1080/0161-118291857190",
+   "https://media.defense.gov/2021/Jul/15/2002763561/-1/-1/0/DOC656729.PDF"
+  ],
+  "evidence": "results/user_sources_review.md §2 (Nickell cross-check via Kruh 1988; U5 punctuation replication); results/hypothesis_ledger.md H191; results/M7_report.md §6",
+  "group": "beale"
+ },
+ {
+  "who": "M. E. Ohaver",
+  "year": "1933",
+  "concluded": "Objected that Cipher 3's 618 numbers are far too few to spell out the names and addresses the pamphlet says it contains.",
+  "used": "I turned this objection into a simulation: none of 20,000 lists of thirty people with their relatives and residences, as the pamphlet describes, fits in 618 letters. They need about twice as many.",
+  "outcome": "confirmed",
+  "src": [
+   "http://www.bealetreasurestory.com/id23.html"
+  ],
+  "evidence": "reports/Prior Beale cipher research.md ('Archives undercut the story', B3 capacity objection); results/M7_report.md §6; results/hypothesis_ledger.md H191",
+  "group": "beale"
+ },
+ {
+  "who": "TheDecipherist",
+  "year": "2026",
+  "concluded": "Counted repeated consecutive number pairs: 47 in Cipher 2, but only 1 in Cipher 1 and 2 in Cipher 3.",
+  "used": "My counts match exactly. I then showed that genuine encoders like Cipher 2's produce 30–38 such pairs, so Cipher 3's two count strongly against it being an ordinary encoded message; only an encoder who deliberately avoided repeating pairs could match it.",
+  "outcome": "extended",
+  "src": [
+   "https://thedecipherist.com/articles/beale_ciphers/"
+  ],
+  "evidence": "reports/Prior Beale cipher research.md (consensus table; 'What the project adds', held-out statistics table); results/B3_fabrication_model.md; results/M7_report.md §11; results/hypothesis_ledger.md H064",
+  "group": "beale"
+ },
+ {
+  "who": "Carl Hammer",
+  "year": "1970–1988",
+  "concluded": "Concluded from computer statistics that Ciphers 1 and 3 are genuine, probably keyed by counting letters rather than words, and counted 23 encoding errors in Cipher 2.",
+  "used": "I rebuilt his 1970 tests and scored them against invented numbers: none calls Cipher 3 genuine, his letter-counting and “not Latin” measures cannot tell, and only his remainder test fires on Cipher 1, on a liking for even numbers that an inventor with the same habit matches. A sliding search of 70,375 books found no letter-count key, and none of the Magna Carta editions I hold is a key, his own Stubbs texts among them, in the edition he used and in those of 1870 and 1881. Recounting Cipher 2 under Beale's own numbering leaves only 4 slips and 3 misprints, so Gillogly's run is cleaner than either man knew.",
+  "outcome": "corrected",
+  "src": [
+   "https://doi.org/10.1145/362452.362461",
+   "https://media.defense.gov/2021/Jul/15/2002763573/-1/-1/0/DOC656733.PDF"
+  ],
+  "evidence": "results/letter_scan.md (verdict); results/hypothesis_ledger.md H081, H009, H122; results/M1_report.md §3 (B2 error profile); reports/Prior Beale cipher research.md ('Seven conflicts', fifth)",
+  "group": "beale"
+ },
+ {
+  "who": "Nuhn, Schamper and Ney",
+  "year": "2014",
+  "concluded": "Gave the first computer solution of Cipher 2 without its key, but got nothing from Ciphers 1 and 3 and could not tell whether the method or the ciphers were at fault.",
+  "used": "Their result set the bar my key-free solvers had to clear on Cipher 2 before I trusted them, and their measured language entropies fed my solvability estimates. I answered their open question: Cipher 1 is too short for any key-free solver, and Cipher 3 lies at or beyond the limit of what such solvers can do.",
+  "outcome": "confirmed",
+  "src": [
+   "https://aclanthology.org/D14-1184/"
+  ],
+  "evidence": "results/M4_report.md (unicity and power); results/keyless_b3.md (gates); reports/Lessons from similar cipher cases.md ('Only B3 sits near enough…', unicity table); reports/Prior Beale cipher research.md ('What the project adds')",
+  "group": "beale"
+ },
+ {
+  "who": "Stephen M. Matyas Jr.",
+  "year": "2009–2012",
+  "concluded": "Collated 327 printed Declarations of 1776–1825, found 26 consistent with Cipher 2, and reconstructed Beale's worksheet in rows of ten words.",
+  "used": "His collation shaped my search of period printings of the Declaration, read on into the rest of each book: 119 volumes, 33 of which reproduce Beale's numbering exactly. None holds a key to Cipher 1 or 3, and Beale's odd 811 and 1005 conventions belong to no printing, as his reading suggested.",
+  "outcome": "extended",
+  "src": [
+   "http://www.usdeclarationofindependence.com/sitebuildercontent/sitebuilderfiles/Checklist.pdf",
+   "http://www.bealetreasurestory.com/id26.html"
+  ],
+  "evidence": "results/doi_printings.md (verdict; H010; 'What is public about Matyas's 26 printings'); reports/Lessons from similar cipher cases.md (Tier A); results/hypothesis_ledger.md H010",
+  "group": "beale"
+ },
+ {
+  "who": "Ming-Yu Hsieh",
+  "year": "2026",
+  "concluded": "Ruled out classical second layers on the Declaration, showed that hyphenated words must be split, and left untested 1820s Lynchburg newspapers as Cipher 3's last chance of being genuine.",
+  "used": "My wider sweep of second layers agrees with his. His newspaper lead became my search of 48,069 Virginia newspaper pages: no key, though the Lynchburg Virginian's text is too noisy to close that title.",
+  "outcome": "extended",
+  "src": [
+   "https://doi.org/10.1080/01611194.2026.2698071",
+   "https://github.com/myhsieh1002/beale-cipher-analysis"
+  ],
+  "evidence": "results/M5_report.md §1 (Result); results/M6_report.md (v3, 'Prior work'); results/newspapers.md (verdict; Conclusion on Lynchburg); results/hypothesis_ledger.md H096",
+  "group": "beale"
+ },
+ {
+  "who": "Carl W. Nelson Jr.",
+  "year": "1970–1972",
+  "concluded": "Searched period newspapers and the Spanish Archives of New Mexico and found no Beale party, and no link between Morriss and the Washington Hotel through April 1822.",
+  "used": "His archive findings are part of my evidence that the letters' story clashes with the record of 1817–21. I rebuilt his key tests from his report and ran them from every starting word: no key in Jefferson's report, the recounted Declaration or his other texts, and none in the books Virginia booksellers advertised in 1816–22. My own search of Virginia newspapers likewise found no Beale party.",
+  "outcome": "confirmed",
+  "src": [
+   "https://media.defense.gov/2021/Jul/15/2002763568/-1/-1/0/DOC656725.PDF",
+   "https://media.defense.gov/2021/Jul/15/2002763571/-1/-1/0/DOC656726.PDF"
+  ],
+  "evidence": "results/provenance_m818.md H214 (dated sources); results/newspapers.md H211; results/hypothesis_ledger.md H097; reports/Prior Beale cipher research.md ('Archives undercut the story')",
+  "group": "beale"
+ },
+ {
+  "who": "Viktor Wase",
+  "year": "2020–2021",
+  "concluded": "Found that the last digits of Ciphers 1 and 3 are uneven only in base 10, unlike Cipher 2's, and called this damning evidence that they were made up.",
+  "used": "I rebuilt his test with simulated genuine encodings as the control. His p-values reproduce and Cipher 3 shows his base-10-only pattern, but 5–10% of genuine encodings shaped like the ciphers are as base-10-specific, so the pattern is no sign of invention on its own; genuine Cipher 2 also has the largest base-10 bias of the three. Looking closer, I found a different habit instead: Cipher 3's numbers crowd into the teens of each hundred.",
+  "outcome": "corrected",
+  "src": [
+   "https://ep.liu.se/ecp/171/019/ecp2020_171_019.pdf",
+   "https://doi.org/10.1080/01611194.2020.1821409"
+  ],
+  "evidence": "results/M2_report.md (last-digit χ² row); results/hypothesis_ledger.md H190; reports/Prior Beale cipher research.md ('Seven conflicts', third)",
+  "group": "beale"
+ },
+ {
+  "who": "George Love",
+  "year": "2006",
+  "concluded": "Listed the quirks of the pamphlet's printed Declaration and argued that Cipher 2 works only with the pamphlet's own word counts, so the pamphlet's author wrote Cipher 2.",
+  "used": "I tested this against period printings. The pamphlet's own Declaration decodes Cipher 2 less well (747–756 of 763) than ordinary printings do (759), and it prints ‘inalienable’ where Cipher 2 needs ‘unalienable’.",
+  "outcome": "corrected",
+  "src": [
+   "https://web.archive.org/web/20060420134206/http://www.myoutbox.net/blove.htm"
+  ],
+  "evidence": "results/doi_printings.md (verdict; H210 section); results/hypothesis_ledger.md H210",
+  "group": "beale"
+ },
+ {
+  "who": "R. Grambihler",
+  "year": "2002",
+  "concluded": "Argued a hoax from Cipher 2's counting errors, the alphabet run and the way Ciphers 1 and 3 reuse numbers, and said a 1973 book had renumbered Cipher 2.",
+  "used": "His reuse counts check out. Following his renumbering lead, I found the change is older than he thought: it is already in Hart's 1964 typescript, and every later printing I could reach descends from it.",
+  "outcome": "extended",
+  "src": [
+   "https://rogergrambihler.tripod.com/BealeHoax.htm"
+  ],
+  "evidence": "results/user_sources_review.md §3.3; results/provenance_m818.md H003 ('The Innis renumbering lead')",
+  "group": "beale"
+ },
+ {
+  "who": "Todd D. Mateer",
+  "year": "2013",
+  "concluded": "Solved Cipher 2 from the Declaration, found it much harder than the pamphlet implies, judged the ciphers likely a hoax, and noted that reprints had corrected the ciphers.",
+  "used": "I traced his point about corrected reprints through the whole line of copies descending from Hart's 1964 typescript. A claim often attributed to him, that Beale counted ‘self-evident’ as one word, does not hold: Cipher 2 decodes only if it counts as two.",
+  "outcome": "extended",
+  "src": [
+   "https://doi.org/10.1080/01611194.2013.798517"
+  ],
+  "evidence": "results/provenance_m818.md H003 ('Mateer's note … applies to the whole Hart lineage'); results/hypothesis_ledger.md H007; reports/Prior Beale cipher research.md ('Seven conflicts', first)",
+  "group": "beale"
+ },
+ {
+  "who": "Richard Wassmer",
+  "year": "2024",
+  "concluded": "Argued that Ciphers 1 and 3 are numbers with no message, and noticed that the pamphlet's Declaration reads ‘when any form of government’, a wording he found in none of 200 printings.",
+  "used": "I checked his printing clue against 94 period Declarations read in full: the wording appears in none of them.",
+  "outcome": "confirmed",
+  "src": [
+   "https://eprint.iacr.org/2024/695"
+  ],
+  "evidence": "results/provenance_m818.md H212; results/doi_printings.md (verdict, 'Wassmer's \"when any form\"')",
+  "group": "beale"
+ },
+ {
+  "who": "Kambhatla, Mansouri Bigvand and Sarkar",
+  "year": "2018",
+  "concluded": "Read Cipher 2 without its key using a neural language model, with under 5% of symbols wrong.",
+  "used": "I tried the same idea on Cipher 3 with a neural scorer trained on period text. It read Cipher 2, but could not solve test ciphers shaped like Cipher 3, so its silence on Cipher 3 decides nothing.",
+  "outcome": "extended",
+  "src": [
+   "https://aclanthology.org/D18-1102/"
+  ],
+  "evidence": "results/hypothesis_ledger.md H171; results/gpu_backend.md (H171); the work plan status list M8.15",
+  "group": "beale"
+ },
+ {
+  "who": "Burrows; Smith and Aldridge; Koppel and Winter",
+  "year": "2002; 2011; 2014",
+  "concluded": "Burrows' Delta measures how far apart two texts are in their use of common words. Smith and Aldridge's cosine Delta compares the direction of the two word-use profiles instead of their distance. Koppel and Winter's General Impostors method asks whether a text is closer to a candidate author than to many stand-in authors.",
+  "used": "I used all three, with cosine Delta as the main distance, calibrated on 54 period American authors, to test whether the pamphlet's narrator wrote Beale's letters. The letters sit closer to the narrator than almost any pair of different authors in the pool (1 of 900 as close).",
+  "outcome": "used",
+  "src": [],
+  "evidence": "results/stylometry.md (Method: Burrows' Delta and cosine Delta, General Impostors; verdict); beale/stylometry.py (docstring: Smith & Aldridge 2011); results/M7_report.md §13",
+  "group": "method"
+ },
+ {
+  "who": "Oranchak, Blake and Van Eycke",
+  "year": "2024",
+  "concluded": "Solved the Zodiac 340 cipher, finding its hidden transposition from a spike in repeated symbol pairs at one period, and showed its hardest section needed 7-letter language statistics or cribs.",
+  "used": "I ran their period test on Ciphers 1 and 3: no hidden transposition, though the test is weak at these lengths. Their lesson on long language statistics led me to give my key-free solver an order-7 language model.",
+  "outcome": "used",
+  "src": [
+   "https://arxiv.org/abs/2403.17350"
+  ],
+  "evidence": "results/transposition_test.md (Method: 'the statistic that found the Zodiac 340's period 19'); results/M7_report.md §1; reports/Lessons from similar cipher cases.md ('Every comparable break…'; 'Only B3 sits near enough…'); results/keyless_b3.md (Design)",
+  "group": "method"
+ },
+ {
+  "who": "Chu, Valenti and Knight",
+  "year": "2020",
+  "concluded": "Recovered most of General Wilkinson's dictionary-code letters, and proposed using the fact that neighboring numbers in a book cipher point to neighboring words of the key.",
+  "used": "Their adjacency idea is built into my key-free solver, which reads Cipher 2 without its key (99.1% of letters). Their interpolation of an alphabetical code also helped shape my test of alphabetical keys, and their held-out Wilkinson letter joined my set of real ciphers.",
+  "outcome": "used",
+  "src": [
+   "https://arxiv.org/abs/2010.04746",
+   "https://github.com/c2huc2hu/wilkinson"
+  ],
+  "evidence": "results/keyless_b3.md (Objective: ADJ prior); reports/Lessons from similar cipher cases.md ('Only B3 sits near enough…'; alphabetical-key band test); results/genuine_benchmarks.md §1 (Wilkinson row)",
+  "group": "method"
+ },
+ {
+  "who": "William F. Friedman (Elements of Cryptanalysis)",
+  "year": "1923",
+  "concluded": "Taught that a one-part code, whose numbers rise with the alphabet, can be attacked by blocking out its number range in proportion to how often each initial letter occurs.",
+  "used": "This became my alphabetical-key band test, which rules out any dictionary, index or other alphabetical list, in any edition, as the key to Ciphers 1 and 3 in a single run.",
+  "outcome": "used",
+  "src": [
+   "https://archive.org/details/41760269079943"
+  ],
+  "evidence": "reports/Lessons from similar cipher cases.md ('The alphabetical-key band test…'); results/M7_report.md §23; results/closure_extra.md (multi-section extension)",
+  "group": "method"
+ },
+ {
+  "who": "Ralph E. Weber (Masked Dispatches)",
+  "year": "2013",
+  "concluded": "Cataloged the cipher and code systems Americans used from 1775 to 1900, from Jefferson's book codes to the Monroe nomenclator.",
+  "used": "His catalog gave me the period systems still to rule out: numbers above the key as nulls (Jefferson's rule), Jay- and Burr-style additives, page counting and large nomenclators. I tested each with controls; none turns Cipher 1 or 3 into a message.",
+  "outcome": "used",
+  "src": [
+   "https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-gpo52790/pdf/GOVPUB-D-PURL-gpo52790.pdf"
+  ],
+  "evidence": "reports/Lessons from similar cipher cases.md ('Seven period systems stayed open'); M8.3; results/doi_closure.md; results/closure_extra.md (nomenclators); results/hypothesis_ledger.md H024, H057",
+  "group": "method"
+ },
+ {
+  "who": "Jarlve (AZdecrypt)",
+  "year": "2018",
+  "concluded": "Wrote AZdecrypt, described as the most powerful public solver for homophonic ciphers, and measured unusual rising runs in the Beale ciphers.",
+  "used": "My key-free solver uses AZdecrypt-style simulated annealing. It reads Cipher 2 without its key, but cannot solve test ciphers shaped like Cipher 3.",
+  "outcome": "used",
+  "src": [
+   "https://github.com/doranchak/azdecrypt",
+   "https://ciphermysteries.com/2018/11/18/usage-patterns-in-the-beale-ciphers"
+  ],
+  "evidence": "results/keyless_b3.md (Search: 'AZdecrypt-style simulated annealing'); results/hypothesis_ledger.md H170; reports/Lessons from similar cipher cases.md ('Only B3 sits near enough…')",
+  "group": "method"
+ },
+ {
+  "who": "Lambros D. Callimahos (Military Cryptanalytics)",
+  "year": "1977",
+  "concluded": "Set out a standard form for reporting unsolved systems, and the rule that diagnosis means building hypotheses and trying hard to knock them down.",
+  "used": "My tests are organized this way: a ledger of every hypothesis tried, each with a control and a stated power, and a reporting form filed for all the cipher texts.",
+  "outcome": "used",
+  "src": [
+   "https://archive.org/details/nsamilitary-cryptalytics-pt-3-1977"
+  ],
+  "evidence": "reports/Lessons from similar cipher cases.md ('Standard doctrine still asks for three bookkeeping items'); results/closures_m816.md H219; results/hypothesis_ledger.md",
+  "group": "method"
+ },
+ {
+  "who": "Joachim von zur Gathen",
+  "year": "2022",
+  "concluded": "Computed the unicity distance of the Zodiac 340 cipher: how much ciphertext a fully specified system needs before only one solution fits.",
+  "used": "I used his approach to judge which tests could be decisive. It showed that key-free solving of Cipher 1 is hopeless at its length, while my alphabetical-key test needs only about 50–85 letters, so its negative result is conclusive.",
+  "outcome": "used",
+  "src": [
+   "https://ecp.ep.liu.se/index.php/histocrypt/article/view/395"
+  ],
+  "evidence": "reports/Lessons from similar cipher cases.md (unicity table; 'The alphabetical-key band test…'; 'Standard doctrine…'); results/hypothesis_ledger.md H218",
+  "group": "method"
+ },
+ {
+  "who": "Klaus Schmeh",
+  "year": "2017",
+  "concluded": "Proposed a reproducibility test for checking claimed solutions of the Voynich manuscript.",
+  "used": "My acceptance rule, frozen before any search results were triaged, adopts the same idea: a decipherment counts only if it holds up on held-out halves of the cipher and on a second copy of the key text.",
+  "outcome": "used",
+  "src": [
+   "https://scienceblogs.de/klausis-krypto-kolumne/2017/07/24/a-test-for-checking-whether-a-voynich-manuscript-solution-is-correct/"
+  ],
+  "evidence": "reports/Lessons from similar cipher cases.md ('Standard doctrine still asks…', acceptance rule); results/acceptance_rule.md A2, A5",
+  "group": "method"
+ },
+ {
+  "who": "Raddum and Sýs",
+  "year": "2010",
+  "concluded": "Showed that the Zodiac 340 cipher cycles through its homophones in an orderly way, far more than shuffled copies do, and so was a real cipher years before it was solved.",
+  "used": "I ran this cycle test on Ciphers 2 and 3 and found it is fooled by an encoder who avoids reusing recent numbers. With a corrected control, Cipher 3 shows no rotation of homophones, and Beale did not rotate them in Cipher 2 either.",
+  "outcome": "used",
+  "src": [
+   "https://reference-global.com/download/article/10.2478/v10127-010-0007-8.pdf"
+  ],
+  "evidence": "results/cycles_isomorphs.md (A, homophone cycles); results/M7_report.md §2; research_notes/Lessons from similar cipher cases/computational_decipherment_methods.md §6",
+  "group": "method"
+ },
+ {
+  "who": "Gaskell and Bowern",
+  "year": "2022",
+  "concluded": "Had volunteers write meaningless text and showed that a suspect text must be compared with gibberish people actually produce, not with dice.",
+  "used": "I adopted this principle: my human random-generation tests compare the cipher numbers with what people produce when making numbers up, not only with random numbers.",
+  "outcome": "used",
+  "src": [
+   "https://ceur-ws.org/Vol-3313/paper4.pdf"
+  ],
+  "evidence": "reports/Lessons from similar cipher cases.md ('Human-randomness forensics can make the fabrication case positive'); results/human_random.md; results/hypothesis_ledger.md H195, H196",
+  "group": "method"
+ },
+ {
+  "who": "Angelike and Musch",
+  "year": "2024, 2025",
+  "concluded": "Compared measures of randomness on random-digit sequences from over 800 people, published the data openly, and modeled how people avoid repeats and cycle through choices.",
+  "used": "I placed the Beale numbers against their 835 real human sequences and nested their model into my fabrication model. It did not improve the fit, and a person adding digit habits of the published strength is ruled out for Cipher 3. The one human-like digit habit in Ciphers 1 and 3 also appears in genuine Cipher 2, so it is not evidence of invention.",
+  "outcome": "used",
+  "src": [
+   "https://doi.org/10.3758/s13428-024-02456-7",
+   "https://osf.io/xwzup/"
+  ],
+  "evidence": "results/human_random.md (Bottom line; §7 OSF data; §8 real human data)",
+  "group": "method"
+ },
+ {
+  "who": "Beber and Scacco",
+  "year": "2012",
+  "concluded": "Developed a digit-based test for fabricated election tallies, based on how often the last two digits of a number repeat or sit next to each other.",
+  "used": "Their digit-pair test, adjusted for the tens digit, is part of my human random-generation battery on all three ciphers.",
+  "outcome": "used",
+  "src": [
+   "https://cambridge.org/core/journals/political-analysis/article/what-the-numbers-say-a-digitbased-test-for-election-fraud/AD86EEBC2F199E2C8A2FD36BD3799DF9"
+  ],
+  "evidence": "results/human_random.md (index table: bs_rep, bs_adj; references); results/hypothesis_ledger.md H195",
+  "group": "method"
+ },
+ {
+  "who": "Towse and Neil; Evans; Ginsburg and Karpiuk; Wagenaar; Simonsohn (Data Colada)",
+  "year": "1972–2019",
+  "concluded": "Developed the standard measures of human random generation (repetition gaps, coupon scores, the RNG index, local balancing), a framework grouping them into components, and a test for number bunching.",
+  "used": "These measures make up my battery, reported under Towse and Neil's components so related measures are not counted twice. Its main signal, numbers rarely sharing a last digit with the one before, also appears in genuine Cipher 2, so it is a habit of the writer rather than a sign of invention.",
+  "outcome": "used",
+  "src": [
+   "https://www.lancaster.ac.uk/people/towse/rgcpage.html",
+   "https://datacolada.org/77"
+  ],
+  "evidence": "results/human_random.md (index definitions; Bottom line; references)",
+  "group": "method"
+ },
+ {
+  "who": "Megyesi, Knight and colleagues (DECODE, Copiale, Borg)",
+  "year": "2011–2022",
+  "concluded": "Built the DECODE database of historical ciphers and keys, and published transcriptions and solutions of the Copiale and Borg ciphers.",
+  "used": "I used them to look for real hand-made ciphers to compare with Cipher 3. Real homophonic ciphers repeat number pairs more often than shuffled copies do, unlike Cipher 3, but too few comparable records are open to settle the question.",
+  "outcome": "used",
+  "src": [
+   "https://de-crypt.org/decrypt-web/RecordsList",
+   "https://www.su.se/english/research/research-catalogue/research-projects/d/decipherment-of-historical-manuscripts/the-copiale-cipher"
+  ],
+  "evidence": "results/genuine_benchmarks.md (Bottom line; §1 sources); the work plan status list M8.13; results/hypothesis_ledger.md H229",
+  "group": "method"
+ },
+ {
+  "who": "Wikisource and Wikimedia Commons volunteers",
+  "year": "accessed 2026",
+  "concluded": "A scan of the 1885 pamphlet on Wikimedia Commons, with a Wikisource transcription checked against it by two proofreaders.",
+  "used": "My cipher numbers, and the pamphlet text used in the style and vocabulary tests, come from here, with every disputed number checked against the scan. I also searched all 43,228 Wikisource texts of 1885 or earlier as possible keys: none found.",
+  "outcome": "used",
+  "src": [
+   "https://en.wikisource.org/wiki/The_Beale_Papers",
+   "https://commons.wikimedia.org/wiki/File:Beale_Papers.djvu"
+  ],
+  "evidence": "results/M1_report.md §1–2; results/stylometry.md (Text); results/anachronism.md",
+  "group": "data"
+ },
+ {
+  "who": "George L. Hart Sr. (the Hart typescript)",
+  "year": "1952, 1964",
+  "concluded": "A typed copy of the pamphlet's ciphers, with notes by an annotator who compared it against an 1885 copy.",
+  "used": "Transcribed blind, it gave every number in Ciphers 1 and 3 a second, independent line of descent from the 1885 print, and every correction its annotator made agrees with my reading.",
+  "outcome": "used",
+  "src": [
+   "https://www.nsa.gov/news-features/declassified-documents/beale-papers/assets/files/doc656779.pdf"
+  ],
+  "evidence": "results/M1_report.md §2b ('What the typescript adds'); results/provenance_m818.md H003",
+  "group": "data"
+ },
+ {
+  "who": "Project Gutenberg volunteers; Hugging Face copies by manu, AdhyanshVerma and sedthh",
+  "year": "accessed 2026",
+  "concluded": "The free library of public-domain books, about 63,500 of them in English, which I read from three Hugging Face copies and a Gutenberg mirror.",
+  "used": "Every book was searched as a possible key from every starting word, by word and by letter: no key. It also supplied my control texts, the authors for the style test and the training text for my key-free solver.",
+  "outcome": "used",
+  "src": [
+   "https://mirrors.xmission.com/gutenberg/"
+  ],
+  "evidence": "results/M6_report.md (v3: three local copies); results/scan_triage.md; results/letter_scan.md; results/stylometry.md (pool); results/keyless_b3.md (training text)",
+  "group": "data"
+ },
+ {
+  "who": "National Security Agency",
+  "year": "2001, 2021",
+  "concluded": "Released the 17 outside papers on the Beale ciphers it held, including Hart's typescript, Hammer's and Nelson's reports, Kruh's articles and Friedman's opinion.",
+  "used": "These files were my source for most of the 20th-century work credited here, and for the 1970–81 printings I used to trace how the ciphers were copied.",
+  "outcome": "used",
+  "src": [
+   "https://www.nsa.gov/News-Features/Declassified-Documents/Beale-Papers/",
+   "https://www.theblackvault.com/documentarchive/the-beale-ciphers/"
+  ],
+  "evidence": "results/M1_report.md §1, §5; results/provenance_m818.md H003 (printings table); results/user_sources_review.md §2",
+  "group": "data"
+ },
+ {
+  "who": "Google Books Ngram",
+  "year": "accessed 2026",
+  "concluded": "Year-by-year word frequencies across millions of digitized books.",
+  "used": "I dated each word in Beale's letters by when it came into common print. The letters carry more post-1822 vocabulary than any genuine passage of 1816–31, about as much as writing of the 1880s.",
+  "outcome": "used",
+  "src": [
+   "https://books.google.com/ngrams"
+  ],
+  "evidence": "results/anachronism.md; results/M7_report.md §21",
+  "group": "data"
+ },
+ {
+  "who": "Internet Archive",
+  "year": "accessed 2026",
+  "concluded": "A digital library of scanned books with their text.",
+  "used": "It supplied the 119 period volumes printing the Declaration that I searched as keys, the dated dictionaries for the anachronism check, and the early Western travel accounts used to test the letters' story. It also supplied 76 scanned period books my library lacked (school readers, dictionaries, devotional books, Virginia statutes, <em>Niles' Weekly Register</em>), searched as keys with none found. And it supplied 183 Virginia books and pamphlets of 1801–22 and 2,213 issues of the Alexandria daily papers of 1801–1810, with the positions of their scanned words: no key in the books, and the newspapers too garbled to test.",
+  "outcome": "used",
+  "src": [
+   "https://archive.org/"
+  ],
+  "evidence": "results/doi_printings.md (Downloads and handling); results/provenance_m818.md H206, H214; results/period_corpora.md (Internet Archive rows); results/virginia_imprints.md; results/news_columns.md; results/hypothesis_ledger.md H262, H271; data/SOURCES.md S76, S79",
+  "group": "data"
+ },
+ {
+  "who": "Chronicling America (Library of Congress and National Endowment for the Humanities)",
+  "year": "accessed 2026",
+  "concluded": "Digitized historic American newspapers with their text.",
+  "used": "I searched 48,069 Virginia newspaper pages of 1815–25 and 1880–86 for a key to Cipher 3 (none found) and for traces of the story: Morriss appears as keeper of the Washington Hotel in 1823–25, but no Beale party appears.",
+  "outcome": "used",
+  "src": [
+   "https://www.loc.gov/collections/chronicling-america/datasets/"
+  ],
+  "evidence": "results/newspapers.md (verdict; H211)",
+  "group": "data"
+ },
+ {
+  "who": "American Stories (Melissa Dell and colleagues, Harvard)",
+  "year": "2023",
+  "concluded": "An independent machine reading of the Chronicling America newspaper pages, cut into articles and released under a CC BY 4.0 license.",
+  "used": "I searched its articles of 1815–25 and 1880–86 as possible keys to Cipher 3. No key, though about 7% of words are mis-scanned, so the search is too weak to decide. I also searched its articles of 1870–86 for earlier treasure ciphers.",
+  "outcome": "used",
+  "src": [
+   "https://huggingface.co/datasets/dell-research-harvard/AmericanStories",
+   "https://arxiv.org/abs/2308.12477"
+  ],
+  "evidence": "results/american_stories.md; results/hypothesis_ledger.md H250; data/SOURCES.md S64",
+  "group": "data"
+ },
+ {
+  "who": "Library of Congress (A Century of Lawmaking), University of Richmond, VAGenWeb, the Society of Archbishop Justus and the Christian Classics Ethereal Library",
+  "year": "accessed 2026",
+  "concluded": "Web copies of period texts: the <em>American State Papers</em>, Elliot's <em>Debates</em>, the <em>Journals of the Continental Congress</em> and the early <em>Statutes at Large</em>; the Richmond <em>Daily Dispatch</em> of 1860–65 and Hening's Virginia statutes, both typed by hand; the 1789 prayer book; and Watts's psalms and hymns.",
+  "used": "I searched all of them as possible keys. No key: a Cipher 3 key is ruled out in Hening, the prayer book and the <em>Dispatch</em>, and counts against in the rest.",
+  "outcome": "used",
+  "src": [
+   "https://www.loc.gov/collections/century-of-lawmaking/",
+   "https://dispatch.richmond.edu/",
+   "https://usgenwebsites.org/vagenweb/hening/",
+   "https://justus.anglican.org/resources/bcp/1789/",
+   "https://www.ccel.org/ccel/w/watts/psalmshymns/"
+  ],
+  "evidence": "results/period_web.md; results/hypothesis_ledger.md H253; data/SOURCES.md S69-S73",
+  "group": "data"
+ },
+ {
+  "who": "Library of Congress, Selected Digitized Books (Hugging Face copy by storytracer)",
+  "year": "accessed 2026",
+  "concluded": "About 140,000 scanned public-domain books with their machine-read text.",
+  "used": "I searched its 41,501 English books dated 1885 or earlier as keys. No key; one Greek–English dictionary crossed an alarm level and failed the follow-up check.",
+  "outcome": "used",
+  "src": [
+   "https://www.loc.gov/collections/selected-digitized-books/",
+   "https://huggingface.co/datasets/storytracer/LoC-PD-Books"
+  ],
+  "evidence": "results/bulk_books.md; results/hypothesis_ledger.md H248; data/SOURCES.md S63",
+  "group": "data"
+ },
+ {
+  "who": "British Library digitized books (Hugging Face copy by BigLAM)",
+  "year": "accessed 2026",
+  "concluded": "About 49,000 scanned books, mostly of the 19th century, with machine-read text page by page.",
+  "used": "I searched its 24,857 English volumes dated 1885 or earlier as keys. No key.",
+  "outcome": "used",
+  "src": [
+   "https://huggingface.co/datasets/biglam/blbooks-parquet"
+  ],
+  "evidence": "results/bulk_books.md; results/hypothesis_ledger.md H249; data/SOURCES.md S65",
+  "group": "data"
+ },
+ {
+  "who": "Peter Viemeister",
+  "year": "1987, 1997",
+  "concluded": "His book The Beale Treasure reprints the 1885 pamphlet in facsimile; the scan found online was made from it.",
+  "used": "This is the book that first drew me to the Beale ciphers, as a teenager (see the note at the top of this page). I used its facsimile of the 1885 pamphlet to validate my transcription of all three ciphers.",
+  "outcome": "used",
+  "src": [
+   "http://www.bealetreasurestory.com/id10.html"
+  ],
+  "evidence": "results/viemeister_photo_check.md",
+  "group": "data"
+ },
+ {
+  "who": "Murray's New English Dictionary (the first OED), and dictionaries by Webster, Worcester and Bartlett",
+  "year": "1828–1919",
+  "concluded": "Dictionaries with dated quotations or dated editions, showing when words and senses entered English.",
+  "used": "They confirm that ‘stampeding’, ‘objective point’ and ‘improvised’ in the sense Beale's letters use all postdate 1822.",
+  "outcome": "used",
+  "src": [
+   "https://archive.org/details/newenglishdictio04murruoft",
+   "https://archive.org/details/americandictiona01websrich"
+  ],
+  "evidence": "results/provenance_m818.md H206 (sources; verdict table)",
+  "group": "data"
+ },
+ {
+  "who": "Text Creation Partnership (Evans-TCP and ECCO-TCP)",
+  "year": "accessed 2026",
+  "concluded": "Accurate hand-keyed texts of about 5,000 American imprints printed before 1801 and about 2,500 eighteenth-century British books.",
+  "used": "I scanned them all as possible keys under three ways of counting words; none is the key.",
+  "outcome": "used",
+  "src": [
+   "https://www.textpartnership.net/pages/evans-tcp.html"
+  ],
+  "evidence": "results/period_corpora.md (coverage table; verdict)",
+  "group": "data"
+ },
+ {
+  "who": "Wright American Fiction (Indiana University Libraries)",
+  "year": "accessed 2026",
+  "concluded": "Full texts of almost every American novel published from 1851 to 1875.",
+  "used": "Because my dating of the letters points to a later 19th-century writer, I searched all 2,876 volumes as possible keys: no key.",
+  "outcome": "used",
+  "src": [
+   "https://tei-c.org/activities/projects/wright-american-fiction-1851-1875/"
+  ],
+  "evidence": "results/period_corpora.md (Wright, phase B); results/coverage_estimate.md",
+  "group": "data"
+ },
+ {
+  "who": "Documenting the American South (University of North Carolina at Chapel Hill)",
+  "year": "accessed 2026",
+  "concluded": "Digitized texts on Southern history, literature and culture.",
+  "used": "I scanned its 702 documents as possible keys; none is the key.",
+  "outcome": "used",
+  "src": [
+   "https://docsouth.unc.edu/docsouthdata/"
+  ],
+  "evidence": "results/period_corpora.md (DocSouth row; verdict); results/hypothesis_ledger.md H094",
+  "group": "data"
+ },
+ {
+  "who": "The Avalon Project (Yale Law School)",
+  "year": "accessed 2026",
+  "concluded": "Accurate texts of documents in law, history and diplomacy, including many American founding documents.",
+  "used": "I scanned the documents earlier searchers had named as candidate keys; none is the key.",
+  "outcome": "used",
+  "src": [
+   "https://avalon.law.yale.edu/"
+  ],
+  "evidence": "results/period_corpora.md (H097 Avalon row); results/hypothesis_ledger.md H097",
+  "group": "data"
+ },
+ {
+  "who": "UnMuseum, MyOutbox and John Burkardt (Florida State University)",
+  "year": "",
+  "concluded": "Independent web transcriptions of the three ciphers.",
+  "used": "Compared number by number with the scan and Wikisource, they helped confirm my cipher texts.",
+  "outcome": "used",
+  "src": [
+   "http://www.unmuseum.org/bealepap.htm",
+   "http://www.myoutbox.net/beale.htm"
+  ],
+  "evidence": "results/M1_report.md §1 (UnMuseum, MyOutbox), §2b (FSU Burkardt dataset)",
+  "group": "data"
+ },
+ {
+  "who": "David Rawson (Index of Virginia Printing, Library of Virginia)",
+  "year": "",
+  "concluded": "A catalog of everything known to have been printed in Virginia from 1730 to 1820: 3,367 imprints.",
+  "used": "A random sample of its 1800–1820 titles showed that my key searches cover almost none of what Virginia's own presses printed, which bounds what ‘no key found’ can mean.",
+  "outcome": "used",
+  "src": [
+   "https://www.lva.virginia.gov/collections/virginia-print/imprints/chronological"
+  ],
+  "evidence": "results/coverage_estimate.md (§1 catalog counts; Bottom line)",
+  "group": "data"
+ },
+ {
+  "who": "Alice Payne Hackett",
+  "year": "1956",
+  "concluded": "Listed the books that sold a million copies or more in America before 1895.",
+  "used": "I checked my searched corpora against her list: almost all the most-reprinted books of the period were covered.",
+  "outcome": "used",
+  "src": [],
+  "evidence": "results/coverage_estimate.md (§1 catalog counts; Bottom line)",
+  "group": "data"
+ },
+ {
+  "who": "Library of Congress, National Archives, National Gallery of Art, Internet Archive and U.S. Army Natick",
+  "year": "accessed 2026",
+  "concluded": "Prints, maps and photographs of 1846 to 1973, scanned and put online for anyone to use.",
+  "used": "The videos show 16 of them as real pictures of people and places in the story, each with its own date: William Friedman, Lynchburg, Bedford County, Santa Fe, Corning and others. The Univac computer room of 1973 is by U.S. Army Natick (CC BY 4.0).",
+  "outcome": "used",
+  "src": [
+   "https://www.loc.gov/item/2003665229/",
+   "https://catalog.archives.gov/id/530944",
+   "https://www.nga.gov/artworks/212712-view-peaks-otter",
+   "https://archive.org/details/sketchbookoflync00pol",
+   "https://www.digitalcommonwealth.org/search/commonwealth:zk51zm591"
+  ],
+  "evidence": "data/SOURCES.md S91; data/licenses/sources/period_photos_rights.md; reports/video/FACTS.md",
+  "group": "data"
+ }
+]

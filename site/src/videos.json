@@ -1,0 +1,29 @@
+{
+ "pieceSize": 2097152,
+ "videos": {
+  "/video/beale_short.mp4": {
+   "size": 27204745,
+   "sha256": "c83929001720f9f96e4339ffe4d7b3503876317eeab5c5f0342d7af2d3974a89"
+  },
+  "/video/beale_long_1.mp4": {
+   "size": 30689896,
+   "sha256": "10d9c5f77e67b8087a6555f80e0e88c2c3cb0a44d14d91eccfd751aef0903e84"
+  },
+  "/video/beale_long_2.mp4": {
+   "size": 30620453,
+   "sha256": "8e5b609b64e3c64df4c22aee01a5c342811bcf371591e34b20ddd39d3f475c32"
+  },
+  "/video/beale_long_3.mp4": {
+   "size": 30592471,
+   "sha256": "a89724706cc841d5c636e48f221c97c0a2e7fe94a92dccc9ebc5e3a421bdd7cc"
+  },
+  "/video/beale_long_4.mp4": {
+   "size": 30539803,
+   "sha256": "10c613999eeb5bd4dac2f39cb117bae5e0f076270e5844fc3d5d23e97881db05"
+  },
+  "/video/beale_long_5.mp4": {
+   "size": 30687327,
+   "sha256": "8a02465cb6c14a5907461c9ae5a74a34f9a28e07904ac153017727467799a0b2"
+  }
+ }
+}

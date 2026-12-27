@@ -1,0 +1,99 @@
+2026-12-10T17:55:10Z local: 58426 books of 1823-1885
+2026-12-10T17:55:13Z local: 0/58426
+2026-12-10T17:55:15Z local: 5000/58426
+2026-12-10T17:55:16Z local: 10000/58426
+2026-12-10T17:55:17Z local: 15000/58426
+2026-12-10T17:55:19Z local: 20000/58426
+2026-12-10T17:55:20Z local: 25000/58426
+2026-12-10T17:55:21Z local: 30000/58426
+2026-12-10T17:55:23Z local: 35000/58426
+2026-12-10T17:55:24Z local: 40000/58426
+2026-12-10T17:55:25Z local: 45000/58426
+2026-12-10T17:55:27Z local: 50000/58426
+2026-12-10T17:55:28Z local: 55000/58426
+2026-12-10T17:59:50Z places: 39184 LoC identifiers, 100 per request
+2026-12-10T17:59:58Z places FAILED chunk 0: <HTTPError 400: 'Bad Request'>
+2026-12-10T17:59:58Z places: 0/39184
+2026-12-10T18:00:14Z places FAILED chunk 100: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:00:28Z places FAILED chunk 200: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:00:40Z places FAILED chunk 300: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:00:55Z places FAILED chunk 400: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:01:06Z places FAILED chunk 500: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:01:17Z places FAILED chunk 600: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:01:28Z places FAILED chunk 700: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:01:40Z places FAILED chunk 800: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:01:50Z places FAILED chunk 900: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:02:02Z places FAILED chunk 1000: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:02:16Z places FAILED chunk 1100: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:02:29Z places FAILED chunk 1200: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:02:41Z places FAILED chunk 1300: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:02:57Z places FAILED chunk 1400: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:03:11Z places FAILED chunk 1500: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:03:24Z places FAILED chunk 1600: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:03:39Z places FAILED chunk 1700: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:03:56Z places FAILED chunk 1800: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:04:07Z places FAILED chunk 1900: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:04:18Z places FAILED chunk 2000: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:04:29Z places FAILED chunk 2100: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:04:38Z places FAILED chunk 2200: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:04:40Z places FAILED chunk 2300: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:04:53Z places FAILED chunk 2400: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:05:04Z places FAILED chunk 2500: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:05:18Z places FAILED chunk 2600: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:05:30Z places FAILED chunk 2700: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:05:32Z places FAILED chunk 2800: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:05:33Z places FAILED chunk 2900: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:05:45Z places FAILED chunk 3000: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:05:57Z places FAILED chunk 3100: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:05:59Z places FAILED chunk 3200: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:06:13Z places FAILED chunk 3300: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:06:32Z places FAILED chunk 3400: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:06:46Z places FAILED chunk 3500: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:07:04Z places FAILED chunk 3600: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:07:19Z places FAILED chunk 3700: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:07:35Z places FAILED chunk 3800: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:07:59Z places FAILED chunk 3900: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:08:11Z places FAILED chunk 4000: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:08:24Z places FAILED chunk 4100: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:08:37Z places FAILED chunk 4200: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:08:49Z places FAILED chunk 4300: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:08:51Z places FAILED chunk 4400: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:09:15Z places FAILED chunk 4500: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:09:35Z places FAILED chunk 4600: <HTTPError 400: 'Bad Request'>
+2026-12-10T18:10:01Z places: 26045 LoC identifiers (q1, q2), 50 per request
+2026-12-10T18:10:09Z places: 0/26045
+2026-12-10T18:24:21Z places: 2500/26045
+2026-12-10T18:32:42Z places: 5000/26045
+2026-12-10T18:36:05Z places: 7500/26045
+2026-12-10T18:40:27Z places: 10000/26045
+2026-12-10T18:44:25Z places: 12500/26045
+2026-12-10T18:47:27Z places: 26045 LoC identifiers (q1, q2), 50 per request
+2026-12-10T18:47:27Z places: 0/26045
+2026-12-10T18:47:28Z places: 2500/26045
+2026-12-10T18:47:28Z places: 5000/26045
+2026-12-10T18:47:28Z places: 7500/26045
+2026-12-10T18:47:28Z places: 10000/26045
+2026-12-10T18:47:28Z places: 12500/26045
+2026-12-10T18:49:49Z places: 15000/26045
+2026-12-10T18:53:24Z places: 17500/26045
+2026-12-10T18:57:11Z places: 20000/26045
+2026-12-10T19:00:18Z places: 22500/26045
+2026-12-10T19:07:44Z places: 25000/26045
+places done
+2026-12-10T19:09:40Z search: 700 books
+2026-12-10T19:13:34Z search: 50/700
+2026-12-10T19:16:55Z search: 100/700
+2026-12-10T19:20:41Z search: 150/700
+2026-12-10T19:23:31Z search: 200/700
+2026-12-10T19:26:34Z search: 250/700
+2026-12-10T19:29:40Z search: 300/700
+2026-12-10T19:33:14Z search: 350/700
+2026-12-10T19:36:47Z search: 400/700
+2026-12-10T19:39:42Z search: 450/700
+2026-12-10T19:43:08Z search: 500/700
+2026-12-10T19:46:08Z search: 550/700
+2026-12-10T19:49:25Z search: 600/700
+2026-12-10T19:52:53Z search: 650/700
+2026-12-10T19:56:28Z search: 700/700
+2026-12-10T20:23:44Z size: 278 second scans
+m884 chain exit 0

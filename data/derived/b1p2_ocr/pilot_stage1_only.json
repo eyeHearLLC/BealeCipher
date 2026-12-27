@@ -1,0 +1,86 @@
+{
+ "0.25_1.0": {
+  "mult": 0.25,
+  "scale": 1.0,
+  "proxy_threshold": 7.102,
+  "null_max": 7.258,
+  "cells": {
+   "r0": {
+    "n": 15,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   },
+   "r006": {
+    "n": 16,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   },
+   "r012": {
+    "n": 15,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   },
+   "r020": {
+    "n": 14,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   }
+  }
+ },
+ "0.25_2.0": {
+  "mult": 0.25,
+  "scale": 2.0,
+  "proxy_threshold": 6.006,
+  "null_max": 6.283,
+  "cells": {
+   "r0": {
+    "n": 15,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   },
+   "r006": {
+    "n": 16,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   },
+   "r012": {
+    "n": 15,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   },
+   "r020": {
+    "n": 14,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   }
+  }
+ },
+ "0.25_3.0": {
+  "mult": 0.25,
+  "scale": 3.0,
+  "proxy_threshold": 6.083,
+  "null_max": 6.189,
+  "cells": {
+   "r0": {
+    "n": 15,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   },
+   "r006": {
+    "n": 16,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   },
+   "r012": {
+    "n": 15,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   },
+   "r020": {
+    "n": 14,
+    "found_at_proxy": 0,
+    "median_rz_key": 0.0
+   }
+  }
+ }
+}
