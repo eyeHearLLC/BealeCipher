@@ -12,6 +12,7 @@ Every public claim, how it was attacked, and how much I trust it. Each review ad
 | 4 | Next-best numbering for Cipher 1 is z 4.0 | That scan's code was never committed. The frozen rerun gives 3.15 (`results/b1_numbering_tail.json`) | z 3.15 (first 206 numbers) |
 | 5 | The A-to-O run is "at most about once in 230 trillion tries" | Correct for 17 rising letters with at least 15 different ones, a definition set after seeing the run. Any 17 rising letters: about 1 in 15 million | Keep the figure and say the definition came afterward, or use 1 in 15 million. Still far beyond luck |
 | 6 | *Improvised* in the letters' sense is "first recorded in the 1850s" (page text, word timeline, glossary, claims table; planned lines in the half-hour film) | The first OED's 1850s date is for the verb. Carlyle's *The French Revolution* (1837) already uses the adjective this way: jurors with loaded pistols and "some improvised luncheon by way of meal", and a chapter called "The Improvised Commune" ([text, page 10 of 16](https://www.fulltextarchive.com/book/The-French-Revolution-A-History/10/)). Read in a modern online text, not the 1837 printing; the first OED cites the same book and year for the adjective. The verb in its older sense, composing on the spot, goes back to [1788](https://www.merriam-webster.com/dictionary/improvise) | "In print in the letters' sense by 1837, fifteen years after the letter's date." The word is still late, by less. Say "earliest I have found", not "first recorded": I could not read the current OED entry |
+| 7 | "Three late words", after setting aside *grizzlies* and *financially* because dictionaries have them in print before 1822 | I applied that rule to two words of the letters only. The same rule removes *reliable* ([1569](https://www.merriam-webster.com/dictionary/reliable)) and *improvised* (verb 1788), leaving *stampeding*, a year late. It would also remove most late words in the 1880s passages, which I never corrected (see "Word dates") | Use the count as it was calibrated: five words that were rare in print in 1822 and common later, against at most three in any of 51 genuine passages. Do not call them words that did not exist |
 
 ## Register
 
@@ -21,10 +22,35 @@ Every public claim, how it was attacked, and how much I trust it. Each review ad
 | Cipher 1's first part was built with Beale's numbered Declaration | New null, no project analysis code: slide the numbered text through all 1,311 other positions. Repeated with the famous run removed (`2026-12/b1_slide_check.py`) | Rank 1 of 1,312 (z 8.1); without the run still rank 1 (z 5.7). Whole cipher without the run: rank 2 (z 3.5) | Very strong. Does not rest on one run |
 | Cipher 1 changes at about number 207 | Same null on 207–520 | z 0.0, rank 693. The split was still chosen after looking | Strong |
 | Cipher 3 is invented numbers | New rival with a letter-numbered key, then a frozen rerun on the full corpus (M8.89) | The rerun failed its own power gate, so it moves nothing | Weak, unchanged |
-| The letters' wording is later than 1822 | Word dates checked against current dictionaries | All three "strongly late" words weaken: *stampeding* (1838), *objective point* (1846) and now *improvised* (1837, not the 1850s). Each is still later than 1822. The 14 to 1 score uses the book count, so it does not move, but *stampeding* is one of its three words | Moderate at most; retest due |
+| The letters' wording is later than 1822 | Every word date rechecked; one dictionary rule applied to the letters and the comparison passages alike (`2026-12/word_dates_check.py`) | No single word proves it: four of the five late words were in print by 1822 and the fifth by 1823. The count of rare words holds: 5 of 797, above all 51 genuine passages. It says nothing about who wrote them: the pamphlet's narrator has 1 and 0 such words | Moderate, unchanged, but on the count alone |
 | The narrator wrote or rewrote the letters | Not attacked yet | | Moderate, as published |
 | No key in the searched books | Not rerun: needs about 124 GB of sources | | As published |
 | Cipher numbers are transcribed correctly | Checked by the new-developments review against Frostbyrne/beale-keysearch: Ciphers 1 and 3 identical | Holds | Strong |
+
+## Word dates
+
+"First recorded" dates in the first OED (1884-1928) were too late for all three words I leaned on. That is a fault of the source, so I stopped using single dates as evidence and tested the method instead.
+
+One rule for everybody: is the base word in print by 1822, by Merriam-Webster's "First Known Use"?
+
+| Late words in | In print by 1822 |
+|---|---|
+| Beale's letters | 4 of 5 |
+| 1879-89 passages (40 drawn at random, 36 with a date) | 29 of 36 |
+| Genuine 1816-31 passages (12 checked) | 12 of 12 |
+
+- **"Late" in the book count means rare in 1822 and common later, not unknown in 1822.** That holds for the 1880s passages too, so finding older uses of the letters' words does not cancel the count.
+- **The odds depend heavily on how many words are counted.** Five gives about 2,080 to 1 by the fitted model, three about 14 to 1, two about even, one about 6 to 1 the other way. Taking words off the letters alone is therefore not a fair test. The model-free figure for five is 31 to 1, and that is the one to quote.
+- **Limits.** The base word is checked in any sense, so a new sense of an old word is missed. The check was made after the result was known. *Stampede* 1823 comes from the current OED as reported by Etymonline, *grizzlies* from Pike (1810); I could not open the current OED.
+
+| Word | Earliest use found in the letters' sense | Earliest use of the word | Source |
+|---|---|---|---|
+| *stampeding* | 1838 | 1823 (verb) | [Merriam-Webster](https://www.merriam-webster.com/dictionary/stampede); [Etymonline](https://www.etymonline.com/word/stampede) |
+| *improvised* | 1837 | 1788 (verb) | Carlyle; [Merriam-Webster](https://www.merriam-webster.com/dictionary/improvise) |
+| *objective point* | 1846 (military) | same | Halleck. A *Monthly Magazine* use of 1832-34 is still unchecked |
+| *reliable* | 1569 | 1569; "not common before 1850" | [Merriam-Webster](https://www.merriam-webster.com/dictionary/reliable); [Etymonline](https://www.etymonline.com/word/reliable) |
+| *financially* | 1795 | 1795 | [Merriam-Webster](https://www.merriam-webster.com/dictionary/financially) |
+| *grizzlies* | 1810 | 1810 | Pike, in the first OED |
 
 ## Cipher 3: the letter-numbered rival
 
@@ -57,7 +83,7 @@ Post hoc, on five stand-in novels. Code: `2026-12/b3_letter_key.py`; output: `20
 
 ## Next review
 
-1. Recheck *reliable* in current dictionaries, look for *improvised* before 1837, then rescore the dating test with the control passages corrected the same way as the letters.
+1. Check *objective point* in the *Monthly Magazine* (1832-34) and look for *improvised* before 1837. Try the book count on more genuine letters from the frontier, the closest match to what Beale's letters claim to be.
 2. Attack the style test: more framed-letter books (only 5 now) and a control for editors who modernize.
 3. Find a statistic that recognizes planted invented numbers near Cipher 3 before comparing models again. Without one, no model comparison can settle the rating.
 4. Compare my Cipher 1 result with Frostbyrne's and Ovchinnikov's.
