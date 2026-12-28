@@ -276,6 +276,35 @@ def stage2():
     print(json.dumps(out, indent=1))
 
 
+def heldout():
+    """Amendment 2 (before Cipher 3 is scored): models the recognizer never saw. Inventors H_walk (numbers
+    with no key) and H_doi (holarchic's hoaxer scanning the Declaration); genuine G_table, G_scan (M3, no pair
+    avoidance) and LT0. 50,000 prior draws each (LT0: proposal draws as in sim); the 300 nearest to Cipher 3
+    on the 12 statistics are classified by the recognizer fitted on this machine's design half."""
+    from beale import m3_models as M3
+    D, half = load()
+    _, f = learned(half, "logistic")
+    out = {}
+    for m in ("H_walk", "H_doi", "G_table", "G_scan", "LT0"):
+        rng = np.random.default_rng(zlib.crc32(f"m890h:{m}".encode()))
+        if m == "LT0":
+            sim, P = model_sim(m, rng)
+            X, Q = sim(rng.random((50_000, P)), seqs=True)
+        else:
+            Q = np.array([M3.SIMS[m](rng, N, M3.PRIORS[m](rng, 2000)) for _ in range(50_000)], np.int64)
+            X = np.array([B.stat_vec(q) for q in Q])
+        d = dist(np.nan_to_num(X)[:, IDX], OBS[IDX])
+        near = np.argsort(d)[:300]
+        Fh = np.array([features(q) for q in Q[near]])
+        inv = f(Fh) > 0
+        right = inv if m.startswith("H") else ~inv
+        out[m] = {"truth": "invented" if m.startswith("H") else "genuine", "correct": round(float(right.mean()), 3),
+                  "n_within_tol_3.5": int((d < TOL).sum()),
+                  "distance_of_300_nearest_q50_max": [round(float(np.median(d[near])), 2), round(float(d[near].max()), 2)]}
+    (W / "m890_heldout.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
 def score():
     """Only after a stage-2 pass (frozen plan). Amendment 1 (before Cipher 3 is scored): also report how
     typical Cipher 3 is of the pseudo-ciphers, and make no call if its score lies outside every test score."""
@@ -313,4 +342,4 @@ def score():
     print(json.dumps(out, indent=1))
 
 
-{"sim": lambda: simulate(sys.argv[3]), "gate": gate, "stage2": stage2, "score": score}[CMD]()
+{"sim": lambda: simulate(sys.argv[3]), "gate": gate, "stage2": stage2, "heldout": heldout, "score": score}[CMD]()

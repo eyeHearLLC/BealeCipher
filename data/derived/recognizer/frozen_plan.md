@@ -29,3 +29,10 @@ The candidate with the highest lowest-per-model accuracy is chosen.
 
 ## Amendment 1 (2026-12-28, after the stage-1 gate, before Cipher 3 is scored anywhere)
 Stage 1 passed: a logistic regression on all 63 was chosen (cross-validated design minimum 0.93). On the test half it scored F 0.993, Fx 0.977, WT 1.000, LT 0.980 and LS 0.930 (`stage1_gate.json`). Stage 2 uses `stage2` (the same recipe refit on the 31-book design half, with no re-selection). Then `score`, which also reports two things. First, the 63 features on which Cipher 3 falls outside the central 99% of all test pseudo-ciphers. Second, the classifier's largest weights. If Cipher 3's score lies outside the range of every test score, the call is "out of range: no call". The C argument was dropped from LogisticRegression, a deprecation only, and the stage-1 numbers are unchanged.
+
+## Amendment 2 (2026-12-28, before Cipher 3 is scored; suggested by the findings thread)
+A pass on F and Fx shows the recognizer knows our invention model, not invention in general. So it is also tested on models it never saw. The held-out inventors are H_walk (numbers with no key) and H_doi (holarchic's hoaxer scanning the Declaration), both from `beale/m3_models.py`. The held-out genuine encoders are G_table and G_scan (M3, no pair avoidance) and LT0. Each gets 50,000 prior draws, and the 300 nearest to Cipher 3 on the 12 statistics are classified (stage `heldout`). It runs here on the NLTK keys with the stage-1 classifier, and on the Mac with the stage-2 one if stage 2 passes.
+
+**Rule.** A stage-2 score on Cipher 3 may move a label only if every held-out model is also classified correctly at least 80% of the time. If any falls short, Cipher 3's score is reported but no label moves, and the write-up says the recognizer knows our model, not invention.
+
+These held-out models may not reach Cipher 3's region (their nearest draws can be far). The distances are reported.
