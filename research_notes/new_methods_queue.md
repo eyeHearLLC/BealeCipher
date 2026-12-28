@@ -1,11 +1,12 @@
 # New methods queue
 
-Ranked by how much a result either way would teach. The weekly run takes the top open item, freezes a plan with controls before scoring, runs it, and re-ranks from fresh research. Updated 2026-12-28.
+Ranked by how much a result either way would teach. The weekly run takes the top open item, freezes a plan with controls before scoring, runs it, and re-ranks from fresh research. Updated 2026-12-28. Angelike and Musch's measures are a candidate for rank 1.
 
 | Rank | Method | Question it settles | Status |
 |---|---|---|---|
 | — | Same-hand pair test (M8.88) | Does Beale's hand avoid repeating pairs, the habit H064 needs? | done: no, in Cipher 2 (closed); Cipher 1 part 1 too weak |
 | — | Preregistered rerun of the pair-avoiding encoder on a key numbered by letters, on the full 31-book corpus (post hoc pilot on five novels in PR 4 fits B3 as well as the inventor) | Decides whether "Cipher 3 is invented" drops to cannot decide | done (M8.89): too weak, gate failed; the comparison calls invented numbers genuine |
+| — | H229 rerun on real solved ciphers (cyphersolver collection), frozen rule unchanged | Do real encoders show Cipher 3's pair deficit? | done (2026-12-28): intermediate; 0 of 13 matched real ciphers reach it (p 0.027 against 0.01) |
 | 1 | A statistic that recognizes planted invented numbers near Cipher 3: search the held-out and new statistics for one where F/Fx pseudo-B3s and LT/LS/WT pseudo-B3s separate (gate: ≥ 80% correct each way), before any further model comparison | Without it no model comparison of B3 can be read (M8.89) | next |
 | 2 | Same-hand genuine-encoder model: fit Beale's homophone-choice habits on Cipher 2 by likelihood, conditional on its letters (favorites, locality, reuse), then predict B3's pair count and 1–99 coverage for a genuine B3 by that hand | Replaces encoder models "built to resemble B2" with one fitted to B2's real choices; limited if B3's method differed (its drift says it did) | open |
 | 3 | Same-hand coverage test: B2's 1–99 coverage against the letter-preserving null, as M8.88 did for pairs | Is high small-number coverage a habit of his genuine work? It is the other leg of the B3 case | open, cheap |

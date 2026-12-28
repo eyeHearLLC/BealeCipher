@@ -1,0 +1,2329 @@
+{
+ "primary": {
+  "618": [
+   {
+    "target": "beylon1769",
+    "doc": "F525_no38",
+    "file": "transcription_no38.txt",
+    "year": 1769,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 1068,
+    "ratio": 0.477,
+    "group": [
+     "beylon1769"
+    ],
+    "note": "",
+    "sha256_first_window": "2635a1d55d5a209e"
+   },
+   {
+    "target": "deboli1789",
+    "doc": "c045_1789-05-12",
+    "file": "transcription/c045_1789-05-12.txt",
+    "year": 1789,
+    "lang": "Polish",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 4024,
+    "ratio": 0.437,
+    "group": [
+     "deboli1789",
+     "deboli1791"
+    ],
+    "note": "",
+    "sha256_first_window": "0af3128ae873ef61"
+   },
+   {
+    "target": "duben1764",
+    "doc": "K259-chiffer2-121-124",
+    "file": "tx/c-chiffer2-121-124.txt",
+    "year": 1764,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1365,
+    "ratio": 0.298,
+    "group": [
+     "duben1764"
+    ],
+    "note": "",
+    "sha256_first_window": "0080e8dcb34b2ae3"
+   },
+   {
+    "target": "gravenreuth1804",
+    "doc": "5",
+    "file": "transcription/n05.txt",
+    "year": 1804,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 731,
+    "ratio": 0.516,
+    "group": [
+     "gravenreuth1804"
+    ],
+    "note": "",
+    "sha256_first_window": "c5fa2b572782097a"
+   },
+   {
+    "target": "iberville1717",
+    "doc": "R8071",
+    "file": "dudout/ciphertext/R8071_numbers.txt",
+    "year": 1717,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 2538,
+    "ratio": 0.371,
+    "group": [
+     "iberville1717"
+    ],
+    "note": "",
+    "sha256_first_window": "4ebe7874546097b6"
+   },
+   {
+    "target": "montcalm1758i",
+    "doc": "I4",
+    "file": "letters/I4_groups.txt",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 660,
+    "ratio": 0.325,
+    "group": [
+     "montcalm1757w",
+     "montcalm1758c",
+     "montcalm1758i"
+    ],
+    "note": "",
+    "sha256_first_window": "619e1f291d8d5cf9"
+   },
+   {
+    "target": "rakoczi1704",
+    "doc": "R912",
+    "file": "tr/R912_p1.txt",
+    "year": 1707,
+    "lang": "French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 713,
+    "ratio": 0.411,
+    "group": [
+     "rakoczi1704"
+    ],
+    "note": "length file is page 1 of the document (713 of 1,630 groups); used as the document start",
+    "sha256_first_window": "a3ebc5bc1cbc63b1"
+   },
+   {
+    "target": "rudenschold1792",
+    "doc": "no97_1792-12-21_p347-349",
+    "file": "transcription/adjudicated_no97.txt",
+    "year": 1792,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 969,
+    "ratio": 0.346,
+    "group": [
+     "rudenschold1792"
+    ],
+    "note": "",
+    "sha256_first_window": "2173d96727f0c900"
+   },
+   {
+    "target": "sartine1775",
+    "doc": "1775-08-14",
+    "file": "transcriptions/1775-08-14_cipher_settled.txt",
+    "year": 1775,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 1194,
+    "ratio": 0.353,
+    "group": [
+     "sartine1775"
+    ],
+    "note": "",
+    "sha256_first_window": "101e51a9e008bd81"
+   },
+   {
+    "target": "stade1710",
+    "doc": "stade-rep5a-670-f83-85",
+    "file": "transcription.txt",
+    "year": 1710,
+    "lang": "Swedish",
+    "types": [
+     "nomenclator",
+     "homophonic",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 640,
+    "ratio": 0.29,
+    "group": [
+     "stade1710"
+    ],
+    "note": "",
+    "sha256_first_window": "1ca3b27a894f5ff5"
+   },
+   {
+    "target": "stauden1775",
+    "doc": "R0003619_00076-00079",
+    "file": "transcription.txt",
+    "year": 1775,
+    "lang": "Swedish",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 810,
+    "ratio": 0.328,
+    "group": [
+     "stauden1775"
+    ],
+    "note": "",
+    "sha256_first_window": "39e2a3af459f3a9c"
+   },
+   {
+    "target": "talleyrand1807",
+    "doc": "166po-b-42-v22-32",
+    "file": "ciphertext.txt",
+    "year": 1807,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1171,
+    "ratio": 0.494,
+    "group": [
+     "talleyrand1807"
+    ],
+    "note": "",
+    "sha256_first_window": "ff62f0fea4b745bc"
+   },
+   {
+    "target": "vaudreuil1760",
+    "doc": "B",
+    "file": "cat1388/ct.txt",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 3632,
+    "ratio": 0.29,
+    "group": [
+     "vaudreuil1760",
+     "vaudreuil1760b"
+    ],
+    "note": "",
+    "sha256_first_window": "495718365a03cae3"
+   }
+  ],
+  "300": [
+   {
+    "target": "beylon1769",
+    "doc": "F525_no38",
+    "file": "transcription_no38.txt",
+    "year": 1769,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 1068,
+    "ratio": 0.633,
+    "group": [
+     "beylon1769"
+    ],
+    "note": "",
+    "sha256_first_window": "09871f7b8b42a18c"
+   },
+   {
+    "target": "bouille1780",
+    "doc": "A",
+    "file": "cipher.txt",
+    "year": 1780,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 362,
+    "ratio": 0.527,
+    "group": [
+     "bouille1780"
+    ],
+    "note": "",
+    "sha256_first_window": "9356bb8b23f830d3"
+   },
+   {
+    "target": "clarendon1649ireland",
+    "doc": "relation1649",
+    "file": "transcription.txt",
+    "year": 1649,
+    "lang": "English",
+    "types": [
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 856,
+    "ratio": 0.437,
+    "group": [
+     "clarendon1649ireland"
+    ],
+    "note": "",
+    "sha256_first_window": "0b5b4c551db656f2"
+   },
+   {
+    "target": "damas1787",
+    "doc": "anom-c8b-16-n61",
+    "file": "transcription.txt",
+    "year": 1787,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 464,
+    "ratio": 0.47,
+    "group": [
+     "damas1787"
+    ],
+    "note": "",
+    "sha256_first_window": "2abcd9c22d760f23"
+   },
+   {
+    "target": "deboli1789",
+    "doc": "c045_1789-05-12",
+    "file": "transcription/c045_1789-05-12.txt",
+    "year": 1789,
+    "lang": "Polish",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 4024,
+    "ratio": 0.563,
+    "group": [
+     "deboli1789",
+     "deboli1791"
+    ],
+    "note": "",
+    "sha256_first_window": "e8ede8956d8b79e5"
+   },
+   {
+    "target": "duben1764",
+    "doc": "K259-chiffer2-121-124",
+    "file": "tx/c-chiffer2-121-124.txt",
+    "year": 1764,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1365,
+    "ratio": 0.427,
+    "group": [
+     "duben1764"
+    ],
+    "note": "",
+    "sha256_first_window": "efcfb27e8a4f61a3"
+   },
+   {
+    "target": "goslinga1730",
+    "doc": "fontainebleau_21may1730",
+    "file": "1730-05-21_transcription.txt",
+    "year": 1730,
+    "lang": "Dutch; French",
+    "types": [
+     "homophonic",
+     "nomenclator",
+     "code"
+    ],
+    "spells": true,
+    "n": 528,
+    "ratio": 0.443,
+    "group": [
+     "goslinga1730"
+    ],
+    "note": "",
+    "sha256_first_window": "faebccbb01f0631c"
+   },
+   {
+    "target": "gravenreuth1804",
+    "doc": "5",
+    "file": "transcription/n05.txt",
+    "year": 1804,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 731,
+    "ratio": 0.603,
+    "group": [
+     "gravenreuth1804"
+    ],
+    "note": "",
+    "sha256_first_window": "f37e531cd75eb36a"
+   },
+   {
+    "target": "hop1689",
+    "doc": "1689-04-11",
+    "file": "transcription.txt",
+    "year": 1689,
+    "lang": "Dutch",
+    "types": [
+     "nomenclator",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1845,
+    "ratio": 0.407,
+    "group": [
+     "hop1689"
+    ],
+    "note": "",
+    "sha256_first_window": "c9f1fbd480f5a1ed"
+   },
+   {
+    "target": "hopken1740_code3",
+    "doc": "R0003637_00371",
+    "file": "addendum_2026-12-25_R0003637_00188-00373/transcription_00371.txt",
+    "year": 1742,
+    "lang": "Swedish",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 312,
+    "ratio": 0.46,
+    "group": [
+     "hopken1740_code3"
+    ],
+    "note": "",
+    "sha256_first_window": "856dcc94118dc31a"
+   },
+   {
+    "target": "iberville1717",
+    "doc": "R8071",
+    "file": "dudout/ciphertext/R8071_numbers.txt",
+    "year": 1717,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 2538,
+    "ratio": 0.51,
+    "group": [
+     "iberville1717"
+    ],
+    "note": "",
+    "sha256_first_window": "06e5535ac23a22bb"
+   },
+   {
+    "target": "kurland1786",
+    "doc": "L1_1786-12-25",
+    "file": "transcription.txt",
+    "year": 1786,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 460,
+    "ratio": 0.547,
+    "group": [
+     "kurland1786"
+    ],
+    "note": "",
+    "sha256_first_window": "32592aaa77eaeacc"
+   },
+   {
+    "target": "lewenhaupt1707",
+    "doc": "R0000913_00183",
+    "file": "transcription_00183.txt",
+    "year": 1707,
+    "lang": "German",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 528,
+    "ratio": 0.377,
+    "group": [
+     "lewenhaupt1707"
+    ],
+    "note": "",
+    "sha256_first_window": "109ad017f1224f6a"
+   },
+   {
+    "target": "michell1751",
+    "doc": "R1957",
+    "file": "ct.txt",
+    "year": 1751,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": false,
+    "n": 550,
+    "ratio": 0.607,
+    "group": [
+     "michell1751"
+    ],
+    "note": "",
+    "sha256_first_window": "53270f5e08eb7057"
+   },
+   {
+    "target": "montcalm1758i",
+    "doc": "I4",
+    "file": "letters/I4_groups.txt",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 660,
+    "ratio": 0.463,
+    "group": [
+     "montcalm1757w",
+     "montcalm1758c",
+     "montcalm1758i"
+    ],
+    "note": "",
+    "sha256_first_window": "f906a1cac7fb1db7"
+   },
+   {
+    "target": "nassau1574",
+    "doc": "4611",
+    "file": "transcription_4611.txt",
+    "year": 1573,
+    "lang": "French",
+    "types": [
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 1458,
+    "ratio": 0.38,
+    "group": [
+     "nassau1574"
+    ],
+    "note": "",
+    "sha256_first_window": "78afabed32adc0db"
+   },
+   {
+    "target": "ogrodzki1774",
+    "doc": "s584",
+    "file": "transcription/r4/tx_s584.txt",
+    "year": 1774,
+    "lang": "Polish, French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 350,
+    "ratio": 0.457,
+    "group": [
+     "ogrodzki1774"
+    ],
+    "note": "",
+    "sha256_first_window": "52ca398f87fb216d"
+   },
+   {
+    "target": "rakoczi1704",
+    "doc": "R912",
+    "file": "tr/R912_p1.txt",
+    "year": 1707,
+    "lang": "French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 713,
+    "ratio": 0.563,
+    "group": [
+     "rakoczi1704"
+    ],
+    "note": "length file is page 1 of the document (713 of 1,630 groups); used as the document start",
+    "sha256_first_window": "6139196eddf5323b"
+   },
+   {
+    "target": "rossi1715",
+    "doc": "7133",
+    "file": "paris_groups.txt",
+    "year": 1715,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 365,
+    "ratio": 0.607,
+    "group": [
+     "rossi1715"
+    ],
+    "note": "",
+    "sha256_first_window": "ac68eab9b62bacfc"
+   },
+   {
+    "target": "rudenschold1792",
+    "doc": "no97_1792-12-21_p347-349",
+    "file": "transcription/adjudicated_no97.txt",
+    "year": 1792,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 969,
+    "ratio": 0.447,
+    "group": [
+     "rudenschold1792"
+    ],
+    "note": "",
+    "sha256_first_window": "6ef226abe4325de6"
+   },
+   {
+    "target": "sartine1775",
+    "doc": "1775-08-14",
+    "file": "transcriptions/1775-08-14_cipher_settled.txt",
+    "year": 1775,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 1194,
+    "ratio": 0.483,
+    "group": [
+     "sartine1775"
+    ],
+    "note": "",
+    "sha256_first_window": "5425fe57a3e21213"
+   },
+   {
+    "target": "stade1710",
+    "doc": "stade-rep5a-670-f83-85",
+    "file": "transcription.txt",
+    "year": 1710,
+    "lang": "Swedish",
+    "types": [
+     "nomenclator",
+     "homophonic",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 640,
+    "ratio": 0.45,
+    "group": [
+     "stade1710"
+    ],
+    "note": "",
+    "sha256_first_window": "3c3a73eec65e85e7"
+   },
+   {
+    "target": "stauden1775",
+    "doc": "R0003619_00076-00079",
+    "file": "transcription.txt",
+    "year": 1775,
+    "lang": "Swedish",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 810,
+    "ratio": 0.49,
+    "group": [
+     "stauden1775"
+    ],
+    "note": "",
+    "sha256_first_window": "5a308232a9258366"
+   },
+   {
+    "target": "talleyrand1807",
+    "doc": "166po-b-42-v22-32",
+    "file": "ciphertext.txt",
+    "year": 1807,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1171,
+    "ratio": 0.637,
+    "group": [
+     "talleyrand1807"
+    ],
+    "note": "",
+    "sha256_first_window": "ed4f14f22d2869df"
+   },
+   {
+    "target": "vaudreuil1760",
+    "doc": "B",
+    "file": "cat1388/ct.txt",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 3632,
+    "ratio": 0.393,
+    "group": [
+     "vaudreuil1760",
+     "vaudreuil1760b"
+    ],
+    "note": "",
+    "sha256_first_window": "abd74484bb2ff55f"
+   },
+   {
+    "target": "wallis1653",
+    "doc": "A",
+    "file": "letter52_ct.txt",
+    "year": 1651,
+    "lang": "English",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 480,
+    "ratio": 0.447,
+    "group": [
+     "wallis1653"
+    ],
+    "note": "",
+    "sha256_first_window": "9c8e46e6a6fe8fff"
+   },
+   {
+    "target": "whitworth1708",
+    "doc": "1708-09-22-relation",
+    "file": "interlined_1708-09-22_relation.txt",
+    "year": 1708,
+    "lang": "English",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 504,
+    "ratio": 0.68,
+    "group": [
+     "whitworth1708"
+    ],
+    "note": "",
+    "sha256_first_window": "234038e790b47085"
+   },
+   {
+    "target": "zuniga1900",
+    "doc": "15115",
+    "file": "transcription.txt",
+    "year": 1900,
+    "lang": "Spanish",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 424,
+    "ratio": 0.42,
+    "group": [
+     "zuniga1900"
+    ],
+    "note": "",
+    "sha256_first_window": "0a3bda830939182e"
+   }
+  ]
+ },
+ "primary_excluded": {
+  "bay1706": "parse outside 10% of profile",
+  "borch1778": "parse outside 10% of profile",
+  "bouille1778": "file mixes the letter with tabular returns from other folios",
+  "buys1800": "notation (bars, rings, separate marks) cannot be parsed by rule; parse 61% of profile",
+  "caulaincourt1814": "parse 16% above the profile count, not explained by rule",
+  "champigny1744": "parse outside 10% of profile",
+  "chieze1676_1678": "parse outside 10% of profile",
+  "croissy1661": "parse outside 10% of profile",
+  "dalonne1712keys": "key tables, not a message",
+  "ebers1664": "parse outside 10% of profile",
+  "erbach1653": "parse outside 10% of profile",
+  "escudero1878": "parse outside 10% of profile",
+  "ferrara1551": "parse finds 4% of tokens",
+  "heemskerck1675": "parse outside 10% of profile",
+  "idiaquez1577": "no length file",
+  "jablonski1705": "parse outside 10% of profile",
+  "kirchmann1717": "parse finds 11% of tokens",
+  "laigue1649": "length file is a Python script",
+  "leticia1932_clave1": "parse outside 10% of profile",
+  "madrid1698": "parse outside 10% of profile",
+  "marquez1879": "parse outside 10% of profile",
+  "mierteran1878": "parse outside 10% of profile",
+  "morelia1878": "parse outside 10% of profile",
+  "murguia1914": "parse outside 10% of profile",
+  "ormanetto1576": "parse finds no tokens",
+  "paets1673_1674": "parse outside 10% of profile",
+  "paets1673_dec": "parse outside 10% of profile",
+  "papai1706": "parse outside 10% of profile",
+  "rakoczi1707": "parse outside 10% of profile",
+  "rakoczi1711": "parse outside 10% of profile",
+  "rechberg1811": "parse outside 10% of profile",
+  "servin1923": "parse outside 10% of profile",
+  "sperling1677": "parse outside 10% of profile",
+  "sperling1679": "file is a prose write-up of the key, not a transcription",
+  "stade1700": "parse finds 14%",
+  "torring1720": "file holds many letters with clear text; the document cannot be isolated by rule",
+  "tremais1759": "aligned table with paired numbers (227/274) per group; not a plain sequence",
+  "turculet1709": "parse finds 8%",
+  "vandermeer1710": "parse outside 10% of profile",
+  "wackerbarth1717": "parse outside 10% of profile"
+ },
+ "secondary": {
+  "618": [
+   {
+    "target": "affry1757",
+    "doc": "codeAB",
+    "file": "cipher_U.txt",
+    "year": 1757,
+    "lang": "French",
+    "types": [
+     "nomenclator"
+    ],
+    "spells": false,
+    "n": 8523,
+    "ratio": 0.432,
+    "group": [
+     "affry1757"
+    ],
+    "note": "",
+    "sha256_first_window": "9b4a1f2bfa3114c9"
+   },
+   {
+    "target": "beylon1769",
+    "doc": "F525_no38",
+    "file": "transcription_no38.txt",
+    "year": 1769,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 1068,
+    "ratio": 0.477,
+    "group": [
+     "beylon1769"
+    ],
+    "note": "",
+    "sha256_first_window": "2635a1d55d5a209e"
+   },
+   {
+    "target": "castelcicala1816",
+    "doc": "R9561",
+    "file": "cipher/R9561.txt",
+    "year": 1816,
+    "lang": "Italian",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1310,
+    "ratio": 0.523,
+    "group": [
+     "castelcicala1816"
+    ],
+    "note": "",
+    "sha256_first_window": "4612bf0a8cf50158"
+   },
+   {
+    "target": "charlesi1646nicholas",
+    "doc": "nicholas13may1646",
+    "file": "transcription.txt",
+    "year": 1646,
+    "lang": "English",
+    "types": [
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 759,
+    "ratio": 0.369,
+    "group": [
+     "charlesi1646nicholas"
+    ],
+    "note": "",
+    "sha256_first_window": "1fa7c18a95be3dd9"
+   },
+   {
+    "target": "deboli1789",
+    "doc": "c042_1789-05-10",
+    "file": "transcription/c042_1789-05-10.txt",
+    "year": 1789,
+    "lang": "Polish",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 4389,
+    "ratio": 0.443,
+    "group": [
+     "deboli1789",
+     "deboli1791"
+    ],
+    "note": "",
+    "sha256_first_window": "c41c63bdc814c469"
+   },
+   {
+    "target": "duben1764",
+    "doc": "K259-chiffer1-90R-93L",
+    "file": "sysA_1616/letter90/c90R-93L_merged.txt",
+    "year": 1764,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1664,
+    "ratio": 0.367,
+    "group": [
+     "duben1764"
+    ],
+    "note": "",
+    "sha256_first_window": "e5e531c658116a67"
+   },
+   {
+    "target": "geertruidenberg",
+    "doc": "torcy",
+    "file": "torcy_groups.txt",
+    "year": 1710,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 690,
+    "ratio": 0.434,
+    "group": [
+     "geertruidenberg"
+    ],
+    "note": "",
+    "sha256_first_window": "de6acc9fffc928d6"
+   },
+   {
+    "target": "grasse1779",
+    "doc": "anom-c8a-76-f191",
+    "file": "f191_codeM_transcription.txt",
+    "year": 1779,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 2496,
+    "ratio": 0.348,
+    "group": [
+     "grasse1779"
+    ],
+    "note": "",
+    "sha256_first_window": "865baf75ca97b38e"
+   },
+   {
+    "target": "grassebouille1779",
+    "doc": "anom-c8a-76-f196",
+    "file": "transcription.txt",
+    "year": 1779,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 2275,
+    "ratio": 0.335,
+    "group": [
+     "grassebouille1779"
+    ],
+    "note": "",
+    "sha256_first_window": "bbbf76b1fca639a8"
+   },
+   {
+    "target": "gravenreuth1804",
+    "doc": "5",
+    "file": "transcription/n05.txt",
+    "year": 1804,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 731,
+    "ratio": 0.516,
+    "group": [
+     "gravenreuth1804"
+    ],
+    "note": "",
+    "sha256_first_window": "c5fa2b572782097a"
+   },
+   {
+    "target": "iberville1717",
+    "doc": "R8071",
+    "file": "dudout/ciphertext/R8071_numbers.txt",
+    "year": 1717,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 2538,
+    "ratio": 0.371,
+    "group": [
+     "iberville1717"
+    ],
+    "note": "",
+    "sha256_first_window": "4ebe7874546097b6"
+   },
+   {
+    "target": "montcalm1758i",
+    "doc": "I4",
+    "file": "letters/I4_groups.txt",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 660,
+    "ratio": 0.325,
+    "group": [
+     "montcalm1757w",
+     "montcalm1758c",
+     "montcalm1758i"
+    ],
+    "note": "",
+    "sha256_first_window": "619e1f291d8d5cf9"
+   },
+   {
+    "target": "munich1757",
+    "doc": "26 Jan",
+    "file": "transcription/26jan.txt",
+    "year": 1757,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 916,
+    "ratio": 0.434,
+    "group": [
+     "munich1757"
+    ],
+    "note": "",
+    "sha256_first_window": "b42f5bd2b61f2526"
+   },
+   {
+    "target": "oginski1772",
+    "doc": "zbpop317-s70R",
+    "file": "plr/transcription_h1/CONSENSUS_H1_s70R.txt",
+    "year": 1772,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 640,
+    "ratio": 0.453,
+    "group": [
+     "oginski1772"
+    ],
+    "note": "",
+    "sha256_first_window": "3d0ce4edbde8c26f"
+   },
+   {
+    "target": "rakoczi1704",
+    "doc": "R912",
+    "file": "tr/R912_p1.txt",
+    "year": 1707,
+    "lang": "French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 713,
+    "ratio": 0.411,
+    "group": [
+     "rakoczi1659",
+     "rakoczi1704"
+    ],
+    "note": "length file is page 1 of the document (713 of 1,630 groups); used as the document start",
+    "sha256_first_window": "a3ebc5bc1cbc63b1"
+   },
+   {
+    "target": "rudenschold1792",
+    "doc": "no97_1792-12-21_p347-349",
+    "file": "transcription/adjudicated_no97.txt",
+    "year": 1792,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 969,
+    "ratio": 0.346,
+    "group": [
+     "rudenschold1792"
+    ],
+    "note": "",
+    "sha256_first_window": "2173d96727f0c900"
+   },
+   {
+    "target": "sartine1775",
+    "doc": "1775-06-26",
+    "file": "transcriptions/1775-06-26_cipher_settled.txt",
+    "year": 1775,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 3058,
+    "ratio": 0.375,
+    "group": [
+     "sartine1775"
+    ],
+    "note": "",
+    "sha256_first_window": "6eb718dbb5e3bb7f"
+   },
+   {
+    "target": "stauden1775",
+    "doc": "R0003619_00076-00079",
+    "file": "transcription.txt",
+    "year": 1775,
+    "lang": "Swedish",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 810,
+    "ratio": 0.328,
+    "group": [
+     "stauden1775"
+    ],
+    "note": "",
+    "sha256_first_window": "39e2a3af459f3a9c"
+   },
+   {
+    "target": "talleyrand1807",
+    "doc": "166po-b-42-v22-32",
+    "file": "ciphertext.txt",
+    "year": 1807,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1171,
+    "ratio": 0.494,
+    "group": [
+     "talleyrand1807"
+    ],
+    "note": "",
+    "sha256_first_window": "ff62f0fea4b745bc"
+   },
+   {
+    "target": "vaudreuil1760",
+    "doc": "B",
+    "file": "cat1388/ct.txt",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 3632,
+    "ratio": 0.29,
+    "group": [
+     "vaudreuil1760",
+     "vaudreuil1760b"
+    ],
+    "note": "",
+    "sha256_first_window": "495718365a03cae3"
+   }
+  ],
+  "300": [
+   {
+    "target": "affry1757",
+    "doc": "codeAB",
+    "file": "cipher_U.txt",
+    "year": 1757,
+    "lang": "French",
+    "types": [
+     "nomenclator"
+    ],
+    "spells": false,
+    "n": 8523,
+    "ratio": 0.547,
+    "group": [
+     "affry1757"
+    ],
+    "note": "",
+    "sha256_first_window": "c06bdecdf28915c4"
+   },
+   {
+    "target": "aziz1922",
+    "doc": "941",
+    "file": "transcription/941.txt",
+    "year": 1922,
+    "lang": "Ottoman Turkish (Arabic script)",
+    "types": [
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 319,
+    "ratio": 0.583,
+    "group": [
+     "aziz1922"
+    ],
+    "note": "",
+    "sha256_first_window": "dc581b3cf7e1c93b"
+   },
+   {
+    "target": "bender1712",
+    "doc": "letter_1712-06-18",
+    "file": "transcription_letter.txt",
+    "year": 1712,
+    "lang": "Swedish",
+    "types": [
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 477,
+    "ratio": 0.407,
+    "group": [
+     "bender1712"
+    ],
+    "note": "",
+    "sha256_first_window": "f17dcf80ef5cd195"
+   },
+   {
+    "target": "beylon1769",
+    "doc": "F525_no38",
+    "file": "transcription_no38.txt",
+    "year": 1769,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 1068,
+    "ratio": 0.633,
+    "group": [
+     "beylon1769"
+    ],
+    "note": "",
+    "sha256_first_window": "09871f7b8b42a18c"
+   },
+   {
+    "target": "borch1778b",
+    "doc": "borch-1778-08-07",
+    "file": "transcription_v1.txt",
+    "year": 1778,
+    "lang": "French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 695,
+    "ratio": 0.39,
+    "group": [
+     "borch1778b"
+    ],
+    "note": "",
+    "sha256_first_window": "5c1dc7e38bddad29"
+   },
+   {
+    "target": "bouille1780",
+    "doc": "A",
+    "file": "cipher.txt",
+    "year": 1780,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 362,
+    "ratio": 0.527,
+    "group": [
+     "bouille1780"
+    ],
+    "note": "",
+    "sha256_first_window": "9356bb8b23f830d3"
+   },
+   {
+    "target": "castelcicala1816",
+    "doc": "R9561",
+    "file": "cipher/R9561.txt",
+    "year": 1816,
+    "lang": "Italian",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1310,
+    "ratio": 0.683,
+    "group": [
+     "castelcicala1816"
+    ],
+    "note": "",
+    "sha256_first_window": "7f6c39c8e6de9c42"
+   },
+   {
+    "target": "cetto1799",
+    "doc": "annex a, end",
+    "file": "transcription/annex_a_end.txt",
+    "year": 1799,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 565,
+    "ratio": 0.57,
+    "group": [
+     "cetto1799"
+    ],
+    "note": "",
+    "sha256_first_window": "4b63c617dd7fc053"
+   },
+   {
+    "target": "charles1677",
+    "doc": "charles1677",
+    "file": "transcription_charles1677.tsv",
+    "year": 1677,
+    "lang": "Latin",
+    "types": [
+     "nomenclator",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 444,
+    "ratio": 0.43,
+    "group": [
+     "charles1677"
+    ],
+    "note": "",
+    "sha256_first_window": "c534102ceebe7cb7"
+   },
+   {
+    "target": "charlesi1646nicholas",
+    "doc": "nicholas13may1646",
+    "file": "transcription.txt",
+    "year": 1646,
+    "lang": "English",
+    "types": [
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 759,
+    "ratio": 0.487,
+    "group": [
+     "charlesi1646nicholas"
+    ],
+    "note": "",
+    "sha256_first_window": "d077b91498a76fa5"
+   },
+   {
+    "target": "clarendon1649ireland",
+    "doc": "relation1649",
+    "file": "transcription.txt",
+    "year": 1649,
+    "lang": "English",
+    "types": [
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 856,
+    "ratio": 0.437,
+    "group": [
+     "clarendon1649ireland"
+    ],
+    "note": "",
+    "sha256_first_window": "0b5b4c551db656f2"
+   },
+   {
+    "target": "damas1787",
+    "doc": "anom-c8b-16-n61",
+    "file": "transcription.txt",
+    "year": 1787,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 464,
+    "ratio": 0.47,
+    "group": [
+     "damas1787"
+    ],
+    "note": "",
+    "sha256_first_window": "2abcd9c22d760f23"
+   },
+   {
+    "target": "deboli1789",
+    "doc": "c042_1789-05-10",
+    "file": "transcription/c042_1789-05-10.txt",
+    "year": 1789,
+    "lang": "Polish",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 4389,
+    "ratio": 0.587,
+    "group": [
+     "deboli1789",
+     "deboli1791"
+    ],
+    "note": "",
+    "sha256_first_window": "a32b91348945078f"
+   },
+   {
+    "target": "duben1764",
+    "doc": "K259-chiffer1-90R-93L",
+    "file": "sysA_1616/letter90/c90R-93L_merged.txt",
+    "year": 1764,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1664,
+    "ratio": 0.54,
+    "group": [
+     "duben1764"
+    ],
+    "note": "",
+    "sha256_first_window": "1f0ad30ee04b4319"
+   },
+   {
+    "target": "eyck1756",
+    "doc": "12 Jul",
+    "file": "transcription/12jul.txt",
+    "year": 1756,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 550,
+    "ratio": 0.547,
+    "group": [
+     "eyck1756"
+    ],
+    "note": "",
+    "sha256_first_window": "3fbfb6225a795397"
+   },
+   {
+    "target": "funck_perman1711",
+    "doc": "funck_1711_40006065_0070",
+    "file": "verification/holdout_0070.txt",
+    "year": 1711,
+    "lang": "Swedish",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator",
+     "code"
+    ],
+    "spells": true,
+    "n": 305,
+    "ratio": 0.393,
+    "group": [
+     "funck_perman1711"
+    ],
+    "note": "",
+    "sha256_first_window": "0456c9a6ab5253d4"
+   },
+   {
+    "target": "geertruidenberg",
+    "doc": "torcy",
+    "file": "torcy_groups.txt",
+    "year": 1710,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 690,
+    "ratio": 0.62,
+    "group": [
+     "geertruidenberg"
+    ],
+    "note": "",
+    "sha256_first_window": "b4bd5ec46817e9cf"
+   },
+   {
+    "target": "goslinga1730",
+    "doc": "fontainebleau_21may1730",
+    "file": "1730-05-21_transcription.txt",
+    "year": 1730,
+    "lang": "Dutch; French",
+    "types": [
+     "homophonic",
+     "nomenclator",
+     "code"
+    ],
+    "spells": true,
+    "n": 528,
+    "ratio": 0.443,
+    "group": [
+     "goslinga1730"
+    ],
+    "note": "",
+    "sha256_first_window": "faebccbb01f0631c"
+   },
+   {
+    "target": "grasse1779",
+    "doc": "anom-c8a-76-f191",
+    "file": "f191_codeM_transcription.txt",
+    "year": 1779,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 2496,
+    "ratio": 0.467,
+    "group": [
+     "grasse1779"
+    ],
+    "note": "",
+    "sha256_first_window": "16a5617eba1d2d39"
+   },
+   {
+    "target": "grassebouille1779",
+    "doc": "anom-c8a-76-f196",
+    "file": "transcription.txt",
+    "year": 1779,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 2275,
+    "ratio": 0.477,
+    "group": [
+     "grassebouille1779"
+    ],
+    "note": "",
+    "sha256_first_window": "b2645f2e96d5e52d"
+   },
+   {
+    "target": "gravenreuth1804",
+    "doc": "5",
+    "file": "transcription/n05.txt",
+    "year": 1804,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 731,
+    "ratio": 0.603,
+    "group": [
+     "gravenreuth1804"
+    ],
+    "note": "",
+    "sha256_first_window": "f37e531cd75eb36a"
+   },
+   {
+    "target": "hellen1756",
+    "doc": "r1049",
+    "file": "sept_fagel5184.txt",
+    "year": 1756,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 501,
+    "ratio": 0.687,
+    "group": [
+     "hellen1756"
+    ],
+    "note": "",
+    "sha256_first_window": "7e76d91338a8c582"
+   },
+   {
+    "target": "hop1689",
+    "doc": "1689-04-11",
+    "file": "transcription.txt",
+    "year": 1689,
+    "lang": "Dutch",
+    "types": [
+     "nomenclator",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1845,
+    "ratio": 0.407,
+    "group": [
+     "hop1689"
+    ],
+    "note": "",
+    "sha256_first_window": "c9f1fbd480f5a1ed"
+   },
+   {
+    "target": "hopken1739",
+    "doc": "dialogue_dec1739",
+    "file": "transcription_dialogue_dec1739.txt",
+    "year": 1739,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 608,
+    "ratio": 0.407,
+    "group": [
+     "hopken1739",
+     "hopken1740_code3"
+    ],
+    "note": "",
+    "sha256_first_window": "3ef74853dfd43528"
+   },
+   {
+    "target": "humphreys1799",
+    "doc": "214",
+    "file": "transcriptions/no214_groups.txt",
+    "year": 1799,
+    "lang": "English",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 339,
+    "ratio": 0.573,
+    "group": [
+     "humphreys1799"
+    ],
+    "note": "",
+    "sha256_first_window": "84bdffc1c2264db6"
+   },
+   {
+    "target": "iberville1717",
+    "doc": "R8071",
+    "file": "dudout/ciphertext/R8071_numbers.txt",
+    "year": 1717,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 2538,
+    "ratio": 0.51,
+    "group": [
+     "iberville1717"
+    ],
+    "note": "",
+    "sha256_first_window": "06e5535ac23a22bb"
+   },
+   {
+    "target": "jessen1704",
+    "doc": "4936",
+    "file": "transcription_4936.txt",
+    "year": 1704,
+    "lang": "Latin",
+    "types": [
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 1180,
+    "ratio": 0.423,
+    "group": [
+     "jessen1704"
+    ],
+    "note": "",
+    "sha256_first_window": "065b3f4d8693bdd3"
+   },
+   {
+    "target": "kerlerec1759",
+    "doc": "206",
+    "file": "transcriptions/no206_groups.txt",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 555,
+    "ratio": 0.4,
+    "group": [
+     "kerlerec1759"
+    ],
+    "note": "",
+    "sha256_first_window": "c63c87922026b12f"
+   },
+   {
+    "target": "kurland1786",
+    "doc": "L1_1786-12-25",
+    "file": "transcription.txt",
+    "year": 1786,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 460,
+    "ratio": 0.547,
+    "group": [
+     "kurland1786"
+    ],
+    "note": "",
+    "sha256_first_window": "32592aaa77eaeacc"
+   },
+   {
+    "target": "lewenhaupt1707",
+    "doc": "R0000913_00183",
+    "file": "transcription_00183.txt",
+    "year": 1707,
+    "lang": "German",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 528,
+    "ratio": 0.377,
+    "group": [
+     "lewenhaupt1707"
+    ],
+    "note": "",
+    "sha256_first_window": "109ad017f1224f6a"
+   },
+   {
+    "target": "luxembourg1710",
+    "doc": "cambrai-ms49",
+    "file": "luxembourg-1710-05-23_transcription.txt",
+    "year": 1710,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 427,
+    "ratio": 0.56,
+    "group": [
+     "luxembourg1710"
+    ],
+    "note": "",
+    "sha256_first_window": "4984e40370acf982"
+   },
+   {
+    "target": "michell1751",
+    "doc": "R1957",
+    "file": "ct.txt",
+    "year": 1751,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": false,
+    "n": 550,
+    "ratio": 0.607,
+    "group": [
+     "michell1751"
+    ],
+    "note": "",
+    "sha256_first_window": "53270f5e08eb7057"
+   },
+   {
+    "target": "moermann1726c",
+    "doc": "wien159-24apr1726",
+    "file": "transcription/wien159-24apr1726.txt",
+    "year": 1726,
+    "lang": "German",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 2289,
+    "ratio": 0.363,
+    "group": [
+     "moermann1724",
+     "moermann1725b",
+     "moermann1726",
+     "moermann1726b",
+     "moermann1726c",
+     "moermann1726d",
+     "moermann1726e",
+     "moermann1731"
+    ],
+    "note": "",
+    "sha256_first_window": "2a2fe7aa93bb21f1"
+   },
+   {
+    "target": "montcalm1758i",
+    "doc": "I4",
+    "file": "letters/I4_groups.txt",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 660,
+    "ratio": 0.463,
+    "group": [
+     "montcalm1757w",
+     "montcalm1758c",
+     "montcalm1758i"
+    ],
+    "note": "",
+    "sha256_first_window": "f906a1cac7fb1db7"
+   },
+   {
+    "target": "munich1757",
+    "doc": "26 Jan",
+    "file": "transcription/26jan.txt",
+    "year": 1757,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 916,
+    "ratio": 0.597,
+    "group": [
+     "munich1757"
+    ],
+    "note": "",
+    "sha256_first_window": "8c833df8cfe30a30"
+   },
+   {
+    "target": "oginski1772",
+    "doc": "zbpop317-s70R",
+    "file": "plr/transcription_h1/CONSENSUS_H1_s70R.txt",
+    "year": 1772,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 640,
+    "ratio": 0.59,
+    "group": [
+     "oginski1772"
+    ],
+    "note": "",
+    "sha256_first_window": "893b7b96d77c83d2"
+   },
+   {
+    "target": "ogrodzki1774",
+    "doc": "s582L",
+    "file": "transcription/r4/tx_s582L.txt",
+    "year": 1774,
+    "lang": "Polish, French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 593,
+    "ratio": 0.42,
+    "group": [
+     "ogrodzki1774"
+    ],
+    "note": "",
+    "sha256_first_window": "1dc814b561de49b9"
+   },
+   {
+    "target": "preysing1762",
+    "doc": "26 Feb",
+    "file": "transcription/26feb.txt",
+    "year": 1762,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 302,
+    "ratio": 0.6,
+    "group": [
+     "preysing1762"
+    ],
+    "note": "",
+    "sha256_first_window": "891426b6cadf4ed7"
+   },
+   {
+    "target": "rakoczi1704",
+    "doc": "R912",
+    "file": "tr/R912_p1.txt",
+    "year": 1707,
+    "lang": "French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 713,
+    "ratio": 0.563,
+    "group": [
+     "rakoczi1659",
+     "rakoczi1704"
+    ],
+    "note": "length file is page 1 of the document (713 of 1,630 groups); used as the document start",
+    "sha256_first_window": "6139196eddf5323b"
+   },
+   {
+    "target": "rossi1715",
+    "doc": "7133",
+    "file": "paris_groups.txt",
+    "year": 1715,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 365,
+    "ratio": 0.607,
+    "group": [
+     "rossi1715"
+    ],
+    "note": "",
+    "sha256_first_window": "ac68eab9b62bacfc"
+   },
+   {
+    "target": "rudenschold1792",
+    "doc": "no97_1792-12-21_p347-349",
+    "file": "transcription/adjudicated_no97.txt",
+    "year": 1792,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 969,
+    "ratio": 0.447,
+    "group": [
+     "rudenschold1792"
+    ],
+    "note": "",
+    "sha256_first_window": "6ef226abe4325de6"
+   },
+   {
+    "target": "sartine1775",
+    "doc": "1775-06-26",
+    "file": "transcriptions/1775-06-26_cipher_settled.txt",
+    "year": 1775,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 3058,
+    "ratio": 0.523,
+    "group": [
+     "sartine1775"
+    ],
+    "note": "",
+    "sha256_first_window": "97602cb18a1b04fa"
+   },
+   {
+    "target": "stade1710",
+    "doc": "stade-rep5a-670-f76-80",
+    "file": "transcription_gyllenstierna_king.txt",
+    "year": 1710,
+    "lang": "German",
+    "types": [
+     "nomenclator",
+     "homophonic",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 2613,
+    "ratio": 0.397,
+    "group": [
+     "stade1710"
+    ],
+    "note": "",
+    "sha256_first_window": "76b82dc98623853e"
+   },
+   {
+    "target": "stauden1775",
+    "doc": "R0003619_00076-00079",
+    "file": "transcription.txt",
+    "year": 1775,
+    "lang": "Swedish",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 810,
+    "ratio": 0.49,
+    "group": [
+     "stauden1775"
+    ],
+    "note": "",
+    "sha256_first_window": "5a308232a9258366"
+   },
+   {
+    "target": "talleyrand1807",
+    "doc": "166po-b-42-v22-32",
+    "file": "ciphertext.txt",
+    "year": 1807,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 1171,
+    "ratio": 0.637,
+    "group": [
+     "talleyrand1807"
+    ],
+    "note": "",
+    "sha256_first_window": "ed4f14f22d2869df"
+   },
+   {
+    "target": "vaudreuil1760",
+    "doc": "B",
+    "file": "cat1388/ct.txt",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 3632,
+    "ratio": 0.393,
+    "group": [
+     "vaudreuil1760",
+     "vaudreuil1760b"
+    ],
+    "note": "",
+    "sha256_first_window": "abd74484bb2ff55f"
+   },
+   {
+    "target": "wachschlager1699",
+    "doc": "R0003744_v083_1700-04-02",
+    "file": "transcription_1700-04-02.txt",
+    "year": 1700,
+    "lang": "German",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "spells": true,
+    "n": 682,
+    "ratio": 0.403,
+    "group": [
+     "wachschlager1699"
+    ],
+    "note": "",
+    "sha256_first_window": "491078fc611f269a"
+   },
+   {
+    "target": "wallis1653",
+    "doc": "A",
+    "file": "letter52_ct.txt",
+    "year": 1651,
+    "lang": "English",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 480,
+    "ratio": 0.447,
+    "group": [
+     "wallis1653"
+    ],
+    "note": "",
+    "sha256_first_window": "9c8e46e6a6fe8fff"
+   },
+   {
+    "target": "whitworth1708",
+    "doc": "1708-09-22-relation",
+    "file": "interlined_1708-09-22_relation.txt",
+    "year": 1708,
+    "lang": "English",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "spells": true,
+    "n": 504,
+    "ratio": 0.68,
+    "group": [
+     "whitworth1708"
+    ],
+    "note": "",
+    "sha256_first_window": "234038e790b47085"
+   },
+   {
+    "target": "zuniga1900",
+    "doc": "15115",
+    "file": "transcription.txt",
+    "year": 1900,
+    "lang": "Spanish",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "spells": true,
+    "n": 424,
+    "ratio": 0.42,
+    "group": [
+     "zuniga1900"
+    ],
+    "note": "",
+    "sha256_first_window": "0a3bda830939182e"
+   }
+  ]
+ },
+ "secondary_excluded": {
+  "albany1675": "parse outside 10% of profile",
+  "babbi1555": "parse outside 10% of profile",
+  "barragan1920": "parse outside 10% of profile",
+  "bay1706": "parse outside 10% of profile",
+  "biglia1565": "parse outside 10% of profile",
+  "bonde1676": "parse outside 10% of profile",
+  "borch1778": "parse outside 10% of profile",
+  "bouille1778": "file mixes the letter with tabular returns from other folios",
+  "buys1800": "notation (bars, rings, separate marks) cannot be parsed by rule; parse 61% of profile",
+  "camerarius1621": "parse outside 10% of profile",
+  "casimir1629": "parse outside 10% of profile",
+  "caulaincourt1814": "parse 16% above the profile count, not explained by rule",
+  "champigny1744": "parse outside 10% of profile",
+  "chieze1676_1678": "parse outside 10% of profile",
+  "coahuila1906": "parse outside 10% of profile",
+  "croissy1661": "parse outside 10% of profile",
+  "dalonne1712keys": "key tables, not a message",
+  "deboli1786": "parse outside 10% of profile",
+  "deboli1787": "parse outside 10% of profile",
+  "deboli1788": "parse outside 10% of profile",
+  "dfs1964": "parse outside 10% of profile",
+  "diede1730": "parse outside 10% of profile",
+  "ebers1664": "parse outside 10% of profile",
+  "erbach1653": "parse outside 10% of profile",
+  "ericsberg289-1674": "parse outside 10% of profile",
+  "escudero1878": "parse outside 10% of profile",
+  "felicista1922": "parse outside 10% of profile",
+  "ferrara1551": "parse finds 4% of tokens",
+  "fiedmond1779": "parse outside 10% of profile",
+  "foyos1697": "parse outside 10% of profile",
+  "furietti1747": "parse outside 10% of profile",
+  "garciavigil1924": "parse outside 10% of profile",
+  "genova1418": "parse outside 10% of profile",
+  "guastalla1717": "parse outside 10% of profile",
+  "heemskerck1675": "parse outside 10% of profile",
+  "hm1645": "file missing",
+  "hopken1740_3digit": "parse outside 10% of profile",
+  "idiaquez1577": "no length file",
+  "jablonski1705": "parse outside 10% of profile",
+  "kirchmann1717": "parse finds 11% of tokens",
+  "laigue1649": "length file is a Python script",
+  "leticia1932_clave1": "parse outside 10% of profile",
+  "madrid1698": "parse outside 10% of profile",
+  "marquez1879": "parse outside 10% of profile",
+  "mierteran1878": "parse outside 10% of profile",
+  "mierteran1879": "parse outside 10% of profile",
+  "mirandola1723": "parse outside 10% of profile",
+  "morelia1878": "parse outside 10% of profile",
+  "murguia1914": "parse outside 10% of profile",
+  "ormanetto1576": "parse finds no tokens",
+  "paets1673_1674": "parse outside 10% of profile",
+  "paets1673_dec": "parse outside 10% of profile",
+  "paets1675_apr": "parse outside 10% of profile",
+  "papai1706": "parse outside 10% of profile",
+  "paris1674": "parse outside 10% of profile",
+  "pauw1635": "parse outside 10% of profile",
+  "rakoczi1707": "parse outside 10% of profile",
+  "rakoczi1711": "parse outside 10% of profile",
+  "rechberg1811": "parse outside 10% of profile",
+  "rosenkrantz1629": "parse outside 10% of profile",
+  "rumpf1676": "parse outside 10% of profile",
+  "sande1660": "parse outside 10% of profile",
+  "servin1923": "parse outside 10% of profile",
+  "sfondrato1582": "parse outside 10% of profile",
+  "sp106r787": "file missing",
+  "sp106r924": "file missing",
+  "sperling1677": "parse outside 10% of profile",
+  "sperling1679": "file is a prose write-up of the key, not a transcription",
+  "stade1700": "parse finds 14%",
+  "starhemberg1758": "parse outside 10% of profile",
+  "torring1718": "parse outside 10% of profile",
+  "torring1720": "file holds many letters with clear text; the document cannot be isolated by rule",
+  "torring1721": "parse outside 10% of profile",
+  "tremais1759": "aligned table with paired numbers (227/274) per group; not a plain sequence",
+  "turculet1709": "parse finds 8%",
+  "vandermeer1710": "parse outside 10% of profile"
+ }
+}
