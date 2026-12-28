@@ -18,7 +18,7 @@ Home, "The Cipher", "The Solution" and "Enquire". It gives: "Books 1 and 3" deco
 
 | What the site gives | Finding | Weight |
 |---|---|---|
-| The opening words | They fit the opening of both ciphers, and so does every one of 10,000 control phrases, because the first 20 numbers of each cipher are all different. "Peanut butter and jelly" fits too. | Neutral |
+| The opening words | They fit the opening of both ciphers, and so does every one of the 10,000 controls (5,000 scraps of the pamphlet, 5,000 random strings), because the first 20 numbers of each cipher are all different. "Peanut butter and jelly" fits too. | Neutral |
 | "Noe" and "sed" | Not spellings of 1820 or 1885 print (`results/pilgrim_crib.md`, H257) | Against |
 | "dates back to 1911" | The pamphlet with all three ciphers was printed in 1885 | Against |
 | No key found | Not the Declaration, not a clean count of 10,215 books (H256) | Against, weak: the key may be something not searched |
