@@ -62,9 +62,32 @@ def placement(c, text, rng, n=5000):
             "quote_fits_opening": 0 in q, **rows}
 
 
-def lag_stat(c, lo=20):
+def pairs(c):
     c = np.asarray(c)
-    return max(int((c[:-d] == c[d:]).sum()) for d in range(lo, len(c) - 20))
+    i, j = np.nonzero(np.triu(c[:, None] == c[None, :], 1))
+    return i, j, len(c)
+
+
+def lag_max(i, j, n, lo=20):
+    d = np.abs(i - j)
+    return int(np.bincount(d[(d >= lo) & (d <= n - 20)], minlength=1).max(initial=0))
+
+
+def lag_stat(c):
+    return lag_max(*pairs(c))
+
+
+def null_lags(c, k, rng):
+    i, j, n = pairs(c)
+    out = []
+    for _ in range(k):
+        p = rng.permutation(n)
+        out.append(lag_max(p[i], p[j], n))
+    return np.array(out)
+
+
+def beats_own_shuffles(c, rng, k=400):
+    return lag_stat(c) > np.quantile(null_lags(c, k, rng), .99)
 
 
 def key_pool():
@@ -97,11 +120,8 @@ def repeats(c, text, rng, trials=300, shuffles=2000):
     grid = np.arange(0, 2.01, .1)
     a = float(min(grid, key=lambda g: abs(np.mean([len(set(encode(msg(), pool, g, rng))) for _ in range(12)]) - distinct)))
 
-    def thr(x, k):
-        x = np.array(x)
-        return float(np.quantile([lag_stat(rng.permutation(x)) for _ in range(k)], .99))
-    obs, null = lag_stat(c), [lag_stat(rng.permutation(np.array(c))) for _ in range(shuffles)]
-    out = {"tuned_exponent": a, "observed": obs, "p": float((1 + sum(v >= obs for v in null)) / (1 + shuffles)), "threshold_99": float(np.quantile(null, .99)), "power": {}}
+    obs, null = lag_stat(c), null_lags(c, shuffles, rng)
+    out = {"tuned_exponent": a, "observed": obs, "p": float((1 + (null >= obs).sum()) / (1 + shuffles)), "threshold_99": float(np.quantile(null, .99)), "power": {}}
     for L in (60, 100, 150, 200):
         for k in (2, 3):
             if L * k > n:
@@ -112,9 +132,9 @@ def repeats(c, text, rng, trials=300, shuffles=2000):
                 gap = (n - L * k) // k
                 s = "".join(p + rest[j * gap:(j + 1) * gap] for j in range(k))
                 return (s + rest[k * gap:])[:n]
-            hit = [lag_stat(encode(msg(plant), pool, a, rng)) > out["threshold_99"] for _ in range(trials)]
+            hit = [beats_own_shuffles(encode(msg(plant), pool, a, rng), rng) for _ in range(trials)]
             out["power"][f"{L} letters x{k}"] = float(np.mean(hit))
-    out["false_alarm"] = float(np.mean([lag_stat(encode(msg(), pool, a, rng)) > out["threshold_99"] for _ in range(trials)]))
+    out["false_alarm"] = float(np.mean([beats_own_shuffles(encode(msg(), pool, a, rng), rng) for _ in range(trials)]))
     return out
 
 
