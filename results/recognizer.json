@@ -1,0 +1,288 @@
+{
+ "id": "H309",
+ "workstream": "M8.90",
+ "date": "2026-12-28",
+ "plan": "data/derived/recognizer/frozen_plan.md (557908d, 90456c2; Amendment 1 3c25b3c; Amendment 2 d22733b; crash fix 8bb6c52)",
+ "stage1_nltk_keys": {
+  "gate": {
+   "accepted": {
+    "F": 802,
+    "Fx": 649,
+    "WT": 1445,
+    "LT": 5386,
+    "LS": 1267
+   },
+   "draws": {
+    "F": 900000,
+    "Fx": 600000,
+    "WT": 300000,
+    "LT": 300000,
+    "LS": 300000
+   },
+   "top_single_design_min_acc": [
+    [
+     0.82,
+     "top10_share < 0.1311"
+    ],
+    [
+     0.82,
+     "max_uses < 11"
+    ],
+    [
+     0.63,
+     "repeated_pairs_R1 > 4"
+    ],
+    [
+     0.59,
+     "singleton_share < 0.5022"
+    ],
+    [
+     0.573,
+     "value_q25_log > 3.819"
+    ],
+    [
+     0.57,
+     "reuse_gap_median_log > 4.466"
+    ],
+    [
+     0.547,
+     "dec_coupon > 24.98"
+    ],
+    [
+     0.547,
+     "dec_adjacency > 0.2642"
+    ],
+    [
+     0.537,
+     "frac_big_down < 0.1086"
+    ],
+    [
+     0.53,
+     "blk10_same_block < 0.0389"
+    ]
+   ],
+   "learned_design_min_acc": {
+    "logistic on all 63": 0.93,
+    "boosted on all 63": 0.92
+   },
+   "chosen": "logistic on all 63",
+   "chosen_design_min_acc": 0.93,
+   "test_acc_per_model": {
+    "F": 0.993,
+    "Fx": 0.977,
+    "WT": 1.0,
+    "LT": 0.98,
+    "LS": 0.93
+   },
+   "test_n_per_model": {
+    "F": 300,
+    "Fx": 300,
+    "WT": 300,
+    "LT": 300,
+    "LS": 300
+   },
+   "gate_pass": true
+  },
+  "heldout": {
+   "H_walk": {
+    "n_draws_full_length": 50000,
+    "truth": "invented",
+    "correct": 0.667,
+    "n_within_tol_3.5": 0,
+    "distance_of_300_nearest_q50_max": [
+     6.0,
+     6.43
+    ]
+   },
+   "H_doi": {
+    "n_draws_full_length": 50000,
+    "truth": "invented",
+    "correct": 0.763,
+    "n_within_tol_3.5": 0,
+    "distance_of_300_nearest_q50_max": [
+     6.39,
+     6.75
+    ]
+   },
+   "G_table": {
+    "n_draws_full_length": 50000,
+    "truth": "genuine",
+    "correct": 0.94,
+    "n_within_tol_3.5": 0,
+    "distance_of_300_nearest_q50_max": [
+     7.87,
+     8.13
+    ]
+   },
+   "G_scan": {
+    "n_draws_full_length": 49878,
+    "truth": "genuine",
+    "correct": 0.893,
+    "n_within_tol_3.5": 0,
+    "distance_of_300_nearest_q50_max": [
+     8.98,
+     9.4
+    ]
+   },
+   "LT0": {
+    "n_draws_full_length": 50000,
+    "truth": "genuine",
+    "correct": 0.693,
+    "n_within_tol_3.5": 36,
+    "distance_of_300_nearest_q50_max": [
+     3.93,
+     4.21
+    ]
+   }
+  }
+ },
+ "stage2_31_book_corpus": {
+  "gate": {
+   "accepted": {
+    "F": 802,
+    "Fx": 649,
+    "WT": 863,
+    "LT": 4582,
+    "LS": 1223
+   },
+   "draws": {
+    "F": 900000,
+    "Fx": 600000,
+    "WT": 300000,
+    "LT": 300000,
+    "LS": 300000
+   },
+   "chosen_fixed_from_stage1": "logistic on all 63",
+   "test_acc_per_model": {
+    "F": 0.983,
+    "Fx": 0.987,
+    "WT": 1.0,
+    "LT": 0.98,
+    "LS": 0.893
+   },
+   "test_n_per_model": {
+    "F": 300,
+    "Fx": 300,
+    "WT": 300,
+    "LT": 300,
+    "LS": 300
+   },
+   "gate_pass": true
+  },
+  "heldout": {
+   "H_walk": {
+    "n_draws_full_length": 50000,
+    "truth": "invented",
+    "correct": 0.477,
+    "n_within_tol_3.5": 0,
+    "distance_of_300_nearest_q50_max": [
+     6.0,
+     6.43
+    ]
+   },
+   "H_doi": {
+    "n_draws_full_length": 50000,
+    "truth": "invented",
+    "correct": 0.573,
+    "n_within_tol_3.5": 0,
+    "distance_of_300_nearest_q50_max": [
+     6.39,
+     6.75
+    ]
+   },
+   "G_table": {
+    "n_draws_full_length": 50000,
+    "truth": "genuine",
+    "correct": 0.953,
+    "n_within_tol_3.5": 0,
+    "distance_of_300_nearest_q50_max": [
+     8.11,
+     8.41
+    ]
+   },
+   "G_scan": {
+    "n_draws_full_length": 49716,
+    "truth": "genuine",
+    "correct": 0.96,
+    "n_within_tol_3.5": 0,
+    "distance_of_300_nearest_q50_max": [
+     9.13,
+     9.63
+    ]
+   },
+   "LT0": {
+    "n_draws_full_length": 50000,
+    "truth": "genuine",
+    "correct": 0.727,
+    "n_within_tol_3.5": 20,
+    "distance_of_300_nearest_q50_max": [
+     4.06,
+     4.34
+    ]
+   }
+  },
+  "score_cipher3": {
+   "b3_score": -0.4785,
+   "p_gen": 0.2211,
+   "p_inv": 0.0,
+   "call": "Cipher 3 looks genuine to the recognizer (p_inv <= 0.05)",
+   "b3_in_range_of_test_scores": true,
+   "features_outside_central_99pct": [
+    "tens_chi2_distinct",
+    "dec_lag5",
+    "last_lag1",
+    "last_turning"
+   ],
+   "test_score_quantiles": {
+    "F": [
+     0.309,
+     0.495,
+     0.5
+    ],
+    "Fx": [
+     0.299,
+     0.496,
+     0.5
+    ],
+    "WT": [
+     -0.5,
+     -0.5,
+     -0.499
+    ],
+    "LT": [
+     -0.5,
+     -0.5,
+     -0.365
+    ],
+    "LS": [
+     -0.5,
+     -0.479,
+     0.163
+    ]
+   },
+   "largest_standardized_weights": {
+    "top10_share": -3.594,
+    "max_uses": -2.323,
+    "repeated_pairs_R1": 1.558,
+    "blk10_gap_median": -1.202,
+    "singleton_share": -1.089,
+    "reuse_le5": 0.806,
+    "run_median_log": 0.779,
+    "value_median_log": -0.73
+   },
+   "b3_values_of_those": {
+    "top10_share": 0.1424,
+    "max_uses": 13.0,
+    "repeated_pairs_R1": 2.0,
+    "blk10_gap_median": 18.0,
+    "singleton_share": 0.4715,
+    "reuse_le5": 9.0,
+    "run_median_log": 3.4012,
+    "value_median_log": 4.5486
+   }
+  },
+  "corpus_sha256": "a31e12aae1e9eff5ba5e35d5ff3f05ffa2e7de64ab9293afc4a417ec6782395a",
+  "versions": "Python 3.14.11, numpy 2.5.5, numba 0.68.1, scikit-learn 1.10.0, scipy 1.18.1"
+ },
+ "outcome": "too weak to decide: stage-2 gate passed, but held-out inventors H_walk 0.477 and H_doi 0.573 and held-out genuine LT0 0.727 fall below 0.80 (Amendment 2), so Cipher 3's score moves no label"
+}

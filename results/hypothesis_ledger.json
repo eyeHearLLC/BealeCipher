@@ -6070,17 +6070,37 @@
    "updated": "2026-12-28",
    "workstream": "M8.89",
    "notes": "Run on the machine that holds the project's full corpus. The plan left 'best letter-keyed model' undefined (LT by evidence, LS by fewest failures); moot because the gate failed. Implication: the PR 4 pilot's move to 'cannot decide' rests on the same uncalibrated comparison."
+  },
+  {
+   "id": "H309",
+   "family": "fabrication",
+   "ciphers": [
+    "B3"
+   ],
+   "hypothesis": "Some statistic (33 project statistics plus 30 adapted from Angelike and Musch's measures of human random generation) tells the invented-numbers model's pseudo-Cipher-3s (F, Fx) from pair-avoiding genuine encoders' (WT, LT, LS), and generalizes to inventors and encoders it was not trained on.",
+   "method": "M8.90: pseudo-B3s within distance 3.5 of B3 on 12 statistics, 600 per model; design/test halves; best of single thresholds and two cross-validated learned classifiers chosen on design; gate >= 80% correct per model on test; stage 1 on NLTK keys, stage 2 (choice fixed) on the 31-book corpus; Amendment 2: held-out models H_walk, H_doi (invented), G_table, G_scan, LT0 (genuine) must also reach 80% before a B3 score can move a label.",
+   "coverage": "B3; trained models F, Fx, WT, LT, LS; held-out H_walk, H_doi, G_table, G_scan, LT0; NLTK keys and the 31-book corpus",
+   "statistic_threshold": "frozen plan data/derived/recognizer/frozen_plan.md (557908d, 90456c2; amendments 3c25b3c, d22733b)",
+   "control_power": "trained models: stage 2 test 0.89-1.00 (stage 1 0.93-1.00), gate passed; held-out: H_walk 0.48, H_doi 0.57, LT0 0.73 fail, G_table 0.95, G_scan 0.96",
+   "best_result": "logistic regression on 63 features; B3 scores in the genuine range (p_inv 0.00, p_gen 0.22), driven mostly by top-10 share and max uses, but held-out inventors are called genuine 43-52% of the time",
+   "status": "too weak to decide",
+   "status_basis": "Amendment 2 rule: held-out models below 0.80, so the recognizer knows the project's invention model, not invention",
+   "source": "results/recognizer.md",
+   "date": "2026-12-28",
+   "updated": "2026-12-28",
+   "workstream": "M8.90",
+   "notes": "Held-out models never came within the 3.5 tolerance (medians 4.1-9.1), so they were tested farther from B3 than training. Lead, not a finding: B3's favorite reuse (top-10 share 0.142, max uses 13) sits with the genuine encoders, not F's pseudo-B3s."
   }
  ],
  "summary": {
   "generated": "2026-12-28",
-  "n_rows": 299,
+  "n_rows": 300,
   "by_status": {
    "evidence against": 58,
    "closed": 96,
    "established": 1,
    "done": 22,
-   "too weak to decide": 115,
+   "too weak to decide": 116,
    "not excluded": 2,
    "untestable": 1,
    "excluded": 1,
@@ -6096,7 +6116,7 @@
    "key search": 100,
    "structure": 40,
    "key-free solving": 28,
-   "fabrication": 36,
+   "fabrication": 37,
    "authorship and dating": 10,
    "provenance": 8,
    "process": 7
@@ -6146,7 +6166,7 @@
    },
    "fabrication": {
     "closed": 8,
-    "too weak to decide": 15,
+    "too weak to decide": 16,
     "evidence against": 10,
     "excluded": 1,
     "not excluded": 1,
