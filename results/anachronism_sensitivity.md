@@ -1,5 +1,7 @@
 Status: done (2026-12-09). Post hoc sensitivity check of the dating score (H202, H203, H206). No new data.
 
+> Superseded 2026-12-28 as the headline. The two words were removed from the letters only; the same rule would remove 29 of 36 late words sampled from the 1879-89 passages. Use the five-word count, 5 of 797 and 31 : 1 model-free. See `reviews/claims_register.md`, Word dates.
+
 # The dating score without *grizzlies* and *financially*
 
 ## Where we landed
