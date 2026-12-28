@@ -92,7 +92,7 @@ SETS.hill = (t, o = {}) => {
 // the whole valley at sunrise, for the title. u: 0 to 1, a slow drift
 TAKE.valley = (t, u) => {
   const SUN = vnorm([-.80, .20, -.30]), L_ = { k: 14, c: [0, .9, 3] }, at = placeIn(L_); F.begin({ fog: [.33, .28, .30, .0036], amb: [[.10, .13, .22], [.035, .035, .04]], look: { bloom: .9, th: 1, ex: 1.1, vig: .85, ao: 0 } });
-  F.camera(at(lerp(-1.1, .1, u), lerp(1.42, 1.56, u), 5.4), at(lerp(.5, 1.5, u), .70, -1.6), { fov: 34, blur: 0 });
+  F.camera(at(lerp(-1.1, .1, u), lerp(1.42, 1.56, u), 5.4), at(lerp(.5, 1.5, u), 1.27, -1.6), { fov: 34, blur: 0 });   // looks up far enough to leave the sky to the title
   F.after = () => { sky([44, 72, 130], [255, 180, 112], { e: .95, pow: 4.6 }); const sp = vadd(F.cam.p, vmul(vnorm([-.62, .045, -.78]), 260)); F.sprite(T.glow, sp, 320, 130, [1, .56, .26, 1], { e: .9, nofog: true, order: -8 }); F.sprite(T.glow, sp, 90, 70, [1, .74, .46, 1], { e: 1.6, nofog: true, order: -8 });
     clouds(t, [1, .66, .50], .9, 21, { az: .1, span: 2.2, y0: .07, y1: .30, n: 16, r: 240, a: .55 });
     country(t, { sun: SUN, ...L_, water: [.80, .62, .50], trees: [170000, 11, -.6, -5.3, .32, .62], mist: { c: [1, .80, .64], a: .30, w: 1.7, h: .13, near: 2.2, far: 12, e: .72 } }); };

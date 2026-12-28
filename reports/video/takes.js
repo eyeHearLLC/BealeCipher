@@ -62,17 +62,26 @@ SETS.stage = (t, o = {}) => {
 };
 
 
-// the last picture: the real country, the title, where to find the rest
-TAKE.title = (t, u, a, o = {}) => {
+// the last picture: the real country, with the title in the sky and, on the dark ground under it, where to find the rest and who made it.
+// Nothing stands lower than y = 900: a player that is paused, or has just ended, covers that part with its buttons.
+TAKE.title = (t, u, a) => {
   TAKE.valley(t, u);
-  const k = smooth(a); if (k > 0) { F.look({ ex: lerp(1.1, .55, k) }); say("The Beale ciphers", k, "title1"); say("The Treasure Map<br>That Says ABC", smooth(a - .25), "title2"); }
+  const k = smooth(a); if (k > 0) { F.look({ ex: lerp(1.1, .86, k) }); say("", k, "dusk"); say("The Beale ciphers", k, "title1"); say("The Treasure Map<br>That Says <b>ABC</b>", smooth(a - .25), "title2"); }
 };
-const SITE = "bealecipher.com", QR = { t: null };   // the code is made by make_images.sh from the same address
-(() => { const im = new Image(); im.src = "../../data/derived/video/img/qr.png"; QR.p = im.decode().then(() => { QR.t = F.texture(F.canvas(512, 512, x => { x.fillStyle = "#f3ead6"; x.fillRect(0, 0, 512, 512); x.imageSmoothingEnabled = false; x.globalCompositeOperation = "multiply"; const n = 15 * im.width / 12; x.drawImage(im, (512 - n) / 2, (512 - n) / 2, n, n); })); }); })();
-// fixed to the lens: x and y are in screen halves, h is a share of the picture's height
-function lensQuad(tex, x, y, h, asp, a, e = .8) { const c = F.cam, z = vnorm(vsub(c.t, c.p)), [r, u] = F.basisOfCamera(), d = 1, H = 2 * d * Math.tan(c.fov * Math.PI / 360), p = vadd(vadd(vadd(c.p, vmul(z, d)), vmul(r, x * H * 16 / 18)), vmul(u, y * H / 2)); F.put(F.quad, tex, basis(p, vmul(r, h * H * asp), vmul(u, h * H), vmul(z, -1)), [1, 1, 1, a], [e, 0, 0, 1], undefined, { blend: "alpha", cast: false, order: 50 }); }
-// where to find the rest: the code and the address, lower right
-TAKE.site = k => { lensQuad(QR.t, .719, -.578, .2, 1, k, 1.05); say(`<b style="font-size:46px;line-height:1;color:#f0d48c">${SITE}</b><br>Read it, check it, build on it`, k, "src", "right:auto;left:1400px;bottom:36px;width:500px;text-align:center"); };
+const SITE = "bealecipher.com", REPO = "github.com/eyeHearLLC/BealeCipher", QR = { d: "", n: 0 };   // the code is made by make_images.sh from the same address
+// the code as one drawn shape, so that it is sharp at any size: its dark squares, found by reading the picture
+QR.p = (async () => {
+  const im = new Image(); im.src = "../../data/derived/video/img/qr.png"; await im.decode();
+  const w = im.width, h = im.height, px = F.canvas(w, h, x => { x.fillStyle = "#fff"; x.fillRect(0, 0, w, h); x.drawImage(im, 0, 0); }).getContext("2d").getImageData(0, 0, w, h).data, dark = (x, y) => px[(y * w + x) * 4] < 128;
+  let a = 0; while (!dark(a, a)) a++; let e = a; while (dark(e, a)) e++;      // the corner mark is seven squares wide
+  const m = (e - a) / 7, n = QR.n = Math.round((w - 2 * a) / m); if (Math.abs((w - 2 * a) / m - n) > .01 || n % 4 !== 1) throw new Error("cannot read qr.png");
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) if (dark(Math.floor(a + (i + .5) * m), Math.floor(a + (j + .5) * m))) QR.d += `M${i} ${j}h1v1h-1z`;
+})();
+// k: the address and its code; c: the credits
+TAKE.site = (k, c, credits) => {
+  say(`<svg viewBox="-3 -3 ${QR.n + 6} ${QR.n + 6}" shape-rendering="crispEdges"><path d="${QR.d}"/></svg><p><b>${SITE}</b>Read it, check it, build on it<small>${REPO}</small></p>`, k, "site");
+  say(credits, c, "credits");
+};
 const CHR = r => 30 + Math.floor(r() * 26);            // a random capital's place in the type atlas
 
 // the camera over the hollow must stay above its ground
