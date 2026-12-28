@@ -10633,9 +10633,9 @@
   "t": "When were the letters written?",
   "how": [
    "Every word has a history. I took each word in the three letters (797 datable word types) and found the first year it came into steady use in Google's count of dated books: the year it reaches 2% of its 1880–1900 frequency and stays there. The rule was first checked on 20 words with known introduction dates.",
-   "A genuine letter of 1822 should hold almost no word that arrives later. To see how many is normal, I scored 51 genuine American passages from 1816–31 and 49 from 1879–89, each the length of the letters.",
+   "A genuine letter of 1822 should hold very few words that became common only later. To see how many is normal, I scored 51 genuine American passages from 1816–31 and 49 from 1879–89, each the length of the letters.",
    "A count of books sees spellings, not meanings or phrases. So each late word was then looked up in dictionaries that date their examples, chiefly Murray's <em>New English Dictionary</em>, the first edition of the Oxford English Dictionary, with a year-filtered search of the Internet Archive's full text.",
-   "The book count dated five of the letters' words after 1822. The dictionaries put two of them earlier: grizzlies, the noun for the bear, is in Pike in 1810, and financially is in Burke in 1795 and in Webster in 1828. So I dropped those two and scored the letters again on the three that remain: stampeding, reliable and improvised. The comparison passages did not get the same dictionary check, which leans the comparison slightly toward the genuine passages."
+   "The book count dates five of the letters' words after 1822: stampeding, grizzlies, reliable, financially and improvised. “Late” means rare in 1822 and common later, not unknown. I once left out grizzlies and financially, because older books have them. When I put the same question to the comparison passages, it would have removed 29 of 36 late words sampled from the 1880s passages. So all five count, as they do for every other passage."
   ],
   "blocks": [
    {
@@ -10652,13 +10652,13 @@
       "stampeding (verb)",
       "1856",
       "verb 1823; with an object, as here, 1838",
-      "weakened"
+      "moderately late"
      ],
      [
       "objective point",
       "1849",
       "military term by 1846; called slang in 1863",
-      "weakened"
+      "moderately late"
      ],
      [
       "improvised (made on the spot)",
@@ -10676,13 +10676,13 @@
       "grizzlies (noun)",
       "1853",
       "the noun is in Pike, 1810",
-      "weakened"
+      "in print before 1822, common later"
      ],
      [
       "financially",
       "1830",
       "Burke 1795; Webster 1828",
-      "not late"
+      "in print before 1822, common later"
      ],
      [
       "exhilarating, advent, appliances",
@@ -10691,7 +10691,7 @@
       "not late"
      ]
     ],
-    "note": "Corrected December 28, 2026: I had 1847 for the verb stampede, 1863 for objective point and the 1850s for this sense of improvised, all from the first OED. The count below keeps the three words that the book count dates late and that were not in print before 1822: stampeding, reliable and improvised. Grizzlies and financially are left out of it, and objective point is a phrase, which the count cannot see."
+    "note": "Corrected December 28, 2026: I had 1847 for the verb stampede, 1863 for objective point and the 1850s for this sense of improvised, all from the first OED. The count below uses all five words that the book count dates late. Objective point is a phrase, which the count cannot see. No single word here proves a date."
    },
    {
     "type": "scale",
@@ -10708,14 +10708,9 @@
       ],
       "marks": [
        {
-        "v": 0.38,
-        "k": "beale",
-        "label": "letters 0.38"
-       },
-       {
         "v": 0.63,
-        "k": "other",
-        "label": "before the dictionary check 0.63"
+        "k": "beale",
+        "label": "letters 0.63"
        }
       ]
      },
@@ -10727,14 +10722,9 @@
       ],
       "marks": [
        {
-        "v": 0.38,
-        "k": "beale",
-        "label": "letters 0.38"
-       },
-       {
         "v": 0.63,
-        "k": "other",
-        "label": "before the dictionary check 0.63"
+        "k": "beale",
+        "label": "letters 0.63"
        },
        {
         "v": 0.72,
@@ -10744,36 +10734,36 @@
       ]
      }
     ],
-    "note": "Each band spans every passage in its group. The letters' 0.38% is 3 late words of 797, just above the highest genuine passage (0.30%); before the dictionary check it was 5 words, 0.63%. The count separates the two groups almost perfectly (AUC 0.99); with each work held out in turn, 49 of 51 genuine and 45 of 49 later passages are classed correctly.",
+    "note": "Each band spans every passage in its group. The letters' 0.63% is 5 late words of 797; the highest genuine passage has 0.30%. The count separates the two groups almost perfectly (AUC 0.99); with each work held out in turn, 49 of 51 genuine and 45 of 49 later passages are classed correctly.",
     "nullLabel": "every passage in the group"
    },
    {
     "type": "facts",
     "rows": [
      {
-      "v": "3 of 797",
-      "k": "word types in the letters dated after 1822, once the two words that dictionaries put earlier are dropped (5 of 797 before that check)"
+      "v": "5 of 797",
+      "k": "word types in the letters that came into steady use only after 1822"
      },
      {
       "v": "at most 3",
-      "k": "in any of the 51 genuine passages, the same count as the letters; as a share of its words none is as high (0.30% at most, against 0.38%), and the typical one has none"
+      "k": "in any of the 51 genuine passages; the typical one has none"
      },
      {
-      "v": "16th percentile",
-      "k": "where the letters sit among the 1879–89 passages (41st before the dictionary check)"
+      "v": "41st percentile",
+      "k": "where the letters sit among the 1879–89 passages"
      },
      {
-      "v": "44 : 1",
-      "k": "in favor of 1880s-type writing, without modeling assumptions (31 : 1 before the dictionary check)"
+      "v": "31 : 1",
+      "k": "in favor of 1880s-type writing, without modeling assumptions; with 51 genuine passages it cannot go much above 50 : 1"
      },
      {
-      "v": "about 14 : 1",
-      "k": "the same odds under the fitted model; with all five words counted it is about 2,080 : 1, which does not survive the dictionary check"
+      "v": "29 of 36",
+      "k": "late words sampled from the 1880s passages that were already in print by 1822, against 4 of the letters' 5: the reason no word is struck from either side"
      }
     ]
    }
   ],
-  "limits": "The case now rests on three words, and the margin is narrow: the letters' count of 3 equals the highest count in any genuine passage, and one late word fewer would put the letters inside the genuine range. I made the dictionary check after the first result was known and applied it to the letters only, not to the comparison passages, so the corrected figures are a sensitivity check and not a test fixed in advance. The count dates the printed wording, which an editor could have modernized. Print lags speech, so a frontier word could be spoken before books record it. The narrator's own 1885 prose scores low, so a low score would not prove a text genuine.",
+  "limits": "The case rests on five words, and on their number, not on any one of them. A fitted model gives about 2,080 : 1 for five words, about 14 : 1 for three and about even for two, so I quote the simpler figure. The check of older uses was made after the result was known, and it looks at the base word in any sense, so a new sense of an old word is missed. The count dates the printed wording, which an editor could have modernized. Print lags speech, so a frontier word could be spoken before books record it. The narrator's own 1885 prose scores low, so a low score would not prove a text genuine, and the count says nothing about who wrote the letters.",
   "src": [
    {
     "f": "results/anachronism.md",
@@ -10794,6 +10784,10 @@
    {
     "f": "results/anachronism_sensitivity.json",
     "s": "rows.dropped_still_counted_as_types, rows.as_published, max_S_early_controls, max_k_early_controls"
+   },
+   {
+    "f": "reviews/claims_register.md",
+    "s": "Word dates"
    }
   ],
   "hyp": [
@@ -10839,9 +10833,9 @@
     "where": "Bottom line H206 bullets; H206 table; corrected dates are not in this file"
    },
    {
-    "claim": "strength labels: reliable and improvised moderately late, grizzlies weakened, financially not anachronistic; stampeding, objective point and improvised lowered 2026-12-28",
-    "f": "results/provenance_m818.md",
-    "where": "H206 ‘What this means’, Net bullet; table Verdict column"
+    "claim": "strength labels: single words are at most moderately late; relabeled 2026-12-28 with one rule for all passages",
+    "f": "reviews/claims_register.md",
+    "where": "Word dates, both tables"
    },
    {
     "claim": "no genuine stampede form before 1823 in full text",
@@ -10874,34 +10868,19 @@
     "where": "Summary, ‘Where the letters fall’; final_verdict.md §10"
    },
    {
-    "claim": "3 late word types of 797 after dropping grizzlies and financially; share 0.38%; remaining words stampeding, reliable, improvised",
+    "claim": "highest genuine share 0.30%, highest genuine count 3; 0 of 51 genuine passages as high as the letters",
     "f": "results/anachronism_sensitivity.json",
-    "where": "rows.dropped_still_counted_as_types.k = 3, n = 797, S = 0.003764; dropped (grizzlies: Pike 1810; financially: Burke 1795, Webster 1828); remaining_late_words"
+    "where": "max_S_early_controls = 0.002994; rows.as_published; max_k_early_controls = 3"
    },
    {
-    "claim": "highest genuine share 0.30%, 0 of 51 genuine passages as high as the letters; highest genuine count 3, equal to the letters' count",
+    "claim": "5 of 797 (0.63%), 41st percentile, 31 : 1 model-free; fitted about 2,080 : 1 (five), 14 : 1 (three)",
     "f": "results/anachronism_sensitivity.json",
-    "where": "max_S_early_controls = 0.002994; rows.dropped_still_counted_as_types.n_early_ge = 0, n_early_controls = 51; max_k_early_controls = 3"
+    "where": "rows.as_published; rows.dropped_still_counted_as_types.LR_betabinom = 13.86; two words, 1.37: reviews/2026-12/word_dates_check.py"
    },
    {
-    "claim": "16th percentile among the 49 passages of 1879–89",
-    "f": "results/anachronism_sensitivity.json",
-    "where": "rows.dropped_still_counted_as_types.pct_among_late = 16.33 (n_late_le = 8 of n_late_controls = 49)"
-   },
-   {
-    "claim": "odds about 14 : 1 under the fitted model, 44 : 1 model-free",
-    "f": "results/anachronism_sensitivity.json",
-    "where": "rows.dropped_still_counted_as_types.LR_betabinom = 13.86, tail_ratio = 43.65"
-   },
-   {
-    "claim": "figures with all five words counted, before the dictionary check: 5 of 797 (0.63%), 41st percentile, about 2,080 : 1 fitted, 31 : 1 model-free",
-    "f": "results/anachronism_sensitivity.json",
-    "where": "rows.as_published.k = 5, n = 797, S = 0.006274, pct_among_late = 40.82, LR_betabinom = 2079.59, tail_ratio = 31.18"
-   },
-   {
-    "claim": "one late word fewer would put the letters inside the genuine range; the check is post hoc and only the letters were corrected",
-    "f": "results/anachronism_sensitivity.md",
-    "where": "Where we landed ('one late word fewer would put the letters inside the genuine range'); Limits, first two bullets"
+    "claim": "base word in print by 1822: 4 of 5 letters' words, 29 of 36 sampled 1879–89 words, 12 of 12 genuine",
+    "f": "reviews/claims_register.md",
+    "where": "Word dates, first table; reviews/2026-12/word_dates_check.py"
    }
   ]
  },
