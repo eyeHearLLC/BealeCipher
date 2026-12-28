@@ -40,7 +40,7 @@ Page three is supposed to list thirty men and their families. Written out in ful
 
 I tried more than seventy thousand books as the key to the rest. Nothing.
 
-And the letters that came with it, dated {1822|eighteen twenty-two}, {use|/jˈuz/} the verb {"stampede,"|stampede,} which isn't on record until {1847|eighteen forty-seven}. [pause 0.5]
+And the story opens in January {1820|eighteen twenty}, with Robert Morriss running a hotel in Lynchburg. The first notice of him there that anyone has found is from {1823|eighteen twenty-three}. [pause 0.5]
 
 ## end What I think
 

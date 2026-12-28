@@ -1,0 +1,16 @@
+# New methods queue
+
+Ranked by how much a result either way would teach. The weekly run takes the top open item, freezes a plan with controls before scoring, runs it, and re-ranks from fresh research. Updated 2026-12-28.
+
+| Rank | Method | Question it settles | Status |
+|---|---|---|---|
+| — | Same-hand pair test (M8.88) | Does Beale's hand avoid repeating pairs, the habit H064 needs? | done: no, in Cipher 2 (closed); Cipher 1 part 1 too weak |
+| — | Preregistered rerun of the pair-avoiding encoder on a key numbered by letters, on the full 31-book corpus (post hoc pilot on five novels in PR 4 fits B3 as well as the inventor) | Decides whether "Cipher 3 is invented" drops to cannot decide | done (M8.89): too weak, gate failed; the comparison calls invented numbers genuine |
+| 1 | A statistic that recognizes planted invented numbers near Cipher 3: search the held-out and new statistics for one where F/Fx pseudo-B3s and LT/LS/WT pseudo-B3s separate (gate: ≥ 80% correct each way), before any further model comparison | Without it no model comparison of B3 can be read (M8.89) | next |
+| 2 | Same-hand genuine-encoder model: fit Beale's homophone-choice habits on Cipher 2 by likelihood, conditional on its letters (favorites, locality, reuse), then predict B3's pair count and 1–99 coverage for a genuine B3 by that hand | Replaces encoder models "built to resemble B2" with one fitted to B2's real choices; limited if B3's method differed (its drift says it did) | open |
+| 3 | Same-hand coverage test: B2's 1–99 coverage against the letter-preserving null, as M8.88 did for pairs | Is high small-number coverage a habit of his genuine work? It is the other leg of the B3 case | open, cheap |
+| 4 | Learned anchor finder: a model trained on B3-shaped synthetic ciphers that names the 25+ symbol-letter pairs it is surest of; gate ≥ 90% precision, then clamp them in the M8.9 solver | `results/keyless_next_design.md` shows the solver reads B3-shaped ciphers once about 10% of symbols are exactly right; nothing supplies them yet | open, needs a GPU |
+| 4 | Foxon's (2024) neural hoax classifier, adapted to number sequences | Screened: it scores letter texts, so it needs a decoding first; low value | screened |
+| 5 | Attention-augmented LSTM decipherment (arXiv 2606.05078) | Screened: works only with a known shared key pool, which Beale's ciphers lack | screened |
+
+Sources: Foxon 2024, https://dspace.ut.ee/items/5858fc1b-7f4b-45e4-833d-766cdbd7b4fe ; arXiv 2606.05078, https://arxiv.org/pdf/2606.05078 ; Wassmer 2024, https://eprint.iacr.org/2024/695 (already cited in the notes).

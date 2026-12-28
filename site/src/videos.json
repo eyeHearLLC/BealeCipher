@@ -2,12 +2,12 @@
  "pieceSize": 2097152,
  "videos": {
   "/video/beale_short_av1.mp4": {
-   "size": 51574801,
-   "sha256": "21c762cfa13ee84d792c94c4a651a9d44bfee4667e2663ed9f5f2c8026d0900b"
+   "size": 35921922,
+   "sha256": "a1a1815cf1cdae7c313262b6cf1f05b272f286b0a92ee552e253b50276f72706"
   },
   "/video/beale_short.mp4": {
-   "size": 92790893,
-   "sha256": "7c4baa4000ab2b1e25a3d80bdd98a0bf128a84d3892da7cba6481e2528014c8d"
+   "size": 71415692,
+   "sha256": "c641c3b0fe9a8f0b8d8af72fdf3f99ce7c9accc1651d81200bbb10e0a61110e6"
   },
   "/video/beale_long_1_av1.mp4": {
    "size": 103041688,

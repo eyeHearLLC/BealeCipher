@@ -75,8 +75,8 @@ try {
     console.log(process.env.TIMES ? at.filter((t, i) => i && t - at[i - 1] < .41 && (i < 2 || at[i - 1] - at[i - 2] > .41)).map(t => t.toFixed(1)).join(",") : [...parts].sort((x, y) => x - y).join(" ")); // TIMES=1: one moment of each such shot instead
   } else if (mode === "shots") { // every shot as "scene number start end place", for color.py
     console.log(await page.run(`(() => { let at = ""; for (const o of [["", SETS], ["", TAKE]]) for (const k in o[1]) if (typeof o[1][k] === "function") { const f = o[1][k]; o[1][k] = (...q) => { at = at || k; return f(...q); }; } return REEL.scenes.flatMap(s => s.shots.map((q, i) => { at = ""; REEL.seek(s.start + q.a + (q.b - q.a) * .55); return [s.id, i, (s.start + q.a).toFixed(2), (s.start + q.b).toFixed(2), at || "own"].join(" "); })).join("\\n"); })()`));
-  } else if (mode === "part") {
-    const [k, n] = a.split("/").map(Number), fps = +(c || FPS), total = Math.round(TL.duration * fps), from = Math.floor(total * k / n), to = Math.floor(total * (k + 1) / n);
+  } else if (mode === "part") { // a as from-to draws those frames
+    const fps = +(c || FPS), total = Math.round(TL.duration * fps), [k, n] = a.split(/[/-]/).map(Number), from = a.includes("-") ? k : Math.floor(total * k / n), to = a.includes("-") ? Math.min(n, total) : Math.floor(total * (k + 1) / n);
     const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-c:v", "png", "-framerate", String(fps), "-i", "-", "-vf", "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv",
       "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-tune", "film", "-g", String(fps * 2), "-threads", "2", "-maxrate", "40M", "-bufsize", "80M", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", b], { stdio: ["pipe", "inherit", "inherit"] });
     const done = new Promise((ok, no) => ff.on("exit", code => code ? no(new Error("ffmpeg " + code)) : ok()));

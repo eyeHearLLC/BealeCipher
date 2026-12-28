@@ -47,16 +47,18 @@ for i in range(17):
     clack(fix + .1 + i * .075 + .17, .5, -.6 + .07 * i)
 hit(so + .1, .8)
 # rest
-out, no, yr = r.W(0, "written out"), r.W(1, "nothing") - .05, r.W(2, "until") - .75
+out, no, yr = r.W(0, "written out"), r.W(1, "nothing") - .05, r.W(2, "the first notice") - .15
 music(r.a, no - .05, "tension", 1.0, a=.3, r=.08, start=1)
 wind(r.a, r.L(1) - .3, .45, 1000); keys(r.a + .35, r.a + 3.4, 24, .55)
 for i in range(30):
     clack(out + 1.0 + i * .06, .45, -.8 + .05 * i)
 whoosh(r.L(1) - .4, 1.0, 1.3); wind(r.L(1) - .1, no, 1.3, 1500)
 switch(no, 1.3)
-music(r.L(2) - .2, r.b, "dread", 1.0, a=.5, r=.6, start=2); tick(r.W(2, "eighteen"), 1.2); hit(r.W(2, "stampede") - .1, .8)
-for k in range(24):
-    tick(yr + .35 + 2.3 * (k / 24) ** .9, .9, -.3)
+lamp, y23 = r.W(2, "morriss") - .1, r.W(2, "eighteen twenty-three") - .1
+music(r.L(2) - .2, r.b, "dread", 1.0, a=.5, r=.6, start=2); wind(r.L(2) - .15, yr + .2, .5, 1000); tick(r.W(2, "eighteen"), 1.2); tick(lamp, 1.4, .3)
+for k in range(33):                                                 # the months go by, and stop at the year
+    tick(yr + .5 + (y23 - .1 - yr - .5) * k / 33, .8, -.3)
+hit(y23, .8)
 swell(r.E(2) - .2, 1.6, .8); hit(r.E(2) - .15, 1.0)
 # end
 never, on = e.L(1) - .3, e.L(2) - .25

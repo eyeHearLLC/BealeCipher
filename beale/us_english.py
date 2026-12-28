@@ -223,6 +223,8 @@ def fix_text(text: str, kind: str = "prose") -> str:
 
 # ---------------------------------------------------------------------------------------------- per-file handling
 EXCLUDE_PREFIXES = ("data/", ".venv/", ".git/", "node_modules/")
+# a frozen script: its plan recorded its checksum before scoring, so one British spelling in its docstring stays
+FROZEN = ("beale/m888_same_hand_pairs.py",)
 EXCLUDE_PARTS = (".published_v", ".pre_", "/mockups/")
 PROSE_EXT = {".md", ".html", ".htm", ".css", ".js", ".sh", ".txt"}
 INCLUDE_FILES = {"data/SOURCES.md", "data/SOURCES.tsv"}  # the source catalog is ours, though it lives in data/
@@ -243,7 +245,7 @@ def in_scope(path, hook: bool = False) -> bool:
         return False
     if r in INCLUDE_FILES:
         return True
-    if r.startswith(EXCLUDE_PREFIXES) or any(x in r for x in EXCLUDE_PARTS):
+    if r in FROZEN or r.startswith(EXCLUDE_PREFIXES) or any(x in r for x in EXCLUDE_PARTS):
         return False
     if r.endswith("beale_ciphers.html") or r.endswith("beale_ciphers_page.html"):
         return False  # built output: fix the template and rebuild

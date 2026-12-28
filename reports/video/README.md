@@ -4,7 +4,7 @@ Two films, 1920 × 1080, with captions and chapters. They are rebuilt from the f
 
 | File | Length | How to build it |
 |---|---|---|
-| `beale_short.mp4` | 2 min 21 s | `CUT=short reports/video/film.sh` |
+| `beale_short.mp4` | 2 min 25 s | `CUT=short reports/video/film.sh` |
 | `beale_long.mp4` | 31 min 44 s, 28 scenes | `CUT=long reports/video/film.sh` |
 
 Both are filmed in 3D, with music and effects, and both are on the page. `reports/artifact/videos.json` names them there, with their posters and the five parts of the long one. A third video, 12 minutes of drawn charts, was retired on December 27, 2026.
@@ -60,7 +60,7 @@ This was tested on the 16 scenes of the retired video with a second synthetic vo
 | `narrate.py`, `speak.sh` | Script to speech, timeline and captions |
 | `make_data.py` | Chart data, checked against the published figures |
 | `make_prints.py` | The real pictures of the time (source S91): trims, turns upright and makes smaller the files fetched by `beale/period_photos_fetch.sh`. The builds run it when its output is missing |
-| `make_images.sh`, `qr.swift` | Title page, cipher sheets, textures, and the QR code for https://bealecipher.com. Both films end on that address and code. To change it: `make_images.sh` (then remove `data/derived/video/img/qr.png` so it is made again) and `SITE` in `takes.js` |
+| `make_images.sh`, `qr.swift` | Title page, cipher sheets, textures, and the QR code for https://bealecipher.com. Both films end on that address and code. To change it: `make_images.sh` (then remove `data/derived/video/img/qr.png` so it is made again) and `SITE` in `takes.js`. Keep the closing card's words above y = 900, because a paused or finished player covers the part below with its buttons |
 | `render.mjs` | Photographs the film frame by frame, 24 a second. Each frame of the film is blended from 16 instants over half its time, as in a film camera; a quick still is one instant |
 | `stills.sh` | Proof sheets of any scene |
 | `listen.swift` | Transcribes the audio on this Mac, to proof-listen |
