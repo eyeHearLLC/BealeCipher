@@ -23,7 +23,7 @@ Every public claim, how it was attacked, and how much I trust it. Each review ad
 | Cipher 1 changes at about number 207 | Same null on 207–520 | z 0.0, rank 693. The split was still chosen after looking | Strong |
 | Cipher 3 is invented numbers | New rival with a letter-numbered key, then a frozen rerun on the full corpus (M8.89) | The rerun failed its own power gate, so it moves nothing | Weak, unchanged |
 | The letters' wording is later than 1822 | Every word date rechecked; one dictionary rule applied to the letters and the comparison passages alike (`2026-12/word_dates_check.py`) | No single word proves it: four of the five late words were in print by 1822 and the fifth by 1823. The count of rare words holds: 5 of 797, above all 51 genuine passages. It says nothing about who wrote them: the pamphlet's narrator has 1 and 0 such words | Moderate, unchanged, but on the count alone |
-| The narrator wrote or rewrote the letters | Not attacked yet | | Moderate, as published |
+| The narrator wrote or rewrote the letters | Not attacked yet; first in line for the next review | | Moderate, as published |
 | No key in the searched books | Not rerun: needs about 124 GB of sources | | As published |
 | Cipher numbers are transcribed correctly | Checked by the new-developments review against Frostbyrne/beale-keysearch: Ciphers 1 and 3 identical | Holds | Strong |
 
@@ -84,6 +84,6 @@ Post hoc, on five stand-in novels. Code: `2026-12/b3_letter_key.py`; output: `20
 ## Next review
 
 1. Check *objective point* in the *Monthly Magazine* (1832-34) and look for *improvised* before 1837. Try the book count on more genuine letters from the frontier, the closest match to what Beale's letters claim to be.
-2. Attack the style test: more framed-letter books (only 5 now) and a control for editors who modernize.
-3. Find a statistic that recognizes planted invented numbers near Cipher 3 before comparing models again. Without one, no model comparison can settle the rating.
+2. Attack the style test. The letters and the narrative are different kinds of writing, and an author's small words shift with the kind of writing ([Grieve 2023](https://research.birmingham.ac.uk/files/183727630/10.1515_cllt_2022_0040.pdf)). The narrator ranks first in 97% of draws without pronouns and 18% with them, so ask whether "moderate" survives the acceptance rule's weakest-variant test. Then run a second method (n-gram tracing or [LambdaG](https://arxiv.org/html/2403.08462v2)), calibrated on more than the present 5 framed-letter books and on letters and narrative by the same author, with a control for editors who modernize.
+3. Cipher 3: read the result of the closed test on real solved number ciphers (H229) once it is run by its frozen rule. If real ciphers show as few repeated pairs, drop that argument for "invented". Separately, find a statistic that recognizes planted invented numbers; without one, no model comparison can settle the rating.
 4. Compare my Cipher 1 result with Frostbyrne's and Ovchinnikov's.
