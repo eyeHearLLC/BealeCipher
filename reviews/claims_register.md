@@ -11,6 +11,7 @@ Every public claim, how it was attacked, and how much I trust it. Each review ad
 | 3 | Cipher 3 "leans toward invented numbers" (weak); "every model of a genuine encoder I could build fails 5 to 7" of 23 checks; "nobody has described" a cipher that gives its statistics | Both sentences conflict with my own H064, where a pair-avoiding encoder passes the joint check. A new rival, the same encoder counting **letters** instead of words, failed only 1 of 23 in a pilot and 2 on the full corpus, no more than the best inventor model | Rating **stays weak** (see "Correction to this review"). Narrow the two sentences: ordinary encoders fail 5 to 7; a careful pair-avoiding one passes the joint check |
 | 4 | Next-best numbering for Cipher 1 is z 4.0 | That scan's code was never committed. The frozen rerun gives 3.15 (`results/b1_numbering_tail.json`) | z 3.15 (first 206 numbers) |
 | 5 | The A-to-O run is "at most about once in 230 trillion tries" | Correct for 17 rising letters with at least 15 different ones, a definition set after seeing the run. Any 17 rising letters: about 1 in 15 million | Keep the figure and say the definition came afterward, or use 1 in 15 million. Still far beyond luck |
+| 6 | *Improvised* in the letters' sense is "first recorded in the 1850s" (page text, word timeline, glossary, claims table; planned lines in the half-hour film) | The first OED's 1850s date is for the verb. Carlyle's *The French Revolution* (1837) already uses the adjective this way: jurors with loaded pistols and "some improvised luncheon by way of meal", and a chapter called "The Improvised Commune" ([text, page 10 of 16](https://www.fulltextarchive.com/book/The-French-Revolution-A-History/10/)). Read in a modern online text, not the 1837 printing; the first OED cites the same book and year for the adjective. The verb in its older sense, composing on the spot, goes back to [1788](https://www.merriam-webster.com/dictionary/improvise) | "In print in the letters' sense by 1837, fifteen years after the letter's date." The word is still late, by less. Say "earliest I have found", not "first recorded": I could not read the current OED entry |
 
 ## Register
 
@@ -20,7 +21,7 @@ Every public claim, how it was attacked, and how much I trust it. Each review ad
 | Cipher 1's first part was built with Beale's numbered Declaration | New null, no project analysis code: slide the numbered text through all 1,311 other positions. Repeated with the famous run removed (`2026-12/b1_slide_check.py`) | Rank 1 of 1,312 (z 8.1); without the run still rank 1 (z 5.7). Whole cipher without the run: rank 2 (z 3.5) | Very strong. Does not rest on one run |
 | Cipher 1 changes at about number 207 | Same null on 207–520 | z 0.0, rank 693. The split was still chosen after looking | Strong |
 | Cipher 3 is invented numbers | New rival with a letter-numbered key, then a frozen rerun on the full corpus (M8.89) | The rerun failed its own power gate, so it moves nothing | Weak, unchanged |
-| The letters' wording is later than 1822 | Word dates checked against current dictionaries | Two of the three "strongly late" words weaken. *Improvised* in its sense (1850s) not yet rechecked. The 14 to 1 score uses the book count, so it does not move, but *stampeding* is one of its three words | Moderate at most; retest due |
+| The letters' wording is later than 1822 | Word dates checked against current dictionaries | All three "strongly late" words weaken: *stampeding* (1838), *objective point* (1846) and now *improvised* (1837, not the 1850s). Each is still later than 1822. The 14 to 1 score uses the book count, so it does not move, but *stampeding* is one of its three words | Moderate at most; retest due |
 | The narrator wrote or rewrote the letters | Not attacked yet | | Moderate, as published |
 | No key in the searched books | Not rerun: needs about 124 GB of sources | | As published |
 | Cipher numbers are transcribed correctly | Checked by the new-developments review against Frostbyrne/beale-keysearch: Ciphers 1 and 3 identical | Holds | Strong |
@@ -56,7 +57,7 @@ Post hoc, on five stand-in novels. Code: `2026-12/b3_letter_key.py`; output: `20
 
 ## Next review
 
-1. Recheck *improvised* and *reliable* in current dictionaries, then rescore the dating test with the control passages corrected the same way as the letters.
+1. Recheck *reliable* in current dictionaries, look for *improvised* before 1837, then rescore the dating test with the control passages corrected the same way as the letters.
 2. Attack the style test: more framed-letter books (only 5 now) and a control for editors who modernize.
 3. Find a statistic that recognizes planted invented numbers near Cipher 3 before comparing models again. Without one, no model comparison can settle the rating.
 4. Compare my Cipher 1 result with Frostbyrne's and Ovchinnikov's.
