@@ -1,0 +1,61 @@
+pid	kind	group	drop_letters	skip	use
+42671	invented	Austen			1
+40640	invented	Barclay			1
+19732	invented	Caine			1
+1438	invented	Collins			1
+62824	invented	Corbett			1
+55276	invented	Frankau			1
+28379	invented	Hale			1
+44928	invented	Halsey			1
+36975	invented	Henty			1
+69737	invented	Howland			1
+33082	invented	Lever	4 6		1
+34883	invented	Lever			1
+43192	invented	Maclaren			1
+11304	invented	GMoore	9		1
+12177	invented	Peattie			1
+44876	invented	MScott			1
+13883	invented	Sinclair			1
+47874	invented	Stowe		stowe	1
+48603	invented	Stowe		stowe	1
+7467	invented	Thackeray			1
+18640	invented	Trollope			1
+5118	invented	Trollope			1
+61447	invented	Yates			1
+60651	invented	Yates			1
+4236	invented	Yonge	6		1
+61348	genuine	Forrest			1
+14424	genuine	Bounty			1
+60996	genuine	Barton			1
+21909	genuine	Carroll			1
+13262	genuine	Livingstone	1 3		1
+15251	genuine	MCheyne	4		1
+66987	genuine	Cobbe			1
+12632	genuine	Fields			1
+34193	genuine	Franklin			1
+31525	genuine	Gilmour			1
+36928	genuine	Ware			1
+41258	genuine	Marsden			1
+45395	genuine	Davy			1
+45394	genuine	Davy			1
+54862	genuine	Davy			1
+17196	genuine	Smith			1
+58746	genuine	Brenton			1
+13958	genuine	Booth			1
+60820	genuine	Buss			1
+51831	genuine	Roosevelt			1
+26031	genuine	Saumarez			1
+27151	genuine	Saumarez			1
+2056	genuine	Carey			1
+42147	genuine	Moulton			1
+41582	genuine	Brown			1
+17444	genuine	WScott	6 7 12		1
+24498	genuine	Scott			0
+37631	genuine	Scott			0
+16570	genuine	Byron			0
+16548	genuine	Byron			0
+43589	genuine	Stevens			0
+53353	genuine	Brant			0
+52072	genuine	Brant			0
+65735	genuine	Faraday			0
+12985	genuine	Field			0

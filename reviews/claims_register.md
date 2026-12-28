@@ -1,6 +1,6 @@
 # Claims register
 
-Every public claim, how it was attacked, and how much I trust it. Each review adds to this file and goes deeper instead of repeating. Newest review: 2026-12-28.
+Every public claim, how it was attacked, and how much I trust it. Each review adds to this file and goes deeper instead of repeating. Newest review: 2026-12-28 (style claim tested the same day, folder `2026-12-style`).
 
 ## Corrections needed
 
@@ -13,6 +13,7 @@ Every public claim, how it was attacked, and how much I trust it. Each review ad
 | 5 | The A-to-O run is "at most about once in 230 trillion tries" | Correct for 17 rising letters with at least 15 different ones, a definition set after seeing the run. Any 17 rising letters: about 1 in 15 million | Keep the figure and say the definition came afterward, or use 1 in 15 million. Still far beyond luck |
 | 6 | *Improvised* in the letters' sense is "first recorded in the 1850s" (page text, word timeline, glossary, claims table; planned lines in the half-hour film) | The first OED's 1850s date is for the verb. Carlyle's *The French Revolution* (1837) already uses the adjective this way: jurors with loaded pistols and "some improvised luncheon by way of meal", and a chapter called "The Improvised Commune" ([text, page 10 of 16](https://www.fulltextarchive.com/book/The-French-Revolution-A-History/10/)). Read in a modern online text, not the 1837 printing; the first OED cites the same book and year for the adjective. The verb in its older sense, composing on the spot, goes back to [1788](https://www.merriam-webster.com/dictionary/improvise) | "In print in the letters' sense by 1837, fifteen years after the letter's date." The word is still late, by less. Say "earliest I have found", not "first recorded": I could not read the current OED entry |
 | 7 | "Three late words", after setting aside *grizzlies* and *financially* because dictionaries have them in print before 1822 | I applied that rule to two words of the letters only. The same rule removes *reliable* ([1569](https://www.merriam-webster.com/dictionary/reliable)) and *improvised* (verb 1788), leaving *stampeding*, a year late. It would also remove most late words in the 1880s passages, which I never corrected (see "Word dates") | Use the count as it was calibrated: five words that were rare in print in 1822 and common later, against at most three in any of 51 genuine passages. Do not call them words that did not exist |
+| 8 | "The letters as printed are the pamphlet author's wording": moderate (page, half-hour film) | Two claims in one. The style half fails on the right comparison: invented letters inside a novel look no more like their author's narrative than real letters look like their editor's (`2026-12-style/result.md`). The vocabulary half only dates the wording | Split it. "The letters' wording is later than 1822": moderate. "The pamphlet's author wrote or rewrote them": weak |
 
 ## Register
 
@@ -23,7 +24,7 @@ Every public claim, how it was attacked, and how much I trust it. Each review ad
 | Cipher 1 changes at about number 207 | Same null on 207–520 | z 0.0, rank 693. The split was still chosen after looking | Strong |
 | Cipher 3 is invented numbers | New rival with a letter-numbered key, then a frozen rerun on the full corpus (M8.89) | The rerun failed its own power gate, so it moves nothing | Weak, unchanged |
 | The letters' wording is later than 1822 | Every word date rechecked; one dictionary rule applied to the letters and the comparison passages alike (`2026-12/word_dates_check.py`) | No single word proves it: four of the five late words were in print by 1822 and the fifth by 1823. The count of rare words holds: 5 of 797, above all 51 genuine passages. It says nothing about who wrote them: the pamphlet's narrator has 1 and 0 such words | Moderate, unchanged, but on the count alone |
-| The narrator wrote or rewrote the letters | Not attacked yet | | Moderate, as published |
+| The narrator wrote or rewrote the letters | Two authorship methods, tried first on 25 books with invented letters and 26 with real ones, by a plan frozen beforehand (`2026-12-style/result.md`) | Neither tells the two kinds apart (best AUC 0.60, 0.75 needed). The pamphlet's two voices are more alike than in any of the 51 books, which I can't explain and which doesn't point to one writer | **Weak**, down from moderate |
 | No key in the searched books | Not rerun: needs about 124 GB of sources | | As published |
 | Cipher numbers are transcribed correctly | Checked by the new-developments review against Frostbyrne/beale-keysearch: Ciphers 1 and 3 identical | Holds | Strong |
 
@@ -84,6 +85,6 @@ Post hoc, on five stand-in novels. Code: `2026-12/b3_letter_key.py`; output: `20
 ## Next review
 
 1. Check *objective point* in the *Monthly Magazine* (1832-34) and look for *improvised* before 1837. Try the book count on more genuine letters from the frontier, the closest match to what Beale's letters claim to be.
-2. Attack the style test: more framed-letter books (only 5 now) and a control for editors who modernize.
-3. Find a statistic that recognizes planted invented numbers near Cipher 3 before comparing models again. Without one, no model comparison can settle the rating.
+2. Style: look for known hoaxes with long invented letters, the one comparison that could still move the claim. Work out why the pamphlet's two voices are more alike than any of the 51 books.
+3. Cipher 3: read the result of the closed test on real solved number ciphers (H229) once it is run by its frozen rule. If real ciphers show as few repeated pairs, drop that argument for "invented". Separately, find a statistic that recognizes planted invented numbers; without one, no model comparison can settle the rating.
 4. Compare my Cipher 1 result with Frostbyrne's and Ovchinnikov's.

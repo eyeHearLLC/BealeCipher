@@ -69,7 +69,7 @@ On every point where prior work is well grounded, this project agrees, usually w
 | No classical second layer | Hsieh 2026; holarchic phase 12 | 69 extraction rules × 6 layers, all \|z\| < 2.5 against shuffled nulls ([M5](../results/M5_report.md)) |
 | Key-free solvers fail on B1/B3 | Nuhn 2014; Pelling on AZdecrypt | Solver recovers 59–72% of B2; finds no language in B1 or B3 ([M4](../results/M4_report.md)) |
 | B3 too short for its contents | Ohaver; Kruh; holarchic 1,194 characters | About 1,231 letters needed; 0 of 20,000 simulated lists fit ([M7](../results/M7_report.md)) |
-| Letters and narrator are one writer | Friedman/Kullback; Nickell/Pival; Kruh; aramisbb's Delta | GI 0.84; 1 of 900 different-author pairs reaches it ([stylometry](../results/stylometry.md)) |
+| Letters and narrator are one writer | Friedman/Kullback; Nickell/Pival; Kruh; aramisbb's Delta | GI 0.84, but the test cannot tell one writer from two on books with known writers (2026-12-28, [result](../reviews/2026-12-style/result.md)): not settled |
 | B3 almost never repeats a number pair | TheDecipherist 47/1/2; ashtonwallen 39/1/2 | B2 47, B3 2 ([M7](../results/M7_report.md)) |
 | Serial correlation and distinct ratios | holarchic; batteryphil; Hsieh | Reproduced exactly: 0.25/0.04/0.62 and 57/24/43% ([M2](../results/M2_report.md)) |
 | Emendations to the printed ciphers | ashtonwallen; Wikipedia | 108 → 10, 8; 440 → 40; B3 keeps 154 and 63 ([M1](../results/M1_report.md)) |

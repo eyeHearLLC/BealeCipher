@@ -19,6 +19,8 @@ Each row is the number of words a pass's own report says it scanned (a hyphenate
 | Named period books the library lacked (M8.36), 76 items | 17,827,957 | `results/period_targets.md`, first line |
 | **Sum** | **11,433,032,287** | about **11.4 billion** (10.6 billion before M8.82) |
 
+Added 2026-12-28: this sum predates H304, whose 1,016.3 million words (`results/ia_t2.md`) bring it to about **12.4 billion**, the figure on the page.
+
 ## Caveats
 
 - **Overlap is not removed.** 14,737 of the 16,770 Wikisource works have no title match in Gutenberg, so about 105 million words of Wikisource's 378.9 million are probably copies of Gutenberg books. The overlap between the two national-library collections and Gutenberg, and between the period corpora and the targeted Internet Archive items, and between the M8.82 Internet Archive scans and the national-library books to 1822, was not measured. The true count of distinct words is therefore somewhat under 11.4 billion, and the page says so.

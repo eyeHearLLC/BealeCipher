@@ -58,7 +58,7 @@ Code: `beale/user_sources_checks.py` (`NUMBA_NUM_THREADS=2 .venv/bin/python -m b
 | No record of a Virginia Thomas J. Beale of the right age; Ward "almost untraceable" except as owner of the house where Mrs Morriss died | [sec] | Not tested (archival). The pamphlet (p. 23) itself says the agent's house was where Mrs Morriss died | outside our methods |
 | **Ward a Master Mason (1863); the tale as a Masonic "secret vault" allegory** | [sec]; repeated by *The Southern Blueprint* and Simpson | Not tested and not in the ledger. No statistical test addresses an allegory | **missed by the project.** Proposed U9 (low priority): verify the lodge record |
 
-**Net.** Nickell's two strongest points (the hotel date and *stampeding*) stand, and the project's calibrated tests confirm his conclusion that one writer, writing in the 1880s, produced both texts. His weakest points are *improvised* and the anecdotal style tables, which are univariate, use three controls and have no significance test. Our replication contradicts his narrator punctuation figures.
+**Net.** Nickell's two strongest points (the hotel date and *stampeding*) stand, and the project's word dates support wording later than 1822. (Corrected 2026-12-28: the style test cannot confirm that one writer produced both texts, `reviews/2026-12-style/result.md`.) His weakest points are *improvised* and the anecdotal style tables, which are univariate, use three controls and have no significance test. Our replication contradicts his narrator punctuation figures.
 
 ## 3. Claimed solutions and their tests
 

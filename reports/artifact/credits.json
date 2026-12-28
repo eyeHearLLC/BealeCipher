@@ -15,7 +15,7 @@
  {
   "who": "ashtonwallen",
   "year": "2026",
-  "concluded": "Rebuilt Beale's numbering of the Declaration from its printed markers, decoding 759 of Cipher 2's 763 numbers, and found no key in 7,391 texts searched under a protocol registered in advance.",
+  "concluded": "Rebuilt Beale's numbering of the Declaration, starting from its printed markers, decoding 759 of Cipher 2's 763 numbers, and found no key in 7,391 texts searched under a protocol registered in advance.",
   "used": "I reached the same 759 of 763 with the same four misses, which makes Beale's numbering the best-established fact in the problem. I also followed it in counting hyphenated words as two, and scanned the Avalon Project documents it had named as candidate keys.",
   "outcome": "confirmed",
   "src": [
@@ -29,8 +29,8 @@
   "who": "Joe Nickell",
   "year": "1982",
   "concluded": "Argued that the pamphlet's author wrote Beale's letters: Robert Morriss was not tied to the Washington Hotel until 1823, and words such as ‘stampeding’ and ‘improvised’ are too late for 1822.",
-  "used": "His anachronism argument led to my calibrated test of the letters' vocabulary, which finds a larger share of post-1822 words than in any genuine passage of 1816–31, and the letters' sense of ‘improvised’ is in print only by 1837, as far as I can find. ‘Stampeding’ is weaker: the verb is on record from 1823. My newspaper search found Morriss keeping the Washington Hotel in 1823–25, consistent with his date.",
-  "outcome": "confirmed",
+  "used": "His anachronism argument led to my calibrated test of the letters' vocabulary, which finds a larger share of post-1822 words than in any genuine passage of 1816–31, and the letters' sense of ‘improvised’ is in print only by 1837, as far as I can find. ‘Stampeding’ is weaker: the verb is on record from 1823. My newspaper search found Morriss keeping the Washington Hotel in 1823–25, consistent with his date. My style test cannot settle who wrote the letters.",
+  "outcome": "extended",
   "src": [
    "https://www.jstor.org/stable/4248566",
    "https://centerforinquiry.org/blog/is-the-beale-treasure-haunted/"
@@ -42,7 +42,7 @@
   "who": "holarchic",
   "year": "2026",
   "concluded": "Searched about 9,500 Project Gutenberg books with no key found, and fitted a ‘forward-scan’ hoax model giving odds of about 120 to 1 (Cipher 1) and 890 to 1 (Cipher 3) in favor of a hoax.",
-  "used": "Its number statistics were my first cross-check (they reproduce exactly) and its transcription one of my witnesses. I took its hoax model as one of four model families: tested directly it misses by 6 to 79 standard deviations, and the number statistics alone favor a hoax only about 1 to 1 for Cipher 1 and 2 to 1 for Cipher 3.",
+  "used": "Its number statistics were my first cross-check (they reproduce exactly) and its transcription one of my witnesses. I took its hoax model as one of four model families: tested directly it misses by 6 to 79 standard deviations across Ciphers 1 and 3, and the number statistics alone favor a hoax only about 1 to 1 for Cipher 1 and 2 to 1 for Cipher 3.",
   "outcome": "corrected",
   "src": [
    "https://github.com/holarchic/beale-ciphers"
@@ -54,7 +54,7 @@
   "who": "Nick Pelling",
   "year": "2010–2018",
   "concluded": "Argued that Cipher 1 was made with Cipher 2's own table of numbers, and showed that Cipher 2's numbering cleans up Gillogly's alphabet run.",
-  "used": "I tested his ‘same table’ idea against a shifted-number control and confirmed it for the first part of Cipher 1, but not for Cipher 3. I also tested his ‘third way’ (Ciphers 1 and 3 sharing one genuine system) and his keyword-alphabet idea, which did not hold.",
+  "used": "I tested his ‘same table’ idea. Cipher 1's first part was built with the same numbered Declaration, but a fairer comparison does not show that it used Cipher 2's own table. Cipher 3 shows no tie to either, so his ‘third way’ (Ciphers 1 and 3 sharing one genuine system) did not hold.",
   "outcome": "extended",
   "src": [
    "https://ciphermysteries.com/2013/11/21/beale-ciphers-gillogly-strings-revisited",
@@ -67,8 +67,8 @@
   "who": "William F. Friedman and Solomon Kullback",
   "year": "1940s",
   "concluded": "Judged the ciphers a hoax, and from a comparison of style concluded that one person wrote both Beale's letters and the pamphlet's narrative.",
-  "used": "Their one-writer finding is the claim my stylometry was built to test. Calibrated against 54 period authors, the letters sit closer to the narrator than almost any pair of different authors in my pool (1 of 900 as close).",
-  "outcome": "confirmed",
+  "used": "Their one-writer finding is the claim my stylometry was built to test. The letters do sit closest to the narrator, but on 51 books with known writers my test could not tell one writer from two, so I can neither confirm nor contradict them.",
+  "outcome": "extended",
   "src": [
    "https://media.defense.gov/2021/Jul/15/2002763561/-1/-1/0/DOC656729.PDF",
    "https://archive.org/details/41733399077263"
@@ -80,8 +80,8 @@
   "who": "Louis Kruh",
   "year": "1982, 1988",
   "concluded": "Argued the story is a clever hoax, probably by James B. Ward: Cipher 3 is too short for what it claims to hold, and the letters and the narrative read alike.",
-  "used": "His 1988 article was my route to Nickell's and to Friedman and Kullback's evidence, which I checked point by point. His ‘too short’ objection became my capacity test of Cipher 3.",
-  "outcome": "confirmed",
+  "used": "His 1988 article was my route to Nickell's and to Friedman and Kullback's evidence, which I checked point by point. His ‘too short’ objection became my capacity test of Cipher 3, and holds for the list written out in full. My style test cannot settle who wrote the letters, and I found nothing long enough by Ward to compare.",
+  "outcome": "extended",
   "src": [
    "https://doi.org/10.1080/0161-118291857190",
    "https://media.defense.gov/2021/Jul/15/2002763561/-1/-1/0/DOC656729.PDF"
@@ -182,7 +182,7 @@
   "year": "2020–2021",
   "concluded": "Found that the last digits of Ciphers 1 and 3 are uneven only in base 10, unlike Cipher 2's, and called this damning evidence that they were made up.",
   "used": "I rebuilt his test with simulated genuine encodings as the control. His p-values reproduce and Cipher 3 shows his base-10-only pattern, but 5–10% of genuine encodings shaped like the ciphers are as base-10-specific, so the pattern is no sign of invention on its own; genuine Cipher 2 also has the largest base-10 bias of the three. Looking closer, I found a different habit instead: Cipher 3's numbers crowd into the teens of each hundred.",
-  "outcome": "corrected",
+  "outcome": "extended",
   "src": [
    "https://ep.liu.se/ecp/171/019/ecp2020_171_019.pdf",
    "https://doi.org/10.1080/01611194.2020.1821409"
@@ -231,7 +231,7 @@
   "year": "2024",
   "concluded": "Argued that Ciphers 1 and 3 are numbers with no message, and noticed that the pamphlet's Declaration reads ‘when any form of government’, a wording he found in none of 200 printings.",
   "used": "I checked his printing clue against 94 period Declarations read in full: the wording appears in none of them.",
-  "outcome": "confirmed",
+  "outcome": "extended",
   "src": [
    "https://eprint.iacr.org/2024/695"
   ],
@@ -254,7 +254,7 @@
   "who": "Burrows; Smith and Aldridge; Koppel and Winter",
   "year": "2002; 2011; 2014",
   "concluded": "Burrows' Delta measures how far apart two texts are in their use of common words. Smith and Aldridge's cosine Delta compares the direction of the two word-use profiles instead of their distance. Koppel and Winter's General Impostors method asks whether a text is closer to a candidate author than to many stand-in authors.",
-  "used": "I used all three, with cosine Delta as the main distance, calibrated on 54 period American authors, to test whether the pamphlet's narrator wrote Beale's letters. The letters sit closer to the narrator than almost any pair of different authors in the pool (1 of 900 as close).",
+  "used": "I used all three, with cosine Delta as the main distance and 54 period American authors as stand-ins, to test whether the pamphlet's narrator wrote Beale's letters. The narrator is the closest match, but on 51 books with known writers General Impostors could not tell letters an author invented from real ones by someone else.",
   "outcome": "used",
   "src": [],
   "evidence": "results/stylometry.md (Method: Burrows' Delta and cosine Delta, General Impostors; verdict); beale/stylometry.py (docstring: Smith & Aldridge 2011); results/M7_report.md §13",
@@ -450,7 +450,7 @@
   "who": "George L. Hart Sr. (the Hart typescript)",
   "year": "1952, 1964",
   "concluded": "A typed copy of the pamphlet's ciphers, with notes by an annotator who compared it against an 1885 copy.",
-  "used": "Transcribed blind, it gave every number in Ciphers 1 and 3 a second, independent line of descent from the 1885 print, and every correction its annotator made agrees with my reading.",
+  "used": "Transcribed blind, it gave all of Cipher 1 and 606 of Cipher 3's 618 numbers a second, independent line of descent from the 1885 print, and every correction its annotator made agrees with my reading.",
   "outcome": "used",
   "src": [
    "https://www.nsa.gov/news-features/declassified-documents/beale-papers/assets/files/doc656779.pdf"
@@ -499,7 +499,7 @@
   "who": "Internet Archive",
   "year": "accessed 2026",
   "concluded": "A digital library of scanned books with their text.",
-  "used": "It supplied the 119 period volumes printing the Declaration that I searched as keys, the dated dictionaries for the anachronism check, and the early Western travel accounts used to test the letters' story. It also supplied 76 scanned period books my library lacked (school readers, dictionaries, devotional books, Virginia statutes, <em>Niles' Weekly Register</em>), searched as keys with none found. And it supplied 183 Virginia books and pamphlets of 1801–22 and 2,213 issues of the Alexandria daily papers of 1801–1810, with the positions of their scanned words: no key in the books, and the newspapers too garbled to test.",
+  "used": "It supplied the 119 period volumes printing the Declaration that I searched as keys, the dated dictionaries for the anachronism check, and the early Western travel accounts used to test the letters' story. It also supplied 76 scanned period books my library lacked (school readers, dictionaries, devotional books, Virginia statutes, <em>Niles' Weekly Register</em>), searched as keys with none found. And it supplied 183 Virginia books and pamphlets of 1801–22 and 2,213 issues of the Alexandria daily papers of 1801–1810, with the positions of their scanned words: no key in either, though the newspapers are too noisy to rule one out.",
   "outcome": "used",
   "src": [
    "https://archive.org/"
@@ -614,7 +614,7 @@
   "who": "Wright American Fiction (Indiana University Libraries)",
   "year": "accessed 2026",
   "concluded": "Full texts of almost every American novel published from 1851 to 1875.",
-  "used": "Because my dating of the letters points to a later 19th-century writer, I searched all 2,876 volumes as possible keys: no key.",
+  "used": "Because my dating points to later 19th-century wording, I searched all 2,876 volumes as possible keys: no key.",
   "outcome": "used",
   "src": [
    "https://tei-c.org/activities/projects/wright-american-fiction-1851-1875/"
