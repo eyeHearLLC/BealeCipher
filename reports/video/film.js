@@ -202,7 +202,7 @@ const F = (() => {
   const m16 = a => new Float32Array([a[0], a[4], a[8], 0, a[1], a[5], a[9], 0, a[2], a[6], a[10], 0, a[3], a[7], a[11], 1]);
 
   // ---- type: one atlas per typeface
-  const CH = " !\"#$%&'()*+,-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz·×¢“”‘’–…é", fonts = {};
+  const CH = " !\"#$%&'()*+,-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz·×¢“”‘’–…é£", fonts = {};
   function font(name, css, weight = 400, style = "normal") {
     const cell = 200, cols = 20, rows = Math.ceil(CH.length / cols), adv = {};
     const c = canvas(cols * cell, rows * cell, x => { x.fillStyle = "#fff"; x.font = `${style} ${weight} 140px "${css}"`; x.textBaseline = "alphabetic"; [...CH].forEach((ch, i) => { const w = x.measureText(ch).width; adv[ch] = w / 140; x.fillText(ch, (i % cols) * cell + (cell - w) / 2, Math.floor(i / cols) * cell + 145); }); });

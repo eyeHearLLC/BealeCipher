@@ -528,7 +528,7 @@ class Clock:
         return self.a + spoken_at(ln, at)
 
 
-CUES = [music, note, run, hit, swell, whoosh, tick, key, keys, clack, paper, pen, shovel, hollow, boom, night, wind, fire, engine, hoofs, alarm, beep, hum, switch, down, clock, heart, lock, door]
+CUES = [music, note, run, hit, swell, whoosh, tick, key, keys, clack, tack, paper, pen, shovel, hollow, boom, night, wind, fire, engine, hoofs, alarm, beep, hum, switch, down, clock, heart, lock, door]
 
 
 def render(k=0, n=1):

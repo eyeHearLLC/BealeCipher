@@ -1,4 +1,4 @@
-"""Sound for the 30-minute version. score.py supplies every name used here; the times match shots_long1.js to shots_long4.js.
+"""Sound for the 30-minute version. score.py supplies every name used here; the times match shots_long1.js to shots_long5.js.
 The music stops before anything that has to land, and a few places have no sound at all but the voice."""
 ABC = "abcdefghiijklmmno"
 
@@ -28,7 +28,7 @@ def alphabet(ts, letters, g=1.0):
     run([t - .02 for t in ts], letters, g)
 
 
-S = {k: Clock(k) for k in ("night page box gold key dig me experts count alpha fake walk list digits shapes solve library coin reach future record voice market "
+S = {k: Clock(k) for k in ("night page box gold key dig me experts count alpha fake walk list digits shapes solve claims sale check library coin reach future record voice market "
                            "board story mind end close").split()}
 
 # ---- 1. the hole, 1899 ---------------------------------------------------------------------------------------------
@@ -217,7 +217,7 @@ note(c.W(1, "have a double"), 7, .6); note(c.W(1, "have a double") + .18, 7, .6)
 clack(c.W(3, "sixty-two"), 1.0, -.2); clack(c.W(3, "twenty-eight"), 1.1, .2)
 slam(c.L(4) - .05, 1.0)                                       # got him
 music(c.L(5) - .3, c.W(5, "and it does") - .1, "tension", .8, a=.5, r=.1); down(c.W(5, "and it does"), 1.8, 1.0)
-music(c.L(6) - .1, c.L(8) - .2, "warm", .8, a=.6, r=.7); pen(c.L(6), c.W(6, "if anything"), .6)
+music(c.L(6) - .1, c.L(8) - .2, "warm", .8, a=.6, r=.7); pen(c.L(6), c.W(6, "so it can't tell"), .6)
 hum(c.L(8), c.W(8, "but made-up"), 1.5); keys(c.L(8) + 1.0, c.L(8) + 5.0, 20, .45); switch(c.W(8, "but made-up") + .2, .9); hit(c.W(8, "not random doesn't") - .1, .6)
 
 # ---- 15. two shapes ------------------------------------------------------------------------------------------------
@@ -244,10 +244,77 @@ for k in range(43):
     clack(c.L(2) + k * (c.E(2) + .4 - c.L(2)) / 43, .5, -.6 + .03 * k)
 hit(c.L(3) - .1, .8); music(c.L(3) - .1, c.L(4) - .3, "theme", 1.0, a=.2, r=.4)
 music(c.L(4) - .1, c.E(4) + .2, "tension", .85, a=.5, r=.3); clack(c.W(4, "i made it"), 1.2)
-keys(c.E(4) + .3, c.L(5) - .2, 24, .6); down(c.L(5) - .05, 2.0, 1.1); music(c.L(5) + 1.6, c.L(7) - .3, "dark", .75, a=.8, r=.6)
-for k in range(8):
-    clack(c.L(7) + 1.4 + k * .16, .8, .1 * k - .4)
-lock(c.W(7, "it's keeping") - .1, 1.1)
+keys(c.E(4) + .3, c.L(5) - .2, 24, .6); down(c.L(5) - .05, 2.0, 1.1); music(c.L(5) + 1.6, c.b, "dark", .75, a=.8, r=.8)
+
+# ---- 16b. the people who have solved it ----------------------------------------------------------------------------
+c = S["claims"]
+music(c.a, c.L(1) - .3, "quest", .8, a=.4, r=.5)
+for k in range(33):
+    paper(c.a + .25 + k * .10, .28, .3)
+night(c.L(1) - .1, c.W(1, "they found") - .2, .5); dig(c.L(1) + .2, c.W(1, "they found") - .3, .8, .8)
+for k in range(3):
+    clack(c.W(1, "clothes hangers") + .2 + k * .16, .7, -.4 + .1 * k)
+    clack(c.W(1, "and horseshoes") + .25 + k * .16, 1.1, .2 + .1 * k)
+wind(c.L(2) - .1, c.W(2, "in that solution") - .2, .5); music(c.L(2) - .1, c.W(2, "it was empty") - .2, "wonder", .8, a=.6, r=.2)
+down(c.W(2, "it was empty"), 1.6, .8); hit(c.W(2, "in that solution") - .1, .6)
+for k, w in enumerate(("is an s", "also an e", "and an r", "an h", "and an n")):
+    clack(c.W(2, w), 1.0, -.4 + .2 * k)
+for w in ("if a number", "you can make", "anything you"):
+    for k in range(12):
+        clack(c.W(3, w) - .05 + k * .022, .35, -.4 + .07 * k)
+music(c.L(4) - .1, c.b, "tension", .75, a=.5, r=.8); paper(c.W(4, "a nondisclosure") - .4, 1.0); pen(c.W(4, "a nondisclosure") + .6, c.E(4), .6)
+
+# ---- 16c. the one that is for sale ---------------------------------------------------------------------------------
+c = S["sale"]
+music(c.a, c.L(1) - .3, "quest", .85, a=.6, r=.5); lock(c.a + .4, .8); tack(c.W(0, "for two point") - .05); tack(c.W(0, "full refund") - .05)
+music(c.L(1) - .1, c.L(2) - .3, "tension", .75, a=.5, r=.5)
+for k in range(5):
+    tack(c.W(1, "a few things") - .08 + k * .22)
+for k in range(20):
+    clack(c.W(2, "no sooner") - .1 + k * .07, .5, -.5 + .05 * k); tick(c.L(3) + .35 + k * .05, .5, -.5 + .05 * k); tick(c.W(3, "on page three") - .1 + k * .05, .5, -.5 + .05 * k)
+music(c.L(2) - .1, c.L(4) - .3, "quest", .75, a=.5, r=.3)
+for k in range(20):
+    clack(c.W(4, "peanut") - .1 + k * .06, .7, -.5 + .05 * k)
+a, b = c.L(5) + .2, c.W(5, "every one") - .1
+for k in range(int((b - a) * 4)):
+    clack(a + k / 4, .7, .3 * (-1) ** k)
+hit(b, .8)
+for k in range(3):
+    clack(c.W(6, "n, o, e") - .1 + k * .32, 1.0, -.4 + .1 * k); clack(c.W(6, "s, e, d") - .1 + k * .32, 1.0, .2 + .1 * k)
+music(c.W(6, "i looked through") - .1, c.L(7) - .2, "wonder", .8, a=.6, r=.5); note(c.W(6, "turned up twice"), 4, .8); note(c.W(6, "turned up twice") + .2, 4, .8)
+paper(c.L(7) - .05, .8); down(c.W(7, "and never once"), 1.2, .6)
+music(c.L(8) - .1, c.L(9) - .2, "quest", .8, a=.5, r=.2)
+for k in range(10):
+    tick(c.W(8, "you'd see") - .1 + k * .16, .8, -.4 + .08 * k)
+down(c.L(9) - .05, 1.6, .7); music(c.L(9) + .5, c.L(10) - .3, "tension", .7, a=.6, r=.5)
+music(c.L(10) - .1, c.W(10, "but page two has") - .3, "wonder", .85, a=.5, r=.4); clack(c.W(10, "a hundred and thirty"), 1.0); paper(c.W(10, "but page two has") - .1, .9)
+hit(c.L(11), .5); whoosh(c.W(11, "it was printed") - .1, 1.2, .9, -.3); hit(c.W(11, "it was printed") + 1.1, .7)
+music(c.L(12) - .1, c.L(13) - .3, "tension", .8, a=.6, r=.5); paper(c.W(12, "what about the refund") - .1, .8)
+for w in ("who decides", "how long", "what you get"):
+    pen(c.W(12, w), c.W(12, w) + .5, .9)
+for k in range(5):
+    tack(c.L(13) + .15 + k * .42)
+music(c.W(13, "and there's a way") - .1, c.L(14) - .3, "warm", .85, a=.8, r=.5); whoosh(c.W(13, "hand the key") - .1, 1.0, .5, -.2); note(c.W(13, "and say yes"), 7, .8)
+music(c.L(14) - .1, c.b, "dread", .75, a=.5, r=.9); tack(c.W(14, "it's a claim") - .05)
+
+# ---- 16d. three questions ------------------------------------------------------------------------------------------
+c = S["check"]
+music(c.a, c.L(4) - .3, "quest", .8, a=.5, r=.4)
+for k in range(3):
+    switch(c.W(0, "three questions") - .1 + k * .18, .8)
+slam(c.W(1, "the actual book") + .3, .6)
+for k in range(4):
+    clack(c.L(2) + .5 + k * .55, .9, -.3 + .2 * k)
+keys(c.L(3) + .4, c.W(3, "and get the same") + .5, 14, .6); hit(c.W(3, "and get the same") + .7, .5)
+music(c.L(4) - .1, c.L(5) - .2, "theme", .85, a=.4, r=.4)
+for k, w in enumerate(("the key is", "the numbers keep", "and you did")):
+    switch(c.W(4, w) - .1, .9); note(c.W(4, w), [0, 2, 4][k], .7)
+note(c.W(4, "it passes"), 7, .9); down(c.L(5) - .05, 1.6, .8)
+music(c.L(6) - .1, c.L(7) - .2, "wonder", .85, a=.5, r=.4)
+for w in ("the key is", "with his count", "run it"):
+    switch(c.W(6, w) - .1, .9)
+run([c.W(6, "seventeen letters") - .6 + i * .06 for i in range(17)], ABC, .6)
+down(c.L(7) - .05, 1.6, .7); music(c.L(7) + .3, c.b, "dread", .75, a=.6, r=1.0)
 
 # ---- 17. the library -----------------------------------------------------------------------------------------------
 c = S["library"]
@@ -286,7 +353,7 @@ music(c.a, c.L(3) - .1, "wonder", .8, a=.8, r=.6)
 for k in range(12):
     clack(c.W(1, "i searched") + .2 + k * .14, .8, -.6 + .1 * k)
 for k in range(10):
-    tick(c.W(2, "i could search") + k * .1, 1.0, -.4 + .08 * k)
+    tick(c.W(2, "ten. so") + k * .1, 1.0, -.4 + .08 * k)
 music(c.L(3) - .1, c.L(5) - .2, "tension", .75, a=.6, r=.6); down(c.W(3, "four percent"), 1.2, .7)
 clack(c.W(4, "no."), 1.1); door(c.W(5, "but the numbers") + .3, 1.4, 1.2); lock(c.W(5, "but the numbers") - .05, .8)
 music(c.W(5, "but the numbers") - .2, c.b, "dread", .8, a=.6, r=1.0)
@@ -305,8 +372,8 @@ music(c.W(4, "an earlier version") - .1, c.W(4, "then i looked") - .15, "tension
 whoosh(c.W(4, "then i looked"), 1.6, .9, .3); hit(c.W(4, "eighteen twenty-three"), .6)
 music(c.W(4, "a first known") - .1, c.L(5) - .3, "wonder", .75, a=.5, r=.6)
 for k in range(51):
-    clack(c.W(5, "i checked") + .1 + k * .034, .45, -.6 + .012 * k)
-for w in ("most of them", "none had more"):
+    clack(c.W(5, "take fifty-one") + .1 + k * .034, .45, -.6 + .012 * k)
+for w in ("most of them", "none has more"):
     clack(c.W(5, w), .9)
 swell(c.W(5, "the letters have") - .1, 1.2, .8); hit(c.W(5, "the letters have"), .8)
 music(c.W(5, "the letters have"), c.b, "dread", .75, a=.5, r=1.0)
@@ -331,8 +398,8 @@ for k in range(27):
 for k in range(24):
     tick(c.W(2, "i ran it") + k * .08, .6)
 swell(c.W(3, "was the man"), 1.6, .7); hit(c.W(3, "was the man"), .6)
-switch(c.L(4) - .3, .8); music(c.L(4) - .1, c.L(5) - .2, "tension", .7, a=.5, r=.6); pen(c.W(4, "if he'd"), c.E(4), .9)
-music(c.L(5) - .1, c.b, "dread", .75, a=.6, r=1.0); down(c.W(5, "but nothing"), 1.4, .6)
+switch(c.L(4) - .3, .8); music(c.L(4) - .1, c.L(6) - .2, "tension", .7, a=.5, r=.6); pen(c.L(5) - .1, c.E(5), .9); hit(c.W(5, "weak") - .1, .6)
+music(c.L(6) - .1, c.b, "dread", .75, a=.6, r=1.0); down(c.W(6, "but nothing"), 1.4, .6)
 
 # ---- 23. what was on sale ------------------------------------------------------------------------------------------
 c = S["market"]
@@ -351,7 +418,7 @@ music(c.L(5) - .1, c.W(5, "and left out") - .15, "dread", .85, a=.5, r=.1); pen(
 # ---- 24. the board -------------------------------------------------------------------------------------------------
 c = S["board"]
 switch(c.a + .1, .9); music(c.a + .1, c.L(5) - .1, "quest", .85, a=.6, r=.4)
-for i, w in ((1, "certain"), (2, "very strong"), (3, "moderate"), (4, "weak"), (5, "i can't decide")):
+for i, w in ((1, "certain"), (2, "very strong"), (3, "moderate"), (3, "weak"), (4, "weak"), (5, "i can't decide")):
     paper(c.W(i, w) - .12, .25, .4); tack(c.W(i, w) + .12)       # the tag comes up, and the tack goes in
 for i in (2, 3, 4):
     whoosh(c.L(i) + .3, 1.0, .5, -.4 + .25 * i)
