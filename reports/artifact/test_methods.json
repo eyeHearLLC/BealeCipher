@@ -2308,6 +2308,28 @@
     "id": "shuffle-test",
     "use": "A shuffled cipher over every stretch, run before the real ciphers were scored, sets the alarm level above chance."
    }
+  ],
+  "A recognizer for made-up numbers": [
+   {
+    "id": "simulated-encoders",
+    "use": "The software writers whose fakes the classifier learned from."
+   },
+   {
+    "id": "abc",
+    "use": "Tunes each writer until its fakes come close to Cipher 3."
+   },
+   {
+    "id": "angelike-musch",
+    "use": "Their measures of how people make up digits, adapted to Beale's numbers, supply 30 of the 63."
+   },
+   {
+    "id": "holarchic",
+    "use": "Its hoaxer scanning the Declaration is one of the inventors the classifier had never seen."
+   },
+   {
+    "id": "pre-registration",
+    "use": "The 80% mark for trained and unseen writers was fixed before Cipher 3 was scored."
+   }
   ]
  }
 }

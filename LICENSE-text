@@ -1,7 +1,7 @@
 The written work in this repository (the reports in results/ and reports/, the hypothesis
 ledger, the final verdict, README.md, REPRODUCE.md, research_notes/ and the text of the page) is
 licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
-Attribution: Nathan Crank, "The Beale Ciphers" (https://claude.ai/artifact/WM8c1vJKAANXHdR1cNQ7t6).
+Attribution: Nathan Crank, "The Beale Ciphers" (https://bealecipher.com).
 
 The code (beale/, reports/artifact/*.py and the shell scripts) is under the MIT License (LICENSE).
 Third-party sources keep their own licenses; see data/SOURCES.md and data/licenses/.

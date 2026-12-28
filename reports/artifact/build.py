@@ -11,8 +11,7 @@ test_methods.json names the methods: `registry` (id -> name `n`, who devised it 
 an optional `credit` matching a `who` in credits.json, and `basis`, which is not published) and `cards` (card title ->
 list of {id, use}).
 
-Publish (coordinator session): Artifact publish with file_path=reports/artifact/beale_ciphers.html and
-url=https://claude.ai/artifact/WM8c1vJKAANXHdR1cNQ7t6 (read the live artifact first if this session has not published it).
+The page is live at https://bealecipher.com; a push to GitHub publishes it (site/README.md).
 The page also needs the files in reports/artifact/video/, served as video/<name>: the videos and posters named in videos.json
 (made by reports/video/web_copy_films.sh), each in AV1 and, for devices that cannot play that, in H.264. Keep them when republishing.
 claude.ai holds 256 MB for the whole page, so there a film marked av1_website_only in videos.json has its H.264 copies alone.

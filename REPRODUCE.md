@@ -911,6 +911,19 @@ Output `results/b1_numbering_tail.{md,json}`: 10,000 order shuffles (seed 887), 
 
 Report: `results/same_hand_pairs.md` (H306, H307).
 
+### M8.90. A recognizer for invented numbers near Cipher 3 (about 10 minutes a stage; numpy, numba, scikit-learn)
+
+```bash
+python3 reviews/2026-12/b3_letter_key.py SCRATCH setup     # stage 1 keys (NLTK); stage 2: copy the 31-book corpus_streams.npz instead
+cp beale/m3_models.py beale/ngram.py SCRATCH/beale/         # for the held-out models
+for m in F Fx WT LT LS; do python3 -I beale/m890_recognizer.py SCRATCH sim $m; done
+python3 -I beale/m890_recognizer.py SCRATCH gate             # stage 1: selection on design, gate on test
+python3 -I beale/m890_recognizer.py SCRATCH stage2           # stage 2: the stage-1 choice fixed, gate again
+python3 -I beale/m890_recognizer.py SCRATCH heldout          # models the recognizer never saw (Amendment 2)
+python3 -I beale/m890_recognizer.py SCRATCH score            # Cipher 3, only after a stage-2 pass
+```
+Plan and amendments: `data/derived/recognizer/frozen_plan.md`. Report: `results/recognizer.{md,json}` (H309).
+
 ### M8.85 phase 1. A different reader for the 1801–1810 newspapers, measured on M8.83's held page images (CPU; Apple Vision outside the sandbox)
 ```bash
 .venv/bin/python -I beale/m885_news_reader.py draw       # the 30 windows (seed 885)

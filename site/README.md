@@ -1,6 +1,6 @@
 # The website
 
-The explainer page and its videos at **https://bealecipher.com**, hosted by one Cloudflare Worker. `bealetreasure.com` forwards to it. The claude.ai artifact stays as it is; both are built from `reports/artifact/`.
+The explainer page and its videos at **https://bealecipher.com**, hosted by one Cloudflare Worker. `bealetreasure.com` forwards to it. It is built from `reports/artifact/`.
 
 | File | Job |
 |---|---|
