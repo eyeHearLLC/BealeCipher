@@ -10663,8 +10663,8 @@
      [
       "improvised (made on the spot)",
       "1824",
-      "this sense from the 1850s",
-      "strongly late"
+      "this sense in print by 1837",
+      "moderately late"
      ],
      [
       "reliable",
@@ -10691,7 +10691,7 @@
       "not late"
      ]
     ],
-    "note": "Corrected December 28, 2026: I had 1847 for the verb stampede and 1863 for objective point, both from the first OED. The count below keeps the three words that the book count dates late and that were not in print before 1822: stampeding, reliable and improvised. Grizzlies and financially are left out of it, and objective point is a phrase, which the count cannot see."
+    "note": "Corrected December 28, 2026: I had 1847 for the verb stampede, 1863 for objective point and the 1850s for this sense of improvised, all from the first OED. The count below keeps the three words that the book count dates late and that were not in print before 1822: stampeding, reliable and improvised. Grizzlies and financially are left out of it, and objective point is a phrase, which the count cannot see."
    },
    {
     "type": "scale",
@@ -10834,12 +10834,12 @@
     "where": "‘The words named in the literature’ table, FA primary; stylometry.md §7 table"
    },
    {
-    "claim": "dictionary dates: 1863 slang phrase; 1850s sense; about 1850; Pike 1810; Burke 1795, Webster 1828 (H206). Stampede verb 1823 and 1838, objective point 1846: corrected 2026-12-28 from Etymonline, Merriam-Webster and Halleck (Gutenberg 16170)",
+    "claim": "dictionary dates: 1863 slang phrase; about 1850; Pike 1810; Burke 1795, Webster 1828 (H206). Stampede verb 1823 and 1838, objective point 1846, improvised in this sense 1837: corrected 2026-12-28 from Etymonline, Merriam-Webster, Halleck (Gutenberg 16170) and Carlyle",
     "f": "results/provenance_m818.md",
     "where": "Bottom line H206 bullets; H206 table; corrected dates are not in this file"
    },
    {
-    "claim": "strength labels: improvised strongly late, reliable moderately, grizzlies weakened, financially not anachronistic; stampeding and objective point lowered 2026-12-28",
+    "claim": "strength labels: reliable and improvised moderately late, grizzlies weakened, financially not anachronistic; stampeding, objective point and improvised lowered 2026-12-28",
     "f": "results/provenance_m818.md",
     "where": "H206 ‘What this means’, Net bullet; table Verdict column"
    },
