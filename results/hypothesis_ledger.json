@@ -4020,14 +4020,14 @@
    "method": "Burrows' and cosine Delta, General Impostors (100 function words, pronouns excluded; masked character 4-grams); calibrated at these exact lengths.",
    "coverage": "Letters 2,701 words vs narrator 3,968; 54 control authors (92 works, 9.1 M words); 5 framed-letter editions.",
    "statistic_threshold": "Rate of GI >= 0.84 under each condition; likelihood ratio.",
-   "control_power": "same-author pairs reach GI >= 0.84 in 25% (same work) / 4% (different works): the test confirms but cannot exclude",
+   "control_power": "25 books with invented letters against 26 with genuine ones: AUC 0.60 (General Impostors), 0.55 (LambdaG); 0.75 needed. Same-author pairs of one kind of writing reach GI >= 0.84 in 25% (same work) / 4% (different works)",
    "best_result": "GI 0.84 (char 4-grams 1.00); narrator ranked 1st in 97% of draws; 1 of 900 different-author pairs and 2 of 500 framed-letter trials as high; LR ~62 (>= 20) vs framed letters (~11 with different works as reference).",
-   "status": "evidence against",
-   "status_basis": "probability / likelihood (no planted control)",
-   "source": "results/stylometry.md; results/M7_report.md §13",
+   "status": "too weak to decide",
+   "status_basis": "control test (AUC below the frozen gate)",
+   "source": "reviews/2026-12-style/result.md; results/stylometry.md; results/M7_report.md §13",
    "date": "2026-12-04",
-   "notes": "Weakest point: with pronouns included the narrator ranks 1st in only 18% of draws. Stylometry cannot separate 'wrote' from 'rewrote'. Double check 2026-12-10: results/stylometry.{json,md} regenerated on the pamphlet text corrected against the printed pages (12 fixes of 2026-12-05). On the uncorrected text: letters 2,702 words vs narrator 3,960; GI 0.85; same-author pairs reach it in 24% / 4%; 0 of 900 different-author pairs and 6 of 500 framed-letter trials as high; LR ~20 (>= 10), ~3 with different works; 20% with pronouns. The calibration passages are redrawn when the text lengths change, so the small counts and the LR moved more than the score did. Status and basis unchanged.",
-   "updated": "2026-12-10"
+   "notes": "Status lowered 2026-12-28 from evidence against: the control that matches the pamphlet (letters inside one writer's or an editor's narrative) shows that neither method separates one writer from two, so the LR of ~62 / ~11 is withdrawn. The pamphlet scores 0.85, above all 51 books; unexplained. Weakest point: with pronouns included the narrator ranks 1st in only 18% of draws. Stylometry cannot separate 'wrote' from 'rewrote'. Double check 2026-12-10: results/stylometry.{json,md} regenerated on the pamphlet text corrected against the printed pages (12 fixes of 2026-12-05). On the uncorrected text: letters 2,702 words vs narrator 3,960; GI 0.85; same-author pairs reach it in 24% / 4%; 0 of 900 different-author pairs and 6 of 500 framed-letter trials as high; LR ~20 (>= 10), ~3 with different works; 20% with pronouns. The calibration passages are redrawn when the text lengths change, so the small counts and the LR moved more than the score did.",
+   "updated": "2026-12-28"
   },
   {
    "id": "H200",
@@ -6076,11 +6076,11 @@
   "generated": "2026-12-28",
   "n_rows": 299,
   "by_status": {
-   "evidence against": 58,
+   "evidence against": 57,
    "closed": 96,
    "established": 1,
    "done": 22,
-   "too weak to decide": 115,
+   "too weak to decide": 116,
    "not excluded": 2,
    "untestable": 1,
    "excluded": 1,
@@ -6153,8 +6153,8 @@
     "done": 1
    },
    "authorship and dating": {
-    "evidence against": 4,
-    "too weak to decide": 4,
+    "too weak to decide": 5,
+    "evidence against": 3,
     "closed": 1,
     "done": 1
    },
