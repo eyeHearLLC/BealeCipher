@@ -264,7 +264,7 @@ Did you ever say the same digit twice in a row? If you didn't, you probably gave
 
 People avoid doubles, because doubles don't feel random. In a study of {835|eight hundred and thirty-five} people, the typical person repeated a digit about a fifth as often as chance would.
 
-Now try it on page three. How often do two neighbors end in the same digit? By luck, about sixty-two times. On page three, twenty-eight. [pause 0.9]
+Now try it on page three. How often do two neighbors end in the same digit? By luck, about sixty-two times. On page {three, |three: }twenty-eight. [pause 0.9]
 
 Got him. [pause 1.6]
 
@@ -316,7 +316,7 @@ So when somebody shows you a solution, don't look at the line they're proud of. 
 
 I've {read|red} more than thirty claims to have solved page one or page three. And I think most of the people making them believe it.
 
-A refrigeration contractor from Chicago said he broke it in five days. He talked the local officials into digging up a cemetery, in a patch with no graves. They found clothes hangers, and horseshoes. [pause 0.5]
+A refrigeration contractor from Chicago said he broke {it in|/ɪt/ /ɪn/} five days. He talked the local officials into digging up a cemetery, in a patch with no graves. They found clothes hangers, and horseshoes. [pause 0.5]
 
 Another solution led to a dig that found, its website said, a chamber. It was empty. In that solution, the number ninety-six is an {S.|/ˈɛs/.} It's also an {E.|/ˈi/.} And an {R,|/ˈɑɹ/,} an {H,|/ˈAʧ/,} and an {N.|/ˈɛn/.} [pause 0.5]
 
@@ -360,7 +360,7 @@ Until somebody can check it, it isn't a solution. It's a claim. [pause 0.9]
 
 So here's a test, and it works on anybody. Three questions.
 
-One. Can you see the key? Not a hint. The actual book.
+{One. |One.” “}Can you see the key? Not a hint. The actual book.
 
 Two. Does a number mean the same letter every time it comes up?
 
