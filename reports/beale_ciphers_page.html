@@ -958,11 +958,11 @@ footer.site p{max-width:86ch}
   </div>
   <figure class="wide">
     <div class="panel">
-      <p class="fig-title">When the late words in Beale's letters came into use</p>
-      <p class="fig-sub">Earliest dated use I found in the sense the letters use, or when the word became common. This is not the first use of each word</p>
-      <div class="scroll-x" id="words"></div>
+      <p class="fig-title">How many late words a passage holds</p>
+      <p class="fig-sub">Each bar counts passages the length of Beale's letters. “Late” means rare in 1822 (for the genuine passages, rare when written) and common later</p>
+      <div id="words"></div>
     </div>
-    <figcaption><em>Reliable</em> is plotted where it came into common use; it was rare, not unknown, before. <em>Objective point</em> is a phrase, so the count of single words leaves it out. <em>Grizzlies</em> and <em>financially</em> are counted as late but not plotted: they were in print by 1810 and 1795 and became common only later. Three words often called anachronisms (<em>exhilarating</em>, <em>advent</em>, <em>appliances</em>) were in use by 1820.</figcaption>
+    <figcaption>No genuine passage reaches the letters' count of five. Of the 49 passages from the 1880s, 31 have five or more. Three words often called anachronisms in the letters (<em>exhilarating</em>, <em>advent</em>, <em>appliances</em>) were in use by 1820 and are not counted.</figcaption>
   </figure>
   <div class="col">
     <p>History points the same way, and the next page sets out how the hotel and the letters' own story compare with dated sources.</p>
@@ -1570,30 +1570,29 @@ function drift(el, nums, color, label) {
 drift($("#drift2"), D.B2, "var(--b2)", "Cipher 2");
 drift($("#drift3"), D.B3, "var(--b3)", "Cipher 3");
 
-/* ---------- word dates timeline ---------- */
+/* ---------- late words per passage (results/anachronism.json, primary.controls, k at margin 0) ---------- */
 (function words() {
-  const W = 760, H0 = 170, m = { l: 20, r: 20 }, y0 = 118;
-  const x = yr => m.l + (yr - 1800) / 90 * (W - m.l - m.r);
-  const svg = S("svg", { viewBox: `0 0 ${W} ${H0}`, class: "svgchart", role: "img", "aria-label": "Timeline from 1800 to 1890 showing improvised in the letters' sense 1837, stampeding something 1838, objective point as a military term 1846 and reliable in common use about 1850, all after the letters' date of 1822 and before the pamphlet of 1885" }, $("#words"));
-  S("line", { x1: m.l, x2: W - m.r, y1: y0, y2: y0, class: "axis" }, svg);
-  for (let yr = 1800; yr <= 1890; yr += 10) { S("line", { x1: x(yr), x2: x(yr), y1: y0, y2: y0 + 5, class: "axis" }, svg); S("text", { x: x(yr), y: y0 + 20, "text-anchor": "middle" }, svg).textContent = yr; }
-  [[1822, "Letters dated 1822"], [1885, "Pamphlet printed 1885"]].forEach(([yr, t]) => {
-    S("line", { x1: x(yr), x2: x(yr), y1: 18, y2: y0, stroke: "var(--ink-2)", "stroke-width": 1.5 }, svg);
-    const tx = S("text", { x: x(yr) + (yr === 1885 ? -6 : 6), y: 26, "text-anchor": yr === 1885 ? "end" : "start" }, svg); tx.textContent = t; tx.style.fill = "var(--ink)"; tx.style.fontWeight = 600;
+  const small = innerWidth < 600, W = small ? 340 : 760, m = { l: 8, r: 8 }, N = 18, step = (W - m.l - m.r) / N, unit = 3.2;
+  const sets = [
+    ["51 genuine passages, 1816–31", [33, 15, 2, 1], "var(--ink)", 150],
+    ["49 passages, 1879–89", [0, 4, 1, 8, 5, 4, 6, 4, 2, 3, 1, 1, 3, 2, 0, 1, 2, 2], "var(--ink-2)", 226],
+  ], H0 = 262, x = k => m.l + step * (k + .5);
+  const svg = S("svg", { viewBox: `0 0 ${W} ${H0}`, class: "svgchart", role: "img", "aria-label": "Bar chart of late words per passage. Genuine passages of 1816 to 1831: 33 have none, 15 have one, 2 have two and 1 has three. Passages of 1879 to 1889 have between one and seventeen. Beale's letters have five." }, $("#words"));
+  S("rect", { x: x(5) - step / 2, y: 20, width: step, height: 206, fill: "var(--accent-wash)" }, svg);
+  const lt = S("text", { x: x(5), y: 13, "text-anchor": "middle" }, svg); lt.textContent = "Beale's letters: 5"; lt.style.fill = "var(--accent)"; lt.style.fontWeight = 700;
+  sets.forEach(([name, n, color, y0]) => {
+    S("line", { x1: m.l, x2: W - m.r, y1: y0, y2: y0, class: "axis" }, svg);
+    const tl = S("text", { x: W - m.r, y: y0 - (y0 === 150 ? 70 : 44), "text-anchor": "end" }, svg); tl.textContent = name; tl.style.fill = "var(--ink)"; tl.style.fontWeight = 600;
+    n.forEach((v, k) => {
+      if (!v) return;
+      const g = S("g", { tabindex: 0, role: "img", "aria-label": `${name}: ${v} with ${k} late ${k === 1 ? "word" : "words"}` }, svg);
+      S("rect", { x: x(k) - step * .39, y: y0 - v * unit, width: step * .78, height: v * unit, fill: color }, g);
+      S("text", { x: x(k), y: y0 - v * unit - 4, "text-anchor": "middle" }, g).textContent = v;
+      bindTip(g, `<strong>${v} ${v === 1 ? "passage" : "passages"}</strong><br>${k} late ${k === 1 ? "word" : "words"}`);
+    });
   });
-  S("rect", { x: x(1822), y: 40, width: x(1885) - x(1822), height: y0 - 40, fill: "var(--accent-wash)" }, svg);
-  [
-    [1838, "stampeding", "stampeding · 1838", 56, "start", "Stampeding something else, the way the letters use it, is recorded from 1838. Cattle stampeding by themselves: 1823. The noun: 1828."],
-    [1850, "reliable", "reliable · c. 1850", 100, "start", "In current use only from about 1850; rare, though not unknown, before."],
-    [1837, "improvised", "improvised · 1837", 100, "end", "In the letters' sense, ‘provided on the spur of the moment’: in Carlyle's The French Revolution, 1837, the earliest I have found."],
-    [1846, "objective point", "objective point · 1846", 78, "start", "A military term in Halleck's textbook, copyright 1846. In the general sense of a goal, called a ‘slang phrase’ in 1863."],
-  ].forEach(([yr, w, label, ly, anc, note]) => {
-    S("line", { x1: x(yr), x2: x(yr), y1: ly + 6, y2: y0 - 6, stroke: "var(--accent)", "stroke-width": 1.5 }, svg);
-    const g = S("g", { tabindex: 0, role: "img", "aria-label": `${w}: ${note}` }, svg);
-    S("circle", { cx: x(yr), cy: y0, r: 6, fill: "var(--accent)", stroke: "var(--sheet)", "stroke-width": 2 }, g);
-    const t = S("text", { x: x(yr) + (anc === "start" ? 4 : -4), y: ly, "text-anchor": anc }, g); t.textContent = label; t.style.fill = "var(--ink)"; t.style.fontFamily = "var(--body)"; t.style.fontStyle = "italic"; t.style.fontSize = "13.5px";
-    bindTip(g, `<strong>${w}</strong><br>${note}`);
-  });
+  for (let k = 0; k < N; k++) if (!small || k % 5 === 0) S("text", { x: x(k), y: 241, "text-anchor": "middle" }, svg).textContent = k;
+  S("text", { x: W / 2, y: 258, "text-anchor": "middle" }, svg).textContent = "late words in the passage";
 })();
 
 /* ---------- ledger + test table ---------- */
