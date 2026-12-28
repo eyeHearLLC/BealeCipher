@@ -10,7 +10,7 @@ REEL.scene("hook", s => {
   s.shot(ppl, (t, u, q) => TAKE.ridge(u, q));   // a century of searchers, each from another year, above that same valley
   s.shot(d1, (t, u) => { const b = u - .10, sh = b < 0 ? 0 : Math.exp(-b * 5) * .10; SETS.hollow(t, { lamps: .7 }); hcam([1.4 + Math.sin(b * 75) * sh, 1.7 + Math.sin(b * 93 + 1) * sh, 7.4 + .25 * u], [-.1, 1.7, 0], { fov: 44, blur: .008 }); blast(b, [0, -.5, 0], .85); });
   s.shot(d2, (t, u, q) => { SETS.hill(t, {}); F.camera([lerp(-1.2, -.2, q), .95, 7.9], [0, 1.50, 0], { fov: 34, blur: .008 }); person("dozer", [lerp(1.6, .2, q), .02 * Math.sin(t * 40), 0], { s: 1, flip: false, ry: 0 }); for (let i = 0; i < 12; i++) F.sprite(puff(i % 6), [lerp(1.6, .2, q) + .47 - .16 * i * (.6 + u), 2.55 + i * .15 + .1 * Math.sin(i + t * 3), -.1], .28 + i * .10, .28 + i * .10, [.13, .10, .09, .55 - i * .035], { blend: "alpha", e: .8, rot: i * 50 + t * 30 }); });
-  s.shot(d3, (t, u, q) => { SETS.hill(t, { dusk: 1 }); F.camera([lerp(1.4, .5, q), .95, 8.4], [-.2, 1.45, 0], { fov: 38, blur: .008 }); person("hoe", [.4, 0, 0], { ry: 0 }); graves(t); });
+  s.shot(d3, (t, u, q) => { SETS.hill(t, { dusk: 1 }); F.camera([lerp(1.4, .5, q), .95, 8.4], [-.2, 1.45, 0], { fov: 38, blur: .008 }); person("hoe", [.4, 0, 0], { ry: 0, t: (u - .85) * 1.7 }); graves(t); });
   s.shot(L(2) - .3, (t, u) => { const g = smooth((t - W(2, "partway")) / 1.4); SETS.desk(t, { k: 1 - .62 * g }); SETS.props(); putPage(pg("b1"), M0); const a = pageRow(M0, 4); handcam(u, [[0, [.05, 2.5, 1.35], [0, 0, .06]], [2.2, [0, 1.7, .95], [0, 0, -.1]], [5.2, [.02, .62, a[2] + .42], [.02, 0, a[2]]]], { fov: 34, blur: .035 }); runGlow(M0, g, t); dust(t, [0, .5, .2], [2.4, 1, 2], 70); });
 });
 
