@@ -6010,17 +6010,57 @@
    "notes": "Decided 2026-12-13: run the owed check before the B1 part 1 label is fixed under Amendment 5.",
    "updated": "2026-12-13",
    "workstream": "M8.87"
+  },
+  {
+   "family": "fabrication",
+   "coverage": "B2 emended, 763 numbers",
+   "source": "results/same_hand_pairs.md",
+   "date": "2026-12-28",
+   "updated": "2026-12-28",
+   "workstream": "M8.88",
+   "notes": "New method (2026-12-28): a same-hand benchmark for H064. Plan, controls and thresholds frozen and committed (0a949b6) before R1 was scored.",
+   "id": "H306",
+   "ciphers": [
+    "B2"
+   ],
+   "hypothesis": "Beale's own letter-driven encoding of Cipher 2 repeats consecutive number pairs less often than letter-preserving chance (the habit H064's pair-avoiding encoder needs for B3).",
+   "method": "M8.88: letters from Beale's DoI numbering; null = within-letter permutation of B2's numbers (keeps the letter sequence and each letter's numbers and use counts), 20,000 permutations; statistic R1 (pairs repeating an earlier pair); lower-tail call at alpha 0.005 (two targets, family-wise 0.01). Controls: table and scanning encoders built on B2's own letters, reuse tuned to B2's distinct ratio, 200 plants per cell.",
+   "statistic_threshold": "lower-tail p <= 0.005",
+   "control_power": "strict pair avoidance 1.00 (table and scan); partial (50%) avoidance 0.96 (table), 0.00 (scan: scanning pushes R1 far above the null); false alarms 0.005 (table), 0.00 (scan)",
+   "best_result": "R1 = 47 against a null of 38.5 +/- 5.2 (p lower 0.95, p upper 0.068): more repeated pairs than chance, not fewer",
+   "status": "closed",
+   "status_basis": "control rate: strict avoidance found 200/200 under both encoders; not called"
+  },
+  {
+   "family": "fabrication",
+   "coverage": "B1[:206]; 6 numbers above 1312 kept fixed",
+   "source": "results/same_hand_pairs.md",
+   "date": "2026-12-28",
+   "updated": "2026-12-28",
+   "workstream": "M8.88",
+   "notes": "New method (2026-12-28): a same-hand benchmark for H064. Plan, controls and thresholds frozen and committed (0a949b6) before R1 was scored.",
+   "id": "H307",
+   "ciphers": [
+    "B1"
+   ],
+   "hypothesis": "As H306, on Cipher 1 part 1 (B1[:206]), the alphabet walk built on Beale's numbered DoI.",
+   "method": "M8.88, as H306.",
+   "statistic_threshold": "lower-tail p <= 0.005",
+   "control_power": "0.00: at B1 part 1's reuse even encoders without the habit repeat 0.3-5 pairs, so avoidance cannot show",
+   "best_result": "R1 = 1 against a null of 0.34 +/- 0.58 (p lower 0.96)",
+   "status": "too weak to decide",
+   "status_basis": "control rate 0.00 (frozen before scoring)"
   }
  ],
  "summary": {
-  "generated": "2026-12-25",
-  "n_rows": 296,
+  "generated": "2026-12-28",
+  "n_rows": 298,
   "by_status": {
    "evidence against": 58,
-   "closed": 95,
+   "closed": 96,
    "established": 1,
    "done": 22,
-   "too weak to decide": 113,
+   "too weak to decide": 114,
    "not excluded": 2,
    "untestable": 1,
    "excluded": 1,
@@ -6036,7 +6076,7 @@
    "key search": 100,
    "structure": 40,
    "key-free solving": 28,
-   "fabrication": 33,
+   "fabrication": 35,
    "authorship and dating": 10,
    "provenance": 8,
    "process": 7
@@ -6085,8 +6125,8 @@
     "closed": 3
    },
    "fabrication": {
-    "closed": 7,
-    "too weak to decide": 13,
+    "closed": 8,
+    "too weak to decide": 14,
     "evidence against": 10,
     "excluded": 1,
     "not excluded": 1,
@@ -6280,7 +6320,7 @@
    }
   ],
   "triage_2026_12_04": "All 45 proposed rows assigned (coordinator).",
-  "updated": "2026-12-25"
+  "updated": "2026-12-28"
  },
  "disagreements": [
   {
