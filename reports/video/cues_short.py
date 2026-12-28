@@ -15,7 +15,7 @@ h, s, a, w, r, e = (Clock(k) for k in ("hook", "solve", "alpha", "why", "rest", 
 d1, d2, d3 = h.W(1, "dynamite") - .1, h.W(1, "bulldozer") - .25, h.W(1, "backhoe") - .25
 music(0, d1 - .1, "dread", 1.1, a=.8, r=.3)
 paper(h.L(1) - .4, .9); whoosh(h.W(1, "promises") - .5, .9)
-boom(d1 + .1); engine(d2, d3, 1.0, 21); engine(d3, h.L(2) - .3, 1.0, 29); clack(d3 + .3, 1.5)
+wind(h.W(1, "people have") - .15, d1 + .05, .7, 1300); boom(d1 + .1); engine(d2, d3, 1.0, 21); engine(d3, h.L(2) - .3, 1.0, 29); clack(d3 + .3, 1.5)
 music(h.L(2) - .2, h.b, "dread", 1.0, a=.6, r=1.5, start=2)
 swell(h.b, 2.4, 1.0)
 # solve
@@ -40,7 +40,7 @@ tm = [w.W(0, "starts with"), w.W(0, "one with b"), w.W(0, "one with c")]
 tm += [tm[2] + .75 + (i - 3) * .27 for i in range(3, 17)]
 run(tm, ABC, .5)
 for i, t in enumerate(tm):
-    whoosh(t + (.75 if i < 3 else .35), .7, .6, .2); tick(t + (1.55 if i < 3 else 1.15), 1.4, .4)
+    whoosh(t + (.92 if i < 3 else .6), .7, .6, .2); tick(t + (1.72 if i < 3 else 1.4), 1.4, .4)
 music(w.L(1) - .1, w.b, "tension", .9, a=.5, r=1.0)
 run([fix + .27 + i * .075 for i in range(17)], ABC, .4)
 for i in range(17):
@@ -49,7 +49,7 @@ hit(so + .1, .8)
 # rest
 out, no, yr = r.W(0, "written out"), r.W(1, "nothing") - .05, r.W(2, "until") - .75
 music(r.a, no - .05, "tension", 1.0, a=.3, r=.08, start=1)
-keys(r.a + .35, r.a + 3.4, 24, .55)
+wind(r.a, r.L(1) - .3, .45, 1000); keys(r.a + .35, r.a + 3.4, 24, .55)
 for i in range(30):
     clack(out + 1.0 + i * .06, .45, -.8 + .05 * i)
 whoosh(r.L(1) - .4, 1.0, 1.3); wind(r.L(1) - .1, no, 1.3, 1500)

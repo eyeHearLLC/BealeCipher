@@ -8,7 +8,8 @@ The explainer page and its videos at **https://bealecipher.com**, hosted by one 
 | `build.py` | Makes the files to upload in `data/derived/site/assets/` (untracked) and `src/videos.json`. |
 | `src/worker.js` | Serves the videos. |
 | `src/videos.json` | The recorded version (size, checksum) of each video on the page. |
-| `get_videos.py` | Fetches those versions from the GitHub release `site-videos`. |
+| `video/` | The videos themselves, 1920 x 1080, each in AV1 and in H.264 (untracked; made by `../reports/video/web_copy_films.sh`). |
+| `get_videos.py` | Fetches the recorded versions into `video/` from the GitHub release `site-videos`. |
 | `check.py` | Tests a running copy, local or live. |
 | `wrangler.jsonc` | The Worker's settings. The domain is not here: it is connected in the Cloudflare dashboard, and `build.py` and `check.py` each name it once. |
 | `package.json`, `package-lock.json` | Pin Cloudflare's upload tool, wrangler, and everything it brings along. |
@@ -34,7 +35,8 @@ The upload key is a secret of the `production` environment on GitHub, which only
 ## How it works
 
 - **The page, pictures and typefaces are static files.** Cloudflare serves them without running any code, free and unlimited.
-- **The videos run through the Worker.** A static file may be at most 25 MiB (the videos are 27 to 31 MB) and cannot be read in part, which Safari needs and every browser uses to jump. `build.py` cuts each video into 2 MiB pieces; the Worker joins the pieces a request asks for. These requests count toward the account's Worker requests; the static files do not.
+- **The videos run through the Worker.** A static file may be at most 25 MiB (the videos are far bigger) and cannot be read in part, which Safari needs and every browser uses to jump. `build.py` cuts each video into 2 MiB pieces; the Worker joins the pieces a request asks for. These requests count toward the account's Worker requests; the static files do not.
+- **Each video comes in two formats.** The page asks the browser whether it plays AV1 well, which keeps more of the picture in a smaller file; if not, or if playing fails, it takes the H.264 copy.
 - **Nothing comes from another company.** The typefaces are served from here (`fonts/`), so a visitor's browser does not contact Google. No cookies, no analytics, no forms.
 
 ## Security

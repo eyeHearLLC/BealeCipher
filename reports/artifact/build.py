@@ -14,7 +14,8 @@ list of {id, use}).
 Publish (coordinator session): Artifact publish with file_path=reports/artifact/beale_ciphers.html and
 url=https://claude.ai/artifact/WM8c1vJKAANXHdR1cNQ7t6 (read the live artifact first if this session has not published it).
 The page also needs the files in reports/artifact/video/, served as video/<name>: the videos and posters named in videos.json
-(made by reports/video/web_copy_films.sh). Keep them when republishing.
+(made by reports/video/web_copy_films.sh), each in AV1 and, for devices that cannot play that, in H.264. Keep them when republishing.
+claude.ai holds 256 MB for the whole page, so there a film marked av1_website_only in videos.json has its H.264 copies alone.
 """
 import json
 import re
@@ -137,16 +138,19 @@ def read_srt(name):
     return cues
 
 
-videos, ncues = json.loads((HERE / "videos.json").read_text()), 0
+videos, ncues, website_only = json.loads((HERE / "videos.json").read_text()), 0, []
 for v in videos:
     cues = read_srt(v.pop("srt"))
     ncues += len(cues)
+    if v.pop("av1_website_only", False):
+        website_only += [p["av1"] for p in v["parts"]]
     ends = [p["at"] for p in v["parts"][1:]] + [1e9]
     for p, end in zip(v["parts"], ends):
         p["cues"] = [[round(a - p["at"], 3), round(b - p["at"], 3), t] for a, b, t in cues if p["at"] <= a < end]
         p.pop("scene", None)
-        if not (HERE / p["src"]).exists():
-            print(f"note: {p['src']} is missing")
+        for f in (p["src"], p["av1"]):
+            if f not in website_only and not (HERE / f).exists():
+                print(f"note: {f} is missing")
     assert sum(len(p["cues"]) for p in v["parts"]) == len(cues), f"{v['id']}: a caption fell between two parts"
 assert "/*VIDEOS*/null" in out, "template is missing the /*VIDEOS*/null placeholder"
 out = out.replace("/*VIDEOS*/null", json.dumps(videos, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"), 1)
@@ -161,5 +165,8 @@ SHELL = ('<!doctype html><html><head><meta charset=utf8><meta name=viewport cont
          "img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>\n")
 full = HERE.parents[1] / "data/derived/page_preview"
 full.mkdir(parents=True, exist_ok=True)
+for f in website_only:
+    assert out.count(f'"av1":"{f}",') == 1, f
+    out = out.replace(f'"av1":"{f}",', "")
 (full / "index.html").write_text(SHELL + out)
 print(f"built {len(out):,} bytes; details for {len(details)} cards; {len(methods['registry'])} methods; {ncues} captions")

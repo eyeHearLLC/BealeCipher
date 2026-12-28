@@ -46,8 +46,25 @@ def ask(url, method="GET", **headers):
     finally:
         c.close()
     if LIVE:
-        time.sleep(0.2)
+        time.sleep(0.4)  # the site allows 100 video requests in 10 s; three run side by side
     return r.status, {k.lower(): v for k, v in r.getheaders()}, body
+
+
+def digest(url):
+    """Read a whole file without keeping it: status, headers, size, checksum."""
+    u, h, n = urlsplit(url), hashlib.sha256(), 0
+    c = http.client.HTTPSConnection(u.netloc, timeout=60, context=ssl.create_default_context()) if u.scheme == "https" else http.client.HTTPConnection(u.netloc, timeout=60)
+    try:
+        c.request("GET", f"{u.path}?{u.query}", headers={"user-agent": "site-check/1"})
+        r = c.getresponse()
+        while part := r.read(1 << 20):
+            h.update(part)
+            n += len(part)
+        return r.status, {k.lower(): v for k, v in r.getheaders()}, n, h.hexdigest()
+    except (OSError, http.client.HTTPException) as e:
+        return 0, {"error": f"{type(e).__name__}: {e}"}, n, ""
+    finally:
+        c.close()
 
 
 def check(name, ok, note=""):
@@ -81,18 +98,18 @@ def check_video(i, path, v):
     out, rnd = [], random.Random(71 + i)
     add = lambda name, ok, note="": out.append((name, ok, note))
     url, n = args.base + path, v["size"]
-    src = b"".join(p.read_bytes() for p in sorted((ASSETS / "pieces" / v["sha256"][:16]).iterdir()))
-    s, h, b = ask(f"{url}?v={v['sha256'][:12]}")
-    add(f"{path}: whole file, right checksum", s == 200 and hashlib.sha256(b).hexdigest() == v["sha256"], f"{s}, {len(b)} of {n}")
+    s, h, size, got = digest(f"{url}?v={v['sha256'][:12]}")
+    add(f"{path}: whole file, right checksum", s == 200 and got == v["sha256"], f"{s}, {size} of {n} {h.get('error', '')}")
     add(f"{path}: type, ranges, long cache", h.get("content-type") == "video/mp4" and h.get("accept-ranges") == "bytes" and "immutable" in h.get("cache-control", ""), str(h))
     P = manifest["pieceSize"]
+    cut = lambda lo, hi: b"".join((ASSETS / "pieces" / v["sha256"][:16] / f"{k:03d}.bin").read_bytes() for k in range(lo // P, (hi - 1) // P + 1))[lo % P:lo % P + hi - lo]
     a = rnd.randrange(n - 3 * P)
     spans = [("bytes=0-1", 0, 2), (f"bytes={n - 1}-", n - 1, n), ("bytes=-500", n - 500, n), (f"bytes={P - 1}-{P}", P - 1, P + 1),
              (f"bytes={P}-{2 * P - 1}", P, 2 * P), (f"bytes={a}-{a + 2 * P + 5}", a, a + 2 * P + 6), (f"bytes={n - 100}-{n + 100}", n - 100, n)]
     bad = []
     for spec, lo, hi in spans:
         s, h, b = ask(url, range=spec)
-        if not (s == 206 and b == src[lo:hi] and h.get("content-range") == f"bytes {lo}-{hi - 1}/{n}"):
+        if not (s == 206 and b == cut(lo, hi) and h.get("content-range") == f"bytes {lo}-{hi - 1}/{n}"):
             bad.append(f"{spec}: {s} {h.get('content-range')} {len(b)}")
     add(f"{path}: {len(spans)} byte ranges", not bad, "; ".join(bad))
     if i == 0:
@@ -108,7 +125,7 @@ def check_video(i, path, v):
     return out
 
 
-with ThreadPoolExecutor(4) as pool:  # four at a time: quick, and light on the server and this computer
+with ThreadPoolExecutor(3) as pool:  # three at a time: quick, and light on the server and this computer
     for results in pool.map(lambda t: check_video(t[0], *t[1]), enumerate(manifest["videos"].items())):
         for r in results:
             check(*r)

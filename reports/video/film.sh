@@ -3,6 +3,7 @@
 # Steps: data, narration (only changed lines are spoken again), then the sound and the pictures side by side, then the join.
 # Run it outside the command sandbox (Chromium cannot start inside it). The pictures are cut into PARTS pieces, JOBS of them drawn at
 # once, beside SOUND sound workers.
+# A trial copy goes elsewhere:  CUT=short reports/video/film.sh reports/video/beale_short_new.mp4
 # ONLY="4 5" redraws just those picture parts, for a change that keeps the timing; ONLY=none redraws nothing; SOUND=0 keeps the sound
 # as it is; MUSIC=0 leaves the music out.
 set -e
@@ -31,13 +32,15 @@ import json, os
 T = json.load(open(f"data/derived/video/{os.environ['CUT']}/timeline.json"))
 print(";FFMETADATA1\ntitle=The Treasure Map That Says ABC\nartist=Nathan Crank, with assistance from Claude\ndate=2026")
 for s in T["scenes"]:
-    print(f"[CHAPTER]\nTIMEBASE=1/30\nSTART={round(s['start']*30)}\nEND={round(s['end']*30)}\ntitle={s['title']}")
+    print(f"[CHAPTER]\nTIMEBASE=1/24\nSTART={round(s['start']*24)}\nEND={round(s['end']*24)}\ntitle={s['title']}")
 P
 L=$(ffmpeg -hide_banner -i $W/mix.wav -af loudnorm=I=-15:TP=-1.2:LRA=14:print_format=json -f null - 2>&1 | /usr/bin/python3 -c '
 import json, sys
 t = sys.stdin.read(); d = json.loads(t[t.rindex("{"): t.rindex("}") + 1])
 print("measured_I={input_i}:measured_TP={input_tp}:measured_LRA={input_lra}:measured_thresh={input_thresh}:offset={target_offset}".format(**d))')
 print "loudness before: $L"
-ffmpeg -v error -y -f concat -i $W/parts/list.txt -i $W/mix.wav -i reports/video/captions_$CUT.srt -i $W/parts/meta.txt -map 0:v -map 1:a -map 2:s -map_metadata 3 -map_chapters 3 \
+ffmpeg -v error -y -f concat -i $W/parts/list.txt -i $W/mix.wav -i $W/captions.srt -i $W/parts/meta.txt -map 0:v -map 1:a -map 2:s -map_metadata 3 -map_chapters 3 \
   -c:v copy -af "loudnorm=I=-15:TP=-1.2:LRA=14:linear=true:$L,aresample=48000" -c:a aac -b:a 192k -ac 2 -c:s mov_text -metadata:s:s:0 language=eng -metadata:s:a:0 language=eng -movie_timescale 1000 -movflags +faststart $OUT
+# the page takes its captions from here, so they change only together with the film itself
+[[ $OUT == reports/video/beale_$CUT.mp4 ]] && cp $W/captions.srt reports/video/captions_$CUT.srt
 ls -lh $OUT

@@ -1,4 +1,5 @@
-"""Narration for the films: script_<cut>.md -> one WAV per line -> narration.wav, timeline.json and captions_<cut>.srt.
+"""Narration for the films: script_<cut>.md -> one WAV per line -> narration.wav, timeline.json and captions.srt (film.sh copies the captions
+to captions_<cut>.srt, which the page uses, once the film itself is made).
 
 CUT=long or CUT=short in the environment says which film. Outputs go to data/derived/video/<cut>/.
 
@@ -38,7 +39,8 @@ LEAD, TAIL = 0.45, 0.25   # silence at the start and end of a scene
 PAUSE = {",": (0.13, 0.26), ";": (0.28, 0.42), ":": (0.34, 0.48), "—": (0.28, 0.42), ".": (0.50, 0.68), "!": (0.50, 0.68), "?": (0.66, 0.85), "…": (0.42, 0.60)}
 GAP = {"short": 0.62}.get(CUT, 0.74)    # after a line: a little more than after a sentence inside it, more still after a long one
 HOLD = {"short": 0.36}.get(CUT, 0.45)   # what a [pause] at the end of a line is added to
-BEAT = 0.5            # [beat]: letters read one by one on an even beat
+# [run 0.72]: letters said the way a person runs down the alphabet, in groups, at that speed. The script writes a group without commas.
+LETTER = dict(A="ˈA", B="bˈi", C="sˈi", D="dˈi", E="ˈi", F="ˈɛf", G="ʤˈi", H="ˈAʧ", I="ˈI", J="ʤˈA", K="kˈA", L="ˈɛl", M="ˈɛm", N="ˈɛn", O="ˈO", P="pˈi")
 
 
 # ---------- script ----------
@@ -50,10 +52,12 @@ def load_script():
         lines = []
         for para in re.split(r"\n\s*\n", body.strip()):
             raw = " ".join(para.split())
-            opt = {"pause": 0.0, "lead": 0.0, "speed": SPEED, "beat": 0.0}
-            for k, x in re.findall(r"\[(pause|speed|lead|beat) ([\d.]+)\]", raw):
+            opt = {"pause": 0.0, "lead": 0.0, "speed": SPEED, "beat": 0.0, "run": 0.0}
+            for k, x in re.findall(r"\[(pause|speed|lead|beat|run) ([\d.]+)\]", raw):
                 opt[k] = float(x) * (SPEED if k == "speed" else 1)
-            raw = re.sub(r"\s*\[(pause|speed|lead|beat) [\d.]+\]", "", raw)
+            if opt["run"]:
+                opt["speed"] = opt["run"]
+            raw = re.sub(r"\s*\[(pause|speed|lead|beat|run) [\d.]+\]", "", raw)
             text, say, pair, at = "", "", [(0, 0)], 0       # pair: where a place in the captions is in the spoken text
             for m in re.finditer(r"\{([^|}]*)\|([^}]*)\}", raw):
                 text, say = text + raw[at: m.start()], say + raw[at: m.start()]
@@ -70,7 +74,7 @@ def load_script():
 def plan(lines):
     """Lines read letter by letter run on into each other; a very short line is spoken along with its neighbor and cut out,
     because the voice reads three words by themselves in a different, flatter tone."""
-    only = [bool(l["beat"] and re.fullmatch(r"([A-Z][,.]\s*)+", l["say"])) for l in lines]       # nothing but letters
+    only = [bool(l["beat"] or l["run"]) and bool(re.fullmatch(r"([A-Z][,.]?\s*)+", l["say"])) for l in lines]       # nothing but letters
     for i, l in enumerate(lines):
         l["with"] = [i]
         if only[i]:
@@ -78,11 +82,11 @@ def plan(lines):
                 l["with"].insert(0, l["with"][0] - 1)
             while l["with"][-1] + 1 < len(lines) and only[l["with"][-1] + 1]:
                 l["with"].append(l["with"][-1] + 1)
-        elif len(l["say"]) < 70 and len(lines) > 1 and not l["beat"]:
+        elif len(l["say"]) < 70 and len(lines) > 1 and not l["beat"] and not l["run"]:
             l["with"] = [i, i + 1] if i == 0 or only[i - 1] else [i - 1, i]
         l["take"], l["part"] = [lines[k]["say"] for k in l["with"]], l["with"].index(i)
         l["only"], l["run_on"] = only[i], only[i] and i + 1 < len(lines) and only[i + 1]
-        l["tail"] = bool(l["beat"] and re.search(r"\b[A-Z][,.]$", l["take"][-1]))
+        l["tail"] = bool((l["beat"] or l["run"]) and re.search(r"\b[A-Z][,.]$", l["take"][-1]))
 
 
 # ---------- text to phonemes ----------
@@ -123,9 +127,10 @@ class Espeak:
     def __call__(self, text):
         return self.line(text)[0]
 
-    def line(self, text):
+    def line(self, text, run=False):
         """Phonemes for a line, and its words and marks: [kind, start in text, end in text, start in phonemes, end in phonemes].
-        A piece written /like this/ is already in Kokoro's phonemes."""
+        A piece written /like this/ is already in Kokoro's phonemes. run: three or more capitals in a row are names of letters."""
+        names = {k for m in re.finditer(r"\b[A-Z]\b(?:[,\s]+[A-Z]\b){2,}", text) for k in range(m.start(), m.end())} if run else ()
         items, out = [], ""
         for m in re.finditer(r"/([^/]+)/|[^/]+", text):
             if m[1]:
@@ -136,7 +141,7 @@ class Espeak:
                 if part.strip() and self.PUNCT.fullmatch(part):
                     items.append(["p", at, at + len(part), part])
                 elif part.strip():
-                    items += [["w", at + i, at + j, ph] for i, j, ph in self.apart(part)]
+                    items += [["w", at + i, at + j, LETTER[text[at + i]] if j == i + 1 and at + i in names else ph] for i, j, ph in self.apart(part)]
                 at += len(part)
         for it in items:
             out += " " if it[0] == "w" and out else ""
@@ -200,7 +205,7 @@ def phones(line):
     G2P = G2P or Espeak()
     out, parts = "", []
     for t in line["take"]:
-        ph, items = G2P.line(t)
+        ph, items = G2P.line(t, bool(line["run"]))
         out += " " if out else ""
         parts.append([[k, a, b, c + len(out), d + len(out)] for k, a, b, c, d in items])
         out += ph
@@ -212,7 +217,7 @@ def phones(line):
 def key(line):
     """A take is named by all that shapes it, so an unchanged line is never spoken again."""
     ph, _ = phones(line)
-    return hashlib.sha256(f"3|{VOICE}|{line['speed']:.3f}|{line['beat']}|{line['part']}|{sorted(PAUSE.items())}|{'rings' if line['beat'] else ''}|{ph}".encode()).hexdigest()[:16]
+    return hashlib.sha256(f"3|{VOICE}|{line['speed']:.3f}|{line['beat']}|{line['part']}|{sorted(PAUSE.items())}|{'rings' if line['beat'] else 'runs' if line['run'] else ''}|{ph}".encode()).hexdigest()[:16]
 
 
 def voice_model(threads):
@@ -271,7 +276,7 @@ def speak(part, parts):
                 "speed": np.array([l["speed"]], dtype=np.float32), SET.decode(): np.ones((1, len(ph) + 2), np.float32)}
         d = sess.run([DUR.decode()], feed)[0].reshape(-1).copy()            # d[i + 1] is how long ph[i] lasts, in frames
         items = [it for t in takes for it in t]
-        run = on_the_beat(d, items, l["beat"]) if l["beat"] else set()       # the marks inside a run of letters keep the beat
+        run = on_the_beat(d, items, l["beat"]) if l["beat"] else run_on(d, items, ph) if l["run"] else set()       # the marks inside a run of letters keep its rhythm
 
         def render():
             feed[SET.decode()] = d.reshape(1, -1)
@@ -348,6 +353,19 @@ def on_the_beat(d, items, beat):
                 d[b:c] = left // (c - b)
                 d[b: b + left % (c - b)] += 1
                 inside |= set(range(i + 1, nxt))
+    return inside
+
+
+def run_on(d, items, ph):
+    """A run of letters keeps the voice's own flow. Only two things are set: the same letter twice (I, I) gets a small catch between the
+    two, so that both are heard, and the rest between two groups stays short. Returns the marks inside the run."""
+    letter = [it[0] == "w" and it[2] - it[1] == 1 for it in items]
+    inside = {i for i in range(1, len(items) - 1) if items[i][0] == "p" and letter[i - 1] and letter[i + 1]}
+    for a, b, x, y in zip(items, items[1:], letter, letter[1:]):
+        if x and y and ph[a[3]: a[4]] == ph[b[3]: b[4]]:
+            d[a[4] + 1] = max(d[a[4] + 1], 2)
+    for i in inside:
+        d[items[i][3] + 1], d[items[i][4] + 1] = min(d[items[i][3] + 1], 5), min(d[items[i][4] + 1], 3)
     return inside
 
 
@@ -544,7 +562,7 @@ def assemble():
     for i, (a, b, p) in enumerate(caps):
         nxt = caps[i + 1][0] if i + 1 < len(caps) else b + 1
         srt.append(f"{i + 1}\n{stamp(a)} --> {stamp(min(max(b + 0.25, a + 1.0), nxt - 0.01))}\n{p}\n")
-    (HERE / f"captions{TAG}.srt").write_text("\n".join(srt))
+    (OUT / "captions.srt").write_text("\n".join(srt))
     words = sum(len(l["text"].split()) for s in scenes for l in s["lines"])
     print(f"{t / 60:.2f} minutes, {words} words, {len(caps)} captions")
     for s in scenes:

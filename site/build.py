@@ -19,6 +19,7 @@ ROOT = HERE.parent
 ART = ROOT / "reports/artifact"
 FONTS = HERE / "fonts"
 OUT = ROOT / "data/derived/site/assets"
+FILMS = HERE / "video"  # made by reports/video/web_copy_films.sh, or fetched by get_videos.py
 PIECE = 2 * 1024 * 1024
 MAX_FILE = 25 * 1024 * 1024  # Cloudflare's limit for one static file
 
@@ -50,16 +51,16 @@ for d in ("fonts", "video", "pieces"):
 videos = {}
 for spec in json.loads((ART / "videos.json").read_text()):
     shutil.copy(ART / spec["poster"], OUT / spec["poster"])
-    for part in spec["parts"]:
-        data = (ART / part["src"]).read_bytes()
+    for src in (part[k] for part in spec["parts"] for k in ("av1", "src")):
+        data = (FILMS / Path(src).name).read_bytes()
         digest = sha(data)
         folder = OUT / "pieces" / digest[:16]
         folder.mkdir()
         n = 0
         for n, at in enumerate(range(0, len(data), PIECE), 1):
             (folder / f"{n - 1:03d}.bin").write_bytes(data[at:at + PIECE])
-        assert n <= 40, f"{part['src']}: {n} pieces, but a free Worker may read at most 50 per request; raise PIECE"
-        videos["/" + part["src"]] = {"size": len(data), "sha256": digest}
+        assert n <= 1000, f"{src}: {n} pieces, and a Worker on the paid plan may read at most 10,000 per request; raise PIECE"
+        videos["/" + src] = {"size": len(data), "sha256": digest}
 (HERE / "src/videos.json").write_text(json.dumps({"pieceSize": PIECE, "videos": videos}, indent=1) + "\n")
 
 # ---- the page ----------------------------------------------------------------------------------------------------------
@@ -69,7 +70,7 @@ for tag in re.findall(r"<[^>]+>", page[:start]):  # everything above the page's 
     assert re.match(r"</?title|<meta name=\"claude:|<link rel=\"(artifact-thumbnail|preconnect|stylesheet)\"", tag), f"unexpected head tag: {tag}"
 page = page[start:]
 for name, v in videos.items():
-    page = once(page, f'"src":"{name[1:]}"', f'"src":"{name[1:]}?v={v["sha256"][:12]}"')
+    page = once(page, f'"{name[1:]}"', f'"{name[1:]}?v={v["sha256"][:12]}"')
 
 shell = re.search(r"SHELL = \((.*?)\)\nfull", (ART / "build.py").read_text(), re.S).group(1)
 shell_css = re.search(r"<style>(.*?)</style>", "".join(re.findall(r"^\s*[\"'](.*)[\"']$", shell, re.M)), re.S).group(1)

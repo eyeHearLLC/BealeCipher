@@ -25,7 +25,7 @@ reports/video/web_copy_films.sh; .venv/bin/python reports/artifact/build.py; .ve
 
 The first script makes two sets of copies, neither tracked by git:
 
-- `reports/artifact/video/`, for the claude.ai page. Its host takes files of up to 32 MB, so these are small, and the long film goes up as five parts, cut at scene changes; the page starts each one when the last ends.
+- `reports/artifact/video/`, for the claude.ai page. Its host takes files of up to 32 MB and 256 MB in all, so these are small, only the short film is there in both formats (`av1_website_only` in `videos.json`), and the long film goes up as five parts, cut at scene changes; the page starts each one when the last ends.
 - `site/video/`, for https://bealecipher.com, at full size.
 
 Each copy is made in AV1 (`_av1.mp4`), which keeps far more of the picture at the same size, and in H.264, for devices that cannot play AV1. The page picks. The build puts the captions in the page. Then publish every file in `reports/artifact/video/`, `reports/artifact/thumb.jpg` (the link-preview picture) and, last, `data/derived/page_preview/index.html` (the complete page): at most 64 MB in one go.
@@ -34,7 +34,7 @@ Each copy is made in AV1 (`_av1.mp4`), which keeps far more of the picture at th
 
 Each `##` heading is a scene; its first word is the scene's id, used by the shots and the sound. Each paragraph is one narrated line.
 
-`{shown|spoken}` shows the first form in the captions and speaks the second; `/.../` gives Kokoro phonemes directly. `[pause 0.8]` at the end of a line holds before the next one, `[lead 0.8]` before the first. `[speed 0.9]` reads that line slower. `[beat 0.5]` reads the letters of an alphabet run one by one, half a second apart.
+`{shown|spoken}` shows the first form in the captions and speaks the second; `/.../` gives Kokoro phonemes directly. `[pause 0.8]` at the end of a line holds before the next one, `[lead 0.8]` before the first. `[speed 0.9]` reads that line slower. `[beat 0.5]` reads the letters of an alphabet run one by one, half a second apart. `[run 0.72]` reads them the way a person runs down the alphabet, at that speed: write each group without commas, `{A, B, C, D, E, F, G|A B C D, E F G}`.
 
 The films speak in the first person. Every number comes from the published page or `results/final_verdict.md`; `FACTS.md` lists the source of each.
 
@@ -61,7 +61,7 @@ This was tested on the 16 scenes of the retired video with a second synthetic vo
 | `make_data.py` | Chart data, checked against the published figures |
 | `make_prints.py` | The real pictures of the time (source S91): trims, turns upright and makes smaller the files fetched by `beale/period_photos_fetch.sh`. The builds run it when its output is missing |
 | `make_images.sh`, `qr.swift` | Title page, cipher sheets, textures, and the QR code for https://bealecipher.com. Both films end on that address and code. To change it: `make_images.sh` (then remove `data/derived/video/img/qr.png` so it is made again) and `SITE` in `takes.js` |
-| `render.mjs` | Photographs the film frame by frame |
+| `render.mjs` | Photographs the film frame by frame, 24 a second. Each frame of the film is blended from 16 instants over half its time, as in a film camera; a quick still is one instant |
 | `stills.sh` | Proof sheets of any scene |
 | `listen.swift` | Transcribes the audio on this Mac, to proof-listen |
 | `web_copy_films.sh` | The copies that go out: for the claude.ai page, for the website, and one of each film to send; and the page's poster images |
@@ -70,6 +70,7 @@ This was tested on the 16 scenes of the retired video with a second synthetic vo
 | `color.sh`, `color.py`, `balance.py` | `color.sh` draws one still of every shot and measures its brightness and color; `balance.py` turns that into `grade_trims.js`. After a change to the look or the lights: `CUT=long TRIMS=0 color.sh <name>` and the same with `CUT=short`, then `balance.py <name>`, then redraw |
 | `film.js`, `film.html` | The film engine: WebGL2, no libraries, every frame a function of time |
 | `sets.js`, `extras.js` | The places |
+| `country.js` | The real valley at Montvale (USGS relief and streams, stretched 2.2 times upward), with made-up fields, woods, mist and clouds, and the views of it: the searchers on the ridge, the hilltop by day, at sunset and at dusk, the valley behind the title |
 | `models.js` | How a body is made: solids blended into one skin and hung on a skeleton, so one body can dig, write, ride or stand. Also the animals |
 | `people.js` | The people: 15 characters, each with a face of their own (men's and women's faces are built differently), hair, clothes, hands that close around what they hold, poses, breathing and blinking. Nobody real. Three grades of detail: near, middle, far |
 | `props.js` | Everything they use: tools, lamps, furniture, wagon, bulldozer, backhoe, car, houses, trees, tape drives |

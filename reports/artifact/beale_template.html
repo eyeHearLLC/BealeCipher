@@ -613,7 +613,7 @@ footer.site p{max-width:86ch}
     <p>Over the years I tried my own attacks. None was inventive and none worked. I tried brute force too, and learned I would never have the computing power to finish it.</p>
     <p>This time I worked with Claude, an AI model, to research and build far faster than I could alone, and to build on the work of everyone who came before. The aim was to search the problem as completely as I could without brute force: every key text, method and claimed solution I could find or think of.</p>
     <p>I suspected the pamphlet was a hoax, or perhaps a puzzle sold for fun in its day, but I started from wanting to answer one question: is it real or a hoax? Nothing I found changed that suspicion.</p>
-    <p>I welcome you to build on this work and to help improve its accuracy. Corrections, better sources, new tests and second opinions all help, and I credit the people who send them. I hope to take the work further as time and resources allow. You can reach me at <!--email_off--><a href="mailto:contact@bealecipher.com">contact@bealecipher.com</a><!--/email_off-->.</p>
+    <p>I welcome you to build on this work and to help improve its accuracy. The code, the list of sources, the tests and the results are <a href="https://github.com/eyeHearLLC/BealeCipher" rel="noopener" target="_blank">on GitHub</a>. Corrections, better sources, new tests and second opinions all help, and I credit the people who send them. I hope to take the work further as time and resources allow. You can reach me at <!--email_off--><a href="mailto:contact@bealecipher.com">contact@bealecipher.com</a><!--/email_off-->.</p>
     <p class="sig">Nathan Crank &middot; December 2026</p>
   </div>
 </section>
@@ -1385,7 +1385,7 @@ footer.site p{max-width:86ch}
 <footer class="site gut">
   <div class="wide">
     <p>An independent analysis by Nathan Crank, with assistance from Claude. Figures as of December 13, 2026. Cipher texts from the 1885 pamphlet <em>The Beale Papers</em> (via the Wikisource transcription and scan) cross-checked against a retyped copy in declassified NSA files. Key texts from Project Gutenberg, the Internet Archive, Wikisource, and the scanned books of the Library of Congress and the British Library. Word dates from Google Books Ngram. Coverage from period catalogs, including Rawson's <em>Index of Virginia Printing</em> and Hackett's list of best sellers. The searches and tests described here are complete as of that date; a few follow-up checks are listed under Next steps. It builds on the researchers, methods and collections named under <a href="#credits">Credits</a>; my thanks to all of them.</p>
-    <p>Research funded by eyeHear, LLC. Contact: <!--email_off--><a href="mailto:contact@bealecipher.com">contact@bealecipher.com</a><!--/email_off--></p>
+    <p>Research funded by eyeHear, LLC. Code and results: <a href="https://github.com/eyeHearLLC/BealeCipher" rel="noopener" target="_blank">GitHub</a>. Contact: <!--email_off--><a href="mailto:contact@bealecipher.com">contact@bealecipher.com</a><!--/email_off--></p>
     <p><a href="#/">Back to the start</a></p>
   </div>
 </footer>
@@ -3237,8 +3237,11 @@ const DIGS = [
   const film = $("#film-v"), cc = film.addTextTrack("captions", "English", "en"), VIDEOS = /*VIDEOS*/null;
   const filmNote = "Captions can be turned on in the player. A computer voice (Kokoro) reads it. The dated prints and photographs are real pictures of the time. The rest of the two films, the people, rooms and landscapes, is reconstruction; the shape of the Bedford County hills is real (USGS relief; streams and rail \u00a9 OpenStreetMap contributors).";
   let vid = null, part = 0;
+  // each part comes in two formats: AV1 keeps more of the picture, H.264 plays everywhere
+  const AV1 = 'video/mp4; codecs="av01.0.08M.10"';
+  let av1 = film.canPlayType(AV1) === "probably";
   const clockOf = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
-  function setFilm(v, i, play) {
+  function setFilm(v, i, play, at) {
     if (v !== vid) {
       vid = v; $("#film-lede").textContent = v.lede; film.setAttribute("aria-label", v.aria);
       [...$("#film-pick").children].forEach((b, k) => b.setAttribute("aria-pressed", VIDEOS[k] === v));
@@ -3247,16 +3250,21 @@ const DIGS = [
     }
     part = i; $("#film-note").textContent = filmNote;
     [...$("#film-parts").children].forEach((b, k) => b.setAttribute("aria-pressed", k === i));
-    if (i === 0 && !play) film.poster = v.poster; else film.removeAttribute("poster");
+    if (i === 0 && !play && !at) film.poster = v.poster; else film.removeAttribute("poster");
     const mode = cc.mode; cc.mode = "hidden"; while (cc.cues.length) cc.removeCue(cc.cues[0]);
     v.parts[i].cues.forEach(([a, b, t]) => cc.addCue(new VTTCue(a, b, t))); cc.mode = mode;
-    film.src = v.parts[i].src;
+    film.src = av1 && v.parts[i].av1 || v.parts[i].src;
+    if (at) film.currentTime = at;
     if (play) film.play().catch(() => {});
   }
   VIDEOS.forEach(v => { const b = H("button", { type: "button" }), n = H("b"), s = H("span"); n.textContent = v.name; s.textContent = v.sub; b.append(n, s); b.addEventListener("click", () => { if (v !== vid) setFilm(v, 0, false); }); $("#film-pick").append(b); });
   cc.mode = "disabled"; setFilm(VIDEOS[0], 0, false);
+  // a device can know AV1 and still be too slow for it
+  if (av1 && navigator.mediaCapabilities) navigator.mediaCapabilities.decodingInfo({ type: "file", video: { contentType: AV1, width: 1920, height: 1080, bitrate: 2500000, framerate: 30 } })
+    .then(r => { if (av1 && !(r.supported && r.smooth)) { av1 = false; if (film.paused && !film.currentTime) setFilm(vid, part, false); } }).catch(() => {});
+  let playing = false; film.addEventListener("play", () => { playing = true; }); film.addEventListener("pause", () => { if (!film.error) playing = false; });
   film.addEventListener("ended", () => { if (part + 1 < vid.parts.length) setFilm(vid, part + 1, true); });
-  film.addEventListener("error", () => { $("#film-note").textContent = "The video did not load. Reload the page to try again."; });
+  film.addEventListener("error", () => { if (av1) { av1 = false; setFilm(vid, part, playing, film.currentTime); return; } $("#film-note").textContent = "The video did not load. Reload the page to try again."; });
 
   // routing
   const suffix = " · The Beale Ciphers";

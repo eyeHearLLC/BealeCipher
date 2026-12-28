@@ -24,7 +24,7 @@ So try the same trick on page one, the page that says where. You get gibberish. 
 
 ## alpha The alphabet
 
-A, B, C, D, E, F, G, H, I, I, J, K, L, M, M, N, O. [beat 0.425] [pause 0.5]
+{A, B, C, D, E, F, G, H, I, I, J, K, L, M, M, N, O.|A B C D, E F G, H I I J K, L M M N O.} [run 0.72] [pause 0.5]
 
 By luck, that's one in {230|two hundred and thirty} trillion, at most. So somebody put the alphabet in the middle of a treasure map. Why? [pause 1.0]
 
@@ -48,4 +48,4 @@ So here's what I think. One real cipher, wrapped in a made-up story. I can't pro
 
 But if I'm right, it was never a map. [pause 0.7]
 
-The full investigation is online. Prove me wrong. [pause 5.0]
+The full investigation is online. Build on it, and help me make it more accurate. [pause 5.0]

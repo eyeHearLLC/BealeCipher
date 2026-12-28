@@ -1,4 +1,4 @@
-"""Fetch the videos named in site/src/videos.json into reports/artifact/video/, and check every checksum.
+"""Fetch the videos named in site/src/videos.json into site/video/, and check every checksum.
 
     python3 site/get_videos.py
 
@@ -9,6 +9,7 @@ alone; one that differs from the recorded version stops the script, because it m
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -16,11 +17,16 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = os.environ.get("GITHUB_REPOSITORY", "eyeHearLLC/BealeCipher")
-sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def sha(p):
+    with p.open("rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
 
 todo = []
 for name, v in json.loads((HERE / "src/videos.json").read_text())["videos"].items():
-    dest = HERE.parent / "reports/artifact" / name.lstrip("/")
+    dest = HERE / name.lstrip("/")
     if not dest.exists():
         todo.append((dest, v["sha256"]))
     elif sha(dest) != v["sha256"]:
@@ -34,5 +40,5 @@ with tempfile.TemporaryDirectory() as tmp:
         if sha(got) != want:
             sys.exit(f"{n}: wrong checksum")
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_bytes(got.read_bytes())
+        shutil.move(got, dest)
 print(f"{len(todo)} videos fetched, checksums right")
