@@ -291,14 +291,15 @@ def heldout():
             sim, P = model_sim(m, rng)
             X, Q = sim(rng.random((50_000, P)), seqs=True)
         else:
-            Q = np.array([M3.SIMS[m](rng, N, M3.PRIORS[m](rng, 2000)) for _ in range(50_000)], np.int64)
+            Q = [M3.SIMS[m](rng, N, M3.PRIORS[m](rng, 2000)) for _ in range(50_000)]
+            Q = np.array([q for q in Q if len(q) == N], np.int64)  # a scan can run out of letters: drop short ones
             X = np.array([B.stat_vec(q) for q in Q])
         d = dist(np.nan_to_num(X)[:, IDX], OBS[IDX])
         near = np.argsort(d)[:300]
         Fh = np.array([features(q) for q in Q[near]])
         inv = f(Fh) > 0
         right = inv if m.startswith("H") else ~inv
-        out[m] = {"truth": "invented" if m.startswith("H") else "genuine", "correct": round(float(right.mean()), 3),
+        out[m] = {"n_draws_full_length": len(Q), "truth": "invented" if m.startswith("H") else "genuine", "correct": round(float(right.mean()), 3),
                   "n_within_tol_3.5": int((d < TOL).sum()),
                   "distance_of_300_nearest_q50_max": [round(float(np.median(d[near])), 2), round(float(d[near].max()), 2)]}
     (W / "m890_heldout.json").write_text(json.dumps(out, indent=1))
