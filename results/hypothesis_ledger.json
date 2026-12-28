@@ -6050,17 +6050,37 @@
    "best_result": "R1 = 1 against a null of 0.34 +/- 0.58 (p lower 0.96)",
    "status": "too weak to decide",
    "status_basis": "control rate 0.00 (frozen before scoring)"
+  },
+  {
+   "id": "H308",
+   "family": "fabrication",
+   "ciphers": [
+    "B3"
+   ],
+   "hypothesis": "A genuine pair-avoiding encoder on a key numbered by letters (LT, LS) explains B3 as well as the invented-numbers model (F, Fx), on the project's 31-book period corpus.",
+   "method": "M8.89: preregistered rerun of the PR 4 pilot (reviews/2026-12/b3_letter_key.py, unchanged) with the project's corpus_streams.npz; importance-sampling ABC on 12 statistics (10 FIT + repeated pairs + 1-99 coverage), tolerance 3.0 primary; 23 held-out checks at two-sided p < 0.05; gate: >= 50% of LT/LS pseudo-ciphers favor genuine and >= 50% of F pseudo-ciphers favor invented.",
+   "coverage": "B3; 31-book period corpus as keys and plaintexts; models F, Fx, WT, LT, LS, LT0",
+   "statistic_threshold": "frozen plan data/derived/letter_key_rerun/frozen_plan.md (5212f40)",
+   "control_power": "gate failed: F pseudo-ciphers favor invented 0% (Fx 3.3%), LT/LS favor genuine 100%; the comparison calls invented numbers genuine",
+   "best_result": "log10 BF genuine/invented 1.58 (12 stats) and 1.39 (10 FIT) at 3.0, LT best; held-out failures F 3, Fx 2, LT 4, LS 2; LT0 control fails repeated pairs (p 0.0); 17% of F pseudo-ciphers score at or above B3",
+   "status": "too weak to decide",
+   "status_basis": "frozen power gate failed (F 0% < 50%)",
+   "source": "results/letter_key_rerun.md",
+   "date": "2026-12-28",
+   "updated": "2026-12-28",
+   "workstream": "M8.89",
+   "notes": "Run on Nathan's Mac by Remote Control. The plan left 'best letter-keyed model' undefined (LT by evidence, LS by fewest failures); moot because the gate failed. Implication: the PR 4 pilot's move to 'cannot decide' rests on the same uncalibrated comparison."
   }
  ],
  "summary": {
   "generated": "2026-12-28",
-  "n_rows": 298,
+  "n_rows": 299,
   "by_status": {
    "evidence against": 58,
    "closed": 96,
    "established": 1,
    "done": 22,
-   "too weak to decide": 114,
+   "too weak to decide": 115,
    "not excluded": 2,
    "untestable": 1,
    "excluded": 1,
@@ -6076,7 +6096,7 @@
    "key search": 100,
    "structure": 40,
    "key-free solving": 28,
-   "fabrication": 35,
+   "fabrication": 36,
    "authorship and dating": 10,
    "provenance": 8,
    "process": 7
@@ -6126,7 +6146,7 @@
    },
    "fabrication": {
     "closed": 8,
-    "too weak to decide": 14,
+    "too weak to decide": 15,
     "evidence against": 10,
     "excluded": 1,
     "not excluded": 1,
