@@ -8,7 +8,7 @@ Status: done (2026-12-28). M8.88, H306 and H307. Plan, controls and thresholds f
 
 ## Why this test
 
-The case that Cipher 3 is invented rests mostly on its repeated pairs: B3 has 2, and every genuine encoder modeled predicts 30–38 (`results/B3_fabrication_model.md`). The one genuine rival left standing is an encoder who deliberately never repeats a pair (H064, not excluded). No earlier test asked whether the pamphlet's author has that habit. Two of his sequences carry a known letter under every number, because both were built on his numbered Declaration: Cipher 2 and Cipher 1 part 1 (the alphabet walk). This is the first real-data, same-hand benchmark for the pair argument (compare H229, which found no outside cipher with B3's homophony).
+The case that Cipher 3 is invented rests mostly on its repeated pairs: B3 has 2, and genuine encoders with Cipher 2-like reuse predict 30–38 (`results/B3_fabrication_model.md`); a pair-avoiding encoder predicts 5–7 (H064). The one genuine rival left standing is an encoder who deliberately never repeats a pair (H064, not excluded). No earlier test asked whether the pamphlet's author has that habit. Two of his sequences carry a known letter under every number, because both were built on his numbered Declaration: Cipher 2 and Cipher 1 part 1 (the alphabet walk). This is the first real-data, same-hand benchmark for the pair argument (compare H229, which found no outside cipher with B3's homophony).
 
 ## Method
 
@@ -36,6 +36,7 @@ Scanning without the habit pushes R1 far above the null (mean 222 against B2's n
 
 ## What it means, and what it does not
 
+- This speaks to Cipher 3 only if one person used one method throughout. Cipher 3's drift (serial correlation 0.62 against Cipher 2's 0.05) already says its method differed, so the result is weaker evidence than it first looks.
 - For Cipher 3 to be a genuine cipher by the same hand, he would need a habit he did not use in his one known message. That narrows H064. It does not exclude it: he could have changed method, Cipher 3 could have a different encoder, and Cipher 2 has far fewer distinct numbers (0.24 per letter against B3's 0.43).
 - A call would not have told deliberate pair avoidance from homophone rotation; the question is moot, since no call was made.
 - Cipher 2's slight excess over chance (p 0.068) fits local work, such as reusing nearby numbers for repeated words. It was not a pre-registered claim.
