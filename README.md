@@ -1,5 +1,7 @@
 # Beale ciphers: a reproducible attack
 
+This research is ongoing. Everything here is my current best reading and may change as I test it. [See every change](https://github.com/eyeHearLLC/BealeCipher/commits/main).
+
 **Final verdict:** [results/final_verdict.md](results/final_verdict.md): one section per hypothesis family, with the band, power and coverage of each closure, and a per-closure unicity table. What counts as a find is fixed in [results/acceptance_rule.md](results/acceptance_rule.md); every hypothesis tested is in [results/hypothesis_ledger.md](results/hypothesis_ledger.md). Each milestone and workstream has a report in [results/](results/).
 
 ## Build on this
