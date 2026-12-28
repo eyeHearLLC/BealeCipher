@@ -15,7 +15,7 @@ for cut in ("short", "long"):
         q = dict(zip(L[0], r)); R[cut, f"{q['scene']} {q['shot']}"] = {k: v if k in ("scene", "place") else float(v) for k, v in q.items()}
 GROUP = {"title": "desk", "three": "desk", "plain": "desk", "night": "hollow", "down": "hollow", "seventeen": "dusk", "santafe": "dusk", "peak": "dusk", "town": "hotel", "own": "desk", "odds": "void", "ravine": "cave", "shaft": "cave"}
 TINTED = {"paper", "prints", "room", "stage"}                  # elsewhere the color is the scene's own: a green screen, water, dusk
-AS_IS = {("long", k) for k in ("library 4", "library 5", "dig 14", "dig 18")}
+AS_IS = {("long", k) for k in ("library 5", "library 6", "dig 14", "dig 18")}
 Y = lambda L: ((L + 16) / 116) ** 3
 
 

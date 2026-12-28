@@ -1,0 +1,553 @@
+{
+ "B3": {
+  "Z": -1.059948765401988,
+  "R1": 2,
+  "shuffle_mean": 4.1365,
+  "shuffle_sd": 2.0156634638748105,
+  "distinct_ratio": 0.4255663430420712
+ },
+ "prereg_hash_now": "665d530c2e56a5a0",
+ "prereg_hash_registered": "ccb1e3c0bc513cfa",
+ "source": "https://github.com/dbourdeau/cyphersolver @ f798bde92efb4d44289889c2d40dd465583ed1c9",
+ "primary": {
+  "rows": [
+   {
+    "target": "beylon1769",
+    "year": 1769,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "ratio": 0.477,
+    "Z": 9.797368441724236,
+    "R1": 26,
+    "shuffle_mean": 4.889,
+    "informative": true,
+    "Z_median_windows": 9.797368441724236
+   },
+   {
+    "target": "deboli1789",
+    "year": 1789,
+    "lang": "Polish",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.437,
+    "Z": 8.506045928824197,
+    "R1": 33,
+    "shuffle_mean": 8.947,
+    "informative": true,
+    "Z_median_windows": 12.332938719991429
+   },
+   {
+    "target": "duben1764",
+    "year": 1764,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "ratio": 0.298,
+    "Z": 15.064632346168121,
+    "R1": 84,
+    "shuffle_mean": 20.905,
+    "informative": true,
+    "Z_median_windows": 13.003221818651468
+   },
+   {
+    "target": "gravenreuth1804",
+    "year": 1804,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "ratio": 0.516,
+    "Z": 5.514379550306748,
+    "R1": 28,
+    "shuffle_mean": 10.9485,
+    "informative": true,
+    "Z_median_windows": 5.514379550306748
+   },
+   {
+    "target": "iberville1717",
+    "year": 1717,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "homophonic"
+    ],
+    "ratio": 0.371,
+    "Z": 20.13560892636334,
+    "R1": 63,
+    "shuffle_mean": 8.064,
+    "informative": true,
+    "Z_median_windows": 17.307616779311214
+   },
+   {
+    "target": "montcalm1758i",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.325,
+    "Z": 19.48950118629359,
+    "R1": 94,
+    "shuffle_mean": 18.8025,
+    "informative": true,
+    "Z_median_windows": 19.48950118629359
+   },
+   {
+    "target": "rakoczi1704",
+    "year": 1707,
+    "lang": "French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.411,
+    "Z": 8.925573726441298,
+    "R1": 30,
+    "shuffle_mean": 7.13,
+    "informative": true,
+    "Z_median_windows": 8.925573726441298
+   },
+   {
+    "target": "rudenschold1792",
+    "year": 1792,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "ratio": 0.346,
+    "Z": 17.08906085297925,
+    "R1": 75,
+    "shuffle_mean": 14.6685,
+    "informative": true,
+    "Z_median_windows": 17.08906085297925
+   },
+   {
+    "target": "sartine1775",
+    "year": 1775,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.353,
+    "Z": 15.752304390196958,
+    "R1": 72,
+    "shuffle_mean": 15.7195,
+    "informative": true,
+    "Z_median_windows": 15.752304390196958
+   },
+   {
+    "target": "stade1710",
+    "year": 1710,
+    "lang": "Swedish",
+    "types": [
+     "nomenclator",
+     "homophonic",
+     "syllabic"
+    ],
+    "ratio": 0.29,
+    "Z": 34.919755326303175,
+    "R1": 148,
+    "shuffle_mean": 17.4275,
+    "informative": true,
+    "Z_median_windows": 34.919755326303175
+   },
+   {
+    "target": "stauden1775",
+    "year": 1775,
+    "lang": "Swedish",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "ratio": 0.328,
+    "Z": 15.800928080766482,
+    "R1": 67,
+    "shuffle_mean": 13.4545,
+    "informative": true,
+    "Z_median_windows": 15.800928080766482
+   },
+   {
+    "target": "talleyrand1807",
+    "year": 1807,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "ratio": 0.494,
+    "Z": 14.870286247902863,
+    "R1": 32,
+    "shuffle_mean": 3.823,
+    "informative": true,
+    "Z_median_windows": 14.870286247902863
+   },
+   {
+    "target": "vaudreuil1760",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.29,
+    "Z": 12.659017415992393,
+    "R1": 93,
+    "shuffle_mean": 33.222,
+    "informative": true,
+    "Z_median_windows": 13.010781160830213
+   }
+  ],
+  "decision": {
+   "N": 13,
+   "k_at_or_below": 0,
+   "share_at_or_below": 0.0,
+   "p_rank": 0.07142857142857142,
+   "p_pred": 0.026845062174163284,
+   "ref_mean": 15.271112493866358,
+   "ref_sd": 7.357300887994471,
+   "outcome": "intermediate"
+  }
+ },
+ "secondary": {
+  "rows": [
+   {
+    "target": "affry1757",
+    "year": 1757,
+    "lang": "French",
+    "types": [
+     "nomenclator"
+    ],
+    "ratio": 0.432,
+    "Z": 9.996103036227382,
+    "R1": 37,
+    "shuffle_mean": 8.8085,
+    "informative": true,
+    "Z_median_windows": 11.013946787615964
+   },
+   {
+    "target": "beylon1769",
+    "year": 1769,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "ratio": 0.477,
+    "Z": 9.754349551294679,
+    "R1": 26,
+    "shuffle_mean": 4.9685,
+    "informative": true,
+    "Z_median_windows": 9.754349551294679
+   },
+   {
+    "target": "castelcicala1816",
+    "year": 1816,
+    "lang": "Italian",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "ratio": 0.523,
+    "Z": 15.892717324291516,
+    "R1": 31,
+    "shuffle_mean": 3.3005,
+    "informative": true,
+    "Z_median_windows": 16.062108750095472
+   },
+   {
+    "target": "charlesi1646nicholas",
+    "year": 1646,
+    "lang": "English",
+    "types": [
+     "homophonic",
+     "nomenclator"
+    ],
+    "ratio": 0.369,
+    "Z": 5.930505748920201,
+    "R1": 24,
+    "shuffle_mean": 7.764,
+    "informative": true,
+    "Z_median_windows": 5.930505748920201
+   },
+   {
+    "target": "deboli1789",
+    "year": 1789,
+    "lang": "Polish",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.443,
+    "Z": 16.272446416990757,
+    "R1": 54,
+    "shuffle_mean": 8.641,
+    "informative": true,
+    "Z_median_windows": 12.014285324987926
+   },
+   {
+    "target": "duben1764",
+    "year": 1764,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "ratio": 0.367,
+    "Z": 8.741155160775023,
+    "R1": 38,
+    "shuffle_mean": 10.939,
+    "informative": true,
+    "Z_median_windows": 8.708266340399328
+   },
+   {
+    "target": "geertruidenberg",
+    "year": 1710,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "ratio": 0.434,
+    "Z": 9.82236738579562,
+    "R1": 22,
+    "shuffle_mean": 3.427,
+    "informative": true,
+    "Z_median_windows": 9.82236738579562
+   },
+   {
+    "target": "grasse1779",
+    "year": 1779,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "ratio": 0.348,
+    "Z": 19.303662852715263,
+    "R1": 100,
+    "shuffle_mean": 20.6715,
+    "informative": true,
+    "Z_median_windows": 28.0642086918542
+   },
+   {
+    "target": "grassebouille1779",
+    "year": 1779,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "homophonic",
+     "nomenclator"
+    ],
+    "ratio": 0.335,
+    "Z": 20.817958260509347,
+    "R1": 104,
+    "shuffle_mean": 21.002,
+    "informative": true,
+    "Z_median_windows": 20.817958260509347
+   },
+   {
+    "target": "gravenreuth1804",
+    "year": 1804,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "ratio": 0.516,
+    "Z": 5.679381950089411,
+    "R1": 28,
+    "shuffle_mean": 10.838,
+    "informative": true,
+    "Z_median_windows": 5.679381950089411
+   },
+   {
+    "target": "iberville1717",
+    "year": 1717,
+    "lang": "French",
+    "types": [
+     "nomenclator",
+     "homophonic"
+    ],
+    "ratio": 0.371,
+    "Z": 20.05606742858158,
+    "R1": 63,
+    "shuffle_mean": 8.147,
+    "informative": true,
+    "Z_median_windows": 16.861911085275466
+   },
+   {
+    "target": "montcalm1758i",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.325,
+    "Z": 18.99580992823011,
+    "R1": 94,
+    "shuffle_mean": 18.891,
+    "informative": true,
+    "Z_median_windows": 18.99580992823011
+   },
+   {
+    "target": "munich1757",
+    "year": 1757,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator"
+    ],
+    "ratio": 0.434,
+    "Z": 13.549973050477659,
+    "R1": 34,
+    "shuffle_mean": 4.844,
+    "informative": true,
+    "Z_median_windows": 13.549973050477659
+   },
+   {
+    "target": "oginski1772",
+    "year": 1772,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "ratio": 0.453,
+    "Z": 7.13545605462179,
+    "R1": 44,
+    "shuffle_mean": 17.6195,
+    "informative": true,
+    "Z_median_windows": 7.13545605462179
+   },
+   {
+    "target": "rakoczi1704",
+    "year": 1707,
+    "lang": "French",
+    "types": [
+     "homophonic",
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.411,
+    "Z": 8.933159602000844,
+    "R1": 30,
+    "shuffle_mean": 7.1765,
+    "informative": true,
+    "Z_median_windows": 8.933159602000844
+   },
+   {
+    "target": "rudenschold1792",
+    "year": 1792,
+    "lang": "French",
+    "types": [
+     "code",
+     "nomenclator",
+     "syllabic"
+    ],
+    "ratio": 0.346,
+    "Z": 17.3831836355695,
+    "R1": 75,
+    "shuffle_mean": 14.8405,
+    "informative": true,
+    "Z_median_windows": 17.3831836355695
+   },
+   {
+    "target": "sartine1775",
+    "year": 1775,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.375,
+    "Z": 11.364816253326364,
+    "R1": 52,
+    "shuffle_mean": 13.4525,
+    "informative": true,
+    "Z_median_windows": 14.264697611130064
+   },
+   {
+    "target": "stauden1775",
+    "year": 1775,
+    "lang": "Swedish",
+    "types": [
+     "nomenclator",
+     "syllabic",
+     "homophonic"
+    ],
+    "ratio": 0.328,
+    "Z": 15.667089388630846,
+    "R1": 67,
+    "shuffle_mean": 13.4525,
+    "informative": true,
+    "Z_median_windows": 15.667089388630846
+   },
+   {
+    "target": "talleyrand1807",
+    "year": 1807,
+    "lang": "French",
+    "types": [
+     "code",
+     "syllabic",
+     "homophonic"
+    ],
+    "ratio": 0.494,
+    "Z": 15.227160307823542,
+    "R1": 32,
+    "shuffle_mean": 3.8425,
+    "informative": true,
+    "Z_median_windows": 15.227160307823542
+   },
+   {
+    "target": "vaudreuil1760",
+    "year": 1759,
+    "lang": "French",
+    "types": [
+     "syllabic",
+     "nomenclator"
+    ],
+    "ratio": 0.29,
+    "Z": 12.390654573675391,
+    "R1": 93,
+    "shuffle_mean": 33.3025,
+    "informative": true,
+    "Z_median_windows": 13.05583252756042
+   }
+  ],
+  "decision": {
+   "N": 20,
+   "k_at_or_below": 0,
+   "share_at_or_below": 0.0,
+   "p_rank": 0.047619047619047616,
+   "p_pred": 0.004861706040891586,
+   "ref_mean": 13.145700895527341,
+   "ref_sd": 4.824139558143909,
+   "outcome": "outside"
+  }
+ }
+}

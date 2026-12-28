@@ -9951,7 +9951,7 @@
   "how": [
    "The genuine encoders in 'Could a genuine encoder have made Cipher 3?' are all simulations. A central point there is that Cipher 3 almost never repeats a pair of neighboring numbers. Would real people encoding real messages by hand ever do the same?",
    "The measure is the <em>pair excess</em>: count the number pairs that occur more than once, then compare with 2,000 shuffles of the same numbers and express the difference as z. A genuine encoder repeats the letter pairs of his message, so his pair excess is above zero. An inventor has no letter pairs to repeat. The measure needs no key and no plaintext, so it can be computed the same way for Cipher 3 and for any real cipher.",
-   "The rule was fixed before any real cipher was obtained. The yardstick set must be real hand-made messages with known plaintext and a share of different numbers close to Cipher 3's (between two-thirds and one and a half times as large). At least 8 are needed. With fewer, the outcome is 'too few' and nothing is claimed."
+   "The rule was fixed before any real cipher was obtained, and its selection steps for this collection were fixed before any was scored. The yardstick set must be real hand-made messages, fully read, one per key, with a share of different numbers close to Cipher 3's (between two-thirds and one and a half times as large). At least 8 are needed. To call Cipher 3 different from real ciphers, it must also fall far enough below them: a prediction p under 0.01."
   ],
   "blocks": [
    {
@@ -9959,7 +9959,7 @@
     "title": "Pair excess: how many more repeated pairs than in shuffled copies",
     "unit": "z",
     "min": -3,
-    "max": 17,
+    "max": 36,
     "higher": false,
     "rows": [
      {
@@ -10016,6 +10016,26 @@
       ]
      },
      {
+      "label": "13 matched real ciphers, 1707–1807",
+      "marks": [
+       {
+        "v": 5.51,
+        "k": "other",
+        "label": "lowest +5.51"
+       },
+       {
+        "v": 15.06,
+        "k": "other",
+        "label": "middle +15.06"
+       },
+       {
+        "v": 34.92,
+        "k": "other",
+        "label": "highest +34.92"
+       }
+      ]
+     },
+     {
       "label": "Portuguese letter of 1649 (real)",
       "marks": [
        {
@@ -10056,7 +10076,7 @@
       ]
      }
     ],
-    "note": "Shaded ranges hold the middle 90% of simulated ciphers (for the genuine encoders, across four models). The four real ciphers long enough to score at this length are for color only. Each uses far fewer different symbols than Cipher 3 (4–14% of its length, against 43%), and the pair excess falls as that share rises. None is in the comparable band, so the test counts 0 matched messages.",
+    "note": "Shaded ranges hold the middle 90% of simulated ciphers (for the genuine encoders, across four models). The 13 matched ciphers are the test: none is at or below Cipher 3, and the prediction p is 0.027. The four real ciphers below them are for color only: each uses far fewer different symbols than Cipher 3 (4–14% of its length, against 43%).",
     "nullLabel": "middle 90% of simulated ciphers"
    },
    {
@@ -10088,6 +10108,11 @@
     ],
     "rows": [
      [
+      "Cyphersolver collection (Daniel Bourdeau)",
+      "104 different keys, 13 of them close enough to Cipher 3",
+      "yes"
+     ],
+     [
       "DECODE archive, numeric ciphers",
       "407 records listed",
       "2 public; the rest are open only to their uploaders"
@@ -10113,11 +10138,19 @@
       "yes"
      ]
     ],
-    "note": "The public files give five homophonic specimens, all with far fewer different symbols than Cipher 3. No public cipher with Cipher 3's share of different symbols and a known plaintext was found, so the test was closed as 'too few'."
+    "note": "The 13 come from the Cyphersolver collection, whose text is under the CC BY 4.0 license. They are nomenclators and homophonic tables, mostly French, with three in Swedish or Polish. The other public files give five homophonic specimens, all with far fewer different symbols than Cipher 3."
    }
   ],
-  "limits": "Too few real messages: the pre-set test returns 'too few' and nothing is claimed either way. Only reuse can be checked like this: step sizes and drift have no real comparator other than Cipher 2. Cipher 1's second part cannot be tested, because its numbers repeat so rarely that even shuffled copies hold only about 0.5 repeated pairs.",
+  "limits": "The outcome sits between the two calls the rule allows, so nothing is claimed. None of the 13 is a book cipher, and a book cipher made by scanning a text could behave differently. Most of their readings were made with AI and checked by people; the measure uses only the numbers. An encoder who deliberately avoids repeating pairs is not excluded. Only reuse can be checked like this: step sizes and drift have no real comparator other than Cipher 2. Cipher 1's second part cannot be tested, because its numbers repeat so rarely that even shuffled copies hold only about 0.5 repeated pairs.",
   "src": [
+   {
+    "f": "results/h229_cyphersolver.md",
+    "s": "Result; What it means"
+   },
+   {
+    "f": "results/h229_cyphersolver.json",
+    "s": "primary"
+   },
    {
     "f": "results/genuine_benchmarks.md",
     "s": "status line; Bottom line; §1; §3; §4; §5"
@@ -10157,9 +10190,9 @@
     "where": "§4 Simulated sequences table, row F"
    },
    {
-    "claim": "0 matched messages; outcome too few",
-    "f": "results/genuine_benchmarks.json",
-    "where": "score.decisions['B3@618'].matched.N = 0, ['B3@300'].matched.N = 0; score.primary_outcome 'too_few'"
+    "claim": "13 matched, Z +5.51 to +34.92, median 15.06; none at or below Cipher 3; prediction p 0.027; outcome intermediate",
+    "f": "results/h229_cyphersolver.json",
+    "where": "primary.rows, primary.decision"
    },
    {
     "claim": "power 61 / 86 / 98% for 8 / 15 / 30; false alarm 0.2–0.25%",
@@ -10187,9 +10220,14 @@
     "where": "Bottom line, 'What exists' table; Where it landed, 'Other routes surveyed' (DECODE's own description)"
    },
    {
-    "claim": "five homophonic specimens, none in Cipher 3's band; closed as too few",
+    "claim": "the first five homophonic specimens, none in Cipher 3's band",
     "f": "results/genuine_benchmarks.md",
     "where": "status line; Where it landed, first bullet"
+   },
+   {
+    "claim": "104 key groups; selection rules frozen before scoring",
+    "f": "data/derived/h229_cyphersolver/amendment2.md",
+    "where": "whole; results/h229_cyphersolver.md, What was done"
    }
   ]
  },

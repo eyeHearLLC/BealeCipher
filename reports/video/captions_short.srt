@@ -55,69 +55,73 @@ You get gibberish. Until this.
 A, B, C, D, E, F, G, H, I, I, J, K, L, M, M, N, O.
 
 15
-00:00:59,624 --> 00:01:03,864
-By luck, that's one in 230 trillion, at most.
+00:00:59,624 --> 00:01:02,289
+The odds of seventeen letters landing in order
 
 16
-00:01:03,874 --> 00:01:07,999
-So somebody put the alphabet in the middle of a treasure map. Why?
+00:01:02,299 --> 00:01:05,589
+by luck are less than one in ten million.
 
 17
-00:01:09,854 --> 00:01:13,694
-Well, imagine you have a page to fill, and no message.
+00:01:05,599 --> 00:01:09,779
+So somebody put the alphabet in the middle of a treasure map. Why?
 
 18
-00:01:13,704 --> 00:01:16,569
-The easy way is to go down the alphabet.
+00:01:11,634 --> 00:01:15,474
+Well, imagine you have a page to fill, and no message.
 
 19
-00:01:16,579 --> 00:01:19,894
-A word that starts with A. One with B.
+00:01:15,484 --> 00:01:18,349
+The easy way is to go down the alphabet.
 
 20
-00:01:19,904 --> 00:01:24,559
-One with C. Write down their numbers, and it looks exactly like a cipher.
+00:01:18,359 --> 00:01:21,674
+A word that starts with A. One with B.
 
 21
-00:01:25,189 --> 00:01:30,079
-And it only comes out clean if you copy the mistakes that page two's author made,
+00:01:21,684 --> 00:01:26,339
+One with C. Write down their numbers, and it looks exactly like a cipher.
 
 22
-00:01:30,089 --> 00:01:34,779
-counting the words. So it was made with the same marked-up Declaration.
+00:01:26,969 --> 00:01:31,859
+And it only comes out clean if you copy the mistakes that page two's author made,
 
 23
-00:01:36,024 --> 00:01:39,889
-Page three is supposed to list thirty men and their families.
+00:01:31,869 --> 00:01:36,559
+counting the words. So it was made with the same marked-up Declaration.
 
 24
-00:01:39,899 --> 00:01:42,439
-Written out in full, that list doesn't fit.
+00:01:37,804 --> 00:01:41,669
+Page three is supposed to list thirty men and their families.
 
 25
-00:01:42,923 --> 00:01:47,578
-I tried more than seventy thousand books as the key to the rest. Nothing.
+00:01:41,679 --> 00:01:44,219
+Written out in full, that list doesn't fit.
 
 26
-00:01:48,059 --> 00:01:53,574
-And the story opens in January 1820, with Robert Morriss running a hotel in
+00:01:44,703 --> 00:01:49,358
+I tried more than seventy thousand books as the key to the rest. Nothing.
 
 27
-00:01:53,584 --> 00:01:59,649
-Lynchburg. The first notice of him there that anyone has found is from 1823.
+00:01:49,839 --> 00:01:55,354
+And the story opens in January 1820, with Robert Morriss running a hotel in
 
 28
-00:02:01,019 --> 00:02:05,934
-So here's what I think. One real cipher, wrapped in a made-up story.
+00:01:55,364 --> 00:02:01,429
+Lynchburg. The first notice of him there that anyone has found is from 1823.
 
 29
-00:02:05,944 --> 00:02:10,629
-I can't prove it. More than half of page one still makes no sense to me.
+00:02:02,799 --> 00:02:07,714
+So here's what I think. One real cipher, wrapped in a made-up story.
 
 30
-00:02:11,155 --> 00:02:13,420
-But if I'm right, it was never a map.
+00:02:07,724 --> 00:02:12,409
+I can't prove it. More than half of page one still makes no sense to me.
 
 31
-00:02:14,245 --> 00:02:19,480
+00:02:12,935 --> 00:02:15,200
+But if I'm right, it was never a map.
+
+32
+00:02:16,025 --> 00:02:21,260
 The full investigation is online. Build on it, and help me make it more accurate.

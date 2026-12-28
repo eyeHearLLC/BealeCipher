@@ -233,7 +233,7 @@ pen(c.L(4) + .5, c.W(4, "i kept"), .7); music(c.L(4) - .1, c.L(5) - .2, "tension
 for k in range(22):
     clack(c.L(5) + .05 + k * .05, .6, -.6 + .05 * k)
 hit(c.L(5) + 1.15, .7); music(c.L(5) + 1.2, c.W(6, "but there's") - .2, "theme", .8, a=.6, r=.4)
-music(c.W(6, "somebody careful") - .1, c.b, "dread", .8, a=.5, r=1.0); pen(c.L(6), c.E(6), .6); down(c.W(7, "weak") - .05, 1.4, .8)
+music(c.W(6, "somebody careful") - .1, c.b, "dread", .8, a=.5, r=1.0); pen(c.L(6), c.E(6), .6); down(c.W(8, "weak") - .05, 1.4, .8)
 
 # ---- 16. make a solution -------------------------------------------------------------------------------------------
 c = S["solve"]
@@ -275,8 +275,8 @@ for k in range(4):
     beep(c.W(4, "i buried a coin") + .5 + k * .26, 1.2)
 for w in ("that idea is", "it's evidence", "the test is too"):
     clack(c.W(5, w), 1.0)
-pen(c.L(6) + .2, c.W(6, "ninety-five"), .8); music(c.L(6) - .1, c.L(7) - .1, "quest", .8, a=.5, r=.4)
-for w in ("ninety-five", "fifty-eight", "and a hundred"):
+pen(c.L(6) + .2, c.W(6, "roughly a third") - .1, .8); music(c.L(6) - .1, c.L(7) - .1, "quest", .8, a=.5, r=.4)
+for w in ("roughly a third", "about a fifth", "and more than a third"):
     clack(c.W(6, w), 1.0); tick(c.W(6, w) + .2, 1.0)
 down(c.L(7) + 1.0, 1.4, .6); music(c.L(7), c.b, "dread", .7, a=.8, r=.8)
 
@@ -293,20 +293,27 @@ music(c.W(5, "but the numbers") - .2, c.b, "dread", .8, a=.6, r=1.0)
 
 # ---- 20. words from the future -------------------------------------------------------------------------------------
 c = S["future"]
-paper(c.a + .2, .8); music(c.a, c.E(2) - .3, "warm", .85, a=.8, r=.5); hit(c.W(0, "eighteen"), .45)
-clock(c.E(2) + .1, c.L(3) - .25, 1.0)                         # can you see which one?
-swell(c.L(3) - .1, 1.3, .9); slam(c.L(3) - .1, 1.1)
-music(c.W(3, "the noun") - .1, c.L(4) - .2, "tension", .9, a=.5, r=.5)
-t0, t1 = c.W(3, "as a verb"), c.W(3, "eighteen forty-seven")
-for k in range(13):
-    tick(t0 + (t1 - t0) * k / 13, 1.0, -.2)
-hit(t1, .8)
-music(c.L(4) - .1, c.L(6) - .2, "quest", .8, a=.6, r=.6, start=2); hit(c.W(4, "improvised"), .6); hit(c.W(4, "eighteen fifties"), .5); hit(c.W(5, "objective point"), .6); hit(c.W(5, "eighteen sixty"), .5)
-clock(c.L(6) - .1, c.b - .3, 1.2)                             # the watch
+paper(c.a + .2, .8); music(c.a, c.L(2) - .2, "warm", .85, a=.8, r=.6); hit(c.W(0, "eighteen"), .45)
+swell(c.W(1, "everybody") - .1, 1.2, .5)
+music(c.L(2) - .1, c.W(2, "in eighteen twenty-two") - .1, "quest", .75, a=.5, r=.4)
+for k in range(40):
+    tick(c.W(2, "the words") + k * (c.W(2, "one thing") - c.W(2, "the words")) / 40, .6, -.6 + .03 * k)
+clock(c.E(2) - .1, c.L(3) - .15, .9)
+for k, w in enumerate(("stampeding", "grizzlies", "reliable", "financially", "improvised")):
+    hit(c.W(3, w), .55 + .05 * k); note(c.W(3, w), [0, 2, 3, 5, 7][k], .6)
+music(c.W(4, "an earlier version") - .1, c.W(4, "then i looked") - .15, "tension", .85, a=.5, r=.3); hit(c.W(4, "eighteen forty-seven"), .6)
+whoosh(c.W(4, "then i looked"), 1.6, .9, .3); hit(c.W(4, "eighteen twenty-three"), .6)
+music(c.W(4, "a first known") - .1, c.L(5) - .3, "wonder", .75, a=.5, r=.6)
+for k in range(51):
+    clack(c.W(5, "i checked") + .1 + k * .034, .45, -.6 + .012 * k)
+for w in ("most of them", "none had more"):
+    clack(c.W(5, w), .9)
+swell(c.W(5, "the letters have") - .1, 1.2, .8); hit(c.W(5, "the letters have"), .8)
+music(c.W(5, "the letters have"), c.b, "dread", .75, a=.5, r=1.0)
 
 # ---- 21. the record ------------------------------------------------------------------------------------------------
 c = S["record"]
-wind(c.a, c.L(2), 1.0); music(c.a + .1, c.L(2) - .3, "dark", .8, a=.8, r=.6); switch(c.W(1, "december") - .1, .7)
+wind(c.a, c.L(2), 1.0); music(c.a + .1, c.L(2) - .3, "dark", .8, a=.8, r=.6); switch(c.W(1, "is from") - .1, .7)
 fire(c.L(2) - .2, c.W(2, "but that was") - .1, 1.1); music(c.L(2) - .1, c.W(2, "but that was") - .2, "warm", .7, a=.6, r=.3)
 hoofs(c.W(2, "but that was"), c.E(2) + .2, .8); music(c.W(2, "but that was"), c.E(2) + .1, "tension", .9, a=.5, r=.2)
 music(c.L(4) - .1, c.L(5) - .3, "wonder", .85, a=.6, r=.6); fire(c.L(4) - .1, c.W(4, "two hundred"), .8); dig(c.W(4, "until the rush"), c.L(5) - .4, .7, .7)
@@ -324,7 +331,7 @@ for k in range(27):
 for k in range(24):
     tick(c.W(2, "i ran it") + k * .08, .6)
 swell(c.W(3, "was the man"), 1.6, .7); hit(c.W(3, "was the man"), .6)
-switch(c.L(4) - .3, .8); music(c.L(4) - .1, c.L(5) - .2, "tension", .7, a=.5, r=.6); pen(c.W(4, "and if he'd"), c.E(4), .9)
+switch(c.L(4) - .3, .8); music(c.L(4) - .1, c.L(5) - .2, "tension", .7, a=.5, r=.6); pen(c.W(4, "if he'd"), c.E(4), .9)
 music(c.L(5) - .1, c.b, "dread", .75, a=.6, r=1.0); down(c.W(5, "but nothing"), 1.4, .6)
 
 # ---- 23. what was on sale ------------------------------------------------------------------------------------------

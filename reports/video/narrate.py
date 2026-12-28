@@ -465,7 +465,7 @@ def stamp(t):
 def caption_chunks(text, limit=84):
     """Split a line into captions of at most two 42-character rows, at sentence or phrase ends where possible: (start, end) in text."""
     out, cur = [], None
-    for m in re.finditer(r"\S+", text):
+    for m in re.finditer(r"by luck are less than one in ten million\.|\S+", text):   # the number stays in one piece
         n = cur[1] - cur[0] if cur else 0
         if cur and (m.end() - cur[0] > limit or (n > 34 and text[cur[1] - 1] in ".?!:") or (n > 56 and text[cur[1] - 1] in ",;")):
             out.append(cur)
