@@ -30,7 +30,7 @@ SEED, DRAWS, REFS, ORDER, DISCOUNT = 20270105, 5, 30, 10, 0.75
 NQ, NK = 2701, 3968
 VARIANTS = ("impostors", "impostors+pronouns", "lambdag", "lambdag+pronouns")
 FS = {"impostors": "fw100", "impostors+pronouns": "fw100+pron"}
-GATE_AUC, MIN_BOOKS = 0.75, 20
+GATE_AUC, MIN_GROUPS = 0.75, 20
 MIXES = (0.25, 0.5, 0.75)
 ABBR = re.compile(r"\b(Mr|Mrs|Messrs|Dr|St|Mo|Va|Esq|Jr|Sr|Gen|Col|Capt|Lieut|Gov|Hon|Rev|No|Mt|Ft|viz|vs|etc|[A-Z])\.")
 
@@ -169,7 +169,7 @@ def scores(q, k, rng, skip=()):
 def one_book(a):
     book, seed = a
     rng = np.random.default_rng([SEED, seed])
-    out = {"pid": book["pid"], "kind": book["kind"], "author": book["author"], "plain": [], "mixed": {str(m): [] for m in MIXES}}
+    out = {"pid": book["pid"], "kind": book["kind"], "group": book["group"], "plain": [], "mixed": {str(m): [] for m in MIXES}}
     for i, (q, k) in enumerate(draws(book, rng)):
         out["plain"].append(scores(q, k, rng, book["skip"]))
         if book["kind"] == "genuine" and i < 2:
@@ -200,9 +200,12 @@ def table(books, v):
     x, y, w = [], [], []
     for k, lab in (("invented", 1), ("genuine", 0)):
         bs = [b for b in books if b["kind"] == k]
+        size = defaultdict(int)
         for b in bs:
+            size[b["group"]] += len(b["plain"])
+        for b in bs:                                       # every group weighs the same within its kind
             for d in b["plain"]:
-                x.append(d[v]), y.append(lab), w.append(50 / len(bs) / len(b["plain"]))
+                x.append(d[v]), y.append(lab), w.append(50 / len(size) / size[b["group"]])
     return map(np.array, (x, y, w))
 
 
@@ -214,16 +217,16 @@ def auc(books, v):
 
 
 def resample(books, rng):
-    """Whole authors, within each kind, so that several books by one writer count once."""
+    """Whole groups (books that share a narrator or a letter writer), within each kind."""
     out = []
     for k in ("invented", "genuine"):
         g = defaultdict(list)
         for b in books:
             if b["kind"] == k:
-                g[b["author"]].append(b)
+                g[b["group"]].append(b)
         names = sorted(g)
-        for i in rng.integers(len(names), size=len(names)):
-            out += g[names[i]]
+        for j, i in enumerate(rng.integers(len(names), size=len(names))):
+            out += [{**b, "group": j} for b in g[names[i]]]
     return out
 
 
@@ -239,18 +242,26 @@ def main():
         books = []
         for i, r in enumerate(rows):
             b = json.loads((work / "books" / f"{r['pid']}.json").read_text())
-            books.append(({"pid": r["pid"], "kind": r["kind"], "author": r["author"], "skip": r["skip"].split(),
-                           "letters": b["letters"], "narrative": b["narrative"]}, i))
+            bad = {int(x) for x in r["drop_letters"].split()}
+            let = [x for n, x in enumerate(b["letters"], 1) if n not in bad]
+            nl, nn = (sum(len(re.findall(r"[a-z]+(?:'[a-z]+)*", x.lower().replace("’", "'"))) for x in y)
+                      for y in (let, b["narrative"]))
+            if nl < NQ or nn < NK:
+                print("left out, too short:", r["pid"], nl, nn)
+                continue
+            books.append(({"pid": r["pid"], "kind": r["kind"], "group": r["group"], "skip": r["skip"].split(),
+                           "letters": let, "narrative": b["narrative"]}, i))
         with Pool(6, setup, (root,)) as p:
             res = []
             for n, x in enumerate(p.imap_unordered(one_book, books)):
                 res.append(x)
                 if n % 10 == 9:
                     print(n + 1, "of", len(books), flush=True)
-        rep = {"n": {k: sum(b["kind"] == k for b in res) for k in ("invented", "genuine")},
+        rep = {"n": {k: len({b["group"] for b in res if b["kind"] == k}) for k in ("invented", "genuine")},
+               "n_books": {k: sum(b["kind"] == k for b in res) for k in ("invented", "genuine")},
                "auc": {v: auc(res, v) for v in VARIANTS}, "books": res}
         cal.write_text(json.dumps(rep))
-        print(rep["n"], rep["auc"])
+        print(rep["n"], rep["n_books"], rep["auc"])
         return
     c = json.loads(cal.read_text())
     books, rng = c["books"], np.random.default_rng(SEED + 1)
@@ -263,7 +274,7 @@ def main():
         val = float(np.mean([r[v] for r in rows]))
         boot = [ratio(resample(books, rng), v, val, cap) for _ in range(1000)]
         g, inv = [[np.mean([d[v] for d in b["plain"]]) for b in books if b["kind"] == kd] for kd in ("genuine", "invented")]
-        out[v] = {"score": val, "auc": c["auc"][v], "passes_gate": c["auc"][v] >= GATE_AUC and cap >= MIN_BOOKS,
+        out[v] = {"score": val, "auc": c["auc"][v], "passes_gate": c["auc"][v] >= GATE_AUC and cap >= MIN_GROUPS,
                   "ratio": ratio(books, v, val, cap), "low5": float(np.quantile(boot, .05)), "high95": float(np.quantile(boot, .95)),
                   "genuine_books_at_or_above": int(np.sum(np.array(g) >= val)), "n_genuine": len(g),
                   "invented_books_at_or_above": int(np.sum(np.array(inv) >= val)), "n_invented": len(inv),

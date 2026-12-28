@@ -32,6 +32,8 @@ SPEECH = re.compile(r"[,.!?;—-][\"”]\s*(?:\w+\s+){0,3}?(?:said|says|replied|
                     r"|,\s*(?:said|replied|cried|answered|exclaimed) (?:he|she|I|Mr|Mrs|Miss|Lady|Lord|Sir|the)\b")
 DATELINE = re.compile(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December|"
                       r"Jan|Feb|Aug|Sept|Oct|Nov|Dec)\b\.?|\b1[678]\d\d\b")
+DIARY = re.compile(r"^[\s\"“'‘_*(]*(?:(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b|(?:Jan|Feb|Mar|Apr|May|June|July|Aug|Sep|Oct|Nov|Dec)"
+                   r"[a-z]*\.? \d|\d{1,2}(?:st|nd|rd|th)?[.,]? |1[678]\d\d\b)")
 SINGLE = re.compile(r"(?:^|[\s(—-])['‘][A-Z]")
 
 
@@ -104,7 +106,7 @@ def split(text):
         end = find_end(ps, i)
         if end is None:
             # quoted paragraphs never count as narrative, so only an unquoted letter can leak into it
-            doubtful.update(range(i, min(i + (3 if ps[i][1] else MAX_PARAS), len(ps))))
+            doubtful.update(range(i, min(i + (3 if ps[i][1] else 2 * MAX_PARAS), len(ps))))
             i += 1
             continue
         body = " ".join(ps[k][0] for k in range(i, end + 1))
@@ -114,8 +116,8 @@ def split(text):
         i = end + 1
     narr = []
     for k, (q, _, ind) in enumerate(ps):
-        if k in used or k in doubtful or ind or re.search(r"[\"“”]", q) or SINGLE.search(q):
-            continue                                                 # talk and quotations of either style
+        if k in used or k in doubtful or ind or re.search(r"[\"“”]", q) or SINGLE.search(q) or DIARY.match(q):
+            continue                                                 # talk, quotations of either style, diary entries
         w = tokens(q)
         if len(w) < 25 or q.upper() == q or {"you", "your", "yours"} & set(w):
             continue
