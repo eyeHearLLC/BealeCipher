@@ -19,3 +19,11 @@ Written and committed before any Z was computed on a cyphersolver specimen. The 
 **Reported apart.** Specimens that spell by letter or syllable (types include "homophonic" or "syllabic", or nomenclator kinds include "syllables") versus word codes (the rest). The primary call uses all primary-class specimens, as frozen; each subgroup's call is reported too, and the headline says if they disagree, because Cipher 3 as a book cipher works letter by letter.
 
 **Outcome text.** outside = real encoders do not produce B3's shortage of repeated pairs; within = they do, and the pair count and the reuse argument built on it must be dropped; intermediate = no claim.
+
+## Amendment 2b (2026-12-28), after parsing and before any Z
+
+- **One per key, tightened.** The `sibling_key` links missed shared keys that are plain from the files (vaudreuil1760 and vaudreuil1760b open with the same groups). So targets that share a name stem (letters before the year: deboli, montcalm, rakoczi, vaudreuil, paets ...) count as one key. The specimen is the one with the most parsed tokens that passes the parse check.
+- **Parse checks done.** Line labels (k.147r.01:, p347.01, f153r.1, 121.01), clear lines, `{...}` clear words, `[del:...]`, struck groups (`~`, `{struck}`) and marked fillers (gravenreuth's `Z` runs) are removed. Alternatives take the first reading. Each in-band specimen's parse now matches its profile count within 10%, except rakoczi1704, whose file is page 1 of the document. That page is used as the document's start, with a note. Exclusions and reasons are in `specimens_checked.json`.
+- **Window.** The primary set has 13 matched specimens at L = 618 (at least 8), so the frozen rule tests at 618. Only the 618 specimens were checked by eye, so L = 300 is not reported.
+- **Subgroups.** All 13 spell by letter or syllable under the amendment's definition. The word-code subgroup is empty, so no separate call is possible.
+- Only ids, ratios and first-window hashes are committed. The number sequences stay out of this repository.
