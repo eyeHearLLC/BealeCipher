@@ -72,6 +72,7 @@ Claims already in the table above are not repeated. "Scene" is the scene id in `
 | solve | A website sells the location for £2.4 million | Page, Appendix C, Pilgrim entry. The site is not named in the video | read |
 | library | Most alarms were books in other scripts with a page or two of English (2,840 of 2,957); most of the rest were lists (72) | `results/scan_triage.md` | read |
 | future | The noun *stampede* about 1834, the verb in 1847; *improvised* in the sense of tools, 1850s; *objective point*, 1863, called slang | `results/final_verdict.md` (H206, dated dictionaries) | read |
+| rest (short film) | The first notice of Morriss at a Lynchburg tavern or hotel that anyone has found is from 1823; the story opens there in January 1820 | `results/newspapers.md` (H211: the Lynchburg *Virginian*, September 26, 1823); the pamphlet, 1885 | read |
 | record | The first notice of Morriss at the hotel is of December 1823 | Page, citing Nickell | read |
 | record | An American trading party of 26 arrested by the Spanish in June 1817 (Chouteau and De Mun) | Page; `results/provenance_m818.md` | read |
 | record | Rumors of gold near Pike's Peak, no mining until 1858 | Page; `results/provenance_m818.md` | read |

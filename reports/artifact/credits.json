@@ -29,7 +29,7 @@
   "who": "Joe Nickell",
   "year": "1982",
   "concluded": "Argued that the pamphlet's author wrote Beale's letters: Robert Morriss was not tied to the Washington Hotel until 1823, and words such as ‘stampeding’ and ‘improvised’ are too late for 1822.",
-  "used": "His anachronism argument led to my calibrated test of the letters' vocabulary, which fits the 1880s rather than 1822, and dated dictionaries confirm ‘stampeding’ and the letters' sense of ‘improvised’ as late. My newspaper search found Morriss keeping the Washington Hotel in 1823–25, consistent with his date.",
+  "used": "His anachronism argument led to my calibrated test of the letters' vocabulary, which finds a larger share of post-1822 words than in any genuine passage of 1816–31, and the first OED has the letters' sense of ‘improvised’ as late. ‘Stampeding’ is weaker: the verb is on record from 1823. My newspaper search found Morriss keeping the Washington Hotel in 1823–25, consistent with his date.",
   "outcome": "confirmed",
   "src": [
    "https://www.jstor.org/stable/4248566",
@@ -589,7 +589,7 @@
   "who": "Murray's New English Dictionary (the first OED), and dictionaries by Webster, Worcester and Bartlett",
   "year": "1828–1919",
   "concluded": "Dictionaries with dated quotations or dated editions, showing when words and senses entered English.",
-  "used": "They confirm that ‘stampeding’, ‘objective point’ and ‘improvised’ in the sense Beale's letters use all postdate 1822.",
+  "used": "They date the letters' sense of ‘improvised’ to the 1850s. For ‘stampeding’ and ‘objective point’ newer sources go back earlier, to 1823 and 1846.",
   "outcome": "used",
   "src": [
    "https://archive.org/details/newenglishdictio04murruoft",

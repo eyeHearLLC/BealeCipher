@@ -3,7 +3,7 @@
     .venv/bin/python -I site/check.py                              the live site
     .venv/bin/python -I site/check.py http://127.0.0.1:8787        a local copy (wrangler dev)
     .venv/bin/python -I site/check.py --forward <other domain>     also check that the other domain forwards here
-    .venv/bin/python -I site/check.py --wait                       just after a deploy: give the new page up to 90 s to appear
+    .venv/bin/python -I site/check.py --wait                       just after a deploy: give the new page up to 90 s to appear, and the videos up to 2 minutes
 """
 import argparse
 import hashlib
@@ -24,7 +24,7 @@ DOMAIN = "bealecipher.com"  # also in build.py
 ap = argparse.ArgumentParser()
 ap.add_argument("base", nargs="?", default=f"https://{DOMAIN}")
 ap.add_argument("--forward", help="the domain that should forward to the site")
-ap.add_argument("--wait", action="store_true", help="wait up to 90 s for the new page to appear")
+ap.add_argument("--wait", action="store_true", help="wait for the new page and the new videos to appear")
 args = ap.parse_args()
 LIVE = args.base.startswith("https://")
 fails = 0
@@ -124,6 +124,21 @@ def check_video(i, path, v):
         add("video headers", h.get("x-content-type-options") == "nosniff" and h.get("cross-origin-resource-policy") == "same-origin" and "max-age=31536000" in h.get("strict-transport-security", ""))
     return out
 
+
+def videos_settled(limit=120, rounds=3):
+    """Just after an upload some of Cloudflare's servers still run the version before. Wait until every video gives its new
+    size, several rounds in a row. Running out of time is no failure here: the checks below decide."""
+    end, good = time.time() + limit, 0
+    while good < rounds and time.time() < end:
+        old = [p for p, v in manifest["videos"].items() if not ask(args.base + p, range="bytes=0-1")[1].get("content-range", "").endswith(f"/{v['size']}")]
+        good = 0 if old else good + 1
+        if old:
+            time.sleep(5)
+    return good >= rounds
+
+
+if args.wait and not videos_settled():
+    print("note: after 2 minutes some videos still came from the version before")
 
 with ThreadPoolExecutor(3) as pool:  # three at a time: quick, and light on the server and this computer
     for results in pool.map(lambda t: check_video(t[0], *t[1]), enumerate(manifest["videos"].items())):

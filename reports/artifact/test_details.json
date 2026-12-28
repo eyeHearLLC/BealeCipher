@@ -9492,7 +9492,9 @@
    "H183",
    "H185",
    "H189",
-   "H263"
+   "H263",
+   "H306",
+   "H308"
   ],
   "check": [
    {
@@ -10649,14 +10651,14 @@
      [
       "stampeding (verb)",
       "1856",
-      "noun before 1834; verb 1847–48",
-      "strongly late"
+      "verb 1823; with an object, as here, 1838",
+      "weakened"
      ],
      [
       "objective point",
       "1849",
-      "1863, called a slang phrase",
-      "strongly late"
+      "military term by 1846; called slang in 1863",
+      "weakened"
      ],
      [
       "improvised (made on the spot)",
@@ -10689,7 +10691,7 @@
       "not late"
      ]
     ],
-    "note": "No genuine use of any stampede form before 1823 turned up in the full-text search. The count below keeps the three words that the book count dates late and the dictionaries do not move earlier: stampeding, reliable and improvised. Grizzlies and financially are left out of it, and objective point is a phrase, which the count cannot see."
+    "note": "Corrected December 28, 2026: I had 1847 for the verb stampede and 1863 for objective point, both from the first OED. The count below keeps the three words that the book count dates late and that were not in print before 1822: stampeding, reliable and improvised. Grizzlies and financially are left out of it, and objective point is a phrase, which the count cannot see."
    },
    {
     "type": "scale",
@@ -10832,12 +10834,12 @@
     "where": "‘The words named in the literature’ table, FA primary; stylometry.md §7 table"
    },
    {
-    "claim": "dictionary dates: noun before 1834, verb 1847–48; 1863 slang phrase; 1850s sense; about 1850; Pike 1810; Burke 1795, Webster 1828",
+    "claim": "dictionary dates: 1863 slang phrase; 1850s sense; about 1850; Pike 1810; Burke 1795, Webster 1828 (H206). Stampede verb 1823 and 1838, objective point 1846: corrected 2026-12-28 from Etymonline, Merriam-Webster and Halleck (Gutenberg 16170)",
     "f": "results/provenance_m818.md",
-    "where": "Bottom line H206 bullets; H206 table"
+    "where": "Bottom line H206 bullets; H206 table; corrected dates are not in this file"
    },
    {
-    "claim": "strength labels: three strongly late, reliable moderately, grizzlies weakened, financially not anachronistic",
+    "claim": "strength labels: improvised strongly late, reliable moderately, grizzlies weakened, financially not anachronistic; stampeding and objective point lowered 2026-12-28",
     "f": "results/provenance_m818.md",
     "where": "H206 ‘What this means’, Net bullet; table Verdict column"
    },
