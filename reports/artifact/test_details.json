@@ -4476,7 +4476,7 @@
       "+1.1"
      ],
      [
-      "Cipher 2 and Cipher 1's first part (made from the same worksheet)",
+      "Cipher 2 and Cipher 1's first part (both use Beale's numbered Declaration)",
       "65",
       "45.8 ± 4.3",
       "+4.4"
@@ -4516,7 +4516,7 @@
     "note": "Pairs within 3 positions of each other, numbers 30 to 1000. The mild excess for Cipher 1's second part and Cipher 3 is about what their extra shared numbers imply. The shared pairs are scattered through both ciphers (rank correlation of their positions 0.01)."
    }
   ],
-  "limits": "Covers copying in order between Cipher 1's second part, Cipher 2 and Cipher 3, with a single planted control. The shared pool could be one key and table or one maker's favorite numbers; this test cannot say which. Another analyst’s overlap test puts the shared numbers of Ciphers 1 and 3 at z −0.4, and that disagreement is unresolved.",
+  "limits": "Covers copying in order between Cipher 1's second part, Cipher 2 and Cipher 3, with a single planted control. The shared pool could be one key and table or one maker's favorite numbers; this test cannot say which. Another analyst’s overlap test puts the shared numbers of Ciphers 1 and 3 at z −0.4. That measure cannot see shared numbers, so it does not contradict this one; my own excess is borderline.",
   "src": [
    {
     "f": "results/M7_report.md",
@@ -8588,7 +8588,7 @@
       "hi": 20
      }
     ],
-    "note": "The last row is why the uncorrected fiction scans are left out of the verdict: a key numbered on the printed book no longer lines up with a garbled scan. It was measured on matched pairs of an uncorrected scan and a clean copy of the same book. The six planted-key rows pool 1,200 keys each over the four collections; they count a key as found only if it is flagged and then passes the held-out-halves check, and following every English document instead of a shortlist of 300 raises these figures by 2 points at most. The last two rows are the later slip-tolerant passes over every English document: a scan that follows the slips itself, and a pass over every stream with a held-out-halves check built for slipped keys."
+    "note": "The 2% row is why the uncorrected fiction scans are left out of the verdict: a key numbered on the printed book no longer lines up with a garbled scan. It was measured on matched pairs of an uncorrected scan and a clean copy of the same book. The six planted-key rows pool 1,200 keys each over the four collections; they count a key as found only if it is flagged and then passes the held-out-halves check, and following every English document instead of a shortlist of 300 raises these figures by 2 points at most. The last two rows are the later slip-tolerant passes over every English document: a scan that follows the slips itself, and a pass over every stream with a held-out-halves check built for slipped keys."
    }
   ],
   "limits": "Ruled out for keys counted without slips on the copy searched (found 99–100% of the time), except the 1,655 uncorrected fiction scans, which are too weak to tell. For keys with Beale-like slips this first search finds a Cipher 3-shaped key 70% of the time at a 3% slip rate (evidence against) and 49% at the Declaration's 6.2% (too weak to tell), and a Cipher 1 part 2-shaped key 39% and 15% (too weak to tell). Later slip-tolerant passes over the same English documents, which also flagged nothing, raise Cipher 3 at Beale's slip rate to 62–65% (evidence against); Cipher 1's second part stays too weak to tell (17–20%). A key numbered on a different printing than the one searched is a separate cost (see the edition-drift card). Making of America, a large collection of 1850–77, was not searched.",
@@ -9858,7 +9858,7 @@
       "−1.67"
      ]
     ],
-    "note": "The repeat score is the log-odds of a repeat against chance: below zero means repeats are avoided. Genuine Cipher 2 has the habit too, so it marks one writer, not invention. 68–81% of the people avoid repeats more strongly than these texts do."
+    "note": "The repeat score is the log-odds of a repeat against chance: below zero means repeats are avoided. Genuine Cipher 2 has the habit too, so it is no sign of invention. 68–81% of the people avoid repeats more strongly than these texts do."
    },
    {
     "type": "facts",
@@ -10995,7 +10995,7 @@
     ]
    }
   ],
-  "limits": "Too weak to tell for Sherman: one text, in the wrong genre. Untestable for Ward and Hutter, who left no usable text. Sherman's other plays are known only from copyright lists and were not found online. The style test can recognize the narrator through the letters; it cannot name him.",
+  "limits": "Too weak to tell for Sherman: one text, in the wrong genre. Untestable for Ward and Hutter, who left no usable text. Sherman's other plays are known only from copyright lists and were not found online. The style test cannot tell one writer from two here, and it cannot name anyone.",
   "src": [
    {
     "f": "results/provenance_m818.md",
@@ -12651,7 +12651,7 @@
     ]
    }
   ],
-  "limits": "For the whole of Cipher 1, five texts (four newspaper issues and one volume of session laws) scored above the alarm level set in advance (5.56; the highest 6.74). None passed the held-out-halves check and none decodes to English, and a shuffled Cipher 1 that no key can fit scored as high over the same texts (four above the level, highest 6.91): that alarm level was set too low, so the crossings are what chance gives. Read at a level of 7.0, Cipher 1 is evidence against in the Virginia books (67%) and too weak to tell elsewhere. The 27 cleanest book scans (7 Virginia, 20 others) are ruled out for Cipher 3. The scanning error of the Virginia books was measured on few of their words. For the column-order reading, the full scan was to run only if a planted Cipher 3 key was found at least half the time; it was found 2% of the time, so no cipher was scored against the rebuilt text. Of six pages checked by eye, the reader placed the columns correctly on five. Repairing the words with a dictionary and letting the matcher jump at column breaks (M8.64) lifts a planted Cipher 3 key to 13 of 200 found (0.065), far below the 0.50 gate, so no real cipher was scored: too weak to decide. A fresh reading of 22 issues' page images with the same open-source engine the archive used (M8.83) misreads 7.8 words in 100 against the archive's 8.1, so a planted Cipher 3 key would be found 9% of the time and no bulk download was made. On 30 sample passages, Apple's text reader built into macOS misreads 4.1 words in 100 but rarely the first letter, and projects a planted Cipher 3 key found 68% of the time; Claude reading the images projects 92% (M8.85). Neither has read the papers, so the newspapers stay too weak to decide.",
+  "limits": "For the whole of Cipher 1, five texts (four newspaper issues and one volume of session laws) scored above the alarm level set in advance (5.56; the highest 6.74). None passed the held-out-halves check and none decodes to English, and a shuffled Cipher 1 that no key can fit scored as high over the same texts (four above the level, highest 6.91): that alarm level was set too low, so the crossings are what chance gives. Read at a level of 7.0, Cipher 1 is evidence against in the Virginia books (67%) and too weak to tell elsewhere. The 27 cleanest book scans (7 Virginia, 20 others) are ruled out for Cipher 3. The scanning error of the Virginia books was measured on few of their words. For the column-order reading, the full scan was to run only if a planted Cipher 3 key was found at least half the time; it was found 2% of the time, so no cipher was scored against the rebuilt text. Of six pages checked by eye, the reader placed the columns correctly on five. Repairing the words with a dictionary and letting the matcher jump at column breaks (M8.64) lifts a planted Cipher 3 key to 13 of 200 found (0.065), far below the 0.50 gate, so no real cipher was scored: too weak to decide. A fresh reading of 22 issues' page images with the same open-source engine the archive used (M8.83) misreads 7.8 words in 100 against the archive's 8.1, so a planted Cipher 3 key would be found 9% of the time and no bulk download was made. On 30 sample passages, Apple's text reader built into macOS misreads 4.1 words in 100 but rarely the first letter, and projects a planted Cipher 3 key found 68% of the time; Claude reading the images projects 92% (M8.85). Apple's reader has since read all 2,213 issues. On texts the papers really reprinted, it finds a planted key 32% of the time, so the newspapers stay too weak to tell. Claude has not read them.",
   "src": [
    {
     "f": "results/virginia_imprints.md",
@@ -13341,7 +13341,7 @@
     "note": "Early versions also called Beale “a 19th-century cowboy” and said “there are a lot of errors in the cipher, but the location is clear”, beside a note that the location was offered as-is. The refund was added in July 2025. “Within meters” and “encoded multiple times” cannot be tested without the text."
    }
   ],
-  "limits": "Evidence against. No key gives the phrase: ruled out for the Declaration and for cleanly counted keys among the 10,215 books, evidence against for keys counted with Beale's slips. The spellings count against it (“noe” ruled out, “sed” evidence against by the counting rule; read one by one, no period “sed” means “said”). As Cipher 3's opening, the phrase is evidence against. As Cipher 1's opening, the one that matters for the location, this test is too weak to tell, and no setting or score of the solver reaches even half power there, so the case on Cipher 1 rests on the key search and the spellings. Not covered: books I do not hold, reading rules that change from number to number (they accept almost any phrase), other places or spellings of the phrase. Twenty different numbers can be made to fit any phrase under some key, so the phrase alone can never count in his favor. Naming the key text would settle it in minutes.",
+  "limits": "Evidence against. No key I tried gives the phrase: ruled out for the Declaration and for cleanly counted keys among the 10,215 books, evidence against for keys counted with Beale's slips. The spellings count against it (“noe” ruled out, “sed” evidence against by the counting rule; read one by one, no period “sed” means “said”). As Cipher 3's opening, the phrase is evidence against. As Cipher 1's opening, the one that matters for the location, this test is too weak to tell, and no setting or score of the solver reaches even half power there, so the case on Cipher 1 rests on the key search and the spellings. Not covered: books I do not hold, reading rules that change from number to number (they accept almost any phrase), other places or spellings of the phrase. Twenty different numbers can be made to fit any phrase under some key, so the phrase alone can never count in his favor. Naming the key text would settle it in minutes.",
   "src": [
    {
     "f": "results/pilgrim_crib.md",
