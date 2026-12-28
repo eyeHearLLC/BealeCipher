@@ -14,7 +14,8 @@ random generation, adapted to Beale numbers: on drift-removed local deciles and 
     python3 reviews/2026-12/b3_letter_key.py SCRATCH setup          # NLTK keys (design); or copy the 31-book npz
     python3 beale/m890_recognizer.py SCRATCH sim F                  # and Fx WT LT LS
     python3 beale/m890_recognizer.py SCRATCH gate                   # design/test split, frozen selection, gate
-    python3 beale/m890_recognizer.py SCRATCH score                  # Cipher 3: refuses unless the gate passed
+    python3 beale/m890_recognizer.py SCRATCH stage2                 # on the 31-book corpus: fixed choice, gate again
+    python3 beale/m890_recognizer.py SCRATCH score                  # Cipher 3: refuses unless stage 2 passed
 """
 import json
 import sys
@@ -232,7 +233,7 @@ def learned(half, kind):
     sw = np.concatenate([np.full(len(half[m][0]), 1 / (len(INVENTED) if m in INVENTED else len(GENUINE)))
                          for m in half])
     if kind == "logistic":
-        clf = make_pipeline(StandardScaler(), LogisticRegression(C=1.0, max_iter=5000))
+        clf = make_pipeline(StandardScaler(), LogisticRegression(max_iter=5000))
         clf.fit(X, y, logisticregression__sample_weight=sw)
     else:
         clf = HistGradientBoostingClassifier(max_iter=300, learning_rate=0.05, random_state=890)
@@ -260,11 +261,56 @@ def gate():
     print(json.dumps(out, indent=1))
 
 
+def stage2():
+    """Stage 2: the stage-1 choice fixed (logistic regression on all 63), refit on this machine's design
+    half, gated once on its test half. Writes m890_stage2.json; B3 is not touched here."""
+    D, half = load()
+    _, f = learned(half, "logistic")
+    test = per_model_acc(f, 1, half)
+    out = {"accepted": {m: int(D[m]["n_accepted"]) for m in D}, "draws": {m: int(D[m]["n_draws"]) for m in D},
+           "chosen_fixed_from_stage1": f"logistic on all {len(NAMES)}",
+           "test_acc_per_model": {m: round(v, 3) for m, v in test.items()},
+           "test_n_per_model": {m: len(half[m][1]) for m in half},
+           "gate_pass": bool(min(test.values()) >= GATE and min(len(half[m][1]) for m in half) >= MIN_TEST)}
+    (W / "m890_stage2.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
 def score():
-    g = json.loads((W / "m890_gate.json").read_text())
+    """Only after a stage-2 pass (frozen plan). Amendment 1 (before Cipher 3 is scored): also report how
+    typical Cipher 3 is of the pseudo-ciphers, and make no call if its score lies outside every test score."""
+    g = json.loads((W / "m890_stage2.json").read_text())
     if not g["gate_pass"]:
-        sys.exit("gate failed: Cipher 3 is not scored (frozen plan)")
-    raise SystemExit("score stage is written only after a pass, against the frozen plan")
+        sys.exit("stage-2 gate failed: Cipher 3 is not scored (frozen plan)")
+    D, half = load()
+    clf, f = learned(half, "logistic")
+    b3 = np.array([features(np.asarray(B.B3[:N], np.int64))])
+    s3 = float(f(b3)[0])
+    T = {m: f(half[m][1]) for m in half}
+    p_gen = float(np.mean([(T[m] >= s3).mean() for m in GENUINE]))
+    p_inv = float(np.mean([(T[m] <= s3).mean() for m in INVENTED]))
+    allt = np.concatenate([half[m][1] for m in half])
+    lo, hi = np.quantile(allt, 0.005, axis=0), np.quantile(allt, 0.995, axis=0)
+    outside = [NAMES[j] for j in range(len(NAMES)) if not lo[j] <= b3[0, j] <= hi[j]]
+    sc = np.concatenate(list(T.values()))
+    in_range = bool(sc.min() <= s3 <= sc.max())
+    lr = clf.named_steps["logisticregression"]
+    top = np.argsort(-np.abs(lr.coef_[0]))[:8]
+    if not in_range:
+        call = "out of range: no call"
+    elif p_gen <= 0.05:
+        call = "Cipher 3 looks invented to the recognizer (p_gen <= 0.05)"
+    elif p_inv <= 0.05:
+        call = "Cipher 3 looks genuine to the recognizer (p_inv <= 0.05)"
+    else:
+        call = "no call (neither p at or below 0.05)"
+    out = {"b3_score": round(s3, 4), "p_gen": round(p_gen, 4), "p_inv": round(p_inv, 4), "call": call,
+           "b3_in_range_of_test_scores": in_range, "features_outside_central_99pct": outside,
+           "test_score_quantiles": {m: np.round(np.quantile(T[m], [.05, .5, .95]), 3).tolist() for m in T},
+           "largest_standardized_weights": {NAMES[j]: round(float(lr.coef_[0][j]), 3) for j in top},
+           "b3_values_of_those": {NAMES[j]: round(float(b3[0, j]), 4) for j in top}}
+    (W / "m890_score.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
 
 
-{"sim": lambda: simulate(sys.argv[3]), "gate": gate, "score": score}[CMD]()
+{"sim": lambda: simulate(sys.argv[3]), "gate": gate, "stage2": stage2, "score": score}[CMD]()

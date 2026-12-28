@@ -26,3 +26,6 @@ The candidate with the highest lowest-per-model accuracy is chosen.
 - Otherwise: no change.
 
 **Limits stated in advance.** A pass shows that the recognizer tells our invention model from our genuine models, not that it recognizes real inventors. Only people inventing such numbers could show that (H196, excluded 2026-12-04). The genuine side is only the encoders we wrote.
+
+## Amendment 1 (2026-12-28, after the stage-1 gate, before Cipher 3 is scored anywhere)
+Stage 1 passed: a logistic regression on all 63 was chosen (cross-validated design minimum 0.93). On the test half it scored F 0.993, Fx 0.977, WT 1.000, LT 0.980 and LS 0.930 (`stage1_gate.json`). Stage 2 uses `stage2` (the same recipe refit on the 31-book design half, with no re-selection). Then `score`, which also reports two things. First, the 63 features on which Cipher 3 falls outside the central 99% of all test pseudo-ciphers. Second, the classifier's largest weights. If Cipher 3's score lies outside the range of every test score, the call is "out of range: no call". The C argument was dropped from LogisticRegression, a deprecation only, and the stage-1 numbers are unchanged.
