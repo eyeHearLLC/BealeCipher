@@ -26,7 +26,7 @@ So try the same trick on page one, the page that says where. You get gibberish. 
 
 {A, B, C, D, E, F, G, H, I, I, J, K, L, M, M, N, O.|A B C D, E F G, H I I J K, L M M N O.} [run 0.72] [pause 0.5]
 
-By luck, that's one in {230|two hundred and thirty} trillion, at most. So somebody put the alphabet in the middle of a treasure map. Why? [pause 1.0]
+The odds of seventeen letters landing in order by luck are less than one in ten million. So somebody put the alphabet in the middle of a treasure map. Why? [pause 1.0]
 
 ## why The easy way to fill a page
 

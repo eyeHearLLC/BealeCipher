@@ -13,7 +13,7 @@ One row per claim, in the order of the script. The first table was made for the 
 | slips | 759 of 763 right with Beale's numbering; 448 with a plain count | `results/M1_report.md` section 3 | recomputed |
 | alphabet | 17 letters in order from the 188th number | `results/M5_report.md` | recomputed |
 | alphabet | Jim Gillogly, 1980 | `results/M5_report.md`; page, credits | read |
-| alphabet | At most once in 230 trillion tries | P ≤ 4.4 × 10⁻¹⁵, `results/M5_report.md`. It is for one run picked out after seeing it (`results/methods_audit.md`) | read |
+| alphabet | Seventeen letters in order by luck: less than once in 10 million, the cautious figure | Page, "The alphabet": any 17 letters in order, whatever their spread | read |
 | pieces | 34% against 13% | Page, caption of the alphabet-walk figure | recomputed |
 | pieces | 363 numberings, one stands out | `results/b1_numbering_tail.json` (z 10.0, next best 3.2); H305 | recomputed |
 | pieces | Looks like running through the alphabet, not a message | An inference, not a rated claim. `results/lapse_models.md`: a planned alphabet and a long lapse cannot be told apart | read |
@@ -29,16 +29,16 @@ One row per claim, in the order of the script. The first table was made for the 
 | search | The usual count misses a key hidden in *Moby-Dick* | Page, figure "The hyphen problem" | read |
 | search | 2,957 alarms, all explained | `results/scan_triage.md` | read |
 | method | 80% and 50% lines | `results/acceptance_rule.md` | read |
-| method | 296 ideas: 95 ruled out, 58 evidence against, 113 too weak | `results/hypothesis_ledger.json` (the other 30 rows have another status, mostly "done": groundwork, not a verdict on an idea) | recomputed |
+| method | About 300 ideas: roughly a third ruled out, about a fifth evidence against, more than a third too weak | `results/hypothesis_ledger.json`: 299 rows, 96, 58 and 115 (the other 30 rows have another status, mostly "done": groundwork, not a verdict on an idea) | recomputed |
 | limits | Most of the most-read books of 1822 | `results/coverage_estimate.md`: 12 to 15 of the 15 most reprinted | read |
 | limits | 10 of 200 Virginia titles | `results/final_verdict.md`, coverage table | read |
 | limits | 37% for Cipher 3 and 4% for the rest of Cipher 1 | `results/final_verdict.md`: a slipped key on an edition printed up to 1849, 0.37 and 0.04 (`results/pairs_phase3.md`) | read |
 | letters | 54 American writers of the period | `results/stylometry.md`, the pool | read |
 | letters | The narrator is closest 97 times in 100 | `results/stylometry.md`: ranked first in 97 of 100 draws. 52 of the 54 writers were in that ranking | read |
 | letters | Distances and the 0.55 line | Page, figure "How alike two passages are"; `results/stylometry.md` | read |
-| letters | *stampede* 1847, *improvised* 1850s, *objective point* 1863 | `results/final_verdict.md` (H206, dated dictionaries) | read |
+| letters | Five words still rare in 1822: *stampeding*, *grizzlies*, *reliable*, *financially*, *improvised*. The verb *stampede* is on record from 1823 | `results/anachronism.json`, `results/anachronism_sensitivity.md` | read |
 | letters | No gold mined there until 1858 | Page (Hollister, 1867); `results/provenance_m818.md` | read |
-| letters | One late word fewer | `results/anachronism_sensitivity.md` | read |
+| letters | 51 pieces of writing of the time: 33 with no late word, 15 with one, 2 with two, 1 with three; the letters have five | `results/anachronism.json` | recomputed |
 | verdict | Certain, very strong, moderate, weak, can't decide | `results/acceptance_rule.md` and the page's verdict | read |
 | mind | What would change my mind | Page, same heading | read |
 
@@ -71,9 +71,9 @@ Claims already in the table above are not repeated. "Scene" is the scene id in `
 | solve | The first 43 numbers of page three are all different; the invented sentence fixes 181 of 618; 317 is the first number and comes back at the 57th place | `film_data.js` | recomputed |
 | solve | A website sells the location for £2.4 million | Page, Appendix C, Pilgrim entry. The site is not named in the video | read |
 | library | Most alarms were books in other scripts with a page or two of English (2,840 of 2,957); most of the rest were lists (72) | `results/scan_triage.md` | read |
-| future | The noun *stampede* about 1834, the verb in 1847; *improvised* in the sense of tools, 1850s; *objective point*, 1863, called slang | `results/final_verdict.md` (H206, dated dictionaries) | read |
+| future | About 800 different words in the letters | `results/anachronism.md`: 794 word types | read |
 | rest (short film) | The first notice of Morriss at a Lynchburg tavern or hotel that anyone has found is from 1823; the story opens there in January 1820 | `results/newspapers.md` (H211: the Lynchburg *Virginian*, September 26, 1823); the pamphlet, 1885 | read |
-| record | The first notice of Morriss at the hotel is of December 1823 | Page, citing Nickell | read |
+| record | The first notice of Morriss there that anyone has found is from 1823 | `results/newspapers.md` (H211: the Lynchburg *Virginian*, September 26, 1823) | read |
 | record | An American trading party of 26 arrested by the Spanish in June 1817 (Chouteau and De Mun) | Page; `results/provenance_m818.md` | read |
 | record | Rumors of gold near Pike's Peak, no mining until 1858 | Page; `results/provenance_m818.md` | read |
 | market | 1869 *Frank Leslie's*, 1873 *Southern Magazine*, 1879 *Potter's American Monthly*: stories with a treasure cipher, all solved at the end | `research_notes/Beale pamphlet in its own time/newspapers_before_1880.md`, `handoff_to_coordinator.md` | read |

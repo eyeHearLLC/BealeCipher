@@ -38,7 +38,7 @@ H, I, I, J, K, [beat 0.5]
 
 L, M, M, N, O. [beat 0.5] [pause 1.0]
 
-The odds of a run like that turning up by luck are, at most, about one in {230|two hundred and thirty} trillion.
+The odds of seventeen letters landing in order by luck are less than one in ten million. And that's the cautious figure.
 
 So it isn't luck. Somebody put the alphabet in the middle of a treasure map. [pause 0.7]
 
@@ -164,7 +164,7 @@ He couldn't count. [speed 0.93] [pause 1.4]
 
 Here's a question. How many words is {"self-evident"?|self-evident?} [pause 2.4]
 
-Most people say one. Every earlier computer search that I know of said one. The man who made page two said two.
+Most people say one. Most earlier computer searches said one. The man who made page two said two.
 
 It sounds like nothing. But after that, every single number is off by one.
 
@@ -292,7 +292,9 @@ So I built a model of somebody making numbers up, with their eye drifting down a
 
 That sounds like case closed. But there's one person I can't rule out. Somebody careful, writing a real message, who never let himself repeat a pair.
 
-He'd leave a page a lot like this one. So my rating for {"page three is made up"|page three is made up} is: weak. It leans that way, and that's all I can say. [pause 0.8]
+He'd leave a page a lot like this one. Whoever wrote page two didn't work that way. But that's only one page, so I can't rule him out.
+
+So my rating for {"page three is made up"|page three is made up} is: weak. It leans that way, and that's all I can say. [pause 0.8]
 
 ## solve How to solve it in five minutes
 
@@ -350,9 +352,9 @@ So wherever I could, before I ran a test on Beale, I buried a coin. I hid a mess
 
 If it found mine at least {80|eighty} percent of the time, and found nothing in Beale, that idea is ruled out. Between {50|fifty} and {80|eighty}, it's evidence against. Below {50|fifty}, the test is too weak, and I have to say so.
 
-I kept a ledger of every idea: {296|two hundred and ninety-six} of them. {95|Ninety-five} are ruled out. {58|Fifty-eight} have evidence against them. And {113|a hundred and thirteen} are too weak to tell. [pause 0.6]
+I kept a ledger of every idea, about three hundred of them. Roughly a third are ruled out. About a fifth have evidence against them. And more than a third are too weak to tell. [pause 0.6]
 
-That last number is the one people leave out. More than a third of my ideas ended in, I don't know. [pause 0.8]
+That last number is the one people leave out. More than a hundred of my ideas ended in, I don't know. [pause 0.8]
 
 ## reach How far "no key" reaches
 
@@ -372,23 +374,23 @@ The numbers have told me about as much as they're going to. But the numbers were
 
 There were the letters. And the letters are dated {1822|eighteen twenty-two}.
 
-Here's a line from one of them. Keeping well together, they followed their trail for two weeks or more, securing many and stampeding the rest.
+Words have histories. A word can sit in a few books for years before everybody starts using it.
 
-One of those words has a problem. Can you see which one? [pause 3.4]
+So I took the words in the letters, about eight hundred of them, and looked for one thing. Words that were still rare in {1822|eighteen twenty-two}, and only caught on later. [pause 0.6]
 
-{"Stampeding."|Stampeding.} The noun turns up around {1834|eighteen thirty-four}. As a verb, the way Beale {uses|/jˈuzᵻz/} it, the first dated use I can find is {1847|eighteen forty-seven}. That's twenty-five years after the date on the letter.
+I found five. {"Stampeding."|Stampeding.} {"Grizzlies."|Grizzlies.} {"Reliable."|Reliable.} {"Financially."|Financially.} {"Improvised."|Improvised.} [pause 0.5]
 
-One word could be luck. Somebody has to say it first. But he also has his men working with tools they {"improvised."|improvised.} In that sense, the {1850s|eighteen fifties}.
+Be careful with any one of those. An earlier version of this film told you that nobody used {"stampede"|stampede} as a verb until {1847|eighteen forty-seven}. Then I looked harder. It's on record from {1823|eighteen twenty-three}. A first known date only tells you how far back somebody has looked. [pause 0.5]
 
-And he says that Santa Fe was their {"objective point."|objective point.} The first record of that is from {1863|eighteen sixty-three}, when it was called slang. [pause 0.5]
+What I can do is count. I checked {51|fifty-one} real pieces of writing from those years. Most of them had no words like that at all. None had more than three. The letters have five. [pause 0.7]
 
-It's like finding a wristwatch in an old oil painting. [pause 0.9]
+That leans my way. It doesn't prove it. [pause 0.9]
 
 ## record What the record says
 
 And it isn't only the words.
 
-The story opens in January {1820|eighteen twenty}, with Robert Morriss running the Washington Hotel. The first notice of him there that anyone has found is from December, {1823|eighteen twenty-three}.
+The story opens in January {1820|eighteen twenty}, with Robert Morriss running the Washington Hotel. The first notice of him there that anyone has found is from {1823|eighteen twenty-three}.
 
 Beale's thirty Americans spend the winter of {1817|eighteen seventeen} in Santa Fe, and {"nothing of interest"|nothing of interest} happens. But that was Spanish territory. That same June, the Spanish arrested an American trading party of twenty-six, seized their goods, and put them on trial in Santa Fe.
 
@@ -408,7 +410,7 @@ I compared Beale's letters with the pamphlet's narrator, the friend with no name
 
 {97|Ninety-seven} times out of a hundred, the closest match to Thomas Beale was the man who said he'd been handed Beale's letters. [pause 1.4]
 
-I rate that moderate, not strong. With one late word fewer, the letters would pass for genuine. And if he'd heavily rewritten some real letters, they'd look the same.
+I rate that moderate, not strong. If he'd heavily rewritten some real letters, they'd look the same.
 
 I can't tell you his name, either. James Ward put his on the copyright, and plenty of people have accused him. But nothing he wrote survives that's long enough to compare. [pause 0.8]
 
@@ -476,7 +478,7 @@ A book that turns page one or page three into English, and passes those rules.
 
 An original copy from {1885|eighteen eighty-five}, with different numbers in it. Two copies are reported to survive.
 
-Or a kind of cipher that leaves patterns like page three's, and still carries a message.
+Or a real message from that time, in a cipher that leaves patterns like page three's.
 
 Show me any one of those, and I'm wrong. [pause 0.9]
 
@@ -498,4 +500,4 @@ A, B, C. [beat 0.8] [pause 2.6]
 
 No statistic can prove that a hole in Bedford County is empty. But everything I did is online: every test, every number, and the people whose work this is built on.
 
-If you can prove me wrong, I'd love to hear it. [pause 10.0]
+So check it. Build on it. And help me make it more accurate. [pause 10.0]
