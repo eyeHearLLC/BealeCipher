@@ -18,12 +18,12 @@ Every outside source this project downloaded, copied or cached, with where it ca
 
 | Status | Sources |
 |---|---|
-| open license | 23 |
+| open license | 24 |
 | public domain | 36 |
 | copyrighted | 18 |
 | unknown | 11 |
 | mixed (public domain and open license) | 3 |
-| **total** | **91** |
+| **total** | **92** |
 
 ## Catalog
 
@@ -136,6 +136,7 @@ Item-level URLs, sizes and checksums are in the manifest named in `SOURCES.tsv` 
 | S89 | Internet Archive page images (JP2 zips) of the other 2,191 Alexandria and Petersburg newspaper issues, 1801-1810 (**M8.85** phase 2) | https://archive.org/download/ (identifiers in `data/raw/news_reader_p2.manifest.tsv`) | data/raw/news_reader_p2 (untracked) | retrieved 2026-12-14 to 2026-12-23 | 349,637,016,647 bytes (2,191 files) | **public domain** | US newspapers of 1801-1810; Internet Archive terms of use | yes, citing the identifiers |
 | S90 | American Stories (Dell et al. 2023) via Hugging Face, 1870–1879 archives (pamphlet-context research) | https://huggingface.co/datasets/dell-research-harvard/AmericanStories (revision 77e27fa69c4788dfaad1c9efd8a226d5a32d3e9a) | `data/raw/pamphlet_context_1870s` (archives deleted after the scan) and `data/raw/pamphlet_context_1870s.fetched.tsv` | 2026-12-23 | 24.3 GB (10) | **open license** | CC BY 4.0 (dataset card and LICENSE file); the underlying newspaper pages are public domain (Chronicling America, Library of Congress) | yes, with attribution (cite Dell et al. 2023, arXiv:2308.12477) |
 | S91 | Period pictures for the videos: 16 prints, maps and photographs, 1846–1973 | record page of each picture in `data/raw/period_photos.planned_manifest.tsv` | `data/raw/period_photos/` (untracked) and `data/raw/period_photos.fetched.tsv` | retrieved 2026-12-27 | 22,283,093 bytes (16 files) | **mixed**: public domain (15); **CC BY 4.0** (1) | Library of Congress, National Archives, National Gallery of Art, Internet Archive; the Univac room is by U.S. Army Natick. Each statement: `data/licenses/sources/period_photos_rights.md` | yes; the Univac room with credit to U.S. Army Natick |
+| S92 | Cyphersolver collection of solved historical ciphers (Daniel Bourdeau) | https://github.com/dbourdeau/cyphersolver (commit f798bde92efb4d44289889c2d40dd465583ed1c9) | not kept; ids, ratios and hashes in `data/derived/h229_cyphersolver/specimens_checked.json` | retrieved 2026-12-28 (approved 2026-12-28, after the download) | not recorded | **open license** | Code MIT; text and notes CC BY 4.0; manuscript images stay under their holders' terms (LICENSE and README at that commit) | yes, with attribution (text and notes); not the manuscript images |
 
 ## Re-obtaining sources whose folders lack per-item URLs
 

@@ -424,13 +424,13 @@
   "who": "Megyesi, Knight and colleagues (DECODE, Copiale, Borg)",
   "year": "2011–2022",
   "concluded": "Built the DECODE database of historical ciphers and keys, and published transcriptions and solutions of the Copiale and Borg ciphers.",
-  "used": "I used them to look for real hand-made ciphers to compare with Cipher 3. Real homophonic ciphers repeat number pairs more often than shuffled copies do, unlike Cipher 3, but too few comparable records are open to settle the question.",
+  "used": "I used them to look for real hand-made ciphers to compare with Cipher 3. Real homophonic ciphers repeat number pairs more often than shuffled copies do, unlike Cipher 3, but too few of their open records come close enough to Cipher 3 to compare. The matched test uses the Cyphersolver collection instead.",
   "outcome": "used",
   "src": [
    "https://de-crypt.org/decrypt-web/RecordsList",
    "https://www.su.se/english/research/research-catalogue/research-projects/d/decipherment-of-historical-manuscripts/the-copiale-cipher"
   ],
-  "evidence": "results/genuine_benchmarks.md (Bottom line; §1 sources); the work plan status list M8.13; results/hypothesis_ledger.md H229",
+  "evidence": "results/genuine_benchmarks.md (Bottom line; §1 sources); the work plan status list M8.13; results/h229_cyphersolver.md; results/hypothesis_ledger.md H229",
   "group": "method"
  },
  {
