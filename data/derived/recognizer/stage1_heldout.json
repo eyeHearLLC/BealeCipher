@@ -1,0 +1,52 @@
+{
+ "H_walk": {
+  "n_draws_full_length": 50000,
+  "truth": "invented",
+  "correct": 0.667,
+  "n_within_tol_3.5": 0,
+  "distance_of_300_nearest_q50_max": [
+   6.0,
+   6.43
+  ]
+ },
+ "H_doi": {
+  "n_draws_full_length": 50000,
+  "truth": "invented",
+  "correct": 0.763,
+  "n_within_tol_3.5": 0,
+  "distance_of_300_nearest_q50_max": [
+   6.39,
+   6.75
+  ]
+ },
+ "G_table": {
+  "n_draws_full_length": 50000,
+  "truth": "genuine",
+  "correct": 0.94,
+  "n_within_tol_3.5": 0,
+  "distance_of_300_nearest_q50_max": [
+   7.87,
+   8.13
+  ]
+ },
+ "G_scan": {
+  "n_draws_full_length": 49878,
+  "truth": "genuine",
+  "correct": 0.893,
+  "n_within_tol_3.5": 0,
+  "distance_of_300_nearest_q50_max": [
+   8.98,
+   9.4
+  ]
+ },
+ "LT0": {
+  "n_draws_full_length": 50000,
+  "truth": "genuine",
+  "correct": 0.693,
+  "n_within_tol_3.5": 36,
+  "distance_of_300_nearest_q50_max": [
+   3.93,
+   4.21
+  ]
+ }
+}
