@@ -80,6 +80,8 @@ em{font-style:italic}
 .hero h1{font-size:clamp(2.8rem,10vw,6.6rem);line-height:.95;letter-spacing:-.01em;margin:1.6rem 0 1.2rem}
 .hero h1 .the{display:block;font:400 .3em/1.2 var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin-bottom:.4em}
 .deck{max-width:52ch;font-size:clamp(1.06rem,2vw,1.22rem);line-height:1.6;margin:0 0 1rem}
+.answer{max-width:58ch;margin:0 0 1.1rem;padding:.9rem 1.1rem 1rem;background:var(--sheet);border-left:4px solid var(--accent);font-size:1.08rem;line-height:1.55;box-shadow:0 2px 6px var(--shadow)}
+.answer strong{display:block;font:400 .9rem/1.3 var(--type);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
 .deck-2{max-width:58ch;color:var(--ink-2);margin:0}
 .hero-cta{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.6rem}
 .btn{display:inline-flex;align-items:center;gap:.5rem;font:400 .9rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:.8rem 1.05rem;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:var(--sheet)}
@@ -87,12 +89,13 @@ em{font-style:italic}
 .btn:hover{transform:translateY(-1px)}
 .strip{margin-top:2.2rem;background-color:var(--sheet);border:1px solid var(--line);
   background-image:linear-gradient(color-mix(in srgb,var(--b1) 12%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--b1) 12%,transparent) 1px,transparent 1px);background-size:20px 20px}
+.strip.clip{padding-top:26px}
 .trace{display:grid;grid-template-columns:7.6rem minmax(0,1fr);align-items:center;border-top:1px dashed var(--line)}
 .trace:first-child{border-top:0}
 .trace > span{font:400 .78rem/1.35 var(--mono);color:var(--ink-2);padding:.45rem .6rem;text-transform:uppercase;letter-spacing:.04em;border-left:4px solid var(--c)}
 .trace svg{display:block;width:100%;height:clamp(50px,7.5vw,72px)}
 .ridge-note{font:400 .84rem/1.5 var(--mono);color:var(--ink-2);margin:.7rem 0 0}
-@media (max-width:520px){.trace{grid-template-columns:5.2rem minmax(0,1fr)}.cover .meta{padding-right:0;padding-top:3.2rem}}
+@media (max-width:520px){.trace{grid-template-columns:5.4rem minmax(0,1fr)}.trace > span{font-size:.7rem;letter-spacing:0;white-space:nowrap;padding-inline:.45rem .3rem}.cover .meta{padding-right:0;padding-top:.4rem}}
 
 /* ---------- the video ---------- */
 .film-wrap{padding-block:1.6rem .6rem}
@@ -120,8 +123,6 @@ em{font-style:italic}
 .gcard .meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.9rem;color:var(--ink-2);flex-wrap:wrap}
 .state{font:400 .8rem/1 var(--type);letter-spacing:.12em;text-transform:uppercase;padding:.3rem .5rem .22rem;border:2px solid currentColor;color:var(--ink-2);white-space:nowrap;transform:rotate(-3deg)}
 .state.read{color:var(--accent)}
-.verdict-teaser{position:relative;margin:2.4rem auto 0;padding:1.4rem 1.4rem 1.2rem;background:var(--sheet);font-size:1.05rem;box-shadow:0 3px 10px var(--shadow);transform:rotate(-.4deg);max-width:860px}
-.verdict-teaser::before{content:"";position:absolute;left:calc(50% - 45px);top:-11px;width:90px;height:22px;background:var(--tape);transform:rotate(-3deg)}
 .foreword{padding-block:1.6rem .4rem}
 .foreword .note{position:relative;margin:0 auto;padding:1.6rem clamp(1.1rem,4vw,2.2rem) 1.3rem;background:var(--sheet);box-shadow:0 3px 10px var(--shadow);transform:rotate(.3deg);max-width:760px}
 .foreword .note::before{content:"";position:absolute;left:calc(50% - 45px);top:-11px;width:90px;height:22px;background:var(--tape);transform:rotate(2deg)}
@@ -130,7 +131,6 @@ em{font-style:italic}
 .foreword p:last-child{margin-bottom:0}
 .foreword .sig{margin-top:1.1rem;text-align:right;font:400 1.05rem/1.3 var(--type);color:var(--ink)}
 @media (max-width:560px){.foreword .note{transform:none}}
-.verdict-teaser strong{display:block;font:400 .95rem/1.3 var(--type);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
 
 /* ---------- chapters ---------- */
 .chapter{padding-block:clamp(1.6rem,4vw,2.8rem)}
@@ -152,14 +152,11 @@ blockquote.plain footer{margin-top:.7rem;font:400 .85rem/1.4 var(--mono);color:v
 .bigstat .l{max-width:36ch;color:var(--ink-2);font-size:.98rem}
 
 /* exhibits */
-body{counter-reset:sec}
-.chapter:not(.guide){counter-increment:sec}
-.folder{counter-reset:exhibit}
 figure{margin:2.6rem 0}
 figcaption{font:400 .84rem/1.55 var(--mono);color:var(--ink-2);margin-top:.8rem}
 .panel{position:relative;background:var(--sheet);border:1px solid var(--rule);padding:clamp(16px,3vw,26px);min-width:0;box-shadow:0 2px 6px var(--shadow)}
-figure .panel{counter-increment:exhibit;padding-top:clamp(28px,4vw,36px)}
-figure .panel::before{content:"Exhibit " counter(sec,upper-roman) "-" counter(exhibit);position:absolute;right:12px;top:10px;font:400 .72rem/1 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+figure .panel{padding-top:clamp(28px,4vw,36px)}
+figure .panel[data-exhibit]::before{content:"Exhibit " attr(data-exhibit);position:absolute;right:12px;top:10px;font:400 .72rem/1 var(--type);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 figure .panel::after{content:"";position:absolute;left:24px;top:-14px;width:14px;height:42px;border:3px solid var(--clip);border-radius:8px;pointer-events:none}
 .fig-title{font:700 .95rem/1.35 var(--mono);text-transform:uppercase;letter-spacing:.02em;margin:0 0 .3rem;padding-right:6.5rem}
 .fig-sub{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
@@ -238,8 +235,8 @@ th.n{text-align:right}
 .decoder-note{font:400 .86rem/1.5 var(--mono);color:var(--ink-2);margin:0}
 
 /* alphabet run */
-.runline{font:400 clamp(1.9rem,7vw,4.4rem)/1.15 var(--type);letter-spacing:.08em;color:var(--ink);margin:1.8rem 0 .8rem;overflow-wrap:anywhere}
-.runline span{display:inline;background:linear-gradient(transparent 18%,var(--hi) 18%,var(--hi) 88%,transparent 88%);padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.runline{container-type:inline-size;font:400 1rem/1.15 var(--type);letter-spacing:.08em;color:var(--ink);margin:1.8rem 0 1.6rem;white-space:nowrap}
+.runline span{font-size:min(4.4rem,8.5cqw);display:inline-block;background:linear-gradient(transparent 18%,var(--hi) 18%,var(--hi) 88%,transparent 88%);padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
 /* bars (HTML) */
 .bars{display:grid;gap:.8rem}
@@ -248,7 +245,7 @@ th.n{text-align:right}
 .bar-track{position:relative;height:24px}
 .bar{position:absolute;top:2px;height:20px;background:var(--c,var(--muted));border-radius:0 4px 4px 0}
 .bar.range{border-radius:4px}
-.bar-val{position:absolute;top:50%;transform:translateY(-50%);font:700 .84rem/1 var(--mono);color:var(--ink);white-space:nowrap;padding-left:6px}
+.bar-val{position:absolute;top:50%;transform:translateY(-50%);font:700 .84rem/1 var(--mono);color:var(--ink);white-space:nowrap;margin-left:4px;padding:3px 4px 3px 2px;background:var(--sheet);z-index:1}
 .bar-ref{position:absolute;top:-6px;bottom:-6px;width:0;border-left:2px dashed var(--accent)}
 .ref-label{font:400 .8rem/1.4 var(--mono);color:var(--ink-2);margin:.4rem 0 0;padding-left:calc(15rem + 1rem)}
 .ref-label .sw{background:var(--accent)!important}
@@ -266,7 +263,7 @@ th.n{text-align:right}
 #tip{position:fixed;z-index:60;pointer-events:none;max-width:min(270px,calc(100vw - 16px));background:var(--sheet);color:var(--ink);border:1px solid var(--ink-2);padding:.5rem .65rem;font:400 .8rem/1.4 var(--mono);box-shadow:0 8px 24px var(--shadow)}
 
 /* tiles: index cards */
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;margin:1.8rem 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:14px;margin:1.8rem 0}
 .tile{background:var(--sheet);padding:.9rem 1rem 1rem;display:grid;gap:.3rem;align-content:start;box-shadow:0 2px 6px var(--shadow);
   background-image:linear-gradient(180deg,transparent 3.1rem,var(--accent) 3.1rem,var(--accent) calc(3.1rem + 1px),transparent calc(3.1rem + 1px))}
 .tile .v{font:400 1.9rem/1.25 var(--type);font-variant-numeric:tabular-nums;height:2.25rem}
@@ -421,6 +418,8 @@ th.n{text-align:right}
 .claim::before,.hub::before{content:"";position:absolute;left:50%;top:6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6 0 20%,transparent 21%),var(--string);box-shadow:0 2px 3px rgba(0,0,0,.4);z-index:2}
 .claim .c{font:400 1.05rem/1.3 var(--type)}
 .claim .why{font-size:.88rem;line-height:1.5;color:var(--ink-2)}
+.claim details.why summary{cursor:pointer;font:400 .82rem/1.4 var(--mono);color:var(--accent);padding:.3rem 0}
+.claim details.why p{margin:.3rem 0 0}
 .meter{display:inline-flex;gap:3px;align-items:center;flex-wrap:wrap}
 .meter i{display:block;width:13px;height:13px;border:1.5px solid var(--ink-2)}
 .meter i.on{background:var(--ink);border-color:var(--ink)}
@@ -566,6 +565,9 @@ footer.site p{max-width:86ch}
 .digmap .m-rl{fill:none;stroke:#3a3630;stroke-width:1.4;stroke-dasharray:6 3}
 .digmap text.m-lb{paint-order:stroke;stroke:#f6f1e3;stroke-width:3.5px;stroke-linejoin:round}
 .digmap svg{border:1px solid var(--line)}
+.digmap .m-scroll{overflow-x:auto}
+.digmap .m-hint{display:none}
+@media (max-width:560px){.digmap .m-scroll svg{width:640px;max-width:none}.digmap .m-hint{display:block;color:var(--accent)}}
 .digmap .m-ring{fill:none;stroke:#2b2822;stroke-width:1.2;stroke-dasharray:3 5}
 .digmap .m-tav{fill:#a8231b;stroke:#f6f1e3;stroke-width:2}
 .digmap .m-dot{fill:#1f1d18;stroke:#f6f1e3;stroke-width:2}
@@ -593,17 +595,29 @@ footer.site p{max-width:86ch}
       <div class="meta"><span><b>Subject:</b> three ciphers, 1885 pamphlet</span></div>
       <h1><span class="the">The</span>Beale Ciphers</h1>
       <p class="deck">In 1885 a pamphlet printed in Lynchburg, Virginia, told of a buried fortune: nearly three thousand pounds of gold, over five thousand pounds of silver and a haul of jewels. The directions were locked inside three pages of numbers. One page has been read. Two never have.</p>
-      <p class="deck-2">I put the two unread pages through every test I could find or invent, and searched over seventy thousand books for the key, and the scans of over seventy-four thousand more. This is what the numbers told me, as of December 13, 2026. It builds on more than a century of other people’s work, <a href="#/credits">credited in the credits folder</a>.</p>
+      <p class="answer"><strong>My conclusion</strong> I found no hidden message in the two unread pages, and the treasure story is probably fiction, built around one real cipher. <a href="#/verdict">How sure I am of each part</a></p>
+      <p class="deck-2">I put the two pages through every test I could find or invent, and searched over seventy thousand books for the key, and the scans of over seventy-four thousand more. Figures are as of December 13, 2026. The work builds on more than a century of other people’s, <a href="#/credits">credited in the credits folder</a>.</p>
       <div class="hero-cta"><a class="btn primary" href="#/legend">Start with the story</a><a class="btn" href="#film">Watch the videos</a><a class="btn" href="#folders">See all the folders</a></div>
       <div class="strip clip">
-        <div class="trace" style="--c:var(--b2)"><span>Cipher 2<br>763 nos.</span><svg id="tr2" viewBox="0 0 1000 60" preserveAspectRatio="none" role="img" aria-label="Cipher 2's 763 numbers in order"></svg></div>
         <div class="trace" style="--c:var(--b1)"><span>Cipher 1<br>520 nos.</span><svg id="tr1" viewBox="0 0 1000 60" preserveAspectRatio="none" role="img" aria-label="Cipher 1's 520 numbers in order, with the alphabet run highlighted"></svg></div>
+        <div class="trace" style="--c:var(--b2)"><span>Cipher 2<br>763 nos.</span><svg id="tr2" viewBox="0 0 1000 60" preserveAspectRatio="none" role="img" aria-label="Cipher 2's 763 numbers in order"></svg></div>
         <div class="trace" style="--c:var(--b3)"><span>Cipher 3<br>618 nos.</span><svg id="tr3" viewBox="0 0 1000 60" preserveAspectRatio="none" role="img" aria-label="Cipher 3's 618 numbers in order"></svg></div>
       </div>
-      <p class="ridge-note">Exhibit A. The traces are the ciphers themselves: each plots one cipher's numbers in the order they were written, Cipher 2 at the top, Cipher 1 in the middle, Cipher 3 at the bottom. Numbers above 1,000 run off the top. The highlighted stretch of Cipher 1 is the hidden alphabet.</p>
+      <p class="ridge-note">Exhibit A. Each trace plots one cipher's numbers in the order they were written. Numbers above 1,000 run off the top. The highlighted stretch of Cipher 1 is the hidden alphabet.</p>
     </div>
   </div>
 </header>
+
+<section class="gut film-wrap" id="film" aria-labelledby="film-h">
+  <div class="wide">
+    <h2 id="film-h" class="eyebrow">The videos</h2>
+    <p class="folders-lede" id="film-lede"></p>
+    <div class="film-pick" id="film-pick" role="group" aria-label="Choose a video"></div>
+    <div class="film"><video id="film-v" controls playsinline preload="none" width="1280" height="720"></video></div>
+    <div class="film-parts" id="film-parts" role="group" aria-label="Parts of the half-hour film" hidden></div>
+    <p class="ridge-note" id="film-note"></p>
+  </div>
+</section>
 
 <section class="gut foreword" aria-labelledby="foreword-h">
   <div class="note">
@@ -618,17 +632,6 @@ footer.site p{max-width:86ch}
   </div>
 </section>
 
-<section class="gut film-wrap" id="film" aria-labelledby="film-h">
-  <div class="wide">
-    <h2 id="film-h" class="eyebrow">The videos</h2>
-    <p class="folders-lede" id="film-lede"></p>
-    <div class="film-pick" id="film-pick" role="group" aria-label="Choose a video"></div>
-    <div class="film"><video id="film-v" controls playsinline preload="none" width="1280" height="720"></video></div>
-    <div class="film-parts" id="film-parts" role="group" aria-label="Parts of the half-hour film" hidden></div>
-    <p class="ridge-note" id="film-note"></p>
-  </div>
-</section>
-
 <section class="gut glance-wrap" aria-labelledby="glance-h">
   <div class="wide">
     <h2 id="glance-h" class="eyebrow">The three pages</h2>
@@ -637,7 +640,6 @@ footer.site p{max-width:86ch}
       <article class="gcard" style="--c:var(--b2)"><div class="top"><span class="sw"></span><span class="eyebrow">Cipher 2</span></div><h3>What is buried</h3><div class="meta"><span class="num">763 numbers</span><span class="state read">Read in 1885</span></div></article>
       <article class="gcard" style="--c:var(--b3)"><div class="top"><span class="sw"></span><span class="eyebrow">Cipher 3</span></div><h3>Who it belongs to</h3><div class="meta"><span class="num">618 numbers</span><span class="state">Unread</span></div></article>
     </div>
-    <p class="verdict-teaser"><strong>My conclusion in one sentence.</strong> I found no hidden message in the two unread pages, and the treasure story is probably fiction, built around one real cipher. The rest of this page shows how I got there, how far my search reached, and what could still change the answer.</p>
   </div>
 </section>
 
@@ -853,8 +855,8 @@ footer.site p{max-width:86ch}
   </div>
   <figure class="wide">
     <div class="panel">
-      <p class="fig-title">Letters needed to list 30 people, written as tersely as possible</p>
-      <p class="fig-sub">Average of 20,000 simulated lists built from period first names, surnames and Virginia places, with no connecting words at all</p>
+      <p class="fig-title">Letters needed to list 30 people</p>
+      <p class="fig-sub">Averages of simulated lists built from period first names, surnames and Virginia places, from the full description to the barest</p>
       <div class="bars" id="lenbars"></div>
       <p class="ref-label" id="lenref"></p>
     </div>
@@ -1050,6 +1052,14 @@ footer.site p{max-width:86ch}
   </div>
 </div>
 <div class="page sub" data-page="coverage" data-label="What “no key” covers" data-blurb="How much of the period's printing my library holds." hidden>
+  <figure class="wide">
+    <div class="panel">
+      <p class="fig-title">How much of the period's printing I could search</p>
+      <p class="fig-sub">Share of each kind of printing found in my library, from random samples of period catalogs. Where I have a range, the bar shows its low end.</p>
+      <div class="bars" id="coverbars"></div>
+    </div>
+    <figcaption>I hold most of the best-sellers and very little of the rest. The Virginia titles are machine-read scans, in which a key is harder to see.</figcaption>
+  </figure>
   <div class="col">
     <p><strong>What “no key” covers.</strong> I drew random samples from catalogs of period printing and looked each title up. The search holds 12 to 15 of the 15 most-reprinted books in America by 1822 (80–100%): the Bible, <em>Pilgrim's Progress</em>, <em>Robinson Crusoe</em>, Shakespeare and the like. But it holds little of what Virginia's own presses printed: 10 of 200 sampled Virginia imprints of 1800–1820, each a machine-read scan in which a key is harder to see, and about 3–5% of the American books of 1801–22 that survive in research libraries. Searched as scans, it reads about two in three of a sample of those books drawn from the Internet Archive's catalog, though fewer of all of them, since that catalog is where the scans come from. It also works best on a key counted on a copy that matches mine word for word. A key counted on a period printing before 1850, with as many slips as Beale's own Declaration and hiding a list of names, is caught only about 37% of the time for Cipher 3 and 4% for Cipher 1's second part (a search built to ignore slips raises the second part to 32%, over printings of every date). So “no key” is a strong statement about the books most households owned, a weak one about the long tail, and says almost nothing about local printing.</p>
   </div>
@@ -1502,6 +1512,7 @@ bars($("#lenbars"), [
   { label: "Names, relatives' full names, places (what the pamphlet describes)", to: 1231, text: "≈1,231", tip: "Never fit in 618 letters in 20,000 tries" },
   { label: "Names, relatives' first names, places", to: 825, text: "≈825", tip: "Never fit in 20,000 tries" },
   { label: "Surnames, relatives' first names, places", to: 633, text: "≈633", tip: "Fits 16% of the time" },
+  { label: "Names abbreviated, relatives' first names, grouped by county", to: 586, text: "≈586", tip: "Fits 98% of the time" },
   { label: "Surnames and places only", to: 442, text: "≈442", tip: "Always fits" },
 ], 1300, { v: 618 });
 $("#lenref").innerHTML = '<span class="sw" style="--c:var(--ink-2);width:2px;height:.9rem;vertical-align:-.15em;border-radius:0"></span> The vertical line marks 618 letters, all that Cipher 3 can hold.';
@@ -1511,9 +1522,14 @@ bars($("#pairbars"), [
   { label: "Invented numbers, simulated", to: 7, text: "≈7", tip: "The drifting-eye fabrication model" },
   { label: "Cipher 3", to: 2, text: "2", color: "var(--b3)", tip: "(181, 203) and (89, 96), each twice" },
 ], 52);
+bars($("#coverbars"), [
+  { label: "The 15 most-reprinted books in America by 1822", to: 80, text: "80–100%", tip: "12 to 15 of the 15" },
+  { label: "Virginia printing, 1800–1820", to: 5, text: "5%, all as scans", tip: "10 of 200 sampled titles" },
+  { label: "American books of 1801–22 that survive in research libraries, in clean text", to: 3, text: "3–5%", tip: "More can be read as scans, less reliably: see the text below" },
+], 100);
 bars($("#hyphenbars"), [
-  { label: "Usual count (hyphenated word = 1)", to: 4.3, text: "z 4.3, wrong place", tip: "Indistinguishable from noise" },
-  { label: "Beale's count (hyphenated word = 2)", to: 17.8, text: "z 17.8, exact word", color: "var(--accent)", tip: "Found at the exact starting word" },
+  { label: "Usual count (hyphenated word = 1): finds the wrong place", to: 4.3, text: "z 4.3", tip: "Indistinguishable from noise" },
+  { label: "Beale's count (hyphenated word = 2): finds the exact word", to: 17.8, text: "z 17.8", color: "var(--accent)", tip: "Found at the exact starting word" },
 ], 20, { v: 7 });
 $("#hyphenref").innerHTML = '<span class="sw" style="--c:var(--ink-2);width:2px;height:.9rem;vertical-align:-.15em;border-radius:0"></span> The vertical line is the alarm level, z 7.';
 bars($("#stylebars"), [
@@ -2880,8 +2896,11 @@ ${pin(P.fisher, 6, true, "Mel Fisher, 1989", -14)}
 <circle class="m-tav" cx="${cx}" cy="${cy}" r="6"/><text class="m-lb" x="${cx + 4}" y="${cy - 13}" text-anchor="middle">Montvale (Buford’s)</text>
 <path d="M12,496 h90" stroke="#1f1d18" stroke-width="2"/><path d="M12,491 v10 M57,493 v6 M102,491 v10" stroke="#1f1d18" stroke-width="1.5"/><text class="m-s m-lb" x="110" y="500">2 miles</text><text class="m-s m-lb" x="714" y="510" text-anchor="end" style="font-size:10px">${DM.credit}</text>
 </svg>`;
-  const body = `${svg}<figcaption><strong>About four miles from Buford’s.</strong> The circle is four miles around Montvale, once called Buford’s. Numbered markers are digs; hollow ones are approximate. Details and sources for each are on its card in Appendix C.</figcaption>`;
-  document.querySelectorAll("[data-digmap]").forEach(f => { f.innerHTML = body; });
+  const body = `<div class="m-scroll" tabindex="0" role="group" aria-label="Map; slides sideways on a narrow screen">${svg}</div><figcaption><span class="m-hint">Slide the map sideways to see all of it. </span><strong>About four miles from Buford’s.</strong> The circle is four miles around Montvale, once called Buford’s. Numbered markers are digs; hollow ones are approximate. Details and sources for each are on its card in Appendix C.</figcaption>`;
+  document.querySelectorAll("[data-digmap]").forEach(f => {
+    f.innerHTML = body; const m = f.querySelector(".m-scroll");
+    if (window.ResizeObserver) { const o = new ResizeObserver(() => { if (!m.clientWidth) return; o.disconnect(); m.scrollLeft = (m.scrollWidth - m.clientWidth) * .42; }); o.observe(m); }
+  });
 })();
 /* ---------- Appendix C: digs (record: research_notes/Prior Beale cipher research/digs.md) ---------- */
 const DIG_BY = { dec: "A claimed solution", psy: "Psychic or dowsing", det: "Metal detector", unk: "Not stated" };
@@ -2974,12 +2993,12 @@ const DIGS = [
 (function claims() {
   const C = [
     ["Cipher 2 is a genuine message", 5, "Certain", "It decodes almost perfectly, and computers can read it without the key."],
-    ["Cipher 1's first part was built with Beale's numbered Declaration", 4, "Very strong", "Alphabet walks, in sustained stretches, that appear only under Beale's exact numbering. Whether Cipher 2's own table of numbers was used, and whether the long run was planned or a lapse, cannot be told."],
-    ["Cipher 3 is invented numbers", 1, "Weak", "It fits a drifting-hand model that every ordinary genuine encoder I built fails, and it repeats almost no pairs of numbers. But the pair count only rules out encoders who reuse numbers the way Cipher 2 does: one who deliberately avoids repeats can match it, and fits most of Cipher 3's statistics better than my inventor does. Against that careful encoder the case rests on how fully Cipher 3 uses the numbers 1–99, which falls just short of the usual mark in one of four versions, and on its length: the contents the pamphlet describes never fit written out in full, though a tight list under county headings with abbreviated names does. The same analysis run on Cipher 2, which is genuine, also calls it invented at its full length or with its real key, so the count rule is not specific to invention. The pair count was noticed by looking before it was tested. Limited to the kinds of cipher I could model: no real cipher with as many different symbols and a known plaintext could be found to check those models against."],
-    ["Cipher 1's second part is invented too", 1, "Cannot decide", "It is joined to a made-up first part, and no key or Declaration trick turns it into language. But at 314 numbers it is too short for most tests, its own statistics fit an inventor only slightly better than a genuine encoder, and the numbers it shares with Cipher 3 are a borderline excess."],
-    ["The letters as printed are the pamphlet author's wording", 2, "Moderate", "Style and vocabulary both point there, but neither by a wide margin. The style match is much weaker when the comparison passages come from different books, or when pronouns are counted. The late words are few: 3 of 797, as many as the highest genuine passage, with words that dated dictionaries place decades after 1822; and the story clashes with the record of 1817–21. Neither test can separate writing the letters from heavily rewriting real ones, and style cannot name the author."],
-    ["The key is not in the books I searched", 2, "Moderate", "No key in 61,379 English books and about 12,000 others, with every alarm explained, and a blind test found both cleanly numbered keys I hid without a single false find. But Beale would have counted on a printing of his own day, whose word count drifts from the modern copy I searched. Counted that way on a printing before 1850, with Beale's own rate of slips and a list of names, a key is caught only 37% of the time for Cipher 3 and 4% for Cipher 1's second part (44% and 7% across printings up to 1885): too weak to tell."],
-    ["No key exists anywhere", 1, "Weak", "My books include 80–100% of the most-reprinted works of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them); of 200 sampled Virginia imprints of 1800–1820, ten, all as scans. Period books, Declaration printings, Wikisource, two national libraries' scanned books to 1885, statutes and state papers, Virginia books, the Internet Archive's American books and pamphlets of 1801–22 and Virginia newspapers found no key either, but the scans of the Lynchburg <em>Virginian</em> and of the Alexandria dailies are too noisy to decide."],
+    ["Cipher 1's first part was built with Beale's numbered Declaration", 4, "Very strong", "Alphabet walks, in sustained stretches, that appear only under Beale's exact numbering. Whether Cipher 2's own table of numbers was used, and whether the long run was planned or a lapse, cannot be told.", "Alphabet walks that appear only under Beale's exact numbering. Whether the long run was planned or a lapse cannot be told."],
+    ["Cipher 3 is invented numbers", 1, "Weak", "It fits a drifting-hand model that every ordinary genuine encoder I built fails, and it repeats almost no pairs of numbers. But the pair count only rules out encoders who reuse numbers the way Cipher 2 does: one who deliberately avoids repeats can match it, and fits most of Cipher 3's statistics better than my inventor does. Against that careful encoder the case rests on how fully Cipher 3 uses the numbers 1–99, which falls just short of the usual mark in one of four versions, and on its length: the contents the pamphlet describes never fit written out in full, though a tight list under county headings with abbreviated names does. The same analysis run on Cipher 2, which is genuine, also calls it invented at its full length or with its real key, so the count rule is not specific to invention. The pair count was noticed by looking before it was tested. Limited to the kinds of cipher I could model: no real cipher with as many different symbols and a known plaintext could be found to check those models against.", "It repeats almost no pairs of numbers, which an ordinary encoder does not manage. But a careful genuine encoder can, and the same analysis wrongly calls Cipher 2 invented at its full length."],
+    ["Cipher 1's second part is invented too", 1, "Cannot decide", "It is joined to a made-up first part, and no key or Declaration trick turns it into language. But at 314 numbers it is too short for most tests, its own statistics fit an inventor only slightly better than a genuine encoder, and the numbers it shares with Cipher 3 are a borderline excess.", "No key or trick reads it. But at 314 numbers it is too short for most tests."],
+    ["The letters as printed are the pamphlet author's wording", 2, "Moderate", "Style and vocabulary both point there, but neither by a wide margin. The style match is much weaker when the comparison passages come from different books, or when pronouns are counted. The late words are few: 3 of 797, as many as the highest genuine passage, with words that dated dictionaries place decades after 1822; and the story clashes with the record of 1817–21. Neither test can separate writing the letters from heavily rewriting real ones, and style cannot name the author.", "Style and late words both point there, neither by a wide margin. Real letters, heavily rewritten, could look the same."],
+    ["The key is not in the books I searched", 2, "Moderate", "No key in 61,379 English books and about 12,000 others, with every alarm explained, and a blind test found both cleanly numbered keys I hid without a single false find. But Beale would have counted on a printing of his own day, whose word count drifts from the modern copy I searched. Counted that way on a printing before 1850, with Beale's own rate of slips and a list of names, a key is caught only 37% of the time for Cipher 3 and 4% for Cipher 1's second part (44% and 7% across printings up to 1885): too weak to tell.", "No key in about 73,000 books, every alarm explained. But for a key printed before 1850 and counted with Beale's slips, my search would catch it only 37% of the time for Cipher 3 and 4% for the rest of Cipher 1."],
+    ["No key exists anywhere", 1, "Weak", "My books include 80–100% of the most-reprinted works of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them); of 200 sampled Virginia imprints of 1800–1820, ten, all as scans. Period books, Declaration printings, Wikisource, two national libraries' scanned books to 1885, statutes and state papers, Virginia books, the Internet Archive's American books and pamphlets of 1801–22 and Virginia newspapers found no key either, but the scans of the Lynchburg <em>Virginian</em> and of the Alexandria dailies are too noisy to decide.", "I searched most of the most-reprinted books of 1822, but only 10 of 200 sampled Virginia printings of 1800–1820, and scans can be too noisy to read."],
     ["There is no treasure", 0, "Cannot test", "No statistic can prove a hole in Bedford County is empty."],
   ];
   const el = $("#claims");
@@ -2988,14 +3007,15 @@ const DIGS = [
   H("span", { class: "lab" }, hub, "The likeliest story");
   H("strong", null, hub, "The treasure tale is fiction, built around one real cipher.");
   const R = [-1.6, 1.2, -.8, 1.5, -1.2, .9, -1.4, 1.1], cards = [];
-  C.forEach(([c, k, lab, why], i) => {
+  C.forEach(([c, k, lab, why, brief], i) => {
     const d = H("div", { class: "claim" }, el);
     d.style.gridArea = "c" + i; d.style.setProperty("--r", R[i] + "deg");
     H("span", { class: "c" }, d, c);
     const m = H("span", { class: "meter", role: "img", "aria-label": "Confidence: " + lab }, d);
     for (let q = 0; q < 5; q++) H("i", { class: q < k ? "on" : "" }, m);
     H("b", null, m, lab);
-    H("span", { class: "why" }, d, why);
+    H("span", { class: "why" }, d, brief || why);
+    if (brief) { const q = H("details", { class: "why" }, d); H("summary", null, q, "The full reasons"); H("p", null, q, why); }
     cards.push(d);
   });
   // red string: every claim to the hub, plus the links the claims themselves state
@@ -3144,6 +3164,11 @@ const DIGS = [
     });
   });
   grid.removeAttribute("id");
+
+  // exhibits: numbered through each folder, its hidden pages included
+  document.querySelectorAll(".chapter:not(.guide)").forEach((v, i) => {
+    v.querySelectorAll("figure .panel").forEach((e, n) => { e.dataset.exhibit = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"][i] + "-" + (n + 1); });
+  });
 
   // per-view chrome
   const order = views;
