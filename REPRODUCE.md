@@ -901,6 +901,16 @@ Output `results/clean_bulk.{md,json}`; progress in `data/derived/clean_bulk/run.
 
 Output `results/b1_numbering_tail.{md,json}`: 10,000 order shuffles (seed 887), 3 numberings × offsets −60…+60, family-wise p from the null maximum of z.
 
+### M8.88. Same-hand pair test: Cipher 2 and Cipher 1 part 1 against a letter-preserving null (about 2 minutes; numpy)
+
+```bash
+.venv/bin/python -I beale/m888_same_hand_pairs.py design   # planted controls and power on each target's own letters
+.venv/bin/python -I beale/m888_same_hand_pairs.py freeze   # data/derived/same_hand_pairs/frozen_plan.json (committed in 0a949b6 before scoring)
+.venv/bin/python -I beale/m888_same_hand_pairs.py real     # results/same_hand_pairs.json
+```
+
+Report: `results/same_hand_pairs.md` (H306, H307).
+
 ### M8.85 phase 1. A different reader for the 1801–1810 newspapers, measured on M8.83's held page images (CPU; Apple Vision outside the sandbox)
 ```bash
 .venv/bin/python -I beale/m885_news_reader.py draw       # the 30 windows (seed 885)
