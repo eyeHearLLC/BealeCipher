@@ -101,6 +101,13 @@ em{font-style:italic}
 
 /* ---------- the video ---------- */
 .film-wrap{padding-block:1.6rem .6rem}
+.film-note{font-size:.88rem;line-height:1.5;color:var(--muted);margin:.8rem 0 0;max-width:46rem}
+.film-fix{border-left:3px solid var(--accent);padding:.1rem 0 .1rem .9rem;margin-top:1.1rem;max-width:46rem}
+.film-fix[hidden]{display:none}
+.film-fix p{margin:0}
+.film-fix summary{cursor:pointer;font:400 .85rem/1.5 var(--mono);color:var(--accent);padding:.55rem 0}
+.film-fix ul{list-style:none;margin:.2rem 0 .8rem;padding:0;display:grid;gap:.8rem}
+.film-fix li b{display:block;font:400 .8rem/1.5 var(--mono);color:var(--muted)}
 .film{margin-top:1.5rem;background:var(--sheet);border:1px solid var(--line);padding:clamp(6px,1.2vw,14px);box-shadow:0 3px 10px var(--shadow)}
 .film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#14120f}
 .film-pick,.film-parts{display:grid;gap:8px;margin-top:1.1rem}
@@ -631,7 +638,8 @@ footer.site p{max-width:86ch}
     <div class="film-pick" id="film-pick" role="group" aria-label="Choose a video"></div>
     <div class="film"><video id="film-v" controls playsinline preload="none" width="1280" height="720"></video></div>
     <div class="film-parts" id="film-parts" role="group" aria-label="Parts of the half-hour film" hidden></div>
-    <p class="ridge-note" id="film-note"></p>
+    <p class="film-note" id="film-note"></p>
+    <div class="film-fix" id="film-fix" hidden></div>
   </div>
 </section>
 
@@ -970,6 +978,11 @@ footer.site p{max-width:86ch}
   </figure>
   <div class="col">
     <p>History points the same way, and the next page sets out how the hotel and the letters' own story compare with dated sources.</p>
+    <h3 id="film-corrections" style="font-size:1.6rem;margin:2rem 0 .6rem">What the half-hour film still gets wrong</h3>
+    <p>The film was recorded before some of these results came in. Until the new version is up, go by this page. Times are within each part.</p>
+    <p><strong>The authorship rating.</strong> “Who wrote it”, at 1:36 and 3:19, rates it “moderate” that the letters are in the pamphlet author's own wording. The 97-in-100 match it describes is real, but on 51 books with known writers the same test could not tell one writer from two, so that rating is now “weak”. That the wording is later than 1822 is still “moderate”.</p>
+    <p><strong>The Declaration.</strong> “The diggers and the alphabet”, at 4:12, says the pamphlet prints the document he used. It prints Beale's count marks, but Cipher 2 was made from a slightly different printing of the Declaration.</p>
+    <p><strong>Lines put too strongly.</strong> A few lines, such as “I'd have found it” at 4:00 into “The search for the book”, claim more than this page now does.</p>
   </div>
 </div>
 <div class="page sub" data-page="history" data-label="The hotel and the letters' story" data-blurb="Dated sources against the hotel, the party and the trip west." hidden>
@@ -1075,7 +1088,7 @@ footer.site p{max-width:86ch}
     <figcaption>I hold most of the best-sellers and very little of the rest. The Virginia titles are machine-read scans, in which a key is harder to see.</figcaption>
   </figure>
   <div class="col">
-    <p><strong>What “no key” covers.</strong> I drew random samples from catalogs of period printing and looked each title up. The search holds 12 to 15 of the 15 most-reprinted books in America by 1822 (80–100%): the Bible, <em>Pilgrim's Progress</em>, <em>Robinson Crusoe</em>, Shakespeare and the like. But it holds little of what Virginia's own presses printed: 10 of 200 sampled Virginia imprints of 1800–1820, each a machine-read scan in which a key is harder to see, and about 3–5% of the American books of 1801–22 that survive in research libraries. Searched as scans, it reads about two in three of a sample of those books drawn from the Internet Archive's catalog, though fewer of all of them, since that catalog is where the scans come from. It also works best on a key counted on a copy that matches mine word for word. A key counted on a period printing before 1850, with as many slips as Beale's own Declaration and hiding a list of names, is caught only about 37% of the time for Cipher 3 and 4% for Cipher 1's second part (a search built to ignore slips raises the second part to 32%, over printings of every date). So “no key” is a strong statement about a carefully counted key in the best-selling books, a weaker one about ordinary household books such as spellers (I hold about half of those I looked for) and the long tail, and says almost nothing about local printing.</p>
+    <p><strong>What “no key” covers.</strong> I drew random samples from catalogs of period printing and looked each title up. The search holds 12 to 15 of the 15 most-reprinted books in America by 1822 (80–100%): the Bible, <em>Pilgrim's Progress</em>, <em>Robinson Crusoe</em>, Shakespeare and the like. But it holds little of what Virginia's own presses printed. I checked 200 titles at random from a catalog of Virginia printing of 1800–1820 and could get only 1 in 20, each a machine-read scan in which a key is harder to see. It also holds about 3–5% of the American books of 1801–22 that survive in research libraries. Searched as scans, it reads about two in three of a sample of those books drawn from the Internet Archive's catalog, though fewer of all of them, since that catalog is where the scans come from. It also works best on a key counted on a copy that matches mine word for word. A key counted on a period printing before 1850, with as many slips as Beale's own Declaration and hiding a list of names, is caught only about 37% of the time for Cipher 3 and 4% for Cipher 1's second part (a search built to ignore slips raises the second part to 32%, over printings of every date). So “no key” is a strong statement about a carefully counted key in the best-selling books, a weaker one about ordinary household books such as spellers (I hold about half of those I looked for) and the long tail, and says almost nothing about local printing.</p>
   </div>
 </div>
 <div class="page sub" data-page="wider" data-label="Six wider searches" data-blurb="Numbers as words, letters, period books, Declaration printings, newspapers and more reading rules." hidden>
@@ -1537,7 +1550,7 @@ bars($("#pairbars"), [
 ], 52);
 bars($("#coverbars"), [
   { label: "The 15 most-reprinted books in America by 1822", to: 80, text: "80–100%", tip: "12 to 15 of the 15" },
-  { label: "Virginia printing, 1800–1820", to: 5, text: "5%, all as scans", tip: "10 of 200 sampled titles" },
+  { label: "Virginia printing, 1800–1820", to: 5, text: "5%, all as scans", tip: "I looked up 200 titles at random and could get 10" },
   { label: "American books of 1801–22 that survive in research libraries, in clean text", to: 3, text: "3–5%", tip: "More can be read as scans, less reliably: see the text below" },
 ], 100);
 bars($("#hyphenbars"), [
@@ -3030,7 +3043,7 @@ const DIGS = [
     ["The letters' wording is later than 1822", 2, "Moderate", "It rests on a count. Five of the letters' 797 words were rare in 1822 and common later, and none of 51 genuine passages has more than three. No single word proves anything: <em>stampeding</em>, which I once counted as strong, is on record as a verb from 1823. The count says when the wording was written, not who wrote it, and an editor who modernized real letters could leave the same trace. The letters' story also clashes with the record of 1817–21.", "Five of the letters' words were rare in 1822 and common later. No genuine passage has more than three. But an editor modernizing real letters could leave the same trace."],
     ["The pamphlet's author wrote or rewrote the letters", 1, "Weak", "The letters' style is closest to the pamphlet's narrator. But on 51 books with known writers, the same test could not tell letters an author invented from real letters by someone else, so the match counts for neither side. What is left is indirect: the late words, and a story that clashes with the record of 1817–21. They suggest that someone made up or reworked the letters, but not who. I rated this moderate until December 28, 2026.", "The styles match, but that test can't tell one writer from two. The late words suggest that someone made up or reworked the letters, but not who."],
     ["The key is not in the books I searched", 2, "Moderate", "No key in 61,379 English books and about 12,000 others, with every alarm explained, and a blind test found both cleanly numbered keys I hid without a single false find. But Beale would have counted on a printing of his own day, whose word count drifts from the modern copy I searched. Counted that way on a printing before 1850, with Beale's own rate of slips and a list of names, a key is caught only 37% of the time for Cipher 3 and 4% for Cipher 1's second part (44% and 7% across printings up to 1885): too weak to tell.", "No key in about 73,000 books, every alarm explained. But for a key printed before 1850 and counted with Beale's slips, my search would catch it only 37% of the time for Cipher 3 and 4% for the rest of Cipher 1."],
-    ["No key exists anywhere", 1, "Weak", "My books include 80–100% of the most-reprinted works of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them); of 200 sampled Virginia imprints of 1800–1820, ten, all as scans. Period books, Declaration printings, Wikisource, two national libraries' scanned books to 1885, statutes and state papers, Virginia books, the Internet Archive's American books and pamphlets of 1801–22 and Virginia newspapers found no key either, but the scans of the Lynchburg <em>Virginian</em> and of the Alexandria dailies are too noisy to decide.", "I searched most of the most-reprinted books of 1822, but only 10 of 200 sampled Virginia printings of 1800–1820, and scans can be too noisy to read."],
+    ["No key exists anywhere", 1, "Weak", "My books include 80–100% of the most-reprinted works of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them). Books printed in Virginia itself are largely unsearched: I checked 200 titles at random from a catalog of Virginia printing of 1800–1820, and could get only 1 in 20, all as scans. Period books, Declaration printings, Wikisource, two national libraries' scanned books to 1885, statutes and state papers, Virginia books, the Internet Archive's American books and pamphlets of 1801–22 and Virginia newspapers found no key either, but the scans of the Lynchburg <em>Virginian</em> and of the Alexandria dailies are too noisy to decide.", "I searched most of the most-reprinted books of 1822, but only about 1 in 20 of the books printed in Virginia itself in 1800–1820, and scans can be too noisy to read."],
     ["There is no treasure", 0, "Cannot test", "No statistic can prove a hole in Bedford County is empty."],
   ];
   const el = $("#claims");
@@ -3090,7 +3103,7 @@ const DIGS = [
     ["Transposition", "Scrambling the order of a message's letters or numbers, rather than replacing them."],
     ["Acceptance rule", "What counts as a find, written down and frozen on December 4, 2026, before the full search's alarms were read. A claimed solution must beat the threshold for everything tried, survive held-out halves, read as English to a blind reader, not come from a list or index, reproduce from a second copy of the key, fit the date, and show believable slips. Fixing it in advance stops anyone, me included, from moving the goalposts after seeing a result."],
     ["Held-out halves", "A guard against fooling myself. Choose every setting (the starting word, any slips) using one half of the cipher only, then decode the other half with those settings unchanged. A real key reads well on both halves: Cipher 2 on the Declaration scores z 21 and 20. A lucky fit falls apart. A find needs z 3 or more both ways."],
-    ["Coverage", "What share of the places a key could hide was actually searched. “No key found” means something only alongside its coverage. Mine holds 80–100% of the most-reprinted books of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them); of 200 sampled Virginia imprints of 1800–1820, ten, all as scans."],
+    ["Coverage", "What share of the places a key could hide was actually searched. “No key found” means something only alongside its coverage. Mine holds 80–100% of the most-reprinted books of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them). Books printed in Virginia itself are largely unsearched: I checked 200 titles at random from a catalog of Virginia printing of 1800–1820, and could get only 1 in 20, all as scans."],
     ["Baseline artifact", "A false alarm made by the yardstick, not the cipher. The book search scores each spot in a book against the rest of the same book, so a few pages of English inside a mostly Greek or Chinese book stand out and look like a hit. Scored against ordinary English books, these alarms vanish."],
     ["Ruled out, evidence against, too weak to tell", "My three labels for a test that found nothing. I plant a message and count how often the test finds it: 80% or more, and the idea is ruled out for what I searched; 50–80% counts as evidence against; under 50%, the test is too weak to tell."],
     ["Hypothesis ledger", "My list of every idea tested, 300 rows, each with its threshold, how often its planted control was found where one was run, its best result and its status."],
@@ -3292,7 +3305,7 @@ const DIGS = [
   // the videos (videos.json). The half-hour film is five files, each starting the next, because the host takes 32 MB a file.
   // Captions come from reports/video/captions*.srt (build.py), because a caption file cannot load in the page's frame.
   const film = $("#film-v"), cc = film.addTextTrack("captions", "English", "en"), VIDEOS = /*VIDEOS*/null;
-  const filmNote = "Captions can be turned on in the player. A computer voice (Kokoro) reads it. The dated prints and photographs are real pictures of the time. The rest of the two films, the people, rooms and landscapes, is reconstruction; the shape of the Bedford County hills is real (USGS relief; streams and rail \u00a9 OpenStreetMap contributors).";
+  const filmNote = "A computer voice reads it. Captions are in the player's menu. The dated prints and photographs are real; the people, rooms and landscapes are reconstructed. Map data \u00a9 OpenStreetMap contributors.";
   let vid = null, part = 0;
   // each part comes in two formats: AV1 keeps more of the picture, H.264 plays everywhere
   const AV1 = 'video/mp4; codecs="av01.0.08M.10"';
@@ -3305,7 +3318,14 @@ const DIGS = [
       const box = $("#film-parts"); box.replaceChildren(); box.hidden = v.parts.length < 2;
       if (!box.hidden) v.parts.forEach((p, k) => { const b = H("button", { type: "button" }), t = H("span"), n = H("b"); t.textContent = clockOf(p.at); n.textContent = p.name; b.append(t, n); b.addEventListener("click", () => setFilm(v, k, true)); box.append(b); });
     }
-    part = i; $("#film-note").textContent = filmNote + (v.note ? " " + v.note : "");
+    part = i; $("#film-note").textContent = filmNote;
+    const fix = $("#film-fix"); fix.hidden = !v.fixes;
+    if (v.fixes && !fix.childElementCount) {
+      const p = H("p"), d = H("details", { class: "more" }), m = H("summary"), u = H("ul"), more = H("a", { href: "#film-corrections" });
+      p.textContent = v.fixes.note; m.textContent = "See what\u2019s changing"; more.textContent = "The longer explanation";
+      v.fixes.items.forEach(([at, t]) => { const l = H("li"), b = H("b"); b.textContent = at; l.append(b, t); u.append(l); });
+      d.append(m, u, more); fix.append(p, d);
+    }
     [...$("#film-parts").children].forEach((b, k) => b.setAttribute("aria-pressed", k === i));
     if (i === 0 && !play && !at) film.poster = v.poster; else film.removeAttribute("poster");
     const mode = cc.mode; cc.mode = "hidden"; while (cc.cues.length) cc.removeCue(cc.cues[0]);
