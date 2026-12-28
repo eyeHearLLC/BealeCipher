@@ -10434,115 +10434,94 @@
   "how": [
    "Writers differ in how often they use small words such as <em>the</em>, <em>of</em>, <em>which</em> and <em>upon</em>, and they do not notice it. I counted the 100 most frequent of these function words in Beale's three letters (2,701 words) and in the narrator's own text (3,968 words). Personal pronouns were left out, because letters say <em>you</em> and narratives say <em>he</em> whoever writes them.",
    "Then I asked whom the letters sound most like: the narrator, or any of 54 American authors of the period, each cut to a sample of the narrator's length. A second measure, the impostors score, repeats the contest 100 times with a random half of the words and 20 random rivals, and reports the share of rounds the narrator wins outright. It runs from 0 to 1.",
-   "To learn what a score means at these short lengths, I ran the same contest on pairs of passages whose authors are known: one author twice, two different authors, and real letters printed inside another person's narrative. If Beale and the narrator were different people, the letters should land where those different-author pairs land."
+   "To learn what a score means, I first ran the contest on pairs of passages whose authors are known. Scores as high as the letters' were rare unless one author wrote both (1 of 900 different-author pairs). But those pairs compared one kind of writing with the same kind, and the pamphlet compares letters with a story.",
+   "So on December 28, 2026, with the plan written down first, I ran it on the right comparison: 25 novels and story books whose author made up long letters, and 26 biographies and histories that print someone else's real letters. It could not tell the two kinds apart, and neither could a second method, LambdaG."
   ],
   "blocks": [
    {
     "type": "scale",
-    "title": "The letters' score against pairs with known authors",
+    "title": "The pamphlet against 51 books with known writers",
     "unit": "impostors score",
     "min": 0,
     "max": 1,
     "rows": [
      {
-      "label": "Different authors, random pairs",
+      "label": "One writer: 25 books with invented letters",
       "null": [
-       0,
-       0.22
+       0.0,
+       0.523
       ],
       "marks": [
        {
-        "v": 0.84,
+        "v": 0.85,
         "k": "beale",
-        "label": "letters 0.84"
+        "label": "pamphlet 0.85"
        }
       ]
      },
      {
-      "label": "Real letters framed by another writer",
+      "label": "Two writers: 26 books with real letters",
       "null": [
-       0,
-       0.37
+       0.0,
+       0.492
       ],
       "marks": [
        {
-        "v": 0.84,
+        "v": 0.85,
         "k": "beale",
-        "label": "letters 0.84"
-       }
-      ]
-     },
-     {
-      "label": "Same author, different works",
-      "null": [
-       0,
-       0.82
-      ],
-      "marks": [
-       {
-        "v": 0.84,
-        "k": "beale",
-        "label": "letters 0.84"
-       }
-      ]
-     },
-     {
-      "label": "Same author, same work",
-      "null": [
-       0.01,
-       0.98
-      ],
-      "marks": [
-       {
-        "v": 0.84,
-        "k": "beale",
-        "label": "letters 0.84"
-       },
-       {
-        "v": 0.59,
-        "k": "other",
-        "label": "narrator's two halves 0.59"
+        "label": "pamphlet 0.85"
        }
       ]
      }
     ],
-    "note": "Each band is the middle 90% of 300 pairs (500 for framed letters) at exactly these text lengths. The narrator's halves are shorter texts, shown for scale.",
-    "nullLabel": "middle 90% of pairs of this kind"
-   },
-   {
-    "type": "bars",
-    "title": "How often a pair scores as high as the letters",
-    "unit": "% of pairs",
-    "max": 30,
-    "rows": [
-     {
-      "label": "Same author, same work",
-      "v": 25,
-      "k": "control"
-     },
-     {
-      "label": "Same author, different works",
-      "v": 4,
-      "k": "control"
-     },
-     {
-      "label": "Real letters framed by another writer",
-      "v": 0.4,
-      "k": "other",
-      "text": "2 of 500"
-     },
-     {
-      "label": "Different authors",
-      "v": 0.1,
-      "k": "other",
-      "text": "1 of 900"
-     }
-    ],
-    "note": "Against framed letters, the nearest thing to a genuine Beale, the likelihood ratio is about 62 (at least 20) with same-book pairs as the reference, and about 11 with different works."
+    "note": "Each band runs from the lowest book to the highest. The bands overlap almost completely, so a score says little about how many writers there were. The pamphlet scores above both, which I can't explain.",
+    "nullLabel": "lowest to highest book"
    },
    {
     "type": "table",
-    "title": "Each text against the narrator",
+    "title": "Can the method tell one writer from two?",
+    "head": [
+     "Method",
+     "AUC",
+     "Pamphlet",
+     "Highest, one writer",
+     "Highest, two writers"
+    ],
+    "rows": [
+     [
+      "General Impostors",
+      "0.60",
+      "0.85",
+      "0.52",
+      "0.49"
+     ],
+     [
+      "General Impostors, pronouns kept",
+      "0.56",
+      "0.46",
+      "0.26",
+      "0.38"
+     ],
+     [
+      "LambdaG",
+      "0.55",
+      "0.087",
+      "0.038",
+      "0.001"
+     ],
+     [
+      "LambdaG, pronouns kept",
+      "0.39",
+      "0.006",
+      "−0.052",
+      "−0.046"
+     ]
+    ],
+    "note": "AUC is the chance that the method scores a one-writer book above a two-writer book. 0.5 is a coin toss; I had set 0.75 as the pass mark."
+   },
+   {
+    "type": "table",
+    "title": "First test: each text against the narrator",
     "head": [
      "Text",
      "Words",
@@ -10587,11 +10566,19 @@
       "0.59"
      ]
     ],
-    "note": "With pronouns counted, the narrator ranks first in only 18% of draws. That is the weakest point of the result."
+    "note": "With pronouns counted, the narrator ranks first in only 18% of draws. These scores differ slightly from the second test's because the samples are drawn again."
    }
   ],
-  "limits": "At these lengths the test misses most same-author pairs, so a low score would have proved nothing; only a high one carries weight. It cannot tell writing from thorough rewriting, and it cannot name the narrator. The counts of control pairs that score as high are small and move from run to run: before 12 corrections to the pamphlet text against the printed facsimile, the score was 0.85, reached by 0 of 900 different-author pairs and 6 of 500 framed-letter trials.",
+  "limits": "A hoaxer may take less trouble than a novelist to give letters their own voice, which would make the second test too hard on the claim; known hoaxes with long invented letters would settle it, and I have none. No style test can tell writing from thorough rewriting, and this one cannot name the narrator. Until December 28, 2026, I gave odds of about 62 to 1 and 11 to 1 for one writer. They rested on the first comparison and are withdrawn.",
   "src": [
+   {
+    "f": "reviews/2026-12-style/result.md",
+    "s": "Result table, limits"
+   },
+   {
+    "f": "reviews/2026-12-style/book_scores.tsv",
+    "s": "impostors"
+   },
    {
     "f": "results/stylometry.md",
     "s": "Bottom line, §3, §4, §5, §8"
@@ -10626,26 +10613,6 @@
     "where": "§5 table row beale_all~narrator; stylometry.json real['beale_all~narrator'].fw100.p_rank1_cos = 0.97"
    },
    {
-    "claim": "middle-90% bands 0.00–0.22, 0.00–0.37, 0.00–0.82, 0.01–0.98",
-    "f": "results/stylometry.md",
-    "where": "§4 first table, column ‘GI median [5–95%]’"
-   },
-   {
-    "claim": "300 pairs per condition, 500 framed",
-    "f": "results/stylometry.md",
-    "where": "§4 first table, ‘pairs’"
-   },
-   {
-    "claim": "25%, 4% reach the letters' score; 2 of 500 (0.4%); 1 of 900 (0.1%)",
-    "f": "results/stylometry.md",
-    "where": "§4 table column ‘GI ≥ Beale (0.84)’; §5 ‘Different-author pairs’ and ‘Framed letters’ paragraphs"
-   },
-   {
-    "claim": "likelihood ratio about 62 (at least 20); about 11 with different works",
-    "f": "results/stylometry.md",
-    "where": "§5 ‘Framed letters’ paragraph"
-   },
-   {
     "claim": "table rows: 99% / 0.70; 79% / 0.73; 98% / 0.87; 97% / 0.63; 69% / 0.59",
     "f": "results/stylometry.md",
     "where": "§5 first table (beale_jan4, beale_may9, narrator_no_bio, morriss, narrator_h2~narrator_h1)"
@@ -10661,9 +10628,19 @@
     "where": "§4 ‘How weak is it?’ (FNR 81% / 42%)"
    },
    {
-    "claim": "before the text corrections: 0.85; 0 of 900; 6 of 500",
-    "f": "results/viemeister_photo_check.md",
-    "where": "Re-runs table, row ‘Stylometry, letters vs narrator’, column ‘Before’; 6 of 500 in results/M7_report.md §13, note of 2026-12-10"
+    "claim": "AUCs, pamphlet scores and highest books, four variants",
+    "f": "reviews/2026-12-style/result.md",
+    "where": "table"
+   },
+   {
+    "claim": "lowest and highest book of each kind",
+    "f": "reviews/2026-12-style/book_scores.tsv",
+    "where": "column impostors"
+   },
+   {
+    "claim": "odds of 62 and 11 withdrawn",
+    "f": "results/final_verdict.md",
+    "where": "section 10, Stylometry"
    }
   ]
  },

@@ -322,6 +322,8 @@ The Declaration, the cipher numbers and the B2 plaintext are excluded.
 | Different authors | **1 of 900** |
 | Framed-letter editions | **2 of 500** (1 each from the two editions whose split was imperfect) |
 
+> **Superseded in part, 2026-12-28.** The verdict that the narrator wrote or rewrote the letters no longer rests on this test. On 51 books with known writers it could not tell invented letters from genuine ones printed by an editor (AUC 0.60), so the likelihood ratios of about 62 and 11 are withdrawn and the claim is rated weak. See `reviews/2026-12-style/result.md`.
+
 Likelihood ratio for "same writer" over "framed letters": about 62 (at least 20) with same-book passages as the reference, about 11 (at least 3.5) with different works as the reference.
 
 *Regenerated 2026-12-10* on the pamphlet text corrected against the printed pages (12 fixes of 2026-12-05, `results/viemeister_photo_check.md`). On the uncorrected Wikisource text the values were: 3,960 / 2,146 / 2,702 words (narrator, 4 January, all letters); General Impostors 0.85, and 0.88 without the biography; 24% of same-work pairs; 0 of 900 different-author pairs; 6 of 500 framed-letter trials, 5 of them from one edition; likelihood ratios of about 20 and about 3; 20% of draws with pronouns included. The calibration passages are redrawn when the text lengths change, so the small counts moved much more than the Beale score did: read the framed-letter ratio as at least 20, not as 62. The independent check above was made on the uncorrected text and was not rerun. No conclusion changes.

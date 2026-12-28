@@ -29,12 +29,13 @@ One row per claim, in the order of the script. The first table was made for the 
 | search | The usual count misses a key hidden in *Moby-Dick* | Page, figure "The hyphen problem" | read |
 | search | 2,957 alarms, all explained | `results/scan_triage.md` | read |
 | method | 80% and 50% lines | `results/acceptance_rule.md` | read |
-| method | About 300 ideas: roughly a third ruled out, about a fifth evidence against, more than a third too weak | `results/hypothesis_ledger.json`: 299 rows, 96, 58 and 115 (the other 30 rows have another status, mostly "done": groundwork, not a verdict on an idea) | recomputed |
+| method | About 300 ideas: roughly a third ruled out, about a fifth evidence against, more than a third too weak | `results/hypothesis_ledger.json`: 299 rows, 96, 57 and 116 (the other 30 rows have another status, mostly "done": groundwork, not a verdict on an idea) | recomputed |
 | limits | Most of the most-read books of 1822 | `results/coverage_estimate.md`: 12 to 15 of the 15 most reprinted | read |
 | limits | 10 of 200 Virginia titles | `results/final_verdict.md`, coverage table | read |
 | limits | 37% for Cipher 3 and 4% for the rest of Cipher 1 | `results/final_verdict.md`: a slipped key on an edition printed up to 1849, 0.37 and 0.04 (`results/pairs_phase3.md`) | read |
 | letters | 54 American writers of the period | `results/stylometry.md`, the pool | read |
 | letters | The narrator is closest 97 times in 100 | `results/stylometry.md`: ranked first in 97 of 100 draws. 52 of the 54 writers were in that ranking | read |
+| letters | **Out of date since 2026-12-28:** "I rate that moderate, not strong" (26:28) and "in the pamphlet author's own wording. Moderate." (28:11). Now weak for who wrote them, moderate only for wording later than 1822. Change at the next redraw | `reviews/2026-12-style/result.md` | to change |
 | letters | Distances and the 0.55 line | Page, figure "How alike two passages are"; `results/stylometry.md` | read |
 | letters | Five words still rare in 1822: *stampeding*, *grizzlies*, *reliable*, *financially*, *improvised*. The verb *stampede* is on record from 1823 | `results/anachronism.json`, `results/anachronism_sensitivity.md` | read |
 | letters | No gold mined there until 1858 | Page (Hollister, 1867); `results/provenance_m818.md` | read |

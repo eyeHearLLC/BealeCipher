@@ -67,8 +67,8 @@
   "who": "William F. Friedman and Solomon Kullback",
   "year": "1940s",
   "concluded": "Judged the ciphers a hoax, and from a comparison of style concluded that one person wrote both Beale's letters and the pamphlet's narrative.",
-  "used": "Their one-writer finding is the claim my stylometry was built to test. Calibrated against 54 period authors, the letters sit closer to the narrator than almost any pair of different authors in my pool (1 of 900 as close).",
-  "outcome": "confirmed",
+  "used": "Their one-writer finding is the claim my stylometry was built to test. The letters do sit closest to the narrator, but on 51 books with known writers my test could not tell one writer from two, so I can neither confirm nor contradict them.",
+  "outcome": "extended",
   "src": [
    "https://media.defense.gov/2021/Jul/15/2002763561/-1/-1/0/DOC656729.PDF",
    "https://archive.org/details/41733399077263"
@@ -254,7 +254,7 @@
   "who": "Burrows; Smith and Aldridge; Koppel and Winter",
   "year": "2002; 2011; 2014",
   "concluded": "Burrows' Delta measures how far apart two texts are in their use of common words. Smith and Aldridge's cosine Delta compares the direction of the two word-use profiles instead of their distance. Koppel and Winter's General Impostors method asks whether a text is closer to a candidate author than to many stand-in authors.",
-  "used": "I used all three, with cosine Delta as the main distance, calibrated on 54 period American authors, to test whether the pamphlet's narrator wrote Beale's letters. The letters sit closer to the narrator than almost any pair of different authors in the pool (1 of 900 as close).",
+  "used": "I used all three, with cosine Delta as the main distance and 54 period American authors as stand-ins, to test whether the pamphlet's narrator wrote Beale's letters. The narrator is the closest match, but on 51 books with known writers General Impostors could not tell letters an author invented from real ones by someone else.",
   "outcome": "used",
   "src": [],
   "evidence": "results/stylometry.md (Method: Burrows' Delta and cosine Delta, General Impostors; verdict); beale/stylometry.py (docstring: Smith & Aldridge 2011); results/M7_report.md §13",
