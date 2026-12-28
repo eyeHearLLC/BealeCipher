@@ -15,15 +15,29 @@ from pathlib import Path
 N_LETTERS, N_NARRATIVE = 2701, 3968
 WORD = re.compile(r"[a-z]+(?:'[a-z]+)*")
 SALUTE = re.compile(
-    r"^[\s\"“'‘_*]*(?:(?:My|Our) (?:very |most |own |ever )*(?:dear|dearest|esteemed|beloved|good|honou?red|worthy|darling)\b"
-    r"|(?:Dear|Dearest|Esteemed|Honou?red|Beloved|Respected|Reverend|Rev\.) (?:and |[A-Z])"
-    r"|(?:Sir|Madam|Gentlemen|Dear Sirs?|Dear Madam)\s*[,:;.—-])")
+    r"^[\s\"“'‘_*]*(?:(?i:my|our) (?i:(?:very |most |own |ever )*(?:dear|dearest|esteemed|beloved|good|honou?red|worthy|darling))\b"
+    r"|(?i:dear|dearest|esteemed|honou?red|beloved|respected|reverend) (?:and |[A-Z])"
+    r"|(?i:sir|madam|gentlemen|dear sirs?|dear madam)\s*[,:;.—-])")
+ABBR = re.compile(r"\b(Mr|Mrs|Messrs|Dr|St|Esq|Gen|Col|Capt|Lieut|Rev|[A-Z])\.")
 SIGNOFF = re.compile(
     r"(?:\b(?:Yours|Your)\b[^.!?]{0,60}\b(?:truly|sincerely|faithfully|affectionate(?:ly)?|obedient|respectfully|ever|friend|"
     r"servant|loving|son|daughter|brother|sister|father|mother|husband|wife|devoted)\b"
     r"|\b(?:Affectionately|Sincerely|Faithfully|Respectfully|Truly|Ever) yours\b|\bBelieve me\b|\bAdieu\b|\bFarewell\b"
     r"|\bI (?:am|remain|have the honou?r to be)\b[^.!?]{0,60}\b(?:yours|servant|friend)\b)", re.I)
-MAX_PARAS = 40
+MAX_PARAS, MAX_WORDS, MIN_LETTERS = 40, 2500, 3
+# A written salutation stands alone or runs on after a dash or colon. A spoken one is followed by a comma and talk.
+WRITTEN = re.compile(r"^[\s\"“'‘_*]*[A-Z][^.!?\"”]{0,60}?[,.:;]?\s*(?:--|—|–|:|,\s*-)\s*[\"“]?\S")
+SPEECH = re.compile(r"[,.!?;—-][\"”]\s*(?:\w+\s+){0,3}?(?:said|says|replied|cried|asked|answered|exclaimed|returned|"
+                    r"continued|observed|remarked|whispered|murmured|added|began|muttered|repeated|interrupted)\b"
+                    r"|,\s*(?:said|replied|cried|answered|exclaimed) (?:he|she|I|Mr|Mrs|Miss|Lady|Lord|Sir|the)\b")
+DATELINE = re.compile(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December|"
+                      r"Jan|Feb|Aug|Sept|Oct|Nov|Dec)\b\.?|\b1[678]\d\d\b")
+SINGLE = re.compile(r"(?:^|[\s(—-])['‘][A-Z]")
+
+
+def closes(q):
+    """An even number of double quotes: every quotation opened in this paragraph is closed in it."""
+    return len(re.findall(r"[\"“”]", q)) % 2 == 0
 
 
 def tokens(t):
@@ -52,38 +66,56 @@ def paras(text):
     return out[int(n * .05): n - int(n * .05)]
 
 
+def is_letter_start(ps, i):
+    q = ABBR.sub(r"\1", ps[i][0])
+    if not SALUTE.match(q) or SPEECH.search(q):
+        return False
+    short = len(q.split()) <= 10 and not re.search(r"[!?.][\"”]?$", q)
+    dated = i > 0 and len(ps[i - 1][0].split()) <= 14 and DATELINE.search(ps[i - 1][0])
+    return bool((short and not (ps[i][1] and closes(q))) or WRITTEN.match(q) or dated)
+
+
+def find_end(ps, i):
+    """Last paragraph of the letter starting at i, or None if it reads as talk or never clearly ends."""
+    quoted = ps[i][1]
+    for j in range(i, min(i + MAX_PARAS, len(ps))):
+        q = ps[j][0]
+        if SPEECH.search(q) or (j > i and is_letter_start(ps, j)) or (quoted and not ps[j][1]):
+            return None
+        if SIGNOFF.search(q[-220:]):
+            # a signature set as its own closing paragraph belongs to the letter
+            return j
+        if quoted and closes(q):
+            return j if j > i or len(tokens(q)) >= 150 else None    # the quotation closes: end of the letter
+    return None
+
+
 def split(text):
     """-> (letters, narrative): list of letter bodies, list of narrative paragraphs"""
     ps = paras(text)
     letters, used, doubtful = [], set(), set()
     i = 0
     while i < len(ps):
-        if not SALUTE.match(ps[i][0]):
+        if not is_letter_start(ps, i):
+            if SALUTE.match(ps[i][0]):
+                doubtful.update(range(i, min(i + 3, len(ps))))
             i += 1
             continue
-        quoted, end = ps[i][1], None
-        for j in range(i, min(i + MAX_PARAS, len(ps))):
-            if j > i and SALUTE.match(ps[j][0]):
-                break
-            if quoted and j > i and not ps[j][1]:
-                end = j - 1                                         # the run of quoted paragraphs has closed
-                break
-            if SIGNOFF.search(ps[j][0][-220:]):
-                end = j
-                break
+        end = find_end(ps, i)
         if end is None:
-            doubtful.update(range(i, min(i + MAX_PARAS, len(ps))))   # a letter with no clear end: use neither way
+            # quoted paragraphs never count as narrative, so only an unquoted letter can leak into it
+            doubtful.update(range(i, min(i + (3 if ps[i][1] else MAX_PARAS), len(ps))))
             i += 1
             continue
         body = " ".join(ps[k][0] for k in range(i, end + 1))
         used.update(range(i, end + 1))
-        if len(tokens(body)) >= 60:                                  # a one-line note or a spoken "My dear sir"
+        if 60 <= len(tokens(body)) <= MAX_WORDS:
             letters.append(re.sub(r"[\"“”]", "", body))
         i = end + 1
     narr = []
     for k, (q, _, ind) in enumerate(ps):
-        if k in used or k in doubtful or ind or re.search(r"[\"“”]", q):
-            continue
+        if k in used or k in doubtful or ind or re.search(r"[\"“”]", q) or SINGLE.search(q):
+            continue                                                 # talk and quotations of either style
         w = tokens(q)
         if len(w) < 25 or q.upper() == q or {"you", "your", "yours"} & set(w):
             continue
@@ -109,10 +141,10 @@ def classify(meta):
         return None
     if "fiction" in low or "novel" in low:
         return "invented" if "correspondence" not in low else None
-    if ("correspondence" in low or "biography" in low or re.search(r"[A-Z][\w'-]+, [A-Z][^;,]*, 1[678]\d\d", su)) \
-            and re.search(r"\b(life|memoirs?|letters|correspondence|biograph|recollections|reminiscences|domestic)", title, re.I):
-        return "genuine"
-    return None
+    # a real person with dates among the subjects who is not the author: a book about someone else
+    people = re.findall(r"([A-Z][\w'’-]+), [A-Z][^;,]*(?:, [^;,]*)?, 1[678]\d\d", su)
+    first = au.split(",")[0].strip()
+    return "genuine" if any(x != first or ";" in au for x in people) else None
 
 
 def main():
@@ -137,7 +169,7 @@ def main():
             seen.add(pid)
             letters, narr = split(text)
             nl, nn = sum(len(tokens(x)) for x in letters), sum(len(tokens(x)) for x in narr)
-            if nl < N_LETTERS or nn < N_NARRATIVE:
+            if nl < N_LETTERS or nn < N_NARRATIVE or len(letters) < MIN_LETTERS:
                 continue
             rec = {"pid": pid, "kind": kind, "title": meta.get("title"), "authors": meta.get("authors"),
                    "subjects": meta.get("subjects"), "n_letters": len(letters), "letter_words": nl,
@@ -146,12 +178,14 @@ def main():
             rows.append(rec)
         print(f.name, len(rows), flush=True)
     with open(out / "inventory.tsv", "w") as h:
-        h.write("pid\tkind\ttitle\tauthors\tsubjects\tn_letters\tletter_words\tnarrative_words\tletter_sample\tnarrative_sample\n")
+        h.write("pid\tkind\ttitle\tauthors\tsubjects\tn_letters\tletter_words\tnarrative_words\tletter_samples\tnarrative_samples\n")
         for r in sorted(rows, key=lambda r: (r["kind"], r["pid"])):
-            mid = lambda xs: " ".join(xs[len(xs) // 2].split()[:18])  # noqa: E731
+            def ends(xs, n=4):                                       # opening and closing words, for checking by hand
+                pick = [xs[int((k + .5) * len(xs) / n)].split() for k in range(n)]
+                return " | ".join(" ".join(x[:9]) + " ... " + " ".join(x[-5:]) for x in pick)
             cells = [r["pid"], r["kind"], r["title"], r["authors"], r["subjects"], r["n_letters"], r["letter_words"],
-                     r["narrative_words"], mid(r["letters"]), mid(r["narrative"])]
-            h.write("\t".join(re.sub(r"\s+", " ", str(c))[:160] for c in cells) + "\n")
+                     r["narrative_words"], ends(r["letters"]), ends(r["narrative"], 2)]
+            h.write("\t".join(re.sub(r"\s+", " ", str(c))[:480] for c in cells) + "\n")
     print({k: sum(r["kind"] == k for r in rows) for k in ("invented", "genuine")})
 
 
