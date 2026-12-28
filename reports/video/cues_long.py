@@ -352,7 +352,7 @@ music(c.L(5) - .1, c.W(5, "and left out") - .15, "dread", .85, a=.5, r=.1); pen(
 c = S["board"]
 switch(c.a + .1, .9); music(c.a + .1, c.L(5) - .1, "quest", .85, a=.6, r=.4)
 for i, w in ((1, "certain"), (2, "very strong"), (3, "moderate"), (4, "weak"), (5, "i can't decide")):
-    clack(c.W(i, w), 1.4); hit(c.W(i, w), .35 if i < 5 else .55)
+    paper(c.W(i, w) - .12, .25, .4); tack(c.W(i, w) + .12)       # the tag comes up, and the tack goes in
 for i in (2, 3, 4):
     whoosh(c.L(i) + .3, 1.0, .5, -.4 + .25 * i)
 music(c.L(5) - .1, c.b, "dark", .75, a=.5, r=1.0); switch(c.L(6) - .2, .7)

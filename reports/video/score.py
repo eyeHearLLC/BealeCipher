@@ -309,6 +309,14 @@ def clack(t, g=1.0, pan=0.0):
     M.add(M.fx, x, t, 0.17 * g, pan, 0.3)
 
 
+def tack(t, g=1.0, pan=0.0):
+    """A thumbtack pushed through paper into cork: a short dull press, a small click, a little rustle after."""
+    d = tt(0.22)
+    x = .8 * np.sin(TAU * 165 * d) * np.exp(-d * 55) + .35 * np.sin(TAU * 1180 * d) * np.exp(-d * 120) + 0.5 * noise(0.22, 300, 2600) * np.exp(-d * 90)
+    M.add(M.fx, x, t, 0.20 * g, pan, 0.12)
+    paper(t + .05, .35, .35 * g, pan)
+
+
 def paper(t, d=0.7, g=1.0, pan=0.0):
     x = noise(d, 1200, 9000) * np.clip(np.interp(tt(d), np.linspace(0, d, 14), rng.uniform(0, 1, 14)), 0, 1) ** 2 * adsr(int(d * SR), .05, .3)
     M.add(M.fx, x, t, 0.16 * g, pan, 0.15)
