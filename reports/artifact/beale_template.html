@@ -995,11 +995,6 @@ footer.site p{max-width:86ch}
   </figure>
   <div class="col">
     <p>History points the same way, and the next page sets out how the hotel and the letters' own story compare with dated sources.</p>
-    <h3 id="film-corrections" style="font-size:1.6rem;margin:2rem 0 .6rem">What the half-hour film still gets wrong</h3>
-    <p>The film was recorded before some of these results came in. Until the new version is up, go by this page. Times are within each part.</p>
-    <p><strong>The authorship rating.</strong> “Who wrote it”, at 1:36 and 3:19, rates it “moderate” that the letters are in the pamphlet author's own wording. The 97-in-100 match it describes is real, but on 51 books with known writers the same test could not tell one writer from two, so that rating is now “weak”. That the wording is later than 1822 is still “moderate”.</p>
-    <p><strong>The Declaration.</strong> “The diggers and the alphabet”, at 4:12, says the pamphlet prints the document he used. It prints Beale's count marks, but Cipher 2 was made from a slightly different printing of the Declaration.</p>
-    <p><strong>Lines put too strongly.</strong> A few lines, such as “I'd have found it” at 4:00 into “The search for the book”, claim more than this page now does.</p>
   </div>
 </div>
 <div class="page sub" data-page="history" data-label="The hotel and the letters' story" data-blurb="Dated sources against the hotel, the party and the trip west." hidden>
@@ -3351,7 +3346,7 @@ const DIGS = [
     const t = p.querySelector(".lead-plain") || p.querySelector(":scope > .pg-title"); (t || p.querySelector(":scope > .crumbs")).after(box);
   }));
 
-  // the videos (videos.json). The half-hour film is five files, each starting the next, because the host takes 32 MB a file.
+  // the videos (videos.json). The half-hour film is several files, one a part, each starting the next.
   // Captions come from reports/video/captions*.srt (build.py), because a caption file cannot load in the page's frame.
   const film = $("#film-v"), cc = film.addTextTrack("captions", "English", "en"), VIDEOS = /*VIDEOS*/null;
   const filmNote = "A computer voice reads it. Captions are in the player's menu. The dated prints and photographs are real; the people, rooms and landscapes are reconstructed. Map data \u00a9 OpenStreetMap contributors. Film \u00a9 2026 Nathan Crank, all rights reserved.";

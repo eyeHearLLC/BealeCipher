@@ -1,10 +1,11 @@
 [
   {"id": "short", "name": "Two minutes", "sub": "The one thing that gives it away", "aria": "The Treasure Map That Says ABC, a 2-minute film", "poster": "video/poster_short.jpg", "srt": "captions_short.srt", "lede": "Two minutes: partway through page one, the treasure map spells out the alphabet. Here is what I think that means.", "parts": [{"src": "video/beale_short.mp4", "av1": "video/beale_short_av1.mp4", "at": 0}]},
-  {"id": "long", "av1_website_only": true, "name": "Half an hour", "sub": "The whole investigation", "aria": "The Treasure Map That Says ABC, a 32-minute film", "poster": "video/poster_long.jpg", "srt": "captions_long.srt", "lede": "Thirty-two minutes: the diggers, the box, the codebreakers, the traps I nearly fell into, and what would change my mind. It comes in five parts, and each one starts the next.", "fixes": {"note": "This film is being corrected. Until the new version is up, three things in it are out of date.", "items": [["“Who wrote it”, 1:36 and 3:19", "The rating that the pamphlet's author wrote or rewrote the letters is now “weak”, not “moderate”."], ["“The diggers and the alphabet”, 4:12", "Cipher 2 was not made from the pamphlet's own copy of the Declaration, but from a slightly different printing."], ["“The search for the book”, 4:00", "“I'd have found it” is too strong, and so are a few other lines."]]},
+  {"id": "long", "av1_website_only": true, "name": "Half an hour", "sub": "The whole investigation", "aria": "The Treasure Map That Says ABC, a 36-minute film", "poster": "video/poster_long.jpg", "srt": "captions_long.srt", "lede": "Thirty-six minutes: the diggers, the box, the codebreakers, the people who say they have the answer, and what would change my mind. It comes in six parts, and each one starts the next.",
    "parts": [
      {"src": "video/beale_long_1.mp4", "av1": "video/beale_long_1_av1.mp4", "scene": "night", "at": 0.0, "name": "The box and the key"},
      {"src": "video/beale_long_2.mp4", "av1": "video/beale_long_2_av1.mp4", "scene": "dig", "at": 373.625, "name": "The diggers and the alphabet"},
-     {"src": "video/beale_long_3.mp4", "av1": "video/beale_long_3_av1.mp4", "scene": "fake", "at": 729.5417, "name": "How to fake a cipher"},
-     {"src": "video/beale_long_4.mp4", "av1": "video/beale_long_4_av1.mp4", "scene": "solve", "at": 1135.9167, "name": "The search for the book"},
-     {"src": "video/beale_long_5.mp4", "av1": "video/beale_long_5_av1.mp4", "scene": "record", "at": 1492.125, "name": "Who wrote it"}]}
+     {"src": "video/beale_long_3.mp4", "av1": "video/beale_long_3_av1.mp4", "scene": "fake", "at": 735.5, "name": "How to fake a cipher"},
+     {"src": "video/beale_long_4.mp4", "av1": "video/beale_long_4_av1.mp4", "scene": "solve", "at": 1141.0417, "name": "The claimed solutions"},
+     {"src": "video/beale_long_5.mp4", "av1": "video/beale_long_5_av1.mp4", "scene": "library", "at": 1475.8333, "name": "The search for the book"},
+     {"src": "video/beale_long_6.mp4", "av1": "video/beale_long_6_av1.mp4", "scene": "record", "at": 1761.3333, "name": "Who wrote it"}]}
 ]
