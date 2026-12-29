@@ -37,7 +37,8 @@ REEL.scene("solve", s => {
 
 REEL.scene("alpha", s => {
   const { L, E, W } = s, at = abcAt(s, 0), one = W(1, "less than"), mid = W(1, "so somebody") - .15, why = W(1, "why") - .1, X = i => (i - 8) * .62;
-  s.shot(0, t => { const f = kf(t, at.map((a, i) => [a - .1, X(i)]).concat([[at[16] + .8, X(16) - .2]])); SETS.desk(t, { lamp: [f - 2.4, 4.4, 1.6], aim: [f + .1, 0, 0], cone: 62, k: 1.25 }); F.light([f + 2.5, 1.2, -2.2], [.35, .5, .95], .2); handcam(t, [[0, [f - 1.0, .78, 3.3], [f - .12, .34, 0]], [6, [f - .5, .66, 2.9], [f - .3, .34, 0]]], { fov: 36, blur: .03, shake: .02 }); F.cam.p[0] = f - lerp(1.1, .3, smooth(t / 6)); flipRow(t, { nums: RUN.nums, L: RUN.abc, at: i => at[i] - .14, p: i => [X(i), 0, 0], s: .72 }); dust(t, [f, .8, 0], [6, 2, 4], 130, [1, .8, .5], .5, 1.6); });
+  // the camera drifts along the row and does not chase each letter, so bright letters and dark gaps never strobe past
+  s.shot(0, t => { const f = lerp(X(3), X(12.6), clamp((t - at[0]) / (at[16] - at[0]))); SETS.desk(t, { lamp: [f - 2.4, 4.4, 1.6], aim: [f + .1, 0, 0], cone: 62, k: 1.25 }); F.light([f + 2.5, 1.2, -2.2], [.35, .5, .95], .2); handcam(t, [[0, [f - .9, .86, 4.2], [f, .34, 0]], [6, [f - .5, .80, 4.4], [f, .34, 0]]], { fov: 36, blur: .03, shake: .02 }); F.cam.p[0] = f - lerp(1.1, .3, smooth(t / 6)); flipRow(t, { nums: RUN.nums, L: RUN.abc, at: i => at[i] - .14, p: i => [X(i), 0, 0], s: .72 }); dust(t, [f, .8, 0], [6, 2, 4], 130, [1, .8, .5], .5, 1.6); });
   s.shot(at[16] + .75, t => TAKE.odds(t, at[16] + .7, one, mid));   // pull back until it is one line among millions
   s.shot(mid, (t, u) => { SETS.desk(t, { k: .5 - .42 * smooth((t - why - .3) / 1.0) }); SETS.props(); turnPage(t, "b1", M0, D.B1, D.dec1, 0, 0, () => 1e9, { skip: inRun }); const a = pageRow(M0, 0), b = pageRow(M0, 9); handcam(u, [[0, [a[0], .42, a[2] + .34], [a[0] + .1, 0, a[2]]], [5.5, [.1, 2.9, 1.9], [0, 0, .02]]], { fov: 36, blur: .03 }); abcOn(M0, 1); });
 });

@@ -4,7 +4,7 @@
    "parts": [
      {"src": "video/beale_long_1.mp4", "av1": "video/beale_long_1_av1.mp4", "scene": "night", "at": 0.0, "name": "The box and the key"},
      {"src": "video/beale_long_2.mp4", "av1": "video/beale_long_2_av1.mp4", "scene": "dig", "at": 373.625, "name": "The diggers and the alphabet"},
-     {"src": "video/beale_long_3.mp4", "av1": "video/beale_long_3_av1.mp4", "scene": "fake", "at": 735.5, "name": "How to fake a cipher"},
+     {"src": "video/beale_long_3.mp4", "av1": "video/beale_long_3_av1.mp4", "scene": "fake", "at": 735.4583, "name": "How to fake a cipher"},
      {"src": "video/beale_long_4.mp4", "av1": "video/beale_long_4_av1.mp4", "scene": "solve", "at": 1141.0417, "name": "The claimed solutions"},
      {"src": "video/beale_long_5.mp4", "av1": "video/beale_long_5_av1.mp4", "scene": "library", "at": 1475.8333, "name": "The search for the book"},
      {"src": "video/beale_long_6.mp4", "av1": "video/beale_long_6_av1.mp4", "scene": "record", "at": 1761.3333, "name": "Who wrote it"}]}
