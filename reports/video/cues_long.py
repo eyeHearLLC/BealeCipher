@@ -95,8 +95,8 @@ music(c.L(11) - .4, c.b, "dark", .85, a=.8, r=1.0); lock(c.W(11, "a trap") - .05
 
 # ---- 6. the diggers ------------------------------------------------------------------------------------------------
 c = S["dig"]
-for i in range(9):
-    clack(c.a + .3 + i * .34, .9, -.4 + .1 * i)
+for i in range(8):
+    clack(c.a + .42 + i * .45, .9, -.4 + .1 * i)
 paper(c.L(0) + 3.9, .7); music(c.a, c.L(1) - .1, "quest", .85, a=.6, r=.8)
 night(c.L(1) - .2, c.W(4, "blew up") - .4, 1.1); dig(c.L(2) - .1, c.L(2) + 2.6, 1.2)
 down(c.W(2, "nothing underneath") - .1, 1.5, .9); music(c.L(3) - .3, c.L(4) - .3, "dread", .85, a=.8, r=.8); whoosh(c.W(3, "two feet") - .2, .6, .9, -.5)
