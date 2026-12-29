@@ -11,6 +11,7 @@ The explainer page and its videos at **https://bealecipher.com**, hosted by one 
 | `video/` | The videos themselves, 1920 x 1080, each in AV1 and in H.264 (untracked; made by `../reports/video/web_copy_films.sh`). |
 | `get_videos.py` | Fetches the recorded versions into `video/` from the GitHub release `site-videos`. |
 | `check.py` | Tests a running copy, local or live. |
+| `a11y.mjs`, `ACCESSIBILITY.md` | The accessibility check (WCAG 2.1 AA) every page change must pass, and what a person still checks. |
 | `wrangler.jsonc` | The Worker's settings. The domain is not here: it is connected in the Cloudflare dashboard, and `build.py` and `check.py` each name it once. |
 | `package.json`, `package-lock.json` | Pin Cloudflare's upload tool, wrangler, and everything it brings along. |
 | `fonts/` | The typefaces. |
