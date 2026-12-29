@@ -249,8 +249,8 @@ keys(c.E(4) + .3, c.L(5) - .2, 24, .6); down(c.L(5) - .05, 2.0, 1.1); music(c.L(
 # ---- 16b. the people who have solved it ----------------------------------------------------------------------------
 c = S["claims"]
 music(c.a, c.L(1) - .3, "quest", .8, a=.4, r=.5)
-for k in range(33):
-    paper(c.a + .25 + k * .10, .28, .3)
+for k in range(18):
+    paper(c.a + .35 + k * .45, .34, .3)
 night(c.L(1) - .1, c.W(1, "they found") - .2, .5); dig(c.L(1) + .2, c.W(1, "they found") - .3, .8, .8)
 for k in range(3):
     clack(c.W(1, "clothes hangers") + .2 + k * .16, .7, -.4 + .1 * k)
