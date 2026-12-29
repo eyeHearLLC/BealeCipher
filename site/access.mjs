@@ -155,23 +155,30 @@ async function spacing(width) {
   }
 }
 
-async function keys(part, of) {
-  const p = await open_("light", 1280), all = await p.evaluate(() => A.routes);
+async function keys(part, of, width) {
+  const p = await open_("light", width), all = await p.evaluate(() => A.routes);
   for (const r of all.filter((_, i) => i % of === part)) {
     await go(p, r);
     await p.evaluate(() => { document.activeElement.blur(); scrollTo(0, 0); });
     for (let i = 0; i < 60; i++) {
       await p.keyboard.press("Tab");
       const x = await p.evaluate(() => {
-        const e = document.activeElement, ring = x => { const s = getComputedStyle(x); return s.outlineStyle !== "none" && s.outlineWidth !== "0px"; };
-        const card = e.closest("tr,li,article,.card") || e.parentElement;      // a test card draws the ring around the whole card
-        return e === document.body ? null : [ring(e) || ring(e.parentElement) || ring(card) || e.tagName === "VIDEO", e.outerHTML.slice(0, 110)];
+        const e = document.activeElement;
+        if (e === document.body) return null;
+        // something about it, or about the card around it, must look different with the keyboard there: a line it always has is no sign
+        const near = [e, e.parentElement, e.parentElement.parentElement, e.closest(".lcard")].filter(Boolean);
+        const now = () => near.map(q => { const s = getComputedStyle(q); return [s.outline, s.boxShadow, s.border, s.backgroundColor].join(); }).join("|");
+        const on = now();
+        e.blur();
+        const off = now();
+        e.focus({ focusVisible: true, preventScroll: true });
+        return [on !== off || e.tagName === "VIDEO", e.outerHTML.slice(0, 110)];
       });
       if (!x) break;
-      if (!x[0]) fail("nothing shows where the keyboard is (2.4.7)", `${r}: ${x[1]}`);
+      if (!x[0]) fail("nothing shows where the keyboard is (2.4.7)", `${r} (${width}): ${x[1]}`);
     }
   }
-  if (part) return;
+  if (part || width < 1000) return;
   await go(p, "#/tried/cards");
   await p.focus('.lopen[data-go="3"]');
   await p.keyboard.press("Enter");
@@ -189,7 +196,7 @@ async function missing() {
 }
 
 try {
-  await Promise.all([look("light", 1280), look("dark", 1280), look("light", 320), spacing(1280), spacing(320), keys(0, 2), keys(1, 2), ...(MODE === "--site" ? [missing()] : [])]);
+  await Promise.all([look("light", 1280), look("dark", 1280), look("light", 320), spacing(1280), spacing(320), keys(0, 2, 1280), keys(1, 2, 1280), keys(0, 2, 320), keys(1, 2, 320), ...(MODE === "--site" ? [missing()] : [])]);
 } catch (e) { fail("the check itself stopped", e.message.split("\n")[0]); }
 await b.close();
 server.close();
