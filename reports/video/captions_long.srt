@@ -563,1241 +563,1517 @@ Right near the start, there was an F where the C should be.
 And to fix that, you have to know one odd thing about the man who made page two.
 
 142
-00:09:47,980 --> 00:09:49,185
-He couldn't count.
+00:09:47,980 --> 00:09:49,025
+He got messy.
 
 143
-00:09:51,485 --> 00:09:54,775
+00:09:51,325 --> 00:09:54,615
 Here's a question. How many words is "self-evident"?
 
 144
-00:09:57,445 --> 00:10:01,985
+00:09:57,285 --> 00:10:01,825
 Most people say one. Most earlier computer searches said one.
 
 145
-00:10:01,995 --> 00:10:04,325
+00:10:01,835 --> 00:10:04,165
 The man who made page two said two.
 
 146
-00:10:04,967 --> 00:10:09,972
+00:10:04,807 --> 00:10:09,812
 It sounds like nothing. But after that, every single number is off by one.
 
 147
-00:10:10,539 --> 00:10:15,329
+00:10:10,379 --> 00:10:15,169
 He also skipped a few words. And he wrote one of his markers twice.
 
 148
-00:10:15,339 --> 00:10:20,054
+00:10:15,179 --> 00:10:19,894
 So if you number the Declaration correctly, page two falls apart.
 
 149
-00:10:20,064 --> 00:10:25,469
+00:10:19,904 --> 00:10:25,309
 Only 448 letters out of 763 come out right.
 
 150
-00:10:26,249 --> 00:10:31,139
-Luckily, the pamphlet prints the document he used, with a marker about every ten
+00:10:26,084 --> 00:10:31,449
+Luckily, the pamphlet prints a Declaration with a marker about every ten words.
 
 151
-00:10:31,149 --> 00:10:35,329
-words. So I could rebuild his count, mistakes and all.
+00:10:31,459 --> 00:10:34,549
+So you can follow his count, and see where it slips.
 
 152
-00:10:36,044 --> 00:10:40,059
-759, out of 763.
+00:10:35,214 --> 00:10:40,679
+Go by the markers alone, and 738 letters come out right.
 
 153
-00:10:41,024 --> 00:10:43,864
-And that does more than repair page two.
+00:10:40,689 --> 00:10:46,879
+Fix the slips between them, and it's 759, out of 763.
 
 154
-00:10:43,874 --> 00:10:49,164
-Nobody else is going to make exactly those mistakes, in exactly those places.
+00:10:47,844 --> 00:10:50,684
+And that does more than repair page two.
 
 155
-00:10:49,174 --> 00:10:50,369
-It's a fingerprint.
+00:10:50,694 --> 00:10:55,984
+Nobody else is going to make exactly those mistakes, in exactly those places.
 
 156
-00:10:51,068 --> 00:10:53,456
-Which means I can dust page one for it.
+00:10:55,994 --> 00:10:57,189
+It's a fingerprint.
 
 157
-00:10:55,296 --> 00:10:57,786
-This is what Gillogly was looking at.
+00:10:57,888 --> 00:11:00,276
+Which means I can dust page one for it.
 
 158
-00:10:57,796 --> 00:11:03,436
-A, B, F, D, E, F, G. You can see the alphabet in there.
+00:11:02,116 --> 00:11:04,606
+This is what Gillogly was looking at.
 
 159
-00:11:03,446 --> 00:11:05,346
-But you can also see the mistake.
+00:11:04,616 --> 00:11:10,256
+A, B, F, D, E, F, G. You can see the alphabet in there.
 
 160
-00:11:06,058 --> 00:11:10,598
-And if you count the words of the Declaration correctly, it doesn't get better.
+00:11:10,266 --> 00:11:12,166
+But you can also see the mistake.
 
 161
-00:11:10,608 --> 00:11:11,783
-It falls apart.
+00:11:12,853 --> 00:11:16,968
+Try counting the words correctly. You'd expect it to get better.
 
 162
-00:11:13,070 --> 00:11:17,053
-Now watch what happens when I put all of the bad counting back in.
+00:11:16,978 --> 00:11:18,183
+It falls apart.
 
 163
-00:11:19,498 --> 00:11:22,213
-Every wrong letter falls into place.
+00:11:19,495 --> 00:11:22,973
+Now watch what happens when you put all of his slips back in.
 
 164
-00:11:22,223 --> 00:11:26,203
-A to O, seventeen letters, and not one of them out of order.
+00:11:25,418 --> 00:11:28,133
+Every wrong letter falls into place.
 
 165
-00:11:27,048 --> 00:11:30,263
-And once you know what to look for, it isn't the only one.
+00:11:28,143 --> 00:11:32,123
+A to O, seventeen letters, and not one of them out of order.
 
 166
-00:11:30,273 --> 00:11:37,433
-Here's another, near the top. A, A, A, B, B, C, D, E, F, F, I.
+00:11:32,968 --> 00:11:36,183
+And once you know what to look for, it isn't the only one.
 
 167
-00:11:38,131 --> 00:11:43,896
-And another. A, B, B, B, C, C, C, C, D, D, E.
+00:11:36,193 --> 00:11:43,353
+Here's another, near the top. A, A, A, B, B, C, D, E, F, F, I.
 
 168
-00:11:44,861 --> 00:11:47,851
-So now you have to decide what that means.
+00:11:44,051 --> 00:11:49,816
+And another. A, B, B, B, C, C, C, C, D, D, E.
 
 169
-00:11:47,861 --> 00:11:52,476
-There's an alphabet hidden in the treasure map, and it only comes out clean with his
+00:11:50,781 --> 00:11:53,771
+So now you have to decide what that means.
 
 170
-00:11:52,486 --> 00:11:55,046
-mistakes. Is that a breakthrough?
+00:11:53,781 --> 00:11:58,396
+There's an alphabet hidden in the treasure map, and it only comes out clean with his
 
 171
-00:11:58,336 --> 00:12:00,626
-Serious people have said it might be.
+00:11:58,406 --> 00:12:00,966
+mistakes. Is that a breakthrough?
 
 172
-00:12:00,636 --> 00:12:05,976
-Maybe it's a clue. Maybe there's a second layer, a message underneath the message.
+00:12:04,256 --> 00:12:06,546
+Serious people have said it might be.
 
 173
-00:12:06,608 --> 00:12:08,486
-I think it's something much simpler.
+00:12:06,556 --> 00:12:11,896
+Maybe it's a clue. Maybe there's a second layer, a message underneath the message.
 
 174
-00:12:10,031 --> 00:12:12,921
-Imagine you're writing a message in this cipher.
+00:12:12,528 --> 00:12:14,406
+I think it's something much simpler.
 
 175
-00:12:12,931 --> 00:12:18,671
-You want to say, the vault. You need a T, so you hunt for a word that starts with T,
+00:12:15,951 --> 00:12:18,841
+Imagine you're writing a message in this cipher.
 
 176
-00:12:18,681 --> 00:12:22,896
-and write down its number. Then an H. Then an E.
+00:12:18,851 --> 00:12:24,591
+You want to say, the vault. You need a T, so you hunt for a word that starts with T,
 
 177
-00:12:23,608 --> 00:12:28,618
-The letters you need jump all over the alphabet, because that's what English does.
+00:12:24,601 --> 00:12:28,816
+and write down its number. Then an H. Then an E.
 
 178
-00:12:29,255 --> 00:12:31,820
-Now imagine you don't have a message.
+00:12:29,528 --> 00:12:34,538
+The letters you need jump all over the alphabet, because that's what English does.
 
 179
-00:12:31,830 --> 00:12:36,145
-You just have a page to fill. You've got the Declaration in front of you,
+00:12:35,175 --> 00:12:37,740
+Now imagine you don't have a message.
 
 180
-00:12:36,155 --> 00:12:40,055
-with every word numbered. What's the easiest way to do it?
+00:12:37,750 --> 00:12:42,065
+You just have a page to fill. You've got the Declaration in front of you,
 
 181
-00:12:42,300 --> 00:12:46,190
-You go down the alphabet. One word that starts with A.
+00:12:42,075 --> 00:12:45,975
+with every word numbered. What's the easiest way to do it?
 
 182
-00:12:46,200 --> 00:12:49,005
-One that starts with B. One with C.
+00:12:48,220 --> 00:12:52,110
+You go down the alphabet. One word that starts with A.
 
 183
-00:12:49,670 --> 00:12:52,931
-And look at what you've written. 147.
+00:12:52,120 --> 00:12:54,925
+One that starts with B. One with C.
 
 184
-00:12:52,941 --> 00:12:58,175
-436. 195. 320. 37.
+00:12:55,590 --> 00:12:58,851
+And look at what you've written. 147.
 
 185
-00:12:58,843 --> 00:13:02,558
-It looks perfect. It looks exactly like a cipher.
+00:12:58,861 --> 00:13:04,095
+436. 195. 320. 37.
 
 186
-00:13:02,568 --> 00:13:05,388
-Nobody would ever know, unless they decoded it.
+00:13:04,763 --> 00:13:08,478
+It looks perfect. It looks exactly like a cipher.
 
 187
-00:13:07,228 --> 00:13:11,518
-That's a nice idea. But a nice idea isn't evidence.
+00:13:08,488 --> 00:13:11,308
+Nobody would ever know, unless they decoded it.
 
 188
-00:13:11,528 --> 00:13:13,898
-So what would have to be true, if it's right?
+00:13:13,148 --> 00:13:17,438
+That's a nice idea. But a nice idea isn't evidence.
 
 189
-00:13:14,676 --> 00:13:17,541
-First, there shouldn't be just one alphabet.
+00:13:17,448 --> 00:13:19,818
+So what would have to be true, if it's right?
 
 190
-00:13:17,551 --> 00:13:21,641
-The whole stretch should be full of little steps, where a letter is followed by
+00:13:20,596 --> 00:13:23,461
+First, there shouldn't be just one alphabet.
 
 191
-00:13:21,651 --> 00:13:23,781
-itself, or by the next one.
+00:13:23,471 --> 00:13:27,561
+The whole stretch should be full of little steps, where a letter is followed by
 
 192
-00:13:24,464 --> 00:13:30,879
-And it is. In the first 206 numbers, 34 percent of the letters do it.
+00:13:27,571 --> 00:13:29,701
+itself, or by the next one.
 
 193
-00:13:30,889 --> 00:13:34,364
-In the rest, 13 percent, about what luck gives you.
+00:13:30,384 --> 00:13:36,799
+And it is. In the first 206 numbers, 34 percent of the letters do it.
 
 194
-00:13:35,099 --> 00:13:37,939
-Second, it should only work with his count.
+00:13:36,809 --> 00:13:40,284
+In the rest, 13 percent, about what luck gives you.
 
 195
-00:13:37,949 --> 00:13:45,264
-So I tried 363. Three ways of numbering the words, each one slid up to sixty places
+00:13:41,019 --> 00:13:43,859
+Second, it should only work with his count.
 
 196
-00:13:45,274 --> 00:13:46,559
-in either direction.
+00:13:43,869 --> 00:13:49,134
+So number the words three different ways, and slide each one up to sixty places in
 
 197
-00:13:47,199 --> 00:13:49,889
-Nothing. Nothing. Nothing.
+00:13:49,144 --> 00:13:53,239
+either direction. That's 363 tries.
 
 198
-00:13:51,854 --> 00:13:57,279
-There. One spike. It's his count, mistakes and all, with no shift.
+00:13:53,897 --> 00:13:56,609
+Nothing. Nothing. Nothing.
 
 199
-00:13:58,244 --> 00:14:03,184
-So whoever made this part of page one had that same badly numbered Declaration in
+00:13:58,574 --> 00:14:03,999
+There. One spike. It's his count, mistakes and all, with no shift.
 
 200
-00:14:03,194 --> 00:14:08,129
-hand. That's the strongest result I have, and I rate it very strong.
+00:14:04,964 --> 00:14:09,904
+So whoever made this part of page one had that same badly numbered Declaration in
 
 201
-00:14:08,819 --> 00:14:12,609
-And what they were doing with it doesn't look like writing a message.
+00:14:09,914 --> 00:14:14,849
+hand. That's the strongest result I have, and I rate it very strong.
 
 202
-00:14:12,619 --> 00:14:14,924
-It looks like running down the alphabet.
+00:14:15,539 --> 00:14:19,329
+And what they were doing with it doesn't look like writing a message.
 
 203
-00:14:15,894 --> 00:14:22,759
-Then, at number 207, it stops. The last 314 numbers don't do it.
+00:14:19,339 --> 00:14:21,644
+It looks like running down the alphabet.
 
 204
-00:14:22,769 --> 00:14:25,354
-They don't do anything I can recognize.
+00:14:22,614 --> 00:14:29,479
+Then, at number 207, it stops. The last 314 numbers don't do it.
 
 205
-00:14:26,035 --> 00:14:29,442
-Keep that in mind. I'm going to have to come back to it.
+00:14:29,489 --> 00:14:32,074
+They don't do anything I can recognize.
 
 206
-00:14:31,077 --> 00:14:33,252
-Page three has a different problem.
+00:14:32,755 --> 00:14:36,163
+Keep that in mind. I'm going to have to come back to it.
 
 207
-00:14:33,814 --> 00:14:38,704
-It's supposed to be a list. About thirty men, their closest relatives,
+00:14:37,797 --> 00:14:39,972
+Page three has a different problem.
 
 208
-00:14:38,714 --> 00:14:40,404
-and where all of them lived.
+00:14:40,534 --> 00:14:45,424
+It's supposed to be a list. About thirty men, their closest relatives,
 
 209
-00:14:41,041 --> 00:14:45,256
-It has 618 numbers. One letter each.
+00:14:45,434 --> 00:14:47,124
+and where all of them lived.
 
 210
-00:14:45,266 --> 00:14:47,366
-That's about twenty letters per man.
+00:14:47,761 --> 00:14:51,976
+It has 618 numbers. One letter each.
 
 211
-00:14:48,014 --> 00:14:53,954
-Try it. Your first and last name. Your closest relative's first and last name.
+00:14:51,986 --> 00:14:54,086
+That's about twenty letters per man.
 
 212
-00:14:53,964 --> 00:14:56,844
-The town you live in. Count the letters.
+00:14:54,734 --> 00:15:00,674
+Try it. Your first and last name. Your closest relative's first and last name.
 
 213
-00:15:01,279 --> 00:15:04,594
-Did you fit in twenty? Here's one I made up.
+00:15:00,684 --> 00:15:03,564
+The town you live in. Count the letters.
 
 214
-00:15:04,604 --> 00:15:08,769
-John Walker. Mary Walker. Lynchburg.
+00:15:07,999 --> 00:15:11,314
+Did you fit in twenty? Here's one I made up.
 
 215
-00:15:08,779 --> 00:15:09,994
-That's twenty-nine.
+00:15:11,324 --> 00:15:15,489
+John Walker. Mary Walker. Lynchburg.
 
 216
-00:15:10,645 --> 00:15:13,910
-I had the computer write twenty thousand lists like that,
+00:15:15,499 --> 00:15:16,714
+That's twenty-nine.
 
 217
-00:15:13,920 --> 00:15:17,935
-with names from the period and real places in Virginia.
+00:15:17,360 --> 00:15:21,900
+When you write twenty thousand lists like that, with names from the period and real
 
 218
-00:15:17,945 --> 00:15:22,385
-On average, they needed about 1,230 letters.
+00:15:21,910 --> 00:15:27,175
+places in Virginia, they need about 1,230 letters each.
 
 219
-00:15:22,395 --> 00:15:25,350
+00:15:27,185 --> 00:15:30,110
 Want to guess how many of the twenty thousand fit?
 
 220
-00:15:27,587 --> 00:15:28,587
+00:15:32,280 --> 00:15:33,280
 None of them.
 
 221
-00:15:29,760 --> 00:15:34,430
+00:15:34,440 --> 00:15:39,110
 That looks like proof. It isn't. Because you're allowed to be stingy.
 
 222
-00:15:35,081 --> 00:15:40,946
+00:15:39,761 --> 00:15:45,626
 Sort the men by county. Write Wm. for William, and Jno.
 
 223
-00:15:40,956 --> 00:15:44,746
+00:15:45,636 --> 00:15:49,426
 for John. Give the relatives first names only.
 
 224
-00:15:44,756 --> 00:15:48,166
+00:15:49,436 --> 00:15:52,846
 Now the list squeezes in, 98 percent of the time.
 
 225
-00:15:48,928 --> 00:15:53,318
+00:15:53,608 --> 00:15:57,998
 So the list the pamphlet describes doesn't fit, and a cramped one does.
 
 226
-00:15:53,328 --> 00:15:56,113
+00:15:58,008 --> 00:16:00,793
 That's a warning sign. It isn't proof.
 
 227
-00:15:57,773 --> 00:16:00,138
+00:16:02,453 --> 00:16:04,818
 So let's try catching him another way.
 
 228
-00:16:00,148 --> 00:16:05,823
+00:16:04,828 --> 00:16:10,503
 Make up twenty digits. Say them out loud, as randomly as you can. Go.
 
 229
-00:16:11,043 --> 00:16:14,708
+00:16:15,723 --> 00:16:19,388
 Did you ever say the same digit twice in a row?
 
 230
-00:16:14,718 --> 00:16:17,883
+00:16:19,398 --> 00:16:22,563
 If you didn't, you probably gave yourself away.
 
 231
-00:16:17,893 --> 00:16:23,073
+00:16:22,573 --> 00:16:27,753
 With real dice, twenty digits have a double in them about six times out of seven.
 
 232
-00:16:23,767 --> 00:16:27,907
+00:16:28,447 --> 00:16:32,587
 People avoid doubles, because doubles don't feel random.
 
 233
-00:16:27,917 --> 00:16:34,482
+00:16:32,597 --> 00:16:39,162
 In a study of 835 people, the typical person repeated a digit about a fifth as often
 
 234
-00:16:34,492 --> 00:16:35,662
+00:16:39,172 --> 00:16:40,342
 as chance would.
 
 235
-00:16:36,403 --> 00:16:41,743
-So I checked page three. How often do two neighbors end in the same digit?
+00:16:41,088 --> 00:16:46,853
+Now try it on page three. How often do two neighbors end in the same digit?
 
 236
-00:16:41,753 --> 00:16:46,288
+00:16:46,863 --> 00:16:51,588
 By luck, about sixty-two times. On page three, twenty-eight.
 
 237
-00:16:47,543 --> 00:16:48,543
+00:16:52,798 --> 00:16:53,798
 Got him.
 
 238
-00:16:50,143 --> 00:16:53,308
-Except, then I ran the same check on page two.
+00:16:55,443 --> 00:16:58,608
+Except, now try the same check on page two.
 
 239
-00:16:53,318 --> 00:16:56,508
+00:16:58,618 --> 00:17:01,833
 The real one. And it does the same thing.
 
 240
-00:16:56,518 --> 00:16:58,588
+00:17:01,843 --> 00:17:03,908
 Not as strongly, but it does it.
 
 241
-00:16:59,553 --> 00:17:03,993
+00:17:04,873 --> 00:17:09,438
 So that isn't the mark of a faker. It's just a habit of the person who picked the
 
 242
-00:17:04,003 --> 00:17:09,578
-numbers. If anything, it hints that the same person made all three pages.
+00:17:09,448 --> 00:17:13,778
+numbers. So it can't tell a real message from a made-up one.
 
 243
-00:17:10,245 --> 00:17:14,835
+00:17:14,428 --> 00:17:19,018
 This is why you test your method on something where you already know the answer.
 
 244
-00:17:15,440 --> 00:17:20,955
+00:17:19,622 --> 00:17:25,137
 It's also what went wrong in 1970. Carl Hammer showed that these numbers aren't
 
 245
-00:17:20,965 --> 00:17:24,630
+00:17:25,147 --> 00:17:28,812
 random. But made-up numbers aren't random, either.
 
 246
-00:17:24,640 --> 00:17:26,625
+00:17:28,822 --> 00:17:30,807
 Not random doesn't mean real.
 
 247
-00:17:28,370 --> 00:17:31,160
+00:17:32,552 --> 00:17:35,342
 All right. One more way to catch him.
 
 248
-00:17:31,170 --> 00:17:34,555
+00:17:35,352 --> 00:17:38,737
 Here are two ciphers, with every number drawn in order.
 
 249
-00:17:35,186 --> 00:17:38,001
+00:17:39,368 --> 00:17:42,183
 One of them is page two, the real message.
 
 250
-00:17:38,011 --> 00:17:41,091
+00:17:42,193 --> 00:17:45,273
 The other is page three. Which one is real?
 
 251
-00:17:44,936 --> 00:17:49,101
+00:17:49,118 --> 00:17:53,283
 It's the one on the left. A real message jumps all over the place,
 
 252
-00:17:49,111 --> 00:17:52,751
+00:17:53,293 --> 00:17:56,933
 because language does. Page three drifts.
 
 253
-00:17:52,761 --> 00:17:58,361
+00:17:56,943 --> 00:18:02,543
 It climbs, falls back, and climbs again, like a finger wandering down a page.
 
 254
-00:17:59,132 --> 00:18:01,897
+00:18:03,314 --> 00:18:06,129
 Real messages also repeat themselves.
 
 255
-00:18:01,907 --> 00:18:05,147
-Page two repeats 47 pairs of numbers.
+00:18:06,139 --> 00:18:10,304
+Over the same length, page two repeats 30 pairs of numbers.
 
 256
-00:18:05,157 --> 00:18:07,012
+00:18:10,314 --> 00:18:12,134
 Page three repeats two.
 
 257
-00:18:07,690 --> 00:18:12,430
+00:18:12,828 --> 00:18:17,568
 So I built a model of somebody making numbers up, with their eye drifting down a
 
 258
-00:18:12,440 --> 00:18:17,580
+00:18:17,578 --> 00:18:22,718
 numbered page. I kept 23 measurements of page three hidden from it,
 
 259
-00:18:17,590 --> 00:18:19,755
+00:18:22,728 --> 00:18:24,893
 and then I checked how many it had matched.
 
 260
-00:18:20,471 --> 00:18:25,461
+00:18:25,608 --> 00:18:30,598
 22. The ordinary encoders I modeled, writing real messages,
 
 261
-00:18:25,471 --> 00:18:26,866
+00:18:30,608 --> 00:18:32,003
 missed five to seven.
 
 262
-00:18:27,686 --> 00:18:32,851
+00:18:32,823 --> 00:18:37,988
 That sounds like case closed. But there's one person I can't rule out.
 
 263
-00:18:32,861 --> 00:18:37,915
+00:18:37,998 --> 00:18:43,053
 Somebody careful, writing a real message, who never let himself repeat a pair.
 
 264
-00:18:38,565 --> 00:18:41,080
+00:18:43,703 --> 00:18:46,218
 He'd leave a page a lot like this one.
 
 265
-00:18:41,090 --> 00:18:44,105
+00:18:46,228 --> 00:18:49,243
 Whoever wrote page two didn't work that way.
 
 266
-00:18:44,115 --> 00:18:47,395
+00:18:49,253 --> 00:18:52,533
 But that's only one page, so I can't rule him out.
 
 267
-00:18:48,088 --> 00:18:50,828
+00:18:53,225 --> 00:18:55,965
 So my rating for "page three is made up" is:
 
 268
-00:18:50,838 --> 00:18:54,633
+00:18:55,975 --> 00:18:59,770
 weak. It leans that way, and that's all I can say.
 
 269
-00:18:56,368 --> 00:18:59,508
+00:19:01,505 --> 00:19:04,645
 Plenty of people say they've already solved it.
 
 270
-00:18:59,518 --> 00:19:02,108
+00:19:04,655 --> 00:19:07,245
 So let me show you how to make a solution.
 
 271
-00:19:02,118 --> 00:19:04,043
+00:19:07,255 --> 00:19:09,180
 It takes about five minutes.
 
 272
-00:19:04,672 --> 00:19:09,012
+00:19:09,809 --> 00:19:14,149
 The first 43 numbers on page three are all different.
 
 273
-00:19:09,022 --> 00:19:12,237
+00:19:14,159 --> 00:19:17,374
 So each one can stand for any letter I like.
 
 274
-00:19:12,247 --> 00:19:15,382
+00:19:17,384 --> 00:19:20,519
 And that means I can make them say anything I like.
 
 275
-00:19:16,437 --> 00:19:19,852
+00:19:21,574 --> 00:19:24,989
 The treasure was in the cave, with the sweet potatoes.
 
 276
-00:19:22,317 --> 00:19:27,332
+00:19:27,454 --> 00:19:32,469
 There. 43 numbers, 43 letters, a perfect fit.
 
 277
-00:19:27,342 --> 00:19:30,382
+00:19:32,479 --> 00:19:35,519
 If I stopped here, I could call a press conference.
 
 278
-00:19:31,097 --> 00:19:37,262
+00:19:36,234 --> 00:19:42,399
 But now I have to live with it. 317 was my first number, and I made it a T.
 
 279
-00:19:37,272 --> 00:19:41,552
+00:19:42,409 --> 00:19:46,689
 So it has to be a T everywhere. Same for the other forty-two.
 
 280
-00:19:44,397 --> 00:19:51,912
+00:19:49,534 --> 00:19:57,049
 And it falls apart. My one good line fixed 181 of the page's 618 numbers.
 
 281
-00:19:51,922 --> 00:19:54,502
+00:19:57,059 --> 00:19:59,639
 And everywhere else, it's alphabet soup.
 
 282
-00:19:55,215 --> 00:19:59,980
+00:20:00,352 --> 00:20:05,117
 So when somebody shows you a solution, don't look at the line they're proud of.
 
 283
-00:19:59,990 --> 00:20:01,260
+00:20:05,127 --> 00:20:06,397
 Look at the next one.
 
 284
-00:20:02,130 --> 00:20:05,570
-One website will sell you the exact location of the gold,
+00:20:07,967 --> 00:20:13,132
+I've read more than thirty claims to have solved page one or page three.
 
 285
-00:20:05,580 --> 00:20:10,470
-for £2.4 million. The key, it's keeping to itself.
+00:20:13,142 --> 00:20:15,787
+And I think most of the people making them believe it.
 
 286
-00:20:12,390 --> 00:20:14,955
-There is one thing that would settle it.
+00:20:16,450 --> 00:20:21,440
+A refrigeration contractor from Chicago said he broke it in five days.
 
 287
-00:20:14,965 --> 00:20:18,955
-If somebody finds the right book, and the numbers turn into English,
+00:20:21,450 --> 00:20:24,740
+He talked the local officials into digging up a cemetery,
 
 288
-00:20:18,965 --> 00:20:22,200
-then everything I've said about page three is wrong.
+00:20:24,750 --> 00:20:30,030
+in a patch with no graves. They found clothes hangers, and horseshoes.
 
 289
-00:20:22,931 --> 00:20:24,633
-So I went looking for the book.
+00:20:30,775 --> 00:20:34,540
+Another solution led to a dig that found, its website said,
 
 290
-00:20:25,173 --> 00:20:28,488
-You take a book, and call its first word number one.
+00:20:34,550 --> 00:20:40,565
+a chamber. It was empty. In that solution, the number ninety-six is an S.
 
 291
-00:20:28,498 --> 00:20:32,438
-Decode the page, and score how much it looks like English.
+00:20:40,575 --> 00:20:44,720
+It's also an E. And an R, an H, and an N.
 
 292
-00:20:32,448 --> 00:20:35,938
-Then you slide forward one word, and do it again.
+00:20:45,465 --> 00:20:49,950
+If a number can be any letter you need, you can make it say anything you like.
 
 293
-00:20:35,948 --> 00:20:38,498
-And again, for every word in the book.
+00:20:50,558 --> 00:20:54,973
+One man says he solved all three pages in 2014.
 
 294
-00:20:39,213 --> 00:20:43,253
-Does that work? I hid the Declaration inside another book,
+00:20:54,983 --> 00:20:59,858
+When people asked to see it, he said they'd have to sign a nondisclosure agreement.
 
 295
-00:20:43,263 --> 00:20:45,168
-and gave the search page two.
+00:21:01,603 --> 00:21:03,793
+And then there's the one you can buy.
 
 296
-00:20:47,230 --> 00:20:49,898
-There it is. The exact word.
+00:21:03,803 --> 00:21:07,843
+A website will sell you the exact spot, within meters, it says,
 
 297
-00:20:50,472 --> 00:20:53,687
-Then I turned it loose on more than seventy thousand books,
+00:21:07,853 --> 00:21:13,088
+for £2.4 million. Full refund if you don't find the gold.
 
 298
-00:20:53,697 --> 00:20:57,187
-and on scans of more than seventy-four thousand others.
+00:21:13,804 --> 00:21:16,694
+It doesn't show you the key, or the message.
 
 299
-00:20:57,197 --> 00:21:01,162
-The Bible. Shakespeare. Robinson Crusoe.
+00:21:16,704 --> 00:21:19,069
+But it does give a few things away.
 
 300
-00:21:01,172 --> 00:21:04,397
-Sermons, statutes, hymnals, almanacs.
+00:21:19,079 --> 00:21:20,909
+So let's see what they tell us.
 
 301
-00:21:05,219 --> 00:21:06,737
-And an alarm went off.
+00:21:21,674 --> 00:21:28,036
+First, the opening words. "Noe sooner sed than done." Could a page start that way?
 
 302
-00:21:08,402 --> 00:21:13,647
-And another. And another. 2,957 of them.
+00:21:28,124 --> 00:21:29,124
+Sure.
 
 303
-00:21:14,792 --> 00:21:18,832
-Almost all were books in other scripts, like Greek or Chinese,
+00:21:29,313 --> 00:21:31,553
+But look at the first twenty numbers.
 
 304
-00:21:18,842 --> 00:21:21,657
-with a page or two of English in them.
+00:21:31,563 --> 00:21:35,953
+No two are the same, on page one or on page three.
 
 305
-00:21:21,667 --> 00:21:24,307
-Next to all that, the English lit up.
+00:21:35,963 --> 00:21:38,803
+So the first one can be any letter you like.
 
 306
-00:21:24,317 --> 00:21:27,877
-The search had found the book's own English, not Beale's.
+00:21:38,813 --> 00:21:41,648
+So can the next. So can all twenty.
 
 307
-00:21:28,618 --> 00:21:32,708
-Most of the rest were lists, like glossaries and indexes.
+00:21:42,392 --> 00:21:45,902
+You know what else fits? "Peanut butter and jelly."
 
 308
-00:21:32,718 --> 00:21:36,863
-They're in alphabetical order, so of course they looked like page one.
+00:21:47,042 --> 00:21:50,607
+I tried five thousand scraps of the pamphlet itself.
 
 309
-00:21:37,581 --> 00:21:40,971
-One by one, every alarm had an explanation.
+00:21:50,617 --> 00:21:51,872
+Every one of them fit.
 
 310
-00:21:40,981 --> 00:21:43,011
-Keys found: zero.
+00:21:52,717 --> 00:21:57,757
+Then the spelling. N, o, e. S, e, d.
 
 311
-00:21:44,976 --> 00:21:46,361
-So there's no key.
+00:21:57,767 --> 00:22:01,032
+I looked through fifty-six million words of American print,
 
 312
-00:21:47,759 --> 00:21:49,292
-That's the second trap.
+00:22:01,042 --> 00:22:07,907
+from 1776 to 1800. "Noe" turned up twice, both times in one quotation from the
 
 313
-00:21:49,890 --> 00:21:54,955
-Suppose you sweep a field with a metal detector, and it never makes a sound.
+00:22:07,917 --> 00:22:09,222
+sixteen hundreds.
 
 314
-00:21:54,965 --> 00:21:58,735
-Is the field empty? Or is the detector broken?
+00:22:09,952 --> 00:22:13,842
+The pamphlet writes the word "no" a hundred and forty-five times,
 
 315
-00:22:00,720 --> 00:22:05,005
-There's only one way to know. Before you start, you bury a coin.
+00:22:13,852 --> 00:22:15,242
+and never once like that.
 
 316
-00:22:05,870 --> 00:22:10,860
-So wherever I could, before I ran a test on Beale, I buried a coin.
+00:22:16,012 --> 00:22:21,177
+Next, the site says the location is in there "multiple times." Say he wrote out the
 
 317
-00:22:10,870 --> 00:22:15,960
-I hid a message of my own, the same way, and counted how often the test could find
+00:22:21,187 --> 00:22:24,352
+same hundred letters, three times over.
 
 318
-00:22:15,970 --> 00:22:16,970
-it.
+00:22:24,362 --> 00:22:27,872
+You'd see the same numbers coming back at a steady distance.
 
 319
-00:22:16,994 --> 00:22:21,534
-If it found mine at least 80 percent of the time, and found nothing in Beale,
+00:22:28,588 --> 00:22:33,428
+They don't. He could have kept it short, or changed the words each time.
 
 320
-00:22:21,544 --> 00:22:27,109
-that idea is ruled out. Between 50 and 80, it's evidence against.
+00:22:33,438 --> 00:22:36,098
+So that's a mark against it, but a small one.
 
 321
-00:22:27,119 --> 00:22:31,179
-Below 50, the test is too weak, and I have to say so.
+00:22:36,848 --> 00:22:40,838
+It says the treasure is worth about a hundred million dollars.
 
 322
-00:22:31,909 --> 00:22:36,074
-I kept a ledger of every idea, about three hundred of them.
+00:22:40,848 --> 00:22:45,963
+At today's prices, the gold and silver on page two come to a hundred and thirty
 
 323
-00:22:36,084 --> 00:22:41,249
-Roughly a third are ruled out. About a fifth have evidence against them.
+00:22:45,973 --> 00:22:52,463
+million, or more. Close enough. But page two has been in print since 1885.
 
 324
-00:22:41,259 --> 00:22:43,819
-And more than a third are too weak to tell.
+00:22:52,473 --> 00:22:54,208
+Anybody can do that sum.
 
 325
-00:22:44,639 --> 00:22:47,679
-That last number is the one people leave out.
+00:22:54,983 --> 00:22:58,198
+And it says the cipher goes back to 1911.
 
 326
-00:22:47,689 --> 00:22:51,069
-More than a hundred of my ideas ended in, I don't know.
+00:22:58,208 --> 00:23:00,508
+It was printed in 1885.
 
 327
-00:22:52,859 --> 00:22:55,659
-So what is "no key found" actually worth?
+00:23:01,453 --> 00:23:04,743
+What about the alphabet, in the middle of page one?
 
 328
-00:22:56,356 --> 00:23:00,921
-If he used a common book, and counted it carefully, I'd have found it.
+00:23:04,753 --> 00:23:08,018
+It doesn't say. What about the refund?
 
 329
-00:23:00,931 --> 00:23:05,396
-I searched at least twelve of the fifteen most reprinted books in the America of
+00:23:08,028 --> 00:23:12,293
+It doesn't say who decides there's no gold, or how long you've got,
 
 330
-00:23:05,406 --> 00:23:06,701
-1822.
+00:23:12,303 --> 00:23:14,558
+or what you get to see before you pay.
 
 331
-00:23:07,353 --> 00:23:11,563
-But if he used something from one of Virginia's own small presses?
+00:23:15,278 --> 00:23:20,793
+Does that prove it's wrong? No. But nothing it shows you says it's right.
 
 332
-00:23:11,573 --> 00:23:13,988
-I picked two hundred of those titles.
+00:23:20,803 --> 00:23:24,193
+And there's a way to settle it without giving away the spot.
 
 333
-00:23:13,998 --> 00:23:15,403
-I could search ten.
+00:23:24,203 --> 00:23:27,518
+Hand the key to one person both sides trust.
 
 334
-00:23:16,063 --> 00:23:19,428
-And if he slipped as often as he did with the Declaration,
+00:23:27,528 --> 00:23:30,308
+They run the numbers, and say yes or no.
 
 335
-00:23:19,438 --> 00:23:26,078
-in some old printing, I'd catch that key only 37 percent of the time for page three.
+00:23:31,088 --> 00:23:35,208
+Until somebody can check it, it isn't a solution. It's a claim.
 
 336
-00:23:26,088 --> 00:23:28,828
-For the rest of page one, 4 percent.
+00:23:37,073 --> 00:23:40,038
+So here's a test, and it works on anybody.
 
 337
-00:23:29,584 --> 00:23:32,599
-So a clean count of a common book: no.
+00:23:40,048 --> 00:23:41,098
+Three questions.
 
 338
-00:23:32,609 --> 00:23:35,669
-A sloppy count of a rare one: I can't say.
+00:23:41,985 --> 00:23:45,950
+One. Can you see the key? Not a hint.
 
 339
-00:23:36,274 --> 00:23:40,289
-The numbers have told me about as much as they're going to.
+00:23:45,960 --> 00:23:47,240
+The actual book.
 
 340
-00:23:40,299 --> 00:23:43,224
-But the numbers weren't the only thing in that box.
+00:23:47,928 --> 00:23:51,885
+Two. Does a number mean the same letter every time it comes up?
 
 341
-00:23:45,064 --> 00:23:49,094
-There were the letters. And the letters are dated 1822.
+00:23:52,771 --> 00:23:57,586
+Three. Can a stranger follow the same steps, and get the same words?
 
 342
-00:23:49,715 --> 00:23:54,805
-Words have histories. A word can sit in a few books for years before everybody
+00:23:58,426 --> 00:24:02,541
+Try it on page two. The key is the Declaration.
 
 343
-00:23:54,815 --> 00:23:55,935
-starts using it.
+00:24:02,551 --> 00:24:08,116
+The numbers keep their letters. And you did the first three yourself. It passes.
 
 344
-00:23:56,586 --> 00:24:00,101
-So I took the words in the letters, about eight hundred of them,
+00:24:08,818 --> 00:24:13,048
+I haven't found a claim about page one or page three that does.
 
 345
-00:24:00,111 --> 00:24:04,901
-and looked for one thing. Words that were still rare in 1822,
+00:24:14,018 --> 00:24:18,708
+Now try it on me. I say there's an alphabet in page one.
 
 346
-00:24:04,911 --> 00:24:06,491
-and only caught on later.
+00:24:18,718 --> 00:24:23,158
+The key is the Declaration, with his count, and it's all online.
 
 347
-00:24:07,311 --> 00:24:14,921
-I found five. "Stampeding." "Grizzlies." "Reliable." "Financially." "Improvised."
+00:24:23,168 --> 00:24:26,098
+Run it, and you'll get the same seventeen letters.
 
 348
-00:24:15,636 --> 00:24:20,551
-Be careful with any one of those. An earlier version of this film told you that
+00:24:26,793 --> 00:24:29,933
+But when I say he was just filling a page?
 
 349
-00:24:20,561 --> 00:24:25,126
-nobody used "stampede" as a verb until 1847.
+00:24:29,943 --> 00:24:34,348
+That's a theory. Don't let me sell you that one as a solution, either.
 
 350
-00:24:25,136 --> 00:24:29,526
-Then I looked harder. It's on record from 1823.
+00:24:36,268 --> 00:24:38,833
+There is one thing that would settle it.
 
 351
-00:24:29,536 --> 00:24:33,971
-A first known date only tells you how far back somebody has looked.
+00:24:38,843 --> 00:24:42,833
+If somebody finds the right book, and the numbers turn into English,
 
 352
-00:24:34,691 --> 00:24:40,706
-What I can do is count. I checked 51 real pieces of writing from those years.
+00:24:42,843 --> 00:24:46,078
+then everything I've said about page three is wrong.
 
 353
-00:24:40,716 --> 00:24:43,681
-Most of them had no words like that at all.
+00:24:46,806 --> 00:24:48,611
+So let's go looking for the book.
 
 354
-00:24:43,691 --> 00:24:47,001
-None had more than three. The letters have five.
+00:24:49,153 --> 00:24:52,468
+You take a book, and call its first word number one.
 
 355
-00:24:47,964 --> 00:24:50,751
-That leans my way. It doesn't prove it.
+00:24:52,478 --> 00:24:56,418
+Decode the page, and score how much it looks like English.
 
 356
-00:24:52,596 --> 00:24:54,601
-And it isn't only the words.
+00:24:56,428 --> 00:24:59,918
+Then you slide forward one word, and do it again.
 
 357
-00:24:55,140 --> 00:25:01,805
-The story opens in January 1820, with Robert Morriss running the Washington Hotel.
+00:24:59,928 --> 00:25:02,478
+And again, for every word in the book.
 
 358
-00:25:01,815 --> 00:25:06,810
-The first notice of him there that anyone has found is from 1823.
+00:25:03,197 --> 00:25:07,112
+Does that work? Hide the Declaration inside another book,
 
 359
-00:25:07,558 --> 00:25:12,398
-Beale's thirty Americans spend the winter of 1817 in Santa Fe,
+00:25:07,122 --> 00:25:08,967
+and give the search page two.
 
 360
-00:25:12,408 --> 00:25:17,073
-and "nothing of interest" happens. But that was Spanish territory.
+00:25:11,057 --> 00:25:13,777
+There it is. The exact word.
 
 361
-00:25:17,083 --> 00:25:22,298
-That same June, the Spanish arrested an American trading party of twenty-six,
+00:25:14,353 --> 00:25:17,568
+Then I turned it loose on more than seventy thousand books,
 
 362
-00:25:22,308 --> 00:25:25,993
-seized their goods, and put them on trial in Santa Fe.
+00:25:17,578 --> 00:25:21,068
+and on scans of more than seventy-four thousand others.
 
 363
-00:25:26,748 --> 00:25:28,453
-The letters never mention it.
+00:25:21,078 --> 00:25:25,043
+The Bible. Shakespeare. Robinson Crusoe.
 
 364
-00:25:29,012 --> 00:25:34,052
-And then there's the gold. Two hundred and fifty to three hundred miles north of
+00:25:25,053 --> 00:25:28,278
+Sermons, statutes, hymnals, almanacs.
 
 365
-00:25:34,062 --> 00:25:36,877
-Santa Fe puts you near Pike's Peak.
+00:25:29,100 --> 00:25:30,618
+And an alarm went off.
 
 366
-00:25:36,887 --> 00:25:39,327
-There were rumors of gold out there.
+00:25:32,283 --> 00:25:37,528
+And another. And another. 2,957 of them.
 
 367
-00:25:39,337 --> 00:25:42,677
-But nobody mined any until the rush of 1858.
+00:25:38,673 --> 00:25:42,713
+Almost all were books in other scripts, like Greek or Chinese,
 
 368
-00:25:43,427 --> 00:25:47,767
-A man writing in 1822 couldn't have known about that.
+00:25:42,723 --> 00:25:45,538
+with a page or two of English in them.
 
 369
-00:25:47,777 --> 00:25:51,352
-A man writing in 1885 could hardly have missed it.
+00:25:45,548 --> 00:25:48,188
+Next to all that, the English lit up.
 
 370
-00:25:53,117 --> 00:25:54,302
-So who wrote them?
+00:25:48,198 --> 00:25:51,758
+The search had found the book's own English, not Beale's.
 
 371
-00:25:54,973 --> 00:25:58,163
-Everybody has habits in the smallest words.
+00:25:52,499 --> 00:25:56,589
+Most of the rest were lists, like glossaries and indexes.
 
 372
-00:25:58,173 --> 00:26:03,913
-The. Of. Which. Upon. You don't notice yours.
+00:25:56,599 --> 00:26:00,744
+They're in alphabetical order, so of course they looked like page one.
 
 373
-00:26:03,923 --> 00:26:06,978
-But if you count them, they start to look like a signature.
+00:26:01,462 --> 00:26:04,852
+One by one, every alarm had an explanation.
 
 374
-00:26:07,677 --> 00:26:12,492
-I compared Beale's letters with the pamphlet's narrator, the friend with no name,
+00:26:04,862 --> 00:26:06,892
+Keys found: zero.
 
 375
-00:26:12,502 --> 00:26:15,917
-and with 54 American writers of the period.
+00:26:08,857 --> 00:26:10,242
+So there's no key.
 
 376
-00:26:15,927 --> 00:26:18,227
-I ran it a hundred times.
+00:26:11,640 --> 00:26:13,172
+That's the second trap.
 
 377
-00:26:18,952 --> 00:26:24,867
-97 times out of a hundred, the closest match to Thomas Beale was the man who said
+00:26:13,771 --> 00:26:18,836
+Suppose you sweep a field with a metal detector, and it never makes a sound.
 
 378
-00:26:24,877 --> 00:26:26,912
-he'd been handed Beale's letters.
+00:26:18,846 --> 00:26:22,616
+Is the field empty? Or is the detector broken?
 
 379
-00:26:28,532 --> 00:26:33,572
-I rate that moderate, not strong. If he'd heavily rewritten some real letters,
+00:26:24,601 --> 00:26:28,886
+There's only one way to know. Before you start, you bury a coin.
 
 380
-00:26:33,582 --> 00:26:34,822
-they'd look the same.
+00:26:29,751 --> 00:26:34,741
+So wherever I could, before I ran a test on Beale, I buried a coin.
 
 381
-00:26:35,429 --> 00:26:40,344
-I can't tell you his name, either. James Ward put his on the copyright,
+00:26:34,751 --> 00:26:39,841
+I hid a message of my own, the same way, and counted how often the test could find
 
 382
-00:26:40,354 --> 00:26:42,794
-and plenty of people have accused him.
+00:26:39,851 --> 00:26:40,851
+it.
 
 383
-00:26:42,804 --> 00:26:46,379
-But nothing he wrote survives that's long enough to compare.
+00:26:40,875 --> 00:26:45,415
+If it found mine at least 80 percent of the time, and found nothing in Beale,
 
 384
-00:26:48,079 --> 00:26:50,489
-But I can tell you what else people were reading.
+00:26:45,425 --> 00:26:50,990
+that idea is ruled out. Between 50 and 80, it's evidence against.
 
 385
-00:26:51,064 --> 00:26:56,729
-In 1869, a New York weekly printed a story with a treasure cipher in it.
+00:26:51,000 --> 00:26:55,060
+Below 50, the test is too weak, and I have to say so.
 
 386
-00:26:56,739 --> 00:27:00,879
-In 1873, a southern magazine did it too.
+00:26:55,790 --> 00:26:59,955
+I kept a ledger of every idea, about three hundred of them.
 
 387
-00:27:00,889 --> 00:27:06,679
-And in 1879, a Philadelphia magazine ran one where a trusted man is holding the
+00:26:59,965 --> 00:27:05,130
+Roughly a third are ruled out. About a fifth have evidence against them.
 
 388
-00:27:06,689 --> 00:27:11,879
-cipher, the instructions for reading it are lost, and half of the treasure has to go
+00:27:05,140 --> 00:27:07,700
+And more than a third are too weak to tell.
 
 389
-00:27:11,889 --> 00:27:13,264
-to a named daughter.
+00:27:08,520 --> 00:27:11,560
+That last number is the one people leave out.
 
 390
-00:27:14,046 --> 00:27:17,984
-Those were fiction. And at the end, they gave you the answer.
+00:27:11,570 --> 00:27:14,950
+More than a hundred of my ideas ended in, I don't know.
 
 391
-00:27:18,579 --> 00:27:24,569
-Then, two days before Christmas, 1883, a New York newspaper printed one as fact.
+00:27:16,720 --> 00:27:19,500
+So what is "no key found" actually worth?
 
 392
-00:27:24,579 --> 00:27:30,094
-Silver, hidden near a little town called Jasper, and a cipher nobody could read.
+00:27:20,196 --> 00:27:24,961
+If he used a common book, and counted it carefully, I should have found it.
 
 393
-00:27:30,104 --> 00:27:34,869
-In January, the paper in Corning, the town that story was dated from,
+00:27:24,971 --> 00:27:29,411
+I searched at least twelve of the fifteen most reprinted books in the America of
 
 394
-00:27:34,879 --> 00:27:39,624
-called it "a pretty thin hoax." In May, it turned up in Virginia.
+00:27:29,421 --> 00:27:30,721
+1822.
 
 395
-00:27:40,481 --> 00:27:44,194
-A year after that, the Beale Papers went on sale in Lynchburg.
+00:27:31,376 --> 00:27:35,636
+But if he used something from one of Virginia's own small presses?
 
 396
-00:27:44,760 --> 00:27:48,425
-I can't show that whoever wrote them had read any of this.
+00:27:35,646 --> 00:27:39,036
+About twenty-one hundred of those titles are on record.
 
 397
-00:27:48,435 --> 00:27:52,150
-But they did one thing I haven't found in anything earlier.
+00:27:39,046 --> 00:27:43,411
+I took two hundred at random, to see how many my search had reached.
 
 398
-00:27:52,160 --> 00:27:56,250
-They printed the cipher, said it was real, and left out the answer.
+00:27:43,421 --> 00:27:47,086
+Ten. So for local books, I've hardly looked.
 
 399
-00:27:58,210 --> 00:28:00,020
-So let's put it all on the board.
+00:27:47,841 --> 00:27:51,206
+And if he slipped as often as he did with the Declaration,
 
 400
-00:28:00,581 --> 00:28:03,966
-Page two is a real message. That's certain.
+00:27:51,216 --> 00:27:57,856
+in some old printing, I'd catch that key only 37 percent of the time for page three.
 
 401
-00:28:04,527 --> 00:28:09,542
-The first part of page one was built with the same badly numbered Declaration.
+00:27:57,866 --> 00:28:00,606
+For the rest of page one, 4 percent.
 
 402
-00:28:09,552 --> 00:28:10,657
-Very strong.
+00:28:01,362 --> 00:28:04,377
+So a clean count of a common book: no.
 
 403
-00:28:11,281 --> 00:28:16,111
-The letters, as printed, are in the pamphlet author's own wording. Moderate.
+00:28:04,387 --> 00:28:07,447
+A sloppy count of a rare one: I can't say.
 
 404
-00:28:16,708 --> 00:28:19,885
-Page three leans toward made up. Weak.
+00:28:08,052 --> 00:28:12,067
+The numbers have told me about as much as they're going to.
 
 405
-00:28:20,467 --> 00:28:24,482
-And the last 314 numbers of page one?
+00:28:12,077 --> 00:28:15,002
+But the numbers weren't the only thing in that box.
 
 406
-00:28:24,492 --> 00:28:26,832
-I told you I'd have to come back to it.
+00:28:16,842 --> 00:28:20,872
+There were the letters. And the letters are dated 1822.
 
 407
-00:28:26,842 --> 00:28:29,772
-I don't know what they are. I can't decide.
+00:28:21,493 --> 00:28:26,583
+Words have histories. A word can sit in a few books for years before everybody
 
 408
-00:28:30,937 --> 00:28:36,482
-So what follows isn't proven. It's just the likeliest story I can tell that fits.
+00:28:26,593 --> 00:28:27,713
+starts using it.
 
 409
-00:28:38,252 --> 00:28:43,617
-Lynchburg, in the 1880s. The papers are running a tale, told as true,
+00:28:28,364 --> 00:28:31,729
+So take the words in the letters, about eight hundred of them,
 
 410
-00:28:43,627 --> 00:28:47,352
-about buried silver, and a cipher that nobody can read.
+00:28:31,739 --> 00:28:36,429
+and look for one thing. Words that were still rare in 1822,
 
 411
-00:28:48,075 --> 00:28:52,565
-Somebody sits down with the Declaration of Independence and numbers the words,
+00:28:36,439 --> 00:28:38,029
+and only caught on later.
 
 412
-00:28:52,575 --> 00:28:56,365
-by hand. He counts self-evident as two.
+00:28:38,849 --> 00:28:43,414
+I found five: stampeding and grizzlies, reliable and financially,
 
 413
-00:28:56,375 --> 00:28:59,075
-He loses his place, and doesn't notice.
+00:28:43,424 --> 00:28:44,539
+and improvised.
 
 414
-00:28:59,738 --> 00:29:05,053
-He writes one real message, and turns it into numbers, one letter at a time.
+00:28:45,254 --> 00:28:50,169
+Be careful with any one of those. An earlier version of this film told you that
 
 415
-00:29:05,063 --> 00:29:09,548
-763 of them. It's slow, careful work.
+00:28:50,179 --> 00:28:54,744
+nobody used "stampede" as a verb until 1847.
 
 416
-00:29:10,236 --> 00:29:15,121
-And now he needs two more pages. But nobody's ever going to read those.
+00:28:54,754 --> 00:28:59,144
+Then I looked harder. It's on record from 1823.
 
 417
-00:29:16,204 --> 00:29:19,991
-So he picks up the same Declaration, and he starts at the beginning.
+00:28:59,154 --> 00:29:03,589
+A first known date only tells you how far back somebody has looked.
 
 418
-00:29:20,736 --> 00:29:24,781
-A. B. C. D. E.
+00:29:04,309 --> 00:29:09,924
+What you can do is count. Take 51 real pieces of writing from those years.
 
 419
-00:29:26,626 --> 00:29:29,991
-If I'm right, that's why there's an alphabet in the treasure map.
+00:29:09,934 --> 00:29:12,849
+Most of them have no words like that at all.
 
 420
-00:29:30,741 --> 00:29:32,261
-It was never a map.
+00:29:12,859 --> 00:29:16,239
+None has more than three. The letters have five.
 
 421
-00:29:34,306 --> 00:29:38,921
-And whether he meant it to or not, page two is what makes it work.
+00:29:17,179 --> 00:29:19,949
+That leans my way. It doesn't prove it.
 
 422
-00:29:38,931 --> 00:29:43,621
-One page that you can read is the best reason in the world to believe in two that
+00:29:21,794 --> 00:29:23,799
+And it isn't only the words.
 
 423
-00:29:43,631 --> 00:29:44,631
-you can't.
+00:29:24,338 --> 00:29:31,003
+The story opens in January 1820, with Robert Morriss running the Washington Hotel.
 
 424
-00:29:44,978 --> 00:29:49,843
-He sold it for fifty cents, more than three times the going rate for so thin a
+00:29:31,013 --> 00:29:36,008
+The first notice of him there that anyone has found is from 1823.
 
 425
-00:29:49,853 --> 00:29:54,228
-pamphlet. A year later, it was being advertised for ten.
+00:29:36,756 --> 00:29:41,596
+Beale's thirty Americans spend the winter of 1817 in Santa Fe,
 
 426
-00:29:55,928 --> 00:30:00,538
-But I have to be careful here. Because I could be doing exactly what the crystal
+00:29:41,606 --> 00:29:46,271
+and "nothing of interest" happens. But that was Spanish territory.
 
 427
-00:30:00,548 --> 00:30:01,548
-reader did.
+00:29:46,281 --> 00:29:51,496
+That same June, the Spanish arrested an American trading party of twenty-six,
 
 428
-00:30:02,118 --> 00:30:05,958
-If every miss just means the treasure is two feet to the left,
+00:29:51,506 --> 00:29:55,191
+seized their goods, and put them on trial in Santa Fe.
 
 429
-00:30:05,968 --> 00:30:08,633
-then nothing can ever prove you wrong.
+00:29:55,946 --> 00:29:57,651
+The letters never mention it.
 
 430
-00:30:08,643 --> 00:30:11,843
-And that's as true for a hoax as it is for a treasure.
+00:29:58,210 --> 00:30:03,250
+And then there's the gold. Two hundred and fifty to three hundred miles north of
 
 431
-00:30:12,551 --> 00:30:16,891
-So before I read the results of the big search, I wrote down the rules for what
+00:30:03,260 --> 00:30:06,075
+Santa Fe puts you near Pike's Peak.
 
 432
-00:30:16,901 --> 00:30:21,036
-would count as a solution. And here's what would change my mind.
+00:30:06,085 --> 00:30:08,525
+There were rumors of gold out there.
 
 433
-00:30:21,699 --> 00:30:26,829
-A book that turns page one or page three into English, and passes those rules.
+00:30:08,535 --> 00:30:11,875
+But nobody mined any until the rush of 1858.
 
 434
-00:30:27,442 --> 00:30:31,982
-An original copy from 1885, with different numbers in it.
+00:30:12,625 --> 00:30:17,890
+A man writing in 1822 was thirty-six years ahead of the news.
 
 435
-00:30:31,992 --> 00:30:34,327
-Two copies are reported to survive.
+00:30:17,900 --> 00:30:21,670
+A man writing in 1885 could hardly have missed it.
 
 436
-00:30:34,969 --> 00:30:39,484
-Or a real message from that time, in a cipher that leaves patterns like page
+00:30:23,435 --> 00:30:24,620
+So who wrote them?
 
 437
-00:30:39,494 --> 00:30:40,494
-three's.
+00:30:25,291 --> 00:30:28,481
+Everybody has habits in the smallest words.
 
 438
-00:30:41,001 --> 00:30:43,356
-Show me any one of those, and I'm wrong.
+00:30:28,491 --> 00:30:34,231
+The. Of. Which. Upon. You don't notice yours.
 
 439
-00:30:45,196 --> 00:30:49,911
-Clayton Hart never let it go. He went back to that hollow again and again,
+00:30:34,241 --> 00:30:37,296
+But if you count them, they start to look like a signature.
 
 440
-00:30:49,921 --> 00:30:55,626
-and he worked on these numbers until he died, in 1949. Fifty years.
+00:30:37,995 --> 00:30:42,810
+I compared Beale's letters with the pamphlet's narrator, the friend with no name,
 
 441
-00:30:56,300 --> 00:30:59,715
-His brother wrote down the books they'd tried as the key.
+00:30:42,820 --> 00:30:46,235
+and with 54 American writers of the period.
 
 442
-00:30:59,725 --> 00:31:04,890
-The Constitution. Shakespeare. And the Declaration of Independence.
+00:30:46,245 --> 00:30:48,545
+I ran it a hundred times.
 
 443
-00:31:05,810 --> 00:31:09,100
-They numbered it forward. They numbered it backward.
+00:30:49,270 --> 00:30:55,185
+97 times out of a hundred, the closest match to Thomas Beale was the man who said
 
 444
-00:31:09,110 --> 00:31:12,400
-They had the right document, and they had the right page.
+00:30:55,195 --> 00:30:57,230
+he'd been handed Beale's letters.
 
 445
-00:31:13,024 --> 00:31:16,462
-I don't know if they ever saw it. George doesn't say.
+00:30:58,445 --> 00:31:04,260
+That sounds like an answer. So I tested the test, on 51 books where we already know
 
 446
-00:31:17,569 --> 00:31:19,352
-But it was there the whole time.
+00:31:04,270 --> 00:31:05,640
+who wrote the letters.
 
 447
-00:31:20,316 --> 00:31:22,541
-A, B, C.
+00:31:06,395 --> 00:31:09,360
+It couldn't tell. So I can't lean on it.
 
 448
-00:31:26,111 --> 00:31:30,902
-No statistic can prove that a hole in Bedford County is empty.
+00:31:09,370 --> 00:31:10,870
+I rate that one weak.
 
 449
-00:31:30,912 --> 00:31:35,126
-But everything I did is online: every test, every number,
+00:31:11,449 --> 00:31:16,364
+I can't tell you his name, either. James Ward put his on the copyright,
 
 450
-00:31:35,136 --> 00:31:37,571
-and the people whose work this is built on.
+00:31:16,374 --> 00:31:18,814
+and plenty of people have accused him.
 
 451
-00:31:38,392 --> 00:31:42,972
+00:31:18,824 --> 00:31:22,399
+But nothing he wrote survives that's long enough to compare.
+
+452
+00:31:24,099 --> 00:31:26,509
+But I can tell you what else people were reading.
+
+453
+00:31:27,083 --> 00:31:32,748
+In 1869, a New York weekly printed a story with a treasure cipher in it.
+
+454
+00:31:32,758 --> 00:31:36,898
+In 1873, a southern magazine did it too.
+
+455
+00:31:36,908 --> 00:31:42,698
+And in 1879, a Philadelphia magazine ran one where a trusted man is holding the
+
+456
+00:31:42,708 --> 00:31:47,898
+cipher, the instructions for reading it are lost, and half of the treasure has to go
+
+457
+00:31:47,908 --> 00:31:49,283
+to a named daughter.
+
+458
+00:31:50,066 --> 00:31:54,003
+Those were fiction. And at the end, they gave you the answer.
+
+459
+00:31:54,598 --> 00:32:00,588
+Then, two days before Christmas, 1883, a New York newspaper printed one as fact.
+
+460
+00:32:00,598 --> 00:32:06,113
+Silver, hidden near a little town called Jasper, and a cipher nobody could read.
+
+461
+00:32:06,123 --> 00:32:10,888
+In January, the paper in Corning, the town that story was dated from,
+
+462
+00:32:10,898 --> 00:32:15,643
+called it "a pretty thin hoax." In May, it turned up in Virginia.
+
+463
+00:32:16,501 --> 00:32:20,213
+A year after that, the Beale Papers went on sale in Lynchburg.
+
+464
+00:32:20,780 --> 00:32:24,445
+I can't show that whoever wrote them had read any of this.
+
+465
+00:32:24,455 --> 00:32:28,170
+But they did one thing I haven't found in anything earlier.
+
+466
+00:32:28,180 --> 00:32:32,270
+They printed the cipher, said it was real, and left out the answer.
+
+467
+00:32:34,230 --> 00:32:36,040
+So let's put it all on the board.
+
+468
+00:32:36,601 --> 00:32:39,986
+Page two is a real message. That's certain.
+
+469
+00:32:40,546 --> 00:32:45,561
+The first part of page one was built with the same badly numbered Declaration.
+
+470
+00:32:45,571 --> 00:32:46,676
+Very strong.
+
+471
+00:32:47,301 --> 00:32:51,566
+The letters, as printed, use words from after 1822.
+
+472
+00:32:51,576 --> 00:32:54,671
+Moderate. Who wrote them? Weak.
+
+473
+00:32:55,320 --> 00:32:58,585
+Page three leans toward made up. Weak.
+
+474
+00:32:59,169 --> 00:33:03,184
+And the last 314 numbers of page one?
+
+475
+00:33:03,194 --> 00:33:05,534
+I told you I'd have to come back to it.
+
+476
+00:33:05,544 --> 00:33:08,474
+I don't know what they are. I can't decide.
+
+477
+00:33:09,639 --> 00:33:15,184
+So what follows isn't proven. It's just the likeliest story I can tell that fits.
+
+478
+00:33:16,954 --> 00:33:22,319
+Lynchburg, in the 1880s. The papers are running a tale, told as true,
+
+479
+00:33:22,329 --> 00:33:26,054
+about buried silver, and a cipher that nobody can read.
+
+480
+00:33:26,777 --> 00:33:31,267
+Somebody sits down with the Declaration of Independence and numbers the words,
+
+481
+00:33:31,277 --> 00:33:35,067
+by hand. He counts self-evident as two.
+
+482
+00:33:35,077 --> 00:33:37,777
+He loses his place, and doesn't notice.
+
+483
+00:33:38,440 --> 00:33:43,755
+He writes one real message, and turns it into numbers, one letter at a time.
+
+484
+00:33:43,765 --> 00:33:48,250
+763 of them. It's slow, careful work.
+
+485
+00:33:48,938 --> 00:33:53,823
+And now he needs two more pages. But nobody's ever going to read those.
+
+486
+00:33:54,906 --> 00:33:58,693
+So he picks up the same Declaration, and he starts at the beginning.
+
+487
+00:33:59,438 --> 00:34:03,483
+A. B. C. D. E.
+
+488
+00:34:05,328 --> 00:34:08,693
+If I'm right, that's why there's an alphabet in the treasure map.
+
+489
+00:34:09,443 --> 00:34:10,963
+It was never a map.
+
+490
+00:34:13,008 --> 00:34:17,623
+And whether he meant it to or not, page two is what makes it work.
+
+491
+00:34:17,633 --> 00:34:22,323
+One page that you can read is the best reason in the world to believe in two that
+
+492
+00:34:22,333 --> 00:34:23,333
+you can't.
+
+493
+00:34:23,680 --> 00:34:28,545
+He sold it for fifty cents, more than three times the going rate for so thin a
+
+494
+00:34:28,555 --> 00:34:32,930
+pamphlet. A year later, it was being advertised for ten.
+
+495
+00:34:34,630 --> 00:34:39,240
+But I have to be careful here. Because I could be doing exactly what the crystal
+
+496
+00:34:39,250 --> 00:34:40,250
+reader did.
+
+497
+00:34:40,820 --> 00:34:44,660
+If every miss just means the treasure is two feet to the left,
+
+498
+00:34:44,670 --> 00:34:47,335
+then nothing can ever prove you wrong.
+
+499
+00:34:47,345 --> 00:34:50,545
+And that's as true for a hoax as it is for a treasure.
+
+500
+00:34:51,253 --> 00:34:55,593
+So before I read the results of the big search, I wrote down the rules for what
+
+501
+00:34:55,603 --> 00:34:59,738
+would count as a solution. And here's what would change my mind.
+
+502
+00:35:00,400 --> 00:35:05,530
+A book that turns page one or page three into English, and passes those rules.
+
+503
+00:35:06,144 --> 00:35:10,684
+An original copy from 1885, with different numbers in it.
+
+504
+00:35:10,694 --> 00:35:13,029
+Two copies are reported to survive.
+
+505
+00:35:13,671 --> 00:35:18,186
+Or a real message from that time, in a cipher that leaves patterns like page
+
+506
+00:35:18,196 --> 00:35:19,196
+three's.
+
+507
+00:35:19,703 --> 00:35:22,658
+Show me any one of those, and I'll change my mind.
+
+508
+00:35:24,498 --> 00:35:29,213
+Clayton Hart never let it go. He went back to that hollow again and again,
+
+509
+00:35:29,223 --> 00:35:34,928
+and he worked on these numbers until he died, in 1949. Fifty years.
+
+510
+00:35:35,602 --> 00:35:39,017
+His brother wrote down the books they'd tried as the key.
+
+511
+00:35:39,027 --> 00:35:44,192
+The Constitution. Shakespeare. And the Declaration of Independence.
+
+512
+00:35:45,112 --> 00:35:48,402
+They numbered it forward. They numbered it backward.
+
+513
+00:35:48,412 --> 00:35:51,702
+They had the right document, and they had the right page.
+
+514
+00:35:52,326 --> 00:35:55,763
+I don't know if they ever saw it. George doesn't say.
+
+515
+00:35:56,871 --> 00:35:58,653
+But it was there the whole time.
+
+516
+00:35:59,618 --> 00:36:01,843
+A, B, C.
+
+517
+00:36:05,413 --> 00:36:10,203
+No statistic can prove that a hole in Bedford County is empty.
+
+518
+00:36:10,213 --> 00:36:14,428
+But everything I did is online: every test, every number,
+
+519
+00:36:14,438 --> 00:36:16,873
+and the people whose work this is built on.
+
+520
+00:36:17,694 --> 00:36:22,274
 So check it. Build on it. And help me make it more accurate.
