@@ -1,0 +1,207 @@
+// Keeps the page at WCAG 2.1 AA: everything about it that a program can check, on every route. Run by a git hook, by Claude and before each deploy:
+//
+//   node site/access.mjs             the built page, reports/artifact/beale_ciphers.html (by hand)
+//   node site/access.mjs --staged    the same page as staged for a commit (hooks/pre-commit)
+//   node site/access.mjs --hook      the same page, when Claude Code commits, publishes or ends a turn (see README.md)
+//   node site/access.mjs --site      the finished site in data/derived/site/assets, before it is uploaded (deploy-site.yml)
+//
+// A page that passed is remembered in data/derived/access_passed, so nothing runs twice. Needs `npm ci --prefix site --ignore-scripts`
+// and a Chrome or Chromium (CHROME names another one); in Claude's command sandbox no browser starts, but its hooks run outside it.
+// Passing is not proof of conformance: README.md lists what still needs a person.
+import { createHash } from "node:crypto";
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { createServer } from "node:http";
+import { createRequire } from "node:module";
+import { homedir } from "node:os";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), ".."), MODE = process.argv[2] || "", need = createRequire(import.meta.url);
+const PAGE = "reports/artifact/beale_ciphers.html", FILMS = "reports/artifact/videos.json", RECORDED = "site/src/videos.json", CHECKED = "site/film_access.json";
+const STAMP = join(ROOT, "data/derived/access_passed"), SITE = join(ROOT, "data/derived/site/assets");
+const read = f => MODE === "--staged" ? execFileSync("git", ["show", `:${f}`], { cwd: ROOT, maxBuffer: 1e9 }).toString() : readFileSync(join(ROOT, f), "utf8");
+const quit = (code, text) => { (code ? console.error : console.log)(text); process.exit(code); };
+
+// ---- is there anything to do? ------------------------------------------------------------------------------------------
+let again = false;
+if (MODE === "--hook") {
+  const call = JSON.parse(readFileSync(0, "utf8") || "{}");
+  if (call.hook_event_name === "PreToolUse" && !/\bgit\b[^\n;&|]*\bcommit\b|publish\.py/.test(call.tool_input?.command || "")) process.exit(0);
+  again = !!call.stop_hook_active;       // it already sent Claude back to work once this turn; say it, but do not loop
+}
+const files = [PAGE, FILMS, RECORDED, CHECKED, "site/access.mjs"].map(read);
+const key = createHash("sha256").update(files.join("\0")).digest("hex");
+if (MODE !== "--site" && process.argv[3] !== "--again" && existsSync(STAMP) && readFileSync(STAMP, "utf8").split("\n").includes(key)) quit(0, "Accessibility: this page already passed.");
+
+const bad = new Map(), fail = (what, where) => bad.set(what, [...(bad.get(what) || []), where]);
+
+// ---- the films: captions, spoken descriptions, and a person's check of each new version --------------------------------
+const recorded = JSON.parse(files[2]).videos, checked = JSON.parse(files[3]), open = [];
+for (const film of JSON.parse(files[1])) {
+  const c = checked[film.id], now = film.parts.flatMap(p => [p.av1, p.src]).map(f => recorded["/" + f]?.sha256.slice(0, 12));
+  if (!c || now.join() !== c.files.join()) fail(`the film "${film.id}" is new or changed: check it with reports/video/access_check.py, then record it in ${CHECKED}`, now.join(" "));
+  else if (c.open) open.push(`${film.id}: ${c.open}`);
+  if (!c?.open && !files[0].includes(`"adFile":"ad/${film.id}.mp3"`)) fail("a film has no spoken picture descriptions (1.2.5)", film.id);
+}
+if (/"cues":\[\]/.test(files[0])) fail("part of a film has no captions (1.2.2)", "videos");
+
+// ---- the page in a browser ---------------------------------------------------------------------------------------------
+let axe, chromium;
+try {
+  axe = readFileSync(need.resolve("axe-core/axe.min.js"), "utf8");
+  ({ chromium } = need("playwright-core"));
+} catch { quit(2, "Accessibility: the check is not installed. Run: npm ci --prefix site --ignore-scripts"); }
+
+function browser() {
+  if (process.env.CHROME) return process.env.CHROME;
+  const base = join(homedir(), "Library/Caches/ms-playwright"), found = existsSync(base) ? readdirSync(base).filter(d => d.startsWith("chromium_headless_shell-")).sort().reverse() : [];
+  return [...found.map(d => join(base, d, "chrome-headless-shell-mac-arm64/chrome-headless-shell")), "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/usr/bin/google-chrome", "/opt/pw-browsers/chromium"].find(existsSync);
+}
+const html = MODE === "--site" ? null : `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>${files[0]}</body></html>`;
+const server = createServer((q, r) => {
+  const p = new URL(q.url, "http://x").pathname, f = join(MODE === "--site" ? SITE : join(ROOT, "reports/artifact"), p === "/" ? "index.html" : p);
+  const type = { html: "text/html", svg: "image/svg+xml", jpg: "image/jpeg", mp3: "audio/mpeg" }[p === "/" ? "html" : p.split(".").pop()] || "application/octet-stream";
+  if (p === "/" && html) return r.writeHead(200, { "content-type": type }).end(html);
+  if (p.includes("..") || p.endsWith(".mp4") || !existsSync(f)) return r.writeHead(404).end();
+  r.writeHead(200, { "content-type": type }).end(readFileSync(f));
+});
+await new Promise(ok => server.listen(0, "127.0.0.1", ok));
+const URL0 = `http://127.0.0.1:${server.address().port}/`;
+let b;
+try { b = await chromium.launch({ executablePath: browser(), args: ["--no-sandbox"] }); }
+catch (e) { quit(2, `Accessibility: no browser would start, so the page is unchecked. Run \`node site/access.mjs\` outside the command sandbox first.\n${e.message.split("\n")[0]}`); }
+
+const inPage = () => {
+  window.A = {
+    routes: ["#/", ...[...document.querySelectorAll("section.view")].flatMap(v => [...v.querySelectorAll(":scope>.folder>.page")].map(q => "#/" + v.dataset.view + (q.dataset.page === "main" ? "" : "/" + q.dataset.page)))],
+    // text against the colors behind it. axe cannot tell on this page, because of the paper pictures; labels drawn on the map are left to a person
+    contrast() {
+      const cv = document.createElement("canvas").getContext("2d", { willReadFrequently: true }), seen = {}, out = [];
+      const rgba = c => seen[c] ??= (() => { cv.clearRect(0, 0, 1, 1); cv.fillStyle = c; cv.fillRect(0, 0, 1, 1); const d = cv.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; })();
+      const over = (f, b) => [0, 1, 2].map(i => f[i] * f[3] + b[i] * (1 - f[3])).concat(1);
+      const lum = c => { const q = c.map(v => { v /= 255; return v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * q[0] + .7152 * q[1] + .0722 * q[2]; };
+      const ratio = (a, b) => { a = lum(a); b = lum(b); return (Math.max(a, b) + .05) / (Math.min(a, b) + .05); };
+      const behind = e => { const st = []; for (; e; e = e.parentElement) { const c = rgba(getComputedStyle(e).backgroundColor); if (c[3] > 0) { st.push(c); if (c[3] >= 1) break; } } let r = [255, 255, 255, 1]; while (st.length) r = over(st.pop(), r); return r; };
+      const w = document.createTreeWalker(document.querySelector("dialog[open]") || document.body, 4);
+      for (let n; n = w.nextNode();) {
+        const e = n.parentElement;
+        if (!n.data.trim() || e.closest("script,style,.digmap,:disabled,[aria-disabled=true]") || !e.getClientRects().length) continue;
+        const s = getComputedStyle(e), svg = e.closest("svg");
+        if (s.visibility === "hidden") continue;
+        const f = rgba(svg ? s.fill : s.color).slice();
+        for (let x = e; x; x = x.parentElement) f[3] *= +getComputedStyle(x).opacity;
+        const B = behind(svg ? svg.parentElement : e), c = ratio(over(f, B), B), px = parseFloat(s.fontSize);
+        if (c < (px >= 24 || px >= 18.66 && +s.fontWeight >= 700 ? 3 : 4.5)) out.push(`${e.tagName.toLowerCase()}.${e.className.baseVal ?? e.className} "${n.data.trim().slice(0, 40)}" ${c.toFixed(2)}:1`);
+      }
+      return out;
+    },
+    clipped() {
+      const out = [];
+      document.querySelectorAll("body *").forEach(e => {
+        if (e.closest("svg,dialog,.vh") || !e.getClientRects().length || !e.textContent.trim()) return;
+        const s = getComputedStyle(e);
+        if (/hidden|clip/.test(s.overflowX + s.overflowY) && (e.scrollWidth > e.clientWidth + 2 || e.scrollHeight > e.clientHeight + 2)) out.push(`${e.tagName.toLowerCase()}.${e.className}`);
+      });
+      return out;
+    },
+  };
+};
+async function open_(colorScheme, width) {
+  const p = await (await b.newContext({ colorScheme, viewport: { width, height: 900 }, bypassCSP: true, reducedMotion: "reduce" })).newPage();
+  p.on("pageerror", e => fail("an error in the page's script", e.message));
+  await p.goto(URL0);
+  await p.evaluate(inPage);
+  return p;
+}
+const go = async (p, r) => { await p.evaluate(h => { location.hash = h; }, r); await p.waitForTimeout(80); };
+const unfold = p => p.evaluate(() => document.querySelectorAll("details").forEach(d => { d.open = true; }));
+
+async function look(scheme, width) {
+  const p = await open_(scheme, width), routes = await p.evaluate(() => A.routes), titles = new Map(), at = `${scheme} ${width}`;
+  await p.addScriptTag({ content: axe });
+  if (routes.length < 30) fail("the check found too few pages; has the page's structure changed?", `${routes.length} routes`);
+  for (const r of [...routes, "card 0", "card 20", "card 40"]) {
+    if (r.startsWith("card")) {
+      await p.evaluate(() => { const d = document.querySelector("dialog"); if (d.open) d.close(); });
+      await go(p, "#/tried/cards");
+      await p.evaluate(k => document.querySelector(`.lopen[data-go="${k}"]`).click(), r.slice(5));
+      await p.waitForTimeout(80);
+    } else {
+      await go(p, r);
+      const t = await p.title();
+      if (titles.has(t)) fail(`two pages share the title "${t}" (2.4.2)`, `${titles.get(t)} and ${r}`);
+      titles.set(t, r);
+    }
+    await unfold(p);
+    const found = await p.evaluate(async () => {
+      const r = await axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"], rules: { "color-contrast": { enabled: false } }, resultTypes: ["violations"] });
+      return { axe: r.violations.flatMap(v => v.nodes.map(n => [`${v.help} [${v.id}]`, n.html.slice(0, 110)])), contrast: A.contrast(), wide: document.documentElement.scrollWidth - innerWidth };
+    });
+    for (const [what, where] of found.axe) fail(what, `${r} (${at}): ${where}`);
+    for (const x of found.contrast) fail("text too faint for its background (1.4.3)", `${r} (${at}): ${x}`);
+    if (found.wide > 0) fail("the page scrolls sideways (1.4.10)", `${r} (${at}): ${found.wide} px`);
+  }
+}
+
+async function spacing(width) {
+  const p = await open_("light", width);
+  await p.addStyleTag({ content: "*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}" });
+  for (const r of await p.evaluate(() => A.routes)) {
+    await go(p, r);
+    await unfold(p);
+    for (const x of await p.evaluate(() => A.clipped())) fail("text is cut off when a reader widens its spacing (1.4.12)", `${r} (${width}): ${x}`);
+  }
+}
+
+async function keys(part, of) {
+  const p = await open_("light", 1280), all = await p.evaluate(() => A.routes);
+  for (const r of all.filter((_, i) => i % of === part)) {
+    await go(p, r);
+    await p.evaluate(() => { document.activeElement.blur(); scrollTo(0, 0); });
+    for (let i = 0; i < 60; i++) {
+      await p.keyboard.press("Tab");
+      const x = await p.evaluate(() => {
+        const e = document.activeElement, ring = x => { const s = getComputedStyle(x); return s.outlineStyle !== "none" && s.outlineWidth !== "0px"; };
+        const card = e.closest("tr,li,article,.card") || e.parentElement;      // a test card draws the ring around the whole card
+        return e === document.body ? null : [ring(e) || ring(e.parentElement) || ring(card) || e.tagName === "VIDEO", e.outerHTML.slice(0, 110)];
+      });
+      if (!x) break;
+      if (!x[0]) fail("nothing shows where the keyboard is (2.4.7)", `${r}: ${x[1]}`);
+    }
+  }
+  if (part) return;
+  await go(p, "#/tried/cards");
+  await p.focus('.lopen[data-go="3"]');
+  await p.keyboard.press("Enter");
+  if (!await p.evaluate(() => document.querySelector("dialog[open]")?.contains(document.activeElement))) fail("opening a test card does not move the keyboard into it (2.4.3)", "#/tried/cards");
+  await p.keyboard.press("Escape");
+  await p.waitForTimeout(80);
+  if (await p.evaluate(() => document.querySelector("dialog[open]") || document.activeElement === document.body)) fail("closing a test card loses the keyboard's place (2.4.3)", "#/tried/cards");
+}
+
+async function missing() {
+  const p = await (await b.newContext({ bypassCSP: true })).newPage();
+  await p.goto(URL0 + "404.html");
+  await p.addScriptTag({ content: axe });
+  for (const v of (await p.evaluate(() => axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"] }))).violations) fail(`${v.help} [${v.id}]`, "404.html");
+}
+
+try {
+  await Promise.all([look("light", 1280), look("dark", 1280), look("light", 320), spacing(1280), spacing(320), keys(0, 2), keys(1, 2), ...(MODE === "--site" ? [missing()] : [])]);
+} catch (e) { fail("the check itself stopped", e.message.split("\n")[0]); }
+await b.close();
+server.close();
+
+// ---- the answer --------------------------------------------------------------------------------------------------------
+const gaps = open.map(x => `Known gap, ${x}`).join("\n");
+if (bad.size) {
+  quit(again ? 0 : 2, `Accessibility (WCAG 2.1 AA): ${bad.size} problem${bad.size > 1 ? "s" : ""}. Fix the page, build it, and check again with \`node site/access.mjs\`.\n`
+    + [...bad].map(([what, where]) => `- ${what}: ${where.length} place${where.length > 1 ? "s" : ""}\n${where.slice(0, 4).map(w => "    " + w).join("\n")}`).join("\n") + (gaps ? "\n" + gaps : ""));
+}
+if (MODE !== "--site") {
+  mkdirSync(dirname(STAMP), { recursive: true });
+  writeFileSync(STAMP, [key, ...(existsSync(STAMP) ? readFileSync(STAMP, "utf8").split("\n") : [])].slice(0, 50).join("\n"));
+}
+quit(0, `Accessibility: every check a program can make passed.${gaps ? "\n" + gaps : ""}`);
