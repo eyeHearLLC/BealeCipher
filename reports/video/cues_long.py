@@ -103,7 +103,7 @@ down(c.W(2, "nothing underneath") - .1, 1.5, .9); music(c.L(3) - .3, c.L(4) - .3
 fire(c.L(4) + 1.5, c.W(4, "blew up") - .3, .7); boom(c.W(4, "blew up") - .05, 1.2)
 wind(c.L(5) - .8, c.L(6) - .2, .9); music(c.W(5, "but remember") - .1, c.L(6) - .2, "dread", .7, a=.5, r=.6, start=3)
 music(c.L(6) - .2, c.L(9) - .2, "quest", .9, a=.5, r=.6)
-engine(c.L(6), c.L(6) + 4.5, .7, 34); clack(c.W(6, "coal"), 1.2)
+engine(c.L(6), c.L(6) + 5.6, .7, 34, slow=c.L(6) + 3.9); clack(c.W(6, "coal"), 1.2)
 engine(c.W(7, "and brought"), c.W(7, "he found"), 1.0, 21); hollow(c.W(7, "a car") - .1, .5)
 keys(c.L(8) + .2, c.L(8) + 3.6, 14, .8); dig(c.W(8, "sinking") - .1, c.W(8, "he found") - .5, 1.1, .8); down(c.W(8, "he found nothing") + .1, 1.4, .8)
 night(c.L(9) - .1, c.L(10) - .2, 1.1); engine(c.W(9, "she took a"), c.W(9, "she found"), 1.0, 29); music(c.L(9) - .1, c.L(10) - .2, "tension", .75, a=.6, r=.6)
