@@ -137,20 +137,34 @@ def read_srt(name):
     return cues
 
 
+# Picture descriptions (descriptions.json): `cues` are spoken while the film waits, `sounds` join the captions. Their times are
+# seconds in the whole film and belong to one cut of it, so none may fall inside a spoken line. reports/video/describe.py makes the audio.
+descriptions = json.loads((HERE / "descriptions.json").read_text())
 videos, ncues, website_only = json.loads((HERE / "videos.json").read_text()), 0, []
 for v in videos:
-    cues = read_srt(v.pop("srt"))
+    cues, said = read_srt(v.pop("srt")), descriptions.get(v["id"], {"cues": [], "sounds": []})  # a film may have none yet
+    for t, text in said["cues"]:
+        assert not any(a + .2 < t < b - .45 for a, b, _ in cues), f"{v['id']}: the description at {t} falls inside a spoken line: {text[:50]!r}"
+    for a, b, text in said["sounds"]:
+        assert not any(a < d - .3 and b > c + .3 for c, d, _ in cues), f"{v['id']}: the sound at {a} falls on a spoken line: {text!r}"
+    cues = sorted(cues + said["sounds"])
+    clips = json.loads((HERE / "ad" / f"{v['id']}.json").read_text()) if said["cues"] else []
+    assert [c[3] for c in clips] == [t for _, t in said["cues"]], f"{v['id']}: descriptions.json changed; run reports/video/describe.py"
+    if clips:
+        v["adFile"], v["adMinutes"] = f"ad/{v['id']}.mp3", round(sum(c[2] for c in clips) / 60, 1)
     ncues += len(cues)
     if v.pop("av1_website_only", False):
         website_only += [p["av1"] for p in v["parts"]]
     ends = [p["at"] for p in v["parts"][1:]] + [1e9]
     for p, end in zip(v["parts"], ends):
         p["cues"] = [[round(a - p["at"], 3), round(b - p["at"], 3), t] for a, b, t in cues if p["at"] <= a < end]
+        p["ad"] = [[round(t - p["at"], 3), c[0], c[1], text] for (t, text), c in zip(said["cues"], clips) if p["at"] <= t < end]
         p.pop("scene", None)
         for f in (p["src"], p["av1"]):
             if f not in website_only and not (HERE / f).exists():
                 print(f"note: {f} is missing")
     assert sum(len(p["cues"]) for p in v["parts"]) == len(cues), f"{v['id']}: a caption fell between two parts"
+    assert sum(len(p["ad"]) for p in v["parts"]) == len(clips), f"{v['id']}: a description fell between two parts"
 assert "/*VIDEOS*/null" in out, "template is missing the /*VIDEOS*/null placeholder"
 out = out.replace("/*VIDEOS*/null", json.dumps(videos, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"), 1)
 
@@ -158,12 +172,13 @@ out = out.replace("/*VIDEOS*/null", json.dumps(videos, separators=(",", ":"), en
 shutil.copy(HERE / "beale_ciphers.html", HERE.parent / "beale_ciphers_page.html")
 
 # The complete document, for the local preview and for publishing from files (the host serves an uploaded index.html as it is).
-SHELL = ('<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">'
+SHELL = ('<!doctype html><html lang=en><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">'
          "<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}"
          "html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}"
          "img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>\n")
 full = HERE.parents[1] / "data/derived/page_preview"
 full.mkdir(parents=True, exist_ok=True)
+shutil.copytree(HERE / "ad", full / "ad", dirs_exist_ok=True)
 for f in website_only:
     assert out.count(f'"av1":"{f}",') == 1, f
     out = out.replace(f'"av1":"{f}",', "")
