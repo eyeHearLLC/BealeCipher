@@ -4,7 +4,8 @@ the charts and diagrams made for this project are
 licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 Attribution: Nathan Crank, "The Beale Ciphers" (https://bealecipher.com).
 
-The code (beale/, reports/artifact/*.py and the shell scripts) is under the MIT License (LICENSE).
+The code (beale/, reports/artifact/*.py, the programs in reports/video/ that draw and score the
+films, and the shell scripts) is under the MIT License (LICENSE). The films themselves are not:
 
 THE FILMS ARE NOT LICENSED. Copyright (c) 2026 Nathan Crank. All rights reserved.
 "The films" means every version of the half-hour film and the two-minute film ("The Treasure Map
