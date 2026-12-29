@@ -2,52 +2,60 @@
  "pieceSize": 2097152,
  "videos": {
   "/video/beale_short_av1.mp4": {
-   "size": 36234409,
-   "sha256": "4903db8c788e79fafde71eb696e2940e8354865495d42eb5f15cc241e7190d0d"
+   "size": 36157895,
+   "sha256": "8b7174a794a7c9ecbe2c34fcbd0a431af3d3e7b7a3c36e69e4f1dd93de8acae8"
   },
   "/video/beale_short.mp4": {
-   "size": 71741634,
-   "sha256": "8b626b40c79b17a702863efc039a23a970eeffb337a21b0dc4cfbaad0fd5af3f"
+   "size": 71199986,
+   "sha256": "6574f8e2406de55e79bdf175137522a3153b78627d9f43dae66f1b5f856c6f85"
   },
   "/video/beale_long_1_av1.mp4": {
-   "size": 73237645,
-   "sha256": "011150e98b049ae92e40631821a7d29df38eced91f0780f3245d26a6074d553e"
+   "size": 72695407,
+   "sha256": "4412b0fd5dfa9a4e4eaae56c737284925387779f12149bd6430bb4e63383f0b7"
   },
   "/video/beale_long_1.mp4": {
-   "size": 169376141,
-   "sha256": "57f3dedf187d8c9955c7637a311da37b4c7cce266bf046cffea66dbe2ab461ce"
+   "size": 168829781,
+   "sha256": "1c1713c044bb8bc6ff8a68f30c395a2780d396ccdafc9ad8ba6b0e7c3f4ce962"
   },
   "/video/beale_long_2_av1.mp4": {
-   "size": 67701934,
-   "sha256": "95601eef2d57e4f2e0f9947071363985d5996c2f70a3100ebcc947bc65309553"
+   "size": 68273739,
+   "sha256": "ea7eeca4a79b3a1c47b920023de5067a3ac98ff46cf6812b91f6f49394580a94"
   },
   "/video/beale_long_2.mp4": {
-   "size": 148579514,
-   "sha256": "44c7efa775212ae2c06971522b620b011fa6c68224580c836dd5911568fbfffd"
+   "size": 149684810,
+   "sha256": "c6358fdcd8632048ed85e892f4666c99bfc507ac594805c7ff4aac42afc29d90"
   },
   "/video/beale_long_3_av1.mp4": {
-   "size": 61362117,
-   "sha256": "973e3d9915e786216f6ef7a7f13cf3fc8e33d376b873c03c22ead052095613be"
+   "size": 60536359,
+   "sha256": "00a6bd95304b029a33710bff809f0a9cf99a4b1de22ecd5a8628ccbcec8e26f9"
   },
   "/video/beale_long_3.mp4": {
-   "size": 140206982,
-   "sha256": "e8052d5eaf6b13a89bd20591b555e873eb1e442d0efe198405cdb34304146c19"
+   "size": 138459777,
+   "sha256": "398b68bf4c3a517d21a75685f7965bc317710281dc0211c9cbf9826a74e09ab6"
   },
   "/video/beale_long_4_av1.mp4": {
-   "size": 42519744,
-   "sha256": "0d09ab8866c33f0cf793e117c786018c8e712ec611575b4f2e2465b49bf7b11e"
+   "size": 42290311,
+   "sha256": "23f1fa4285880c48e9842fe2b3897cacdab9665244c4de7c5537ac7d10fd391c"
   },
   "/video/beale_long_4.mp4": {
-   "size": 113732087,
-   "sha256": "89f16fc9a1fd0c7ccfcc45c9c455b0fa2f84a097393c714478f8a77106d98e06"
+   "size": 109338600,
+   "sha256": "264d758680952b69cc57ef816908d2f346f0450217becb50601fbe3d2daa29e5"
   },
   "/video/beale_long_5_av1.mp4": {
-   "size": 69063777,
-   "sha256": "3407980794c5f2064643f2760d172c2a2fed4b7ddb4a5078671fcef962de1d79"
+   "size": 31487767,
+   "sha256": "964ef4f9f94bbfe0eddd7a86664adf56dd7b54821454fd59434d006fc46f31a0"
   },
   "/video/beale_long_5.mp4": {
-   "size": 162270548,
-   "sha256": "efb3a35665b6e3c3c3f64cd49e61c4321249b49efbb019b318ae8e48ada7645b"
+   "size": 86999313,
+   "sha256": "502462ed1bd8890b2a4e3e3daff42ed792f6549dec97061b58bdb169d63f09cf"
+  },
+  "/video/beale_long_6_av1.mp4": {
+   "size": 70691203,
+   "sha256": "4faeb9c9c4b21c26099ae380050cc5557b5b658e35c940f0f9229f8abeefa25e"
+  },
+  "/video/beale_long_6.mp4": {
+   "size": 167015475,
+   "sha256": "5621d73f26735d98c799350a48c2f2fc861318b8ccb00aeee997b3d9929a0de0"
   }
  }
 }

@@ -87,10 +87,20 @@ const CHR = r => 30 + Math.floor(r() * 26);            // a random capital's pla
 // the camera over the hollow must stay above its ground
 const hcam = (p, q, o) => F.camera([p[0], Math.max(p[1], hollow(p[0], p[2]) + .55), p[2]], q, o);
 
-// light on the paper itself, w by h in page widths, under or over the ink at (x, y)
-function mark(m, x, y, w, h, c, e, o = {}) { if (e <= .003) return; const p = on(m, x, y, .003, o.curl), sc = vlen(vsub(apply(m, [1, 0, 0]), apply(m, [0, 0, 0]))), [X, Y] = skin(m, x, y, o.curl); F.put(F.quad, T.glow, basis(p, vmul(X, w * sc), vmul(Y, h * sc), vcross(X, Y)), c, [e, 0, 0, 0], undefined, { blend: "add", cast: false, order: -2 }); }
+// light on the paper itself, w by h in page widths, under or over the ink at (x, y). A long light is laid down as a row of small ones, each lying
+// the way the paper lies under it, so no part of it can cut into the curl of the page
+function mark(m, x, y, w, h, c, e, o = {}) {
+  if (e <= .003) return; const sc = vlen(vsub(apply(m, [1, 0, 0]), apply(m, [0, 0, 0]))), long = w > 1.8 * h && w > .12, span = o.span ?? w - h, n = long ? Math.max(2, Math.ceil(span / (h * .2)) + 1) : 1, k = long ? e * Math.min(1, span / (n - 1) / (h * .27)) : e;
+  for (let i = 0; i < n; i++) { const X0 = long ? x + span * (i / (n - 1) - .5) : x, [X, Y] = skin(m, X0, y, o.curl); F.put(F.quad, T.glow, basis(on(m, X0, y, .004, o.curl), vmul(X, (long ? h : w) * sc), vmul(Y, h * sc), vcross(X, Y)), c, [k, 0, 0, 0], undefined, { blend: "add", cast: false, order: -2 }); }
+}
 // ink that catches fire: the printed word redrawn in light, exactly where it stands
-function burn(m, it, str, c, e, o = {}) { if (e <= .003) return; const [X, Y] = skin(m, it.x, it.y, o.curl), sc = vlen(vsub(apply(m, [1, 0, 0]), apply(m, [0, 0, 0]))); F.text(str, on(m, it.x, it.y - it.s * (o.dy ?? .31), .003, o.curl), it.s * sc * (o.k || 1), { f: o.f || "serif", r: X, u: Y, c: alpha(c, clamp(e * 1.5)), e: 2.2 * e }); mark(m, it.x, it.y, (it.w || String(str).length * it.s * .55) * 2.3, it.s * 4, [1, .5, .16, 1], .55 * e, o); }
+function burn(m, it, str, c, e, o = {}) {
+  if (e <= .003) return; str = String(str); const sc = vlen(vsub(apply(m, [1, 0, 0]), apply(m, [0, 0, 0]))), f = o.f || "serif", z = it.s * (o.k || 1), full = F.textWidth(str, z, f), len = it.w || full, tint = alpha(c, clamp(e * 1.5));
+  if (len < .12) { const [X, Y] = skin(m, it.x, it.y, o.curl); F.text(str, on(m, it.x, it.y - it.s * (o.dy ?? .31), .003, o.curl), z * sc, { f, r: X, u: Y, c: tint, e: 2.2 * e }); mark(m, it.x, it.y, len * 2.3, it.s * 4, [1, .5, .16, 1], .55 * e, o); return; }
+  const fit = len / full; let x = it.x - len / 2; // a whole line: letter by letter along the paper, as wide as the printed one, from its first letter to its last
+  for (const ch of str) { const a = F.textWidth(ch, z, f) * fit; if (ch !== " ") { const [X, Y] = skin(m, x + a / 2, it.y, o.curl); F.text(ch, on(m, x + a / 2, it.y - it.s * (o.dy ?? .31), .003, o.curl), z * sc, { f, r: X, u: Y, c: tint, e: 2.2 * e }); } x += a; }
+  mark(m, it.x, it.y, len + it.s * 4, it.s * 4, [1, .5, .16, 1], .55 * e, Object.assign({}, o, { span: len }));
+}
 
 // the desk with page one on it, and its seventeen letters
 const M0 = onDesk(0, 0, 0, S1);

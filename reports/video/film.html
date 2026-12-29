@@ -51,7 +51,7 @@ const load = src => new Promise((ok, no) => { const s = document.createElement("
 (async () => {
   await Promise.all(["400 30px 'Special Elite'", "400 30px 'Courier Prime'", "700 30px 'Courier Prime'", "400 30px 'Libre Caslon Text'", "700 30px 'Libre Caslon Text'", "italic 400 30px 'Libre Caslon Text'"].map(f => document.fonts.load(f)));
   await load(`../../data/derived/video/${CUT}/timeline.js`);
-  await load("grade.js"); if (!new URLSearchParams(location.search).has("plain")) await load("grade_trims.js"); await load("film.js"); await load("sets.js"); await SETS_READY; await load("models.js"); await load("people.js"); await load("props.js"); await load("pen.js"); await load("takes.js"); await load("country.js"); await QR.p; for (const f of CUT === "long" ? ["extras", "shots_long1", "shots_long2", "shots_long3", "shots_long4"] : ["extras", "shots_short"]) await load(f + ".js").catch(e => { if (!PART) throw e; });
+  await load("grade.js"); if (!new URLSearchParams(location.search).has("plain")) await load("grade_trims.js"); await load("film.js"); await load("sets.js"); await SETS_READY; await load("models.js"); await load("people.js"); await load("props.js"); await load("pen.js"); await load("takes.js"); await load("country.js"); await QR.p; for (const f of CUT === "long" ? ["extras", "shots_long1", "shots_long2", "shots_long3", "shots_long4", "shots_long5"] : ["extras", "shots_short"]) await load(f + ".js").catch(e => { if (!PART) throw e; });
   await REEL.ready();
 })().catch(e => { setTimeout(() => { throw e; }); });
 </script>
