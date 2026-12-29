@@ -22,7 +22,7 @@ B2 is a genuine book cipher on the Declaration of Independence (DoI), keyed with
 
 ### Ledger status by family
 
-Counts are from `results/hypothesis_ledger.json` (300 rows on 2026-12-28: the 286 left by every workstream through M8.77 and the double check of 2026-12-09, which applied the lowest-part rule below to every row and moved 13 rows to a lower band, plus 7 rows, H296–H302, registered 2026-12-10 (all since run; H302 part B on 2026-12-23), plus H303, registered and run (phase 1) 2026-12-10, plus H304, registered 2026-12-13 (run 2026-12-15 to 2026-12-24, M8.86), plus H305, registered and run 2026-12-13 (M8.87, the check Amendment 5 owed), plus H306 and H307 (M8.88), H308 (M8.89) and H309 (M8.90), registered and run 2026-12-28; `beale/ledger_tables.py` checks this table against the JSON). The bands follow `results/acceptance_rule.md` C: a planted control found ≥ 80% of the time closes a family ("ruled out"), 50–80% is evidence against, and below 50% is too weak to decide. Where a row has no control rate, its status follows the report's own verdict, an exact probability or a range argument (field `status_basis`). At the methods audit (2026-12-05) that was the case for 57 of the 115 rows then closed (`results/methods_audit.md` §2), so "closed" does not always mean a measured control rate.
+Counts are from `results/hypothesis_ledger.json` (301 rows on 2026-12-29: the 286 left by every workstream through M8.77 and the double check of 2026-12-09, which applied the lowest-part rule below to every row and moved 13 rows to a lower band, plus 7 rows, H296–H302, registered 2026-12-10 (all since run; H302 part B on 2026-12-23), plus H303, registered and run (phase 1) 2026-12-10, plus H304, registered 2026-12-13 (run 2026-12-15 to 2026-12-24, M8.86), plus H305, registered and run 2026-12-13 (M8.87, the check Amendment 5 owed), plus H306 and H307 (M8.88), H308 (M8.89) and H309 (M8.90), registered and run 2026-12-28, plus H310 (M8.91), run 2026-12-28 and entered 2026-12-29; `beale/ledger_tables.py` checks this table against the JSON). The bands follow `results/acceptance_rule.md` C: a planted control found ≥ 80% of the time closes a family ("ruled out"), 50–80% is evidence against, and below 50% is too weak to decide. Where a row has no control rate, its status follows the report's own verdict, an exact probability or a range argument (field `status_basis`). At the methods audit (2026-12-05) that was the case for 57 of the 115 rows then closed (`results/methods_audit.md` §2), so "closed" does not always mean a measured control rate.
 
 | Family | Rows | Closed | Evidence against | Too weak | Other |
 |---|---|---|---|---|---|
@@ -32,13 +32,13 @@ Counts are from `results/hypothesis_ledger.json` (300 rows on 2026-12-28: the 28
 | number-to-letter rules | 21 | 12 | 3 | 6 | — |
 | other key classes and codes | 13 | 10 | 1 | 0 | 1 not excluded (H064), 1 untestable (H065) |
 | key search | 100 | 21 | 15 | 52 | 12 done (H241, H242, H267, H268, H270, H272, H273, H276, H278, H279, H284, H289) |
-| structure | 40 | 13 | 11 | 16 | — |
+| structure | 41 | 13 | 11 | 17 | — |
 | key-free solving | 28 | 3 | 6 | 19 | |
 | fabrication | 37 | 8 | 10 | 16 | 1 excluded (H196), 1 not excluded (H243), 1 done (H263) |
 | authorship and dating | 10 | 1 | 3 | 5 | 1 done (H206) |
 | provenance | 8 | 0 | 5 | 0 | 2 needs outside access (H209, H212), 1 done (H213) |
 | process | 7 | 0 | 0 | 1 | 6 done (H215, H216, H217, H218, H239, H269) |
-| **total** | **300** | **96** | **57** | **117** | **30** |
+| **total** | **301** | **96** | **57** | **118** | **30** |
 
 A row that mixes bands takes its lowest part (H031, H063, H083, H092, H094, H095, H096, H098, H101, H102, H105, H108, H126, H176, H195, H219, H230, H231, H238); the prose below gives each part.
 
@@ -249,7 +249,7 @@ The unicity table shows that n mod 100 with a free substitution has a longer uni
 
 **Bottom line.** B1 is two pieces that meet at position 207. The first piece is an alphabet walk tied to Beale's exact numbering. B1 part 2 and B3 may share a pool of favorite numbers (borderline, too weak to decide), and neither was copied from the other. B3 was written in the order we read it. No layout, coordinate, record or rotation structure fits any cipher.
 
-**Band and coverage.** 13 closed, 11 evidence against, 16 too weak to decide.
+**Band and coverage.** 13 closed, 11 evidence against, 17 too weak to decide.
 - **Carl Hammer's 1970 signatures do not show that B1 or B3 carries a message** (H254, M8.38; `results/hammer_replication.md`). Each of his tests was put against sequences from the project's fitted fabrication model, with planted genuine encodings as controls (family-wise α = 0.01).
   - B3: none of his 12 tests calls it genuine, though together they call 94% of genuine encodings fitted to B3's shape genuine: closed for B3.
   - B1: his modulo test calls it genuine against the plain fabrication model (13 significant moduli against a threshold of 11). Against a fabricator who shares B1's preference for even numbers (59%), no test calls B1 or B1 part 2 genuine (H259, M8.41; part 2 also needs one far-out value, its 2,906), but at that point the tests catch only 40% (B1) and 6–7% (part 2) of genuine encoders shaped like B1: too weak to decide.
@@ -271,6 +271,7 @@ The unicity table shows that n mod 100 with a free substitution has a longer uni
 - **B3 does not behave like an encoded list of names.**
   - As a verbose name list under a scanning encoder it is evidence against (H134): 0.68 at α = 0.01 (82 and 81 of 120 ciphers, Wilson lower bounds 0.60 and 0.59; 0.87 at α = 0.05) (`results/reband_alpha01.md`).
   - As a verbose list under a table encoder (H132) or prose under a scanner (H137) it is evidence against (`results/cycles_isomorphs.md` (B)).
+- **No long passage is written out again and again** (H310, M8.91; `results/seller_claim.md`). A site that offers the location for sale says it is encoded "multiple times". Neither cipher repeats its numbers at any fixed distance more than shuffling does (B1 5 at best, p = 0.87; B3 8, p = 0.47). That closes a passage of 100 letters or more written word for word three times (power 0.92 and 1.00 at family-wise α = 0.01). For 100 letters or fewer written twice it is too weak to decide (power at most 0.43), and a passage reworded each time is not covered.
 - **The printed DoI page does not explain the numbers** (`results/page_layout.md`).
   - Picking numbers from visible places on the page is evidence against for B3 (H140) and B1 part 2 (H141).
   - The x10–x19 crowding does not come from the layout (H143, closed): layout units fall in x10–x19 10–12% of the time, against B3's 23%.

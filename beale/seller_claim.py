@@ -8,6 +8,7 @@ C. Value: the pamphlet's weights at a day's prices, against the page's $100m.
 """
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -145,6 +146,29 @@ def value(gold_oz, silver_oz, gold_lb=2921, silver_lb=5100):
     return r
 
 
+def family_power(trials=300, shuffles=1000):
+    """B again at family-wise 0.01 over the two ciphers (0.005 each), for the ledger. Added after the real result was known; it moves no result."""
+    rng, text, pool = np.random.default_rng(20261229), prose(), key_pool()
+    d = json.loads((ROOT / "data/ciphers.json").read_text())
+    tuned = json.loads((ROOT / "results/seller_claim.json").read_text())["B"]
+    out = {}
+    for name in ("b1", "b3"):
+        c, n = d[name], len(d[name])
+        out[name] = {"observed": lag_stat(c), "threshold": float(np.quantile(null_lags(c, 4000, rng), .995)), "power": {}}
+        for L, k in ((None, 0), (60, 2), (60, 3), (100, 2), (100, 3), (150, 2), (150, 3)):
+            hit = []
+            for _ in range(trials):
+                i = int(rng.integers(0, len(text) - n))
+                t = text[i:i + n]
+                if L:
+                    p, rest, gap = t[:L], t[L:], (n - L * k) // k
+                    t = ("".join(p + rest[j * gap:(j + 1) * gap] for j in range(k)) + rest[k * gap:])[:n]
+                e = encode(t, pool, tuned[name]["tuned_exponent"], rng)
+                hit.append(lag_stat(e) > np.quantile(null_lags(e, shuffles, rng), .995))
+            out[name]["power"][f"{L} letters x{k}" if L else "nothing repeated"] = round(float(np.mean(hit)), 3)
+    print(json.dumps(out, indent=1))
+
+
 def main():
     rng = np.random.default_rng(SEED)
     d = json.loads((ROOT / "data/ciphers.json").read_text())
@@ -158,4 +182,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    family_power() if sys.argv[1:] == ["family"] else main()

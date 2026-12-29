@@ -4,8 +4,8 @@ Two films, 1920 × 1080, with captions and chapters. They are rebuilt from the f
 
 | File | Length | How to build it |
 |---|---|---|
-| `beale_short.mp4` | 2 min 25 s | `CUT=short reports/video/film.sh` |
-| `beale_long.mp4` | 31 min 44 s, 28 scenes | `CUT=long reports/video/film.sh` |
+| `beale_short.mp4` | 2 min 27 s | `CUT=short reports/video/film.sh` |
+| `beale_long.mp4` | 36 min 33 s, 31 scenes | `CUT=long reports/video/film.sh` |
 
 Both are filmed in 3D, with music and effects, and both are on the page. `reports/artifact/videos.json` names them there, with their posters and the six parts of the long one. The programs here are MIT; the films they make are © Nathan Crank, all rights reserved (`LICENSE-text`). A third video, 12 minutes of drawn charts, was retired on December 27, 2026.
 
