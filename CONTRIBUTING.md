@@ -14,7 +14,7 @@ You do not need to write code. If GitHub is new to you, write to contact@bealeci
 | A result you could not reproduce | Open an issue. Say which command you ran and what you got |
 | A fix to code or text | Open a pull request. For anything large, open an issue first, so nobody does work that cannot be used |
 
-You are also free to copy the project and take it in your own direction. The licenses below allow it.
+You are also free to copy the project and take it in your own direction. The licenses below allow it. They cover the programs that draw the films, but not the films themselves, which are all rights reserved, or anyone's name or trademark. If you publish a changed version, give it its own name (`LICENSE-text`).
 
 ## What a finding needs
 
