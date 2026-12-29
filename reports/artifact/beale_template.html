@@ -3363,8 +3363,9 @@ const DIGS = [
       const box = $("#film-parts"); box.replaceChildren(); box.hidden = v.parts.length < 2;
       if (!box.hidden) v.parts.forEach((p, k) => { const b = H("button", { type: "button" }), t = H("span"), n = H("b"); t.textContent = clockOf(p.at); n.textContent = p.name; b.append(t, n); b.addEventListener("click", () => setFilm(v, k, true)); box.append(b); });
     }
-    part = i; $("#film-note").textContent = filmNote; hush(); heard = at || -1;
-    $("#film-ad-n").textContent = `The film stops while another voice says what is on the screen, which adds about ${Math.round(v.adMinutes)} minutes. Press play to skip one.`;
+    part = i; $("#film-note").textContent = filmNote; hush(); said.textContent = ""; said.hidden = true; heard = at || -1;
+    $("#film-ad").hidden = $("#film-ad-n").hidden = !v.adFile;
+    if (v.adFile) $("#film-ad-n").textContent = `The film stops while another voice says what is on the screen, which adds about ${Math.round(v.adMinutes)} minutes. Press play to skip one.`;
     if ($("#film-text").open) asText();
     const fix = $("#film-fix"); fix.hidden = !v.fixes;
     if (v.fixes && !fix.childElementCount) {
@@ -3395,6 +3396,7 @@ const DIGS = [
     if (!all) { said.textContent = text + " (The spoken descriptions did not load.)"; setTimeout(go, Math.max(2500, text.length * 60)); return; }
     if (voice.src) URL.revokeObjectURL(voice.src);
     voice.src = URL.createObjectURL(all.slice(a, b, "audio/mpeg")); voice.onended = voice.onerror = go;
+    voice.volume = film.volume; voice.muted = film.muted;
     voice.play().catch(() => { if (me === turn) setTimeout(go, Math.max(2500, text.length * 60)); });      // no sound allowed: leave time to read it
   }
   function look() {
@@ -3407,7 +3409,7 @@ const DIGS = [
   adBtn.addEventListener("click", () => {
     const on = !describing(), was = resume; adBtn.setAttribute("aria-pressed", on); hush();
     if (!on) { said.hidden = true; if (was) film.play().catch(() => {}); return; }
-    pack(vid); heard = film.currentTime || -1;
+    if (vid.adFile) pack(vid); heard = film.currentTime || -1;
     // a phone lets a page play sound later only if the same player has played something on a press: a tenth of a second of nothing
     const wav = new DataView(new ArrayBuffer(844)); [..."RIFF\0\0\0\0WAVEfmt "].forEach((c, i) => wav.setUint8(i, c.charCodeAt(0)));
     wav.setUint32(4, 836, true); wav.setUint32(16, 16, true); wav.setUint16(20, 1, true); wav.setUint16(22, 1, true); wav.setUint32(24, 8000, true); wav.setUint32(28, 8000, true);
@@ -3415,7 +3417,6 @@ const DIGS = [
     voice.onended = voice.onerror = null; voice.src = URL.createObjectURL(new Blob([wav], { type: "audio/wav" })); voice.play().catch(() => {});
     if (!film.paused) film.dispatchEvent(new Event("play"));
   });
-  adBtn.hidden = $("#film-ad-n").hidden = false;
   // the whole film to read: what is said, and between it what is shown
   function asText() {
     const box = $("#film-text > div"); box.replaceChildren();
@@ -3441,7 +3442,7 @@ const DIGS = [
   // routing
   const suffix = " · The Beale Ciphers";
   function show(v, pid, target) {
-    if (v) { hush(); $("#film-v").pause(); }
+    if (v) { hush(); $("#film-said").hidden = true; $("#film-v").pause(); }
     home.hidden = !!v; views.forEach(x => x.hidden = x !== v);
     if (v) v.querySelectorAll(":scope > .folder > .page").forEach(p => p.hidden = p.dataset.page !== (pid || "main"));
     const pg = v && v.querySelector(`:scope > .folder > .page[data-page="${pid || "main"}"]`);

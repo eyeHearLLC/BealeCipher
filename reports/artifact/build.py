@@ -142,15 +142,16 @@ def read_srt(name):
 descriptions = json.loads((HERE / "descriptions.json").read_text())
 videos, ncues, website_only = json.loads((HERE / "videos.json").read_text()), 0, []
 for v in videos:
-    cues, said = read_srt(v.pop("srt")), descriptions[v["id"]]
+    cues, said = read_srt(v.pop("srt")), descriptions.get(v["id"], {"cues": [], "sounds": []})  # a film may have none yet
     for t, text in said["cues"]:
         assert not any(a + .2 < t < b - .45 for a, b, _ in cues), f"{v['id']}: the description at {t} falls inside a spoken line: {text[:50]!r}"
     for a, b, text in said["sounds"]:
         assert not any(a < d - .3 and b > c + .3 for c, d, _ in cues), f"{v['id']}: the sound at {a} falls on a spoken line: {text!r}"
     cues = sorted(cues + said["sounds"])
-    clips = json.loads((HERE / "ad" / f"{v['id']}.json").read_text())
+    clips = json.loads((HERE / "ad" / f"{v['id']}.json").read_text()) if said["cues"] else []
     assert [c[3] for c in clips] == [t for _, t in said["cues"]], f"{v['id']}: descriptions.json changed; run reports/video/describe.py"
-    v["adFile"], v["adMinutes"] = f"ad/{v['id']}.mp3", round(sum(c[2] for c in clips) / 60, 1)
+    if clips:
+        v["adFile"], v["adMinutes"] = f"ad/{v['id']}.mp3", round(sum(c[2] for c in clips) / 60, 1)
     ncues += len(cues)
     if v.pop("av1_website_only", False):
         website_only += [p["av1"] for p in v["parts"]]
