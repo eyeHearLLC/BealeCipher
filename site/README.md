@@ -36,6 +36,7 @@ The upload key is a secret of the `production` environment on GitHub, which only
 
 - **The page, pictures and typefaces are static files.** Cloudflare serves them without running any code, free and unlimited.
 - **The videos run through the Worker.** A static file may be at most 25 MiB (the videos are far bigger) and cannot be read in part, which Safari needs and every browser uses to jump. `build.py` cuts each video into 2 MiB pieces; the Worker joins the pieces a request asks for. These requests count toward the account's Worker requests; the static files do not.
+- **The spoken picture descriptions are small files.** Each film has one mp3 in `ad/`, made by `../reports/video/describe.py`. The page fetches it whole when a visitor turns the descriptions on, and plays pieces of it from memory, so it needs no part-file requests. That is why the security policy has `connect-src 'self'` and `media-src blob:`.
 - **Each video comes in two formats.** The page asks the browser whether it plays AV1 well, which keeps more of the picture in a smaller file; if not, or if playing fails, it takes the H.264 copy.
 - **Nothing comes from another company.** The typefaces are served from here (`fonts/`), so a visitor's browser does not contact Google. No cookies, no analytics, no forms.
 

@@ -1,0 +1,890 @@
+{
+ "short": {
+  "length": 146.62,
+  "cues": [
+   [
+    0.23,
+    "On a wooden desk, a yellowed page is covered in rows of printed numbers."
+   ],
+   [
+    2.76,
+    "Two more pages of numbers join it, with the pamphlet's title page, The Beale Papers, and an old picture of Main Street in Lynchburg."
+   ],
+   [
+    14.17,
+    "After an old print of Bedford County's mountains, searchers with picks and lanterns walk along a ridge, dynamite goes off in dark woods, a bulldozer crawls along a hill and a backhoe digs among graves. Back on the desk, one row of the page starts to glow."
+   ],
+   [
+    20.17,
+    "Three pages of numbers lie side by side. The middle one is lit."
+   ],
+   [
+    26.62,
+    "Page two lies beside the Declaration of Independence. The number 115 lifts off the page, crosses to a word in the Declaration, and a glowing letter rises from it."
+   ],
+   [
+    39.24,
+    "Every number on page two turns into a letter as the view flies over it."
+   ],
+   [
+    45.47,
+    "On page one, the numbers turn into pale blue nonsense, row after row."
+   ],
+   [
+    53.19,
+    "Seventeen brass letters stand in a line, and light up one at a time."
+   ],
+   [
+    59.39,
+    "The view pulls back until the line of letters is one bright speck among a great many dim ones."
+   ],
+   [
+    71.37,
+    "At night, a man writes at a table by lamplight."
+   ],
+   [
+    86.71,
+    "Seventeen metal letters stand in a row, scrambled. A label reads: the Declaration, counted correctly. Then they flip into alphabetical order, and the label changes to: the Declaration, counted with page two's mistakes."
+   ],
+   [
+    97.55,
+    "Men stand in rows in a field, with a card of names over each head. On every card two names fit, and the town, in red, hangs off the bottom. A label reads: made-up names."
+   ],
+   [
+    104.47,
+    "The view rushes down a dark aisle of bookshelves. At the word nothing, the lights go out."
+   ],
+   [
+    109.58,
+    "Snow falls on the Washington Hotel at night. A label reads: Lynchburg, January 1820. One window lights up. Then a road of dates runs from 1820 to 1823, marked: first notice."
+   ],
+   [
+    122.52,
+    "The papers lie on the desk. Page two is lit up as words, and page one is mostly pale blue nonsense."
+   ],
+   [
+    132.71,
+    "In the woods at night, lanterns fade beside an empty hole."
+   ],
+   [
+    135.79,
+    "Over misty mountains, the title: The Treasure Map That Says ABC. Below it is a square code to scan, the address bealecipher.com, and a GitHub address. The credits read: Nathan Crank, with assistance from Claude. Voice: Kokoro, a computer voice. Relief: USGS 3DEP. Streams and rail: OpenStreetMap contributors. Pictures of the time: Internet Archive, National Gallery of Art."
+   ]
+  ],
+  "sounds": [
+   [
+    141.51,
+    145.51,
+    "[Music]"
+   ]
+  ]
+ },
+ "long": {
+  "length": 2192.72,
+  "cues": [
+   [
+    4.23,
+    "Night, in a misty wood. Two men stand by lanterns next to a hole at the foot of a big oak. A label reads: Bedford County, Virginia. Spring, 1899."
+   ],
+   [
+    22.68,
+    "A small tag reads: from George Hart's own account. A glass ball glows on a stump in front of a seated man."
+   ],
+   [
+    31.85,
+    "From down in the hole, a pick swings up against the night sky."
+   ],
+   [
+    40.69,
+    "The pick has bared a pale, flat rock at the bottom of the hole."
+   ],
+   [
+    49.38,
+    "In a stone vault, iron pots brim with gold and silver. A tag reads: the pamphlet's story."
+   ],
+   [
+    57.58,
+    "A yellowed page, headed The Locality of the Vault, is filled with rows of numbers."
+   ],
+   [
+    60.19,
+    "Beside it is the pamphlet's title page. It says: price fifty cents."
+   ],
+   [
+    79.34,
+    "A row of tall computer cabinets with spinning tapes. A label reads: 1970."
+   ],
+   [
+    89.91,
+    "The page lies beside the Declaration of Independence, and its numbers begin to turn into letters."
+   ],
+   [
+    103.44,
+    "A line of numbers stands on a dark table. One at a time, they become brass letters."
+   ],
+   [
+    113.57,
+    "The seventeen letters shrink to one bright line in a dark sky full of dim ones. A label reads: less than one in 10,000,000."
+   ],
+   [
+    129.64,
+    "Dawn over misty mountains, and the title: The Treasure Map That Says ABC."
+   ],
+   [
+    137.85,
+    "A rider crosses the snow to a brick hotel with lit windows. A label reads: Lynchburg, Virginia. January, 1820."
+   ],
+   [
+    150.74,
+    "A quill has signed the register: Thomas J. Beale, Virginia. Now a man in a dark hat and long coat stands by a window at night."
+   ],
+   [
+    175.54,
+    "On the table is an iron-bound box with a padlock. Then a letter, dated St. Louis, May 9th, 1822."
+   ],
+   [
+    192.94,
+    "A man in a top hat waits alone on an empty road. A label reads: June, 1832."
+   ],
+   [
+    200.07,
+    "Seasons flicker past the window while the locked box sits on the table."
+   ],
+   [
+    204.12,
+    "The lid opens, and glowing sheets of paper rise out of the box."
+   ],
+   [
+    214.18,
+    "Riders follow a herd of buffalo at sunset. A label reads: 1817."
+   ],
+   [
+    226.16,
+    "After an engraving of Santa Fe, men camp under red cliffs, and something glints in a crack of the rock."
+   ],
+   [
+    241.6,
+    "Wagons roll in a line under the stars. Then a print of the Peaks of Otter, in Bedford County, then an old army map marked Buford's."
+   ],
+   [
+    255.91,
+    "In a cave, a man with a lantern stands among heaps of sweet potatoes. Then, seen from above, earth falls back over the buried pots."
+   ],
+   [
+    276.33,
+    "An engraving of Lynchburg's canal basin, labeled 1862. Then two men at a table, passing over the papers."
+   ],
+   [
+    287.59,
+    "A stack of books grows on the desk, next to the page headed Number 2."
+   ],
+   [
+    304.95,
+    "The Declaration of Independence fills the screen, every word numbered in red. Beside it stand 115, 73 and 24."
+   ],
+   [
+    309.08,
+    "The view slides to word 115."
+   ],
+   [
+    320.84,
+    "The page of numbers turns into letters, row by row."
+   ],
+   [
+    330.79,
+    "The pots of treasure again. Labels give the weights: 2,921 pounds of gold. 5,100 pounds of silver."
+   ],
+   [
+    355.23,
+    "Page two is now all letters. The pages on either side of it are still numbers."
+   ],
+   [
+    361.47,
+    "The line is printed in the pamphlet, and it goes on: but soon ascertained that further work was necessary before my task was completed."
+   ],
+   [
+    373.82,
+    "Copies of the pamphlet drop into a pile on the desk. Then a newspaper page. A tag reads: from a transcription by Ron Gervais; the original page has not been seen."
+   ],
+   [
+    386.09,
+    "A bird's-eye drawing of Bedford, Virginia, made in 1891. Then back to the brothers in the dark wood."
+   ],
+   [
+    397.6,
+    "The rock has been lifted away. Under it is bare dirt."
+   ],
+   [
+    408.51,
+    "An outline glows on the ground beside the hole, with an arrow pointing left: 2 feet."
+   ],
+   [
+    416.3,
+    "A flash, and the oak is gone. Smoke drifts over a wide, empty crater."
+   ],
+   [
+    423.83,
+    "A car's headlights come up a dark road."
+   ],
+   [
+    431.64,
+    "A bulldozer works behind a fence between two armed guards. Then a rusty old car sits tilted in the dirt."
+   ],
+   [
+    438.23,
+    "A home computer glows green in a dark room. Then the view drops down a timbered shaft, to a floor of dirt. A label reads: 24 feet."
+   ],
+   [
+    451.08,
+    "A backhoe among gravestones at dusk. A label reads: 1983. Then a woman stands beside an open grave."
+   ],
+   [
+    462.71,
+    "The ribs of a wooden ship lie on the sea floor among scattered coins. A label reads: 1989. Then a gray field of mud, and a backhoe."
+   ],
+   [
+    481.27,
+    "The glowing outline has slid two feet to the left again. Then a dark field, with twenty-two lanterns, each beside a hole. They go out one by one."
+   ],
+   [
+    491.0,
+    "A house at night, with one upstairs window lit."
+   ],
+   [
+    505.75,
+    "Sheets of failed attempts pile up. Then streams of numbers rush past."
+   ],
+   [
+    513.6,
+    "Metal letters spell: where is it? They turn over, and spell: is it real?"
+   ],
+   [
+    524.02,
+    "A photograph of William Friedman at a desk, taken in the 1920s. Then page one, labeled Herbert Yardley, head of the codebreaking bureau in the 1920s."
+   ],
+   [
+    540.24,
+    "A photograph of a computer room from 1973. A label says it is of the period, not Carl Hammer's own. Then a wall of machines, and the words: for real."
+   ],
+   [
+    553.81,
+    "The Declaration beside page one, labeled Jim Gillogly, 1980. Letters fly from one page to the other."
+   ],
+   [
+    570.24,
+    "A man in a lab coat and a man in a sweater stand on either side of page one. Under one: for real. Under the other: probably a hoax."
+   ],
+   [
+    581.96,
+    "The row of metal letters again: A, B, F, D, E, F, G. The F is red."
+   ],
+   [
+    587.76,
+    "A man bends over a table at night, writing."
+   ],
+   [
+    594.77,
+    "The word stands alone in metal letters, with its hyphen."
+   ],
+   [
+    604.02,
+    "It splits in two: self is number 1, and evident is number 2."
+   ],
+   [
+    604.54,
+    "A long strip of the Declaration, with a small red number over every word."
+   ],
+   [
+    625.16,
+    "Page two decoded with a correct count. Many letters are red, and a label reads: 448 of 763 letters right."
+   ],
+   [
+    634.4,
+    "Small marks glow every ten words along the printed Declaration."
+   ],
+   [
+    646.78,
+    "The red letters turn pale. The label now reads: 759 of 763 letters right."
+   ],
+   [
+    647.56,
+    "Glowing numbers gather into the ridges of a giant fingerprint."
+   ],
+   [
+    660.23,
+    "A lamp's beam falls on page one."
+   ],
+   [
+    672.59,
+    "A label reads: the Declaration, counted correctly. Most of the letters turn over, into red and gray ones that are out of order."
+   ],
+   [
+    679.16,
+    "The label changes to: counted with page two's mistakes."
+   ],
+   [
+    683.12,
+    "One after another, the letters turn back to brass, now in alphabetical order."
+   ],
+   [
+    692.7,
+    "On page one, a short run of numbers near the top glows as letters."
+   ],
+   [
+    710.5,
+    "Three short alphabets now glow on the same page of numbers."
+   ],
+   [
+    723.95,
+    "Under the page of numbers lies a second page, dim, covered in letters."
+   ],
+   [
+    735.69,
+    "Two rows of metal letters, the whole alphabet. Above them, one at a time, letters spell out: the vault."
+   ],
+   [
+    754.88,
+    "A pen waits over an empty page. Beside it is the numbered Declaration."
+   ],
+   [
+    775.3,
+    "The pen writes the numbers in brown ink, in tidy lines."
+   ],
+   [
+    791.26,
+    "The finished sheet lies beside the real page one. They look alike."
+   ],
+   [
+    800.31,
+    "Hundreds of posts stand in a long line, one for each number on page one. Those that follow the alphabet light up."
+   ],
+   [
+    810.11,
+    "A label reads: 34% of the letters. Farther along, few posts are lit: 13%, about what luck gives."
+   ],
+   [
+    820.71,
+    "Three rows of small bars, one row for each way of counting."
+   ],
+   [
+    837.99,
+    "One bar shoots up, far above all the rest. The label reads: page two's own count, no shift."
+   ],
+   [
+    844.68,
+    "The Declaration beside page one, and a label: very strong."
+   ],
+   [
+    862.32,
+    "Light runs along the rows of page one, and stops partway down. The rest stays dark."
+   ],
+   [
+    880.27,
+    "About thirty men stand in a field. Their relatives appear beside them, with a glowing card above each one."
+   ],
+   [
+    903.61,
+    "Above one man are twenty empty spaces, in two rows."
+   ],
+   [
+    907.74,
+    "The spaces fill up: John Walker, Mary Walker. Lynchburg does not fit. Its letters spill over, and a red number reads 29."
+   ],
+   [
+    917.12,
+    "Thousands of small cards pour into a heap, labeled: 20,000 lists. Beside it is a narrow gate marked 618."
+   ],
+   [
+    933.86,
+    "The made-up entry shrinks from 29 letters to 22."
+   ],
+   [
+    952.7,
+    "Most of the cards now pass through the gate. A label reads: 98%."
+   ],
+   [
+    970.55,
+    "Twenty blank tiles sit on a table beside a ticking metronome. They light up one at a time."
+   ],
+   [
+    975.48,
+    "Rows of digits, with the doubles lit up."
+   ],
+   [
+    988.21,
+    "A great crowd of people in silhouette. Labels read: 835 people. A double: a fifth as often as chance."
+   ],
+   [
+    1000.8,
+    "Page three, with a few pairs of numbers glowing. Labels read: by luck, 62. Page three, 28."
+   ],
+   [
+    1012.47,
+    "One lamp lights a man in a long coat, standing alone in the dark."
+   ],
+   [
+    1015.16,
+    "Page two. Labels read: by luck, about 79. Page two, 58."
+   ],
+   [
+    1039.36,
+    "The computer cabinets again, and the words: not random doesn't mean real."
+   ],
+   [
+    1058.69,
+    "Two jagged lines of light draw themselves side by side. The left one leaps up and down all the way along. The right one mostly stays low, and climbs in waves to tall peaks."
+   ],
+   [
+    1068.85,
+    "Labels appear: page two on the left, page three on the right."
+   ],
+   [
+    1083.02,
+    "Arches join the repeated pairs: thirty on the left, two on the right."
+   ],
+   [
+    1092.54,
+    "A point of light drifts down the numbered Declaration. Then twenty-three empty rings in a row, labeled: 23 measurements."
+   ],
+   [
+    1111.95,
+    "Twenty-two of the twenty-three rings light up."
+   ],
+   [
+    1112.58,
+    "The man writing at the table. A second man now stands behind him."
+   ],
+   [
+    1132.94,
+    "Page three on the desk, and one word: weak."
+   ],
+   [
+    1149.57,
+    "Page three, headed Names and Residences, beside an empty sheet and a pen. Its first rows light up."
+   ],
+   [
+    1165.04,
+    "Metal letters spell it out: the treasure was in the cave, with the sweet potatoes. Camera flashes go off."
+   ],
+   [
+    1186.74,
+    "Wherever those numbers come again, red letters appear, scattered down the page. They spell nothing. A label reads: 181 of 618."
+   ],
+   [
+    1207.68,
+    "Sheets of paper drop into an untidy pile, page after page of claimed answers."
+   ],
+   [
+    1216.18,
+    "A man swings a pick at the edge of a cemetery while three people watch. Then wire hangers and horseshoes fall onto bare earth."
+   ],
+   [
+    1230.51,
+    "A lamp sweeps an empty stone room. Then the number 96 stands in metal, and five different letters hang from it."
+   ],
+   [
+    1245.2,
+    "A row of metal letters reads: here is the gold. It turns over to: Elvis was a spy. Then: buy more socks."
+   ],
+   [
+    1259.81,
+    "A form to sign has dropped on top of the three pages, with a pen beside it."
+   ],
+   [
+    1261.34,
+    "A padlocked box with two price tags: 2.4 million pounds, and full refund."
+   ],
+   [
+    1273.54,
+    "On a corkboard, five paper slips go up: the opening words, the spelling, no steady repeats, the value of the gold, 1911."
+   ],
+   [
+    1281.39,
+    "Page one's first twenty numbers stand on two shelves, each with a letter over it. Together the letters read: Noe sooner sed than done."
+   ],
+   [
+    1306.78,
+    "The letters keep changing as a counter climbs. It stops at: 5,000 of 5,000 fit."
+   ],
+   [
+    1312.45,
+    "The two words in red metal: N, O, E, and S, E, D. Then a long library aisle, where two books light up."
+   ],
+   [
+    1329.71,
+    "The pamphlet. Labels read: no, 145 times. Noe, never."
+   ],
+   [
+    1335.72,
+    "A jagged line of light repeats itself three times, joined by arches. A tag reads: made up, to show the pattern."
+   ],
+   [
+    1348.33,
+    "Page one's own line has no arches. The labels read: no steady repeat. Against, a little."
+   ],
+   [
+    1356.58,
+    "The pots of gold and silver. Labels read: about 100 million dollars, says the site. 130 million or more, at late 2026 prices."
+   ],
+   [
+    1374.7,
+    "A road of years, with 1911 marked: goes back to here. The view slides back to 1885, marked: in print."
+   ],
+   [
+    1381.19,
+    "The alphabet glows on page one. Then a refund notice, with three passages underlined in red."
+   ],
+   [
+    1395.04,
+    "A verdict goes up beside each slip on the board. The opening words: fit, and so does anything. The spelling: against. No steady repeats: against, a little. The value of the gold: anybody can add it up. 1911: against. Then three people stand in the dark, and a small red book passes from the first to the one in the middle."
+   ],
+   [
+    1415.06,
+    "The tag on the box now says: a claim."
+   ],
+   [
+    1416.79,
+    "The numbers one, two and three stand in metal, each with a small lamp."
+   ],
+   [
+    1421.43,
+    "A closed book, with the title: The Key."
+   ],
+   [
+    1427.6,
+    "Four copies of the number 115 in a row. Over each one stands the same letter, I."
+   ],
+   [
+    1432.34,
+    "Two rows of letters, one above the other. Both read: I have deposited."
+   ],
+   [
+    1438.17,
+    "Page two hangs over the three numbers. Their lamps light up one by one."
+   ],
+   [
+    1448.54,
+    "Pages one and three hang there instead. All three lamps stay dark."
+   ],
+   [
+    1453.73,
+    "The seventeen brass letters stand over the numbers, and the three lamps light."
+   ],
+   [
+    1466.56,
+    "Page three alone. The lamps are dark, and a label reads: a theory."
+   ],
+   [
+    1486.5,
+    "Down a long aisle of bookshelves, thousands of volumes on either side."
+   ],
+   [
+    1488.91,
+    "A book's first line lies on the desk, numbered word by word: In the beginning God created. Below it, letters slide past, making no sense."
+   ],
+   [
+    1508.92,
+    "Low bars stretch into the dark. One suddenly towers over the others."
+   ],
+   [
+    1514.09,
+    "The aisle rushes past. Then books: the Bible, Shakespeare, Robinson Crusoe."
+   ],
+   [
+    1530.57,
+    "One book on the shelf flashes red."
+   ],
+   [
+    1537.38,
+    "Red books light up all along the aisle. The count reads: 2,957."
+   ],
+   [
+    1538.41,
+    "A page of Greek, with a few lines of English glowing in the middle."
+   ],
+   [
+    1552.23,
+    "An index in alphabetical order. The first letters of its words light up."
+   ],
+   [
+    1566.74,
+    "The red lights go out one by one, and the count reads: 0."
+   ],
+   [
+    1573.47,
+    "At dusk, a man sweeps a metal detector over an open field."
+   ],
+   [
+    1588.84,
+    "A gold coin turns in the air, and drops into the soil."
+   ],
+   [
+    1600.61,
+    "Ten coins in a row. Eight are lit, for ruled out. Then six: evidence against. Then three: too weak to tell."
+   ],
+   [
+    1615.55,
+    "About three hundred small lights, one for each idea, turning gold, blue or white."
+   ],
+   [
+    1639.93,
+    "A shelf of well-worn books, nearly all of them lit."
+   ],
+   [
+    1651.16,
+    "Two hundred thin books lie in rows, and only ten light up. A label reads: 10 of 200, Virginia's own books reached."
+   ],
+   [
+    1667.58,
+    "A hundred lights. Labels read: 37 in 100, page three. Then: 4 in 100, the rest of page one."
+   ],
+   [
+    1694.85,
+    "The iron box again. Its papers are glowing."
+   ],
+   [
+    1696.58,
+    "A letter on the desk, dated Lynchburg, January 1822."
+   ],
+   [
+    1701.2,
+    "Shelves of books. One word glows in a few of them, then in nearly all."
+   ],
+   [
+    1724.39,
+    "The five words glow in the letters."
+   ],
+   [
+    1744.07,
+    "Slips of paper stack up in columns, by how many late words each piece of writing has. None: 33. One: 15. Two: 2. Three: 1. Four: none. Far to the right, alone at five, is a glowing slip: the letters."
+   ],
+   [
+    1764.1,
+    "The Washington Hotel in the snow, labeled Lynchburg, January 1820. The label changes to: 1823, the first notice of Robert Morriss there."
+   ],
+   [
+    1776.46,
+    "Men around a fire outside adobe walls, labeled Santa Fe, 1817. Later, a line of prisoners walks between riders with lances. The label reads: June 1817, an American trading party of 26, under arrest."
+   ],
+   [
+    1797.95,
+    "Wagons in front of a high mountain, labeled: near Pike's Peak. As the date turns to 1858, campfires spread along its foot."
+   ],
+   [
+    1812.36,
+    "The man at the table, with the year 1822. Then a print of a covered wagon with Pike's Peak or Bust painted on it, from a book of 1867."
+   ],
+   [
+    1825.03,
+    "Small common words light up all over one of Beale's letters."
+   ],
+   [
+    1837.76,
+    "Points of light in the dark, one for each writer. Two of them are named: Beale, and the narrator."
+   ],
+   [
+    1848.98,
+    "They drift together until they almost touch. A label reads: 97 of 100."
+   ],
+   [
+    1866.12,
+    "The man at the table, and the word: weak."
+   ],
+   [
+    1871.21,
+    "The pamphlet's title page. A label reads: James B. Ward, his name is on the copyright."
+   ],
+   [
+    1886.81,
+    "Three magazines on the desk. Frank Leslie's: The Hidden Treasure. The Southern Magazine: Hidden Treasure. Potter's American Monthly: Link by Link."
+   ],
+   [
+    1914.33,
+    "The Sun, of New York, headed: Seeking Legendary Riches. Then a pot of silver in a dark wood, a drawing of Corning, and the Corning Journal."
+   ],
+   [
+    1936.22,
+    "The Beale Papers beside a picture of Main Street. A label reads: Lynchburg, 1885."
+   ],
+   [
+    1952.22,
+    "Three pages of numbers on the desk. Only the middle one is lit."
+   ],
+   [
+    1953.95,
+    "A corkboard, with the pages pinned to it and red string between them."
+   ],
+   [
+    1959.84,
+    "Under page two, a tag goes up: certain."
+   ],
+   [
+    1966.53,
+    "Over page one: very strong."
+   ],
+   [
+    1974.52,
+    "Under the letters: moderate."
+   ],
+   [
+    1978.44,
+    "Under page three: weak."
+   ],
+   [
+    1988.32,
+    "Under page one: can't decide."
+   ],
+   [
+    1996.66,
+    "A small tag stays on the screen through this part: the likeliest story, not proven. An old view of Lynchburg, then the town at night."
+   ],
+   [
+    2006.47,
+    "A man sits down with the Declaration. Small numbers climb over its words."
+   ],
+   [
+    2018.22,
+    "Letters on a page turn into numbers, one at a time."
+   ],
+   [
+    2028.67,
+    "The finished page, with two blank sheets beside it."
+   ],
+   [
+    2034.6,
+    "A finger of light moves through the Declaration, and picks out words in alphabetical order."
+   ],
+   [
+    2043.43,
+    "On page one, the row of letters glows among the numbers."
+   ],
+   [
+    2049.17,
+    "The hole in the woods, empty. The lanterns are dim."
+   ],
+   [
+    2052.74,
+    "Three pages hang in the dark. Only the middle one is lit."
+   ],
+   [
+    2063.46,
+    "The pamphlet, priced at 50 cents. Beside it, a thick stack of unsold copies."
+   ],
+   [
+    2074.41,
+    "The glass ball rests on page one."
+   ],
+   [
+    2080.54,
+    "A man points at a glowing outline on the ground. It hops to the left, again and again, and leaves a row of empty holes behind it."
+   ],
+   [
+    2090.97,
+    "A printed sheet headed: What would count as a solution. Frozen December 4, 2026. A label reads: written down before the results."
+   ],
+   [
+    2100.14,
+    "The library aisle, then the pamphlet, then page three's jagged line."
+   ],
+   [
+    2122.61,
+    "A blank sheet and a pen wait on the table."
+   ],
+   [
+    2124.24,
+    "Snow falls in the wood. A man with a lantern stands alone by the hole. A label reads: Clayton Hart, 1899 to 1949."
+   ],
+   [
+    2144.87,
+    "The Declaration lies beside page one. A light runs forward through its words, then backward."
+   ],
+   [
+    2152.07,
+    "A man works at the table, while an older man looks on."
+   ],
+   [
+    2156.64,
+    "Page one, close up."
+   ],
+   [
+    2161.99,
+    "The letters A, B, C rise out of the numbers, and the rest of the alphabet follows."
+   ],
+   [
+    2165.12,
+    "An 1857 view from the Peaks of Otter, then the hole in the wood. Papers spread over the desk, and a crowd gathers in a sunny field."
+   ],
+   [
+    2182.32,
+    "Dawn over the mountains, and the title: The Treasure Map That Says ABC. Below it are a square code to scan, the address bealecipher.com, and the credits."
+   ]
+  ],
+  "sounds": [
+   [
+    0.85,
+    3.45,
+    "[Picks digging, crickets]"
+   ],
+   [
+    36.15,
+    37.25,
+    "[A hollow knock]"
+   ],
+   [
+    130.04,
+    133.44,
+    "[Music]"
+   ],
+   [
+    203.6,
+    204.3,
+    "[A lock opens]"
+   ],
+   [
+    305.15,
+    308.95,
+    "[A clock ticks]"
+   ],
+   [
+    416.15,
+    417.45,
+    "[Explosion]"
+   ],
+   [
+    594.77,
+    596.87,
+    "[A clock ticks]"
+   ],
+   [
+    903.71,
+    907.51,
+    "[A clock ticks]"
+   ],
+   [
+    970.65,
+    975.25,
+    "[A metronome ticks]"
+   ],
+   [
+    1065.42,
+    1068.62,
+    "[A clock ticks]"
+   ],
+   [
+    1530.57,
+    1531.77,
+    "[An alarm rings]"
+   ],
+   [
+    1537.38,
+    1538.28,
+    "[More alarms]"
+   ],
+   [
+    2182.62,
+    2187.62,
+    "[Music]"
+   ]
+  ]
+ }
+}
