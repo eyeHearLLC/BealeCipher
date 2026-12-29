@@ -924,6 +924,14 @@ python3 -I beale/m890_recognizer.py SCRATCH score            # Cipher 3, only af
 ```
 Plan and amendments: `data/derived/recognizer/frozen_plan.md`. Report: `results/recognizer.{md,json}` (H309).
 
+### M8.91. The location for sale: what its page reveals (CPU, a few minutes)
+
+```bash
+.venv/bin/python -m beale.seller_claim           # results/seller_claim.json
+.venv/bin/python -m beale.seller_claim family    # test B's power at family-wise 0.01; prints only
+```
+Report: `results/seller_claim.md` (H310).
+
 ### M8.85 phase 1. A different reader for the 1801–1810 newspapers, measured on M8.83's held page images (CPU; Apple Vision outside the sandbox)
 ```bash
 .venv/bin/python -I beale/m885_news_reader.py draw       # the 30 windows (seed 885)

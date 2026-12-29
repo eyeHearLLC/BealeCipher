@@ -6090,17 +6090,38 @@
    "updated": "2026-12-28",
    "workstream": "M8.90",
    "notes": "Held-out models never came within the 3.5 tolerance (medians 4.1-9.1), so they were tested farther from B3 than training. Lead, not a finding: B3's favorite reuse (top-10 share 0.142, max uses 13) sits with the genuine encoders, not F's pseudo-B3s."
+  },
+  {
+   "id": "H310",
+   "family": "structure",
+   "ciphers": [
+    "B1",
+    "B3"
+   ],
+   "hypothesis": "A passage, such as a location, is written out word for word two or more times in Cipher 1 or Cipher 3, as a site that offers the location for sale says (\"encoded multiple times within the cipher\").",
+   "method": "M8.91: the largest number of equal numbers at any one distance of 20 or more, against shuffles of the same cipher. Control: pamphlet prose with a passage of 60 to 200 letters written out two or three times at even spacing, keyed to the Declaration with about as many different numbers as the real cipher (300 per cell); each control is judged against its own shuffles.",
+   "coverage": "Whole B1 (520 numbers) and whole B3 (618); word-for-word repeats of 60 letters or more, evenly spaced, without encoding slips. Shorter repeats and a passage put in different words each time are not covered.",
+   "statistic_threshold": "Above the 99th percentile of 2,000 shuffles of the same cipher (B1 8, B3 11), frozen in the report before the real run; at family-wise alpha 0.01 over the two ciphers (99.5th percentile of 4,000 shuffles) the thresholds are the same.",
+   "control_power": "At family-wise alpha 0.01, 100 letters three times: B1 0.92, B3 1.00; 60 letters three times: 0.41, 0.80; 150 letters twice: 0.64, 0.91; 100 letters twice: 0.21, 0.43; 60 letters twice: 0.02, 0.04. False alarms 0.01 and 0.01.",
+   "best_result": "No excess. B1: 5 at best (p = 0.87). B3: 8 at best (p = 0.47).",
+   "status": "too weak to decide",
+   "status_basis": "M8.91 (2026-12-28): closed for a passage of 100 letters or more written three times (power 0.92 and 1.00); too weak to decide for 100 letters or fewer written twice (at most 0.43). Row status is the lowest band.",
+   "source": "results/seller_claim.md; results/seller_claim.json",
+   "date": "2026-12-28",
+   "updated": "2026-12-29",
+   "workstream": "M8.91",
+   "notes": "The family-wise power was measured on 2026-12-29, after the real result was known; it moves no result. The site's opening words and spellings are H256, H257 and H274. Nothing on the site supports its claim, and nothing here proves it false: the key is withheld."
   }
  ],
  "summary": {
-  "generated": "2026-12-28",
-  "n_rows": 300,
+  "generated": "2026-12-29",
+  "n_rows": 301,
   "by_status": {
    "evidence against": 57,
    "closed": 96,
    "established": 1,
    "done": 22,
-   "too weak to decide": 117,
+   "too weak to decide": 118,
    "not excluded": 2,
    "untestable": 1,
    "excluded": 1,
@@ -6114,7 +6135,7 @@
    "number-to-letter rules": 21,
    "other key classes and codes": 13,
    "key search": 100,
-   "structure": 40,
+   "structure": 41,
    "key-free solving": 28,
    "fabrication": 37,
    "authorship and dating": 10,
@@ -6157,7 +6178,7 @@
    "structure": {
     "closed": 13,
     "evidence against": 11,
-    "too weak to decide": 16
+    "too weak to decide": 17
    },
    "key-free solving": {
     "too weak to decide": 19,
@@ -6360,7 +6381,7 @@
    }
   ],
   "triage_2026_12_04": "All 45 proposed rows assigned (coordinator).",
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
  },
  "disagreements": [
   {

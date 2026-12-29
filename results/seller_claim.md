@@ -32,3 +32,19 @@ Nothing on the site supports the claim. Nothing here proves it false: the key is
 ## Deviation
 
 The power figures for B were first run against the real cipher's own threshold. A made-up cipher does not reuse numbers exactly as the real one does, which gave a 56% false alarm rate for Cipher 3. Each made-up cipher is now judged against 400 shuffles of itself (false alarms 1% and 2%). The rule for the real ciphers did not change, nor did their result.
+
+## Ledger
+
+Test B is row H310. Its power there is measured at family-wise α = 0.01 over the two ciphers, 0.005 each, the project's convention. This was run on 2026-12-29, after the result was known. The thresholds for the real ciphers stay 8 and 11, so no result moves.
+
+| Passage | Cipher 1 | Cipher 3 |
+|---|---|---|
+| 60 letters, twice | 0.02 | 0.04 |
+| 100 letters, twice | 0.21 | 0.43 |
+| 150 letters, twice | 0.64 | 0.91 |
+| 60 letters, three times | 0.41 | 0.80 |
+| 100 letters, three times | 0.92 | 1.00 |
+| 150 letters, three times | 1.00 | 1.00 |
+| nothing repeated (false alarms) | 0.01 | 0.01 |
+
+By `results/acceptance_rule.md` C, a passage of 100 letters or more written three times is closed, and 100 letters or fewer written twice is too weak to decide. The row takes its lowest part: too weak to decide. The opening words and the spellings are rows H256, H257 and H274.
