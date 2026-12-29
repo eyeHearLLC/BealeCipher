@@ -17,6 +17,14 @@ It needs `ffmpeg`, ImageMagick, Node, a headless Chromium, and the voice model a
 
 To look at shots before filming: `CUT=long zsh reports/video/look.sh NAME $(CUT=long node reports/video/shotlist.mjs SCENE .35,.88) 4 8` makes a proof sheet in `data/derived/video/stills/NAME/`.
 
+## Describe the pictures
+
+`reports/artifact/descriptions.json` holds what the described version says about the pictures, and the sounds that belong in the captions, with times in the finished film. The page pauses the film for each one, so none may fall inside a spoken line; `reports/artifact/build.py` stops if one does. When a film's timing or pictures change, check these too. When the words change, make the clips again (`reports/artifact/ad/`, tracked by git):
+
+```bash
+.venv/bin/python reports/video/describe.py <folder with the two Kokoro model files>
+```
+
 ## Put them on the page
 
 ```bash

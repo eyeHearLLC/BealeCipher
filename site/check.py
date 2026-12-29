@@ -87,6 +87,9 @@ for path in ("thumb.jpg", "favicon.svg", "robots.txt", "sitemap.xml", *(f"video/
     check(path, s == 200 and b == (ASSETS / path).read_bytes(), str(s))
 s, h, b = ask(args.base + "/no/such/page")
 check("unknown address: 404 page", s == 404 and b"No key found here" in b, str(s))
+for f in sorted((ASSETS / "ad").glob("*.mp3")):
+    s, h, b = ask(f"{args.base}/ad/{f.name}?v={hashlib.sha256(f.read_bytes()).hexdigest()[:12]}")
+    check(f"/ad/{f.name}: whole file, long cache", s == 200 and b == f.read_bytes() and "immutable" in h.get("cache-control", ""), str(s))
 s, h, b = ask(args.base + "/_headers")
 check("_headers is not served", s == 404, str(s))
 
