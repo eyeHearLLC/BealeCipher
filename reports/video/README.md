@@ -25,6 +25,8 @@ To look at shots before filming: `CUT=long zsh reports/video/look.sh NAME $(CUT=
 .venv/bin/python reports/video/describe.py <folder with the two Kokoro model files>
 ```
 
+Before a new cut goes on the page, `python3 reports/video/access_check.py long reports/video/beale_long.mp4 <folder>` (and the same for `short`) measures flashing against the limit of three a second, and makes sheets that show each description over its pictures.
+
 ## Put them on the page
 
 ```bash
