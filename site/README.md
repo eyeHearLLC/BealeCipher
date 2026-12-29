@@ -37,15 +37,15 @@ The goal is WCAG 2.1, level AA. `access.mjs` opens every page in light, dark and
 
 | When | How | On a failure |
 |---|---|---|
-| A commit | `hooks/pre-commit`; turn it on once in each clone: `git config core.hooksPath site/hooks` | The commit stops. |
-| Claude Code commits, publishes or ends a turn | `node site/access.mjs --hook` as a `PreToolUse` (Bash) and `Stop` hook in `.claude/settings.json` | Claude gets the list and has to fix it. |
+| Claude Code edits the template or ends a turn | `node site/access.mjs --hook` as a `PostToolUse` (`Write\|Edit`) and `Stop` hook in Claude Code's settings. After an edit it only reads the template, which takes no time | Claude gets the list and has to fix it. |
+| A commit that touches the page | `hooks/commit-msg`; turn it on once in each clone: `git config core.hooksPath site/hooks`. A commit whose subject starts with `auto:` passes with a warning | The commit stops. |
 | A push to `main` | `deploy-site.yml`, before the upload | The live site stays as it was. |
 
-Set up: `npm ci --prefix site --ignore-scripts`, and a Chrome or Chromium. To check by hand: `node site/access.mjs`.
+Set up: `npm ci --prefix site --ignore-scripts`, and a Chrome or Chromium. To check by hand: `node site/access.mjs`. When you change the check, run `node site/access.mjs --self-test`: it plants one fault of each kind and makes sure each is caught, so a new kind of check needs a planted fault too.
 
 A new or changed film stops the check until someone runs `../reports/video/access_check.py` on it (flashing, and descriptions against the pictures) and records the result in `film_access.json`. A film with a known fault is listed there as `open`, and every run prints it.
 
-Passing is not proof of conformance. These need a person or Claude to look, whenever the page changes: whether the words for pictures and charts say what they show; color as the only sign; labels drawn on the map; the contrast of lines, marks and borders; new sliders, menus and pop-ups by keyboard; and a real screen reader.
+Passing is not proof of conformance. These need a person or Claude to look, whenever the page changes: whether the words for pictures and charts say what they show; color as the only sign; labels drawn on the map; the contrast of lines, marks and borders; 200% zoom; new sliders, menus and pop-ups by keyboard; and a real screen reader.
 
 The upload key is a secret of the `production` environment on GitHub, which only `main` can use. It can replace this site and nothing else, so `wrangler.jsonc` lists no domain.
 
