@@ -149,7 +149,7 @@ The M8 downloads (DoI printings, period corpora, newspapers, mirror copies, prov
 
 This research was funded by eyeHear, LLC.
 
-Code: MIT (`LICENSE`). Text: CC BY 4.0 (`LICENSE-text`). How to cite: `CITATION.cff`.
+Code: MIT (`LICENSE`). Text and charts: CC BY 4.0 (`LICENSE-text`). The films, including those in the `site-videos` release: © 2026 Nathan Crank, all rights reserved. How to cite: `CITATION.cff`.
 The page is live at https://bealecipher.com. `beale_ciphers.html` is a standalone copy;
 `python3 site/get_videos.py` fetches its videos. A push to `main` that touches the page updates the website
 (`site/README.md`).
