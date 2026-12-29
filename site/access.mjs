@@ -1,8 +1,10 @@
 // Keeps the page at WCAG 2.1 AA: everything about it that a program can check, on every route. Run by a git hook, by Claude and before each deploy:
 //
 //   node site/access.mjs             the built page, reports/artifact/beale_ciphers.html (by hand)
-//   node site/access.mjs --staged    the same page as staged for a commit (hooks/pre-commit)
-//   node site/access.mjs --hook      the same page, when Claude Code commits, publishes or ends a turn (see README.md)
+//   node site/access.mjs --staged    the same page as staged for a commit (hooks/commit-msg)
+//   node site/access.mjs --head      the same page as last committed (before it is published)
+//   node site/access.mjs --hook      for Claude Code: a quick look at the template after an edit, the whole check when a turn ends (see README.md)
+//   node site/access.mjs --self-test plants one fault of each kind and makes sure each is caught
 //   node site/access.mjs --site      the finished site in data/derived/site/assets, before it is uploaded (deploy-site.yml)
 //
 // A page that passed is remembered in data/derived/access_passed, so nothing runs twice. Needs `npm ci --prefix site --ignore-scripts`
@@ -18,23 +20,45 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), ".."), MODE = process.argv[2] || "", need = createRequire(import.meta.url);
-const PAGE = "reports/artifact/beale_ciphers.html", FILMS = "reports/artifact/videos.json", RECORDED = "site/src/videos.json", CHECKED = "site/film_access.json";
+const PAGE = "reports/artifact/beale_ciphers.html", TEMPLATE = "reports/artifact/beale_template.html", FILMS = "reports/artifact/videos.json", RECORDED = "site/src/videos.json", CHECKED = "site/film_access.json";
 const STAMP = join(ROOT, "data/derived/access_passed"), SITE = join(ROOT, "data/derived/site/assets");
-const read = f => MODE === "--staged" ? execFileSync("git", ["show", `:${f}`], { cwd: ROOT, maxBuffer: 1e9 }).toString() : readFileSync(join(ROOT, f), "utf8");
+const read = f => MODE === "--staged" || MODE === "--head" ? execFileSync("git", ["show", `${MODE === "--head" ? "HEAD" : ""}:${f}`], { cwd: ROOT, maxBuffer: 1e9 }).toString() : readFileSync(join(ROOT, f), "utf8");
 const quit = (code, text) => { (code ? console.error : console.log)(text); process.exit(code); };
+
+// ---- the source, without a browser ---------------------------------------------------------------------------------------
+function source(text) {
+  const out = [], at = i => "line " + text.slice(0, i).split("\n").length;
+  for (const [rx, what] of [[/<img\b(?![^<>]*\balt=)[^<>]*>/g, "a picture without alt (1.1.1)"], [/<(?:div|span|li|td|a)\b[^<>]*\sonclick=/g, "something made clickable that is not a button or link (2.1.1)"],
+    [/tabindex="?:?\s*"?[1-9]/g, "a tabindex above 0 (2.4.3)"], [/user-scalable\s*=\s*no|maximum-scale\s*=\s*1\b/g, "zoom is blocked (1.4.4)"], [/<video\b[^>]*\sautoplay/g, "a video that starts by itself (1.4.2)"]])
+    for (const m of text.matchAll(rx)) out.push([what, at(m.index)]);
+  return out;
+}
+// every line of the template that takes no data must be in the built page
+function stale(template, page) {
+  const built = new Set(page.split("\n"));
+  return template.split("\n").some(l => !/\/\*[A-Z]+\*\//.test(l) && !built.has(l));
+}
 
 // ---- is there anything to do? ------------------------------------------------------------------------------------------
 let again = false;
 if (MODE === "--hook") {
   const call = JSON.parse(readFileSync(0, "utf8") || "{}");
-  if (call.hook_event_name === "PreToolUse" && !/\bgit\b[^\n;&|]*\bcommit\b|publish\.py/.test(call.tool_input?.command || "")) process.exit(0);
+  if (call.hook_event_name === "PostToolUse") {
+    const f = call.tool_input?.file_path || "", out = f.endsWith(TEMPLATE) ? source(readFileSync(f, "utf8")) : [];
+    if (out.length) quit(2, `Accessibility (WCAG 2.1 AA), in the template:\n${out.map(x => `- ${x[0]}: ${x[1]}`).join("\n")}`);
+    process.exit(0);
+  }
   again = !!call.stop_hook_active;       // it already sent Claude back to work once this turn; say it, but do not loop
 }
-const files = [PAGE, FILMS, RECORDED, CHECKED, "site/access.mjs"].map(read);
+const files = [PAGE, FILMS, RECORDED, CHECKED, "site/access.mjs", TEMPLATE].map(read);
 const key = createHash("sha256").update(files.join("\0")).digest("hex");
-if (MODE !== "--site" && process.argv[3] !== "--again" && existsSync(STAMP) && readFileSync(STAMP, "utf8").split("\n").includes(key)) quit(0, "Accessibility: this page already passed.");
+if (MODE !== "--site" && MODE !== "--self-test" && process.argv[3] !== "--again" && existsSync(STAMP) && readFileSync(STAMP, "utf8").split("\n").includes(key)) quit(0, "Accessibility: this page already passed.");
+
+if (stale(files[5], files[0])) quit(again ? 0 : 2, `Accessibility: ${PAGE} is older than the template. Rebuild it: python3 reports/artifact/build.py && python3 site/build.py`);
 
 const bad = new Map(), fail = (what, where) => bad.set(what, [...(bad.get(what) || []), where]);
+
+for (const [what, where] of source(files[5])) fail(what, `${TEMPLATE}, ${where}`);
 
 // ---- the films: captions, spoken descriptions, and a person's check of each new version --------------------------------
 const recorded = JSON.parse(files[2]).videos, checked = JSON.parse(files[3]), open = [];
@@ -97,6 +121,11 @@ const inPage = () => {
       }
       return out;
     },
+    // axe leaves these to a person: a name or description that points to nothing
+    loose() {
+      return [...document.querySelectorAll("[aria-labelledby],[aria-describedby],[aria-controls],label[for]")].filter(e => e.getClientRects().length).flatMap(e => ["aria-labelledby", "aria-describedby", "aria-controls", "for"]
+        .flatMap(a => (e.getAttribute(a) || "").split(/\s+/).filter(i => i && !document.getElementById(i)).map(i => `${a}="${i}" on ${e.outerHTML.slice(0, 80)}`)));
+    },
     clipped() {
       const out = [];
       document.querySelectorAll("body *").forEach(e => {
@@ -108,11 +137,26 @@ const inPage = () => {
     },
   };
 };
+// faults planted by --self-test, and what must be reported for each
+const PLANTS = [
+  ["pale text", /too faint/, () => { document.querySelector(".ongoing").style.color = "#bbb"; }],
+  ["a button without a name", /button-name/, () => add("<button type=button><svg width=9 height=9></svg></button>")],
+  ["a picture without alt", /image-alt/, () => add("<img src='video/poster_short.jpg' width=50>")],
+  ["a field without a label", /\[label\]/, () => add("<input type=text>")],
+  ["a label that points nowhere", /points to nothing/, () => add("<button aria-labelledby=nowhere>x</button>")],
+  ["focus inside something hidden", /aria-hidden-focus/, () => add("<div aria-hidden=true><button>x</button></div>")],
+  ["too wide for 320 px", /sideways/, () => add("<div style='width:1400px;height:5px'></div>")],
+  ["text cut off by wider spacing", /cut off/, () => add("<div style='width:6em;height:1.1em;line-height:1.1;overflow:hidden;white-space:nowrap'>abcdefgh</div>")],
+  ["the focus ring removed", /where the keyboard is/, () => add("<style>*:focus-visible{outline:none!important;box-shadow:none!important}</style>")],
+  ["two pages with one title", /share the title/, () => Object.defineProperty(document, "title", { get: () => "x", set() { } })],
+  ["an error in the script", /page's script/, () => setTimeout(() => { throw Error("planted"); })],
+];
 async function open_(colorScheme, width) {
   const p = await (await b.newContext({ colorScheme, viewport: { width, height: 900 }, bypassCSP: true, reducedMotion: "reduce" })).newPage();
   p.on("pageerror", e => fail("an error in the page's script", e.message));
   await p.goto(URL0);
   await p.evaluate(inPage);
+  if (MODE === "--self-test") await p.evaluate(all => { window.add = h => document.querySelector("#home").insertAdjacentHTML("beforeend", h); all.forEach(f => (0, eval)(`(${f})()`)); }, PLANTS.map(x => String(x[2])));
   return p;
 }
 const go = async (p, r) => { await p.evaluate(h => { location.hash = h; }, r); await p.waitForTimeout(80); };
@@ -137,10 +181,11 @@ async function look(scheme, width) {
     await unfold(p);
     const found = await p.evaluate(async () => {
       const r = await axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"], rules: { "color-contrast": { enabled: false } }, resultTypes: ["violations"] });
-      return { axe: r.violations.flatMap(v => v.nodes.map(n => [`${v.help} [${v.id}]`, n.html.slice(0, 110)])), contrast: A.contrast(), wide: document.documentElement.scrollWidth - innerWidth };
+      return { axe: r.violations.flatMap(v => v.nodes.map(n => [`${v.help} [${v.id}]`, n.html.slice(0, 110)])), contrast: A.contrast(), loose: A.loose(), wide: document.documentElement.scrollWidth - innerWidth };
     });
     for (const [what, where] of found.axe) fail(what, `${r} (${at}): ${where}`);
     for (const x of found.contrast) fail("text too faint for its background (1.4.3)", `${r} (${at}): ${x}`);
+    for (const x of found.loose) fail("a label or description points to nothing (1.3.1)", `${r} (${at}): ${x}`);
     if (found.wide > 0) fail("the page scrolls sideways (1.4.10)", `${r} (${at}): ${found.wide} px`);
   }
 }
@@ -155,23 +200,30 @@ async function spacing(width) {
   }
 }
 
-async function keys(part, of) {
-  const p = await open_("light", 1280), all = await p.evaluate(() => A.routes);
+async function keys(part, of, width) {
+  const p = await open_("light", width), all = await p.evaluate(() => A.routes);
   for (const r of all.filter((_, i) => i % of === part)) {
     await go(p, r);
     await p.evaluate(() => { document.activeElement.blur(); scrollTo(0, 0); });
     for (let i = 0; i < 60; i++) {
       await p.keyboard.press("Tab");
       const x = await p.evaluate(() => {
-        const e = document.activeElement, ring = x => { const s = getComputedStyle(x); return s.outlineStyle !== "none" && s.outlineWidth !== "0px"; };
-        const card = e.closest("tr,li,article,.card") || e.parentElement;      // a test card draws the ring around the whole card
-        return e === document.body ? null : [ring(e) || ring(e.parentElement) || ring(card) || e.tagName === "VIDEO", e.outerHTML.slice(0, 110)];
+        const e = document.activeElement;
+        if (e === document.body) return null;
+        // something about it, or about the card around it, must look different with the keyboard there: a line it always has is no sign
+        const near = [e, e.parentElement, e.parentElement.parentElement, e.closest(".lcard")].filter(Boolean);
+        const now = () => near.map(q => { const s = getComputedStyle(q); return [s.outline, s.boxShadow, s.border, s.backgroundColor].join(); }).join("|");
+        const on = now();
+        e.blur();
+        const off = now();
+        e.focus({ focusVisible: true, preventScroll: true });
+        return [on !== off || e.tagName === "VIDEO", e.outerHTML.slice(0, 110)];
       });
       if (!x) break;
-      if (!x[0]) fail("nothing shows where the keyboard is (2.4.7)", `${r}: ${x[1]}`);
+      if (!x[0]) fail("nothing shows where the keyboard is (2.4.7)", `${r} (${width}): ${x[1]}`);
     }
   }
-  if (part) return;
+  if (part || width < 1000) return;
   await go(p, "#/tried/cards");
   await p.focus('.lopen[data-go="3"]');
   await p.keyboard.press("Enter");
@@ -189,10 +241,19 @@ async function missing() {
 }
 
 try {
-  await Promise.all([look("light", 1280), look("dark", 1280), look("light", 320), spacing(1280), spacing(320), keys(0, 2), keys(1, 2), ...(MODE === "--site" ? [missing()] : [])]);
+  await Promise.all([look("light", 1280), look("dark", 1280), look("light", 320), spacing(1280), spacing(320), keys(0, 2, 1280), keys(1, 2, 1280), keys(0, 2, 320), keys(1, 2, 320), ...(MODE === "--site" ? [missing()] : [])]);
 } catch (e) { fail("the check itself stopped", e.message.split("\n")[0]); }
 await b.close();
 server.close();
+
+if (MODE === "--self-test") {
+  const got = [...bad.keys()], results = PLANTS.map(([name, rx]) => [name, got.some(x => rx.test(x))]);
+  for (const [name, text] of [["source: picture without alt", "<img src=a>"], ["source: clickable div", '<div onclick="x()">'], ["source: tabindex 3", '<b tabindex="3">'], ["source: zoom blocked", "user-scalable=no"], ["source: video starts by itself", "<video src=a autoplay>"]]) results.push([name, source(text).length === 1]);
+  results.push(["page not rebuilt", stale("a\nnew line", "a")]);
+  results.forEach(([name, ok]) => console.log(`${ok ? "caught" : "MISSED"}  ${name}`));
+  const missed = results.filter(x => !x[1]).length;
+  quit(missed ? 2 : 0, missed ? `${missed} planted faults were missed.` : "Every planted fault was caught.");
+}
 
 // ---- the answer --------------------------------------------------------------------------------------------------------
 const gaps = open.map(x => `Known gap, ${x}`).join("\n");
