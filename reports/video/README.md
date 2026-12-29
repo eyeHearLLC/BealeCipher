@@ -7,7 +7,7 @@ Two films, 1920 × 1080, with captions and chapters. They are rebuilt from the f
 | `beale_short.mp4` | 2 min 25 s | `CUT=short reports/video/film.sh` |
 | `beale_long.mp4` | 31 min 44 s, 28 scenes | `CUT=long reports/video/film.sh` |
 
-Both are filmed in 3D, with music and effects, and both are on the page. `reports/artifact/videos.json` names them there, with their posters and the five parts of the long one. A third video, 12 minutes of drawn charts, was retired on December 27, 2026.
+Both are filmed in 3D, with music and effects, and both are on the page. `reports/artifact/videos.json` names them there, with their posters and the six parts of the long one. A third video, 12 minutes of drawn charts, was retired on December 27, 2026.
 
 ## Build them
 
@@ -25,7 +25,7 @@ reports/video/web_copy_films.sh; .venv/bin/python reports/artifact/build.py; .ve
 
 The first script makes two sets of copies, neither tracked by git:
 
-- `reports/artifact/video/`, for the claude.ai page. Its host takes files of up to 32 MB and 256 MB in all, so these are small, only the short film is there in both formats (`av1_website_only` in `videos.json`), and the long film goes up as five parts, cut at scene changes; the page starts each one when the last ends.
+- `reports/artifact/video/`, for the claude.ai page. Its host takes files of up to 32 MB and 256 MB in all, so these are small, only the short film is there in both formats (`av1_website_only` in `videos.json`), and the long film goes up as six parts, cut at scene changes; the page starts each one when the last ends.
 - `site/video/`, for https://bealecipher.com, at full size.
 
 Each copy is made in AV1 (`_av1.mp4`), which keeps far more of the picture at the same size, and in H.264, for devices that cannot play AV1. The page picks. The build puts the captions in the page. Then publish every file in `reports/artifact/video/`, `reports/artifact/thumb.jpg` (the link-preview picture) and, last, `data/derived/page_preview/index.html` (the complete page): at most 64 MB in one go.
