@@ -1,8 +1,8 @@
 {
  "short": {
   "files": [
-   "8b7174a794a7",
-   "6574f8e2406d"
+   "ddff2b125562",
+   "a00397b596f7"
   ],
   "checked": "2026-12-29",
   "how": "reports/video/access_check.py on the full-size film; the share is of the picture over three flashes at one moment, and WCAG's small-area limit is about 2.8%",
@@ -11,18 +11,18 @@
  },
  "long": {
   "files": [
-   "4412b0fd5dfa",
-   "1c1713c044bb",
-   "ea7eeca4a79b",
-   "c6358fdcd863",
+   "31d1672880ba",
+   "268fe612a726",
+   "f36fc917c5f2",
+   "8f5851ec27b4",
    "00a6bd95304b",
    "398b68bf4c3a",
-   "23f1fa428588",
-   "264d75868095",
-   "964ef4f9f94b",
-   "502462ed1bd8",
-   "4faeb9c9c4b2",
-   "5621d73f2673"
+   "5839ba20ae6d",
+   "88652e5463da",
+   "d16e2945238e",
+   "b0926d61315d",
+   "45001fc7696f",
+   "69bec9e51ab8"
   ],
   "checked": "2026-12-29",
   "how": "reports/video/access_check.py on the full-size film; the share is of the picture over three flashes at one moment, and WCAG's small-area limit is about 2.8%",
