@@ -5,7 +5,7 @@ licensed under the Creative Commons Attribution 4.0 International License (CC BY
 Attribution: Nathan Crank, "The Beale Ciphers" (https://bealecipher.com).
 
 The code (beale/, reports/artifact/*.py, the programs in reports/video/ that draw and score the
-films, and the shell scripts) is under the MIT License (LICENSE). The films themselves are not:
+films, and the shell scripts) is under the MIT License (LICENSE). The films themselves are not.
 
 THE FILMS ARE NOT LICENSED. Copyright (c) 2026 Nathan Crank. All rights reserved.
 "The films" means every version of the half-hour film and the two-minute film ("The Treasure Map
@@ -16,6 +16,14 @@ License covers them, even where a folder that holds them is named above. You may
 link to them. To copy, re-upload, re-edit, sell or show them in public, ask first:
 contact@bealecipher.com. The historical pictures, map data, voice model and typefaces in the films
 belong to others or to nobody, and keep their own terms.
+
+NAMES AND TRADEMARKS ARE RESERVED. Neither license gives any right to use the name, likeness or
+voice of Nathan Crank, the names eyeHear and bealecipher.com, or any logo of theirs, as the name
+of your own work or in a way that suggests it comes from, or is approved by, Nathan Crank or
+eyeHear, LLC. EYEHEAR is a registered United States trademark of eyeHear, LLC. If you change this
+work, give your version its own name and say that you changed it. You may, and under CC BY 4.0
+must, name Nathan Crank as the source when you credit this work, and you may always refer to it
+truthfully, for example to review it, quote it or disagree with it.
 
 Third-party sources keep their own licenses; see data/SOURCES.md and data/licenses/.
 
