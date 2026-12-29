@@ -67,7 +67,7 @@ for q in ${(k)run}; do wait $q || fail=1; done
 rm -r $T; (( ! fail )) || exit 1
 [[ -n $KIND && $KIND != *page264* ]] && exit 0
 still() { ffmpeg -v error -y -ss $2 -i $1 -frames:v 1 -vf scale=1280:-2:flags=lanczos -q:v 4 $P/$3 }
-still beale_short.mp4 ${POSTER_SHORT:-54.3} poster_short.jpg; still beale_long.mp4 ${POSTER_LONG:-10} poster_long.jpg
+still beale_short.mp4 ${POSTER_SHORT:-57.4} poster_short.jpg; still beale_long.mp4 ${POSTER_LONG:-10} poster_long.jpg
 L=$(mktemp "${TMPDIR:-/tmp}/list.XXXXXX"); for i in 1 2 3 4 5 6; do print "file '$P/beale_long_$i.mp4'"; done > $L
 ffmpeg -v error -y -f concat -safe 0 -i $L -i beale_long.mp4 -map 0:v -map 0:a -map 1:s -map_metadata 1 -map_chapters 1 -c copy -c:s mov_text -movie_timescale 1000 -movflags +faststart beale_long_phone.mp4
 ffmpeg -v error -y -i $P/beale_short.mp4 -i beale_short.mp4 -map 0:v -map 0:a -map 1:s -map_metadata 1 -map_chapters 1 -c copy -c:s mov_text -movie_timescale 1000 -movflags +faststart beale_short_phone.mp4
