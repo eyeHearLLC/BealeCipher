@@ -6,7 +6,7 @@ This research is ongoing. Everything here is my current best reading and may cha
 
 ## Build on this
 
-You are welcome to build on this work and to help make it more accurate: corrections, sources, new tests and second opinions. [CONTRIBUTING.md](CONTRIBUTING.md) says how, what a finding needs, and on what terms. No code is needed to open an issue.
+You are welcome to build on this work and to help make it more accurate: corrections, sources, new tests and second opinions. [CONTRIBUTING.md](CONTRIBUTING.md) says how, what a finding needs, and on what terms. Everyone can open an issue, and no code is needed. Changes to the files come only from contributors I know.
 
 ## Setup
 ```bash
