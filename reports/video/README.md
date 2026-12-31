@@ -4,10 +4,10 @@ Two films, 1920 × 1080, with captions and chapters. They are rebuilt from the f
 
 | File | Length | How to build it |
 |---|---|---|
-| `beale_short.mp4` | 2 min 25 s | `CUT=short reports/video/film.sh` |
-| `beale_long.mp4` | 31 min 44 s, 28 scenes | `CUT=long reports/video/film.sh` |
+| `beale_short.mp4` | 2 min 27 s | `CUT=short reports/video/film.sh` |
+| `beale_long.mp4` | 36 min 33 s, 31 scenes | `CUT=long reports/video/film.sh` |
 
-Both are filmed in 3D, with music and effects, and both are on the page. `reports/artifact/videos.json` names them there, with their posters and the five parts of the long one. A third video, 12 minutes of drawn charts, was retired on December 27, 2026.
+Both are filmed in 3D, with music and effects, and both are on the page. `reports/artifact/videos.json` names them there, with their posters and the six parts of the long one. The programs here are MIT; the films they make are © Nathan Crank, all rights reserved (`LICENSE-text`). A third video, 12 minutes of drawn charts, was retired on December 27, 2026.
 
 ## Build them
 
@@ -17,6 +17,16 @@ It needs `ffmpeg`, ImageMagick, Node, a headless Chromium, and the voice model a
 
 To look at shots before filming: `CUT=long zsh reports/video/look.sh NAME $(CUT=long node reports/video/shotlist.mjs SCENE .35,.88) 4 8` makes a proof sheet in `data/derived/video/stills/NAME/`.
 
+## Describe the pictures
+
+`reports/artifact/descriptions.json` holds what the described version says about the pictures, and the sounds that belong in the captions, with times in the finished film. The page pauses the film for each one, so none may fall inside a spoken line; `reports/artifact/build.py` stops if one does. When a film's timing or pictures change, check these too. When the words change, make the clips again (`reports/artifact/ad/`, tracked by git):
+
+```bash
+.venv/bin/python reports/video/describe.py <folder with the two Kokoro model files>
+```
+
+Before a new cut goes on the page, `python3 reports/video/access_check.py long reports/video/beale_long.mp4 <folder>` (and the same for `short`) measures flashing against the limit of three a second, and makes sheets that show each description over its pictures.
+
 ## Put them on the page
 
 ```bash
@@ -25,7 +35,7 @@ reports/video/web_copy_films.sh; .venv/bin/python reports/artifact/build.py; .ve
 
 The first script makes two sets of copies, neither tracked by git:
 
-- `reports/artifact/video/`, for the claude.ai page. Its host takes files of up to 32 MB and 256 MB in all, so these are small, only the short film is there in both formats (`av1_website_only` in `videos.json`), and the long film goes up as five parts, cut at scene changes; the page starts each one when the last ends.
+- `reports/artifact/video/`, for the claude.ai page. Its host takes files of up to 32 MB and 256 MB in all, so these are small, only the short film is there in both formats (`av1_website_only` in `videos.json`), and the long film goes up as six parts, cut at scene changes; the page starts each one when the last ends.
 - `site/video/`, for https://bealecipher.com, at full size.
 
 Each copy is made in AV1 (`_av1.mp4`), which keeps far more of the picture at the same size, and in H.264, for devices that cannot play AV1. The page picks. The build puts the captions in the page. Then publish every file in `reports/artifact/video/`, `reports/artifact/thumb.jpg` (the link-preview picture) and, last, `data/derived/page_preview/index.html` (the complete page): at most 64 MB in one go.

@@ -1,0 +1,32 @@
+{
+ "short": {
+  "files": [
+   "ddff2b125562",
+   "a00397b596f7"
+  ],
+  "checked": "2026-12-29",
+  "how": "reports/video/access_check.py on the full-size film; the share is of the picture over three flashes at one moment, and WCAG's small-area limit is about 2.8%",
+  "flashing": "At most 4 a second, over at most 2.0% of the picture (37.8 to 39.5 s and 56.3 to 58.8 s, camera moves). Red: at most 1.",
+  "descriptions": "Each compared with the finished pictures."
+ },
+ "long": {
+  "files": [
+   "5f0e5ca02f3d",
+   "3f1503f66e08",
+   "06326750e0a2",
+   "3bb3c8944ec4",
+   "00a6bd95304b",
+   "398b68bf4c3a",
+   "b0a95d8982db",
+   "1030f1d5918d",
+   "d16e2945238e",
+   "b0926d61315d",
+   "45001fc7696f",
+   "69bec9e51ab8"
+  ],
+  "checked": "2026-12-30",
+  "how": "reports/video/access_check.py on the full-size film; the share is of the picture over three flashes at one moment, and WCAG's small-area limit is about 2.8%",
+  "flashing": "At most 3.5 a second, over at most 1.3% of the picture (319.5 to 321.2 s, a camera move). Red: at most 3.",
+  "descriptions": "Each compared with the finished pictures of 2026-12-29. The redraw of 2026-12-30 changed only how the man with the pick stands, which no description mentions."
+ }
+}

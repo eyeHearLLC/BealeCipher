@@ -44,7 +44,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--desk);color:var(--ink);font:400 1.02rem/1.7 var(--body);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:.18em}
-a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 :is(h1,h2,h3,.pg-title)[tabindex="-1"]:focus-visible{outline:none}
 .gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .col{max-width:68ch;margin-inline:auto}
@@ -57,7 +57,7 @@ em{font-style:italic}
 
 /* ---------- folders (shared) ---------- */
 .folder{position:relative;background:var(--folder);padding:clamp(1.2rem,4vw,3rem) clamp(.9rem,4vw,3rem);box-shadow:0 1px 0 var(--line),0 12px 30px var(--shadow);margin-top:2.2rem}
-.folder::before{content:attr(data-tab);position:absolute;left:0;top:-1.75rem;height:1.8rem;padding:0 1.6rem 0 1.1rem;background:var(--folder);
+.folder::before{content:attr(data-tab);box-sizing:border-box;position:absolute;left:0;top:-1.75rem;height:1.8rem;padding:0 1.6rem 0 1.1rem;background:var(--folder);
   font:400 .82rem/1.95rem var(--type);letter-spacing:.1em;color:var(--ink-2);clip-path:polygon(0 0,calc(100% - 16px) 0,100% 100%,0 100%);white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .chapter.alt .folder,.chapter.alt .folder::before{background:var(--folder-alt)}
 .sheet{background:var(--sheet);box-shadow:0 1px 3px var(--shadow)}
@@ -82,6 +82,8 @@ em{font-style:italic}
 .deck{max-width:52ch;font-size:clamp(1.06rem,2vw,1.22rem);line-height:1.6;margin:0 0 1rem}
 .answer{max-width:58ch;margin:0 0 1.1rem;padding:.9rem 1.1rem 1rem;background:var(--sheet);border-left:4px solid var(--accent);font-size:1.08rem;line-height:1.55;box-shadow:0 2px 6px var(--shadow)}
 .answer strong{display:block;font:400 .9rem/1.3 var(--type);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
+.ongoing{max-width:58ch;margin:0 0 1.2rem;padding:.1rem 0 .1rem .9rem;border-left:2px solid var(--line);color:var(--ink-2);font-size:1rem;line-height:1.55}
+.ongoing span{display:block;font-size:.92em}
 .deck-2{max-width:58ch;color:var(--ink-2);margin:0}
 .hero-cta{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.6rem}
 .btn{display:inline-flex;align-items:center;gap:.5rem;font:400 .9rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:.8rem 1.05rem;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:var(--sheet)}
@@ -99,18 +101,38 @@ em{font-style:italic}
 
 /* ---------- the video ---------- */
 .film-wrap{padding-block:1.6rem .6rem}
+.film-note{font-size:.88rem;line-height:1.5;color:var(--muted);margin:.8rem 0 0;max-width:46rem}
+.film-fix{border-left:3px solid var(--accent);padding:.1rem 0 .1rem .9rem;margin-top:1.1rem;max-width:46rem}
+.film-fix[hidden]{display:none}
+.film-fix p{margin:0}
+.film-fix summary{cursor:pointer;font:400 .85rem/1.5 var(--mono);color:var(--accent);padding:.55rem 0}
+.film-fix ul{list-style:none;margin:.2rem 0 .8rem;padding:0;display:grid;gap:.8rem}
+.film-fix li b{display:block;font:400 .8rem/1.5 var(--mono);color:var(--muted)}
 .film{margin-top:1.5rem;background:var(--sheet);border:1px solid var(--line);padding:clamp(6px,1.2vw,14px);box-shadow:0 3px 10px var(--shadow)}
 .film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#14120f}
 .film-pick,.film-parts{display:grid;gap:8px;margin-top:1.1rem}
 .film-pick{grid-template-columns:repeat(2,minmax(0,1fr))}
-.film-parts{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:.7rem}
+.film-parts{grid-template-columns:repeat(6,minmax(0,1fr));margin-top:.7rem}
 .film-parts[hidden]{display:none}
 .film-pick button,.film-parts button{text-align:left;font:inherit;color:var(--ink);background:var(--sheet);border:1.5px solid var(--line);padding:.7rem .85rem;min-height:44px;cursor:pointer;display:grid;gap:.15rem;align-content:start}
 .film-pick button:hover,.film-parts button:hover{border-color:var(--ink)}
 .film-pick button[aria-pressed="true"],.film-parts button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-wash)}
+.film-pick button[aria-pressed="true"],.film-parts button[aria-pressed="true"],.film-ad[aria-pressed="true"]{box-shadow:inset 0 0 0 1.5px var(--accent)}
 .film-pick b{font:400 1rem/1.2 var(--mono)}
 .film-pick span,.film-parts b{font-size:.88rem;line-height:1.35;color:var(--ink-2);font-weight:400}
 .film-parts span{font:400 .8rem/1.2 var(--mono);color:var(--muted)}
+.film-tools{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-top:.7rem}
+.film-ad{font:400 .85rem/1.3 var(--mono);color:var(--ink);background:var(--sheet);border:1.5px solid var(--line);padding:.6rem .85rem;min-height:44px;cursor:pointer}
+.film-tools span{flex:1 1 16rem;font-size:.85rem;line-height:1.4;color:var(--muted)}
+.film-ad:hover{border-color:var(--ink)}
+.film-ad[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-wash)}
+.film-said{font:400 .88rem/1.5 var(--mono);color:var(--ink-2);margin:.6rem 0 0;max-width:46rem}
+.film-text{margin-top:.8rem;max-width:46rem}
+.film-text summary{cursor:pointer;font:400 .85rem/1.5 var(--mono);color:var(--accent);padding:.55rem 0}
+.film-text h3{font:400 1.05rem/1.3 var(--type);margin:1.2rem 0 .4rem}
+.film-text p{margin:0 0 .7rem;line-height:1.6}
+.film-text p.on{padding-left:.8rem;border-left:3px solid var(--line);color:var(--ink-2);font-size:.95rem}
+@media (max-width:1000px){.film-parts{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:760px){.film-pick,.film-parts{grid-template-columns:minmax(0,1fr)}.film-parts button{grid-template-columns:4.6rem minmax(0,1fr);align-items:baseline}}
 
 /* ---------- at a glance ---------- */
@@ -185,7 +207,7 @@ details.deep > summary .hint{margin-left:auto;text-transform:none;letter-spacing
 .deep-body table{background:transparent}
 .deep-body th,.deep-body td{padding:0 .75rem;line-height:var(--ln);border-bottom:0;box-shadow:none;background:transparent}
 .deep-body th{font-size:.76rem;background:linear-gradient(180deg,transparent var(--r0),var(--ink-2) var(--r0),var(--ink-2) calc(var(--r0) + 2px),transparent calc(var(--r0) + 2px)) 0 100%/100% var(--ln) no-repeat}
-.fp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));grid-auto-rows:calc(var(--ln)*9);gap:var(--ln) 1rem;margin:0 0 var(--ln)}
+.fp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));grid-auto-rows:minmax(calc(var(--ln)*9),auto);gap:var(--ln) 1rem;margin:0 0 var(--ln)}
 .fp{background:var(--sheet-2);padding:.6rem .9rem;overflow:hidden;box-shadow:0 2px 6px var(--shadow);border-top:4px solid var(--b3);line-height:1.4;color:var(--ink)}
 .fp h5{font:700 .86rem/1.3 var(--mono);margin:0 0 .5rem;color:var(--ink)}
 .fpn{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
@@ -199,9 +221,10 @@ details.deep > summary .hint{margin-left:auto;text-transform:none;letter-spacing
 .deep-body details.more>summary{cursor:pointer;font:400 .85rem/var(--ln) var(--mono);color:var(--accent)}
 .deep-body details.more[open]>summary{margin-bottom:0}
 .deep-body details.more>p{margin:0 0 var(--ln)}
-.deep-body pre.skel{font:400 .74rem/var(--ln) var(--mono);color:var(--ink);background:var(--tabc);border:0;outline:1px solid var(--line);padding:0 .8rem;margin:0 0 var(--ln);overflow-x:auto;white-space:pre;max-width:100%}
+.deep-body pre.skel{font:400 .74rem/var(--ln) var(--mono);color:var(--ink);background:var(--sheet-2);border:0;outline:1px solid var(--line);padding:0 .8rem;margin:0 0 var(--ln);overflow-x:auto;white-space:pre;max-width:100%}
+.deep-body .tbl:focus-visible,.deep-body pre.skel:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .deep-body pre.skel b{color:var(--accent);font-weight:700}
-.deep-body pre.skel i{font-style:normal;color:var(--ink-2);opacity:.45}
+.deep-body pre.skel i{font-style:normal;color:var(--ink-2)}
 
 /* tables */
 .tbl{overflow-x:auto;margin:.8rem 0 1.2rem;border:1px solid var(--line);background:var(--sheet)}
@@ -216,7 +239,7 @@ th.n{text-align:right}
 .decoder{display:grid;gap:1rem}
 .tabs{display:flex;gap:0;flex-wrap:wrap;border-bottom:2px solid var(--ink-2)}
 .tab{display:inline-flex;align-items:center;gap:.5rem;font:400 .85rem/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:.65rem .9rem;border:1px solid var(--line);border-bottom:0;background:var(--sheet-2);color:var(--ink-2);cursor:pointer;margin-right:-1px}
-.tab[aria-selected="true"]{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px}
 .card{background:var(--sheet-2);border:1px solid var(--rule);padding:.55rem .4rem .5rem;display:grid;gap:.1rem;text-align:center;align-content:start}
 .card .n{font:700 .95rem/1.2 var(--mono);color:var(--ink)}
@@ -225,12 +248,12 @@ th.n{text-align:right}
 .card.hot{background:var(--hi);outline:2px solid var(--accent);outline-offset:-2px}
 .dec-nav{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.88rem;color:var(--ink-2)}
 .dec-nav button{font:400 .82rem/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:.55rem .8rem;border:1.5px solid var(--ink-2);background:var(--sheet);color:var(--ink);cursor:pointer}
-.dec-nav button:disabled{opacity:.4;cursor:default}
+.dec-nav button[aria-disabled="true"]{opacity:.4;cursor:default}
 .dec-nav .grow{flex:1}
 .stream{font:400 .92rem/1.8 var(--mono);letter-spacing:.07em;overflow-wrap:anywhere;color:var(--muted);margin:0;padding:1rem;background:var(--sheet-2);border:1px solid var(--rule)}
 .stream .run{color:var(--ink);background:var(--hi);box-shadow:0 0 0 2px var(--hi);font-weight:700}
 .stream .win{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.25em}
-.stream .step{color:var(--ink)}
+.stream .step{color:var(--ink);font-weight:700}
 .stream .split{display:inline-block;width:3px;height:1.2em;vertical-align:-.25em;background:var(--accent);margin:0 .4em}
 .decoder-note{font:400 .86rem/1.5 var(--mono);color:var(--ink-2);margin:0}
 
@@ -251,6 +274,7 @@ th.n{text-align:right}
 .ref-label .sw{background:var(--accent)!important}
 @media (max-width:560px){.bar-row{grid-template-columns:1fr}.bar-track{margin-right:4.2rem}.ref-label{padding-left:0}}
 
+.drift-read{font:400 .84rem/1.5 var(--mono);color:var(--ink-2);margin:.4rem 0 0}
 /* svg charts */
 .svgchart{width:100%;height:auto;display:block;overflow:visible}
 .svgchart text{fill:var(--muted);font:400 11px var(--mono)}
@@ -260,7 +284,7 @@ th.n{text-align:right}
 .scroll-x > svg{min-width:560px}
 
 /* tooltip: a typed slip */
-#tip{position:fixed;z-index:60;pointer-events:none;max-width:min(270px,calc(100vw - 16px));background:var(--sheet);color:var(--ink);border:1px solid var(--ink-2);padding:.5rem .65rem;font:400 .8rem/1.4 var(--mono);box-shadow:0 8px 24px var(--shadow)}
+#tip{position:fixed;z-index:60;max-width:min(270px,calc(100vw - 16px));background:var(--sheet);color:var(--ink);border:1px solid var(--ink-2);padding:.5rem .65rem;font:400 .8rem/1.4 var(--mono);box-shadow:0 8px 24px var(--shadow)}
 
 /* tiles: index cards */
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:14px;margin:1.8rem 0}
@@ -294,7 +318,7 @@ th.n{text-align:right}
 .lcard:has(.lopen:focus-visible){outline:2px solid var(--accent);outline-offset:-4px}
 .lopen{appearance:none;border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;text-wrap:balance}
 .lopen::after{content:"";position:absolute;inset:0}
-.lopen:focus-visible{outline:none}
+@supports selector(:has(*)){.lopen:focus-visible{outline:none}}
 .lfoot{display:flex;align-items:flex-end;justify-content:space-between;gap:.6rem 1rem;flex-wrap:wrap;margin-top:.25rem}
 .lfoot .pill{margin-top:0}
 .lfoot .more{font:400 .76rem/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
@@ -472,7 +496,7 @@ ol.steps li strong{font-weight:700}
 .chip .ct{font-variant-numeric:tabular-nums;color:var(--muted);margin-left:.35rem}
 .chip[aria-pressed="true"] .ct{color:inherit}
 .ax-search{display:block;flex:1 1 15rem;max-width:22rem}
-.ax-search input{font:400 .9rem/1.2 var(--mono);padding:.55rem .7rem;border:1px solid var(--line);background:var(--sheet);color:var(--ink);width:100%;border-radius:0}
+.ax-search input{font:400 .9rem/1.2 var(--mono);padding:.55rem .7rem;border:1px solid var(--ink-2);background:var(--sheet);color:var(--ink);width:100%;border-radius:0}
 .ax-search input::placeholder{color:var(--muted)}
 .ax-search input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .ax-count{font:400 .82rem/1.4 var(--mono);color:var(--muted);margin:0 0 1rem}
@@ -489,9 +513,9 @@ ol.steps li strong{font-weight:700}
 .icard .src a{margin-right:.55rem;white-space:normal}
 .icard .see{font:400 .8rem/1.45 var(--mono);color:var(--ink-2)}
 .pill.untestable{color:var(--muted);border-style:dashed}
-.pill.yes,.pill.f-conf{color:color-mix(in srgb,var(--b3) 75%,var(--ink))}
+.pill.yes,.pill.f-conf{color:color-mix(in srgb,var(--b3) 60%,var(--ink))}
 .pill.f-corr{color:var(--ink)}
-.pill.f-part{color:var(--b1)}
+.pill.f-part{color:color-mix(in srgb,var(--b1) 72%,var(--ink))}
 .pill.f-unt{color:var(--muted);border-style:dashed}
 .pill.f-used{color:var(--ink-2)}
 .idx-empty{font:400 .9rem/1.5 var(--mono);color:var(--muted)}
@@ -538,7 +562,7 @@ footer.site p{max-width:86ch}
 .pager a:hover{color:var(--accent)}
 .tried-counts{padding:.8rem 1rem;background:var(--sheet);border-left:4px solid var(--accent);box-shadow:0 2px 6px var(--shadow)}
 .lead-plain{max-width:44.4rem;margin:0 auto 1.4rem;padding:.8rem 1.1rem;background:var(--sheet);border-left:4px solid var(--b2);font-size:1.05rem;line-height:1.6;color:var(--ink)}
-.lead-plain b{display:block;font:700 .76rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--b2);margin-bottom:.25rem}
+.lead-plain b{display:block;font:700 .76rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:color-mix(in srgb,var(--b2) 78%,var(--ink));margin-bottom:.25rem}
 .zbox{max-width:44.4rem;margin:0 auto var(--ln,1.75rem);padding:.9rem 1.1rem;background:var(--sheet);border-left:4px solid var(--accent);box-shadow:0 2px 6px var(--shadow);font-size:.95rem;line-height:1.55}
 .zbox b.t{display:block;font:700 .8rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:.3rem}
 .zbox p{margin:0 0 .5rem}.zbox p:last-child{margin:0}
@@ -584,6 +608,7 @@ footer.site p{max-width:86ch}
 .digmap ol li{margin:.15rem 0}
 </style>
 
+<main>
 <div id="home" class="home">
 <header class="hero gut" id="top">
   <div class="wide">
@@ -594,12 +619,13 @@ footer.site p{max-width:86ch}
     <div class="folder cover" data-tab="FILE 1885-B · BEDFORD COUNTY, VA.">
       <div class="meta"><span><b>Subject:</b> three ciphers, 1885 pamphlet</span></div>
       <h1><span class="the">The</span>Beale Ciphers</h1>
+      <p class="ongoing">This research is ongoing. Everything here is my current best reading and may change as I test it. <span>Last updated December 30, 2026 · <a href="https://github.com/eyeHearLLC/BealeCipher/commits/main" rel="noopener" target="_blank">See every change</a></span></p>
       <p class="deck">In 1885 a pamphlet printed in Lynchburg, Virginia, told of a buried fortune: nearly three thousand pounds of gold, over five thousand pounds of silver and a haul of jewels. The directions were locked inside three pages of numbers. One page has been read. Two never have.</p>
       <p class="answer"><strong>My conclusion</strong> I found no hidden message in the two unread pages, and the treasure story is probably fiction, built around one real cipher. <a href="#/verdict">How sure I am of each part</a></p>
-      <p class="deck-2">I put the two pages through every test I could find or invent, and searched over seventy thousand books for the key, and the scans of about eighty thousand more. Figures are as of December 28, 2026. The work builds on more than a century of other people’s, <a href="#/credits">credited in the credits folder</a>.</p>
+      <p class="deck-2">I put the two pages through every test I could find or invent, and searched over seventy thousand books for the key, and the scans of about eighty thousand more. Figures are as of December 30, 2026. The work builds on more than a century of other people’s, <a href="#/credits">credited in the credits folder</a>.</p>
       <div class="hero-cta"><a class="btn primary" href="#/legend">Start with the story</a><a class="btn" href="#film">Watch the videos</a><a class="btn" href="#folders">See all the folders</a></div>
       <div class="strip clip">
-        <div class="trace" style="--c:var(--b1)"><span>Cipher 1<br>520 nos.</span><svg id="tr1" viewBox="0 0 1000 60" preserveAspectRatio="none" role="img" aria-label="Cipher 1's 520 numbers in order, with the alphabet run highlighted"></svg></div>
+        <div class="trace" style="--c:var(--b1)"><span>Cipher 1<br>520 nos.</span><svg id="tr1" viewBox="0 0 1000 60" preserveAspectRatio="none" role="group" aria-label="Cipher 1's 520 numbers in order, with the alphabet run highlighted"></svg></div>
         <div class="trace" style="--c:var(--b2)"><span>Cipher 2<br>763 nos.</span><svg id="tr2" viewBox="0 0 1000 60" preserveAspectRatio="none" role="img" aria-label="Cipher 2's 763 numbers in order"></svg></div>
         <div class="trace" style="--c:var(--b3)"><span>Cipher 3<br>618 nos.</span><svg id="tr3" viewBox="0 0 1000 60" preserveAspectRatio="none" role="img" aria-label="Cipher 3's 618 numbers in order"></svg></div>
       </div>
@@ -627,8 +653,12 @@ footer.site p{max-width:86ch}
     <p class="folders-lede" id="film-lede"></p>
     <div class="film-pick" id="film-pick" role="group" aria-label="Choose a video"></div>
     <div class="film"><video id="film-v" controls playsinline preload="none" width="1280" height="720"></video></div>
+    <div class="film-tools"><button type="button" class="film-ad" id="film-ad" aria-pressed="false" aria-describedby="film-ad-n" hidden>Describe the pictures aloud</button><span id="film-ad-n" hidden></span></div>
+    <p class="film-said" id="film-said" hidden></p>
     <div class="film-parts" id="film-parts" role="group" aria-label="Parts of the half-hour film" hidden></div>
-    <p class="ridge-note" id="film-note"></p>
+    <p class="film-note" id="film-note"></p>
+    <div class="film-fix" id="film-fix" hidden></div>
+    <details class="film-text" id="film-text"><summary>Read this film as text</summary><div></div></details>
   </div>
 </section>
 
@@ -727,7 +757,7 @@ footer.site p{max-width:86ch}
         </ul>
         <h4>The three ciphers</h4>
         <div class="tbl"><table>
-          <thead><tr><th></th><th class="n">Numbers</th><th class="n">Different numbers</th><th class="n">Largest</th><th>Claims to hold</th></tr></thead>
+          <thead><tr><th><span class="vh">Measure</span></th><th class="n">Numbers</th><th class="n">Different numbers</th><th class="n">Largest</th><th>Claims to hold</th></tr></thead>
           <tbody>
             <tr><td>Cipher 1</td><td class="n">520</td><td class="n">298</td><td class="n">2,906</td><td>The exact location of the vault</td></tr>
             <tr><td>Cipher 2</td><td class="n">763</td><td class="n">180</td><td class="n">1,005</td><td>The contents (decoded)</td></tr>
@@ -751,16 +781,16 @@ footer.site p{max-width:86ch}
   </div>
   <figure class="wide">
     <div class="panel decoder" id="decoder">
-      <div class="tabs" role="tablist" aria-label="Choose a cipher">
-        <button class="tab" role="tab" data-c="B2" aria-selected="true" style="--c:var(--b2)"><span class="sw"></span>Cipher 2</button>
-        <button class="tab" role="tab" data-c="B1" aria-selected="false" style="--c:var(--b1)"><span class="sw"></span>Cipher 1</button>
-        <button class="tab" role="tab" data-c="B3" aria-selected="false" style="--c:var(--b3)"><span class="sw"></span>Cipher 3</button>
+      <div class="tabs" role="group" aria-label="Choose a cipher">
+        <button class="tab" type="button" data-c="B2" aria-pressed="true" style="--c:var(--b2)"><span class="sw"></span>Cipher 2</button>
+        <button class="tab" type="button" data-c="B1" aria-pressed="false" style="--c:var(--b1)"><span class="sw"></span>Cipher 1</button>
+        <button class="tab" type="button" data-c="B3" aria-pressed="false" style="--c:var(--b3)"><span class="sw"></span>Cipher 3</button>
       </div>
-      <div class="cards" id="cards" aria-live="polite"></div>
+      <div class="cards" id="cards"></div>
       <div class="dec-nav">
         <button id="prev" type="button">Previous</button>
         <button id="next" type="button">Next</button>
-        <span id="pos" class="num"></span>
+        <span id="pos" class="num" role="status"></span>
         <span class="grow"></span>
         <button id="jump" type="button" hidden>Show the alphabet</button>
       </div>
@@ -804,14 +834,14 @@ footer.site p{max-width:86ch}
   <div class="col">
     <div class="ch-head"><span class="ch-num">III</span><h2>The alphabet hidden in Cipher 1</h2></div>
     <p class="lede">If the Declaration unlocked Cipher 2, the obvious move is to try it on Cipher 1. The result is gibberish, until this appears.</p>
-    <p class="runline" aria-label="a b c d e f g h i i j k l m m n o"><span>abcdefghiijklmmno</span></p>
+    <p class="runline"><span aria-hidden="true">abcdefghiijklmmno</span><b class="vh">A B C D E F G H I I J K L M M N O</b></p>
     <p>Seventeen letters, A to O, in alphabetical order, starting at the 188th number. The cryptographer Jim Gillogly spotted a messier version of this run in 1980. With Beale's exact numbering it comes out clean. Letters picked at random from the Declaration would form a run like this, 17 letters in order with at least 15 different ones, at most about once in 230 trillion tries. I set that description after seeing the run. Count any 17 letters in order, and it is still less than once in 10 million.</p>
     <p>I found more. Cipher 1 is really two pieces joined together. Its first 206 numbers are full of short alphabet walks: letters followed by the next letter of the alphabet, or the same letter again, far more often than chance allows. After number 207 the walks fall to what chance gives.</p>
   </div>
   <figure class="wide">
     <div class="panel">
       <p class="fig-title">All 520 numbers of Cipher 1, decoded with the Declaration</p>
-      <p class="fig-sub">Brighter letters are alphabet steps: a letter followed by itself or by the next letter of the alphabet. The gold mark shows where the first piece ends.</p>
+      <p class="fig-sub">Bold letters are alphabet steps: a letter followed by itself or by the next letter of the alphabet. The upright mark shows where the first piece ends.</p>
       <p class="stream" id="b1stream"></p>
     </div>
     <figcaption>In the first piece, 34% of letters are followed by themselves or the next letter. In the second piece, 13% are, about what random words from the Declaration give.</figcaption>
@@ -824,7 +854,7 @@ footer.site p{max-width:86ch}
 <div class="deep-page">
       <div class="deep-body">
         <div class="tbl"><table>
-          <thead><tr><th></th><th class="n">Numbers 1–206</th><th class="n">Numbers 207–520</th></tr></thead>
+          <thead><tr><th><span class="vh">Measure</span></th><th class="n">Numbers 1–206</th><th class="n">Numbers 207–520</th></tr></thead>
           <tbody>
             <tr><td>Letter followed by the next letter</td><td class="n">18.5% (z +9.9)</td><td class="n">4.0% (z 0.0)</td></tr>
             <tr><td>Letter followed by the same letter</td><td class="n">15.4% (z +4.6)</td><td class="n">8.6% (z −0.9)</td></tr>
@@ -888,7 +918,7 @@ footer.site p{max-width:86ch}
       <div class="panel"><p class="fig-title">Cipher 2, number by number</p><p class="fig-sub">A real message: numbers jump around</p><div id="drift2"></div></div>
       <div class="panel"><p class="fig-title">Cipher 3, number by number</p><p class="fig-sub">Numbers wander up and down in runs</p><div id="drift3"></div></div>
     </div>
-    <figcaption>Each dot is one number: across is its position in the cipher, up is its value. Hover or tap for exact values.</figcaption>
+    <figcaption>Each dot is one number: across is its position in the cipher, up is its value. Point, tap or use the arrow keys for exact values.</figcaption>
   </figure>
   <div class="col">
     <p>I built a model of that behavior: a person inventing numbers while their eye drifts down a numbered page, avoiding numbers they have just used. Before fitting it, I set aside 23 statistics of Cipher 3 to test it on. It reproduces 22 of them. Ordinary models of a genuine encoder, even when given the same habits, fail 5 to 7. But an encoder who also takes care never to repeat a pair of numbers passes the joint check on those statistics, so this only leans toward invention.</p>
@@ -899,14 +929,14 @@ footer.site p{max-width:86ch}
 <div class="deep-page">
       <div class="deep-body">
         <div class="fp-grid">
-<div class="fp"><h5>Do the same pairs of numbers repeat?</h5><div class="fpn"><div><b>2</b><span>Cipher 3</span></div><div><b>47</b><span>Cipher 2, a real message</span></div></div><div class="fpb"><i style="width:4.3%;background:var(--b3)"></i></div><div class="fpb"><i style="width:100.0%;background:var(--b2)"></i></div><p>Real writing repeats letter pairs, so a real cipher usually repeats number pairs. Cipher 2 is longer; its first 618 numbers repeat 30. Simulated ciphers that reuse numbers the way Cipher 2 does repeat 30–38; simulated invented numbers about 7. This points toward invented numbers.</p></div>
-<div class="fp"><h5>How many of the numbers 1 to 99 are used?</h5><div class="fpn"><div><b>93%</b><span>Cipher 3</span></div><div><b>80%</b><span>Cipher 2</span></div></div><div class="fpb"><i style="width:93.0%;background:var(--b3)"></i></div><div class="fpb"><i style="width:80.0%;background:var(--b2)"></i></div><p>Simulated genuine ciphers use 69–79%. Cipher 3 spreads its numbers more evenly than they do.</p></div>
-<div class="fp"><h5>Does a number come back soon after it is used?</h5><div class="fpn"><div><b>35</b><span>Cipher 3, within 20 places</span></div><div><b>about 53</b><span>Shuffled copies of the same numbers</span></div></div><div class="fpb"><i style="width:58.3%;background:var(--b3)"></i></div><div class="fpb"><i style="width:88.3%;background:var(--b2)"></i></div><p>Fewer quick reuses than shuffling would give, give or take 6.</p></div>
-<div class="fp"><h5>Do the numbers climb in short steps?</h5><div class="fpn"><div><b>0 of 220</b><span>Cipher 3, in runs of four or more</span></div><div><b>6–10%</b><span>Chance under every fitted model</span></div></div><p>A result this low turns up 6–10% of the time under every model I fitted, genuine or invented, so this does not tell them apart.</p></div>
-<div class="fp"><h5>Does each number resemble the one before it?</h5><div class="fpn"><div><b>0.62</b><span>Cipher 3</span></div><div><b>0.05</b><span>Cipher 2</span></div></div><div class="fpb"><i style="width:62.0%;background:var(--b3)"></i></div><div class="fpb"><i style="width:5.0%;background:var(--b2)"></i></div><p>0 means no link and 1 a perfect link. Cipher 3 drifts; a real message jumps around.</p></div>
-<div class="fp"><h5>Do repeated word shapes (isomorphs) show up?</h5><div class="fpn"><div><b>none</b><span>Cipher 3</span></div><div><b>more in 99.5%</b><span>Simulated name lists</span></div></div><p>A list of names and places normally repeats word shapes. Cipher 3 has fewer than 99.5% of the simulated lists.</p></div>
+<div class="fp"><h5 aria-level="4">Do the same pairs of numbers repeat?</h5><div class="fpn"><div><b>2</b><span>Cipher 3</span></div><div><b>47</b><span>Cipher 2, a real message</span></div></div><div class="fpb"><i style="width:4.3%;background:var(--b3)"></i></div><div class="fpb"><i style="width:100.0%;background:var(--b2)"></i></div><p>Real writing repeats letter pairs, so a real cipher usually repeats number pairs. Cipher 2 is longer; its first 618 numbers repeat 30. Simulated ciphers that reuse numbers the way Cipher 2 does repeat 30–38; simulated invented numbers about 7. This points toward invented numbers.</p></div>
+<div class="fp"><h5 aria-level="4">How many of the numbers 1 to 99 are used?</h5><div class="fpn"><div><b>93%</b><span>Cipher 3</span></div><div><b>80%</b><span>Cipher 2</span></div></div><div class="fpb"><i style="width:93.0%;background:var(--b3)"></i></div><div class="fpb"><i style="width:80.0%;background:var(--b2)"></i></div><p>Simulated genuine ciphers use 69–79%. Cipher 3 spreads its numbers more evenly than they do.</p></div>
+<div class="fp"><h5 aria-level="4">Does a number come back soon after it is used?</h5><div class="fpn"><div><b>35</b><span>Cipher 3, within 20 places</span></div><div><b>about 53</b><span>Shuffled copies of the same numbers</span></div></div><div class="fpb"><i style="width:58.3%;background:var(--b3)"></i></div><div class="fpb"><i style="width:88.3%;background:var(--b2)"></i></div><p>Fewer quick reuses than shuffling would give, give or take 6.</p></div>
+<div class="fp"><h5 aria-level="4">Do the numbers climb in short steps?</h5><div class="fpn"><div><b>0 of 220</b><span>Cipher 3, in runs of four or more</span></div><div><b>6–10%</b><span>Chance under every fitted model</span></div></div><p>A result this low turns up 6–10% of the time under every model I fitted, genuine or invented, so this does not tell them apart.</p></div>
+<div class="fp"><h5 aria-level="4">Does each number resemble the one before it?</h5><div class="fpn"><div><b>0.62</b><span>Cipher 3</span></div><div><b>0.05</b><span>Cipher 2</span></div></div><div class="fpb"><i style="width:62.0%;background:var(--b3)"></i></div><div class="fpb"><i style="width:5.0%;background:var(--b2)"></i></div><p>0 means no link and 1 a perfect link. Cipher 3 drifts; a real message jumps around.</p></div>
+<div class="fp"><h5 aria-level="4">Do repeated word shapes (isomorphs) show up?</h5><div class="fpn"><div><b>none</b><span>Cipher 3</span></div><div><b>more in 99.5%</b><span>Simulated name lists</span></div></div><p>A list of names and places normally repeats word shapes. Cipher 3 has fewer than 99.5% of the simulated lists.</p></div>
 </div>
-        <p class="small">Green bars are Cipher 3 and orange bars are the comparison.</p>
+        <p class="small">In each pair, the upper bar (green) is Cipher 3 and the lower bar (orange) is the comparison.</p>
                 <h4>Length</h4>
         <p>In short: written out in full, as the pamphlet describes, the list needs about 1,231 letters and Cipher 3 has 618. Only much tighter versions fit.</p>
         <details class="more"><summary>The detail</summary><p>Length check: names + relatives' full names + residences need ≈1,231 letters; with relatives' first names only, ≈825; surnames + relatives' first names + places, ≈633 (fits 16% of the time); surnames and places alone, ≈442. With county headings and the usual abbreviations of first names, a list of 30 with relatives' first names needs about 19.5 letters a person and fits 98% of the time. The full description never fits under any setting tried, and for 40 or more people nothing plausible fits.</p></details>
@@ -917,7 +947,7 @@ footer.site p{max-width:86ch}
         <p>In short: if each number stood for a whole word, its use would follow how often English words occur. It does not.</p>
         <details class="more"><summary>The detail</summary><p>Codebook test: if each number stood for a whole word, its frequencies would follow English word frequencies. No codebook model fits Cipher 3's mix of heavy reuse spread evenly.</p></details>
         <h4>The main caveat</h4>
-        <p>In short: a genuine encoder who deliberately avoids repeating pairs would also produce only two, so the pair count alone cannot tell invention from a careful encoder. How fully Cipher 3 covers the numbers 1–99 still does not fit that encoder well, but in one of four versions it falls just short of the usual mark. That is why I rate the case for invention weak. A retest in December 2026 with an encoder who counts letters instead of words was inconclusive: it could not recognize invented numbers even when I planted them. One new clue counts a little against the careful encoder: whoever wrote Cipher 2 did not avoid repeating pairs. It repeats a pair 47 times, where its letters alone would give about 39.</p>
+        <p>In short: a genuine encoder who deliberately avoids repeating pairs would also produce only two, so the pair count alone cannot tell invention from a careful encoder. How fully Cipher 3 covers the numbers 1–99 still does not fit that encoder well, but in one of four versions it falls just short of the usual mark. That is why I rate the case for invention weak. A retest in December 2026 with an encoder who counts letters instead of words was inconclusive: it could not recognize invented numbers even when I planted them. A second try, a recognizer trained to tell the two apart, worked on my own models but called two kinds of made-up numbers it had never seen genuine about half the time, so it decides nothing either. One new clue counts a little against the careful encoder: whoever wrote Cipher 2 did not avoid repeating pairs. It repeats a pair 47 times, where its letters alone would give about 39.</p>
         <details class="more"><summary>The detail</summary><p>Caveat: a genuine encoder who deliberately never repeats a pair of numbers, and avoids numbers used recently, <em>does</em> reproduce Cipher 3's two repeated pairs (p 0.49–0.68 on the pair count; the two such encoders on a generic key pass the joint check on the set-aside statistics, p 0.11 and 0.26, and the two on the Declaration pass narrowly, p 0.02 and 0.05 on 40,000 simulated ciphers). So the pair count alone cannot tell invention from a careful genuine encoder. One fingerprint still does not fit that encoder: how fully Cipher 3 covers the numbers 1–99 (p below 0.001 to 0.008 in three of four versions; 0.058 in the fourth). Cipher 3's crowding into the “teens” after each hundred fits no model I built, invented or genuine, so it cannot decide between them.</p></details>
         <h4>Real ciphers as a yardstick</h4>
         <p>In short: 13 real historical ciphers with Cipher 3's mix of numbers all repeat number pairs far more often than Cipher 3 does. None comes close, but the test fixed in advance stops just short of a firm call.</p>
@@ -1072,7 +1102,7 @@ footer.site p{max-width:86ch}
     <figcaption>I hold most of the best-sellers and very little of the rest. The Virginia titles are machine-read scans, in which a key is harder to see.</figcaption>
   </figure>
   <div class="col">
-    <p><strong>What “no key” covers.</strong> I drew random samples from catalogs of period printing and looked each title up. The search holds 12 to 15 of the 15 most-reprinted books in America by 1822 (80–100%): the Bible, <em>Pilgrim's Progress</em>, <em>Robinson Crusoe</em>, Shakespeare and the like. But it holds little of what Virginia's own presses printed: 10 of 200 sampled Virginia imprints of 1800–1820, each a machine-read scan in which a key is harder to see, and about 3–5% of the American books of 1801–22 that survive in research libraries. Searched as scans, it reads about two in three of a sample of those books drawn from the Internet Archive's catalog, though fewer of all of them, since that catalog is where the scans come from. It also works best on a key counted on a copy that matches mine word for word. A key counted on a period printing before 1850, with as many slips as Beale's own Declaration and hiding a list of names, is caught only about 37% of the time for Cipher 3 and 4% for Cipher 1's second part (a search built to ignore slips raises the second part to 32%, over printings of every date). So “no key” is a strong statement about a carefully counted key in the best-selling books, a weaker one about ordinary household books such as spellers (I hold about half of those I looked for) and the long tail, and says almost nothing about local printing.</p>
+    <p><strong>What “no key” covers.</strong> I drew random samples from catalogs of period printing and looked each title up. The search holds 12 to 15 of the 15 most-reprinted books in America by 1822 (80–100%): the Bible, <em>Pilgrim's Progress</em>, <em>Robinson Crusoe</em>, Shakespeare and the like. But it holds little of what Virginia's own presses printed. I checked 200 titles at random from a catalog of Virginia printing of 1800–1820 and could get only 1 in 20, each a machine-read scan in which a key is harder to see. It also holds about 3–5% of the American books of 1801–22 that survive in research libraries. Searched as scans, it reads about two in three of a sample of those books drawn from the Internet Archive's catalog, though fewer of all of them, since that catalog is where the scans come from. It also works best on a key counted on a copy that matches mine word for word. A key counted on a period printing before 1850, with as many slips as Beale's own Declaration and hiding a list of names, is caught only about 37% of the time for Cipher 3 and 4% for Cipher 1's second part (a search built to ignore slips raises the second part to 32%, over printings of every date). So “no key” is a strong statement about a carefully counted key in the best-selling books, a weaker one about ordinary household books such as spellers (I hold about half of those I looked for) and the long tail, and says almost nothing about local printing.</p>
   </div>
 </div>
 <div class="page sub" data-page="wider" data-label="Six wider searches" data-blurb="Numbers as words, letters, period books, Declaration printings, newspapers and more reading rules." hidden>
@@ -1090,13 +1120,13 @@ footer.site p{max-width:86ch}
 </div>
 <div class="page sub" data-page="scale" data-label="The investigation by the numbers" data-blurb="Books, documents, words searched, hypotheses and keys found." hidden>
   <div class="wide">
-    <div class="tiles" aria-label="The investigation by the numbers">
+    <div class="tiles" role="group" aria-label="The investigation by the numbers">
         <div class="tile"><span class="v num">73,000+</span><span class="k">Project Gutenberg books searched for the key, every word tried as a starting point</span></div>
         <div class="tile"><span class="v num">10,945</span><span class="k">period books and documents outside Gutenberg, from early American imprints to novels of 1851–75</span></div>
         <div class="tile"><span class="v num">119</span><span class="k">period printings of the Declaration, each read on into the rest of its book</span></div>
         <div class="tile"><span class="v num">12.4 bn</span><span class="k">words of text searched, summed over every collection (some overlap), under several ways of counting</span></div>
-        <div class="tile"><span class="v num">299</span><span class="k">hypotheses in the ledger, each with its test, its threshold and its result</span></div>
-        <div class="tile"><span class="v num">62</span><span class="k">test cards, from cipher layers to word dating (Section VII)</span></div>
+        <div class="tile"><span class="v num">301</span><span class="k">hypotheses in the ledger, each with its test, its threshold and its result</span></div>
+        <div class="tile"><span class="v num">63</span><span class="k">test cards, from cipher layers to word dating (Section VII)</span></div>
         <div class="tile"><span class="v num">118 · 97</span><span class="k">earlier researchers reviewed, and theories or claimed solutions checked (appendices)</span></div>
         <div class="tile"><span class="v num">0</span><span class="k">keys found for Cipher 1 or Cipher 3</span></div>
       </div>
@@ -1178,6 +1208,7 @@ footer.site p{max-width:86ch}
       <button class="chip" data-f="weak" aria-pressed="false">Evidence against</button>
       <button class="chip" data-f="nopower" aria-pressed="false">Too weak to tell</button>
     </div>
+    <p class="vh" id="ledger-count" role="status"></p>
     <div class="ledger" id="ledger"></div>
   </div>
 </div>
@@ -1211,7 +1242,7 @@ footer.site p{max-width:86ch}
   <div class="col guide-intro">
     <span class="eyebrow">Field guide</span>
     <h2>For readers who want the details</h2>
-    <p>Definitions, every test with its numbers, earlier research, and what comes next. Figures are as of December 28, 2026.</p>
+    <p>Definitions, every test with its numbers, earlier research, and what comes next. Figures are as of December 30, 2026.</p>
   </div>
 </div>
 <div class="page sub" data-page="g-concepts" data-label="Concepts" data-blurb="Plain-language definitions of the terms I use." data-notitle hidden>
@@ -1296,7 +1327,7 @@ footer.site p{max-width:86ch}
       <div class="panel"><p class="fig-title">Pay for every guess</p><p class="small" style="margin:0">Searching millions of starting points guarantees some high scores by luck. Thresholds account for how many things were tried, which is why the alarm level for the book search is z 7, not 3.</p></div>
       <div class="panel"><p class="fig-title">Say when I looked first</p><p class="small" style="margin:0">Some statistics were noticed by looking at Cipher 3 before testing. Those are marked as leads, not proof. The Cipher 3 verdict leans partly on one, the shortage of repeated pairs, which is one reason I rate it weak.</p></div>
       <div class="panel"><p class="fig-title">Fix the rules before the results</p><p class="small" style="margin:0">On December 4, 2026, before reading the full search's alarms, I froze an acceptance rule for any claimed solution. It must beat the threshold for everything tried, pass held-out halves, read as English to a blind reader, not come from a list or index, reproduce from a second copy of the key, fit the date, and show believable slips. Changes must be dated, and can only apply to tests not yet scored. No published “solution” I know of has passed it. I tested three; most give too little to test.</p></div>
-      <div class="panel"><p class="fig-title">Keep a ledger of every idea</p><p class="small" style="margin:0">Each hypothesis gets a row, 299 in all: what it claims, how it was tested, the threshold, how often its planted control was found, the best result and its status. The cards in chapter VII summarize the ledger, and their labels follow its rule: found 80% of the time or more, ruled out; 50–80%, evidence against; under 50%, too weak to tell. Some older labels were measured at the 5% level on 10 to 40 planted messages, not at the 1% level. I re-measured the other-language, number-rule, repeated-word and scrambling ones at 1%: six fell from ruled out to evidence against and five from evidence against to too weak to tell. The rest are still to be re-measured.</p></div>
+      <div class="panel"><p class="fig-title">Keep a ledger of every idea</p><p class="small" style="margin:0">Each hypothesis gets a row, 301 in all: what it claims, how it was tested, the threshold, how often its planted control was found, the best result and its status. The cards in chapter VII summarize the ledger, and their labels follow its rule: found 80% of the time or more, ruled out; 50–80%, evidence against; under 50%, too weak to tell. Some older labels were measured at the 5% level on 10 to 40 planted messages, not at the 1% level. I re-measured the other-language, number-rule, repeated-word and scrambling ones at 1%: six fell from ruled out to evidence against and five from evidence against to too weak to tell. The rest are still to be re-measured.</p></div>
     </div>
     <p class="small" style="margin-top:1.5rem">Two companion reports go further: one compares this work with ninety years of published research, the other draws lessons from similar cipher cases such as the Zodiac ciphers, the Copiale cipher and historical book codes.</p>
   </div>
@@ -1366,7 +1397,7 @@ footer.site p{max-width:86ch}
       <div class="deep-body">
         <h4>Peter Pilgrim's opening, carried through Cipher 3</h4>
         <p>Pilgrim publishes only the 20 letters “noe sooner sed than done”. In a book cipher the same number always stands for the same letter, and all 20 of Cipher 3's opening numbers come back later. If his phrase is the true opening, those letters must stand wherever the numbers recur. This is every letter his phrase fixes, 80 of the 618 numbers; a dot is a number it leaves open.</p>
-        <pre class="skel" aria-label="Cipher 3 with the letters fixed by Pilgrim's phrase"><b>noesoonersedthandone</b><i>·······················</i><b>s</b><i>········</i><b>o</b><i>···</i><b>nr</b><i>····················</i>
+        <pre class="skel" tabindex="0" role="region" aria-label="Cipher 3 with the letters fixed by Pilgrim's phrase"><b>noesoonersedthandone</b><i>·······················</i><b>s</b><i>········</i><b>o</b><i>···</i><b>nr</b><i>····················</i>
 <b>r</b><i>··</i><b>o</b><i>···</i><b>e</b><i>········</i><b>o</b><i>··</i><b>hs</b><i>····</i><b>o</b><i>····</i><b>s</b><i>·</i><b>r</b><i>····</i><b>de</b><i>··</i><b>o</b><i>········</i><b>o</b><i>···</i><b>o</b><i>·······················</i>
 <i>·············</i><b>s</b><i>·····································</i><b>s</b><i>·</i><b>r</b><i>·</i><b>e</b><i>·········</i><b>s</b><i>············</i>
 <i>··</i><b>eo</b><i>·········</i><b>r</b><i>··</i><b>e</b><i>········</i><b>o</b><i>·········</i><b>d</b><i>···········</i><b>oe</b><i>····</i><b>s</b><i>······</i><b>o</b><i>·············</i><b>oo</b><i>·</i><b>d</b>
@@ -1402,16 +1433,18 @@ footer.site p{max-width:86ch}
   </div>
 </section>
 
+</main>
 <footer class="site gut">
   <div class="wide">
-    <p>An independent analysis by Nathan Crank, with assistance from Claude. Figures as of December 28, 2026. Cipher texts from the 1885 pamphlet <em>The Beale Papers</em> (via the Wikisource transcription and scan) cross-checked against a retyped copy in declassified NSA files. Key texts from Project Gutenberg, the Internet Archive, Wikisource, and the scanned books of the Library of Congress and the British Library. Word dates from Google Books Ngram. Coverage from period catalogs, including Rawson's <em>Index of Virginia Printing</em> and Hackett's list of best sellers. The searches and tests described here are complete as of that date; a few follow-up checks are listed under Next steps. It builds on the researchers, methods and collections named under <a href="#credits">Credits</a>; my thanks to all of them.</p>
+    <p>An independent analysis by Nathan Crank, with assistance from Claude. Figures as of December 30, 2026. Cipher texts from the 1885 pamphlet <em>The Beale Papers</em> (via the Wikisource transcription and scan) cross-checked against a retyped copy in declassified NSA files. Key texts from Project Gutenberg, the Internet Archive, Wikisource, and the scanned books of the Library of Congress and the British Library. Word dates from Google Books Ngram. Coverage from period catalogs, including Rawson's <em>Index of Virginia Printing</em> and Hackett's list of best sellers. The searches and tests described here are complete as of that date; a few follow-up checks are listed under Next steps. It builds on the researchers, methods and collections named under <a href="#credits">Credits</a>; my thanks to all of them.</p>
     <p>Research funded by eyeHear, LLC. Code and results: <a href="https://github.com/eyeHearLLC/BealeCipher" rel="noopener" target="_blank">GitHub</a>. Contact: <!--email_off--><a href="mailto:contact@bealecipher.com">contact@bealecipher.com</a><!--/email_off--></p>
+    <p id="license">© 2026 Nathan Crank. Text and charts: <a href="https://github.com/eyeHearLLC/BealeCipher/blob/main/LICENSE-text" rel="license noopener" target="_blank">CC BY 4.0</a>, free to reuse with credit. Code: <a href="https://github.com/eyeHearLLC/BealeCipher/blob/main/LICENSE" rel="noopener" target="_blank">MIT</a>. Films: all rights reserved. Please link to them, but do not copy, re-upload or re-edit them without my permission. My name, eyeHear’s name and our trademarks are reserved: use them to give credit, not to suggest that I approve. Quotations, historical pictures and other people’s material keep their own terms.</p>
     <p><a href="#/">Back to the start</a></p>
   </div>
 </footer>
 <dialog id="tfile" class="tfile" closedby="any" aria-labelledby="tf-title">
   <div class="tf-bar">
-    <span class="tf-tab" id="tf-tab">Section VII</span>
+    <span class="tf-tab" id="tf-tab">Section VII</span><span class="vh" id="tf-say" role="status"></span>
     <div class="tf-nav">
       <button type="button" class="tf-btn" id="tf-prev" aria-label="Previous test">←</button>
       <button type="button" class="tf-btn" id="tf-next" aria-label="Next test">→</button>
@@ -1435,8 +1468,16 @@ const wordOf = n => (n >= 1 && n <= D.words.length) ? D.words[n - 1].toLowerCase
 /* ---------- tooltip ---------- */
 const tip = $("#tip");
 function showTip(html, x, y) { tip.innerHTML = html; tip.hidden = false; const w = tip.offsetWidth, h = tip.offsetHeight; let tx = x + 14, ty = y - h - 12; if (tx + w > innerWidth - 8) tx = x - w - 14; tx = Math.max(8, Math.min(tx, innerWidth - w - 8)); if (ty < 8) ty = y + 16; tip.style.left = tx + "px"; tip.style.top = ty + "px"; }
-function hideTip() { tip.hidden = true; }
-function bindTip(el, html) { el.addEventListener("mouseenter", e => showTip(html, e.clientX, e.clientY)); el.addEventListener("mousemove", e => showTip(html, e.clientX, e.clientY)); el.addEventListener("mouseleave", hideTip); el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); showTip(html, r.left + r.width / 2, r.top); }); el.addEventListener("blur", hideTip); }
+let tipTimer = 0;
+function hideTip() { clearTimeout(tipTimer); tip.hidden = true; }
+function leaveTip() { clearTimeout(tipTimer); tipTimer = setTimeout(hideTip, 300); }
+tip.addEventListener("mouseenter", () => clearTimeout(tipTimer)); tip.addEventListener("mouseleave", leaveTip);
+addEventListener("keydown", e => { if (e.key === "Escape" && !tip.hidden) { e.preventDefault(); hideTip(); } }, true);
+function bindTip(el, html) {
+  el.addEventListener("mouseenter", e => { clearTimeout(tipTimer); showTip(html, e.clientX, e.clientY); }); el.addEventListener("mouseleave", leaveTip);
+  if (!el.hasAttribute("tabindex")) return;   // Chrome makes any SVG shape with a focus listener a tab stop
+  el.addEventListener("focus", () => { clearTimeout(tipTimer); const r = el.getBoundingClientRect(); showTip(html, r.left + r.width / 2, r.top); }); el.addEventListener("blur", hideTip);
+}
 
 /* ---------- hero strip chart ---------- */
 (function hero() {
@@ -1444,7 +1485,7 @@ function bindTip(el, html) { el.addEventListener("mouseenter", e => showTip(html
     const svg = $(id), n = nums.length, x = i => i / (n - 1) * 1000;
     if (id === "#tr1") {
       const g = S("g", { tabindex: 0, role: "img", "aria-label": "Cipher 1, numbers 188 to 204: the hidden alphabet" }, svg);
-      S("rect", { x: x(187), y: 0, width: x(203) - x(187), height: 60, fill: "var(--hi)" }, g);
+      S("rect", { x: x(187), y: 0, width: x(203) - x(187), height: 60, fill: "var(--hi)", stroke: "var(--accent)", "stroke-width": 1, "vector-effect": "non-scaling-stroke" }, g);
       bindTip(g, "<strong>Cipher 1, numbers 188–204</strong><br>Where the hidden alphabet sits");
     }
     const pts = nums.map((v, i) => x(i).toFixed(1) + "," + (57 - Math.min(v, 1000) / 1000 * 54).toFixed(1)).join(" ");
@@ -1469,7 +1510,7 @@ function bindTip(el, html) { el.addEventListener("mouseenter", e => showTip(html
       H("span", { class: "n" }, c, String(n)); H("span", { class: "w" }, c, wordOf(n)); H("span", { class: "l" }, c, L);
     });
     pos.textContent = `Numbers ${off + 1}–${Math.min(off + PER, nums.length)} of ${nums.length}`;
-    $("#prev").disabled = off === 0; $("#next").disabled = off + PER >= nums.length;
+    $("#prev").setAttribute("aria-disabled", off === 0); $("#next").setAttribute("aria-disabled", off + PER >= nums.length);
     jump.hidden = cur !== "B1";
     const dec = nums.map(letterOf);
     let html = "";
@@ -1481,11 +1522,11 @@ function bindTip(el, html) { el.addEventListener("mouseenter", e => showTip(html
     stream.innerHTML = html; note.textContent = notes[cur];
   }
   document.querySelectorAll("#decoder .tab").forEach(b => b.addEventListener("click", () => {
-    document.querySelectorAll("#decoder .tab").forEach(x => x.setAttribute("aria-selected", x === b ? "true" : "false"));
+    document.querySelectorAll("#decoder .tab").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
     cur = b.dataset.c; off = 0; render();
   }));
   $("#prev").addEventListener("click", () => { off = Math.max(0, off - PER); render(); });
-  $("#next").addEventListener("click", () => { off = Math.min(D[cur].length - 1, off + PER); render(); });
+  $("#next").addEventListener("click", () => { if (off + PER >= D[cur].length) return; off = Math.min(D[cur].length - 1, off + PER); render(); });
   jump.addEventListener("click", () => { off = 186; render(); });
   render();
 })();
@@ -1534,7 +1575,7 @@ bars($("#pairbars"), [
 ], 52);
 bars($("#coverbars"), [
   { label: "The 15 most-reprinted books in America by 1822", to: 80, text: "80–100%", tip: "12 to 15 of the 15" },
-  { label: "Virginia printing, 1800–1820", to: 5, text: "5%, all as scans", tip: "10 of 200 sampled titles" },
+  { label: "Virginia printing, 1800–1820", to: 5, text: "5%, all as scans", tip: "I looked up 200 titles at random and could get 10" },
   { label: "American books of 1801–22 that survive in research libraries, in clean text", to: 3, text: "3–5%", tip: "More can be read as scans, less reliably: see the text below" },
 ], 100);
 bars($("#hyphenbars"), [
@@ -1550,51 +1591,58 @@ $("#hyphenref").innerHTML = '<span class="sw" style="--c:var(--ink-2);width:2px;
     ["Two writers", "26 books, real letters", [0.0, 0.004, 0.008, 0.01, 0.013, 0.013, 0.019, 0.027, 0.027, 0.027, 0.028, 0.045, 0.047, 0.049, 0.056, 0.066, 0.071, 0.133, 0.192, 0.216, 0.319, 0.355, 0.357, 0.389, 0.454, 0.492], "var(--ink-2)"],
     ["The Beale pamphlet", "one writer or two?", [.852], "var(--accent)"],
   ], rowH = small ? 124 : 96, top = 8, H0 = top + rowH * 3 + 44;
-  const svg = S("svg", { viewBox: `0 0 ${W} ${H0}`, class: "svgchart", role: "img", "aria-label": "Dot chart of style scores. The 25 books by one writer score from 0 to 0.52 and the 26 books by two writers from 0 to 0.49, so the groups overlap. The Beale pamphlet scores 0.85, above every book of either kind." }, $("#styledots"));
+  const svg = S("svg", { viewBox: `0 0 ${W} ${H0}`, class: "svgchart", role: "group", "aria-label": "Dot chart of style scores. The 25 books by one writer score from 0 to 0.52 and the 26 books by two writers from 0 to 0.49, so the groups overlap. The Beale pamphlet scores 0.85, above every book of either kind." }, $("#styledots"));
   [0, .25, .5, .75, 1].forEach(t => { S("line", { x1: x(t), x2: x(t), y1: top, y2: top + rowH * 3, class: "grid" }, svg); S("text", { x: x(t), y: top + rowH * 3 + 16, "text-anchor": t === 0 && small ? "start" : t === 1 && small ? "end" : "middle" }, svg).textContent = t; });
   S("text", { x: x(0), y: H0 - 6 }, svg).textContent = "less alike";
   S("text", { x: x(1), y: H0 - 6, "text-anchor": "end" }, svg).textContent = "more alike";
   sets.forEach(([name, sub, vals, color], k) => {
-    const y0 = top + rowH * k, cy = y0 + (small ? 78 : 48), put = [];
+    const y0 = top + rowH * k, cy = y0 + (small ? 78 : 48), put = [], g = S("g", { tabindex: 0, role: "img", "aria-label": `${name}: ${vals.length > 1 ? "scores " : "score "}${vals.join(", ")}` }, svg);
+    S("rect", { x: 0, y: y0 + 1, width: W, height: rowH - 2, fill: "transparent", "pointer-events": "none" }, g);
     const a = S("text", { x: small ? m.l : 0, y: small ? y0 + 14 : cy - 2 }, svg); a.textContent = name; a.style.fill = "var(--ink)"; a.style.fontWeight = 600;
     S("text", { x: small ? m.l : 0, y: small ? y0 + 29 : cy + 14 }, svg).textContent = sub;
     vals.forEach(v => {
       let j = 0, y; const px = x(v);
       do { y = cy + (j % 2 ? -1 : 1) * Math.ceil(j / 2) * (2 * r + 1); j++; } while (put.some(p => Math.hypot(p[0] - px, p[1] - y) < 2 * r + .5));
       put.push([px, y]);
-      const c = S("circle", { cx: px.toFixed(1), cy: y.toFixed(1), r: k === 2 ? r + 2 : r, fill: color }, svg);
+      const c = S("circle", { cx: px.toFixed(1), cy: y.toFixed(1), r: k === 2 ? r + 2 : r, fill: color }, g);
       bindTip(c, `<strong>${name}</strong><br>score ${v.toFixed(2)}`);
     });
+    if (vals.length > 1) { g.addEventListener("focus", () => { const b = g.getBoundingClientRect(); showTip(`<strong>${name}</strong><br>${vals.map(v => v.toFixed(2)).join(", ")}`, b.left + b.width / 2, b.top); }); g.addEventListener("blur", hideTip); }
     if (k === 2) { const t = S("text", { x: x(.852), y: cy - 14, "text-anchor": "middle" }, svg); t.textContent = "0.85"; t.style.fill = "var(--accent)"; t.style.fontWeight = 700; }
   });
 })();
 
 /* ---------- drift dot charts ---------- */
-function drift(el, nums, color, label) {
+function drift(el, nums, color, label, says) {
   const W = 560, H0 = 240, m = { l: 44, r: 12, t: 10, b: 30 }, iw = W - m.l - m.r, ih = H0 - m.t - m.b;
   const n = nums.length, xmax = Math.ceil(n / 100) * 100, ymax = 1050;
   const x = i => m.l + (i / xmax) * iw, y = v => m.t + ih - (Math.min(v, ymax) / ymax) * ih;
-  const svg = S("svg", { viewBox: `0 0 ${W} ${H0}`, class: "svgchart", role: "img", "aria-label": `${label}: ${n} numbers plotted by position` }, el);
+  const svg = S("svg", { viewBox: `0 0 ${W} ${H0}`, class: "svgchart", role: "group", "aria-label": `${label}: ${n} numbers plotted by position. ${says}` }, el);
   [0, 250, 500, 750, 1000].forEach(t => { S("line", { x1: m.l, x2: W - m.r, y1: y(t), y2: y(t), class: "grid" }, svg); S("text", { x: m.l - 8, y: y(t) + 4, "text-anchor": "end" }, svg).textContent = fmt(t); });
   for (let t = 0; t <= xmax; t += 200) S("text", { x: x(t), y: H0 - 8, "text-anchor": "middle" }, svg).textContent = t;
   S("line", { x1: m.l, x2: W - m.r, y1: y(0), y2: y(0), class: "axis" }, svg);
   const g = S("g", {}, svg);
   nums.forEach((v, i) => S("circle", { cx: x(i + 1).toFixed(1), cy: y(v).toFixed(1), r: 1.9, fill: color }, g));
   const ring = S("circle", { r: 5, fill: color, stroke: "var(--sheet)", "stroke-width": 2, opacity: 0 }, svg);
-  const hit = S("rect", { x: m.l, y: m.t, width: iw, height: ih, fill: "transparent" }, svg);
-  function at(clientX, clientY) {
-    const r = svg.getBoundingClientRect(), sx = (clientX - r.left) / r.width * W;
-    const i = Math.max(0, Math.min(n - 1, Math.round((sx - m.l) / iw * xmax) - 1));
-    ring.setAttribute("cx", x(i + 1)); ring.setAttribute("cy", y(nums[i])); ring.setAttribute("opacity", 1);
-    showTip(`<strong>${label}</strong><br>Number ${i + 1} of ${n}: <span class="num">${fmt(nums[i])}</span>`, clientX, clientY);
+  const hit = S("rect", { x: m.l, y: m.t, width: iw, height: ih, fill: "transparent", tabindex: 0, role: "slider", "aria-label": `${label}, one number at a time`, "aria-valuemin": 1, "aria-valuemax": n }, svg);
+  const read = H("p", { class: "drift-read" }, el, "&nbsp;"); let k = 0;
+  function pick(i) {   // the reading stays on a line under the chart, for pointer, touch and arrow keys alike
+    k = Math.max(0, Math.min(n - 1, i)); const t = `Number ${k + 1} of ${n}: ${fmt(nums[k])}`;
+    ring.setAttribute("cx", x(k + 1)); ring.setAttribute("cy", y(nums[k])); ring.setAttribute("opacity", 1);
+    hit.setAttribute("aria-valuenow", k + 1); hit.setAttribute("aria-valuetext", t); read.textContent = t;
   }
-  hit.addEventListener("mousemove", e => at(e.clientX, e.clientY));
-  hit.addEventListener("touchstart", e => { const t = e.touches[0]; at(t.clientX, t.clientY); }, { passive: true });
-  hit.addEventListener("mouseleave", () => { ring.setAttribute("opacity", 0); hideTip(); });
-  hit.addEventListener("touchend", () => setTimeout(() => { ring.setAttribute("opacity", 0); hideTip(); }, 1800));
+  const at = cx => { const r = svg.getBoundingClientRect(); pick(Math.round(((cx - r.left) / r.width * W - m.l) / iw * xmax) - 1); };
+  hit.setAttribute("aria-valuenow", 1); hit.setAttribute("aria-valuetext", `Number 1 of ${n}: ${fmt(nums[0])}`);
+  hit.addEventListener("mousemove", e => at(e.clientX));
+  hit.addEventListener("touchstart", e => at(e.touches[0].clientX), { passive: true });
+  hit.addEventListener("focus", () => pick(k));
+  hit.addEventListener("keydown", e => {
+    const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 20, PageDown: -20, Home: -n, End: n }[e.key];
+    if (d && !e.altKey && !e.ctrlKey && !e.metaKey) { e.preventDefault(); pick(k + d); }
+  });
 }
-drift($("#drift2"), D.B2, "var(--b2)", "Cipher 2");
-drift($("#drift3"), D.B3, "var(--b3)", "Cipher 3");
+drift($("#drift2"), D.B2, "var(--b2)", "Cipher 2", "The dots are scattered: one number says almost nothing about the next.");
+drift($("#drift3"), D.B3, "var(--b3)", "Cipher 3", "The dots form waves: the numbers climb slowly, fall back and climb again.");
 
 /* ---------- late words per passage (results/anachronism.json, primary.controls, k at margin 0) ---------- */
 (function words() {
@@ -1603,8 +1651,8 @@ drift($("#drift3"), D.B3, "var(--b3)", "Cipher 3");
     ["51 genuine passages, 1816–31", [33, 15, 2, 1], "var(--ink)", 150],
     ["49 passages, 1879–89", [0, 4, 1, 8, 5, 4, 6, 4, 2, 3, 1, 1, 3, 2, 0, 1, 2, 2], "var(--ink-2)", 226],
   ], H0 = 262, x = k => m.l + step * (k + .5);
-  const svg = S("svg", { viewBox: `0 0 ${W} ${H0}`, class: "svgchart", role: "img", "aria-label": "Bar chart of late words per passage. Genuine passages of 1816 to 1831: 33 have none, 15 have one, 2 have two and 1 has three. Passages of 1879 to 1889 have between one and seventeen. Beale's letters have five." }, $("#words"));
-  S("rect", { x: x(5) - step / 2, y: 20, width: step, height: 206, fill: "var(--accent-wash)" }, svg);
+  const svg = S("svg", { viewBox: `0 0 ${W} ${H0}`, class: "svgchart", role: "group", "aria-label": "Bar chart of late words per passage. Genuine passages of 1816 to 1831: 33 have none, 15 have one, 2 have two and 1 has three. Passages of 1879 to 1889 have between one and seventeen. Beale's letters have five." }, $("#words"));
+  S("rect", { x: x(5) - step / 2, y: 20, width: step, height: 206, fill: "var(--accent-wash)", stroke: "var(--accent)", "stroke-width": 1 }, svg);
   const lt = S("text", { x: x(5), y: 13, "text-anchor": "middle" }, svg); lt.textContent = "Beale's letters: 5"; lt.style.fill = "var(--accent)"; lt.style.fontWeight = 700;
   sets.forEach(([name, n, color, y0]) => {
     S("line", { x1: m.l, x2: W - m.r, y1: y0, y2: y0, class: "axis" }, svg);
@@ -1678,6 +1726,7 @@ const TESTS = [
   { g: "Invented or real?", t: "A person's random-number habits", q: "People asked to make up numbers avoid repeats, cycle through digits and count. Do Ciphers 1 and 3 show these habits more than a genuine encoder would? Predictions were written down before scoring.", c: "A planted human digit habit of published strength is caught 100% of the time (93–99.6% at half strength). Compared with 835 real people's sequences", r: "An honest null. Cipher 3 fails the pre-registered test. Cipher 1 part 2 passes, but its main habit, rarely repeating a last digit, also shows in genuine Cipher 2, so it is no sign of invention. Against real people, all three ciphers sit at the 2nd–5th percentile, far from how people make up digits. This test cannot tell invented from genuine here.", s: "nopower" },
   { g: "Invented or real?", t: "Carl Hammer's 1970 computer tests", q: "Hammer ran runs, cycles, repeat spacing and remainder tests on a UNIVAC and concluded that Ciphers 1 and 3 hold real messages, keyed by counting letters in an English text. I rebuilt each test from the NSA's copy of his paper and scored it against invented numbers from my fabrication model, with thresholds written down before scoring.", c: "Together his tests call 94–100% of planted genuine ciphers shaped like Cipher 3 genuine, 61–96% for Cipher 1 and 13–91% for Cipher 1 part 2. His letter-counting measure catches a letter-count cipher at most 15% of the time", r: "Cipher 3: none of his tests calls it genuine. Ruled out. Cipher 1: his remainder test calls it genuine only because 59% of its numbers are even; an inventor with that habit passes all 12 tests too, but then the tests catch only 40% of genuine ciphers shaped like Cipher 1, so they cannot tell. Too weak to tell. The habit is not the Declaration's: genuine ciphers built on Beale's numbered Declaration come out less even, not more. Letter counting and his “not Latin” rule: too weak to tell. Cipher 1's and Cipher 3's letter-count measures sit among invented numbers, nearer them than genuine ciphers.", s: "nopower" },
   { g: "Invented or real?", t: "Real historical ciphers as a yardstick", q: "Every genuine encoder above is simulated. Do real hand-made ciphers ever repeat number pairs as rarely as Cipher 3?", c: "Rule fixed in advance, amended in December 2026 for a public collection of solved ciphers: fully read ones only, one per key. On simulated genuine messages it raises a false alarm 0.2–0.25% of the time", r: "Too weak to tell, though it leans one way. 13 solved ciphers of 1707–1807 with Cipher 3's mix of numbers (nomenclators and homophonic tables) all repeat pairs more often than shuffled copies (z +5.5 to +34.9 on 618 symbols). Cipher 3 repeats fewer (z −1.1). None reaches it, but the rule needs p below 0.01 and gets 0.027. None is a book cipher.", s: "nopower" },
+  { g: "Invented or real?", t: "A recognizer for made-up numbers", q: "Could any measure, or a classifier on 63 of them, tell the invented-numbers model's fake Cipher 3s from genuine encoders' fakes, and also spot inventors it was never trained on?", c: "Trained models: 89–100% correct on fresh test ciphers. Pass mark 80%, fixed in advance, for the trained models and for five it never saw", r: "Too weak to tell. It learned my invention model, not invention: two other ways of making up numbers were called genuine about half the time (48% and 57% correct). Cipher 3 scores as genuine, but that carries no weight.", s: "nopower" },
   { g: "The story", t: "Is Cipher 3 long enough?", q: "Could 618 letters hold 30 names, relatives and residences?", c: "20,000 simulated lists", r: "The list as described never fits; it needs about 1,230 letters. A tight list of 30 does fit: county headings, abbreviated first names and relatives by first name only (98%). For 40 or more people nothing plausible fits. This assumes one number per letter: a code table with numbers for whole words or syllables could fit, but large code tables fail Cipher 3's other fingerprints (see ‘Alphabetical keys in sections, and large code tables’).", s: "weak" },
   { g: "The story", t: "Who wrote the letters?", q: "Function-word fingerprint against 54 period authors.", c: "Tried on 51 books with known writers, at these exact lengths: it cannot tell letters an author invented from real letters by someone else (AUC 0.60; 0.75 needed)", r: "Closest to the narrator in 97% of draws, and more alike than any of the 51 books. But with this calibration that points to neither one writer nor two", s: "nopower" },
   { g: "The story", t: "When were the letters written?", q: "When did each word come into regular use? A count of dated books, then a check in dictionaries that date their examples.", c: "The book count separates 1816–31 from 1879–89 passages (AUC 0.99)", r: "Five late words in 797 (0.63%): a larger share than in any of 51 genuine passages of 1816–31 (at most three words, 0.30%), and ordinary for the 1880s (41st percentile). A share this high is about 31 times likelier in 1880s prose than in prose of 1816–31, without a fitted model. That dates the wording, not the writer. No single word proves anything: “late” means rare in 1822, not unknown. In dated sources, <em>improvised</em> in its sense (in print by 1837) and <em>reliable</em> are moderately late; <em>stampeding</em> something (1838, though cattle stampede from 1823) and <em>objective point</em> (a military term by 1846) are weaker than I first said.", s: "weak" },
@@ -1699,6 +1748,7 @@ const TESTS = [
       H("span", { class: "pill " + t.s }, foot, `<span class="ic" aria-hidden="true">${ST[t.s][0]}</span>${ST[t.s][1]}`);
       H("span", { class: "more", "aria-hidden": "true" }, foot, "Open the file →");
     });
+    $("#ledger-count").textContent = `Showing ${el.childElementCount} of ${TESTS.length} tests.`;
   }
   document.querySelectorAll("#chips .chip").forEach(b => b.addEventListener("click", () => {
     document.querySelectorAll("#chips .chip").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false")); draw(b.dataset.f);
@@ -1795,7 +1845,7 @@ const METHODS = /*METHODS*/null || { registry: {}, cards: {} };
     },
     table(f, b) {
       const tb = H("table", null, H("div", { class: "tbl" }, f));
-      if (b.head) { const tr = H("tr", null, H("thead", null, tb)); b.head.forEach(h => H("th", { scope: "col" }, tr, h)); }
+      if (b.head) { const tr = H("tr", null, H("thead", null, tb)); b.head.forEach(h => H("th", { scope: "col" }, tr, h || '<span class="vh">Row</span>')); }
       const bd = H("tbody", null, tb); b.rows.forEach(r => { const tr = H("tr", null, bd); r.forEach((c, j) => H("td", j ? null : { class: "f" }, tr, xref(c))); });
     },
     sample(f, b) {
@@ -1818,9 +1868,10 @@ const METHODS = /*METHODS*/null || { registry: {}, cards: {} };
   function render(i) {
     cur = i; const t = TESTS[i], d = DETAILS[t.t] || {}, blocks = d.blocks || [];
     tab.textContent = `Test ${i + 1} of ${TESTS.length} · Section VII`;
+    if (dlg.open) $("#tf-say").textContent = `Test ${i + 1} of ${TESTS.length}: ${t.t.replace(/&amp;/g, "&").replace(/<[^>]+>/g, "")}`;
     body.innerHTML = "";
     const h = H("header", { class: "tf-head" }, body);
-    H("span", { class: "grp" }, h, t.g); H("h1", { id: "tf-title" }, h, t.t);
+    H("span", { class: "grp" }, h, t.g); H("h1", { id: "tf-title", tabindex: "-1" }, h, t.t);
     H("span", { class: "pill " + t.s }, h, `<span class="ic" aria-hidden="true">${ST[t.s][0]}</span>${ST[t.s][1]}`);
     H("p", { class: "tf-q" }, h, t.q);
     if (d.how || d.steps) {
@@ -1859,7 +1910,8 @@ const METHODS = /*METHODS*/null || { registry: {}, cards: {} };
   const setHash = h => { try { if (location.protocol === "data:") return; if (h) { if (location.hash !== "#" + h) location.hash = h; } else if (/^#test-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search + "#/tried/cards"); } catch (e) {} };
   function open(i) {
     if (!(i >= 0 && i < TESTS.length)) return;
-    hideTip(); render(i);
+    const inside = dlg.open && body.contains(document.activeElement);   // the button just pressed is about to be replaced
+    hideTip(); render(i); if (inside) $("#tf-title").focus({ preventScroll: true });
     if (!dlg.open) { dlg.showModal(); dlg.appendChild(tip); }   // the tooltip has to sit in the top layer with the sheet
     setHash("test-" + TESTS[i].slug);
   }
@@ -2841,7 +2893,7 @@ function appendix(cfg) {
   appendix({ data: CREDITS, groups: GRP, gk: "group", list: "#credits-list", chips: "#credits-chips", q: "#credits-q", count: "#credits-count", noun: "credits", fields: ["who", "concluded", "used"],
     card(c, d) {
       H("span", { class: "kind" }, c, GRP[d.group]);
-      H("h4", null, c, d.who);
+      H("h4", { "aria-level": 3 }, c, d.who);
       if (d.year) H("span", { class: "who" }, c, d.year);
       H("p", null, c, d.concluded);
       const fd = H("div", { class: "find" }, c);
@@ -2856,7 +2908,7 @@ function appendix(cfg) {
   appendix({ data: PEOPLE, groups: KINDS, gk: "k", list: "#people-list", chips: "#people-chips", q: "#people-q", count: "#people-count", noun: "entries", fields: ["n", "r", "d", "p"],
     card(c, d) {
       H("span", { class: "kind" }, c, KINDS[d.k]);
-      H("h4", null, c, d.n);
+      H("h4", { "aria-level": 3 }, c, d.n);
       H("span", { class: "who" }, c, `${d.y} · ${d.r}`);
       H("p", null, c, d.d);
       if (d.f || d.p) {
@@ -2872,7 +2924,7 @@ function appendix(cfg) {
   appendix({ data: THEORIES, groups: GROUPS, gk: "g", list: "#theories-list", chips: "#theories-chips", q: "#theories-q", count: "#theories-count", noun: "entries", fields: ["c", "w", "y"],
     card(c, d) {
       H("span", { class: "kind" }, c, GROUPS[d.g]);
-      H("h4", null, c, d.c);
+      H("h4", { "aria-level": 3 }, c, d.c);
       H("span", { class: "who" }, c, d.w);
       const fd = H("div", { class: "find" }, c);
       H("span", { class: "pill " + d.v }, fd, `<span class="ic" aria-hidden="true">${VERD[d.v][0]}</span>${VERD[d.v][1]}`);
@@ -2900,7 +2952,7 @@ const DM = /*DIGMAP*/null;
   const peak = (x, y, name, dy) => `<path class="m-peak" d="M${X(x)},${Y(y) - 8} l7,12 h-14z"/>` + (name ? `<text class="m-s m-lb" x="${X(x)}" y="${Y(y) + (dy || 20)}" text-anchor="middle">${name}</text>` : "");
   const lab = (k, t, dx, dy, a) => `<text class="m-cr m-lb" x="${X(Lb[k][0]) + (dx || 0)}" y="${Y(Lb[k][1]) + (dy || 0)}" text-anchor="${a || "middle"}">${t}</text>`;
   const pa = DM.paths;
-  const svg = `<svg viewBox="0 0 720 518" role="img" aria-labelledby="dm-t"><title id="dm-t">Map of the country around Montvale, once called Buford's, in Bedford County: shaded hills, creeks and roads, a circle of four miles, and the digs whose place a source gives</title>
+  const svg = `<svg viewBox="0 0 720 518" role="img" aria-labelledby="dm-t"><title id="dm-t">Map of the country around Montvale, once called Buford's, in Bedford County: shaded hills, creeks and roads, a circle of four miles, and the digs whose place a source gives. Near the edge of the circle to the north: the Hart brothers, 1899, and the Goose Creek party, about 1970. Close to Montvale: Mel Fisher, 1989. South: Porter’s Mountain, late 1980s. East: one more of about 1970</title>
 <image href="${DM.img}" x="0" y="0" width="720" height="518" preserveAspectRatio="none"/>
 <path class="m-st" d="${pa.stream}"/><path class="m-ck" d="${pa.creek}"/><path class="m-rv" d="${pa.river}"/>
 <path class="m-rd2" d="${pa.minor}"/><path class="m-rd1" d="${pa.major}"/><path class="m-pk" d="${pa.parkway}"/><path class="m-rl" d="${pa.rail}"/>
@@ -2924,8 +2976,8 @@ ${pin(P.fisher, 6, true, "Mel Fisher, 1989", -14)}
 <path d="M12,496 h90" stroke="#1f1d18" stroke-width="2"/><path d="M12,491 v10 M57,493 v6 M102,491 v10" stroke="#1f1d18" stroke-width="1.5"/><text class="m-s m-lb" x="110" y="500">2 miles</text><text class="m-s m-lb" x="714" y="510" text-anchor="end" style="font-size:10px">${DM.credit}</text>
 </svg>`;
   const body = `<div class="m-scroll" tabindex="0" role="group" aria-label="Map; slides sideways on a narrow screen">${svg}</div><figcaption><span class="m-hint">Slide the map sideways to see all of it. </span><strong>About four miles from Buford’s.</strong> The circle is four miles around Montvale, once called Buford’s. Numbered markers are digs; hollow ones are approximate. Details and sources for each are on its card in Appendix C.</figcaption>`;
-  document.querySelectorAll("[data-digmap]").forEach(f => {
-    f.innerHTML = body; const m = f.querySelector(".m-scroll");
+  document.querySelectorAll("[data-digmap]").forEach((f, n) => {
+    f.innerHTML = body.replace(/dm-t/g, "dm-t" + n); const m = f.querySelector(".m-scroll");
     if (window.ResizeObserver) { const o = new ResizeObserver(() => { if (!m.clientWidth) return; o.disconnect(); m.scrollLeft = (m.scrollWidth - m.clientWidth) * .42; }); o.observe(m); }
   });
 })();
@@ -3005,7 +3057,7 @@ const DIGS = [
   appendix({ data: DIGS, groups: DIG_BY, gk: "g", list: "#digs-list", chips: "#digs-chips", q: "#digs-q", count: "#digs-count", noun: "entries", fields: ["y", "n", "w", "d", "p"],
     card(c, d) {
       H("span", { class: "kind" }, c, "Guided by: " + DIG_BY[d.g]);
-      H("h4", null, c, d.n);
+      H("h4", { "aria-level": 3 }, c, d.n);
       H("span", { class: "who" }, c, `${d.y} · ${d.w}`);
       H("p", null, c, d.d);
       const fd = H("div", { class: "find" }, c);
@@ -3026,7 +3078,7 @@ const DIGS = [
     ["The letters' wording is later than 1822", 2, "Moderate", "It rests on a count. Five of the letters' 797 words were rare in 1822 and common later, and none of 51 genuine passages has more than three. No single word proves anything: <em>stampeding</em>, which I once counted as strong, is on record as a verb from 1823. The count says when the wording was written, not who wrote it, and an editor who modernized real letters could leave the same trace. The letters' story also clashes with the record of 1817–21.", "Five of the letters' words were rare in 1822 and common later. No genuine passage has more than three. But an editor modernizing real letters could leave the same trace."],
     ["The pamphlet's author wrote or rewrote the letters", 1, "Weak", "The letters' style is closest to the pamphlet's narrator. But on 51 books with known writers, the same test could not tell letters an author invented from real letters by someone else, so the match counts for neither side. What is left is indirect: the late words, and a story that clashes with the record of 1817–21. They suggest that someone made up or reworked the letters, but not who. I rated this moderate until December 28, 2026.", "The styles match, but that test can't tell one writer from two. The late words suggest that someone made up or reworked the letters, but not who."],
     ["The key is not in the books I searched", 2, "Moderate", "No key in 61,379 English books and about 12,000 others, with every alarm explained, and a blind test found both cleanly numbered keys I hid without a single false find. But Beale would have counted on a printing of his own day, whose word count drifts from the modern copy I searched. Counted that way on a printing before 1850, with Beale's own rate of slips and a list of names, a key is caught only 37% of the time for Cipher 3 and 4% for Cipher 1's second part (44% and 7% across printings up to 1885): too weak to tell.", "No key in about 73,000 books, every alarm explained. But for a key printed before 1850 and counted with Beale's slips, my search would catch it only 37% of the time for Cipher 3 and 4% for the rest of Cipher 1."],
-    ["No key exists anywhere", 1, "Weak", "My books include 80–100% of the most-reprinted works of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them); of 200 sampled Virginia imprints of 1800–1820, ten, all as scans. Period books, Declaration printings, Wikisource, two national libraries' scanned books to 1885, statutes and state papers, Virginia books, the Internet Archive's American books and pamphlets of 1801–22 and Virginia newspapers found no key either, but the scans of the Lynchburg <em>Virginian</em> and of the Alexandria dailies are too noisy to decide.", "I searched most of the most-reprinted books of 1822, but only 10 of 200 sampled Virginia printings of 1800–1820, and scans can be too noisy to read."],
+    ["No key exists anywhere", 1, "Weak", "My books include 80–100% of the most-reprinted works of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them). Books printed in Virginia itself are largely unsearched: I checked 200 titles at random from a catalog of Virginia printing of 1800–1820, and could get only 1 in 20, all as scans. Period books, Declaration printings, Wikisource, two national libraries' scanned books to 1885, statutes and state papers, Virginia books, the Internet Archive's American books and pamphlets of 1801–22 and Virginia newspapers found no key either, but the scans of the Lynchburg <em>Virginian</em> and of the Alexandria dailies are too noisy to decide.", "I searched most of the most-reprinted books of 1822, but only about 1 in 20 of the books printed in Virginia itself in 1800–1820, and scans can be too noisy to read."],
     ["There is no treasure", 0, "Cannot test", "No statistic can prove a hole in Bedford County is empty."],
   ];
   const el = $("#claims");
@@ -3086,10 +3138,10 @@ const DIGS = [
     ["Transposition", "Scrambling the order of a message's letters or numbers, rather than replacing them."],
     ["Acceptance rule", "What counts as a find, written down and frozen on December 4, 2026, before the full search's alarms were read. A claimed solution must beat the threshold for everything tried, survive held-out halves, read as English to a blind reader, not come from a list or index, reproduce from a second copy of the key, fit the date, and show believable slips. Fixing it in advance stops anyone, me included, from moving the goalposts after seeing a result."],
     ["Held-out halves", "A guard against fooling myself. Choose every setting (the starting word, any slips) using one half of the cipher only, then decode the other half with those settings unchanged. A real key reads well on both halves: Cipher 2 on the Declaration scores z 21 and 20. A lucky fit falls apart. A find needs z 3 or more both ways."],
-    ["Coverage", "What share of the places a key could hide was actually searched. “No key found” means something only alongside its coverage. Mine holds 80–100% of the most-reprinted books of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them); of 200 sampled Virginia imprints of 1800–1820, ten, all as scans."],
+    ["Coverage", "What share of the places a key could hide was actually searched. “No key found” means something only alongside its coverage. Mine holds 80–100% of the most-reprinted books of 1822, but about 3–5% of surviving American books of 1801–22 in clean text and, less reliably searched as scans, about two in three of a sample of them drawn from the Internet Archive's catalog (where those scans come from, so fewer of all of them). Books printed in Virginia itself are largely unsearched: I checked 200 titles at random from a catalog of Virginia printing of 1800–1820, and could get only 1 in 20, all as scans."],
     ["Baseline artifact", "A false alarm made by the yardstick, not the cipher. The book search scores each spot in a book against the rest of the same book, so a few pages of English inside a mostly Greek or Chinese book stand out and look like a hit. Scored against ordinary English books, these alarms vanish."],
     ["Ruled out, evidence against, too weak to tell", "My three labels for a test that found nothing. I plant a message and count how often the test finds it: 80% or more, and the idea is ruled out for what I searched; 50–80% counts as evidence against; under 50%, the test is too weak to tell."],
-    ["Hypothesis ledger", "My list of every idea tested, 299 rows, each with its threshold, how often its planted control was found where one was run, its best result and its status."],
+    ["Hypothesis ledger", "My list of every idea tested, 301 rows, each with its threshold, how often its planted control was found where one was run, its best result and its status."],
     ["Pre-registration", "Writing down the predictions and the pass mark before looking at the result, as I did for the human-randomness tests and the real-cipher benchmark."],
     ["Anachronism", "A word, sense or idea from a later time than the text claims. No single word proves a later date for Beale's letters: all five of their late words were in print, in some form, by 1823. But the letters, dated 1822, use <em>improvised</em> in a sense I find in print only from 1837, and <em>stampeding</em> in a sense recorded from 1838. I dated words twice: by counting dated books, then in dictionaries that date their examples."],
   ];
@@ -3157,6 +3209,17 @@ const DIGS = [
     if (yes) { const s = H("span", { class: "fit" }, li); H("b", null, s, fit === "na" ? "Note " : "Aligns "); s.insertAdjacentHTML("beforeend", yes); }
     if (no) { const s = H("span", { class: "fit no" }, li); H("b", null, s, "Does not align "); s.insertAdjacentHTML("beforeend", no); }
   });
+})();
+
+/* ---------- anything that scrolls sideways becomes a tab stop while it does ---------- */
+(function sideways() {
+  if (!window.ResizeObserver) return;
+  const ro = new ResizeObserver(es => es.forEach(({ target: t }) => {
+    if (t.scrollWidth > t.clientWidth + 1) { t.tabIndex = 0; t.setAttribute("role", "region"); t.setAttribute("aria-label", "Table, scrolls sideways"); }
+    else { t.removeAttribute("tabindex"); t.removeAttribute("role"); t.removeAttribute("aria-label"); }
+  }));
+  const add = r => r.querySelectorAll(".tbl,.scroll-x").forEach(t => ro.observe(t)); add(document);
+  new MutationObserver(() => add($("#tf-body"))).observe($("#tf-body"), { childList: true });
 })();
 
 /* ---------- folders: home grid, one-pager chrome and hash routing ---------- */
@@ -3285,10 +3348,10 @@ const DIGS = [
     const t = p.querySelector(".lead-plain") || p.querySelector(":scope > .pg-title"); (t || p.querySelector(":scope > .crumbs")).after(box);
   }));
 
-  // the videos (videos.json). The half-hour film is five files, each starting the next, because the host takes 32 MB a file.
+  // the videos (videos.json). The half-hour film is several files, one a part, each starting the next.
   // Captions come from reports/video/captions*.srt (build.py), because a caption file cannot load in the page's frame.
   const film = $("#film-v"), cc = film.addTextTrack("captions", "English", "en"), VIDEOS = /*VIDEOS*/null;
-  const filmNote = "Captions can be turned on in the player. A computer voice (Kokoro) reads it. The dated prints and photographs are real pictures of the time. The rest of the two films, the people, rooms and landscapes, is reconstruction; the shape of the Bedford County hills is real (USGS relief; streams and rail \u00a9 OpenStreetMap contributors).";
+  const filmNote = "A computer voice reads it. Captions are in the player's menu. The dated prints and photographs are real; the people, rooms and landscapes are reconstructed. Map data \u00a9 OpenStreetMap contributors. Film \u00a9 2026 Nathan Crank, all rights reserved.";
   let vid = null, part = 0;
   // each part comes in two formats: AV1 keeps more of the picture, H.264 plays everywhere
   const AV1 = 'video/mp4; codecs="av01.0.08M.10"';
@@ -3301,7 +3364,17 @@ const DIGS = [
       const box = $("#film-parts"); box.replaceChildren(); box.hidden = v.parts.length < 2;
       if (!box.hidden) v.parts.forEach((p, k) => { const b = H("button", { type: "button" }), t = H("span"), n = H("b"); t.textContent = clockOf(p.at); n.textContent = p.name; b.append(t, n); b.addEventListener("click", () => setFilm(v, k, true)); box.append(b); });
     }
-    part = i; $("#film-note").textContent = filmNote + (v.note ? " " + v.note : "");
+    part = i; $("#film-note").textContent = filmNote; hush(); said.textContent = ""; said.hidden = true; heard = at || -1;
+    $("#film-ad").hidden = $("#film-ad-n").hidden = !v.adFile;
+    if (v.adFile) $("#film-ad-n").textContent = `The film stops while another voice says what is on the screen, which adds about ${Math.round(v.adMinutes)} minutes. Press play to skip one.`;
+    if ($("#film-text").open) asText();
+    const fix = $("#film-fix"); fix.hidden = !v.fixes;
+    if (v.fixes && !fix.childElementCount) {
+      const p = H("p"), d = H("details", { class: "more" }), m = H("summary"), u = H("ul"), more = H("a", { href: "#film-corrections" });
+      p.textContent = v.fixes.note; m.textContent = "See what\u2019s changing"; more.textContent = "The longer explanation";
+      v.fixes.items.forEach(([at, t]) => { const l = H("li"), b = H("b"); b.textContent = at; l.append(b, t); u.append(l); });
+      d.append(m, u, more); fix.append(p, d);
+    }
     [...$("#film-parts").children].forEach((b, k) => b.setAttribute("aria-pressed", k === i));
     if (i === 0 && !play && !at) film.poster = v.poster; else film.removeAttribute("poster");
     const mode = cc.mode; cc.mode = "hidden"; while (cc.cues.length) cc.removeCue(cc.cues[0]);
@@ -3310,6 +3383,54 @@ const DIGS = [
     if (at) film.currentTime = at;
     if (play) film.play().catch(() => {});
   }
+  // The spoken picture descriptions (descriptions.json): at each one the film stops, a clip is played, and the film goes on.
+  // A film's clips are one mp3 file (reports/video/describe.py), fetched when the switch is first pressed; a, b are its bytes.
+  const adBtn = $("#film-ad"), said = $("#film-said"), voice = new Audio(), packs = {};
+  let heard = -1, turn = 0, resume = false;
+  const describing = () => adBtn.getAttribute("aria-pressed") === "true";
+  const pack = v => packs[v.id] ??= fetch(v.adFile).then(r => r.ok ? r.blob() : Promise.reject(r.status)).catch(() => { delete packs[v.id]; return null; });
+  function hush() { turn++; resume = false; voice.pause(); }                        // stop a description; the film stays as it is
+  async function describe([, a, b, text]) {
+    hush(); const me = turn, go = () => { if (me === turn) { turn++; resume = false; film.play().catch(() => {}); } };
+    resume = true; film.pause(); said.textContent = text; said.hidden = false;
+    const all = await pack(vid); if (me !== turn) return;
+    if (!all) { said.textContent = text + " (The spoken descriptions did not load.)"; setTimeout(go, Math.max(2500, text.length * 60)); return; }
+    if (voice.src) URL.revokeObjectURL(voice.src);
+    voice.src = URL.createObjectURL(all.slice(a, b, "audio/mpeg")); voice.onended = voice.onerror = go;
+    voice.volume = film.volume; voice.muted = film.muted;
+    voice.play().catch(() => { if (me === turn) setTimeout(go, Math.max(2500, text.length * 60)); });      // no sound allowed: leave time to read it
+  }
+  function look() {
+    const t = film.currentTime; if (film.paused || film.seeking || resume) return;
+    const c = describing() && t - heard < 2 && vid.parts[part].ad.find(c => c[0] > heard && c[0] <= t); heard = c ? c[0] : t; if (c) describe(c);
+  }
+  film.addEventListener("timeupdate", look);
+  film.addEventListener("play", () => { if (resume) hush(); (function tick() { if (film.paused || !describing()) return; look(); requestAnimationFrame(tick); })(); });
+  film.addEventListener("seeking", () => { const was = resume; hush(); said.textContent = ""; heard = film.currentTime - .01; if (was) film.play().catch(() => {}); });
+  adBtn.addEventListener("click", () => {
+    const on = !describing(), was = resume; adBtn.setAttribute("aria-pressed", on); hush();
+    if (!on) { said.hidden = true; if (was) film.play().catch(() => {}); return; }
+    if (vid.adFile) pack(vid); heard = film.currentTime || -1;
+    // a phone lets a page play sound later only if the same player has played something on a press: a tenth of a second of nothing
+    const wav = new DataView(new ArrayBuffer(844)); [..."RIFF\0\0\0\0WAVEfmt "].forEach((c, i) => wav.setUint8(i, c.charCodeAt(0)));
+    wav.setUint32(4, 836, true); wav.setUint32(16, 16, true); wav.setUint16(20, 1, true); wav.setUint16(22, 1, true); wav.setUint32(24, 8000, true); wav.setUint32(28, 8000, true);
+    wav.setUint16(32, 1, true); wav.setUint16(34, 8, true); [..."data"].forEach((c, i) => wav.setUint8(36 + i, c.charCodeAt(0))); wav.setUint32(40, 800, true); for (let i = 44; i < 844; i++) wav.setUint8(i, 128);
+    voice.onended = voice.onerror = null; voice.src = URL.createObjectURL(new Blob([wav], { type: "audio/wav" })); voice.play().catch(() => {});
+    if (!film.paused) film.dispatchEvent(new Event("play"));
+  });
+  // the whole film to read: what is said, and between it what is shown
+  function asText() {
+    const box = $("#film-text > div"); box.replaceChildren();
+    vid.parts.forEach(p => {
+      if (p.name) { const h = H("h3"); h.textContent = p.name; box.append(h); }
+      let q = null, end = 0; const put = (t, on) => { const e = H("p", on ? { class: "on" } : {}); e.textContent = t; box.append(e); return e; };
+      [...p.cues.map(c => [...c, 0]), ...p.ad.map(c => [c[0], c[0], c[3], 1])].sort((a, b) => a[0] - b[0]).forEach(([a, b, t, on]) => {
+        t = t.replace(/\n/g, " ");
+        if (on) { put("On the screen: " + t, 1); q = null; } else { if (q && a - end < .7) q.textContent += " " + t; else q = put(t); end = b; }
+      });
+    });
+  }
+  $("#film-text").addEventListener("toggle", () => { if ($("#film-text").open) asText(); });
   VIDEOS.forEach(v => { const b = H("button", { type: "button" }), n = H("b"), s = H("span"); n.textContent = v.name; s.textContent = v.sub; b.append(n, s); b.addEventListener("click", () => { if (v !== vid) setFilm(v, 0, false); }); $("#film-pick").append(b); });
   cc.mode = "disabled"; setFilm(VIDEOS[0], 0, false);
   // a device can know AV1 and still be too slow for it
@@ -3322,7 +3443,7 @@ const DIGS = [
   // routing
   const suffix = " · The Beale Ciphers";
   function show(v, pid, target) {
-    if (v) $("#film-v").pause();
+    if (v) { hush(); $("#film-said").hidden = true; $("#film-v").pause(); }
     home.hidden = !!v; views.forEach(x => x.hidden = x !== v);
     if (v) v.querySelectorAll(":scope > .folder > .page").forEach(p => p.hidden = p.dataset.page !== (pid || "main"));
     const pg = v && v.querySelector(`:scope > .folder > .page[data-page="${pid || "main"}"]`);

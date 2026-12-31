@@ -1,0 +1,7 @@
+#!/bin/sh
+# Stops a commit whose web page breaks WCAG 2.1 AA. Turn it on in a clone with: git config core.hooksPath site/hooks
+# Automatic saves (subject "auto:") go through with a warning: they publish nothing, and the page is checked again before it is published.
+PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+git diff --cached --quiet -- reports/artifact site && exit 0
+case "$(head -n 1 "$1")" in auto:*) echo "accessibility: automatic save, not checked" >&2; exit 0 ;; esac
+exec node "$(git rev-parse --show-toplevel)/site/access.mjs" --staged

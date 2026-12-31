@@ -309,6 +309,14 @@ def clack(t, g=1.0, pan=0.0):
     M.add(M.fx, x, t, 0.17 * g, pan, 0.3)
 
 
+def tack(t, g=1.0, pan=0.0):
+    """A thumbtack pushed through paper into cork: a short dull press, a small click, a little rustle after."""
+    d = tt(0.22)
+    x = .8 * np.sin(TAU * 165 * d) * np.exp(-d * 55) + .35 * np.sin(TAU * 1180 * d) * np.exp(-d * 120) + 0.5 * noise(0.22, 300, 2600) * np.exp(-d * 90)
+    M.add(M.fx, x, t, 0.20 * g, pan, 0.12)
+    paper(t + .05, .35, .35 * g, pan)
+
+
 def paper(t, d=0.7, g=1.0, pan=0.0):
     x = noise(d, 1200, 9000) * np.clip(np.interp(tt(d), np.linspace(0, d, 14), rng.uniform(0, 1, 14)), 0, 1) ** 2 * adsr(int(d * SR), .05, .3)
     M.add(M.fx, x, t, 0.16 * g, pan, 0.15)
@@ -377,13 +385,17 @@ def fire(t0, t1, g=1.0):
         M.add(M.fx, noise(.03, 1200, 9000) * np.exp(-tt(.03) * 200), t0 + rng.uniform(0, d), 0.12 * g * rng.uniform(.2, 1), rng.uniform(-.5, .5), 0.1)
 
 
-def engine(t0, t1, g=1.0, f=23.0):
+def engine(t0, t1, g=1.0, f=23.0, slow=None):
+    """slow: when it starts to slow down; the pitch then falls to an idle by the end."""
     d = t1 - t0
     x = tt(d)
     fr = f * (1 + 0.05 * np.sin(TAU * 0.7 * x))
+    if slow is not None:
+        k = np.clip((x - (slow - t0)) / max(.1, t1 - .4 - slow), 0, 1)
+        fr = fr * (1 - .55 * k * k * (3 - 2 * k))
     ph = np.cumsum(fr) / SR
     y = np.exp(-((ph % 1) * 5.5)) * band(rng.standard_normal(len(x)), 40, 900) * 0.6 + np.tanh(3 * np.sin(TAU * ph)) * 0.4 + 0.3 * np.sin(TAU * 2 * ph + 1)
-    M.add(M.fx, unit(band(y, 30, 1500)) * adsr(len(x), .12, .2), t0, 0.34 * g)
+    M.add(M.fx, unit(band(y, 30, 1500)) * adsr(len(x), .12, .2 if slow is None else .5), t0, 0.34 * g)
 
 
 def hoofs(t0, t1, g=1.0):
@@ -520,7 +532,7 @@ class Clock:
         return self.a + spoken_at(ln, at)
 
 
-CUES = [music, note, run, hit, swell, whoosh, tick, key, keys, clack, paper, pen, shovel, hollow, boom, night, wind, fire, engine, hoofs, alarm, beep, hum, switch, down, clock, heart, lock, door]
+CUES = [music, note, run, hit, swell, whoosh, tick, key, keys, clack, tack, paper, pen, shovel, hollow, boom, night, wind, fire, engine, hoofs, alarm, beep, hum, switch, down, clock, heart, lock, door]
 
 
 def render(k=0, n=1):

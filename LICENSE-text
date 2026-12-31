@@ -1,9 +1,30 @@
 The written work in this repository (the reports in results/ and reports/, the hypothesis
-ledger, the final verdict, README.md, REPRODUCE.md, research_notes/ and the text of the page) is
+ledger, the final verdict, README.md, REPRODUCE.md, research_notes/ and the text of the page) and
+the charts and diagrams made for this project are
 licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
-Attribution: Nathan Crank, "The Beale Ciphers" (https://claude.ai/artifact/WM8c1vJKAANXHdR1cNQ7t6).
+Attribution: Nathan Crank, "The Beale Ciphers" (https://bealecipher.com).
 
-The code (beale/, reports/artifact/*.py and the shell scripts) is under the MIT License (LICENSE).
+The code (beale/, reports/artifact/*.py, the programs in reports/video/ that draw and score the
+films, and the shell scripts) is under the MIT License (LICENSE). The films themselves are not.
+
+THE FILMS ARE NOT LICENSED. Copyright (c) 2026 Nathan Crank. All rights reserved.
+"The films" means every version of the half-hour film and the two-minute film ("The Treasure Map
+That Says ABC") and of any other video made for this project, with their pictures, narration
+recordings, spoken picture descriptions, music, sound, posters and still frames, wherever they are: on https://bealecipher.com,
+in this repository or in its releases, such as "site-videos". Neither this license nor the MIT
+License covers them, even where a folder that holds them is named above. You may watch them and
+link to them. To copy, re-upload, re-edit, sell or show them in public, ask first:
+contact@bealecipher.com. The historical pictures, map data, voice model and typefaces in the films
+belong to others or to nobody, and keep their own terms.
+
+NAMES AND TRADEMARKS ARE RESERVED. Neither license gives any right to use the name, likeness or
+voice of Nathan Crank, the names eyeHear and bealecipher.com, the films' titles, or any logo or
+other mark of theirs, as the name of your own work or in a way that suggests it comes from, or is approved by, Nathan Crank or
+eyeHear, LLC. EYEHEAR is a registered United States trademark of eyeHear, LLC. If you change this
+work, give your version its own name and say that you changed it. You may, and under CC BY 4.0
+must, name Nathan Crank as the source when you credit this work, and you may always refer to it
+truthfully, for example to review it, quote it or disagree with it.
+
 Third-party sources keep their own licenses; see data/SOURCES.md and data/licenses/.
 
 Full text of CC BY 4.0 follows.

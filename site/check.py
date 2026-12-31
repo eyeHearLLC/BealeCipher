@@ -3,7 +3,7 @@
     .venv/bin/python -I site/check.py                              the live site
     .venv/bin/python -I site/check.py http://127.0.0.1:8787        a local copy (wrangler dev)
     .venv/bin/python -I site/check.py --forward <other domain>     also check that the other domain forwards here
-    .venv/bin/python -I site/check.py --wait                       just after a deploy: give the new page up to 90 s to appear, and the videos up to 2 minutes
+    .venv/bin/python -I site/check.py --wait                       just after a deploy: give each new file up to 90 s to appear, and the videos up to 2 minutes
 """
 import argparse
 import hashlib
@@ -67,26 +67,34 @@ def digest(url):
         c.close()
 
 
+def ask_for(url, body):
+    """ask(), but just after an upload an old copy may still come for a while: with --wait, ask again for up to 90 s until it is the new one."""
+    got, end = ask(url), time.time() + 90 * args.wait
+    while got[2] != body and time.time() < end:
+        time.sleep(5)
+        got = ask(url)
+    return got
+
+
 def check(name, ok, note=""):
     global fails
     fails += not ok
     print(("ok    " if ok else "FAIL  ") + name + (f"  ({note})" if note and not ok else ""))
 
 
-s, h, b = ask(args.base + "/")
-end = time.time() + 90 * args.wait
-while b != (ASSETS / "index.html").read_bytes() and time.time() < end:
-    time.sleep(5)
-    s, h, b = ask(args.base + "/")
+s, h, b = ask_for(args.base + "/", (ASSETS / "index.html").read_bytes())
 check("page: 200 and the built bytes", s == 200 and b == (ASSETS / "index.html").read_bytes(), f"{s}, {len(b)} bytes")
 want = dict(re.findall(r"^  ([A-Z][\w-]+): (.*)$", (ASSETS / "_headers").read_text().split("\n\n")[0], re.M))
 for k, v in want.items():
     check(f"page header {k}", h.get(k.lower()) == v, h.get(k.lower(), "missing"))
 for path in ("thumb.jpg", "favicon.svg", "robots.txt", "sitemap.xml", *(f"video/{p.name}" for p in (ASSETS / "video").iterdir()), *(f"fonts/{p.name}" for p in (ASSETS / "fonts").iterdir())):
-    s, h, b = ask(f"{args.base}/{path}")
+    s, h, b = ask_for(f"{args.base}/{path}", (ASSETS / path).read_bytes())
     check(path, s == 200 and b == (ASSETS / path).read_bytes(), str(s))
 s, h, b = ask(args.base + "/no/such/page")
 check("unknown address: 404 page", s == 404 and b"No key found here" in b, str(s))
+for f in sorted((ASSETS / "ad").glob("*.mp3")):
+    s, h, b = ask_for(f"{args.base}/ad/{f.name}?v={hashlib.sha256(f.read_bytes()).hexdigest()[:12]}", f.read_bytes())
+    check(f"/ad/{f.name}: whole file, long cache", s == 200 and b == f.read_bytes() and "immutable" in h.get("cache-control", ""), str(s))
 s, h, b = ask(args.base + "/_headers")
 check("_headers is not served", s == 404, str(s))
 

@@ -158,9 +158,9 @@ But {Gillogly's|/ɡɪlˈOɡliz/} alphabet wasn't quite clean. Right near the sta
 
 And to fix that, you have to know one odd thing about the man who made page two. [pause 0.4]
 
-He couldn't count. [speed 0.93] [pause 1.4]
+He got messy. [speed 0.93] [pause 1.4]
 
-## count The man who couldn't count
+## count The man who lost his place
 
 Here's a question. How many words is {"self-evident"?|self-evident?} [pause 2.4]
 
@@ -170,9 +170,9 @@ It sounds like nothing. But after that, every single number is off by one.
 
 He also skipped a few words. And he wrote one of his markers twice. So if you number the Declaration correctly, page two falls apart. Only {448|four hundred and forty-eight} letters out of {763|seven hundred and sixty-three} come out right.
 
-Luckily, the pamphlet prints the document he used, with a marker about every ten words. So I could rebuild his count, mistakes and all. [pause 0.4]
+Luckily, the pamphlet prints a Declaration with a marker about every ten words. So you can follow his count, and see where it slips. [pause 0.4]
 
-{759|Seven hundred and fifty-nine}, out of {763|seven hundred and sixty-three}. [pause 0.7]
+Go by the markers alone, and {738|seven hundred and thirty-eight} letters come out right. Fix the slips between them, and it's {759|seven hundred and fifty-nine}, out of {763|seven hundred and sixty-three}. [pause 0.7]
 
 And that does more than repair page two. Nobody else is going to make exactly those mistakes, in exactly those places. It's a fingerprint.
 
@@ -182,9 +182,9 @@ Which means I can dust page one for it. [pause 0.9]
 
 This is what {Gillogly|/ɡɪlˈOɡli/} was looking at. A, B, F, D, E, F, G. You can see the alphabet in there. But you can also see the mistake. [beat 0.45]
 
-And if you count the words of the Declaration correctly, it doesn't get better. It falls apart. [pause 1.0]
+Try counting the words correctly. You'd expect it to get better. It falls apart. [pause 1.0]
 
-Now watch what happens when I put all of the bad counting back in. [pause 2.2]
+Now watch what happens when you put all of his slips back in. [pause 2.2]
 
 Every wrong letter falls into place. {A|/ˈA/} to O, seventeen letters, and not one of them out of order. [pause 0.6]
 
@@ -220,7 +220,7 @@ First, there shouldn't be just one alphabet. The whole stretch should be full of
 
 And it is. In the first {206|two hundred and six} numbers, {34|thirty-four} percent of the letters do it. In the rest, {13|thirteen} percent, about what luck gives you.
 
-Second, it should only work with his count. So I tried {363|three hundred and sixty-three}. Three ways of numbering the words, each one slid up to sixty places in either direction. [pause 0.3]
+Second, it should only work with his count. So number the words three different ways, and slide each one up to sixty places in either direction. That's {363|three hundred and sixty-three} tries. [pause 0.3]
 
 Nothing. Nothing. Nothing. [pause 1.4]
 
@@ -246,7 +246,7 @@ Try it. Your first and last name. Your closest relative's first and last name. T
 
 Did you fit in twenty? Here's one I made up. John Walker. Mary Walker. Lynchburg. That's twenty-nine.
 
-I had the computer write twenty thousand lists like that, with names from the period and real places in Virginia. On average, they needed about {1,230|twelve hundred and thirty} letters. Want to guess how many of the twenty thousand fit? [pause 1.8]
+When you write twenty thousand lists like that, with names from the period and real places in Virginia, they need about {1,230|twelve hundred and thirty} letters each. Want to guess how many of the twenty thousand fit? [pause 1.8]
 
 None of them. [pause 0.8]
 
@@ -264,13 +264,13 @@ Did you ever say the same digit twice in a row? If you didn't, you probably gave
 
 People avoid doubles, because doubles don't feel random. In a study of {835|eight hundred and thirty-five} people, the typical person repeated a digit about a fifth as often as chance would.
 
-So I checked page three. How often do two neighbors end in the same digit? By luck, about sixty-two times. On page three, twenty-eight. [pause 0.9]
+Now try it on page three. How often do two neighbors end in the same digit? By luck, about sixty-two times. On page {three, |three: }twenty-eight. [pause 0.9]
 
 Got him. [pause 1.6]
 
-Except, then I ran the same check on page two. The real one. And it does the same thing. Not as strongly, but it does it. [pause 0.7]
+Except, now try the same check on page two. The real one. And it does the same thing. Not as strongly, but it does it. [pause 0.7]
 
-So that isn't the mark of a faker. It's just a habit of the person who picked the numbers. If anything, it hints that the same person made all three pages.
+So that isn't the mark of a faker. It's just a habit of the person who picked the numbers. So it can't tell a real message from a made-up one.
 
 This is why you test your method on something where you already know the answer.
 
@@ -284,7 +284,7 @@ One of them is page two, the real message. The other is page three. Which one is
 
 It's the one on the left. A real message jumps all over the place, because language does. Page three drifts. It climbs, falls back, and climbs again, like a finger wandering down a page.
 
-Real messages also repeat themselves. Page two repeats {47|forty-seven} pairs of numbers. Page three repeats two.
+Real messages also repeat themselves. Over the same length, page two repeats {30|thirty} pairs of numbers. Page three repeats two.
 
 So I built a model of somebody making numbers up, with their eye drifting down a numbered page. I kept {23|twenty-three} measurements of page three hidden from it, and then I checked how many it had matched.
 
@@ -312,17 +312,77 @@ And it falls apart. My one good line fixed {181|a hundred and eighty-one} of the
 
 So when somebody shows you a solution, don't look at the line they're proud of. Look at the next one. [pause 0.6]
 
-One website will sell you the exact location of the gold, for {£2.4 million.|two point four million pounds.} The key, it's keeping to itself. [pause 1.0]
+## claims The people who've solved it
+
+I've {read|red} more than thirty claims to have solved page one or page three. And I think most of the people making them believe it.
+
+A refrigeration contractor from Chicago said he broke {it in|/ɪt/ /ɪn/} five days. He talked the local officials into digging up a cemetery, in a patch with no graves. They found clothes hangers, and horseshoes. [pause 0.5]
+
+Another solution led to a dig that found, its website said, a chamber. It was empty. In that solution, the number ninety-six is an {S.|/ˈɛs/.} It's also an {E.|/ˈi/.} And an {R,|/ˈɑɹ/,} an {H,|/ˈAʧ/,} and an {N.|/ˈɛn/.} [pause 0.5]
+
+If a number can be any letter you need, you can make it say anything you like.
+
+One man says he solved all three pages in {2014.|twenty fourteen.} When people asked to see it, he said they'd have to sign a nondisclosure agreement. [pause 0.8]
+
+## sale The one that's for sale
+
+And then there's the one you can buy. A website will sell you the exact spot, within meters, it says, for {£2.4 million.|two point four million pounds.} Full refund if you don't find the gold.
+
+It doesn't show you the key, or the message. But it does give a few things away. So let's see what they tell us. [pause 0.5]
+
+First, the opening words. {"Noe sooner sed than done."|No sooner said than done.} Could a page start that way? Sure.
+
+But look at the first twenty numbers. No two are the same, on page one or on page three. So the first one can be any letter you like. So can the next. So can all twenty.
+
+You know what else fits? {"Peanut butter and jelly."|Peanut butter and jelly.} [pause 0.9]
+
+I tried five thousand scraps of the pamphlet itself. Every one of them fit. [pause 0.6]
+
+Then the spelling. {N, o, e.|/ˈɛn/, /ˈO/, /ˈi/.} {S, e, d.|/ˈɛs/, /ˈi/, /dˈi/.} I looked through fifty-six million words of American print, from {1776|seventeen seventy-six} to {1800.|eighteen hundred.} {"Noe"|/nˈO/} turned up twice, both times in one quotation from the sixteen hundreds.
+
+The pamphlet writes the word {"no"|no} a hundred and forty-five times, and never once like that. [pause 0.5]
+
+Next, the site says the location is in there {"multiple times."|multiple times.} Say he wrote out the same hundred letters, three times over. You'd see the same numbers coming back at a steady distance.
+
+They don't. He could have kept it short, or changed the words each time. So that's a mark against it, but a small one. [pause 0.5]
+
+It says the treasure is worth about a hundred million dollars. At today's prices, the gold and silver on page two come to a hundred and thirty million, or more. Close enough. But page two has been in print since {1885.|eighteen eighty-five.} Anybody can do that sum.
+
+And it says the cipher goes back to {1911.|nineteen eleven.} It was printed in {1885.|eighteen eighty-five.} [pause 0.7]
+
+What about the alphabet, in the middle of page one? It doesn't say. What about the refund? It doesn't say who decides there's no gold, or how long you've got, or what you get to see before you pay. [pause 0.5]
+
+Does that prove it's wrong? No. But nothing it shows you says it's right. And there's a way to settle it without giving away the spot. Hand the key to one person both sides trust. They run the numbers, and say yes or no.
+
+Until somebody can check it, it isn't a solution. It's a claim. [pause 0.9]
+
+## check Three questions
+
+So here's a test, and it works on anybody. Three questions.
+
+{One. |One.” “}Can you see the key? Not a hint. The actual book.
+
+Two. Does a number mean the same letter every time it comes up?
+
+Three. Can a stranger follow the same steps, and get the same words? [pause 0.6]
+
+Try it on page two. The key is the Declaration. The numbers keep their letters. And you did the first three yourself. It passes.
+
+I haven't found a claim about page one or page three that does. [pause 0.7]
+
+Now try it on me. I say there's an alphabet in page one. The key is the Declaration, with his count, and it's all online. Run it, and you'll get the same seventeen letters.
+
+But when I say he was just filling a page? That's a theory. Don't let me sell you that one as a solution, either. [pause 1.0]
 
 ## library Every book I could get
 
 There is one thing that would settle it. If somebody finds the right book, and the numbers turn into English, then everything I've said about page three is wrong.
 
-So I went looking for the book.
+So let's go looking for the book.
 
 You take a book, and call its first word number one. Decode the page, and score how much it looks like English. Then you slide forward one word, and do it again. And again, for every word in the book.
 
-Does that work? I hid the Declaration inside another book, and gave the search page two. [pause 1.8]
+Does that work? Hide the Declaration inside another book, and give the search page two. [pause 1.8]
 
 There it is. The exact word.
 
@@ -360,9 +420,9 @@ That last number is the one people leave out. More than a hundred of my ideas en
 
 So what is {"no key found"|no key found} actually worth?
 
-If he used a common book, and counted it carefully, I'd have found it. I searched at least twelve of the fifteen most reprinted books in the America of {1822|eighteen twenty-two}.
+If he used a common book, and counted it carefully, I should have found it. I searched at least twelve of the fifteen most reprinted books in the America of {1822|eighteen twenty-two}.
 
-But if he used something from one of Virginia's own small presses? I picked two hundred of those titles. I could search ten.
+But if he used something from one of Virginia's own small presses? About twenty-one hundred of those titles are on record. I took two hundred at random, to see how many my search had reached. Ten. So for local books, I've hardly looked.
 
 And if he slipped as often as he did with the Declaration, in some old printing, I'd catch that key only {37|thirty-seven} percent of the time for page three. For the rest of page one, {4|four} percent.
 
@@ -376,13 +436,13 @@ There were the letters. And the letters are dated {1822|eighteen twenty-two}.
 
 Words have histories. A word can sit in a few books for years before everybody starts using it.
 
-So I took the words in the letters, about eight hundred of them, and looked for one thing. Words that were still rare in {1822|eighteen twenty-two}, and only caught on later. [pause 0.6]
+So take the words in the letters, about eight hundred of them, and look for one thing. Words that were still rare in {1822|eighteen twenty-two}, and only caught on later. [pause 0.6]
 
-I found five. {"Stampeding."|Stampeding.} {"Grizzlies."|Grizzlies.} {"Reliable."|Reliable.} {"Financially."|Financially.} {"Improvised."|Improvised.} [pause 0.5]
+I found five: stampeding and grizzlies, reliable and financially, and improvised. [pause 0.5]
 
 Be careful with any one of those. An earlier version of this film told you that nobody used {"stampede"|stampede} as a verb until {1847|eighteen forty-seven}. Then I looked harder. It's on record from {1823|eighteen twenty-three}. A first known date only tells you how far back somebody has looked. [pause 0.5]
 
-What I can do is count. I checked {51|fifty-one} real pieces of writing from those years. Most of them had no words like that at all. None had more than three. The letters have five. [pause 0.7]
+What you can do is count. Take {51|fifty-one} real pieces of writing from those years. Most of them have no words like that at all. None has more than three. The letters have five. [pause 0.7]
 
 That leans my way. It doesn't prove it. [pause 0.9]
 
@@ -398,7 +458,7 @@ The letters never mention it.
 
 And then there's the gold. Two hundred and fifty to three hundred miles north of Santa Fe puts you near Pike's Peak. There were rumors of gold out there. But nobody mined any until the rush of {1858|eighteen fifty-eight}.
 
-A man writing in {1822|eighteen twenty-two} couldn't have known about that. A man writing in {1885|eighteen eighty-five} could hardly have missed it. [pause 0.8]
+A man writing in {1822|eighteen twenty-two} was thirty-six years ahead of the news. A man writing in {1885|eighteen eighty-five} could hardly have missed it. [pause 0.8]
 
 ## voice Whose voice is it?
 
@@ -408,9 +468,11 @@ Everybody has habits in the smallest words. {The. Of. Which. Upon.|/ðˈʌ/. /ˈ
 
 I compared Beale's letters with the pamphlet's narrator, the friend with no name, and with {54|fifty-four} American writers of the period. I ran it a hundred times.
 
-{97|Ninety-seven} times out of a hundred, the closest match to Thomas Beale was the man who said he'd been handed Beale's letters. [pause 1.4]
+{97|Ninety-seven} times out of a hundred, the closest match to Thomas Beale was the man who said he'd been handed Beale's letters. [pause 1.0]
 
-I rate that moderate, not strong. If he'd heavily rewritten some real letters, they'd look the same.
+That sounds like an answer. So I tested the test, on {51|fifty-one} books where we already know who wrote the letters. [pause 0.5]
+
+It couldn't tell. So I can't lean on it. I rate that one weak.
 
 I can't tell you his name, either. James Ward put his on the copyright, and plenty of people have accused him. But nothing he wrote survives that's long enough to compare. [pause 0.8]
 
@@ -436,7 +498,7 @@ Page two is a real message. That's certain.
 
 The first part of page one was built with the same badly numbered Declaration. Very strong.
 
-The letters, as printed, are in the pamphlet author's own wording. Moderate.
+The letters, as printed, use words from after {1822|eighteen twenty-two}. Moderate. Who wrote them? Weak.
 
 Page three leans toward made up. Weak.
 
@@ -480,7 +542,7 @@ An original copy from {1885|eighteen eighty-five}, with different numbers in it.
 
 Or a real message from that time, in a cipher that leaves patterns like page three's.
 
-Show me any one of those, and I'm wrong. [pause 0.9]
+Show me any one of those, and I'll change my mind. [pause 0.9]
 
 ## end Six feet down
 

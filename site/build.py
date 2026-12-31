@@ -44,7 +44,7 @@ def once(text, old, new):
 
 
 shutil.rmtree(OUT, ignore_errors=True)
-for d in ("fonts", "video", "pieces"):
+for d in ("fonts", "video", "pieces", "ad"):
     (OUT / d).mkdir(parents=True)
 
 # ---- videos ------------------------------------------------------------------------------------------------------------
@@ -69,6 +69,9 @@ start = page.index("<style>")
 for tag in re.findall(r"<[^>]+>", page[:start]):  # everything above the page's own <style> is replaced by the head below
     assert re.match(r"</?title|<meta name=\"claude:|<link rel=\"(artifact-thumbnail|preconnect|stylesheet)\"", tag), f"unexpected head tag: {tag}"
 page = page[start:]
+for f in sorted((ART / "ad").glob("*.mp3")):  # the spoken picture descriptions
+    shutil.copy(f, OUT / "ad" / f.name)
+    page = once(page, f'"ad/{f.name}"', f'"ad/{f.name}?v={sha(f.read_bytes())[:12]}"')
 for name, v in videos.items():
     page = once(page, f'"{name[1:]}"', f'"{name[1:]}?v={v["sha256"][:12]}"')
 
@@ -120,7 +123,7 @@ assert "fonts.googleapis.com" not in page and "claude:" not in page
 script_hash = base64.b64encode(hashlib.sha256(scripts[0].encode()).digest()).decode()
 (OUT / "index.html").write_text(page)
 
-SMALL = ":root{color-scheme:light dark}body{margin:0;min-height:100vh;display:grid;place-content:center;gap:1rem;padding:2rem;text-align:center;font:18px/1.6 \"Courier Prime\",\"Courier New\",monospace;background:#e8d49e;color:#1f1d18}a{color:#a8231b}@media(prefers-color-scheme:dark){body{background:#2a2619;color:#ece4cf}a{color:#ee6a5c}}h1,p{margin:0}"
+SMALL = ":root{color-scheme:light dark}body{margin:0}main{min-height:100vh;box-sizing:border-box;display:grid;place-content:center;gap:1rem;padding:2rem;text-align:center}body{font:18px/1.6 \"Courier Prime\",\"Courier New\",monospace;background:#e8d49e;color:#1f1d18}a{color:#a8231b}@media(prefers-color-scheme:dark){body{background:#2a2619;color:#ece4cf}a{color:#ee6a5c}}h1,p{margin:0}"
 (OUT / "404.html").write_text(f"""<!doctype html>
 <html lang="en">
 <head>
@@ -132,9 +135,11 @@ SMALL = ":root{color-scheme:light dark}body{margin:0;min-height:100vh;display:gr
 <style>{SMALL}</style>
 </head>
 <body>
+<main>
 <h1>No key found here</h1>
 <p>There is no page at this address.</p>
 <p><a href="/">Go to The Beale Ciphers</a></p>
+</main>
 </body>
 </html>
 """)
@@ -146,7 +151,7 @@ SMALL = ":root{color-scheme:light dark}body{margin:0;min-height:100vh;display:gr
 
 # ---- security and cache headers for the static files (worker.js sets its own for the videos) --------------------------
 CSP = "; ".join(["default-src 'none'", f"script-src 'sha256-{script_hash}'", "style-src 'unsafe-inline'", "font-src 'self'",
-                 "img-src 'self' data:", "media-src 'self'", "base-uri 'none'", "form-action 'none'", "frame-ancestors 'none'",
+                 "img-src 'self' data:", "media-src 'self' blob:", "connect-src 'self'", "base-uri 'none'", "form-action 'none'", "frame-ancestors 'none'",
                  "upgrade-insecure-requests"])
 (OUT / "_headers").write_text(f"""/*
   Content-Security-Policy: {CSP}
@@ -163,6 +168,9 @@ CSP = "; ".join(["default-src 'none'", f"script-src 'sha256-{script_hash}'", "st
   Cross-Origin-Resource-Policy: cross-origin
 
 /fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/ad/*
   Cache-Control: public, max-age=31536000, immutable
 
 /pieces/*

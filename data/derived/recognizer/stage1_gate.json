@@ -1,0 +1,79 @@
+{
+ "accepted": {
+  "F": 802,
+  "Fx": 649,
+  "WT": 1445,
+  "LT": 5386,
+  "LS": 1267
+ },
+ "draws": {
+  "F": 900000,
+  "Fx": 600000,
+  "WT": 300000,
+  "LT": 300000,
+  "LS": 300000
+ },
+ "top_single_design_min_acc": [
+  [
+   0.82,
+   "top10_share < 0.1311"
+  ],
+  [
+   0.82,
+   "max_uses < 11"
+  ],
+  [
+   0.63,
+   "repeated_pairs_R1 > 4"
+  ],
+  [
+   0.59,
+   "singleton_share < 0.5022"
+  ],
+  [
+   0.573,
+   "value_q25_log > 3.819"
+  ],
+  [
+   0.57,
+   "reuse_gap_median_log > 4.466"
+  ],
+  [
+   0.547,
+   "dec_coupon > 24.98"
+  ],
+  [
+   0.547,
+   "dec_adjacency > 0.2642"
+  ],
+  [
+   0.537,
+   "frac_big_down < 0.1086"
+  ],
+  [
+   0.53,
+   "blk10_same_block < 0.0389"
+  ]
+ ],
+ "learned_design_min_acc": {
+  "logistic on all 63": 0.93,
+  "boosted on all 63": 0.92
+ },
+ "chosen": "logistic on all 63",
+ "chosen_design_min_acc": 0.93,
+ "test_acc_per_model": {
+  "F": 0.993,
+  "Fx": 0.977,
+  "WT": 1.0,
+  "LT": 0.98,
+  "LS": 0.93
+ },
+ "test_n_per_model": {
+  "F": 300,
+  "Fx": 300,
+  "WT": 300,
+  "LT": 300,
+  "LS": 300
+ },
+ "gate_pass": true
+}

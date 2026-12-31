@@ -1,4 +1,4 @@
-# A push to main that touches the website builds it, uploads it to Cloudflare and tests the live site.
+# A push to main that touches the website builds it, checks its accessibility, uploads it to Cloudflare and tests the live site.
 # How the pieces fit together: site/README.md.
 name: Deploy the website
 
@@ -36,9 +36,12 @@ jobs:
       - name: Build, and stop if the videos are not the recorded ones
         run: python3 site/build.py && git diff --exit-code site/src/videos.json
 
-      - name: Install the upload tool (exact versions, no install scripts)
+      - name: Install the upload tool and the accessibility check (exact versions, no install scripts)
         run: npm ci --ignore-scripts --no-audit --no-fund
         working-directory: site
+
+      - name: Stop if the page breaks WCAG 2.1 AA
+        run: node site/access.mjs --site
 
       - name: Upload to Cloudflare
         run: npx --no-install wrangler deploy

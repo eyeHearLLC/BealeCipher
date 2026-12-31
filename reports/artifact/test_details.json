@@ -10232,6 +10232,143 @@
   ]
  },
  {
+  "t": "A recognizer for made-up numbers",
+  "how": [
+   "To judge whether Cipher 3 is invented, I need something that knows invented numbers when it sees them. My model comparison could not do that: it called even planted invented numbers genuine. So I looked for a better tool.",
+   "Five software writers each made 600 fake Cipher 3s: two that invent numbers and three genuine encoders that avoid repeating pairs. Each fake had to look like Cipher 3 on 12 measures. Then I took 63 measures of every fake, 30 of them adapted from Angelike and Musch's work on how people make up digits, and trained a classifier on half of the fakes. The other half was kept for one test.",
+   "Passing that test shows only that the classifier knows my own models. So it also had to sort five writers it had never seen. The pass mark, 80% for every writer, was fixed before Cipher 3 was scored. If any unseen writer fell short, Cipher 3's score could not change a rating."
+  ],
+  "blocks": [
+   {
+    "type": "bars",
+    "title": "Fakes sorted correctly: the writers it was trained on",
+    "rows": [
+     {
+      "label": "Inventor, my main model",
+      "v": 98,
+      "text": "98%",
+      "k": "other"
+     },
+     {
+      "label": "Inventor, extended version",
+      "v": 99,
+      "text": "99%",
+      "k": "other"
+     },
+     {
+      "label": "Genuine encoder, table on a word-numbered key",
+      "v": 100,
+      "text": "100%",
+      "k": "sim"
+     },
+     {
+      "label": "Genuine encoder, table on a letter-numbered key",
+      "v": 98,
+      "text": "98%",
+      "k": "sim"
+     },
+     {
+      "label": "Genuine encoder, scanning a letter-numbered key",
+      "v": 89,
+      "text": "89%",
+      "k": "sim"
+     }
+    ],
+    "note": "300 fresh fakes from each writer, none used in training. All five pass.",
+    "unit": "%",
+    "max": 100,
+    "ref": {
+     "v": 80,
+     "label": "pass mark"
+    }
+   },
+   {
+    "type": "bars",
+    "title": "Fakes sorted correctly: writers it had never seen",
+    "rows": [
+     {
+      "label": "Inventor with no key at all",
+      "v": 48,
+      "text": "48%",
+      "k": "other"
+     },
+     {
+      "label": "Inventor scanning the Declaration",
+      "v": 57,
+      "text": "57%",
+      "k": "other"
+     },
+     {
+      "label": "Genuine encoder that does not avoid repeating pairs, letter-numbered key",
+      "v": 73,
+      "text": "73%",
+      "k": "sim"
+     },
+     {
+      "label": "Genuine encoder using a table",
+      "v": 95,
+      "text": "95%",
+      "k": "sim"
+     },
+     {
+      "label": "Genuine encoder scanning a text",
+      "v": 96,
+      "text": "96%",
+      "k": "sim"
+     }
+    ],
+    "note": "The 300 fakes nearest to Cipher 3 from each writer. Three of the five miss the pass mark. For the two inventors the result is close to a coin toss.",
+    "unit": "%",
+    "max": 100,
+    "ref": {
+     "v": 80,
+     "label": "pass mark"
+    }
+   }
+  ],
+  "limits": "Cipher 3 scores as genuine: none of the 600 invented test fakes looks that genuine, and 22% of the genuine ones look no more genuine than it does. That counts for nothing here, because the unseen inventors were called genuine about half the time too. The unseen writers' fakes were also less like Cipher 3 than the ones used in training, so part of the failure may be distance and not kind. Even a full pass would only have covered writers I programmed, not people making up numbers.",
+  "src": [
+   {
+    "f": "results/recognizer.md",
+    "s": "Results; What it means; Limits"
+   },
+   {
+    "f": "results/recognizer.json",
+    "s": "stage 2, held-out and score"
+   }
+  ],
+  "hyp": [
+   "H309"
+  ],
+  "check": [
+   {
+    "claim": "stage 2: F 0.983, Fx 0.987, WT 1.000, LT 0.980, LS 0.893; 300 test fakes each",
+    "f": "results/recognizer.md",
+    "where": "Results table, stage 2"
+   },
+   {
+    "claim": "held out: H_walk 0.477, H_doi 0.573, LT0 0.727, G_table 0.953, G_scan 0.960",
+    "f": "results/recognizer.md",
+    "where": "Results table, stage 2"
+   },
+   {
+    "claim": "none of 600 invented fakes as low (p_inv 0.00); 22% of genuine at least as high (p_gen 0.22)",
+    "f": "results/recognizer.md",
+    "where": "Cipher 3 paragraph"
+   },
+   {
+    "claim": "63 measures, 30 adapted; 12 closeness measures; 600 per writer; pass mark 80%",
+    "f": "data/derived/recognizer/frozen_plan.md",
+    "where": "Pseudo-ciphers; Candidates; Gate; Amendment 2"
+   },
+   {
+    "claim": "held-out fakes farther from Cipher 3: medians 4.1-9.1 against under 3.5",
+    "f": "results/recognizer.md",
+    "where": "Limits"
+   }
+  ]
+ },
+ {
   "t": "Is Cipher 3 long enough?",
   "how": [
    "The pamphlet says Cipher 3 holds the names of Beale's associates, the names of each one's nearest relatives, and where they live. The party numbered ‘not less than thirty’. Cipher 3 has 618 numbers, so if each number stands for one letter it holds at most 618 letters.",
