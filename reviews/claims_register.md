@@ -86,5 +86,5 @@ Post hoc, on five stand-in novels. Code: `2026-12/b3_letter_key.py`; output: `20
 
 1. Check *objective point* in the *Monthly Magazine* (1832-34) and look for *improvised* before 1837. Try the book count on more genuine letters from the frontier, the closest match to what Beale's letters claim to be.
 2. Style: look for known hoaxes with long invented letters, the one comparison that could still move the claim. Work out why the pamphlet's two voices are more alike than any of the 51 books.
-3. Cipher 3: check whether my invented-numbers model reuses favorite numbers too little. Cipher 3 sits with the genuine encoders there, which is a lead and not a finding. The comparison with real solved number ciphers (H229) came out in between, and changes nothing.
+3. Cipher 3: the lead about favorite numbers is closed for now. Cipher 3 reuses favorites a little more than my invented-numbers model expects, but not enough to fail it (top-10 share p 0.13, most uses of one number p 0.09). The ordinary genuine models fail on the share (p 0.01 to 0.03) and pass on most uses. See `research_notes/weekly_2026-12-31.md`. An outside figure for how often a person reuses favorites is still wanted.
 4. Compare my Cipher 1 result with Frostbyrne's and Ovchinnikov's.
