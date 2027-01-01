@@ -149,6 +149,8 @@ const PLANTS = [
   ["text cut off by wider spacing", /cut off/, () => add("<div style='width:6em;height:1.1em;line-height:1.1;overflow:hidden;white-space:nowrap'>abcdefgh</div>")],
   ["the focus ring removed", /where the keyboard is/, () => add("<style>*:focus-visible{outline:none!important;box-shadow:none!important}</style>")],
   ["two pages with one title", /share the title/, () => Object.defineProperty(document, "title", { get: () => "x", set() { } })],
+  ["a number glued to a name", /read as one word/, () => add("<button type=button>All<span>56</span></button>")],
+  ["a search that says nothing", /does not say how many/, () => document.querySelector("#say").removeAttribute("role")],
   ["an error in the script", /page's script/, () => setTimeout(() => { throw Error("planted"); })],
 ];
 async function open_(colorScheme, width) {
@@ -181,11 +183,13 @@ async function look(scheme, width) {
     await unfold(p);
     const found = await p.evaluate(async () => {
       const r = await axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"], rules: { "color-contrast": { enabled: false } }, resultTypes: ["violations"] });
-      return { axe: r.violations.flatMap(v => v.nodes.map(n => [`${v.help} [${v.id}]`, n.html.slice(0, 110)])), contrast: A.contrast(), loose: A.loose(), wide: document.documentElement.scrollWidth - innerWidth };
+      return { axe: r.violations.flatMap(v => v.nodes.map(n => [`${v.help} [${v.id}]`, n.html.slice(0, 110)])), contrast: A.contrast(), loose: A.loose(), wide: document.documentElement.scrollWidth - innerWidth,
+        glued: [...document.querySelectorAll("button > *, a > *")].filter(e => /\w$/.test(e.previousSibling?.nodeType === 3 ? e.previousSibling.data : "") && /^\d/.test(e.textContent) && e.checkVisibility()).map(e => e.parentElement.textContent) };
     });
     for (const [what, where] of found.axe) fail(what, `${r} (${at}): ${where}`);
     for (const x of found.contrast) fail("text too faint for its background (1.4.3)", `${r} (${at}): ${x}`);
     for (const x of found.loose) fail("a label or description points to nothing (1.3.1)", `${r} (${at}): ${x}`);
+    for (const x of found.glued) fail("a name and its number are read as one word (4.1.2)", `${r} (${at}): ${x}`);
     if (found.wide > 0) fail("the page scrolls sideways (1.4.10)", `${r} (${at}): ${found.wide} px`);
   }
 }
@@ -231,6 +235,15 @@ async function keys(part, of, width) {
   await p.keyboard.press("Escape");
   await p.waitForTimeout(80);
   if (await p.evaluate(() => document.querySelector("dialog[open]") || document.activeElement === document.body)) fail("closing a test card loses the keyboard's place (2.4.3)", "#/tried/cards");
+  const boxes = await p.evaluate(() => [...document.querySelectorAll("input[type=search]")].map(e => ["#" + e.closest("section.view").id, e.id]));
+  if (boxes.length < 4) fail("the check found too few search boxes; has the page's structure changed?", `${boxes.length} boxes`);
+  for (const [r, id] of boxes) {
+    await go(p, r);
+    await p.focus("#" + id);
+    await p.keyboard.type("har");
+    await p.waitForTimeout(1300);
+    if (!/^Showing \d/.test(await p.evaluate(() => [...document.querySelectorAll("[role=status]")].filter(e => e.checkVisibility()).map(e => e.textContent).join("")))) fail("a search does not say how many it found (4.1.3)", `${r}: #${id}`);
+  }
 }
 
 async function missing() {
