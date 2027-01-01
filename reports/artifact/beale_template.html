@@ -1459,7 +1459,10 @@ footer.site p{max-width:86ch}
 <script>
 const D = /*DATA*/null;
 const SVGNS = "http://www.w3.org/2000/svg";
-const $ = (s, r = document) => r.querySelector(s);
+const PAGES = /*PAGES*/null;     // pages.json: each page's title and description for search engines, by route
+const PATHS = false;             // the website gives every page its own address (site/build.py sets this to true); elsewhere the pages are #/ addresses
+const attic = document.createDocumentFragment();   // pages not on show wait here, outside the document, so each address holds its own page alone
+const $ = (s, r = document) => r.querySelector(s) || (r === document ? attic.querySelector(s) : null);
 function S(tag, attrs, parent) { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
 function H(tag, attrs, parent, html) { const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (html != null) e.innerHTML = html; if (parent) parent.appendChild(e); return e; }
 const fmt = n => n.toLocaleString("en-US");
@@ -1908,7 +1911,7 @@ const METHODS = /*METHODS*/null || { registry: {}, cards: {} };
     H("button", { type: "button", "data-go": nx }, nav, `<small>Next →</small>${TESTS[nx].t}`);
     body.scrollTop = 0;
   }
-  const setHash = h => { try { if (location.protocol === "data:") return; if (h) { if (location.hash !== "#" + h) location.hash = h; } else if (/^#test-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search + "#/tried/cards"); } catch (e) {} };
+  const setHash = h => { try { if (location.protocol === "data:") return; if (h) { if (location.hash !== "#" + h) location.hash = h; } else if (/^#test-/.test(location.hash)) history.replaceState(null, "", PATHS ? "/tried/cards/" : location.pathname + location.search + "#/tried/cards"); } catch (e) {} };
   function open(i) {
     if (!(i >= 0 && i < TESTS.length)) return;
     const inside = dlg.open && body.contains(document.activeElement);   // the button just pressed is about to be replaced
@@ -3445,26 +3448,61 @@ const DIGS = [
   film.addEventListener("error", () => { if (av1) { av1 = false; setFilm(vid, part, playing, film.currentTime); return; } $("#film-note").textContent = "The video did not load. Reload the page to try again."; });
 
   // routing
-  const suffix = " · The Beale Ciphers";
+  const main = $("main"), owner = new Map(), parts = new Map(views.map(v => [v, [...v.querySelectorAll(":scope > .folder > .page")]]));
+  parts.forEach((ps, v) => ps.forEach(p => owner.set(p, v)));
+  const key = (v, pid) => v ? v.dataset.view + (pid && pid !== "main" ? "/" + pid : "") : "", path = k => k ? `/${k}/` : "/";
   function show(v, pid, target) {
     if (v) { hush(); $("#film-said").hidden = true; $("#film-v").pause(); }
-    home.hidden = !!v; views.forEach(x => x.hidden = x !== v);
-    if (v) v.querySelectorAll(":scope > .folder > .page").forEach(p => p.hidden = p.dataset.page !== (pid || "main"));
-    const pg = v && v.querySelector(`:scope > .folder > .page[data-page="${pid || "main"}"]`);
-    document.title = (v ? (pg && pg.dataset.label ? pg.dataset.label + " · " : "") + label(v) : "The Beale Ciphers") + (v ? suffix : "");
-    hideTip(); say("");
+    say("");
+    const on = v || home, pg = v && parts.get(v).find(p => p.dataset.page === (pid || "main")), k = key(v, pid);
+    [home, ...views].forEach(x => { x.hidden = x !== on; if (x !== on) attic.append(x); });
+    if (v) { parts.get(v).forEach(p => { p.hidden = p !== pg; if (p !== pg) attic.append(p); }); if (!pg.parentElement) v.querySelector(":scope > .folder").append(pg); }
+    if (!on.parentElement) main.insertBefore(on, $("#say"));
+    shown = on; document.title = PAGES[k][0];
+    if (PATHS) { webLinks(); const c = $("link[rel=canonical]"); c.href = new URL(path(k), c.href); $("meta[name=description]").content = PAGES[k][1]; }
+    hideTip();
     if (target && !target.closest("[hidden]")) target.scrollIntoView(); else scrollTo(0, 0);
     if (!target) { const h = v ? (pg.querySelector(".pg-title, h2, h3")) : $("h1"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } }
   }
+  // what an address shows: [folder or null for the home page, page, element to go to]
+  function find(h) {
+    if (h === "/" || h === "top") return [null];
+    if (/^test-/.test(h)) return [byId.tried, "cards"];
+    if (h[0] === "/") { const [vid, pid] = h.split("/").filter(Boolean), v = byId[vid]; return v && [v, parts.get(v).some(p => p.dataset.page === pid) ? pid : "main"]; }
+    const el = document.getElementById(h) || attic.getElementById(h); if (!el) return;
+    if (el === home || el.closest("#home")) return [null, null, el];
+    const p = el.closest(".page"), v = p ? owner.get(p) : el.closest("section.view");
+    return v && [v, el === v || !p ? "main" : p.dataset.page, el === v ? null : el];
+  }
+  // on the website: every link to a page here is a real address, which search engines and "open in a new tab" need
+  function webLinks() {
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      const h = a.getAttribute("href").slice(1), to = find(h); if (to) a.setAttribute("href", path(key(to[0], to[1])) + (to[2] || /^test-/.test(h) ? "#" + h : ""));
+    });
+  }
+  let at = null, shown;
   function route() {
-    const h = decodeURIComponent(location.hash.replace(/^#/, ""));
-    if (!h || h === "/" || h === "top") return show(null);
-    if (/^test-/.test(h)) { const v = byId.tried; if (home.hidden && !v.hidden) return; return show(v, "cards"); }
-    if (h[0] === "/") { const [vid, pid] = h.slice(1).split("/"); const v = byId[vid]; if (!v) return show(null); return show(v, pagesOf(v).some(p => p.dataset.page === pid) ? pid : "main"); }
-    const el = document.getElementById(h); if (!el) return show(null);
-    if (el === home || el.closest("#home")) return show(null, null, el);
-    const v = el.closest("section.view"); if (!v) return show(null);
-    const p = el.closest(".page"); show(v, el === v ? "main" : p ? p.dataset.page : "main", el === v ? null : el);
+    const h = decodeURIComponent(location.hash.slice(1)), now = location.pathname + location.hash;
+    if (now === at) return;      // one move can send two events
+    at = now;
+    const byHash = h && find(h), [v, pid, el] = byHash || PATHS && find(location.pathname) || [null], test = /^test-/.test(h);
+    if (!test && $("#tfile").open) $("#tfile").close();
+    if (test && shown === v) return;
+    show(v, pid, el);
+    if (PATHS) {                 // an old #/ address, or one for a part of another page, becomes that page's own
+      const own = path(key(v, pid)) + (byHash && (test || el) ? "#" + h : "");
+      if (now !== own) { history.replaceState(null, "", own); at = own; }
+    }
+  }
+  if (PATHS) {
+    addEventListener("popstate", route);
+    document.addEventListener("click", e => {
+      const a = e.target.closest && e.target.closest("a[href]");
+      if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.origin !== location.origin) return;
+      const k = a.pathname.replace(/^\/|\/$/g, ""); if (!Object.hasOwn(PAGES, k)) return;
+      e.preventDefault(); if (a.href !== location.href) history.pushState(null, "", a.href);
+      at = null; route();
+    });
   }
   addEventListener("hashchange", route);
   route();

@@ -1,4 +1,4 @@
-"""Build the published Beale page: insert beale_data.json and test_details.json into beale_template.html.
+"""Build the published Beale page: insert pages.json (titles and descriptions), beale_data.json and test_details.json into beale_template.html.
 
     .venv/bin/python reports/artifact/build.py   -> reports/artifact/beale_ciphers.html (+ copy at reports/beale_ciphers_page.html)
                                                  -> data/derived/page_preview/index.html, the complete document: preview it, publish it
@@ -29,6 +29,17 @@ out = tpl.replace("/*DATA*/null", json.dumps(data, separators=(",", ":")), 1)
 # dig map basemap (beale/digmap_build.py)
 assert "/*DIGMAP*/null" in out, "template is missing the /*DIGMAP*/null placeholder"
 out = out.replace("/*DIGMAP*/null", (HERE / "digmap_layers.json").read_text().strip(), 1)
+
+# ---- each page's title and description for search engines (pages.json), by route ------------------------------------------
+pages = json.loads((HERE / "pages.json").read_text())
+routes = [""]
+for view, body in re.findall(r'<section class="view[^>]*data-view="([^"]+)"(.*?)</section>\n', tpl, re.S):
+    routes += [view if p == "main" else f"{view}/{p}" for p in re.findall(r'<div class="page(?: sub)?" data-page="([^"]+)"', body)]
+assert list(pages) == routes, f"pages.json and the template name different pages, or in another order: {set(pages) ^ set(routes)}"
+for what in (0, 1):
+    assert len({p[what] for p in pages.values()}) == len(pages), "two pages share a title or a description in pages.json"
+assert "/*PAGES*/null" in out, "template is missing the /*PAGES*/null placeholder"
+out = out.replace("/*PAGES*/null", json.dumps(pages, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"), 1)
 
 # ---- card details -------------------------------------------------------------------------------
 ALLOWED = ("em", "strong", "code", "sub", "sup")
