@@ -156,6 +156,7 @@ const PLANTS = [
   ["two pages with one title", /share the title/, () => Object.defineProperty(document, "title", { get: () => "x", set() { } })],
   ["a number glued to a name", /read as one word/, () => add("<button type=button>All<span>56</span></button>")],
   ["a search that says nothing", /does not say how many/, () => document.querySelector("#say").removeAttribute("role")],
+  ["a search count that comes too soon", /too soon after typing/, () => document.addEventListener("input", () => setTimeout(() => { document.querySelector("#say").textContent = "Showing 1"; }, 1000))],
   ["an error in the script", /page's script/, () => setTimeout(() => { throw Error("planted"); })],
 ];
 async function open_(colorScheme, width) {
@@ -247,7 +248,9 @@ async function keys(part, of, width) {
     await go(p, r);
     await p.focus("#" + id);
     await p.keyboard.type("har");
-    await p.waitForTimeout(1300);
+    await p.waitForTimeout(1400);
+    if (await p.evaluate(() => document.querySelector("#say").textContent)) fail("a search count comes too soon after typing, and VoiceOver drops it (4.1.3)", `${r}: #${id}`);
+    await p.waitForTimeout(1000);
     if (!/^Showing \d/.test(await p.evaluate(() => [...document.querySelectorAll("[role=status]")].filter(e => e.checkVisibility()).map(e => e.textContent).join("")))) fail("a search does not say how many it found (4.1.3)", `${r}: #${id}`);
   }
 }
