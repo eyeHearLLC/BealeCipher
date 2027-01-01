@@ -113,6 +113,10 @@ def about(route, title, desc):
 address = lambda route: f"{SITE}/{route}/" if route else f"{SITE}/"
 
 
+# tells Google that the owner of Search Console's page for this site owns the site; it has to stay on the home page
+owner = '<meta name="google-site-verification" content="7ufYCGCq3f9_iWmocMVHR2BAs92X_Oq-y-pfhX4Hq5k">\n'
+
+
 def head(route):
     title, desc = pages[route]
     return f"""<!doctype html>
@@ -123,7 +127,7 @@ def head(route):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="author" content="Nathan Crank">
-<link rel="canonical" href="{address(route)}">
+{owner if not route else ""}<link rel="canonical" href="{address(route)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{TITLE}">
