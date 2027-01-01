@@ -90,6 +90,11 @@ for k, v in want.items():
 for path in ("thumb.jpg", "favicon.svg", "robots.txt", "sitemap.xml", *(f"video/{p.name}" for p in (ASSETS / "video").iterdir()), *(f"fonts/{p.name}" for p in (ASSETS / "fonts").iterdir())):
     s, h, b = ask_for(f"{args.base}/{path}", (ASSETS / path).read_bytes())
     check(path, s == 200 and b == (ASSETS / path).read_bytes(), str(s))
+sitemap = re.findall(rf"<loc>https://{DOMAIN}(/[^<]*)</loc>", (ASSETS / "sitemap.xml").read_text())
+for path in sitemap[1:]:
+    want_page = (ASSETS / path.strip("/") / "index.html").read_bytes()
+    s, h, b = ask_for(args.base + path, want_page)
+    check(f"{path}: the built page, with its finished text", s == 200 and b == want_page and b"<!--FINISHED-->" not in b, f"{s}, {len(b)} bytes")
 s, h, b = ask(args.base + "/no/such/page")
 check("unknown address: 404 page", s == 404 and b"No key found here" in b, str(s))
 for f in sorted((ASSETS / "ad").glob("*.mp3")):

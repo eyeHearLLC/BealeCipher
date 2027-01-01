@@ -84,22 +84,27 @@ function browser() {
     "/usr/bin/google-chrome", "/opt/pw-browsers/chromium"].find(existsSync);
 }
 const html = MODE === "--site" ? null : `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>${files[0]}</body></html>`;
-const server = createServer((q, r) => {
-  const p = new URL(q.url, "http://x").pathname, f = join(MODE === "--site" ? SITE : join(ROOT, "reports/artifact"), p === "/" ? "index.html" : p);
-  const type = { html: "text/html", svg: "image/svg+xml", jpg: "image/jpeg", mp3: "audio/mpeg" }[p === "/" ? "html" : p.split(".").pop()] || "application/octet-stream";
+const serve = async (site, html, spoil = x => x) => {
+ const s = createServer((q, r) => {
+  const p = new URL(q.url, "http://x").pathname, f = join(site ? SITE : join(ROOT, "reports/artifact"), p.endsWith("/") ? p + "index.html" : p);
+  const type = { html: "text/html", svg: "image/svg+xml", jpg: "image/jpeg", mp3: "audio/mpeg" }[p.endsWith("/") ? "html" : p.split(".").pop()] || "application/octet-stream";
   if (p === "/" && html) return r.writeHead(200, { "content-type": type }).end(html);
   if (p.includes("..") || p.endsWith(".mp4") || !existsSync(f)) return r.writeHead(404).end();
-  r.writeHead(200, { "content-type": type }).end(readFileSync(f));
-});
-await new Promise(ok => server.listen(0, "127.0.0.1", ok));
-const URL0 = `http://127.0.0.1:${server.address().port}/`;
+  if (type !== "text/html") return r.writeHead(200, { "content-type": type }).end(readFileSync(f));
+  const text = spoil(readFileSync(f, "utf8"), p);
+  r.writeHead(200, { "content-type": type }).end(q.url.endsWith("?noscript") ? text.replace(/<script>[^]*<\/script>/, "") : text);
+ });
+ await new Promise(ok => s.listen(0, "127.0.0.1", ok));
+ return [s, `http://127.0.0.1:${s.address().port}/`];
+};
+const [server, URL0] = await serve(MODE === "--site", html);
 let b;
 try { b = await chromium.launch({ executablePath: browser(), args: ["--no-sandbox"] }); }
 catch (e) { quit(2, `Accessibility: no browser would start, so the page is unchecked. Run \`node site/access.mjs\` outside the command sandbox first.\n${e.message.split("\n")[0]}`); }
 
 const inPage = () => {
   window.A = {
-    routes: ["#/", ...[...document.querySelectorAll("section.view")].flatMap(v => [...v.querySelectorAll(":scope>.folder>.page")].map(q => "#/" + v.dataset.view + (q.dataset.page === "main" ? "" : "/" + q.dataset.page)))],
+    routes: Object.keys(PAGES).map(k => "#/" + k),      // build.py makes sure this names every page in the template
     // text against the colors behind it. axe cannot tell on this page, because of the paper pictures; labels drawn on the map are left to a person
     contrast() {
       const cv = document.createElement("canvas").getContext("2d", { willReadFrequently: true }), seen = {}, out = [];
@@ -235,7 +240,8 @@ async function keys(part, of, width) {
   await p.keyboard.press("Escape");
   await p.waitForTimeout(80);
   if (await p.evaluate(() => document.querySelector("dialog[open]") || document.activeElement === document.body)) fail("closing a test card loses the keyboard's place (2.4.3)", "#/tried/cards");
-  const boxes = await p.evaluate(() => [...document.querySelectorAll("input[type=search]")].map(e => ["#" + e.closest("section.view").id, e.id]));
+  const boxes = [];
+  for (const r of all) { await go(p, r); boxes.push(...await p.evaluate(r => [...document.querySelectorAll("input[type=search]")].map(e => [r, e.id]), r)); }
   if (boxes.length < 4) fail("the check found too few search boxes; has the page's structure changed?", `${boxes.length} boxes`);
   for (const [r, id] of boxes) {
     await go(p, r);
@@ -246,6 +252,34 @@ async function keys(part, of, width) {
   }
 }
 
+// the website's own addresses: what a visitor or a search engine gets at each one, without the script and with it
+async function addresses(URL0, few) {
+  const p = await (await b.newContext({ bypassCSP: true, reducedMotion: "reduce" })).newPage(), q = await p.context().newPage(), every = Object.keys(JSON.parse(readFileSync(join(ROOT, "reports/artifact/pages.json"), "utf8"))), all = few || every;
+  const listed = [...(await (await fetch(URL0 + "sitemap.xml")).text()).matchAll(/<loc>https:\/\/[^/]+(\/[^<]*)<\/loc>/g)].map(m => m[1]);
+  if (listed.join() !== every.map(k => k ? `/${k}/` : "/").join()) fail("the sitemap does not list every page", `${listed.length} of ${every.length}`);
+  const told = () => ({ title: document.title, canonical: document.querySelector("link[rel=canonical]").href, heads: [...document.querySelectorAll("main :is(h1,h2,h3)")].filter(e => e.checkVisibility()).map(e => e.textContent).join("|"),
+    mains: document.querySelectorAll("main").length, chars: document.querySelector("main").textContent.replace(/\s+/g, "").length, dead: [...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute("href")).join(" ") });
+  for (const k of all) {
+    const path = k ? `/${k}/` : "/";
+    await p.goto(URL0 + path.slice(1) + "?noscript");
+    const plain = await p.evaluate(told);
+    await p.addScriptTag({ content: axe });
+    for (const v of await p.evaluate(async () => (await axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"], rules: { "color-contrast": { enabled: false } }, resultTypes: ["violations"] })).violations.map(v => [`${v.help} [${v.id}]`, v.nodes[0].html.slice(0, 110)]))) fail(v[0], `${path} without the script: ${v[1]}`);
+    await q.goto(URL0 + path.slice(1));
+    const live = await q.evaluate(told);
+    if (new URL(live.canonical).pathname !== path || plain.canonical !== live.canonical) fail("a page names another address as its own", path);
+    if (plain.title !== live.title || plain.heads !== live.heads || Math.abs(plain.chars - live.chars) > 50) fail("a page reads differently without the script; was site/prerender.mjs run?", `${path}: ${plain.title} (${plain.chars}) / ${live.title} (${live.chars})`);
+    if (plain.mains !== 1 || live.mains !== 1) fail("a page needs exactly one <main>", path);
+    if (live.dead || plain.dead) fail("a link is not a real address", `${path}: ${(live.dead || plain.dead).slice(0, 100)}`);
+    await q.goto(URL0 + "#/" + k);                     // an address shared before pages had their own
+    if (new URL(q.url()).pathname !== path) fail("an old # address does not lead to its page", `#/${k} gives ${q.url()}`);
+  }
+  await q.goto("about:blank");
+  await q.goto(URL0 + "#" + await q.goto(URL0 + "tried/cards/").then(() => q.evaluate(() => "test-" + TESTS[3].slug)));
+  await q.reload();
+  if (new URL(q.url()).pathname !== "/tried/cards/" || !/card by card/.test(await q.title())) fail("an old # address does not lead to its page", `a test card gives ${q.url()}`);
+}
+
 async function missing() {
   const p = await (await b.newContext({ bypassCSP: true })).newPage();
   await p.goto(URL0 + "404.html");
@@ -254,14 +288,25 @@ async function missing() {
 }
 
 try {
-  await Promise.all([look("light", 1280), look("dark", 1280), look("light", 320), spacing(1280), spacing(320), keys(0, 2, 1280), keys(1, 2, 1280), keys(0, 2, 320), keys(1, 2, 320), ...(MODE === "--site" ? [missing()] : [])]);
+  await Promise.all([look("light", 1280), look("dark", 1280), look("light", 320), spacing(1280), spacing(320), keys(0, 2, 1280), keys(1, 2, 1280), keys(0, 2, 320), keys(1, 2, 320), ...(MODE === "--site" ? [missing(), addresses(URL0)] : [])]);
 } catch (e) { fail("the check itself stopped", e.message.split("\n")[0]); }
 await b.close();
 server.close();
 
 if (MODE === "--self-test") {
+  const spoiled = { "/legend/": t => t.replace(/<link rel="canonical"[^>]*>/, '<link rel="canonical" href="https://bealecipher.com/">'), "/verdict/": t => t.replace(/<div id="finished">[^]*?<\/main>/, '<div id="finished"><main><h2>x</h2></main>'),
+    "/alphabet/": t => t.replace('<div id="finished">', '<div id="finished"><main></main><a href="#nowhere">x</a>'), "/digs/": t => t.replaceAll('find(location.pathname) || [null]', '[null]').replaceAll('h && find(h)', 'null') };
+  const built = existsSync(join(SITE, "sitemap.xml"));
+  if (built) {
+    const [s, url] = await serve(true, null, (t, p) => p === "/" ? t.replaceAll("h && find(h)", "null") : spoiled[p] ? spoiled[p](t) : t), b0 = b;
+    b = await chromium.launch({ executablePath: browser(), args: ["--no-sandbox"] });
+    await addresses(url, ["legend", "verdict", "alphabet", "digs"]);
+    await b.close(); s.close(); b = b0;
+  }
   const got = [...bad.keys()], results = PLANTS.map(([name, rx]) => [name, got.some(x => rx.test(x))]);
   for (const [name, text] of [["source: picture without alt", "<img src=a>"], ["source: clickable div", '<div onclick="x()">'], ["source: tabindex 3", '<b tabindex="3">'], ["source: zoom blocked", "user-scalable=no"], ["source: video starts by itself", "<video src=a autoplay>"]]) results.push([name, source(text).length === 1]);
+  if (built) for (const [name, rx] of [["website: a page that names another address", /names another address/], ["website: no finished text", /without the script/], ["website: two mains", /exactly one <main>/], ["website: a link with no address", /not a real address/], ["website: an old address that goes nowhere", /old # address/]]) results.push([name, got.some(x => rx.test(x))]);
+  else console.log("not tried: the faults in the website's own addresses; build it first (site/build.py, site/prerender.mjs)");
   results.push(["page not rebuilt", stale("a\nnew line", "a")]);
   results.forEach(([name, ok]) => console.log(`${ok ? "caught" : "MISSED"}  ${name}`));
   const missed = results.filter(x => !x[1]).length;

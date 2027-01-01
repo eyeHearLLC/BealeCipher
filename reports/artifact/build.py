@@ -1,4 +1,4 @@
-"""Build the published Beale page: insert beale_data.json and test_details.json into beale_template.html.
+"""Build the published Beale page: insert pages.json (titles and descriptions), beale_data.json and test_details.json into beale_template.html.
 
     .venv/bin/python reports/artifact/build.py   -> reports/artifact/beale_ciphers.html (+ copy at reports/beale_ciphers_page.html)
                                                  -> data/derived/page_preview/index.html, the complete document: preview it, publish it
@@ -29,6 +29,26 @@ out = tpl.replace("/*DATA*/null", json.dumps(data, separators=(",", ":")), 1)
 # dig map basemap (beale/digmap_build.py)
 assert "/*DIGMAP*/null" in out, "template is missing the /*DIGMAP*/null placeholder"
 out = out.replace("/*DIGMAP*/null", (HERE / "digmap_layers.json").read_text().strip(), 1)
+
+# ---- the ciphers in full: the page's numbers and the decoded message must be the project's own ----------------------------
+ciphers = json.loads((HERE.parents[1] / "data/ciphers.json").read_text())
+assert (data["B1"], data["B2"], data["B3"]) == (ciphers["b1"], ciphers["b2"]["emended"], ciphers["b3"]), "beale_data.json is not data/ciphers.json; run make_data.py"
+printed = ciphers["b2"]["as_printed"]
+assert data["B2"] == printed[:570] + [10, 8] + printed[571:589] + [138] + printed[590:665] + [40] + printed[666:] and (printed[570], printed[589], printed[665]) == (108, 188, 440), "the page names other misprints in Cipher 2"
+message = re.sub(r"[^a-z]", "", re.search(r'id="b2-message">(.*?)</blockquote>', tpl, re.S).group(1).lower())
+wrong = [(i, n) for i, n in enumerate(data["B2"], 1) if data["letters"][n - 1] != message[i - 1]]
+assert len(message) == len(data["B2"]) and wrong == [(223, 84), (531, 53), (702, 84), (723, 96)], f"the decoded message does not fit Cipher 2: {wrong}"
+
+# ---- each page's title and description for search engines (pages.json), by route ------------------------------------------
+pages = json.loads((HERE / "pages.json").read_text())
+routes = [""]
+for view, body in re.findall(r'<section class="view[^>]*data-view="([^"]+)"(.*?)</section>\n', tpl, re.S):
+    routes += [view if p == "main" else f"{view}/{p}" for p in re.findall(r'<div class="page(?: sub)?" data-page="([^"]+)"', body)]
+assert list(pages) == routes, f"pages.json and the template name different pages, or in another order: {set(pages) ^ set(routes)}"
+for what in (0, 1):
+    assert len({p[what] for p in pages.values()}) == len(pages), "two pages share a title or a description in pages.json"
+assert "/*PAGES*/null" in out, "template is missing the /*PAGES*/null placeholder"
+out = out.replace("/*PAGES*/null", json.dumps(pages, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"), 1)
 
 # ---- card details -------------------------------------------------------------------------------
 ALLOWED = ("em", "strong", "code", "sub", "sup")

@@ -251,6 +251,7 @@ th.n{text-align:right}
 .dec-nav button[aria-disabled="true"]{opacity:.4;cursor:default}
 .dec-nav .grow{flex:1}
 .stream{font:400 .92rem/1.8 var(--mono);letter-spacing:.07em;overflow-wrap:anywhere;color:var(--muted);margin:0;padding:1rem;background:var(--sheet-2);border:1px solid var(--rule)}
+.nums{font-family:var(--mono);color:var(--ink);overflow-wrap:break-word}
 .stream .run{color:var(--ink);background:var(--hi);box-shadow:0 0 0 2px var(--hi);font-weight:700}
 .stream .win{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.25em}
 .stream .step{color:var(--ink);font-weight:700}
@@ -670,6 +671,7 @@ footer.site p{max-width:86ch}
       <article class="gcard" style="--c:var(--b2)"><div class="top"><span class="sw"></span><span class="eyebrow">Cipher 2</span></div><h3>What is buried</h3><div class="meta"><span class="num">763 numbers</span><span class="state read">Read in 1885</span></div></article>
       <article class="gcard" style="--c:var(--b3)"><div class="top"><span class="sw"></span><span class="eyebrow">Cipher 3</span></div><h3>Who it belongs to</h3><div class="meta"><span class="num">618 numbers</span><span class="state">Unread</span></div></article>
     </div>
+    <p><a href="#/book-cipher/text">Read all three in full, with the decoded message</a></p>
   </div>
 </section>
 
@@ -805,6 +807,28 @@ footer.site p{max-width:86ch}
     <p>There is a wrinkle. Beale numbered the Declaration by hand, and he slipped. He counted hyphenated words like <em>self-evident</em> as two words, skipped a few words in places, and wrote one of his every-tenth-word markers twice. Count the Declaration the normal way and much of Cipher 2 turns to gibberish. I rebuilt Beale's own numbering from the markers printed in the pamphlet, and it reads almost perfectly. The markers alone give 738 of 763 numbers. Fitting the last gaps to Cipher 2 itself, and correcting three misprints, gives 759.</p>
     <div class="bigstat"><span class="v num">759<small>/763</small></span><span class="l">numbers of Cipher 2 decode correctly with Beale's own numbering. The four misses are Beale's own encoding errors.</span></div>
   </div>
+</div>
+<div class="page sub" data-page="text" data-label="The three ciphers in full" data-blurb="Every number of all three ciphers, and the whole decoded message." hidden>
+<div class="deep-page">
+      <div class="deep-body">
+        <h4>Cipher 2, decoded</h4>
+        <p>This is the whole message, word for word. The cipher has no spaces or punctuation, so I added both.</p>
+        <blockquote class="plain" id="b2-message">I have deposited in the county of Bedford, about four miles from Buford's, in an excavation or vault, six feet below the surface of the ground, the following articles, belonging jointly to the parties whose names are given in number three, herewith. The first deposit consisted of ten hundred and fourteen pounds of gold, and thirty-eight hundred and twelve pounds of silver, deposited Nov. eighteen nineteen. The second was made Dec. eighteen twenty-one, and consisted of nineteen hundred and seven pounds of gold, and twelve hundred and eighty-eight of silver; also jewels, obtained in St. Louis in exchange to save transportation, and valued at thirteen thousand dollars. The above is securely packed in iron pots, with iron covers. The vault is roughly lined with stone, and the vessels rest on solid stone, and are covered with others. Paper number one describes the exact locality of the vault, so that no difficulty will be had in finding it.</blockquote>
+        <p>Four of the 763 numbers give a wrong letter, which I corrected above. Read strictly, the cipher says <em>consistcd</em>, <em>rhousand</em>, <em>thc exact</em> and <em>varlt</em>. These look like the encoder's own slips.</p>
+        <h4 id="numbers-1">Cipher 1: 520 numbers, unread</h4>
+        <p>The pamphlet says it gives the exact place of the vault. Nobody has shown a reading that holds up. Decoded with the Declaration it is gibberish, apart from <a href="#/alphabet">a hidden run of the alphabet</a>.</p>
+        <p class="nums" id="nums-B1"></p>
+        <h4 id="numbers-2">Cipher 2: 763 numbers, read</h4>
+        <p>It lists what was buried. To read it, number the words of the Declaration of Independence the way Beale did and take each word's first letter. <a href="#/book-cipher">Try it here</a>, and see <a href="#/book-cipher/numbers">where his count slips</a>.</p>
+        <p class="nums" id="nums-B2"></p>
+        <p>I corrected three misprints that the message itself gives away. The pamphlet prints 108 where the 571st and 572nd numbers should be 10, 8; it prints 188 for the 591st, which should be 138; and 440 for the 667th, which should be 40. Counted as printed, there are 762 numbers.</p>
+        <h4 id="numbers-3">Cipher 3: 618 numbers, unread</h4>
+        <p>The pamphlet says it names Beale's party, their relatives and where they lived. I have <a href="#/cipher3">doubts about that</a>.</p>
+        <p class="nums" id="nums-B3"></p>
+        <h4>Where these come from</h4>
+        <p>The numbers are from the 1885 pamphlet, <em>The Beale Papers</em>, through the Wikisource transcription and scan. <a href="#/legend/numbers">How I checked them</a>. The same numbers are in <a href="https://github.com/eyeHearLLC/BealeCipher/blob/main/data/ciphers.json" rel="noopener" target="_blank">one data file</a> for anyone who wants to work on them.</p>
+      </div>
+</div>
 </div>
 <div class="page sub" data-page="numbers" data-label="Beale's counting quirks and who else got here" data-blurb="The hyphen rule, the ten-word markers and independent confirmations." hidden>
 <div class="deep-page">
@@ -1459,7 +1483,10 @@ footer.site p{max-width:86ch}
 <script>
 const D = /*DATA*/null;
 const SVGNS = "http://www.w3.org/2000/svg";
-const $ = (s, r = document) => r.querySelector(s);
+const PAGES = /*PAGES*/null;     // pages.json: each page's title and description for search engines, by route
+const PATHS = false;             // the website gives every page its own address (site/build.py sets this to true); elsewhere the pages are #/ addresses
+const attic = document.createDocumentFragment();   // pages not on show wait here, outside the document, so each address holds its own page alone
+const $ = (s, r = document) => r.querySelector(s) || (r === document ? attic.querySelector(s) : null);
 function S(tag, attrs, parent) { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
 function H(tag, attrs, parent, html) { const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (html != null) e.innerHTML = html; if (parent) parent.appendChild(e); return e; }
 const fmt = n => n.toLocaleString("en-US");
@@ -1531,6 +1558,9 @@ function bindTip(el, html) {
   jump.addEventListener("click", () => { off = 186; render(); });
   render();
 })();
+
+/* ---------- the three ciphers in full ---------- */
+["B1", "B2", "B3"].forEach(k => { $("#nums-" + k).textContent = D[k].join(", "); });
 
 /* ---------- Cipher 1 stream with steps ---------- */
 (function b1() {
@@ -1908,7 +1938,7 @@ const METHODS = /*METHODS*/null || { registry: {}, cards: {} };
     H("button", { type: "button", "data-go": nx }, nav, `<small>Next →</small>${TESTS[nx].t}`);
     body.scrollTop = 0;
   }
-  const setHash = h => { try { if (location.protocol === "data:") return; if (h) { if (location.hash !== "#" + h) location.hash = h; } else if (/^#test-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search + "#/tried/cards"); } catch (e) {} };
+  const setHash = h => { try { if (location.protocol === "data:") return; if (h) { if (location.hash !== "#" + h) location.hash = h; } else if (/^#test-/.test(location.hash)) history.replaceState(null, "", PATHS ? "/tried/cards/" : location.pathname + location.search + "#/tried/cards"); } catch (e) {} };
   function open(i) {
     if (!(i >= 0 && i < TESTS.length)) return;
     const inside = dlg.open && body.contains(document.activeElement);   // the button just pressed is about to be replaced
@@ -3304,6 +3334,7 @@ const DIGS = [
   const LEADS = {
     "legend/context": "What a reader of 1885 would have made of the pamphlet: what it cost, which treasure ciphers were already in print, how it was received, and how far I looked.",
     "legend/numbers": "The story's figures in one place: how much treasure the pamphlet says was buried and when, the timeline of events, how big each cipher is, and how I checked that the numbers I work from match the 1885 pamphlet.",
+    "book-cipher/text": "All the numbers in the three Beale ciphers, ready to copy, and the full message hidden in Cipher 2. Ciphers 1 and 3 have never been read.",
     "book-cipher/numbers": "Beale made a few counting slips when he numbered the Declaration by hand, such as counting a hyphenated word as two words. This page lists them, and shows that other people who worked on Cipher 2 got the same answer I did.",
     "alphabet/numbers": "The first part of Cipher 1 contains the alphabet in order, a to o, seventeen letters. This page shows how unlikely that is by chance, and what else I tried to explain it away.",
     "cipher3/pairs": "In real writing the same pair of letters keeps turning up, so the same pair of numbers repeats. Cipher 3 almost never repeats a pair: twice in 618 numbers, where an encoder who reuses numbers the way Cipher 2 does would repeat 30 or more. This page shows the comparison.",
@@ -3445,26 +3476,61 @@ const DIGS = [
   film.addEventListener("error", () => { if (av1) { av1 = false; setFilm(vid, part, playing, film.currentTime); return; } $("#film-note").textContent = "The video did not load. Reload the page to try again."; });
 
   // routing
-  const suffix = " · The Beale Ciphers";
+  const main = $("main"), owner = new Map(), parts = new Map(views.map(v => [v, [...v.querySelectorAll(":scope > .folder > .page")]]));
+  parts.forEach((ps, v) => ps.forEach(p => owner.set(p, v)));
+  const key = (v, pid) => v ? v.dataset.view + (pid && pid !== "main" ? "/" + pid : "") : "", path = k => k ? `/${k}/` : "/";
   function show(v, pid, target) {
     if (v) { hush(); $("#film-said").hidden = true; $("#film-v").pause(); }
-    home.hidden = !!v; views.forEach(x => x.hidden = x !== v);
-    if (v) v.querySelectorAll(":scope > .folder > .page").forEach(p => p.hidden = p.dataset.page !== (pid || "main"));
-    const pg = v && v.querySelector(`:scope > .folder > .page[data-page="${pid || "main"}"]`);
-    document.title = (v ? (pg && pg.dataset.label ? pg.dataset.label + " · " : "") + label(v) : "The Beale Ciphers") + (v ? suffix : "");
-    hideTip(); say("");
+    say("");
+    const on = v || home, pg = v && parts.get(v).find(p => p.dataset.page === (pid || "main")), k = key(v, pid);
+    [home, ...views].forEach(x => { x.hidden = x !== on; if (x !== on) attic.append(x); });
+    if (v) { parts.get(v).forEach(p => { p.hidden = p !== pg; if (p !== pg) attic.append(p); }); if (!pg.parentElement) v.querySelector(":scope > .folder").append(pg); }
+    if (!on.parentElement) main.insertBefore(on, $("#say"));
+    shown = on; document.title = PAGES[k][0];
+    if (PATHS) { webLinks(); const c = $("link[rel=canonical]"); c.href = new URL(path(k), c.href); $("meta[name=description]").content = PAGES[k][1]; }
+    hideTip();
     if (target && !target.closest("[hidden]")) target.scrollIntoView(); else scrollTo(0, 0);
     if (!target) { const h = v ? (pg.querySelector(".pg-title, h2, h3")) : $("h1"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } }
   }
+  // what an address shows: [folder or null for the home page, page, element to go to]
+  function find(h) {
+    if (h === "/" || h === "top") return [null];
+    if (/^test-/.test(h)) return [byId.tried, "cards"];
+    if (h[0] === "/") { const [vid, pid] = h.split("/").filter(Boolean), v = byId[vid]; return v && [v, parts.get(v).some(p => p.dataset.page === pid) ? pid : "main"]; }
+    const el = document.getElementById(h) || attic.getElementById(h); if (!el) return;
+    if (el === home || el.closest("#home")) return [null, null, el];
+    const p = el.closest(".page"), v = p ? owner.get(p) : el.closest("section.view");
+    return v && [v, el === v || !p ? "main" : p.dataset.page, el === v ? null : el];
+  }
+  // on the website: every link to a page here is a real address, which search engines and "open in a new tab" need
+  function webLinks() {
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      const h = a.getAttribute("href").slice(1), to = find(h); if (to) a.setAttribute("href", path(key(to[0], to[1])) + (to[2] || /^test-/.test(h) ? "#" + h : ""));
+    });
+  }
+  let at = null, shown;
   function route() {
-    const h = decodeURIComponent(location.hash.replace(/^#/, ""));
-    if (!h || h === "/" || h === "top") return show(null);
-    if (/^test-/.test(h)) { const v = byId.tried; if (home.hidden && !v.hidden) return; return show(v, "cards"); }
-    if (h[0] === "/") { const [vid, pid] = h.slice(1).split("/"); const v = byId[vid]; if (!v) return show(null); return show(v, pagesOf(v).some(p => p.dataset.page === pid) ? pid : "main"); }
-    const el = document.getElementById(h); if (!el) return show(null);
-    if (el === home || el.closest("#home")) return show(null, null, el);
-    const v = el.closest("section.view"); if (!v) return show(null);
-    const p = el.closest(".page"); show(v, el === v ? "main" : p ? p.dataset.page : "main", el === v ? null : el);
+    const h = decodeURIComponent(location.hash.slice(1)), now = location.pathname + location.hash;
+    if (now === at) return;      // one move can send two events
+    at = now;
+    const byHash = h && find(h), [v, pid, el] = byHash || PATHS && find(location.pathname) || [null], test = /^test-/.test(h);
+    if (!test && $("#tfile").open) $("#tfile").close();
+    if (test && shown === v) return;
+    show(v, pid, el);
+    if (PATHS) {                 // an old #/ address, or one for a part of another page, becomes that page's own
+      const own = path(key(v, pid)) + (byHash && (test || el) ? "#" + h : "");
+      if (now !== own) { history.replaceState(null, "", own); at = own; }
+    }
+  }
+  if (PATHS) {
+    addEventListener("popstate", route);
+    document.addEventListener("click", e => {
+      const a = e.target.closest && e.target.closest("a[href]");
+      if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.origin !== location.origin) return;
+      const k = a.pathname.replace(/^\/|\/$/g, ""); if (!Object.hasOwn(PAGES, k)) return;
+      e.preventDefault(); if (a.href !== location.href) history.pushState(null, "", a.href);
+      at = null; route();
+    });
   }
   addEventListener("hashchange", route);
   route();
