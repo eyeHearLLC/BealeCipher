@@ -42,6 +42,7 @@ try {
       const keep = [document.querySelector("main"), document.querySelector("footer.site")].map(e => e.cloneNode(true));
       for (const e of keep) {
         e.querySelectorAll("video").forEach(v => v.removeAttribute("src"));           // the live page loads the film, once
+        e.querySelectorAll(".strings").forEach(s => s.replaceChildren());             // drawn to fit each screen; drawn here they would differ from one computer to the next
         e.querySelectorAll("[tabindex='-1']").forEach(h => h.removeAttribute("tabindex"));
       }
       return keep.map(e => e.outerHTML).join("\n");

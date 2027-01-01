@@ -157,6 +157,8 @@ const PLANTS = [
   ["a number glued to a name", /read as one word/, () => add("<button type=button>All<span>56</span></button>")],
   ["a search that says nothing", /does not say how many/, () => document.querySelector("#say").removeAttribute("role")],
   ["a search count that comes too soon", /too soon after typing/, () => document.addEventListener("input", () => setTimeout(() => { document.querySelector("#say").textContent = "Showing 1"; }, 1000))],
+  ["a second main heading", /one main heading/, () => add("<h1>x</h1>")],
+  ["a heading that skips a level", /skips a level/, () => add("<h1>x</h1><h3>y</h3>")],
   ["an error in the script", /page's script/, () => setTimeout(() => { throw Error("planted"); })],
 ];
 async function open_(colorScheme, width) {
@@ -189,12 +191,14 @@ async function look(scheme, width) {
     await unfold(p);
     const found = await p.evaluate(async () => {
       const r = await axe.run(document, { runOnly: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"], rules: { "color-contrast": { enabled: false } }, resultTypes: ["violations"] });
-      return { axe: r.violations.flatMap(v => v.nodes.map(n => [`${v.help} [${v.id}]`, n.html.slice(0, 110)])), contrast: A.contrast(), loose: A.loose(), wide: document.documentElement.scrollWidth - innerWidth,
+      return { axe: r.violations.flatMap(v => v.nodes.map(n => [`${v.help} [${v.id}]`, n.html.slice(0, 110)])), contrast: A.contrast(), loose: A.loose(), heads: [...document.querySelectorAll("main :is(h1,h2,h3,h4,h5,h6)")].filter(e => e.checkVisibility()).map(e => [+(e.getAttribute("aria-level") || e.tagName[1]), e.textContent.slice(0, 40)]), wide: document.documentElement.scrollWidth - innerWidth,
         glued: [...document.querySelectorAll("button > *, a > *")].filter(e => /\w$/.test(e.previousSibling?.nodeType === 3 ? e.previousSibling.data : "") && /^\d/.test(e.textContent) && e.checkVisibility()).map(e => e.parentElement.textContent) };
     });
     for (const [what, where] of found.axe) fail(what, `${r} (${at}): ${where}`);
     for (const x of found.contrast) fail("text too faint for its background (1.4.3)", `${r} (${at}): ${x}`);
     for (const x of found.loose) fail("a label or description points to nothing (1.3.1)", `${r} (${at}): ${x}`);
+    if (found.heads[0]?.[0] !== 1 || found.heads.filter(h => h[0] === 1).length !== 1) fail("a page needs one main heading, its title, before the others (1.3.1)", `${r} (${at}): ${found.heads.filter(h => h[0] === 1).map(h => h[1]).join(" and ") || "none"}`);
+    found.heads.forEach((h, i) => { if (i && h[0] > found.heads[i - 1][0] + 1) fail("a heading skips a level (1.3.1)", `${r} (${at}): ${h[1]}`); });
     for (const x of found.glued) fail("a name and its number are read as one word (4.1.2)", `${r} (${at}): ${x}`);
     if (found.wide > 0) fail("the page scrolls sideways (1.4.10)", `${r} (${at}): ${found.wide} px`);
   }

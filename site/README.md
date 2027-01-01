@@ -56,6 +56,7 @@ Search engines list addresses, not pages behind a `#`. So every page has its own
 
 - **Title and description:** `../reports/artifact/pages.json`, one pair per page; `build.py` stops if a page has none or two are alike. Write them for a person choosing a result: what the page answers, and never more than the page itself says.
 - **Finished text:** the script draws most lists and charts, and not every search engine runs scripts. `prerender.mjs` opens each page in a browser and stores what it shows. The script puts the live page in its place as it starts.
+- **One main heading per page:** each page's title is its `h1`, and the headings below it are `h2`. `access.mjs` checks that no page lacks one and no level is skipped.
 - **Each address holds its own page alone.** The script keeps the other pages outside the document, so search engines do not see 37 copies of one long text.
 - **Old `#/` addresses** still work and turn into the new ones. Don't rename a `data-view` or `data-page`: that breaks links other sites have made.
 - `access.mjs --site` checks all of this before each upload, and `check.py` on the live site.

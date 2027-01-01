@@ -45,7 +45,7 @@
 body{margin:0;background:var(--desk);color:var(--ink);font:400 1.02rem/1.7 var(--body);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:.18em}
 a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-:is(h1,h2,h3,.pg-title)[tabindex="-1"]:focus-visible{outline:none}
+h1[tabindex="-1"]:focus-visible{outline:none}
 .gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .col{max-width:68ch;margin-inline:auto}
 .wide{max-width:1080px;margin-inline:auto}
@@ -159,7 +159,7 @@ em{font-style:italic}
 .ch-head{display:grid;gap:.5rem;margin-bottom:1.6rem}
 .ch-num{font:400 .95rem/1 var(--type);letter-spacing:.16em;color:var(--accent)}
 .ch-num::before{content:"Section "}
-.chapter h2{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.08;letter-spacing:-.005em}
+.chapter h1:where(:not(.pg-title,[id^="g-"])){font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.08;letter-spacing:-.005em}
 .chapter p{margin:0 0 1.1em}
 .lede{font-size:1.15rem;line-height:1.62}
 .callout{position:relative;display:grid;gap:.4rem;margin:2rem 0;padding:1.3rem 1.2rem 1rem;background:var(--sheet);box-shadow:0 3px 10px var(--shadow);transform:rotate(.3deg)}
@@ -197,8 +197,8 @@ details.deep > summary .hint{margin-left:auto;text-transform:none;letter-spacing
   background-image:linear-gradient(180deg,transparent var(--r0),color-mix(in srgb,var(--rule) 45%,transparent) var(--r0),color-mix(in srgb,var(--rule) 45%,transparent) calc(var(--r0) + 1px),transparent calc(var(--r0) + 1px));background-size:100% var(--ln)}
 .deep-body p{margin:0 0 var(--ln)}
 .deep-body>:last-child{margin-bottom:0}
-.deep-body h4{font:700 .88rem/var(--ln) var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--ink);margin:var(--ln) 0 0}
-.deep-body>h4:first-child{margin-top:0}
+.deep-body h2{font:700 .88rem/var(--ln) var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--ink);margin:var(--ln) 0 0}
+.deep-body>h2:first-child{margin-top:0}
 .deep-body ul{padding-left:1.2rem;margin:0 0 var(--ln)}
 .deep-body li{margin:0}
 .deep-body li::marker{color:var(--accent)}
@@ -209,7 +209,7 @@ details.deep > summary .hint{margin-left:auto;text-transform:none;letter-spacing
 .deep-body th{font-size:.76rem;background:linear-gradient(180deg,transparent var(--r0),var(--ink-2) var(--r0),var(--ink-2) calc(var(--r0) + 2px),transparent calc(var(--r0) + 2px)) 0 100%/100% var(--ln) no-repeat}
 .fp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));grid-auto-rows:minmax(calc(var(--ln)*9),auto);gap:var(--ln) 1rem;margin:0 0 var(--ln)}
 .fp{background:var(--sheet-2);padding:.6rem .9rem;overflow:hidden;box-shadow:0 2px 6px var(--shadow);border-top:4px solid var(--b3);line-height:1.4;color:var(--ink)}
-.fp h5{font:700 .86rem/1.3 var(--mono);margin:0 0 .5rem;color:var(--ink)}
+.fp h2{font:700 .86rem/1.3 var(--mono);margin:0 0 .5rem;color:var(--ink);text-transform:none;letter-spacing:normal}
 .fpn{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
 .fpn div{display:grid;gap:.1rem}
 .fpn b{font:400 1.5rem/1.1 var(--type);font-variant-numeric:tabular-nums}
@@ -304,7 +304,7 @@ th.n{text-align:right}
   clip-path:polygon(18px 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%,0 18px)}
 .lcard::before{content:"";position:absolute;left:50%;top:.6rem;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--folder);box-shadow:0 0 0 3px var(--clip)}
 .lcard .grp{font:400 .72rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:.4rem}
-.lcard h4{font:400 1.08rem/1.3 var(--type)}
+.lcard h2{font:400 1.08rem/1.3 var(--type)}
 .lcard p{margin:0;font-size:.9rem;color:var(--ink-2)}
 .pill{display:inline-flex;align-items:center;gap:.4rem;justify-self:start;font:400 .82rem/1 var(--type);letter-spacing:.1em;text-transform:uppercase;padding:.32rem .55rem .24rem;border:2px solid currentColor;color:var(--accent);white-space:nowrap}
 .lcard .pill{transform:rotate(-3deg);margin-top:.25rem}
@@ -462,7 +462,7 @@ th.n{text-align:right}
 .toc{display:flex;flex-wrap:wrap;gap:.4rem}
 .toc a{font:400 .8rem/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:.5rem .7rem;border:1px solid var(--line);background:var(--sheet);color:var(--ink);text-decoration:none}
 .toc a:hover{border-color:var(--accent);color:var(--accent)}
-.guide h3{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:3rem 0 1rem;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+.guide h1:where(.pg-title,[id^="g-"]){font-size:clamp(1.5rem,3.4vw,2.1rem);margin:3rem 0 1rem;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
 dl.gloss{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px;margin:0}
 dl.gloss > div{background:var(--sheet);padding:.9rem 1rem 1rem;box-shadow:0 2px 6px var(--shadow);
   background-image:linear-gradient(180deg,transparent 2.6rem,var(--accent) 2.6rem,var(--accent) calc(2.6rem + 1px),transparent calc(2.6rem + 1px))}
@@ -504,7 +504,7 @@ ol.steps li strong{font-weight:700}
 .idx{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;align-items:start}
 .icard{position:relative;background:var(--sheet);padding:.85rem 1rem 1rem;box-shadow:0 2px 6px var(--shadow);display:grid;gap:.45rem;align-content:start;min-width:0}
 .icard .kind{font:400 .7rem/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.icard h4{font:400 1.06rem/1.3 var(--type);color:var(--ink);padding-bottom:.4rem;border-bottom:1px solid var(--accent);overflow-wrap:anywhere}
+.icard h2{font:400 1.06rem/1.3 var(--type);color:var(--ink);padding-bottom:.4rem;border-bottom:1px solid var(--accent);overflow-wrap:anywhere}
 .icard .who{font:400 .8rem/1.45 var(--mono);color:var(--ink-2)}
 .icard p{margin:0;font-size:.89rem;line-height:1.5;color:var(--ink-2)}
 .icard p b{font-weight:700;color:var(--ink)}
@@ -549,7 +549,8 @@ footer.site p{max-width:86ch}
 .page.sub>.deep-page,.page.sub>.col,.page.sub>.wide{margin-inline:auto}
 .deep-page .deep-body{margin:0 auto;max-width:880px}
 .inside{margin:2.4rem auto 0;max-width:68ch;padding-top:1.4rem;border-top:2px dashed var(--line)}
-.inside h3{font:400 .9rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:0 0 .9rem}
+.inside h2{font:400 .9rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:0 0 .9rem}
+.guide .inside h2{padding-bottom:.4rem;border-bottom:1px solid var(--line)}
 .inside ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
 .inside a{display:grid;grid-template-columns:1fr auto;gap:.1rem .8rem;align-items:baseline;background:var(--sheet);padding:.8rem 1rem;color:var(--ink);text-decoration:none;border-left:4px solid var(--accent);box-shadow:0 2px 6px var(--shadow)}
 .inside a:hover b{color:var(--accent)}
@@ -574,7 +575,7 @@ footer.site p{max-width:86ch}
 .page.sub.t-wide>.crumbs{max-width:1080px;margin-inline:auto}
 .page.sub.t-wide .wide>.lead-plain{max-width:44.4rem;margin-inline:0}
 .view .folder:focus{outline:none}
-.view h2:focus,.view .pg-title:focus{outline:none}
+.view h1:focus{outline:none}
 @media (max-width:560px){.pager a{max-width:100%}}
 
 /* dig map (Section I and Appendix C) */
@@ -688,7 +689,7 @@ footer.site p{max-width:86ch}
   <div class="folder wide" data-tab="FILE 1885-B · SECTION I">
 <div class="page" data-page="main">
   <div class="col">
-    <div class="ch-head"><span class="ch-num">I</span><h2>A box left at a Lynchburg hotel</h2></div>
+    <div class="ch-head"><span class="ch-num">I</span><h1>A box left at a Lynchburg hotel</h1></div>
     <p class="lede">The pamphlet, called <em>The Beale Papers</em>, tells the story like this.</p>
     <p>In January 1820 a tall, dark stranger named Thomas J. Beale checked into the Washington Hotel in Lynchburg, run by Robert Morriss, and stayed the winter. He returned in 1822. Before heading west again he handed Morriss a locked box and asked him to keep it safe. Beale never came back.</p>
     <p>Morriss opened the box in 1845. Inside were letters and three sheets covered in numbers. The letters said that Beale and a party of about thirty men had found gold in a ravine some 250 or 300 miles north of Santa Fé, carried it back to Virginia, and buried it. The numbers would say where it was, what it was, and who was owed a share.</p>
@@ -696,7 +697,7 @@ footer.site p{max-width:86ch}
     <blockquote class="plain">“I have deposited, in the county of Bedford, about four miles from Buford's, in an excavation or vault, six feet below the surface of the ground, the following articles…”<footer>The opening of Cipher 2, as decoded</footer></blockquote>
     <p>People have been digging around Bedford County ever since; <a href="#digs">Appendix C lists every dig I could document</a>. Nobody has found anything.</p>
     <figure class="digmap" data-digmap></figure>
-    <h3 style="font-size:1.6rem;margin:2rem 0 .6rem">How it looked in 1885</h3>
+    <h2 style="font-size:1.6rem;margin:2rem 0 .6rem">How it looked in 1885</h2>
     <p>Little in the pamphlet was new to its readers. From December 1883, newspapers had carried a tale, told as true, of silver hidden near Jasper, New York, its place written in a cipher nobody could read. A Virginia paper ran it in May 1884. Magazine stories had been printing treasure ciphers since 1869, and then giving the answer.</p>
     <p>What I have not found any earlier is a publication that presents a treasure cipher as real and leaves it for the buyer to solve. The price stood out too, at more than three times the usual for so thin a pamphlet. So the story could have been invented in Lynchburg in the 1880s from parts already in print. That does not show that it was. <a href="#/legend/context">The pamphlet in its own time</a> has the evidence.</p>
   </div>
@@ -704,7 +705,7 @@ footer.site p{max-width:86ch}
 <div class="page sub" data-page="context" data-label="The pamphlet in its own time" data-blurb="What it cost, the treasure ciphers already in print, and how it was received." hidden>
 <div class="deep-page">
       <div class="deep-body">
-        <h4>The price</h4>
+        <h2>The price</h2>
         <p>I looked at 90 American pamphlets of 1875–92 in the Library of Congress, cataloged at 16 to 40 pages. The middle price was 15 cents, and only seven cost fifty cents or more. The thin ones that did cost fifty cents sold visions, know-how or trade secrets.</p>
         <div class="tbl"><table>
           <thead><tr><th>Pamphlet</th><th class="n">Year</th><th class="n">Price</th></tr></thead>
@@ -716,7 +717,7 @@ footer.site p{max-width:86ch}
             <tr><td><em>The Beale Papers</em>, offered again</td><td class="n">1886</td><td class="n">10 cents</td></tr>
           </tbody></table></div>
         <p>The <a href="https://web.archive.org/web/20160712181817im_/http://www.angelfire.com/pro/bealeciphers/Graphics/BealeAd.jpg">1886 advertisement</a> sells “Authentic Statements” about a treasure that “has Never Been Recovered”. It does not mention a cipher.</p>
-        <h4>Treasure ciphers already in print</h4>
+        <h2>Treasure ciphers already in print</h2>
         <div class="tbl"><table>
           <thead><tr><th>When</th><th>Where</th><th>Told&nbsp;as</th><th>The cipher</th></tr></thead>
           <tbody>
@@ -727,13 +728,13 @@ footer.site p{max-width:86ch}
             <tr><td>April 1885</td><td><strong><em>The Beale Papers</em></strong></td><td>True</td><td>Three printed; two left for the buyer to solve</td></tr>
           </tbody></table></div>
         <p>“Link by Link” is the closest in plot. A trusted man holds the cipher, the instructions for reading it are lost, and half the treasure must go to a named daughter. The Jasper tale is the closest told as true, and not everyone believed it: the <em>Corning Journal</em>, from the town in its dateline, called it “a pretty thin hoax” in January 1884. Nothing shows that the pamphlet's author had seen any of these.</p>
-        <h4>The book as a key</h4>
+        <h2>The book as a key</h2>
         <p>Country newspapers, a household recipe book and a detective novel had all explained that a book can be the key to a cipher. Most gave a page, a line and a word. I did not find Beale's exact rule, numbering every word of one text straight through and taking first letters, in use or in print before 1885.</p>
-        <h4>How it was received</h4>
+        <h2>How it was received</h2>
         <p>Two Lynchburg papers are known to have noticed it in April 1885. The <em>Virginian</em>, whose own job office had printed it, told readers to “get a pick and shovel, strike for Bufords, dig, grow rich or starve”. The rival <em>Daily News</em> reported it straight on April 11, calling the story “a remarkable one, full of interest” and voicing neither doubt nor belief. I have not seen either original page: the first comes from <a href="https://web.archive.org/web/20241228125133/https://www.angelfire.com/pro/bealeciphers/Page24.htm">Ron Gervais's transcription</a>, the second from <a href="https://www.treasurenet.com/threads/related-19th-century-news-paper-article.460010/page-2">a clipping posted online</a>, with the paper and date as given by the people who posted it. I know of no letter, diary or complaint from a reader of 1885.</p>
-        <h4>How it was sold</h4>
+        <h2>How it was sold</h2>
         <p>No trade of the time matches it whole. The nearest are the cheap “true” treasure tale and the puzzle sold with a reward, such as the Fifteen Puzzle of 1880. But puzzle sellers promised a prize and said there was an answer. This author promised nothing, said he had failed, sold no shares and charged no fees. That makes a large swindle unlikely. Open entertainment fits badly too, since nothing in the text or the notices lets the reader in on a joke. A sincere account and a small invention sold as fact both fit, and the setting cannot tell them apart.</p>
-        <h4>How far I looked</h4>
+        <h2>How far I looked</h2>
         <p>I searched 41.8 million newspaper articles of 1870–86, 87,866 books dated 1890 or earlier, and earlier papers and magazines online. The newspaper and book searches both caught their test case, Poe's “The Gold-Bug”. Newspapers before 1870, story papers, dime novels and Lynchburg's own papers were barely covered or not covered. The magazine stories turned up late, so there are probably more, and an earlier treasure cipher sold as real may yet be found.</p>
       </div>
 </div>
@@ -741,7 +742,7 @@ footer.site p{max-width:86ch}
 <div class="page sub" data-page="numbers" data-label="The numbers behind the story" data-blurb="Deposit amounts, the timeline, the three ciphers' sizes and how I checked the numbers." hidden>
 <div class="deep-page">
       <div class="deep-body">
-        <h4>What Cipher 2 says was buried</h4>
+        <h2>What Cipher 2 says was buried</h2>
         <div class="tbl"><table>
           <thead><tr><th>Deposit</th><th class="n">Gold (lb)</th><th class="n">Silver (lb)</th><th>Other</th></tr></thead>
           <tbody>
@@ -749,7 +750,7 @@ footer.site p{max-width:86ch}
             <tr><td>December 1821</td><td class="n">1,907</td><td class="n">1,288</td><td>Jewels valued at $13,000</td></tr>
             <tr><td><strong>Total</strong></td><td class="n"><strong>2,921</strong></td><td class="n"><strong>5,100</strong></td><td></td></tr>
           </tbody></table></div>
-        <h4>The story's own timeline</h4>
+        <h2>The story's own timeline</h2>
         <ul>
           <li><strong>Jan 1820</strong>: Beale arrives at Morriss's hotel (Morriss's account, as written down by the narrator).</li>
           <li><strong>Jan 4 and 5, 1822</strong>: dates on two letters from Beale to Morriss; a third is dated St. Louis, May 9, 1822.</li>
@@ -757,7 +758,7 @@ footer.site p{max-width:86ch}
           <li><strong>1845</strong>: Morriss opens it. <strong>1862</strong>: he gives the papers to the narrator.</li>
           <li><strong>1885</strong>: the pamphlet is printed in Lynchburg.</li>
         </ul>
-        <h4>The three ciphers</h4>
+        <h2>The three ciphers</h2>
         <div class="tbl"><table>
           <thead><tr><th><span class="vh">Measure</span></th><th class="n">Numbers</th><th class="n">Different numbers</th><th class="n">Largest</th><th>Claims to hold</th></tr></thead>
           <tbody>
@@ -776,7 +777,7 @@ footer.site p{max-width:86ch}
   <div class="folder wide" data-tab="FILE 1885-B · SECTION II">
 <div class="page" data-page="main">
   <div class="col">
-    <div class="ch-head"><span class="ch-num">II</span><h2>How a book cipher works</h2></div>
+    <div class="ch-head"><span class="ch-num">II</span><h1>How a book cipher works</h1></div>
     <p class="lede">The second sheet was cracked because its maker used a document everyone has: the Declaration of Independence.</p>
     <p>A book cipher hides letters inside a text that both people own. You number the words of the text: 1, 2, 3, and so on. To write a letter, you pick any word that starts with it and write down that word's number. To read the message, you look up each number and keep the first letter.</p>
     <p>Cipher 2 starts with 115. The 115th word of the Declaration is <em>instituted</em>, so the message starts with I. Next comes 73, the word <em>hold</em>, giving H. Then 24, <em>another</em>, giving A. Keep going and the numbers spell out “I have deposited in the county of Bedford…”. Try it below.</p>
@@ -811,21 +812,21 @@ footer.site p{max-width:86ch}
 <div class="page sub" data-page="text" data-label="The three ciphers in full" data-blurb="Every number of all three ciphers, and the whole decoded message." hidden>
 <div class="deep-page">
       <div class="deep-body">
-        <h4>Cipher 2, decoded</h4>
+        <h2>Cipher 2, decoded</h2>
         <p>This is the whole message, word for word. The cipher has no spaces or punctuation, so I added both.</p>
         <blockquote class="plain" id="b2-message">I have deposited in the county of Bedford, about four miles from Buford's, in an excavation or vault, six feet below the surface of the ground, the following articles, belonging jointly to the parties whose names are given in number three, herewith. The first deposit consisted of ten hundred and fourteen pounds of gold, and thirty-eight hundred and twelve pounds of silver, deposited Nov. eighteen nineteen. The second was made Dec. eighteen twenty-one, and consisted of nineteen hundred and seven pounds of gold, and twelve hundred and eighty-eight of silver; also jewels, obtained in St. Louis in exchange to save transportation, and valued at thirteen thousand dollars. The above is securely packed in iron pots, with iron covers. The vault is roughly lined with stone, and the vessels rest on solid stone, and are covered with others. Paper number one describes the exact locality of the vault, so that no difficulty will be had in finding it.</blockquote>
         <p>Four of the 763 numbers give a wrong letter, which I corrected above. Read strictly, the cipher says <em>consistcd</em>, <em>rhousand</em>, <em>thc exact</em> and <em>varlt</em>. These look like the encoder's own slips.</p>
-        <h4 id="numbers-1">Cipher 1: 520 numbers, unread</h4>
+        <h2 id="numbers-1">Cipher 1: 520 numbers, unread</h2>
         <p>The pamphlet says it gives the exact place of the vault. Nobody has shown a reading that holds up. Decoded with the Declaration it is gibberish, apart from <a href="#/alphabet">a hidden run of the alphabet</a>.</p>
         <p class="nums" id="nums-B1"></p>
-        <h4 id="numbers-2">Cipher 2: 763 numbers, read</h4>
+        <h2 id="numbers-2">Cipher 2: 763 numbers, read</h2>
         <p>It lists what was buried. To read it, number the words of the Declaration of Independence the way Beale did and take each word's first letter. <a href="#/book-cipher">Try it here</a>, and see <a href="#/book-cipher/numbers">where his count slips</a>.</p>
         <p class="nums" id="nums-B2"></p>
         <p>I corrected three misprints that the message itself gives away. The pamphlet prints 108 where the 571st and 572nd numbers should be 10, 8; it prints 188 for the 591st, which should be 138; and 440 for the 667th, which should be 40. Counted as printed, there are 762 numbers.</p>
-        <h4 id="numbers-3">Cipher 3: 618 numbers, unread</h4>
+        <h2 id="numbers-3">Cipher 3: 618 numbers, unread</h2>
         <p>The pamphlet says it names Beale's party, their relatives and where they lived. I have <a href="#/cipher3">doubts about that</a>.</p>
         <p class="nums" id="nums-B3"></p>
-        <h4>Where these come from</h4>
+        <h2>Where these come from</h2>
         <p>The numbers are from the 1885 pamphlet, <em>The Beale Papers</em>, through the Wikisource transcription and scan. <a href="#/legend/numbers">How I checked them</a>. The same numbers are in <a href="https://github.com/eyeHearLLC/BealeCipher/blob/main/data/ciphers.json" rel="noopener" target="_blank">one data file</a> for anyone who wants to work on them.</p>
       </div>
 </div>
@@ -833,14 +834,14 @@ footer.site p{max-width:86ch}
 <div class="page sub" data-page="numbers" data-label="Beale's counting quirks and who else got here" data-blurb="The hyphen rule, the ten-word markers and independent confirmations." hidden>
 <div class="deep-page">
       <div class="deep-body">
-        <h4>Beale's counting quirks</h4>
+        <h2>Beale's counting quirks</h2>
         <ul>
           <li>Hyphenated words count as two (<em>self-evident</em> is words 78 and 79). Cipher 2 uses both 78 (s) and 79 (e). Of its 397 numbers from 80 upward, 394 decode correctly this way and only 9 would if <em>self-evident</em> were one word.</li>
           <li>Some ten-word stretches between printed markers hold 11 or 9 words (240–250, 500–510, 630–640, 670–680), and the marker 480 appears twice.</li>
           <li>Two letters have no word that starts with them: Beale used 811 (the last letter of <em>fundamentally</em>) for y and 1005 for x.</li>
           <li>Word 95 reads <em>unalienable</em>, the spelling of Beale's printing.</li>
         </ul>
-        <h4>Independent confirmation</h4>
+        <h2>Independent confirmation</h2>
         <ul>
           <li>An independent 2026 reconstruction (the <a href="https://github.com/ashtonwallen/ciphers" rel="noopener" target="_blank">ashtonwallen</a> repository) reaches the same 759 of 763, with the same four misses.</li>
           <li>In 2014 <a href="https://aclanthology.org/D14-1184/" rel="noopener" target="_blank">Nuhn, Schamper and Ney</a> solved Cipher 2 by computer without the Declaration, with under 5.4% of letters wrong. Cipher 2 is certainly a real message.</li>
@@ -856,7 +857,7 @@ footer.site p{max-width:86ch}
   <div class="folder wide" data-tab="FILE 1885-B · SECTION III">
 <div class="page" data-page="main">
   <div class="col">
-    <div class="ch-head"><span class="ch-num">III</span><h2>The alphabet hidden in Cipher 1</h2></div>
+    <div class="ch-head"><span class="ch-num">III</span><h1>The alphabet hidden in Cipher 1</h1></div>
     <p class="lede">If the Declaration unlocked Cipher 2, the obvious move is to try it on Cipher 1. The result is gibberish, until this appears.</p>
     <p class="runline"><span aria-hidden="true">abcdefghiijklmmno</span><b class="vh">A B C D E F G H I I J K L M M N O</b></p>
     <p>Seventeen letters, A to O, in alphabetical order, starting at the 188th number. The cryptographer Jim Gillogly spotted a messier version of this run in 1980. With Beale's exact numbering it comes out clean. Letters picked at random from the Declaration would form a run like this, 17 letters in order with at least 15 different ones, at most about once in 230 trillion tries. I set that description after seeing the run. Count any 17 letters in order, and it is still less than once in 10 million.</p>
@@ -904,7 +905,7 @@ footer.site p{max-width:86ch}
   <div class="folder wide" data-tab="FILE 1885-B · SECTION IV">
 <div class="page" data-page="main">
   <div class="col">
-    <div class="ch-head"><span class="ch-num">IV</span><h2>Cipher 3 is too short for its description, and too tidy</h2></div>
+    <div class="ch-head"><span class="ch-num">IV</span><h1>Cipher 3 is too short for its description, and too tidy</h1></div>
     <p class="lede">Cipher 3 is supposed to list Beale's thirty-odd companions, the names of their nearest relatives, and where they all lived. It has 618 numbers, so at most 618 letters.</p>
   </div>
   <figure class="wide">
@@ -953,30 +954,30 @@ footer.site p{max-width:86ch}
 <div class="deep-page">
       <div class="deep-body">
         <div class="fp-grid">
-<div class="fp"><h5 aria-level="4">Do the same pairs of numbers repeat?</h5><div class="fpn"><div><b>2</b><span>Cipher 3</span></div><div><b>47</b><span>Cipher 2, a real message</span></div></div><div class="fpb"><i style="width:4.3%;background:var(--b3)"></i></div><div class="fpb"><i style="width:100.0%;background:var(--b2)"></i></div><p>Real writing repeats letter pairs, so a real cipher usually repeats number pairs. Cipher 2 is longer; its first 618 numbers repeat 30. Simulated ciphers that reuse numbers the way Cipher 2 does repeat 30–38; simulated invented numbers about 7. This points toward invented numbers.</p></div>
-<div class="fp"><h5 aria-level="4">How many of the numbers 1 to 99 are used?</h5><div class="fpn"><div><b>93%</b><span>Cipher 3</span></div><div><b>80%</b><span>Cipher 2</span></div></div><div class="fpb"><i style="width:93.0%;background:var(--b3)"></i></div><div class="fpb"><i style="width:80.0%;background:var(--b2)"></i></div><p>Simulated genuine ciphers use 69–79%. Cipher 3 spreads its numbers more evenly than they do.</p></div>
-<div class="fp"><h5 aria-level="4">Does a number come back soon after it is used?</h5><div class="fpn"><div><b>35</b><span>Cipher 3, within 20 places</span></div><div><b>about 53</b><span>Shuffled copies of the same numbers</span></div></div><div class="fpb"><i style="width:58.3%;background:var(--b3)"></i></div><div class="fpb"><i style="width:88.3%;background:var(--b2)"></i></div><p>Fewer quick reuses than shuffling would give, give or take 6.</p></div>
-<div class="fp"><h5 aria-level="4">Do the numbers climb in short steps?</h5><div class="fpn"><div><b>0 of 220</b><span>Cipher 3, in runs of four or more</span></div><div><b>6–10%</b><span>Chance under every fitted model</span></div></div><p>A result this low turns up 6–10% of the time under every model I fitted, genuine or invented, so this does not tell them apart.</p></div>
-<div class="fp"><h5 aria-level="4">Does each number resemble the one before it?</h5><div class="fpn"><div><b>0.62</b><span>Cipher 3</span></div><div><b>0.05</b><span>Cipher 2</span></div></div><div class="fpb"><i style="width:62.0%;background:var(--b3)"></i></div><div class="fpb"><i style="width:5.0%;background:var(--b2)"></i></div><p>0 means no link and 1 a perfect link. Cipher 3 drifts; a real message jumps around.</p></div>
-<div class="fp"><h5 aria-level="4">Do repeated word shapes (isomorphs) show up?</h5><div class="fpn"><div><b>none</b><span>Cipher 3</span></div><div><b>more in 99.5%</b><span>Simulated name lists</span></div></div><p>A list of names and places normally repeats word shapes. Cipher 3 has fewer than 99.5% of the simulated lists.</p></div>
+<div class="fp"><h2>Do the same pairs of numbers repeat?</h2><div class="fpn"><div><b>2</b><span>Cipher 3</span></div><div><b>47</b><span>Cipher 2, a real message</span></div></div><div class="fpb"><i style="width:4.3%;background:var(--b3)"></i></div><div class="fpb"><i style="width:100.0%;background:var(--b2)"></i></div><p>Real writing repeats letter pairs, so a real cipher usually repeats number pairs. Cipher 2 is longer; its first 618 numbers repeat 30. Simulated ciphers that reuse numbers the way Cipher 2 does repeat 30–38; simulated invented numbers about 7. This points toward invented numbers.</p></div>
+<div class="fp"><h2>How many of the numbers 1 to 99 are used?</h2><div class="fpn"><div><b>93%</b><span>Cipher 3</span></div><div><b>80%</b><span>Cipher 2</span></div></div><div class="fpb"><i style="width:93.0%;background:var(--b3)"></i></div><div class="fpb"><i style="width:80.0%;background:var(--b2)"></i></div><p>Simulated genuine ciphers use 69–79%. Cipher 3 spreads its numbers more evenly than they do.</p></div>
+<div class="fp"><h2>Does a number come back soon after it is used?</h2><div class="fpn"><div><b>35</b><span>Cipher 3, within 20 places</span></div><div><b>about 53</b><span>Shuffled copies of the same numbers</span></div></div><div class="fpb"><i style="width:58.3%;background:var(--b3)"></i></div><div class="fpb"><i style="width:88.3%;background:var(--b2)"></i></div><p>Fewer quick reuses than shuffling would give, give or take 6.</p></div>
+<div class="fp"><h2>Do the numbers climb in short steps?</h2><div class="fpn"><div><b>0 of 220</b><span>Cipher 3, in runs of four or more</span></div><div><b>6–10%</b><span>Chance under every fitted model</span></div></div><p>A result this low turns up 6–10% of the time under every model I fitted, genuine or invented, so this does not tell them apart.</p></div>
+<div class="fp"><h2>Does each number resemble the one before it?</h2><div class="fpn"><div><b>0.62</b><span>Cipher 3</span></div><div><b>0.05</b><span>Cipher 2</span></div></div><div class="fpb"><i style="width:62.0%;background:var(--b3)"></i></div><div class="fpb"><i style="width:5.0%;background:var(--b2)"></i></div><p>0 means no link and 1 a perfect link. Cipher 3 drifts; a real message jumps around.</p></div>
+<div class="fp"><h2>Do repeated word shapes (isomorphs) show up?</h2><div class="fpn"><div><b>none</b><span>Cipher 3</span></div><div><b>more in 99.5%</b><span>Simulated name lists</span></div></div><p>A list of names and places normally repeats word shapes. Cipher 3 has fewer than 99.5% of the simulated lists.</p></div>
 </div>
         <p class="small">In each pair, the upper bar (green) is Cipher 3 and the lower bar (orange) is the comparison.</p>
-                <h4>Length</h4>
+                <h2>Length</h2>
         <p>In short: written out in full, as the pamphlet describes, the list needs about 1,231 letters and Cipher 3 has 618. Only much tighter versions fit.</p>
         <details class="more"><summary>The detail</summary><p>Length check: names + relatives' full names + residences need ≈1,231 letters; with relatives' first names only, ≈825; surnames + relatives' first names + places, ≈633 (fits 16% of the time); surnames and places alone, ≈442. With county headings and the usual abbreviations of first names, a list of 30 with relatives' first names needs about 19.5 letters a person and fits 98% of the time. The full description never fits under any setting tried, and for 40 or more people nothing plausible fits.</p></details>
-        <h4>The fabrication model</h4>
+        <h2>The fabrication model</h2>
         <p>In short: I built a model of a person inventing numbers and set aside 23 measurements to test it on. It reproduces 22 of them, while ordinary models of a genuine encoder fail 5 to 7. The strongest single clue is the repeated-pair count, but I noticed it before I tested it, so it counts as support rather than a clean test.</p>
         <details class="more"><summary>The detail</summary><p>Fabrication model: 13 parameters, fitted by approximate Bayesian computation on 10 statistics, checked on 23 others chosen in advance. The overall Bayes factor on the fitted statistics is about 1, because those statistics barely separate the hypotheses; the held-out checks carry the result. Within these models, the repeated-pair statistic alone favors invention by at least 500 to 1 against an encoder who reuses numbers the way Cipher 2 does. Against one who spreads use evenly it gives about 6 pairs, and two or fewer about 5% of the time, close to the invented-numbers model's own 7.5%. That statistic was noticed while looking at Cipher 3, before it was tested, so it counts as support rather than a clean test.</p></details>
-        <h4>The codebook test</h4>
+        <h2>The codebook test</h2>
         <p>In short: if each number stood for a whole word, its use would follow how often English words occur. It does not.</p>
         <details class="more"><summary>The detail</summary><p>Codebook test: if each number stood for a whole word, its frequencies would follow English word frequencies. No codebook model fits Cipher 3's mix of heavy reuse spread evenly.</p></details>
-        <h4>The main caveat</h4>
+        <h2>The main caveat</h2>
         <p>In short: a genuine encoder who deliberately avoids repeating pairs would also produce only two, so the pair count alone cannot tell invention from a careful encoder. How fully Cipher 3 covers the numbers 1–99 still does not fit that encoder well, but in one of four versions it falls just short of the usual mark. That is why I rate the case for invention weak. A retest in December 2026 with an encoder who counts letters instead of words was inconclusive: it could not recognize invented numbers even when I planted them. A second try, a recognizer trained to tell the two apart, worked on my own models but called two kinds of made-up numbers it had never seen genuine about half the time, so it decides nothing either. One new clue counts a little against the careful encoder: whoever wrote Cipher 2 did not avoid repeating pairs. It repeats a pair 47 times, where its letters alone would give about 39.</p>
         <details class="more"><summary>The detail</summary><p>Caveat: a genuine encoder who deliberately never repeats a pair of numbers, and avoids numbers used recently, <em>does</em> reproduce Cipher 3's two repeated pairs (p 0.49–0.68 on the pair count; the two such encoders on a generic key pass the joint check on the set-aside statistics, p 0.11 and 0.26, and the two on the Declaration pass narrowly, p 0.02 and 0.05 on 40,000 simulated ciphers). So the pair count alone cannot tell invention from a careful genuine encoder. One fingerprint still does not fit that encoder: how fully Cipher 3 covers the numbers 1–99 (p below 0.001 to 0.008 in three of four versions; 0.058 in the fourth). Cipher 3's crowding into the “teens” after each hundred fits no model I built, invented or genuine, so it cannot decide between them.</p></details>
-        <h4>Real ciphers as a yardstick</h4>
+        <h2>Real ciphers as a yardstick</h2>
         <p>In short: 13 real historical ciphers with Cipher 3's mix of numbers all repeat number pairs far more often than Cipher 3 does. None comes close, but the test fixed in advance stops just short of a firm call.</p>
         <details class="more"><summary>The detail</summary><p>Real ciphers as a yardstick: every genuine encoder above is simulated. In December 2026 a public collection of solved historical ciphers supplied real ones. Rules were fixed before scoring: fully read documents only, one per key, with Cipher 3's mix of numbers. 13 qualified, all nomenclators and homophonic tables of 1707–1807. On their first 618 symbols all repeat pairs more often than shuffled copies of themselves (z +5.5 to +34.9). Cipher 3 repeats fewer (−1.1). None reaches it, but the rule also needs p below 0.01 and gets 0.027, so it makes no claim. None of the 13 is a book cipher. Over its full length Cipher 3 is below every one of 2,000 runs of the fitted genuine models, and below all but 1.6% of the invented-numbers model's own runs.</p></details>
-        <h4>Human random-number habits</h4>
+        <h2>Human random-number habits</h2>
         <p>In short: Cipher 3 rarely repeats a last digit, a sign of made-up numbers. The genuine Cipher 2 does too, more weakly, so it is no sign of invention. Most people do it when they make up numbers, so it doesn't show that one person wrote all three either.</p>
         <details class="more"><summary>The detail</summary><p>Human random-number habits: Cipher 3 and Cipher 1's second part rarely repeat a last digit, a classic sign of made-up numbers. But genuine Cipher 2 shows the same habit, more weakly, so it is no sign of invention. On an overall score of such habits, against 835 real people doing a random-digit task, all three ciphers sit at the 2nd–5th percentile.</p></details>
       </div>
@@ -989,9 +990,9 @@ footer.site p{max-width:86ch}
   <div class="folder wide" data-tab="FILE 1885-B · SECTION V">
 <div class="page" data-page="main">
   <div class="col">
-    <div class="ch-head"><span class="ch-num">V</span><h2>Who wrote Beale's letters?</h2></div>
+    <div class="ch-head"><span class="ch-num">V</span><h1>Who wrote Beale's letters?</h1></div>
     <p class="lede">If the treasure story was made up, so were Thomas Beale's letters. The letters' words point to a date after 1822. Their style, it turns out, can't say who wrote them.</p>
-    <h3 style="font-size:1.6rem;margin:2rem 0 .6rem">Writing style</h3>
+    <h2 style="font-size:1.6rem;margin:2rem 0 .6rem">Writing style</h2>
     <p>Everyone has unconscious habits in the small words they use: how often they write <em>the</em>, <em>of</em>, <em>which</em> or <em>upon</em>. Linguists use these function words as a fingerprint. I compared Beale's three letters with the pamphlet's narrator and with 54 American writers of the period. The narrator was the closest match in 97 of 100 resamplings.</p>
     <p>That looks like proof of one writer, so I tested the test on 51 books where the answer is known. In 25 novels and story books, the author made up long letters for a character. In 26 biographies and histories, the author printed someone else's real letters. A test that works would score the first group higher. This one barely does: handed one book of each kind, it picks the one-writer book about 60 times in 100, and a coin toss would manage 50. A second method did no better. I had set the pass mark at 75 before running either.</p>
   </div>
@@ -1006,7 +1007,7 @@ footer.site p{max-width:86ch}
   <div class="col">
     <p>One thing is odd. The pamphlet's letters and its story are more alike than those of any of the 51 books, by both methods. I can't explain that. It isn't evidence for one writer, because the books by one writer don't score reliably higher than the books by two.</p>
     <p><strong>Corrected December 28, 2026.</strong> I used to rate it “moderate” that the pamphlet's author wrote or rewrote the letters, mostly on this style test. I had checked it on pairs of passages of the same kind of writing, which is too easy. When one person writes a story and then letters inside it, most of the resemblance disappears. The rating is now “weak”.</p>
-    <h3 style="font-size:1.6rem;margin:2rem 0 .6rem">Words from the future</h3>
+    <h2 style="font-size:1.6rem;margin:2rem 0 .6rem">Words from the future</h2>
     <p>Beale's letters are dated 1822. I checked when every word in them came into regular use, using Google's record of millions of dated books. Genuine American writing from 1816 to 1831 rarely contains a word that was still rare when it was written; the typical passage has none, and no passage has more than three. Beale's letters have five: <em>stampeding</em>, <em>grizzlies</em>, <em>reliable</em>, <em>financially</em> and <em>improvised</em>. That is a larger share of their words than in any of the 51 genuine passages I compared, and an ordinary share for the 1880s. A share that high is about 31 times likelier in prose of the 1880s than in prose of the 1820s.</p>
     <p>A count of books sees word forms, not meanings, so I then looked each word up in dictionaries that date their examples, chiefly the first edition of the Oxford English Dictionary. “Late” here means rare in 1822 and common later, not unknown in 1822. In some form or sense, all five words were in print by 1823, so no single word proves anything. <em>Grizzlies</em> is in print from 1810 and <em>financially</em> from 1795. <em>Stampede</em> as a verb is on record from 1823, one year after the letters' date, for cattle that stampede by themselves. Stampeding something else, which is how Beale uses it, is recorded from 1838. <em>Improvised</em> in Beale's sense, “made on the spur of the moment”, is in print by 1837, in Carlyle's <em>The French Revolution</em>. <em>Objective point</em> was a military term in American print by 1846, and was called slang in its general sense in 1863. <em>Reliable</em> existed but was rare before about 1850. The weight is in the count, and the count speaks only to when the wording was written, not to who wrote it: the narrator's own prose has one late word in one long sample and none in another.</p>
     <p><strong>Corrected December 28, 2026.</strong> I had dated <em>stampede</em> as a verb to 1847, <em>objective point</em> to 1863 and this sense of <em>improvised</em> to the 1850s, from the first OED (1884–1928). Newer dictionaries and older books have all three earlier. These are the earliest uses I have found, not the first ever. I had also left <em>grizzlies</em> and <em>financially</em> out of the count, because older books have them. That was uneven, because I had not held the comparison passages to the same rule. Of 36 late words I sampled from the 1880s passages, 29 would have gone too. All five are now counted, as they are for every other passage.</p>
@@ -1032,7 +1033,7 @@ footer.site p{max-width:86ch}
 <div class="page sub" data-page="numbers" data-label="Style, dating, suspects and the story's facts" data-blurb="Controls, methods, dictionaries consulted and the limits of each test." hidden>
 <div class="deep-page">
       <div class="deep-body">
-        <h4>Style test</h4>
+        <h2>Style test</h2>
         <ul>
           <li>Texts: Beale's letters 2,701 words; narrator 3,968; Morriss's quoted statement 860. Stand-in authors: 54 Americans, 92 works, 9.1 million words, including about 20 Southerners, Poe, letter collections and western narratives.</li>
           <li>First test: Burrows' Delta and the General Impostors method on the 100 most frequent function words, personal pronouns left out by design. The letters scored 0.84. Of 900 pairs of passages by different authors, 1 scored as high; of same-author pairs, 25% from one work and 4% from different works. With pronouns included the narrator came first in only 18% of draws.</li>
@@ -1049,7 +1050,7 @@ footer.site p{max-width:86ch}
           <li>Named suspects: nothing of any length survives by James B. Ward or Ferdinand Hutter. The one usable text, John W. Sherman's 1893 play <em>New Market</em> (about 9,800 words of dialogue), does not resemble the letters or the narrator: it never ranks first in 100 draws. But on the same gap between dialogue and narrative, the test cannot tell same-author from different-author pairs (AUC 0.58–0.59), so this is too weak to decide.</li>
           <li>A dated family history (Buford genealogy, 1903) confirms the family links between Ward, Sherman, the Oteys and Paschal Buford.</li>
         </ul>
-        <h4>Dating test</h4>
+        <h2>Dating test</h2>
         <ul>
           <li>Each word dated by the first year it reaches 2% of its 1880–1900 frequency in Google Books and stays there. The rule was checked on 20 words with known coinage dates before scoring; 15 could be dated, with a median lag of 2 years and a worst of 24.</li>
           <li>Controls: 51 genuine American passages from 1816–31 and 49 from 1879–89, each 2,700 words long. The test separates them almost perfectly (AUC 0.99).</li>
@@ -1057,7 +1058,7 @@ footer.site p{max-width:86ch}
           <li>Corrected December 28, 2026: I had set aside <em>grizzlies</em> (Pike, 1810) and <em>financially</em> (Burke, 1795) because dictionaries put them before 1822. I then put one question to both sides: was the base word in print by 1822? It was for 4 of the letters' 5 words, for 29 of 36 late words sampled from the 1880s passages, and for all 12 checked from the genuine passages. The rule removes most late words everywhere, so it cannot be applied to the letters alone. This check was made after the result was known.</li>
           <li>Limits: it rests on a handful of words; Google's dates are noisy; it dates the printed wording, which an editor could have modernized. The narrator's own 1885 prose scores low, so a low score would not prove a text genuine.</li>
         </ul>
-        <h4>Dictionary check</h4>
+        <h2>Dictionary check</h2>
         <ul>
           <li>Sources: Pickering 1816; Webster 1828, 1847 and 1864; Worcester 1846 and 1860; Bartlett 1848, 1859 and 1877; Schele de Vere 1872; Farmer 1889; Thornton 1912; and Murray's <em>New English Dictionary</em> (the first OED), plus a year-filtered search of the Internet Archive's full text.</li>
           <li><em>Stampeding</em> (“stampeding the rest”, a verb): the verb is on record from 1823 without an object (the current OED's first example, from the Austin Papers, as reported by <a href="https://mashedradish.com/2015/09/29/stampede/" rel="noopener" target="_blank">Mashed Radish</a> and <a href="https://www.etymonline.com/word/stampede" rel="noopener" target="_blank">Etymonline</a>; I could not open the OED entry itself), and with an object, as here, from <a href="https://www.merriam-webster.com/dictionary/stampede" rel="noopener" target="_blank">1838</a>. The noun: 1828. The first OED had 1847–48 for the verb. No genuine use before 1823 turned up in the full-text search. <strong>Weakened.</strong></li>
@@ -1066,7 +1067,7 @@ footer.site p{max-width:86ch}
           <li><em>Reliable</em>: “in current use only from about 1850”; Worcester (1860) calls it “very modern”. Possible but rare in 1822.</li>
                     <li>Nickell's dates (via Kruh): 1837 for <em>improvised</em> and “1883” for <em>stampeding</em> match the first OED's earliest citations (1837; 1884).</li>
         </ul>
-        <h4>The letters' story against dated sources</h4>
+        <h2>The letters' story against dated sources</h2>
         <ul>
           <li>Fits: outfitting at St. Louis; a party of about thirty (the Chouteau–De Mun party had 26, Becknell's second trip “near thirty”); an elected captain and agreed rules, the later caravan custom Gregg described in 1844; buffalo along the mountains (Long's expedition, 1820).</li>
           <li>Does not fit: an open winter at Santa Fe in 1817–18 and 18 months of supplies from the town, against the June 1817 arrest of the Chouteau–De Mun party ($30,380 of goods seized, court-martial at Santa Fe) and the McKnight party's jailing from 1812 to 1821; a gold and silver mine 250–300 miles north of Santa Fe, where no gold was mined before the 1850s (New Mexico's first gold placer: 1828), and where Long's expedition, passing in July 1820, reported no American party; and no word of Spanish authority, permits or arrest. Nelson's 1972 reading of New Mexico's Spanish archives for 1815–21 found no Beale party.</li>
@@ -1083,7 +1084,7 @@ footer.site p{max-width:86ch}
   <div class="folder wide" data-tab="FILE 1885-B · SECTION VI">
 <div class="page" data-page="main">
   <div class="col">
-    <div class="ch-head"><span class="ch-num">VI</span><h2>Searching over seventy thousand books for a key</h2></div>
+    <div class="ch-head"><span class="ch-num">VI</span><h1>Searching over seventy thousand books for a key</h1></div>
     <p class="lede">Maybe Ciphers 1 and 3 use a different book. The only sure way to read a book cipher is to find the book, so I tried every book I could get.</p>
     <p>For each book I pretend its first word is word 1, decode the cipher, and score how much the result looks like English. Then I slide the starting point forward one word and do it again, for every word in the book. A real key lights up at one spot. To check the search works, I hid the Declaration inside other books and ran Cipher 2 against them. It found the hidden copy at the exact word every time.</p>
     <div class="callout"><span class="term">The hyphen problem</span><p>Beale counted <em>self-evident</em> as two words. Most earlier key searches counted it as one. A typical book has five to seven hyphenated words inside the stretch a key would use, enough to scramble most of the letters. So my search reads every book both ways.</p></div>
@@ -1159,7 +1160,7 @@ footer.site p{max-width:86ch}
 <div class="page sub" data-page="numbers" data-label="Scale, triage, coverage, what it cannot see" data-blurb="Calibration, the alarm table, the slip-tolerant follow-up and coverage figures." hidden>
 <div class="deep-page">
       <div class="deep-body">
-        <h4>Scale and calibration</h4>
+        <h2>Scale and calibration</h2>
         <ul>
           <li>Sources: three public copies of Project Gutenberg (34 GB, checksummed) plus a public mirror, fetched slowly, for about 5,100 books the copies lack. Finished: 61,379 of 63,536 English titles scanned; 857 are too short for the largest cipher numbers and 1,300 were not found in any copy. About 12,000 books in other languages were scanned too.</li>
           <li>Counting conventions: hyphenated words as one for every target (Cipher 3, Cipher 1, Cipher 1's numbers up to 1,312, Cipher 1's second part); hyphenated words as two, Beale's way, for Cipher 3 and Cipher 1's second part only.</li>
@@ -1167,7 +1168,7 @@ footer.site p{max-width:86ch}
           <li>Calibration: the Declaration hidden at word 50,001 of the Federalist or Moby-Dick is found at the exact word (z 14.1 and 13.5). Planted keys numbered without slips are found every time. A key with as many slips as Beale's Declaration is found by the scan alone 37% of the time at Cipher 3's length and 12% at Cipher 1 part 2's.</li>
           <li>Tokenizer fixes: curly apostrophes, accented letters and transcription markup such as page numbers (“[Pg 12]”) used to split or add words and shift the count. All are now handled.</li>
         </ul>
-        <h4>Where the 2,957 alarms came from</h4>
+        <h2>Where the 2,957 alarms came from</h2>
         <div class="tbl"><table>
           <thead><tr><th>Detector</th><th class="n">Books classed as English</th><th class="n">Other Latin-alphabet languages</th><th class="n">Non-Latin scripts</th></tr></thead>
           <tbody>
@@ -1179,13 +1180,13 @@ footer.site p{max-width:86ch}
           <li>The 19 unexplained books: six mixed-language books (Greek, Chinese, Serbian or Finnish text alongside another language), a Gospel in Arapaho with an English preface, a street directory whose hit sits in the license header, a Czech vowel table, two copies of a French work whose headings scored, one prose book at the threshold, five alphabetical lists, and two prose books for Cipher 1's first part, which cannot beat the Declaration.</li>
           <li>Checks on those 19: no English by eye; dictionary-word coverage no higher than shuffles of the same decode (best z +2.69 in 40 tests); held-out halves 0 of 32 pass, and in every test at least one half scored z 0.59 or less, against the 3.0 required.</li>
         </ul>
-        <h4>Slip-tolerant follow-up</h4>
+        <h2>Slip-tolerant follow-up</h2>
         <ul>
           <li>Lets the numbering drift by a word at Beale's every-tenth-word markers. It lifts Cipher 2 against a plainly counted Declaration from 448 to 719 of 763 letters.</li>
           <li>Run on the top 300 starting points in English books and, separately, in other Latin-alphabet books. Best gains 1.51 and 1.95 for Cipher 3 (threshold 2.50), 0.77 and 1.28 for Cipher 1 part 2 (threshold 2.22). 0 flagged.</li>
           <li>Power: once a slipped key's start is on the list, it is found 82–98% of the time. Getting onto a 300-item list is the hard part, so end to end it is 52% for Cipher 3 and 22% for Cipher 1 part 2. Checking every book's top three starts raises that to 70% and 37%; that pass is done, with no find. Taking the first 3,000 books per cipher, or every English book, instead of 300 barely raises it (for Cipher 3 at Beale's slip rate, 49% to 51%), and no book past the first 300 scores anywhere near the alarm level. Refining several starts per book, refitting slips in each half, or refining every reading of each book lifts Cipher 3 at Beale's slip rate to 58% at most (Cipher 1 part 2, 12%), short of the 60% I set in advance for running a new search. Re-scored with the slip-tolerant held-out check adopted later (below), those repairs gain only 1 to 7 points, because they are limited by how many slipped keys they flag, not by that check; the every-stream repair then reaches 65% for Cipher 3 and clears the 60% line, so I ran it over every stream of 10,667 English books for Cipher 3 and 9,920 for Cipher 1 part 2. It flagged none (largest score 2.7 for Cipher 3 and 2.3 for Cipher 1 part 2, against alarm levels of 3.8 to 4.3), and the bands stay at evidence against for Cipher 3 and too weak to decide for Cipher 1 part 2. A scan that lets the key's offset slip between stretches of the text finds a slipped key's start far more often (a candidate near the true start in 87% of Cipher 3 trials and 84% of Cipher 1 part 2 trials at Beale's slip rate), which lifts Cipher 3 to 62% (evidence against) and Cipher 1 part 2 to 20% (too weak to decide); that search was run over all 10,750 English books and nothing reached the alarm level. The follow-up check was what lost most of the slipped keys, so I built a held-out-halves check that tolerates slips and adopted it beside the original on December 8, 2026, for tests not yet scored. With it Cipher 3 at Beale's slip rate reaches 82% (past the 80% line for calling the search closed by the best estimate, though the lower end of the range is 79%) and Cipher 1 part 2 reaches 37%, at the same false-pass rate as the original check; the best five books per cipher fail both. Those figures are for a key counted on the copy I searched and hiding prose. Measured on 114 pairs of real period printings and their modern copies, a key counted on the old printing and hiding a list of names is caught 37% (Cipher 3) and 4% (Cipher 1 part 2) of the time for printings before 1850. Across printings up to 1885, measured on an earlier set of 115 pairs, it is 44% and 7%. The rate climbs with the printing's date (for Cipher 3, about 30% before 1800 and 61% for 1850–85), and 50 printings are from 1800–49, where a Cipher 3 key counted on the printing is caught about 42–46% of the time (too weak to decide; one way of measuring it straddles the 0.50 line, and about 240 pairs like these would be needed to settle it) and a Cipher 1 part 2 key 5–6%. A blind test agreed: of eight hidden keys I found both clean ones and two of the four with slips counted on my own copy, and missed both counted on period printings, with no false finds. These are rates for raising an alarm. A find must also pass the held-out-halves check, which a slipped key does less often: the top-three pass above is 57% and 18% by that standard (against 70% and 37% for the alarm), and a key counted on a period printing and hiding a list of names is 31% and 2%. A clean key counted on the copy I searched passes every time. The pass mark for the follow-up check is now set by book size, because short books misfire a single pass mark; none of the candidates scored that way reached it (99.995% of them, all but 18 per cipher).</li>
         </ul>
-        <h4>Coverage</h4>
+        <h2>Coverage</h2>
         <ul>
           <li>Virginia imprints of 1800–1820: none of 200 sampled is in the clean-text library (95% upper bound 1.9%). They are Assembly journals, bills, sermons, almanacs and local books, almost never reprinted. Ten of the 200 are searched as scans: nine among the Internet Archive's Virginia books and one among the national libraries' books, each at its scan's weaker power.</li>
           <li>American books of 1801–1822 that survive in research libraries: 2.6–5.2% (95% interval 1.0–10%), all reprints of famous British and European works.</li>
@@ -1193,7 +1194,7 @@ footer.site p{max-width:86ch}
           <li>For a writer of about 1885: 7.5–8.8% of American books of 1823–1885, and 56 whole plus 9 partial of Hackett's 67 best sellers of those years. As scans, the two national libraries hold 47 of 206 sampled books of those years (23%), matched by catalog record and not checked by hand.</li>
           <li>Weak spots, now fixed: about 6,400 books existed only in one poor copy, and 405 mirror books had been downloaded cut short. Complete copies of all 10,133 were fetched and searched again (words, letter counts and numerals): no key.</li>
         </ul>
-        <h4>Other passes</h4>
+        <h2>Other passes</h2>
         <ul>
           <li>Letter-count search (finished, no key in 70,375 books): hidden letter-count keys are found at the exact letter (median z 15.9 at Cipher 3's length, 13.8 at Cipher 1 part 2's).</li>
           <li>The pamphlet's own text as key: 115 combinations of text, reading rule and cipher; best z 4.3, against 14.1 for the Cipher 2 control.</li>
@@ -1209,7 +1210,7 @@ footer.site p{max-width:86ch}
   <div class="folder wide" data-tab="FILE 1885-B · SECTION VII">
 <div class="page" data-page="main">
   <div class="col">
-    <div class="ch-head"><span class="ch-num">VII</span><h2>Everything else I tried</h2></div>
+    <div class="ch-head"><span class="ch-num">VII</span><h1>Everything else I tried</h1></div>
     <p class="lede">A cipher can hide behind many tricks. I went through the ways 18th- and 19th-century writers turned letters into numbers, and the methods modern codebreakers used on the Zodiac killer's ciphers and others.</p>
     <p>For each test I first hid a message of the right size and checked how often the test could find it. Only then did I run it on Beale. The label on each card follows that rate, and it only covers what I searched:</p>
     <ul>
@@ -1243,13 +1244,13 @@ footer.site p{max-width:86ch}
   <div class="folder wide" data-tab="FILE 1885-B · SECTION VIII">
 <div class="page" data-page="main">
   <div class="col">
-    <div class="ch-head"><span class="ch-num">VIII</span><h2>What I think happened</h2></div>
+    <div class="ch-head"><span class="ch-num">VIII</span><h1>What I think happened</h1></div>
     <p class="lede">Put together, the likeliest story is that the treasure tale is fiction, built around one real cipher, perhaps to sell pamphlets or as an elaborate puzzle. Many careful researchers since the 1980s have landed there, and my tests add new and independent reasons.</p>
     <p>In short: I found no hidden message in Cipher 1 or Cipher 3. The first part of Cipher 1 looks like someone running through the alphabet, not writing a message. Cipher 3 leans toward invented numbers, but only weakly: a careful genuine encoder cannot be ruled out. The rest of Cipher 1 cannot be decided. And “no key found” has a stated reach: most of the books Americans read most, very little of what Virginia's own presses printed.</p>
   </div>
   <div class="board" id="claims"></div>
   <div class="col">
-    <h3 style="font-size:1.6rem;margin:2.4rem 0 .6rem">What would change my mind</h3>
+    <h2 style="font-size:1.6rem;margin:2.4rem 0 .6rem">What would change my mind</h2>
     <ul>
       <li>A book that decodes Cipher 1 or 3 into English far beyond anything random books produce, and passes every condition of the rule I fixed in advance.</li>
       <li>An original 1885 copy whose numbers differ from the ones everyone has worked from.</li>
@@ -1265,20 +1266,20 @@ footer.site p{max-width:86ch}
 <div class="page" data-page="main">
   <div class="col guide-intro">
     <span class="eyebrow">Field guide</span>
-    <h2>For readers who want the details</h2>
+    <h1>For readers who want the details</h1>
     <p>Definitions, every test with its numbers, earlier research, and what comes next. Figures are as of January 1, 2027.</p>
   </div>
 </div>
 <div class="page sub" data-page="g-concepts" data-label="Concepts" data-blurb="Plain-language definitions of the terms I use." data-notitle hidden>
   <div class="wide">
-    <h3 id="g-concepts">Concepts</h3>
+    <h1 id="g-concepts">Concepts</h1>
     <dl class="gloss" id="gloss"></dl>
 
   </div>
 </div>
 <div class="page sub" data-page="g-data" data-label="The ciphers in numbers" data-blurb="The three ciphers side by side." data-notitle hidden>
   <div class="wide">
-    <h3 id="g-data">The ciphers in numbers</h3>
+    <h1 id="g-data">The ciphers in numbers</h1>
     <div class="tbl"><table>
       <thead><tr><th>Measure</th><th class="n">Cipher 1</th><th class="n">Cipher 2</th><th class="n">Cipher 3</th></tr></thead>
       <tbody>
@@ -1298,7 +1299,7 @@ footer.site p{max-width:86ch}
 </div>
 <div class="page sub" data-page="g-tests" data-label="Every test, with its numbers" data-blurb="The full table: how I knew each test worked, its result and its band." data-notitle hidden>
   <div class="wide">
-    <h3 id="g-tests">Every test, with its numbers</h3>
+    <h1 id="g-tests">Every test, with its numbers</h1>
     <div class="tbl"><table id="testtable">
       <thead><tr><th>Test</th><th>How I knew it worked</th><th>Result</th><th>Verdict</th></tr></thead>
       <tbody></tbody></table></div>
@@ -1307,7 +1308,7 @@ footer.site p{max-width:86ch}
 </div>
 <div class="page sub" data-page="g-history" data-label="Earlier research" data-blurb="More than a century of work, with where mine agrees and where it does not." data-notitle hidden>
   <div class="wide">
-    <h3 id="g-history">Earlier research</h3>
+    <h1 id="g-history">Earlier research</h1>
     <p class="tl-key">Each entry says where that work agrees with mine and where it does not. <span class="pill yes">Aligns</span> my results confirm it. <span class="pill f-part">Partly aligns</span> I confirm some points and not others. <span class="pill f-corr">Does not align</span> my tests point the other way. <span class="pill f-unt">Not a test</span> it cannot be checked against my results. Each verdict matches the researcher's row in Appendix A.</p>
     <ol class="timeline" id="history"></ol>
 
@@ -1315,7 +1316,7 @@ footer.site p{max-width:86ch}
 </div>
 <div class="page sub" data-page="g-next" data-label="Next steps, in order" data-blurb="What is done and what is left." data-notitle hidden>
   <div class="wide">
-    <h3 id="g-next">Next steps, in order</h3>
+    <h1 id="g-next">Next steps, in order</h1>
     <ol class="steps">
       <li><strong>Done:</strong> the letter-count search and the slip-tolerant check on every book's top three starting points, both with no find.</li>
       <li><strong>Done:</strong> numerals counted as words, numbers copied off printed numerals, and numbered items (hymn <em>n</em>, section <em>n</em>), all with no find.</li>
@@ -1344,7 +1345,7 @@ footer.site p{max-width:86ch}
 </div>
 <div class="page sub" data-page="g-method" data-label="How I tested" data-blurb="Plant an answer first, compare with scrambles, pay for every guess." data-notitle hidden>
   <div class="wide">
-    <h3 id="g-method">How I tested</h3>
+    <h1 id="g-method">How I tested</h1>
     <div class="two">
       <div class="panel"><p class="fig-title">Plant an answer first</p><p class="small" style="margin:0">A test that searches for something was first run on a planted message of the same size. If the test could not find the plant, its silence on Beale counts for nothing. About half the ledger's rows have such a measured rate. The rest rest on exact probabilities, range arguments or direct checks, and their cards say so.</p></div>
       <div class="panel"><p class="fig-title">Compare with scrambled copies</p><p class="small" style="margin:0">A score means little alone. I compare each result with the same numbers shuffled, or with simulations that keep the cipher's habits, so that chance patterns cannot pass as signals.</p></div>
@@ -1364,7 +1365,7 @@ footer.site p{max-width:86ch}
 <div class="page" data-page="main">
   <div class="col guide-intro">
     <span class="eyebrow">Credits · <span id="credits-n"></span></span>
-    <h2>Whose work this builds on</h2>
+    <h1>Whose work this builds on</h1>
     <p>This investigation stands on more than a century of earlier work. Here are the researchers whose findings I started from, the methods I borrowed from other ciphers and other fields, and the texts and collections I searched. Each card gives their conclusion, what I took from it and where it led. The stamp says whether my tests confirmed their finding, built on it or corrected it; for methods and collections, it simply says I used them. Everyone else who has worked on the ciphers is in <a href="#people">Appendix A</a>.</p>
   </div>
   <div class="wide">
@@ -1384,7 +1385,7 @@ footer.site p{max-width:86ch}
 <div class="page" data-page="main">
   <div class="col guide-intro">
     <span class="eyebrow">Appendix A · <span id="people-n"></span></span>
-    <h2>Everyone who has worked on the ciphers</h2>
+    <h1>Everyone who has worked on the ciphers</h1>
     <p>Codebreakers, academics, authors, journalists, societies, online researchers, claimants and treasure hunters named in my research notes, from 1885 to 2026, in alphabetical order. Each card says what they did or claimed and, where I checked it, what I found. Living hobbyists appear under the name, handle or site they publish under. A stamp reading “confirmed” means my own tests agree; “corrected” means my results contradict the claim; “not testable” means no test of mine can reach it.</p>
   </div>
   <div class="wide">
@@ -1404,7 +1405,7 @@ footer.site p{max-width:86ch}
 <div class="page" data-page="main">
   <div class="col guide-intro">
     <span class="eyebrow">Appendix B · <span id="theories-n"></span></span>
-    <h2>Theories, claimed solutions and conspiracy stories</h2>
+    <h1>Theories, claimed solutions and conspiracy stories</h1>
     <p>Every claimed decipherment, authorship theory, treasure story and conspiracy story my sources mention, stated as its makers put it. Each card gives my verdict in the same bands as the tests in Section VII: ruled out, evidence against, too weak to tell, or not testable. One more band appears here: “supported”, where my results agree with the claim. Where I tested a claim, the card points to the test.</p>
   </div>
   <div class="wide">
@@ -1419,7 +1420,7 @@ footer.site p{max-width:86ch}
 <div class="page sub" data-page="numbers" data-label="What Pilgrim's phrase would force on Cipher 3" data-blurb="A claimed opening carried through the whole cipher." hidden>
 <div class="deep-page">
       <div class="deep-body">
-        <h4>Peter Pilgrim's opening, carried through Cipher 3</h4>
+        <h2>Peter Pilgrim's opening, carried through Cipher 3</h2>
         <p>Pilgrim publishes only the 20 letters “noe sooner sed than done”. In a book cipher the same number always stands for the same letter, and all 20 of Cipher 3's opening numbers come back later. If his phrase is the true opening, those letters must stand wherever the numbers recur. This is every letter his phrase fixes, 80 of the 618 numbers; a dot is a number it leaves open.</p>
         <pre class="skel" tabindex="0" role="region" aria-label="Cipher 3 with the letters fixed by Pilgrim's phrase"><b>noesoonersedthandone</b><i>·······················</i><b>s</b><i>········</i><b>o</b><i>···</i><b>nr</b><i>····················</i>
 <b>r</b><i>··</i><b>o</b><i>···</i><b>e</b><i>········</i><b>o</b><i>··</i><b>hs</b><i>····</i><b>o</b><i>····</i><b>s</b><i>·</i><b>r</b><i>····</i><b>de</b><i>··</i><b>o</b><i>········</i><b>o</b><i>···</i><b>o</b><i>·······················</i>
@@ -1441,7 +1442,7 @@ footer.site p{max-width:86ch}
 <div class="page" data-page="main">
   <div class="col guide-intro">
     <span class="eyebrow">Appendix C · <span id="digs-n"></span></span>
-    <h2>Every dig I could document</h2>
+    <h1>Every dig I could document</h1>
     <p>Every dig or on-the-ground search for the treasure that a source I could read places, dates or describes, from 1899 to 2016, in date order. None found anything tied to Beale. A dig cannot test a cipher: an empty hole rules out one spot, and a claim of an emptied vault cannot be checked at all. Most entries rest on one journalist’s account, so each card says how sure I am of it. I found no archaeological or official report on any dig. Landowners have at times allowed digging under contract, for a share of any find; at least two digs made without permission ended in arrests.</p>
     <figure class="digmap" data-digmap></figure>
   </div>
@@ -1773,7 +1774,7 @@ const TESTS = [
     el.innerHTML = "";
     TESTS.filter(t => f === "all" || t.s === f || (f === "open" && (t.s === "running" || t.s === "next"))).forEach(t => {
       const c = H("article", { class: "lcard" }, el);
-      H("span", { class: "grp" }, c, t.g); H("h4", null, c, `<button type="button" class="lopen" data-go="${TESTS.indexOf(t)}" aria-haspopup="dialog">${t.t}</button>`); H("p", null, c, t.q);
+      H("span", { class: "grp" }, c, t.g); H("h2", null, c, `<button type="button" class="lopen" data-go="${TESTS.indexOf(t)}" aria-haspopup="dialog">${t.t}</button>`); H("p", null, c, t.q);
       H("p", null, c, "<strong style='color:var(--ink);font-weight:600'>Result:</strong> " + t.r);
       const foot = H("div", { class: "lfoot" }, c);
       H("span", { class: "pill " + t.s }, foot, `<span class="ic" aria-hidden="true">${ST[t.s][0]}</span>${ST[t.s][1]}`);
@@ -2928,7 +2929,7 @@ function appendix(cfg) {
   appendix({ data: CREDITS, groups: GRP, gk: "group", list: "#credits-list", chips: "#credits-chips", q: "#credits-q", count: "#credits-count", noun: "credits", fields: ["who", "concluded", "used"],
     card(c, d) {
       H("span", { class: "kind" }, c, GRP[d.group]);
-      H("h4", { "aria-level": 3 }, c, d.who);
+      H("h2", null, c, d.who);
       if (d.year) H("span", { class: "who" }, c, d.year);
       H("p", null, c, d.concluded);
       const fd = H("div", { class: "find" }, c);
@@ -2943,7 +2944,7 @@ function appendix(cfg) {
   appendix({ data: PEOPLE, groups: KINDS, gk: "k", list: "#people-list", chips: "#people-chips", q: "#people-q", count: "#people-count", noun: "entries", fields: ["n", "r", "d", "p"],
     card(c, d) {
       H("span", { class: "kind" }, c, KINDS[d.k]);
-      H("h4", { "aria-level": 3 }, c, d.n);
+      H("h2", null, c, d.n);
       H("span", { class: "who" }, c, `${d.y} · ${d.r}`);
       H("p", null, c, d.d);
       if (d.f || d.p) {
@@ -2959,7 +2960,7 @@ function appendix(cfg) {
   appendix({ data: THEORIES, groups: GROUPS, gk: "g", list: "#theories-list", chips: "#theories-chips", q: "#theories-q", count: "#theories-count", noun: "entries", fields: ["c", "w", "y"],
     card(c, d) {
       H("span", { class: "kind" }, c, GROUPS[d.g]);
-      H("h4", { "aria-level": 3 }, c, d.c);
+      H("h2", null, c, d.c);
       H("span", { class: "who" }, c, d.w);
       const fd = H("div", { class: "find" }, c);
       H("span", { class: "pill " + d.v }, fd, `<span class="ic" aria-hidden="true">${VERD[d.v][0]}</span>${VERD[d.v][1]}`);
@@ -3092,7 +3093,7 @@ const DIGS = [
   appendix({ data: DIGS, groups: DIG_BY, gk: "g", list: "#digs-list", chips: "#digs-chips", q: "#digs-q", count: "#digs-count", noun: "entries", fields: ["y", "n", "w", "d", "p"],
     card(c, d) {
       H("span", { class: "kind" }, c, "Guided by: " + DIG_BY[d.g]);
-      H("h4", { "aria-level": 3 }, c, d.n);
+      H("h2", null, c, d.n);
       H("span", { class: "who" }, c, `${d.y} · ${d.w}`);
       H("p", null, c, d.d);
       const fd = H("div", { class: "find" }, c);
@@ -3310,7 +3311,7 @@ const DIGS = [
     pages.forEach(p => {
       const sub = p.classList.contains("sub");
       p.insertBefore(crumb(sub ? p.dataset.label : null), p.firstChild);
-      if (sub && !p.hasAttribute("data-notitle")) { const t = H("h3", { class: "pg-title", tabindex: "-1" }); t.textContent = p.dataset.label; p.children[0].after(t); }
+      if (sub && !p.hasAttribute("data-notitle")) { const t = H("h1", { class: "pg-title", tabindex: "-1" }); t.textContent = p.dataset.label; p.children[0].after(t); }
       // bottom navigation
       const foot = H("nav", { class: "pager", "aria-label": "Move on" }, p);
       if (!sub) {
@@ -3326,7 +3327,7 @@ const DIGS = [
     });
     if (subs.length) {
       const box = H("nav", { class: "inside", "aria-label": "Inside this folder" });
-      box.innerHTML = "<h3>Inside this folder</h3><ul>" + subs.map(s => `<li><a href="#/${v.dataset.view}/${s.dataset.page}"><b>${s.dataset.label}</b><span class="b">${s.dataset.blurb}</span><span class="arrow" aria-hidden="true">→</span></a></li>`).join("") + "</ul>";
+      box.innerHTML = "<h2>Inside this folder</h2><ul>" + subs.map(s => `<li><a href="#/${v.dataset.view}/${s.dataset.page}"><b>${s.dataset.label}</b><span class="b">${s.dataset.blurb}</span><span class="arrow" aria-hidden="true">→</span></a></li>`).join("") + "</ul>";
       mainPage.insertBefore(box, mainPage.querySelector(":scope > .pager"));
     }
   });
@@ -3362,7 +3363,7 @@ const DIGS = [
     p.classList.add(p.querySelector(":scope > .deep-page") ? "t-deep" : p.hasAttribute("data-notitle") ? "t-wide" : "t-col");
     const t = LEADS[v.dataset.view + "/" + p.dataset.page]; if (!t) return;
     const box = H("p", { class: "lead-plain" }, null, `<b>In plain words</b>${t}`);
-    const anchor = p.querySelector(":scope > .pg-title") || p.querySelector("h3") || p.querySelector(":scope > .crumbs");
+    const anchor = p.querySelector("h1") || p.querySelector(":scope > .crumbs");
     anchor.after(box);
   }));
 
@@ -3491,7 +3492,7 @@ const DIGS = [
     if (PATHS) { webLinks(); const c = $("link[rel=canonical]"); c.href = new URL(path(k), c.href); $("meta[name=description]").content = PAGES[k][1]; }
     hideTip();
     if (target && !target.closest("[hidden]")) target.scrollIntoView(); else scrollTo(0, 0);
-    if (!target) { const h = v ? (pg.querySelector(".pg-title, h2, h3")) : $("h1"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } }
+    if (!target) { const h = v ? pg.querySelector("h1") : $("h1"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } }
   }
   // what an address shows: [folder or null for the home page, page, element to go to]
   function find(h) {
