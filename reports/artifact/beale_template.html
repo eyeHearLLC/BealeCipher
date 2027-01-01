@@ -1348,7 +1348,7 @@ footer.site p{max-width:86ch}
       <div class="chips" role="group" aria-label="Filter credits by kind" id="credits-chips"></div>
       <label class="ax-search"><span class="vh">Search credits</span><input type="search" id="credits-q" placeholder="Search names and methods" autocomplete="off"></label>
     </div>
-    <p class="ax-count" id="credits-count" aria-live="polite"></p>
+    <p class="ax-count" id="credits-count"></p>
     <div class="idx" id="credits-list"></div>
   </div>
 </div>
@@ -1368,7 +1368,7 @@ footer.site p{max-width:86ch}
       <div class="chips" role="group" aria-label="Filter people by kind" id="people-chips"></div>
       <label class="ax-search"><span class="vh">Search people</span><input type="search" id="people-q" placeholder="Search names and claims" autocomplete="off"></label>
     </div>
-    <p class="ax-count" id="people-count" aria-live="polite"></p>
+    <p class="ax-count" id="people-count"></p>
     <div class="idx" id="people-list"></div>
   </div>
 </div>
@@ -1388,7 +1388,7 @@ footer.site p{max-width:86ch}
       <div class="chips" role="group" aria-label="Filter theories by group" id="theories-chips"></div>
       <label class="ax-search"><span class="vh">Search theories</span><input type="search" id="theories-q" placeholder="Search claims and names" autocomplete="off"></label>
     </div>
-    <p class="ax-count" id="theories-count" aria-live="polite"></p>
+    <p class="ax-count" id="theories-count"></p>
     <div class="idx" id="theories-list"></div>
   </div>
 </div>
@@ -1426,13 +1426,14 @@ footer.site p{max-width:86ch}
       <div class="chips" role="group" aria-label="Filter digs by what guided them" id="digs-chips"></div>
       <label class="ax-search"><span class="vh">Search digs</span><input type="search" id="digs-q" placeholder="Search names, places and years" autocomplete="off"></label>
     </div>
-    <p class="ax-count" id="digs-count" aria-live="polite"></p>
+    <p class="ax-count" id="digs-count"></p>
     <div class="idx" id="digs-list"></div>
   </div>
 </div>
   </div>
 </section>
 
+<p class="vh" id="say" role="status"></p>
 </main>
 <footer class="site gut">
   <div class="wide">
@@ -2866,13 +2867,16 @@ function srcHTML(list) {
   return "Sources: " + list.map(u => { let h = u; try { h = new URL(u).hostname.replace(/^www\./, ""); } catch (e) {} seen[h] = (seen[h] || 0) + 1; const lab = seen[h] > 1 ? `${h} (${seen[h]})` : h; return `<a href="${u}" rel="noopener" target="_blank">${lab}</a>`; }).join(" ");
 }
 const sortKey = n => n.replace(/^[^A-Za-z0-9]+/, "").toLowerCase();
+// a screen reader drops news that comes while it is still reading out a key press: say a new count once the typing or the press is over
+let sayLater = 0;
+function say(t) { clearTimeout(sayLater); $("#say").textContent = ""; if (t) sayLater = setTimeout(() => { $("#say").textContent = t; }, 1000); }
 function appendix(cfg) {
   const list = $(cfg.list), chips = $(cfg.chips), q = $(cfg.q), count = $(cfg.count);
   let f = "all";
   const keys = Object.keys(cfg.groups).filter(k => cfg.data.some(d => d[cfg.gk] === k));
   [["all", "All", cfg.data.length]].concat(keys.map(k => [k, cfg.groups[k], cfg.data.filter(d => d[cfg.gk] === k).length])).forEach(([k, lab, n]) => {
-    const b = H("button", { class: "chip", type: "button", "data-f": k, "aria-pressed": k === "all" ? "true" : "false" }, chips, `${lab}<span class="ct">${n}</span>`);
-    b.addEventListener("click", () => { f = k; chips.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false")); draw(); });
+    const b = H("button", { class: "chip", type: "button", "data-f": k, "aria-pressed": k === "all" ? "true" : "false" }, chips, `${lab}<span class="vh">, </span><span class="ct">${n}</span>`);
+    b.addEventListener("click", () => { f = k; chips.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false")); draw(); say(count.textContent); });
   });
   const text = d => cfg.fields.map(k => d[k] || "").join(" ").replace(/<[^>]+>/g, "").toLowerCase();
   function draw() {
@@ -2883,7 +2887,7 @@ function appendix(cfg) {
     if (!rows.length) H("p", { class: "idx-empty" }, list, "Nothing matches.");
     count.textContent = `Showing ${rows.length} of ${cfg.data.length} ${cfg.noun}.`;
   }
-  q.addEventListener("input", draw);
+  q.addEventListener("input", () => { draw(); say(count.textContent); });
   draw();
 }
 (function credits() {
@@ -3448,7 +3452,7 @@ const DIGS = [
     if (v) v.querySelectorAll(":scope > .folder > .page").forEach(p => p.hidden = p.dataset.page !== (pid || "main"));
     const pg = v && v.querySelector(`:scope > .folder > .page[data-page="${pid || "main"}"]`);
     document.title = (v ? (pg && pg.dataset.label ? pg.dataset.label + " · " : "") + label(v) : "The Beale Ciphers") + (v ? suffix : "");
-    hideTip();
+    hideTip(); say("");
     if (target && !target.closest("[hidden]")) target.scrollIntoView(); else scrollTo(0, 0);
     if (!target) { const h = v ? (pg.querySelector(".pg-title, h2, h3")) : $("h1"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } }
   }
