@@ -6,6 +6,7 @@ The explainer page and its videos at **https://bealecipher.com**, hosted by one 
 |---|---|
 | `../.github/workflows/deploy-site.yml` | Runs on GitHub after a push to `main`: build, accessibility check, upload, test. |
 | `build.py` | Makes the files to upload in `data/derived/site/assets/` (untracked) and `src/videos.json`. |
+| `prerender.mjs` | Puts each page's finished text into its file, for search engines; see below. |
 | `src/worker.js` | Serves the videos. |
 | `src/videos.json` | The recorded version (size, checksum) of each video on the page. |
 | `video/` | The videos themselves, 1920 x 1080, each in AV1 and in H.264 (untracked; made by `../reports/video/web_copy_films.sh`). |
@@ -21,7 +22,7 @@ The explainer page and its videos at **https://bealecipher.com**, hosted by one 
 A push to `main` that touches `site/` or `reports/artifact/` builds the site, uploads it and tests the live copy (`deploy-site.yml`). To build it locally first, which also records which videos belong to the page:
 
 ```bash
-.venv/bin/python reports/artifact/build.py && .venv/bin/python site/build.py
+.venv/bin/python reports/artifact/build.py && .venv/bin/python site/build.py && node site/prerender.mjs
 ```
 
 Good to know:
@@ -48,6 +49,16 @@ A new or changed film stops the check until someone runs `../reports/video/acces
 Passing is not proof of conformance. These need a person or Claude to look, whenever the page changes: whether the words for pictures and charts say what they show; color as the only sign; labels drawn on the map; the contrast of lines, marks and borders; 200% zoom; new sliders, menus and pop-ups by keyboard; and a real screen reader.
 
 The upload key is a secret of the `production` environment on GitHub, which only `main` can use. It can replace this site and nothing else, so `wrangler.jsonc` lists no domain.
+
+## Help people find it
+
+Search engines list addresses, not pages behind a `#`. So every page has its own, `/verdict/` or `/cipher3/pairs/`, made from the template's `data-view` and `data-page`.
+
+- **Title and description:** `../reports/artifact/pages.json`, one pair per page; `build.py` stops if a page has none or two are alike. Write them for a person choosing a result: what the page answers, and never more than the page itself says.
+- **Finished text:** the script draws most lists and charts, and not every search engine runs scripts. `prerender.mjs` opens each page in a browser and stores what it shows. The script puts the live page in its place as it starts.
+- **Each address holds its own page alone.** The script keeps the other pages outside the document, so search engines do not see 37 copies of one long text.
+- **Old `#/` addresses** still work and turn into the new ones. Don't rename a `data-view` or `data-page`: that breaks links other sites have made.
+- `access.mjs --site` checks all of this before each upload, and `check.py` on the live site.
 
 ## How it works
 

@@ -40,6 +40,9 @@ jobs:
         run: npm ci --ignore-scripts --no-audit --no-fund
         working-directory: site
 
+      - name: Put each page's finished text into its file, for search engines
+        run: node site/prerender.mjs
+
       - name: Stop if the page breaks WCAG 2.1 AA
         run: node site/access.mjs --site
 
